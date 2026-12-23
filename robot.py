@@ -130,8 +130,8 @@ class Robot:
                                   "set allow_motion=True to drive")
         image = _compile(actions)
         # Include every sensor poll, motor deadline, VM scheduling slack and fault display.
-        budget_ms = sum(_duration(a) + 100 for a in actions)
-        run_lesson(brick, image, ports, len(actions), budget_ms / 1000 * 1.2 + 5)
+        budget_ms = sum(_duration(a) for a in actions)
+        run_lesson(brick, image, ports, len(actions), budget_ms)
 
 
 def _duration(action: _Action) -> int:

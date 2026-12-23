@@ -155,9 +155,9 @@ and have an operator present. Stop if any result is unexpected.
 3. Check loss of each motor separately in a supervised stored test. Check
    that both motors stop and the other motor cannot keep running. Repeat
    live only after the stored tests pass.
-4. Repeat consecutive drives for 20 trials. Compare free wheel rotation
-   after both launch modes. Retest the exact rebuilt Drive2s before adding
-   any new digest to the remote allowlist.
+4. Compare free wheel rotation after both launch modes. The 20 live
+   consecutive-drive trials passed on raised wheels. Zero speed alone
+   does not establish whether a brake remains applied.
 
 The available Education 45544-1 and Home 31313-1 sets and extra NXT sensors
 also provide future test cases. NXT light 55969, ultrasonic 53792, both

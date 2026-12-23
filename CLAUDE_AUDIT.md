@@ -38,7 +38,8 @@ git diff --exit-code -- programs/
    Can any fault start a later step or leave an output powered?
 3. Probe the upload boundary. Check A → B → B, a partial transfer, read-back
    mismatch, larger files, preservation of other files and the limits of
-   using a single name. Check the disabled Drive2s remote shortcut.
+   using a single name. Check that the Drive2s shortcut rejects the old
+   digest and requires explicit motion consent and two large motors.
 4. Inspect the result protocol and test a false success. Check port,
    step, message and terminal timing on the brick and PC. Separate firmware
    assumptions from observed V1.09E results in [README.md](README.md).

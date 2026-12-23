@@ -136,13 +136,20 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float) -> None
 
 
 def run_lesson(brick: ev.FileSystem, image: bytes, ports: tuple[int, ...],
-               steps: int, timeout: float) -> None:
+               steps: int, budget_ms: int) -> None:
     wait_idle(brick, ())
     path = transfer(brick, "Lesson", image)
+    run_verified(brick, path, len(image), ports, steps, budget_ms)
+
+
+def run_verified(brick: ev.FileSystem, path: str, size: int, ports: tuple[int, ...],
+                 steps: int, budget_ms: int) -> None:
+    """Start a file the caller has just verified, with its motion checks applied."""
+    timeout = (budget_ms + 100 * steps) / 1000 * 1.2 + 5
     wait_idle(brick, ports)
     # No finally-STOP on a failed transport. Even a read can leave its lock held.
     try:
-        start_once(brick, path, len(image))
+        start_once(brick, path, size)
         _monitor(brick, ports, steps, time.monotonic() + timeout)
     except KeyboardInterrupt:
         _cancel(brick, ports)

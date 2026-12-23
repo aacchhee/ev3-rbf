@@ -71,7 +71,7 @@ No firmware change or microSD card is needed.
 | Program | What happens | Hardware |
 | --- | --- | --- |
 | [Chime](programs/Chime.rbf) | Original three ascending tones | Brick only |
-| [Drive2s](programs/Drive2s.rbf) | 2 s at 25%, bounded drive and release. This revision needs a bench retest. | B and C, two large or two medium EV3 motors |
+| [Drive2s](programs/Drive2s.rbf) | 2 s at 25%, bounded drive and release | B and C, tested with two large EV3 motors |
 | [TouchTurn](programs/TouchTurn.rbf) | Separate low-level demo. After a fresh press, motor B turns once. A stalled turn times out after 40 polls. | EV3 touch sensor on 1, motor on B |
 
 ## Build and test in the cloud
@@ -125,9 +125,16 @@ The optional `--usb` flag on `upload.py` needs a working
 [PyUSB backend](https://ev3-dc.readthedocs.io/en/latest/examples_ev3.html).
 
 To run without the PC, disconnect and use **File Navigation → PyRBF**.
-The optional `run_demo.py Chime $id` launches only the original verified
-Chime. It confirms startup. That file has no completion marker. The Drive2s
-remote shortcut is disabled pending verification of the rebuilt image.
+The optional reference launcher checks the stored file against the exact
+hardware-tested bytes. Chime confirms startup only, since the original
+image has no completion marker. Drive2s requires large motors on B+C and
+uses the live monitor. The older Drive2s fails the digest check.
+
+```powershell
+.\.venv\Scripts\python.exe run_demo.py Chime $id
+# Only with the wheels raised and the rebuilt Drive2s already uploaded
+.\.venv\Scripts\python.exe run_demo.py Drive2s $id --drive
+```
 
 ## What was verified
 
@@ -140,13 +147,27 @@ active monitor reply. The PC sent one program stop and confirmed an idle slot.
 In one supervised run with wheels raised, the same RBF ran **two consecutive
 0.6 s drives at 15%**. Speed telemetry showed movement in both steps. Both
 motors still reported 8% at the first completion sample, then both reached
-zero before the user slot stopped. The 84-byte sound lesson was restored
-and verified. Repeating that upload issued no additional write.
+zero before the user slot stopped. Repeating an identical upload issued
+no additional write.
 
-The original three-note Chime and the **previous** Drive2s were observed
-on V1.09E before this revision. Only Chime retains its hardware-approved
-digest. The new Drive2s, physical sensor readings, menu launch, Back, motor
-unplugging, slope behavior, USB and Codespaces startup remain unverified.
+Further Bluetooth checks on the same raised robot used only the Lesson
+path for uploads. An extra read-only command sampled B+C speeds after
+each status poll. The times below include Bluetooth latency.
+
+* **20 of 20** launches of two one-second drives at 15% showed movement on
+  both motors in both steps, then zero speed. There were no busy errors.
+* The exact rebuilt 464-byte Drive2s ran as Lesson.rbf. The speeds settled
+  near 25%, the first completion sample arrived at 2.07 s and both speeds
+  reached zero by 2.52 s. This is the new reference launcher's approved digest.
+* A Ctrl-C handler call injected about 0.45 s into a three-second drive
+  resulted in one program stop. The runner confirmed an idle user slot and
+  zero speeds by 1.13 s. The empty A+D check returned “No motor on A”
+  with no movement on B+C. The 84-byte sound lesson was restored and verified.
+
+The original three-note Chime was observed on V1.09E before this revision.
+Physical sensor readings, display visibility, menu launch, physical Back,
+motor unplugging, resistance after release, USB and Codespaces startup
+remain unverified. The reference launcher itself was tested offline.
 
 All four [reference assemblies](tests/reference/) matched EV3Basic byte for
 byte. Tests include an [instruction trace](tests/test_programs.py), [live
