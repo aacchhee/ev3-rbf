@@ -22,7 +22,7 @@ REFERENCE = {
 
 def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
           reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0, speeds=(),
-          counts=lambda index, ms: ms, lost_after_stop=None):
+          counts=lambda index, ms: ms, lost_after_stop=None, inputs=None):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
@@ -39,6 +39,8 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
     check((pc, owner, triggers) == (28, 0, 0))
     memory = [0] * local_size
     touch = chain(samples, repeat(0))
+    # Strict per-port samples let logic tests detect unexpected reads.
+    supplied = {port - 1: (kind, iter(values)) for port, (kind, values) in (inputs or {}).items()}
     events = []
     now = 12345
     moving = False
@@ -94,7 +96,7 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
         elif op == 0x87:
             memory[local()] = now
         elif op == 0x9B:
-            check((read(), read()) == (0, sensor_port - 1))
+            check((read(), read()) == (0, port))
             memory[local()] = next(busy)
         elif op == 0x94:
             check(read() == 1)
@@ -103,7 +105,9 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
         elif op == 0x99:
             check((read(), read()) == (5, 0))
             port = read()
-            if port == sensor_port - 1:
+            if port in supplied:
+                kind, current_mode = supplied[port][0], next(mode)
+            elif port == sensor_port - 1 and inputs is None:
                 kind, current_mode = next(types), next(mode)
             else:
                 check(16 <= port <= 19 and (mask & (1 << (port - 16))))
@@ -114,8 +118,8 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             memory[local()] = kind
             memory[local()] = current_mode
         elif op == 0x9A:
-            check((read(), read(), read(), read()) == (0, sensor_port - 1, 0, 0))
-            memory[local()] = next(touch)
+            check((read(), read(), read(), read()) == (0, port, 0, 0))
+            memory[local()] = next(supplied[port][1] if port in supplied else touch)
         elif op == 0x85:
             events.append(("wait", read()))
             now += events[-1][1] + clock_step
@@ -135,10 +139,10 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             branch(True)
         elif op in (0x41, 0x42):
             branch(bool(read()) == (op == 0x42))
-        elif op in (0x64, 0x68, 0x6C, 0x6E, 0x70, 0x78, 0x7A):
+        elif op in (0x64, 0x68, 0x6C, 0x6E, 0x70, 0x74, 0x78, 0x7A):
             x, y = read(), read()
             branch({0x64: x < y, 0x68: x > y, 0x6C: x == y, 0x6E: x == y,
-                    0x70: x != y, 0x78: x >= y, 0x7A: x >= y}[op])
+                    0x70: x != y, 0x74: x <= y, 0x78: x >= y, 0x7A: x >= y}[op])
         elif op == 0xB3:
             layer, index, target = read(), read(), local()
             check(layer == 0 and index in indexes)

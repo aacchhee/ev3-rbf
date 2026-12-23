@@ -28,7 +28,7 @@ robot.save("Start.rbf")
 | `drive(seconds, speed=25)` | Straight synchronized motion. Use keyword `speed` with a signed, nonzero integer percentage from −100 to 100. |
 | `wait_for_touch(port=1, timeout=5)` | Require release below 50%, then press at or above 50%. |
 | `wait_for_reflection(port=3, below=35, timeout=5)` | First settled EV3 color reading strictly below the required `below` threshold (1–100%). |
-| `steps()` | Return numbered descriptions in execution order. |
+| `steps()` | Preview numbered steps, including both arms and block ends. |
 | `compile()`, `save(path)` | Return RBF bytes or write them locally. Neither requires hardware. |
 | `run_live(brick, allow_motion=False)` | Verify, launch once and monitor using an open `ev3_dc.FileSystem`. Any drive requires `allow_motion=True`. |
 
@@ -37,17 +37,61 @@ are 0.2–10 seconds, rounded up from milliseconds to whole 100 ms polls.
 The timeout counts samples and excludes VM overhead. For instance, 0.25 s
 allows three samples. Ports use the physical numbers 1–4.
 
-Calls append immutable steps and return `None`. Python functions and loops
-run immediately. A loop recording four beeps creates four steps. An
-unbounded recording loop raises at step 101. This limit cannot interrupt
-arbitrary Python that never records another step. A wait cannot supply a
-Python `if` condition. A failed wait ends the whole lesson on the brick.
+Direct calls to the five recording methods append immutable actions and
+return `None`. A normal Python loop recording four beeps creates four
+steps. For decisions and loops on the EV3 use a decorated function.
+A failed wait ends the whole lesson on the brick.
+
+## Decisions and loops
+
+`@brick_lesson` accepts a function with one robot parameter. Calling
+the decorated function with no arguments creates a fresh `Robot`.
+[The reader](logic.py) obtains the function's source with `inspect`,
+parses it using `ast`, and records both paths without calling the body.
+Save it in a readable Python source file. Importing the module still runs
+ordinary Python outside that function, so use trusted files.
+
+The supported statements are literal calls to the five recording methods,
+`if` / `elif` / `else`, fixed `for _ in range(n)`, sensor-driven `while`,
+`break`, `continue` and `pass`. No index values, assignments, helper calls,
+loop `else`, chained comparisons or arbitrary Python expressions are evaluated.
+Rejected syntax and invalid arguments include the source line where available.
+
+- `pressed(port=1)` tests the current EV3 or NXT touch level at 50% or
+  higher. `wait_for_touch` still requires release followed by a press.
+- `reflection(port=3)` compares EV3 reflected light against an integer
+  0–100. Conditions compose with Python's precedence and short-circuit
+  order for `not`, `and` and `or`. Each evaluated occurrence reads again.
+  Readings from different ports need not be simultaneous.
+- Evaluate the first valid sample immediately. Retry a busy, switched or
+  invalid reading at 100 ms intervals, up to ten attempts per operand.
+  Missing devices and exhausted attempts take the existing fault paths,
+  even under negation. A skipped operand makes no sensor request.
+- Fixed counts and `@brick_lesson(max_iterations=100)` accept 1–100.
+  Each while loop defaults to 100 passes per entry. After the last permitted
+  pass, a final false test exits normally. A true test releases configured
+  motors, reports code 11 on the loop step with port 0 and skips the rest.
+  `continue` consumes a pass. `break` exits the nearest loop directly.
+  Drives finish before the next test. A loop cannot interrupt a drive.
+
+The 100-step cap includes block starts, else and end markers. Each end
+is a real VM join with a step number, preserving the monitor's final-step
+check when an arm or whole loop is skipped. The source is limited to 100
+sensor predicates. Nested loop bounds multiply to at most 100. Reduce
+`max_iterations` when nesting loops. The recorded action limit of 100
+counts both branches and expands fixed repeats, counting each while body
+once. For motion, the additional limit of 100 drive calls counts every
+possible iteration and both branches. Live duration estimates include both arms, repeated work,
+retries and the extra while test. Any recorded drive requires motion opt-in
+and reserves the configured pair for the whole run, even on a path that
+skips it. The existing release and idle checks still apply to that pair.
 
 ## Compilation and transfer
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via
-[Program](rbf.py). Per-lesson locals are reused and aligned. A mixed lesson uses 28 of
-32 short local bytes. Each drive initializes its own counts and timestamps.
+[Program](rbf.py). Per-lesson locals are reused and aligned. A mixed lesson uses
+28 short local bytes plus one DATA8 per active loop depth, up to four.
+Each drive initializes its own counts and timestamps.
 Sensor waits borrow three drive locals. The timer doubles as a temporary
 DATA32 outside `TIMER_WAIT` / `TIMER_READY` pairs. Each step
 updates the step number in globals. Fault handlers are shared by code and
@@ -167,7 +211,8 @@ The monitor therefore needs evidence from the running lesson.
 
 At success the brick publishes 1 and waits 800 ms. Failures publish
 a distinct code for missing motor, mismatched pair, lost motor, deadline,
-missing touch, touch timeout, missing color, light timeout or no rotation.
+missing touch, touch timeout, missing color, light timeout, no rotation
+or loop limit reached.
 The brick draws the corresponding text, plays a 262 Hz tone for 400 ms and waits
 two seconds. These intervals also apply to a standalone launch.
 
@@ -189,6 +234,20 @@ shows NXT touch (1) and EV3 touch (16) have opposite raw polarities.
 Percentage mode normalizes them. The EV3 color sensor (29) uses reflected
 light. Brief changes between samples can be missed. These are experimental
 paths for peripherals plugged into an EV3.
+
+## Read-only inspector
+
+[inspect_brick.py](inspect_brick.py) uses fresh type and mode queries,
+signed motor speeds and cumulative counts. A separate packet reads the
+first SI value, current mode name and unit on each sensor. Both packets
+fit within the pinned library's short or signed-byte global offsets. Empty
+ports, unknown IDs, busy modes and non-finite values have distinct displays.
+The inspector uses [TYPE_KEEP and MODE_KEEP](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lms2012/source/bytecodes.h#L1443-L1444)
+with [INPUT_READSI](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/c_input/source/c_input.c#L4722-L4740).
+The [wire tests](tests/test_inspect.py) check both packets independently.
+Device names from the firmware table are provisional until verified on
+the actual hardware. Monitoring reads two successive snapshots and offers
+no motion control.
 
 ## Bench checks
 

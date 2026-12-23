@@ -1,10 +1,12 @@
 """Record a short sequence once, then run it live or save it on an EV3."""
 
 from dataclasses import dataclass
+from functools import wraps
 from pathlib import Path
 
 import ev3_dc as ev
 
+from logic import Block, Logic, Marker, SAMPLE_TRIES, record, tests
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from rbf import Program
 from runner import run_lesson
@@ -12,6 +14,7 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 
 MAX_STEPS = 100
+MAX_ITERATIONS = 100
 SHORT_DRIVE_WARNING_MS = 300  # Preview only. Allow a margin for encoder polling.
 DRIVE_GRACE_MS = 500
 BRAKE_LIMIT_MS = 300
@@ -48,8 +51,30 @@ class _SensorWait:
     threshold: int
 
 
-_Action = _Beep | _Wait | _Drive | _SensorWait
+_Action = _Beep | _Wait | _Drive | _SensorWait | Block | Marker
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
+_COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
+            "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
+
+
+def brick_lesson(function=None, *, motors="BC", max_iterations=MAX_ITERATIONS):
+    """Turn a Python function with one robot parameter into a lesson factory.
+
+    Read both branches from source. Each while loop defaults to 100 passes.
+    """
+    if type(max_iterations) is not int or not 1 <= max_iterations <= MAX_ITERATIONS:
+        raise ValueError(f"max_iterations must be an integer from 1 to {MAX_ITERATIONS}")
+
+    def decorate(body):
+        @wraps(body)
+        def build():
+            robot = Robot(motors)
+            record(body, robot, max_iterations)
+            _budget(robot._actions)
+            return robot
+        return build
+
+    return decorate if function is None else decorate(function)
 
 
 def _ms(seconds: float) -> int:
@@ -75,8 +100,25 @@ class Robot:
         self._actions.append(action)
 
     def steps(self) -> list[str]:
-        """Preview the operations in the order the EV3 will execute them."""
-        return [f"{i}. {_describe(a)}" for i, a in enumerate(self._actions, 1)]
+        """Preview both branches. Numbers match the step reported by the brick."""
+        lines = []
+        depth = 0
+        for i, action in enumerate(self._actions, 1):
+            boundary = isinstance(action, Marker) and action.kind in ("else", "end")
+            if boundary:
+                depth -= 1
+            lines.append(f"{i}. {'  ' * depth}{_describe(action)}")
+            if isinstance(action, Block) or (boundary and action.kind == "else"):
+                depth += 1
+        return lines
+
+    def pressed(self, port: int = 1) -> bool:
+        """Current touch level in an @brick_lesson condition."""
+        raise TypeError("use pressed() in an if or while inside @brick_lesson")
+
+    def reflection(self, port: int = 3) -> int:
+        """Reflected light percentage in an @brick_lesson comparison."""
+        raise TypeError("use reflection() in an if or while inside @brick_lesson")
 
     def beep(self, hz: int = 440, *, seconds: float = 0.15, volume: int = 20) -> None:
         """Play a tone and wait until it finishes."""
@@ -135,20 +177,62 @@ class Robot:
                                   "set allow_motion=True to drive")
         image = _compile(actions)
         # Include every sensor poll, motor deadline, VM scheduling slack and fault display.
-        budget_ms = sum(_duration(a) for a in actions)
+        budget_ms = _budget(actions)
         if ports:
             # The final brake and the post-release fault check are exclusive.
             budget_ms += max(BRAKE_LIMIT_MS, RECHECK_MS * RECHECK_POLLS)
         run_lesson(brick, image, ports, len(actions), budget_ms)
 
 
-def _duration(action: _Action) -> int:
+def _budget(actions) -> int:
+    """Count both arms and all possible iterations, including the final while test."""
+    total = calls = drives = 0
+    repeats = fixed_repeats = 1
+    for action in actions:
+        visits = repeats
+        if isinstance(action, Block):
+            if action.limit:
+                repeats *= action.limit
+                if repeats > MAX_ITERATIONS:
+                    raise ValueError(f"nested loops exceed {MAX_ITERATIONS} iterations")
+            if action.kind == "for":
+                fixed_repeats *= action.limit
+            if action.kind == "while":
+                visits += repeats
+            total += visits * sum(t.sensor.poll_ms * SAMPLE_TRIES for t in tests(action.condition))
+        elif isinstance(action, Marker):
+            if action.kind == "end":
+                block = actions[action.start - 1]
+                repeats //= block.limit or 1
+                if block.kind == "for":
+                    fixed_repeats //= block.limit
+        else:
+            # Count the while body once for lesson size, but budget every
+            # possible pass for motion and for the live runner's deadline.
+            calls += fixed_repeats
+            if calls > MAX_STEPS:
+                raise ValueError(f"loops exceed {MAX_STEPS} recorded actions across both branches")
+            if isinstance(action, _Drive):
+                drives += repeats
+                if drives > MAX_STEPS:
+                    raise ValueError(f"loops exceed {MAX_STEPS} drive calls. Lower max_iterations")
+            total += repeats * _duration(action)
+        # The runner already budgets one visit to every recorded step.
+        total += 100 * (visits - 1)
+    return total
+
+
+def _duration(action: _Beep | _Wait | _Drive | _SensorWait) -> int:
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
     return action.ms + (DRIVE_GRACE_MS if isinstance(action, _Drive) else 0)
 
 
 def _describe(action: _Action) -> str:
+    if isinstance(action, Block):
+        return action.text
+    if isinstance(action, Marker):
+        return action.kind
     if isinstance(action, _SensorWait):
         trigger = ("touch" if action.sensor == TOUCH else
                    f"reflected light below {action.threshold}{action.sensor.unit}")
@@ -168,6 +252,7 @@ def _describe(action: _Action) -> str:
 def _compile(actions: tuple[_Action, ...]) -> bytes:
     if not actions:
         raise ValueError("add at least one action")
+    _budget(actions)
     program = _Lesson(actions)
     for step, action in enumerate(actions, 1):
         program.emit_step(step, action)
@@ -181,7 +266,11 @@ class _Lesson:
         p = self.p = Program()
         self.faults: dict[tuple[Result, int], str] = {}
         self.mask = 0
-        if any(isinstance(a, (_Drive, _SensorWait)) for a in actions):
+        self.loops = []
+        self.counters = []
+        sensors = any(isinstance(a, _SensorWait) or
+                      (isinstance(a, Block) and a.condition is not None) for a in actions)
+        if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
         drive = next((a for a in actions if isinstance(a, _Drive)), None)
         if drive:
@@ -191,7 +280,7 @@ class _Lesson:
             self.start, self.elapsed = p.local(4), p.timer_local()
             self.counts = p.local(4), p.local(4)
             self.changed = p.local(4), p.local(4)
-        if any(isinstance(a, _SensorWait) for a in actions):
+        if sensors:
             if drive:
                 # Sensor waits and drives never overlap. The next drive rewrites
                 # all three values, including the full DATA32 start time.
@@ -206,6 +295,12 @@ class _Lesson:
         return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
 
     def emit_step(self, step: int, action: _Action) -> None:
+        if isinstance(action, Marker):
+            self.marker(step, action)
+            return
+        if isinstance(action, Block):
+            self.block(step, action)
+            return
         self.p.emit(ev.opMove8_8, step, ev.GVX(1))
         if isinstance(action, _Beep):
             self.p.tone(action.hz, action.ms, action.volume)
@@ -217,6 +312,73 @@ class _Lesson:
             self.sensor(step, action)
         else:
             raise TypeError(f"unsupported action {action!r}")
+
+    def block(self, step: int, action: Block) -> None:
+        p = self.p
+        if action.limit:
+            if len(self.loops) == len(self.counters):
+                self.counters.append(p.local())
+            counter = self.counters[len(self.loops)]
+            self.loops.append((step, action.kind, counter))
+            p.emit(ev.opMove8_8, action.limit, counter)
+            p.label(f"check_{step}")
+        p.emit(ev.opMove8_8, step, ev.GVX(1))
+        if action.condition is not None:
+            no = f"else_{step}" if action.has_else else f"end_{step}"
+            self.condition(action.condition, f"test_{step}", f"body_{step}", no)
+            p.label(f"body_{step}")
+            if action.kind == "while":
+                # At the limit, allow a final false test to exit normally.
+                p.jump(ev.opJr_False, self.fault(Result.LOOP_LIMIT), counter)
+
+    def marker(self, step: int, action: Marker) -> None:
+        p, start = self.p, action.start
+        if action.kind == "else":
+            p.jump(ev.opJr, f"end_{start}")
+            p.label(f"else_{start}")
+        elif action.kind == "end":
+            if self.loops and self.loops[-1][0] == start:
+                _, kind, counter = self.loops.pop()
+                p.label(f"next_{start}")
+                p.emit(ev.opSub8, counter, 1, counter)
+                if kind == "while":
+                    p.jump(ev.opJr, f"check_{start}")
+                else:
+                    p.jump(ev.opJr_Gt8, f"check_{start}", counter, 0)
+            # Both arms reach a numbered join, even at the end of the lesson.
+            p.label(f"end_{start}")
+        p.emit(ev.opMove8_8, step, ev.GVX(1))
+        if action.kind == "break":
+            p.jump(ev.opJr, f"end_{start}")
+        elif action.kind == "continue":
+            p.jump(ev.opJr, f"next_{start}")
+
+    def condition(self, condition, label: str, yes: str, no: str) -> None:
+        """Short-circuit to VM labels. Only read a sensor when it is needed."""
+        p = self.p
+        if isinstance(condition, Logic):
+            if condition.op == "not":
+                self.condition(condition.parts[0], label, no, yes)
+                return
+            for i, part in enumerate(condition.parts[:-1]):
+                next_part = f"{label}_{i}_next"
+                targets = (next_part, no) if condition.op == "and" else (yes, next_part)
+                self.condition(part, f"{label}_{i}", *targets)
+                p.label(next_part)
+            self.condition(condition.parts[-1], label + "_last", yes, no)
+            return
+        sensor, port = condition.sensor, condition.port
+        again = label + "_again"
+        p.emit(ev.opMove8_8, SAMPLE_TRIES, self.ticks)
+        p.label(label)
+        self.read_sensor(sensor, port, label + "_sample", again)
+        p.jump(_COMPARE[condition.op], yes, self.reading, condition.threshold)
+        p.jump(ev.opJr, no)
+        p.label(again)
+        p.emit(ev.opSub8, self.ticks, 1, self.ticks)
+        p.jump(ev.opJr_False, self.fault(sensor.timeout, port + 1), self.ticks)
+        p.wait(sensor.poll_ms)
+        p.jump(ev.opJr, label)
 
     def drive(self, step: int, action: _Drive) -> None:
         p = self.p
@@ -280,19 +442,7 @@ class _Lesson:
             p.emit(ev.opMove8_8, 0, self.armed)
         p.label(poll)
         p.wait(sensor.poll_ms)
-        p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, port, self.device, self.mode)
-        for kind in sensor.type_ids[:-1]:
-            p.jump(ev.opJr_Eq8, sample, self.device, kind)
-        p.jump(ev.opJr_Neq8, self.fault(sensor.missing, port + 1), self.device, sensor.type_ids[-1])
-        p.label(sample)
-        # Request the mode without changing type. Discard a mode switch, busy
-        # status or invalid reading. All of them consume one poll of the budget.
-        p.emit(ev.opInput_Read, 0, port, 0, sensor.mode, self.reading)
-        p.jump(ev.opJr_Neq8, again, self.mode, sensor.mode)
-        p.emit(ev.opInput_Test, 0, port, self.device)
-        p.jump(ev.opJr_True, again, self.device)
-        p.jump(ev.opJr_Lt8, again, self.reading, sensor.minimum)
-        p.jump(ev.opJr_Gt8, again, self.reading, sensor.maximum)
+        self.read_sensor(sensor, port, sample, again)
         if sensor == TOUCH:
             p.jump(ev.opJr_Gteq8, pressed, self.reading, action.threshold)
             p.emit(ev.opMove8_8, 1, self.armed)
@@ -308,6 +458,22 @@ class _Lesson:
         p.jump(ev.opJr_Gt8, poll, self.ticks, 0)
         p.jump(ev.opJr, self.fault(sensor.timeout, port + 1))
         p.label(done)
+
+    def read_sensor(self, sensor: Sensor, port: int, sample: str, again: str) -> None:
+        p = self.p
+        p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, port, self.device, self.mode)
+        for kind in sensor.type_ids[:-1]:
+            p.jump(ev.opJr_Eq8, sample, self.device, kind)
+        p.jump(ev.opJr_Neq8, self.fault(sensor.missing, port + 1), self.device, sensor.type_ids[-1])
+        p.label(sample)
+        # Request the mode without changing type. Discard a mode switch, busy
+        # status or invalid reading. All of them consume one poll of the budget.
+        p.emit(ev.opInput_Read, 0, port, 0, sensor.mode, self.reading)
+        p.jump(ev.opJr_Neq8, again, self.mode, sensor.mode)
+        p.emit(ev.opInput_Test, 0, port, self.device)
+        p.jump(ev.opJr_True, again, self.device)
+        p.jump(ev.opJr_Lt8, again, self.reading, sensor.minimum)
+        p.jump(ev.opJr_Gt8, again, self.reading, sensor.maximum)
 
     def settle(self) -> None:
         """Retain TIME_SYNC's brake until both speeds settle or the limit expires."""

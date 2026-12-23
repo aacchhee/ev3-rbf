@@ -9,17 +9,27 @@ import ev3_dc as ev
 
 from ev3_dc.exceptions import DirCmdError, NoEV3, SysCmdError
 
-from robot import Robot
+from robot import Robot, brick_lesson
 from transfer import transfer
 from upload import brick_id
 
 
-def lesson() -> Robot:
-    robot = Robot()
+@brick_lesson
+def lesson(robot: Robot):
     robot.beep(523)
     robot.wait(0.1)
     robot.beep(784, seconds=0.25)
-    return robot
+
+
+@brick_lesson
+def buttons(robot: Robot):
+    """With EV3 or NXT touch on port 1, play the current state three times."""
+    for _ in range(3):
+        if robot.pressed(1):
+            robot.beep(880)
+        else:
+            robot.beep(440)
+        robot.wait(0.5)
 
 
 def main() -> None:
@@ -28,11 +38,12 @@ def main() -> None:
     target.add_argument("--live", type=brick_id, metavar="ID", help="play via Bluetooth")
     target.add_argument("--upload", type=brick_id, metavar="ID", help="store on the EV3")
     parser.add_argument("--drive", action="store_true", help="allow live motor actions")
+    parser.add_argument("--buttons", action="store_true", help="try the touch and loop example on 1")
     args = parser.parse_args()
     if args.drive and not args.live:
         parser.error("--drive requires --live")
     try:
-        robot = lesson()
+        robot = buttons() if args.buttons else lesson()
         print(*robot.steps(), sep="\n")
         if not (args.live or args.upload):
             robot.save("Lesson.rbf")
