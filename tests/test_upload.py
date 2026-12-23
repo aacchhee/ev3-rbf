@@ -7,6 +7,7 @@ from unittest.mock import Mock, call, patch
 import ev3_dc as ev
 
 from build import chime, drive_2s
+from robot import Robot
 from run_demo import run_once
 from upload import brick_id, transfer
 
@@ -36,6 +37,33 @@ class Upload(unittest.TestCase):
         self.assertEqual(sent[3:], [
             b"\x92" + size + remote, b"\x93\x01" + data, b"\x94\xf4\x03" + remote
         ])
+
+    def test_multichunk_lesson_replacement_over_system_commands(self):
+        robot = Robot()
+        for _ in range(6):
+            robot.drive(0.25)
+        data = robot.compile()
+        self.assertTrue(1017 < len(data) < 2028)
+        fs = object.__new__(ev.FileSystem)
+        fs._conn_owner = False
+        root = b"PyRBF/\n"
+        files = b"0" * 32 + b" 00000003 Lesson.rbf\n"
+
+        def listing(content):
+            return b"\x08" + struct.pack("<IB", len(content), 0) + content
+
+        fs.send_system_cmd = Mock(side_effect=[
+            listing(root), listing(files), listing(b"old"),
+            b"\x00\x01", b"\x00\x01", b"\x08\x01",
+            b"\x00" + struct.pack("<IB", len(data), 2) + data[:1012],
+            b"\x08\x02" + data[1012:],
+        ])
+        transfer(fs, "Lesson", data)
+        sent = [c.args[0] for c in fs.send_system_cmd.call_args_list]
+        self.assertEqual(sent[3], b"\x92" + struct.pack("<I", len(data)) +
+                         b"../prjs/PyRBF/Lesson.rbf\0")
+        self.assertEqual(sent[4:6], [b"\x93\x01" + data[:1017], b"\x93\x01" + data[1017:]])
+        self.assertEqual(sent[-1], b"\x95\x02" + struct.pack("<H", len(data) - 1012))
 
     def test_existing_file_is_preserved(self):
         fs = Mock(spec=ev.FileSystem)

@@ -8,6 +8,7 @@ import ev3_dc as ev
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from rbf import Program
 from runner import run_lesson
+from sensors import REFLECTION, TOUCH, Sensor
 
 
 MAX_STEPS = 100
@@ -35,12 +36,14 @@ class _Drive:
 
 
 @dataclass(frozen=True)
-class _Touch:
+class _SensorWait:
+    sensor: Sensor
     port: int
     ticks: int
+    threshold: int
 
 
-_Action = _Beep | _Wait | _Drive | _Touch
+_Action = _Beep | _Wait | _Drive | _SensorWait
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 
 
@@ -90,12 +93,22 @@ class Robot:
 
     def wait_for_touch(self, port: int = 1, *, timeout: float = 5) -> None:
         """Wait for release then press on an EV3 or NXT touch sensor. Poll every 0.1 s."""
+        self._wait_for(TOUCH, port, timeout, 50)
+
+    def wait_for_reflection(self, port: int = 3, *, below: int, timeout: float = 5) -> None:
+        """Wait for the EV3 color sensor's reflected light to drop below a percentage."""
+        if type(below) is not int or not REFLECTION.minimum < below <= REFLECTION.maximum:
+            raise ValueError("use an integer threshold from 1 to 100 percent")
+        self._wait_for(REFLECTION, port, timeout, below)
+
+    def _wait_for(self, sensor: Sensor, port: int, timeout: float, threshold: int) -> None:
         if type(port) is not int or port not in range(1, 5):
-            raise ValueError("choose touch sensor port 1, 2, 3 or 4")
+            raise ValueError("choose sensor port 1, 2, 3 or 4")
         ms = _ms(timeout)
         if ms < 200:
-            raise ValueError("allow at least 0.2 seconds to sample release and press")
-        self._record(_Touch(port - 1, (ms + 99) // 100))
+            raise ValueError("allow at least 0.2 seconds to sample the sensor")
+        ticks = (ms + sensor.poll_ms - 1) // sensor.poll_ms
+        self._record(_SensorWait(sensor, port - 1, ticks, threshold))
 
     def compile(self) -> bytes:
         """Build one standalone program offline."""
@@ -122,14 +135,16 @@ class Robot:
 
 
 def _duration(action: _Action) -> int:
-    if isinstance(action, _Touch):
-        return action.ticks * 100
+    if isinstance(action, _SensorWait):
+        return action.ticks * action.sensor.poll_ms
     return action.ms + (DRIVE_GRACE_MS if isinstance(action, _Drive) else 0)
 
 
 def _describe(action: _Action) -> str:
-    if isinstance(action, _Touch):
-        return f"Wait for touch on {action.port + 1} (up to {action.ticks / 10:g} s)"
+    if isinstance(action, _SensorWait):
+        trigger = ("touch" if action.sensor == TOUCH else
+                   f"reflected light below {action.threshold}{action.sensor.unit}")
+        return f"Wait for {trigger} on {action.port + 1} (up to {_duration(action) / 1000:g} s)"
     duration = f"{action.ms / 1000:g} s"
     if isinstance(action, _Drive):
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
@@ -155,14 +170,14 @@ class _Lesson:
         p = self.p = Program()
         self.faults: dict[tuple[Result, int], str] = {}
         self.mask = 0
-        if any(isinstance(a, (_Drive, _Touch)) for a in actions):
+        if any(isinstance(a, (_Drive, _SensorWait)) for a in actions):
             self.device, self.mode = p.local(), p.local()
         drive = next((a for a in actions if isinstance(a, _Drive)), None)
         if drive:
             self.mask = drive.ports[0] | drive.ports[1]
             self.kind, self.busy = p.local(), p.local()
             self.start, self.elapsed = p.local(4), p.local(4)
-        if any(isinstance(a, _Touch) for a in actions):
+        if any(isinstance(a, _SensorWait) for a in actions):
             self.ticks, self.reading, self.armed = p.local(), p.local(), p.local()
         p.emit(ev.opMove8_8, Result.ACTIVE, ev.GVX(3))
         p.emit(ev.opMove8_8, 0, ev.GVX(2))
@@ -179,7 +194,7 @@ class _Lesson:
             self.p.wait(action.ms)
         elif isinstance(action, _Drive):
             self.drive(step, action)
-        elif isinstance(action, _Touch):
+        elif isinstance(action, _SensorWait):
             self.sensor(step, action)
         else:
             raise TypeError(f"unsupported action {action!r}")
@@ -215,35 +230,44 @@ class _Lesson:
         p.jump(ev.opJr, moving)
         p.label(done)
 
-    def sensor(self, step: int, action: _Touch) -> None:
+    def sensor(self, step: int, action: _SensorWait) -> None:
         p = self.p
         poll, sample, pressed, again, done = (
             f"{label}_{step}" for label in ("poll", "sample", "pressed", "again", "done")
         )
-        port = action.port
+        port, sensor = action.port, action.sensor
         p.emit(ev.opMove8_8, action.ticks, self.ticks)
-        p.emit(ev.opMove8_8, 0, self.armed)
+        if sensor == TOUCH:
+            p.emit(ev.opMove8_8, 0, self.armed)
         p.label(poll)
-        p.wait(100)
+        p.wait(sensor.poll_ms)
         p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, port, self.device, self.mode)
-        p.jump(ev.opJr_Eq8, sample, self.device, ev.EV3_TOUCH)
-        p.jump(ev.opJr_Neq8, self.fault(Result.NO_TOUCH, port + 1), self.device, ev.NXT_TOUCH)
+        for kind in sensor.type_ids[:-1]:
+            p.jump(ev.opJr_Eq8, sample, self.device, kind)
+        p.jump(ev.opJr_Neq8, self.fault(sensor.missing, port + 1), self.device, sensor.type_ids[-1])
         p.label(sample)
-        p.emit(ev.opInput_Read, 0, port, 0, 0, self.reading)
-        p.jump(ev.opJr_Neq8, again, self.mode, 0)
+        # Request the mode without changing type. Discard a mode switch, busy
+        # status or invalid reading. All of them consume one poll of the budget.
+        p.emit(ev.opInput_Read, 0, port, 0, sensor.mode, self.reading)
+        p.jump(ev.opJr_Neq8, again, self.mode, sensor.mode)
         p.emit(ev.opInput_Test, 0, port, self.device)
         p.jump(ev.opJr_True, again, self.device)
-        p.jump(ev.opJr_Lt8, again, self.reading, 0)
-        p.jump(ev.opJr_Gt8, again, self.reading, 100)
-        p.jump(ev.opJr_Gteq8, pressed, self.reading, 50)
-        p.emit(ev.opMove8_8, 1, self.armed)
-        p.jump(ev.opJr, again)
-        p.label(pressed)
-        p.jump(ev.opJr_True, done, self.armed)
+        p.jump(ev.opJr_Lt8, again, self.reading, sensor.minimum)
+        p.jump(ev.opJr_Gt8, again, self.reading, sensor.maximum)
+        if sensor == TOUCH:
+            p.jump(ev.opJr_Gteq8, pressed, self.reading, action.threshold)
+            p.emit(ev.opMove8_8, 1, self.armed)
+            p.jump(ev.opJr, again)
+            p.label(pressed)
+            p.jump(ev.opJr_True, done, self.armed)
+        elif sensor == REFLECTION:
+            p.jump(ev.opJr_Lt8, done, self.reading, action.threshold)
+        else:
+            raise ValueError("unknown sensor")
         p.label(again)
         p.emit(ev.opSub8, self.ticks, 1, self.ticks)
         p.jump(ev.opJr_Gt8, poll, self.ticks, 0)
-        p.jump(ev.opJr, self.fault(Result.TOUCH_TIMEOUT, port + 1))
+        p.jump(ev.opJr, self.fault(sensor.timeout, port + 1))
         p.label(done)
 
     def release(self) -> None:

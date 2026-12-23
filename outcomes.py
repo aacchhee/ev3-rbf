@@ -19,6 +19,8 @@ class Result(IntEnum):
     DEADLINE = 5
     NO_TOUCH = 6
     TOUCH_TIMEOUT = 7
+    NO_COLOR = 8
+    LIGHT_TIMEOUT = 9
 
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
@@ -30,4 +32,6 @@ class Result(IntEnum):
             Result.DEADLINE: "Drive deadline",
             Result.NO_TOUCH: f"No touch on port {port}",
             Result.TOUCH_TIMEOUT: f"Touch timeout on {port}",
+            Result.NO_COLOR: f"No color on port {port}",
+            Result.LIGHT_TIMEOUT: f"Light timeout on {port}",
         }[self]

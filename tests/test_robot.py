@@ -114,6 +114,30 @@ class SameLesson(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, f"step {step}: {message}"):
                 run_both(robot, mask=6, **hardware)
 
+    def test_reflection_waits_for_settled_mode_and_strict_threshold(self, _sleep):
+        robot = Robot()
+        robot.wait_for_reflection(below=35, timeout=0.6)
+        robot.beep(880)
+        self.assertIn("reflected light below 35% on 3", robot.steps()[0])
+        events, _ = run_both(robot, sensor=29, sensor_port=3, modes=[2, 0],
+                             settling=[1, 0], samples=[0, 0, -128, 101, 35, 34])
+        self.assertEqual(events, [("wait", 100)] * 6 + [
+            ("tone", 20, 880, 150), ("wait", 800)])
+
+    def test_reflection_faults_do_not_trigger_next_action(self, _sleep):
+        robot = Robot()
+        robot.wait_for_reflection(port=2, below=25, timeout=0.2)
+        robot.beep()
+        for kind, message in [(16, "No color on port 2"), (29, "Light timeout on 2")]:
+            with self.assertRaisesRegex(RuntimeError, message):
+                run_both(robot, sensor=kind, sensor_port=2, samples=[25, 100])
+            events = trace(robot.compile(), sensor=kind, sensor_port=2, samples=[25, 100])
+            self.assertIn(("text", message), events)
+            self.assertNotIn(("tone", 20, 440, 150), events)
+        for value in (0, 101, True, 0.5):
+            with self.assertRaises(ValueError):
+                robot.wait_for_reflection(below=value)
+
     def test_preflight_and_busy(self, _sleep):
         robot = Robot()
         robot.drive(2)
