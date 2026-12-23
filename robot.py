@@ -13,6 +13,7 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 MAX_STEPS = 100
 DRIVE_GRACE_MS = 500
+BRAKE_LIMIT_MS = 300
 POLL_MS = 20
 
 
@@ -86,7 +87,7 @@ class Robot:
         self._record(_Wait(_ms(seconds)))
 
     def drive(self, seconds: float, *, speed: int = 25) -> None:
-        """Drive straight at a signed speed percentage and brake when time expires."""
+        """Drive straight at a signed speed percentage. Brake at expiry, release at exit."""
         if type(speed) is not int or not 1 <= abs(speed) <= 100:
             raise ValueError("speed must be a nonzero integer from -100 to 100")
         self._record(_Drive(speed, _ms(seconds), self._ports))
@@ -130,7 +131,7 @@ class Robot:
                                   "set allow_motion=True to drive")
         image = _compile(actions)
         # Include every sensor poll, motor deadline, VM scheduling slack and fault display.
-        budget_ms = sum(_duration(a) for a in actions)
+        budget_ms = sum(_duration(a) for a in actions) + (BRAKE_LIMIT_MS if ports else 0)
         run_lesson(brick, image, ports, len(actions), budget_ms)
 
 
@@ -174,6 +175,7 @@ class _Lesson:
             self.device, self.mode = p.local(), p.local()
         drive = next((a for a in actions if isinstance(a, _Drive)), None)
         if drive:
+            self.ports = drive.ports
             self.mask = drive.ports[0] | drive.ports[1]
             self.kind, self.busy = p.local(), p.local()
             self.start, self.elapsed = p.local(4), p.local(4)
@@ -270,12 +272,34 @@ class _Lesson:
         p.jump(ev.opJr, self.fault(sensor.timeout, port + 1))
         p.label(done)
 
+    def settle(self) -> None:
+        """Retain TIME_SYNC's brake until both speeds settle or the limit expires."""
+        p = self.p
+        left, right, tacho = p.local(), p.local(), p.local(4)
+        # OUTPUT_STOP (even with brake on) can clear the reported speed.
+        # Sample before issuing a stop, and only at normal lesson completion.
+        p.emit(ev.opTimer_Read, self.start)
+        p.label("settle")
+        for port, speed in zip(self.ports, (left, right)):
+            p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, speed, tacho)
+        p.jump(ev.opJr_Neq8, "check_time", left, 0)
+        p.jump(ev.opJr_Eq8, "release", right, 0)
+        p.label("check_time")
+        p.emit(ev.opTimer_Read, self.elapsed)
+        p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
+        p.jump(ev.opJr_Gteq32, "release", self.elapsed, BRAKE_LIMIT_MS)
+        p.wait(POLL_MS)
+        p.jump(ev.opJr, "settle")
+        p.label("release")
+
     def release(self) -> None:
         if self.mask:
             self.p.emit(ev.opOutput_Stop, 0, self.mask, 0)
 
     def finish(self) -> bytes:
         p = self.p
+        if self.mask:
+            self.settle()
         self.release()
         p.emit(ev.opMove8_8, Result.DONE, ev.GVX(3))
         p.wait(SUCCESS_MS)

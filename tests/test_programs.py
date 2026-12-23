@@ -9,18 +9,19 @@ import ev3_dc as ev
 
 from build import EXAMPLES, OUTPUT, chime, drive_2s, touch_turn
 from rbf import Program
+from robot import Robot
 
 
 # Assembled from tests/reference/*.lms by EV3Basic LMSAssembler at 762f3638.
 REFERENCE = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "1275ae8aa2ac8bd1ebc15fde6fac1d25abcdf3702c3dbbd0dbf56b9e5740896b",
+    "Drive2s": "a05ab046a1e2a40e2fa8b30659c7d004a31c698a7dc9bc24f6a77cde9848234a",
     "TouchTurn": "25042196c278129685f296cd900dfe69e8593bf52234142f0067c5c8e9c5bac4",
 }
 
 
 def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
-          reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0):
+          reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0, speeds=()):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
@@ -42,6 +43,9 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
     moving = False
     mode = chain(modes, repeat(0))
     busy = chain(settling, repeat(0))
+    speed_samples = chain(speeds, repeat((0, 0)))
+    indexes = [i for i in range(4) if mask & (1 << i)]
+    sampled = set()
     types = chain(sensor if isinstance(sensor, list) else (), repeat(sensor))
 
     def byte():
@@ -75,7 +79,7 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
     for _ in range(100000):
         op = byte()
         if op == 0x0A:
-            check(pc == len(image))
+            check(pc == len(image) and not sampled)
             return events
         elif op == 0x84:
             check(read() == 1 and byte() == 0x84 and read() == 5)
@@ -131,6 +135,18 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             x, y = read(), read()
             branch({0x64: x < y, 0x68: x > y, 0x6C: x == y,
                     0x70: x != y, 0x78: x >= y, 0x7A: x >= y}[op])
+        elif op == 0xA8:
+            layer, index = read(), read()
+            check(layer == 0 and index in indexes and index not in sampled)
+            if not sampled:
+                pair = next(speed_samples)
+            sampled.add(index)
+            memory[local()] = pair[indexes.index(index)]
+            tacho = local()
+            check(tacho % 4 == 0 and tacho + 4 <= local_size)
+            if len(sampled) == 2:
+                events.append(("speeds", *pair))
+                sampled.clear()
         elif op == 0xA9:
             check((read(), read()) == (0, 2 if not shared else mask))
             memory[local()] = int(busy_ticks > 0)
@@ -161,7 +177,8 @@ class Programs(unittest.TestCase):
     def test_drive(self):
         for kind in (7, 8):
             self.assertEqual(trace(drive_2s(), b=kind, c=kind), [
-                ("sync", 0, 6, 25, 0, 2000, 1), ("wait", 20), ("stop", 0, 6, 0), ("wait", 800)
+                ("sync", 0, 6, 25, 0, 2000, 1), ("wait", 20), ("speeds", 0, 0),
+                ("stop", 0, 6, 0), ("wait", 800)
             ])
         for b, c in [(126, 7), (7, 126), (0, 0), (7, 8), (8, 7)]:
             events = trace(drive_2s(), b=b, c=c)
@@ -179,6 +196,31 @@ class Programs(unittest.TestCase):
             self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Drive deadline"),
                                            ("tone", 20, 262, 400), ("wait", 2000)])
             self.assertEqual(list(result), [73, 1, 0, 5])
+
+    def test_last_brake_waits_for_both_motors_in_either_direction(self):
+        for ports, mask in (("BC", 6), ("AD", 9), ("DA", 9)):
+            for speed in (-15, 15):
+                robot = Robot(ports)
+                robot.drive(1, speed=speed)
+                robot.drive(1, speed=-speed)
+                robot.wait(0.001)
+                events = trace(robot.compile(), mask=mask,
+                               speeds=[(speed, 0), (0, -speed), (0, 0)])
+                self.assertEqual(events, [
+                    ("sync", 0, mask, speed, 0, 1000, 1), ("wait", 20),
+                    ("sync", 0, mask, -speed, 0, 1000, 1), ("wait", 20), ("wait", 1),
+                    ("speeds", speed, 0), ("wait", 20), ("speeds", 0, -speed),
+                    ("wait", 20), ("speeds", 0, 0), ("stop", 0, mask, 0), ("wait", 800)
+                ])
+
+    def test_brake_deadline_uses_brick_time_and_always_releases(self):
+        for extra, polls in ((0, 15), (5, 12)):
+            events = trace(drive_2s(), speeds=repeat((0, -7)), busy_ticks=99, clock_step=extra)
+            settling = events[events.index(("speeds", 0, -7)):]
+            self.assertEqual(settling.count(("wait", 20)), polls)
+            self.assertEqual(settling[-3:], [
+                ("speeds", 0, -7), ("stop", 0, 6, 0), ("wait", 800)])
+            self.assertEqual(events.count(("stop", 0, 6, 0)), 1)
 
     def test_lost_motor_even_when_busy_clears(self):
         for port, name in [(17, "B"), (18, "C")]:

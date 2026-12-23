@@ -11,6 +11,9 @@ VMTHREAD MAIN
     DATA32 started
     DATA32 elapsed
     DATA32 timer
+    DATA8 speedB
+    DATA8 speedC
+    DATA32 tacho
     MOVE8_8 0 result
     MOVE8_8 0 portno
     MOVE8_8 73 signature
@@ -39,6 +42,20 @@ moving:
     JR_GTEQ32 elapsed 2500 deadline
     JR moving
 done:
+    TIMER_READ started
+settle:
+    OUTPUT_READ 0 1 speedB tacho
+    OUTPUT_READ 0 2 speedC tacho
+    JR_NEQ8 speedB 0 checktime
+    JR_EQ8 speedC 0 release
+checktime:
+    TIMER_READ elapsed
+    SUB32 elapsed started elapsed
+    JR_GTEQ32 elapsed 300 release
+    TIMER_WAIT 20 timer
+    TIMER_READY timer
+    JR settle
+release:
     OUTPUT_STOP 0 6 0
     MOVE8_8 1 result
     TIMER_WAIT 800 timer

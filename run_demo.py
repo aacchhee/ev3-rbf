@@ -12,10 +12,9 @@ from runner import run_verified, start_once, wait_idle
 from upload import brick_id
 
 
-# Both digests were run on V1.09E. Never accept the older unbounded Drive2s.
+# Drive2s needs a new hardware check after changing the braking sequence.
 VERIFIED = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "1275ae8aa2ac8bd1ebc15fde6fac1d25abcdf3702c3dbbd0dbf56b9e5740896b",
 }
 
 
@@ -33,7 +32,7 @@ def run_once(brick, name, *, allow_motion=False):
         if any(devices[p] != ev.EV3_LARGE_MOTOR for p in (ev.PORT_B_SENSOR, ev.PORT_C_SENSOR)):
             raise RuntimeError("the reference drive expects two large motors on B and C")
         print("The drive can continue after disconnect. Wheels can roll after release.", flush=True)
-        run_verified(brick, path, len(data), (ev.PORT_B, ev.PORT_C), steps=1, budget_ms=2500)
+        run_verified(brick, path, len(data), (ev.PORT_B, ev.PORT_C), steps=1, budget_ms=2800)
         print("Drive2s completed")
         return
     wait_idle(brick, ())
