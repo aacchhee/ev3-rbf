@@ -1,0 +1,18 @@
+VMTHREAD MAIN
+{
+    DATA8 device
+    DATA8 mode
+    INPUT_DEVICE GET_TYPEMODE 0 17 device mode
+    JR_LT8 device 7 missing
+    JR_GT8 device 8 missing
+    INPUT_DEVICE GET_TYPEMODE 0 18 device mode
+    JR_LT8 device 7 missing
+    JR_GT8 device 8 missing
+    OUTPUT_TIME_SYNC 0 6 25 0 2000 1
+    OUTPUT_READY 0 6
+    JR finish
+missing:
+    SOUND TONE 20 262 400
+    SOUND_READY
+finish:
+}

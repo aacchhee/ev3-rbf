@@ -1,0 +1,54 @@
+VMTHREAD MAIN
+{
+    DATA8 ticks
+    DATA8 device
+    DATA8 mode
+    DATA8 reading
+    DATA8 armed
+    DATA8 busy
+    DATA32 timer
+
+    SOUND TONE 20 440 150
+    SOUND_READY
+    MOVE8_8 100 ticks
+    MOVE8_8 0 armed
+poll:
+    TIMER_WAIT 100 timer
+    TIMER_READY timer
+    INPUT_DEVICE GET_TYPEMODE 0 0 device mode
+    JR_NEQ8 device 16 error
+    INPUT_READ 0 0 0 0 reading
+    JR_LT8 reading 0 next
+    JR_GTEQ8 reading 50 pressed
+    MOVE8_8 1 armed
+    JR next
+pressed:
+    JR_TRUE armed turn
+next:
+    SUB8 ticks 1 ticks
+    JR_GT8 ticks 0 poll
+    JR error
+turn:
+    INPUT_DEVICE GET_TYPEMODE 0 17 device mode
+    JR_EQ8 device 7 start
+    JR_NEQ8 device 8 error
+start:
+    OUTPUT_STEP_SPEED 0 2 25 0 360 0 1
+    MOVE8_8 40 ticks
+moving:
+    TIMER_WAIT 100 timer
+    TIMER_READY timer
+    OUTPUT_TEST 0 2 busy
+    JR_FALSE busy done
+    SUB8 ticks 1 ticks
+    JR_GT8 ticks 0 moving
+    OUTPUT_STOP 0 2 0
+error:
+    SOUND TONE 20 262 400
+    SOUND_READY
+    JR finish
+done:
+    SOUND TONE 20 880 200
+    SOUND_READY
+finish:
+}

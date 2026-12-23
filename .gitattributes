@@ -1,0 +1,3 @@
+*.rbf binary
+*.py text eol=lf
+*.lms text eol=lf

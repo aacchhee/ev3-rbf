@@ -1,0 +1,88 @@
+"""Small, single-threaded EV3 program builder. Building never connects to a brick."""
+
+from __future__ import annotations
+
+import struct
+
+import ev3_dc as ev
+
+
+# LEGO Firmware Developer Kit, sections 3.1 and 3.2. No transport packet prefix.
+IMAGE = struct.Struct("<4sIHHI")
+THREAD = struct.Struct("<IHHI")
+VERSION = 104  # VM bytecode 1.04, also used by EV3Basic
+
+
+class Program:
+    """Emit one VMTHREAD. Operands are integers or already encoded EV3 bytes."""
+
+    def __init__(self):
+        self._code = bytearray()
+        self._locals = 0
+        self._labels: dict[str, int] = {}
+        self._forward: list[tuple[int, str]] = []
+        self._timer = None
+
+    def local(self, size: int = 1) -> bytes:
+        """Reserve an aligned DATA8, DATA16 or DATA32 local and return its operand."""
+        if size not in (1, 2, 4):
+            raise ValueError("local size must be 1, 2 or 4 bytes")
+        offset = (self._locals + size - 1) // size * size
+        if offset + size > 32:
+            raise ValueError("this demo supports 32 bytes of short locals")
+        self._locals = offset + size
+        return ev.LVX(offset)
+
+    def emit(self, opcode: bytes, *args: int | bytes) -> None:
+        self._code.extend(opcode)
+        for arg in args:
+            self._code.extend(ev.LCX(arg) if isinstance(arg, int) else arg)
+
+    def label(self, name: str) -> None:
+        if name in self._labels:
+            raise ValueError(f"duplicate label: {name}")
+        self._labels[name] = len(self._code)
+
+    def jump(self, opcode: bytes, target: str, *args: int | bytes) -> None:
+        """The VM adds the displacement after reading the final operand."""
+        self.emit(opcode, *args)
+        pos = len(self._code)
+        if target in self._labels:
+            # A longer encoded displacement moves the reference point itself.
+            for width in (1, 2, 3, 5):
+                delta = ev.LCX(self._labels[target] - (pos + width))
+                if len(delta) == width:
+                    self._code.extend(delta)
+                    return
+            raise ValueError("branch out of range")
+
+        # Reserve a fixed-width LC4 like EV3Basic. Patching cannot move labels.
+        self._code.extend(b"\x83\0\0\0\0")
+        self._forward.append((pos + 1, target))
+
+    def tone(self, hz: int, ms: int, volume: int = 20) -> None:
+        if not (250 <= hz <= 10000 and 1 <= ms <= 32767 and 0 <= volume <= 100):
+            raise ValueError("invalid frequency, duration or volume")
+        self.emit(ev.opSound, ev.TONE, volume, hz, ms)
+        self.emit(ev.opSound_Ready)
+
+    def wait(self, ms: int) -> None:
+        if not 1 <= ms <= 2**31 - 1:
+            raise ValueError("wait must be a positive DATA32 interval")
+        if self._timer is None:
+            self._timer = self.local(4)
+        self.emit(ev.opTimer_Wait, ms, self._timer)
+        self.emit(ev.opTimer_Ready, self._timer)
+
+    def compile(self) -> bytes:
+        """Return a self-contained RBF image. Safe to call repeatedly."""
+        body = self._code + ev.opObject_End
+        for field, target in self._forward:
+            if target not in self._labels:
+                raise ValueError(f"undefined label: {target}")
+            struct.pack_into("<i", body, field, self._labels[target] - (field + 4))
+
+        start = IMAGE.size + THREAD.size
+        image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, 0)
+        thread = THREAD.pack(start, 0, 0, self._locals)
+        return image + thread + body
