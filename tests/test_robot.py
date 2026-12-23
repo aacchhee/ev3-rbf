@@ -3,6 +3,7 @@
 from contextlib import redirect_stderr, redirect_stdout
 from hashlib import sha256
 from io import StringIO
+import signal
 import unittest
 from unittest.mock import Mock, patch
 
@@ -199,6 +200,31 @@ class SameLesson(unittest.TestCase):
         calls = fs.send_direct_cmd.call_args_list
         self.assertEqual(calls[-2].args[0], b"\x02\x01")
         self.assertEqual(calls[-1].args[0], b"\x0c\x16\x01\x60")
+
+    def test_ctrl_c_during_bluetooth_reply_defers_stop_until_unlocked(self, _sleep):
+        for interrupted_at in (3, 4):
+            fs = fake_brick()
+            fs.protocol = ev.BLUETOOTH
+            responses = iter([IDLE, IDLE, RUNNING] +
+                             ([ACTIVE] if interrupted_at == 4 else []) + [ACTIVE, b"", IDLE])
+            previous = signal.getsignal(signal.SIGINT)
+
+            def exchange(*args, **kwargs):
+                if fs.send_direct_cmd.call_count == interrupted_at:
+                    signal.getsignal(signal.SIGINT)(signal.SIGINT, None)
+                return next(responses)
+
+            fs.send_direct_cmd.side_effect = exchange
+            with self.assertRaisesRegex(RuntimeError, "cancelled"):
+                lesson().run_live(fs)
+            self.assertIs(signal.getsignal(signal.SIGINT), previous)
+            self.assertEqual(fs.send_direct_cmd.call_args_list[-2].args[0], b"\x02\x01")
+
+    def test_error_result_and_inconsistent_terminal_are_not_success(self, _sleep):
+        for replies in [(ACTIVE[:-1] + b"\1",), (ACTIVE[:-1] + b"\x7f",),
+                        (b"\x40\x02" + bytes(6),), (ACTIVE[:-1] + b"\2",)]:
+            with self.assertRaises(RuntimeError):
+                lesson().run_live(fake_brick(IDLE, IDLE, RUNNING, *replies))
 
     def test_deadline_depends_on_lesson(self, _sleep):
         robot = Robot()
