@@ -4,6 +4,7 @@ from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 import math
 import signal
+import struct
 import threading
 import time
 
@@ -42,6 +43,10 @@ def _interrupts(brick) -> Iterator[Callable[[], bool]]:
     finally:
         if capture:
             signal.signal(signal.SIGINT, previous)
+    # Only reached on normal exit. A late Ctrl-C must break a caller's loop,
+    # without sending a stop for an already completed lesson.
+    if requested:
+        raise KeyboardInterrupt
 
 
 def _send(brick, p: Program, reply_bytes: int) -> bytes:
@@ -57,8 +62,12 @@ def _send(brick, p: Program, reply_bytes: int) -> bytes:
     return reply
 
 
-def wait_idle(brick, ports: tuple[int, ...]) -> None:
-    """Allow residual speed in either direction to settle at the session boundary."""
+class _MotorsNotIdle(RuntimeError):
+    """The slot stopped, but at least one motor still reports activity."""
+
+
+def wait_idle(brick, ports: tuple[int, ...], *, after_cancel: bool = False) -> None:
+    """Keep startup strict. After a stop, allow busy and speed readings to clear."""
     p = Program()
     p.emit(ev.opProgram_Info, ev.GET_STATUS, ev.USER_SLOT, ev.GVX(0))
     if ports:
@@ -66,15 +75,21 @@ def wait_idle(brick, ports: tuple[int, ...]) -> None:
         tacho = p.local(4)
         for i, port in enumerate(ports):
             p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, ev.GVX(2 + i), tacho)
-    deadline = time.monotonic() + 0.5
+    deadline = time.monotonic() + (2.0 if after_cancel else 0.5)
     while True:
         reply = _send(brick, p, 4 if ports else 1)
         if reply[:1] != ev.STOPPED:
             raise RuntimeError("user program already active")
         if not any(reply[1:]):
             return
-        if reply[1] or time.monotonic() >= deadline:
-            raise RuntimeError("drive motors busy or still moving")
+        if (reply[1] and not after_cancel) or time.monotonic() >= deadline:
+            if not after_cancel:
+                raise RuntimeError("drive motors busy or still moving")
+            speeds = struct.unpack("<bb", reply[2:])
+            readings = ", ".join(f"{'ABCD'[port.bit_length() - 1]} {speed}%"
+                                 for port, speed in zip(ports, speeds))
+            state = "still busy" if reply[1] else "still reporting motion"
+            raise _MotorsNotIdle(f"User slot stopped. Motors {state} ({readings})")
         time.sleep(0.05)
 
 
@@ -126,7 +141,7 @@ def _cancel(brick, ports: tuple[int, ...]) -> None:
         reply = _send(brick, p, 2)
     if reply[:1] != ev.STOPPED and reply != ev.RUNNING + bytes([MAGIC]):
         raise RuntimeError("could not identify a running lesson")
-    wait_idle(brick, ports)
+    wait_idle(brick, ports, after_cancel=True)
 
 
 class _InvalidResult(RuntimeError):
@@ -195,9 +210,11 @@ def run_verified(brick: ev.FileSystem, path: str, size: int, ports: tuple[int, .
             _monitor(brick, ports, steps, time.monotonic() + timeout, cancelled)
         except (KeyboardInterrupt, _Deadline, _InvalidResult) as cause:
             reason = "cancelled" if isinstance(cause, KeyboardInterrupt) else str(cause)
+            error_type = TimeoutError if isinstance(cause, _Deadline) else RuntimeError
             try:
                 _cancel(brick, ports)
+            except _MotorsNotIdle as error:
+                raise error_type(f"{reason}. {error}. Check the brick") from error
             except (Exception, KeyboardInterrupt) as error:
                 raise RuntimeError(f"{reason}. Stop unconfirmed. Check the brick") from error
-            error_type = TimeoutError if isinstance(cause, _Deadline) else RuntimeError
             raise error_type(f"{reason}. User slot now idle") from None

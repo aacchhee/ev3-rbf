@@ -105,7 +105,10 @@ captures Ctrl-C as a request. Further presses during monitoring, cancellation
 and idle confirmation set the same flag. They cannot interrupt an exchange
 while ev3_dc holds its lock. The prior handler is restored on exit. Custom
 handlers retain their own semantics. Ctrl-C before launch cancels without
-starting a lesson when detected before dispatch.
+starting a lesson when detected before dispatch. A request during the
+final idle check of a successful run raises `KeyboardInterrupt` after
+restoring the handler. This breaks a caller's loop without sending a
+redundant stop. An existing error still propagates.
 
 On cancellation, deadline or an inconsistent terminal marker from a
 recognized lesson, the PC sends one direct command. It reads user-slot
@@ -113,8 +116,14 @@ status, checks the signature and conditionally executes `PROGRAM_STOP`.
 Only a running slot with signature 73 takes the stop branch. A zero signature
 while running means that branch was skipped. The runner allows one more
 check after 50 ms for a thread that has just started. A different signature
-leaves the slot untouched. The PC checks the slot and selected motors for
-idle. An inconclusive result reports an unconfirmed stop.
+leaves the slot untouched. After cancellation the PC polls the stopped
+slot and selected motors for up to two seconds, plus transport latency.
+A clear busy flag and zero speeds confirm idle. If the slot stays stopped
+but activity persists, the error reports the busy state or motion and
+the last signed speed readings. A lost reply or a slot that becomes active
+again leaves the stop unconfirmed. These checks send only reads. Entry
+and normal completion retain the 500 ms settling window and refuse a
+busy pair immediately.
 
 A failed exchange can leave ev3_dc's lock held. Discard that connection.
 There is no automatic launch replay, second stop after a lost reply or

@@ -4,6 +4,7 @@ from contextlib import redirect_stderr, redirect_stdout
 from hashlib import sha256
 from io import StringIO
 import signal
+import struct
 import unittest
 from unittest.mock import Mock, patch
 
@@ -214,6 +215,51 @@ class SameLesson(unittest.TestCase):
             "72 40 82 04 02 83 09 00 00 00 03 01 40 44 00 0c 16 01 60")))
         fs.send_direct_cmd.assert_called_once()
 
+    def test_cancel_before_dispatch_never_sends_start(self, _sleep):
+        fs = fake_brick()
+        with self.assertRaisesRegex(RuntimeError, "cancelled before launch"):
+            start_once(fs, PATH, 516, cancelled=lambda: True)
+        fs.send_direct_cmd.assert_not_called()
+
+    def test_late_interrupt_breaks_loop_without_another_start_or_stop(self, _sleep):
+        robot = Robot()
+        robot.drive(1)
+        fs = fake_brick()
+        previous = signal.getsignal(signal.SIGINT)
+        replies = iter([IDLE, QUIET, RUNNING, ACTIVE[:-1] + b"\1", STOPPED, QUIET] * 2)
+
+        def exchange(*args, **kwargs):
+            if fs.send_direct_cmd.call_count == 6:  # final idle reply of the first run
+                signal.getsignal(signal.SIGINT)(signal.SIGINT, None)
+            return next(replies)
+
+        fs.send_direct_cmd.side_effect = exchange
+        with self.assertRaises(KeyboardInterrupt):
+            for _ in range(2):
+                robot.run_live(fs, allow_motion=True)
+        self.assertIs(signal.getsignal(signal.SIGINT), previous)
+        commands = [c.args[0] for c in fs.send_direct_cmd.call_args_list]
+        self.assertEqual(len(commands), 6)
+        self.assertEqual(sum(PATH.encode() in cmd for cmd in commands), 1)
+        self.assertNotIn(GUARDED_STOP, commands)
+
+    def test_late_interrupt_preserves_transport_error(self, _sleep):
+        fs = fake_brick()
+        replies = iter([IDLE, QUIET, RUNNING, ACTIVE[:-1] + b"\1", STOPPED])
+
+        def exchange(*args, **kwargs):
+            if fs.send_direct_cmd.call_count == 6:
+                signal.getsignal(signal.SIGINT)(signal.SIGINT, None)
+                raise TimeoutError("link lost")
+            return next(replies)
+
+        fs.send_direct_cmd.side_effect = exchange
+        robot = Robot()
+        robot.drive(1)
+        with self.assertRaisesRegex(TimeoutError, "link lost"):
+            robot.run_live(fs, allow_motion=True)
+        self.assertEqual(fs.send_direct_cmd.call_count, 6)
+
     def test_reject_unbounded_bluetooth_before_upload(self, _sleep):
         for timeout in (None, 0, float("inf")):
             fs = fake_brick()
@@ -256,6 +302,52 @@ class SameLesson(unittest.TestCase):
                 self.assertEqual(ops[-2], GUARDED_STOP)
                 self.assertEqual(ops[-1], ops[1])
                 self.assertEqual(sum(PATH.encode() in cmd for cmd in ops), 1)
+                _sleep.assert_not_called()
+
+    def test_cancel_polls_after_slot_stops_without_reissuing_stop(self, sleep):
+        robot = Robot("AD")
+        robot.drive(3)
+        busy = bytes([64, 1, 0, 0])
+        moving = bytes([64, 0, 6, 251])
+        for residual, final, expected_ms, message in [
+            (moving, QUIET, 800, "User slot now idle"),
+            (busy, QUIET, 800, "User slot now idle"),
+            (moving, moving, 2000, "User slot stopped.*motion.*A 6%.*D -5%"),
+            (busy, busy, 2000, "User slot stopped.*still busy.*A 0%.*D 0%"),
+            (busy, RUNNING + bytes(3), 50, "Stop unconfirmed"),
+            (moving, TimeoutError(), 50, "Stop unconfirmed"),
+        ]:
+            with self.subTest(residual=residual, final=final):
+                elapsed = 0
+                fs = fake_brick()
+                responses = iter([IDLE, QUIET, RUNNING, ACTIVE, ACK])
+
+                def exchange(*args, **kwargs):
+                    if fs.send_direct_cmd.call_count <= 5:
+                        return next(responses)
+                    if elapsed < expected_ms:
+                        return residual
+                    if isinstance(final, Exception):
+                        raise final
+                    return final
+
+                def advance(seconds):
+                    nonlocal elapsed
+                    if fs.send_direct_cmd.call_count == 4:
+                        raise KeyboardInterrupt
+                    elapsed += round(seconds * 1000)
+                    if elapsed > 2100:
+                        raise AssertionError("unbounded idle check")
+
+                fs.send_direct_cmd.side_effect = exchange
+                sleep.side_effect = advance
+                with patch("runner.time.monotonic", side_effect=lambda: elapsed / 1000):
+                    with self.assertRaisesRegex(RuntimeError, message):
+                        robot.run_live(fs, allow_motion=True)
+                self.assertEqual(elapsed, expected_ms)
+                ops = [c.args[0] for c in fs.send_direct_cmd.call_args_list]
+                self.assertEqual(ops.count(GUARDED_STOP), 1)
+                self.assertEqual(ops[5:], [ops[1]] * (expected_ms // 50 + 1))
 
     def test_cancel_startup_and_unrecognized_slot(self, sleep):
         # A zero signature at startup skipped the opcode. Recheck once.
@@ -311,6 +403,18 @@ class SameLesson(unittest.TestCase):
 
 
 class Recording(unittest.TestCase):
+    def test_mixed_lesson_reuses_locals_and_budgets_one_final_brake(self):
+        robot = Robot()
+        for _ in range(25):
+            robot.drive(1)
+            robot.wait_for_touch(timeout=0.25)
+            robot.wait_for_reflection(below=30, timeout=0.3)
+            robot.beep()
+        self.assertLessEqual(struct.unpack_from("<I", robot.compile(), 24)[0], 28)
+        with patch("robot.run_lesson") as run:
+            robot.run_live(fake_brick(), allow_motion=True)
+        self.assertEqual(run.call_args.args[-1], 25 * (1500 + 300 + 300 + 150) + 300)
+
     def test_touch_after_diagnostics(self):
         robot = Robot()
         robot.wait_for_touch(4, timeout=0.25)

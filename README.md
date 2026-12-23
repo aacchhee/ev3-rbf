@@ -57,7 +57,10 @@ Bluetooth disconnects**, including later drives. Use one controller. Keep a
 clear path and stay close to the brick. To stop from the brick, press the
 **curved-arrow Back button** at the upper left below the display. On a
 healthy Bluetooth link, Ctrl-C requests a stop. Repeated presses share
-that request. Keep a way to cut power within reach.
+that request. The PC allows up to two seconds for the motors to settle
+after cancellation. A late Ctrl-C during the final idle check interrupts
+a Python loop before it can launch another lesson. Keep a way to cut
+power within reach.
 The motors are released at the end, so the robot can roll on a slope.
 If a launch or result is uncertain, check the brick before running again.
 
