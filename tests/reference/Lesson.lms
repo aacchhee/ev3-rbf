@@ -1,0 +1,23 @@
+DATA8 signature
+DATA8 stepno
+DATA8 portno
+DATA8 result
+VMTHREAD MAIN
+{
+    DATA32 timer
+    MOVE8_8 0 result
+    MOVE8_8 0 portno
+    MOVE8_8 73 signature
+    MOVE8_8 1 stepno
+    SOUND TONE 20 523 150
+    SOUND_READY
+    MOVE8_8 2 stepno
+    TIMER_WAIT 100 timer
+    TIMER_READY timer
+    MOVE8_8 3 stepno
+    SOUND TONE 20 784 250
+    SOUND_READY
+    MOVE8_8 1 result
+    TIMER_WAIT 800 timer
+    TIMER_READY timer
+}

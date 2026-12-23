@@ -10,6 +10,7 @@ from ev3_dc.exceptions import NoEV3, SysCmdError
 from usb.core import NoBackendError
 
 from build import EXAMPLES, OUTPUT
+from transfer import transfer
 
 
 def brick_id(value: str) -> str:
@@ -17,28 +18,6 @@ def brick_id(value: str) -> str:
     if not re.fullmatch(r"[0-9A-F]{12}", digits):
         raise argparse.ArgumentTypeError("use the 12 hex digits from Brick Info > ID")
     return ":".join(digits[i:i + 2] for i in range(0, 12, 2))
-
-
-def transfer(fs: ev.FileSystem, name: str, data: bytes) -> str:
-    """Upload only to our project directory and verify the bytes on the brick."""
-    project = "../prjs/PyRBF"
-    filename = f"{name}.rbf"
-    path = f"{project}/{filename}"
-    folders, _ = fs.list_dir("../prjs")
-    if "PyRBF" not in folders:
-        fs.create_dir(project)
-
-    _, files = fs.list_dir(project)
-    if any(item[0] == filename for item in files):
-        if fs.read_file(path) == data:
-            return path
-        raise FileExistsError(f"{path} differs. Move or rename it before uploading.")
-
-    # ev3_dc 0.9.10.2's default check can match a different file by content.
-    fs.write_file(path, data, check=False)
-    if fs.read_file(path) != data:
-        raise OSError(f"read-back mismatch at {path}. Do not run this copy.")
-    return path
 
 
 def show_info(brick: ev.EV3) -> None:
