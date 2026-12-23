@@ -19,13 +19,20 @@ REFERENCE = {
 }
 
 
-def trace(image, *, b=7, c=7, sensor=16, samples=(), busy_ticks=0):
+def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
+          reply=None, slot=0x40, speed=0):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
     )
-    assert (magic, size, version, count, shared) == (b"LEGO", len(image), 104, 1, 0)
-    assert (pc, owner, triggers) == (28, 0, 0)
+    def check(ok):
+        # Some checks consume operands and must also run under python -O.
+        if not ok:
+            raise AssertionError(f"invalid VM instruction or header near byte {pc}")
+
+    check((magic, size, version, count) == (b"LEGO", len(image), 104, 1))
+    check(shared == (0 if reply is None else len(reply)))
+    check((pc, owner, triggers) == (28, 0, 0))
     memory = [0] * local_size
     touch = chain(samples, repeat(0))
     events = []
@@ -35,9 +42,9 @@ def trace(image, *, b=7, c=7, sensor=16, samples=(), busy_ticks=0):
         pc += 1
         return image[pc - 1]
 
-    def local():
-        index = byte() - 0x40
-        assert 0 <= index < local_size
+    def local(tag=None):
+        index = (byte() if tag is None else tag) - 0x40
+        check(0 <= index < local_size)
         return index
 
     def read():
@@ -56,32 +63,39 @@ def trace(image, *, b=7, c=7, sensor=16, samples=(), busy_ticks=0):
         delta = read()
         if condition:
             pc += delta
-            assert 28 <= pc < len(image)
+            check(28 <= pc < len(image))
 
     for _ in range(3000):
         op = byte()
         if op == 0x0A:
-            assert pc == len(image)
+            check(pc == len(image))
             return events
+        elif op == 0x0C:
+            check((read(), read()) == (22, 1))
+            memory[local()] = slot
         elif op == 0x94:
-            assert read() == 1
+            check(read() == 1)
             events.append(("tone", read(), read(), read()))
-            assert byte() == 0x96
+            check(byte() == 0x96)
         elif op == 0x99:
-            assert (read(), read()) == (5, 0)
-            kind = {0: sensor, 17: b, 18: c}[read()]
+            check((read(), read()) == (5, 0))
+            kind = {sensor_port - 1: sensor, 17: b, 18: c}[read()]
             memory[local()] = kind
             memory[local()] = 0
         elif op == 0x9A:
-            assert (read(), read(), read(), read()) == (0, 0, 0, 0)
+            check((read(), read(), read(), read()) == (0, sensor_port - 1, 0, 0))
             memory[local()] = next(touch)
         elif op == 0x85:
             events.append(("wait", read()))
             timer = local()
-            assert timer % 4 == 0 and timer + 4 <= local_size
-            assert byte() == 0x86 and local() == timer
+            check(timer % 4 == 0 and timer + 4 <= local_size)
+            check(byte() == 0x86 and local() == timer)
         elif op == 0x30:
-            memory[local()] = read()
+            value, target = read(), byte()
+            if target == 0x60 and reply is not None:
+                reply[0] = value
+            else:
+                memory[local(target)] = value
         elif op == 0x14:
             memory[local()] = read() - read()
         elif op == 0x40:
@@ -92,8 +106,13 @@ def trace(image, *, b=7, c=7, sensor=16, samples=(), busy_ticks=0):
             x, y = read(), read()
             branch({0x64: x < y, 0x68: x > y, 0x6C: x == y,
                     0x70: x != y, 0x78: x >= y}[op])
+        elif op == 0xA8:
+            check((read(), read()) in ((0, 1), (0, 2)))
+            memory[local()] = speed
+            tacho = local()
+            check(tacho % 4 == 0 and tacho + 4 <= local_size)
         elif op == 0xA9:
-            assert (read(), read()) == (0, 2)
+            check((read(), read()) == (0, 2 if reply is None else 6))
             memory[local()] = int(busy_ticks > 0)
             busy_ticks -= 1
         elif op in (0xB1, 0xAA, 0xAE, 0xA3):

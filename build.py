@@ -5,6 +5,7 @@ from pathlib import Path
 import ev3_dc as ev
 
 from rbf import Program
+from robot import Robot
 
 
 OUTPUT = Path(__file__).resolve().parent / "programs"
@@ -12,34 +13,18 @@ OUTPUT = Path(__file__).resolve().parent / "programs"
 
 def chime() -> bytes:
     """No peripherals needed. Python unrolls this loop at build time."""
-    p = Program()
-    for hz, ms in [(440, 150), (554, 150), (659, 350)]:
-        p.tone(hz, ms)
-    return p.compile()
+    robot = Robot()
+    robot.beep(440)
+    robot.beep(554)
+    robot.beep(659, seconds=0.35)
+    return robot.compile()
 
 
 def drive_2s(speed: int = 25) -> bytes:
     """Drive straight on B+C, timing the entire movement on the brick."""
-    if not isinstance(speed, int) or not 1 <= abs(speed) <= 100:
-        raise ValueError("speed must be a nonzero integer from -100 to 100")
-    p = Program()
-    device, mode = p.local(), p.local()
-    left, right = ev.PORT_B, ev.PORT_C
-    for port in (left, right):
-        # The GET_TYPEMODE addresses for B and C are 17 and 18 respectively.
-        p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port), device, mode)
-        p.jump(ev.opJr_Lt8, "missing", device, ev.EV3_LARGE_MOTOR)
-        p.jump(ev.opJr_Gt8, "missing", device, ev.EV3_MEDIUM_MOTOR)
-
-    # Layer 0, motor mask, speed %, steering 0, duration in ms, brake enabled.
-    motors = left | right
-    p.emit(ev.opOutput_Time_Sync, 0, motors, speed, 0, 2000, 1)
-    p.emit(ev.opOutput_Ready, 0, motors)
-    p.jump(ev.opJr, "end")
-    p.label("missing")
-    p.tone(262, 400)
-    p.label("end")
-    return p.compile()
+    robot = Robot()
+    robot.drive(seconds=2, speed=speed)
+    return robot.compile()
 
 
 def touch_turn() -> bytes:

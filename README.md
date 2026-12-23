@@ -1,4 +1,44 @@
-# Standalone EV3 programs from Python
+# One Python lesson, two ways to run it on the EV3
+
+Edit [lesson.py](lesson.py) to start. The same sequence runs live over
+Bluetooth or becomes a standalone file for the stock EV3 firmware.
+
+```python
+from robot import Robot
+
+robot = Robot()                  # drive motors on B and C
+robot.beep(523)
+robot.wait(0.1)
+robot.beep(784, seconds=0.25)
+robot.save("Lesson.rbf")
+```
+
+To try a moving lesson, replace the three sound and wait lines with
+`robot.drive(seconds=2, speed=25)`. For a touch start, put
+`robot.wait_for_touch(port=1, timeout=5)` before the drive. Leave the
+button released for at least one sample, then press it. The new sensor action
+accepts EV3 and NXT touch sensors on an EV3 brick. Both are simulated so far.
+
+With dependencies installed, run `python lesson.py` anywhere to save
+`Lesson.rbf`. For Bluetooth, use the Windows setup below and choose one command.
+
+```powershell
+# Run the lesson directly without uploading a file
+.\.venv\Scripts\python.exe lesson.py --live $id
+
+# Or store it in PyRBF and start it yourself from File Navigation
+.\.venv\Scripts\python.exe lesson.py --upload $id
+```
+
+Live motion requires adding `--drive` after clearing the path. A drive already
+sent to the brick may finish even if the PC disconnects. In live mode the PC
+waits for each action's reply before sending the next action. Bluetooth adds
+time between actions. The standalone file runs the entire sequence locally.
+
+Read the [API design and limitations](DESIGN.md) and the
+[pre-development review prompt](CLAUDE_AUDIT.md).
+
+## Original reference programs
 
 Generate a LEGO `.rbf` executable with [ev3_dc](https://github.com/ChristophGaukel/ev3-python3).
 Python builds the file on your computer or in the cloud. The stock EV3 virtual
@@ -66,7 +106,7 @@ An optional `--usb` flag requires a working [PyUSB backend](https://ev3-dc.readt
 **Run without the PC** — close the connection, open **File Navigation → PyRBF**
 on the brick, select **Chime** or **Drive2s**, and press the center button.
 
-## Optional Bluetooth launch
+## Optional Bluetooth launch of stored reference programs
 
 [run_demo.py](run_demo.py) checks the stored file against the tested image,
 launches it once and polls for completion. Only the original Chime and Drive2s
@@ -81,6 +121,10 @@ command. Disconnecting Bluetooth will not cancel a running program.
 
 ## What was verified
 
+* The new [two-note lesson](lesson.py) ran live on firmware **V1.09E**.
+  The brick acknowledged two tones and a pause, and the operator heard them.
+  Its 55-byte standalone file matched EV3Basic's assembly offline. Live driving
+  and touch handling through the new API still need hardware tests.
 * On an EV3 running **V1.09E**, both Chime and Drive2s were uploaded over
   Bluetooth and read back byte for byte. The stored programs were launched
   remotely. The operator heard the chime and saw the robot move. B and C

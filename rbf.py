@@ -74,15 +74,24 @@ class Program:
         self.emit(ev.opTimer_Wait, ms, self._timer)
         self.emit(ev.opTimer_Ready, self._timer)
 
-    def compile(self) -> bytes:
-        """Return a self-contained RBF image. Safe to call repeatedly."""
-        body = self._code + ev.opObject_End
+    def instructions(self) -> tuple[bytes, int]:
+        """Resolve branches and return (VM instructions, local bytes).
+
+        The EV3 firmware adds OBJECT_END to direct commands. A stored image
+        has to include that instruction itself.
+        """
+        body = self._code.copy()
         for field, target in self._forward:
             if target not in self._labels:
                 raise ValueError(f"undefined label: {target}")
             struct.pack_into("<i", body, field, self._labels[target] - (field + 4))
+        return bytes(body), self._locals
 
+    def compile(self) -> bytes:
+        """Return a self-contained RBF image. Safe to call repeatedly."""
+        code, local_bytes = self.instructions()
+        body = code + ev.opObject_End
         start = IMAGE.size + THREAD.size
         image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, 0)
-        thread = THREAD.pack(start, 0, 0, self._locals)
+        thread = THREAD.pack(start, 0, 0, local_bytes)
         return image + thread + body
