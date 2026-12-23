@@ -12,7 +12,7 @@ import ev3_dc as ev
 
 from lesson import buttons, main
 from robot import Robot, brick_lesson
-from tests.test_programs import trace
+from vm_trace import trace
 from tests.test_robot import fake_brick, run_both
 
 

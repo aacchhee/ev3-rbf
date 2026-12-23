@@ -13,7 +13,7 @@ import ev3_dc as ev
 from lesson import lesson, main
 from robot import Robot
 from runner import start_once
-from tests.test_programs import trace
+from vm_trace import trace
 
 
 IDLE = b"\x40"
