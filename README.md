@@ -52,6 +52,11 @@ For a drive, use `robot.drive(2, speed=25)` with matching EV3 motors on B and C.
 Add `--drive` to the `--live` command to allow motion. The flag applies only
 to a PC launch. Starting a stored lesson on the brick can move it immediately.
 
+If either motor's rotation count stays unchanged for 250 ms during a drive,
+the brick releases both motors and skips later steps. Check the named cable
+for “Lost motor” and look for a jam or a loose plug for “No rotation”.
+Short drives and disconnects near the end of a drive can escape this check.
+
 **Raise the wheels for first tests. The entire lesson can continue after
 Bluetooth disconnects**, including later drives. Use one controller. Keep a
 clear path and stay close to the brick. To stop from the brick, press the
@@ -133,7 +138,8 @@ To run without the PC, disconnect and use **File Navigation → PyRBF**.
 The optional reference launcher checks the stored file against the exact
 hardware-tested bytes. Chime confirms startup only, since the original
 image has no completion marker. Drive2s requires large motors on B+C and
-uses the live monitor. Only the 516-byte Drive2s tested with this revision matches the new digest.
+uses the live monitor. Only the 779-byte Drive2s matches the new digest.
+The 464-byte and 516-byte versions lack encoder monitoring.
 
 ```powershell
 .\.venv\Scripts\python.exe run_demo.py Chime $id
@@ -145,14 +151,29 @@ uses the live monitor. Only the 516-byte Drive2s tested with this revision match
 
 Tests on a stock **V1.09E** brick with large motors on B and C used
 Bluetooth and raised wheels. Only `PyRBF/Lesson.rbf` was replaced.
-The reference launcher checks the digest of the hardware-tested bytes.
-An extra read-only command sampled signed B+C speeds after each status
-poll. These are separate samples with Bluetooth latency.
+The [motor loss logs](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7998116901)
+and [keyboard, release and Drive2s logs](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7998278497)
+include timestamps and the exact image digests.
 
-* The new **516-byte Drive2s** ran at about 25%. The last two active speed
-  samples were 13/12% and −5/−6%. At the first completion sample (2.335 s)
-  both readings were zero. This cannot establish floor stopping distance
-  or whether the 300 ms limit was reached before the speeds settled.
+* The original menu unplug test falsely succeeded while the brick still
+  reported both motors connected. With encoder monitoring, unplugging
+  B and C separately stopped the other motor, showed the correct lost
+  port and played the low tone. Both runs skipped the high final beep.
+* After a normal three-second drive at 15%, the operator felt similar
+  wheel resistance after menu and PC launches. Motor B felt about the
+  same with its cable unplugged.
+* Two real Ctrl+C events 298 ms apart during a drive resulted in one
+  guarded stop. The runner confirmed idle 532 ms after the stop reply
+  and restored the previous handler. The first attempt recorded only
+  one event. Both runs stopped early and skipped the high tone.
+* The **779-byte Drive2s** ran at about 25%. The last two active speed
+  samples were −6/−7% and −5/−6%. Both readings were zero at the first
+  success sample. Bluetooth samples cannot establish floor stopping
+  distance or which exit the brick took from the 300 ms brake check.
+  The 84-byte sound-only Lesson was restored and verified.
+
+Earlier checks on this draft used the previous compiler.
+
 * Two software-generated SIGINT events in one sound-only monitor reply,
   and another pair across the monitor and stop replies during a 15%
   drive, each resulted in one guarded stop. The prior handler was restored after each run.
@@ -172,7 +193,7 @@ and the [remaining bench checks](DESIGN.md#bench-checks).
 Earlier checks on the [previous build](https://github.com/aacchhee/ev3-rbf/pull/2)
 included 20 successful consecutive-drive trials, a missing-motor report
 on A+D, a two-note sound lesson and an identical upload with no extra write.
-The earlier 464-byte Drive2s is retired. The original Chime is unchanged.
+The original Chime is unchanged.
 
 All four [reference assemblies](tests/reference/) matched EV3Basic byte for
 byte. Tests include an [instruction trace](tests/test_programs.py), [live

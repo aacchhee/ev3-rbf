@@ -257,16 +257,16 @@ class SameLesson(unittest.TestCase):
     def test_launch_checks_loaded_size_before_start(self, _sleep):
         fs = fake_brick(b"\0")
         with self.assertRaisesRegex(RuntimeError, "launch unconfirmed"):
-            start_once(fs, PATH, 516)
-        # JR_NEQ32 length, 516, +9 must skip both START and GET_STATUS.
+            start_once(fs, PATH, 779)
+        # JR_NEQ32 length, 779, +9 must skip both START and GET_STATUS.
         self.assertTrue(fs.send_direct_cmd.call_args.args[0].endswith(bytes.fromhex(
-            "72 40 82 04 02 83 09 00 00 00 03 01 40 44 00 0c 16 01 60")))
+            "72 40 82 0b 03 83 09 00 00 00 03 01 40 44 00 0c 16 01 60")))
         fs.send_direct_cmd.assert_called_once()
 
     def test_cancel_before_dispatch_never_sends_start(self, _sleep):
         fs = fake_brick()
         with self.assertRaisesRegex(RuntimeError, "cancelled before launch"):
-            start_once(fs, PATH, 516, cancelled=lambda: True)
+            start_once(fs, PATH, 779, cancelled=lambda: True)
         fs.send_direct_cmd.assert_not_called()
 
     def test_late_interrupt_breaks_loop_without_another_start_or_stop(self, _sleep):
