@@ -14,6 +14,7 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 
 MAX_STEPS = 100
+MAX_ITERATIONS = 100
 SHORT_DRIVE_WARNING_MS = 300  # Preview only. Allow a margin for encoder polling.
 DRIVE_GRACE_MS = 500
 BRAKE_LIMIT_MS = 300
@@ -56,13 +57,13 @@ _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
 
 
-def brick_lesson(function=None, *, motors="BC", max_iterations=10):
+def brick_lesson(function=None, *, motors="BC", max_iterations=MAX_ITERATIONS):
     """Turn a Python function with one robot parameter into a lesson factory.
 
-    Read both branches from source. Each while loop has a separate limit.
+    Read both branches from source. Each while loop defaults to 100 passes.
     """
-    if type(max_iterations) is not int or not 1 <= max_iterations <= MAX_STEPS:
-        raise ValueError("max_iterations must be an integer from 1 to 100")
+    if type(max_iterations) is not int or not 1 <= max_iterations <= MAX_ITERATIONS:
+        raise ValueError(f"max_iterations must be an integer from 1 to {MAX_ITERATIONS}")
 
     def decorate(body):
         @wraps(body)
@@ -185,25 +186,36 @@ class Robot:
 
 def _budget(actions) -> int:
     """Count both arms and all possible iterations, including the final while test."""
-    total = calls = 0
-    repeats = 1
+    total = calls = drives = 0
+    repeats = fixed_repeats = 1
     for action in actions:
         visits = repeats
         if isinstance(action, Block):
             if action.limit:
                 repeats *= action.limit
-                if repeats > MAX_STEPS:
-                    raise ValueError("nested loops exceed 100 iterations")
+                if repeats > MAX_ITERATIONS:
+                    raise ValueError(f"nested loops exceed {MAX_ITERATIONS} iterations")
+            if action.kind == "for":
+                fixed_repeats *= action.limit
             if action.kind == "while":
                 visits += repeats
             total += visits * sum(t.sensor.poll_ms * SAMPLE_TRIES for t in tests(action.condition))
         elif isinstance(action, Marker):
             if action.kind == "end":
-                repeats //= actions[action.start - 1].limit or 1
+                block = actions[action.start - 1]
+                repeats //= block.limit or 1
+                if block.kind == "for":
+                    fixed_repeats //= block.limit
         else:
-            calls += repeats
+            # Count the while body once for lesson size, but budget every
+            # possible pass for motion and for the live runner's deadline.
+            calls += fixed_repeats
             if calls > MAX_STEPS:
-                raise ValueError("loops exceed 100 recorded actions across both branches")
+                raise ValueError(f"loops exceed {MAX_STEPS} recorded actions across both branches")
+            if isinstance(action, _Drive):
+                drives += repeats
+                if drives > MAX_STEPS:
+                    raise ValueError(f"loops exceed {MAX_STEPS} drive calls. Lower max_iterations")
             total += repeats * _duration(action)
         # The runner already budgets one visit to every recorded step.
         total += 100 * (visits - 1)

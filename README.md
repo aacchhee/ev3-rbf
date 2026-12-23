@@ -56,7 +56,7 @@ Try this second lesson by replacing the decorated `lesson` function and
 running the same commands without `--buttons`.
 
 ```python
-@brick_lesson(max_iterations=10)
+@brick_lesson
 def lesson(robot: Robot):
     while not robot.pressed(1):
         if robot.reflection(3) < 35 and not robot.pressed(2):
@@ -74,13 +74,15 @@ reading that stays invalid stops the lesson with a diagnostic.
   Compare `robot.reflection(3)` with an integer percentage using
   `<`, `<=`, `==`, `!=`, `>=` or `>`.
 - `for _ in range(3)` repeats a block three times. `while` checks before
-  each pass. After 10 passes by default, a still-true condition ends the
-  lesson with “Loop limit reached” and skips subsequent steps.
+  each pass. The default is **100 passes**. If the condition is still true
+  after the last pass, the lesson stops with “Loop limit reached”.
+  Use `@brick_lesson(max_iterations=20)` for a shorter limit.
 - Keep decorated functions in readable `.py` files. Use literal numbers
   for arguments. Assignments, arithmetic, custom function calls and using
   the loop index in the body are outside this first subset.
-- A preview includes both branches and numbered block ends. The limit is
-  100 preview steps and 100 action calls counting repeats and both branches.
+- A preview includes both branches and numbered block ends. There are
+  limits of 100 preview steps and 100 drive calls across all repetitions.
+  For example, with two drives per pass, use `max_iterations=50` or less.
   See the [full limits](DESIGN.md#decisions-and-loops).
 
 The original `robot = Robot()` recording API also works. Ordinary Python

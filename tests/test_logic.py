@@ -174,6 +174,57 @@ class Conditions(unittest.TestCase):
         # Three tests, two timed drives with grace, beep, release and repeated steps.
         self.assertGreaterEqual(run.call_args.args[-1], 3 * 1000 + 2 * 1000 + 150 + 500)
 
+    def test_default_while_allows_100_passes_and_a_final_step(self, _sleep):
+        @brick_lesson
+        def check(r):
+            while r.pressed():
+                r.beep(440)
+                r.wait(0.1)
+            r.beep(880)
+
+        robot = check()
+        self.assertIn("limit 100", robot.steps()[0])
+        for count in (0, 11, 99, 100):
+            events, _ = run_both(robot, inputs={1: (16, [100] * count + [0])})
+            self.assertEqual(tones(events), [440] * count + [880])
+            self.assertEqual(events.count(("wait", 100)), count)
+        with patch("robot.run_lesson") as run:
+            robot.run_live(fake_brick())
+        # Include the final guard read and the body on all 100 passes.
+        self.assertGreaterEqual(run.call_args.args[-1], 101 * 1000 + 100 * 250 + 150)
+
+    def test_default_while_never_runs_a_101st_drive(self, _sleep):
+        @brick_lesson
+        def check(r):
+            while r.pressed():
+                r.drive(0.3)
+                r.wait(0.1)
+            r.beep(880)
+
+        robot = check()
+        inputs = {1: (16, [100] * 101)}
+        events = trace(robot.compile(), inputs=inputs)
+        self.assertEqual(sum(e[0] == "sync" for e in events), 100)
+        self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Loop limit reached"),
+                                       ("tone", 20, 262, 400), ("wait", 2000)])
+        with self.assertRaisesRegex(RuntimeError, "step 1: Loop limit reached"):
+            run_both(robot, mask=6, inputs=inputs)
+        robot.drive(0.3)
+        with self.assertRaisesRegex(ValueError, "100 drive calls"):
+            robot.compile()
+
+    def test_explicit_limit_with_nested_fixed_repeats(self, _sleep):
+        @brick_lesson(max_iterations=50)
+        def check(r):
+            while r.pressed():
+                for _ in range(2):
+                    r.drive(0.3)
+            r.beep(880)
+
+        events, _ = run_both(check(), mask=6, samples=[100] * 50 + [0])
+        self.assertEqual(sum(e[0] == "sync" for e in events), 100)
+        self.assertEqual(tones(events), [880])
+
     def test_loop_exhaustion_stops_motion_and_skips_success_beep(self, _sleep):
         robot = approach()
         result = bytearray(4)

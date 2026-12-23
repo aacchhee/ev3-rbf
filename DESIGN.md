@@ -67,8 +67,8 @@ Rejected syntax and invalid arguments include the source line where available.
   invalid reading at 100 ms intervals, up to ten attempts per operand.
   Missing devices and exhausted attempts take the existing fault paths,
   even under negation. A skipped operand makes no sensor request.
-- Fixed counts and `@brick_lesson(max_iterations=10)` accept 1–100.
-  The latter bounds each entry to a while loop. After the last permitted
+- Fixed counts and `@brick_lesson(max_iterations=100)` accept 1–100.
+  Each while loop defaults to 100 passes per entry. After the last permitted
   pass, a final false test exits normally. A true test releases configured
   motors, reports code 11 on the loop step with port 0 and skips the rest.
   `continue` consumes a pass. `break` exits the nearest loop directly.
@@ -77,9 +77,11 @@ Rejected syntax and invalid arguments include the source line where available.
 The 100-step cap includes block starts, else and end markers. Each end
 is a real VM join with a step number, preserving the monitor's final-step
 check when an arm or whole loop is skipped. The source is limited to 100
-sensor predicates. The product of nested loop bounds and the conservative
-number of action calls each have a limit of 100. Both branches contribute
-to the latter. Live duration estimates include both arms, repeated work,
+sensor predicates. Nested loop bounds multiply to at most 100. Reduce
+`max_iterations` when nesting loops. The recorded action limit of 100
+counts both branches and expands fixed repeats, counting each while body
+once. For motion, the additional limit of 100 drive calls counts every
+possible iteration and both branches. Live duration estimates include both arms, repeated work,
 retries and the extra while test. Any recorded drive requires motion opt-in
 and reserves the configured pair for the whole run, even on a path that
 skips it. The existing release and idle checks still apply to that pair.
