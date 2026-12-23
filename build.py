@@ -12,12 +12,11 @@ OUTPUT = Path(__file__).resolve().parent / "programs"
 
 
 def chime() -> bytes:
-    """No peripherals needed. Python unrolls this loop at build time."""
-    robot = Robot()
-    robot.beep(440)
-    robot.beep(554)
-    robot.beep(659, seconds=0.35)
-    return robot.compile()
+    """Preserve the original hardware-tested, three-note reference image."""
+    p = Program()
+    for hz, ms in ((440, 150), (554, 150), (659, 350)):
+        p.tone(hz, ms)
+    return p.compile()
 
 
 def drive_2s(speed: int = 25) -> bytes:

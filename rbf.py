@@ -66,13 +66,18 @@ class Program:
         self.emit(ev.opSound, ev.TONE, volume, hz, ms)
         self.emit(ev.opSound_Ready)
 
+    def timer_local(self) -> bytes:
+        """Shared DATA32. Free for temporary values outside WAIT/READY pairs."""
+        if self._timer is None:
+            self._timer = self.local(4)
+        return self._timer
+
     def wait(self, ms: int) -> None:
         if not 1 <= ms <= 2**31 - 1:
             raise ValueError("wait must be a positive DATA32 interval")
-        if self._timer is None:
-            self._timer = self.local(4)
-        self.emit(ev.opTimer_Wait, ms, self._timer)
-        self.emit(ev.opTimer_Ready, self._timer)
+        timer = self.timer_local()
+        self.emit(ev.opTimer_Wait, ms, timer)
+        self.emit(ev.opTimer_Ready, timer)
 
     def instructions(self) -> tuple[bytes, int]:
         """Resolve branches and return (VM instructions, local bytes).
@@ -87,11 +92,11 @@ class Program:
             struct.pack_into("<i", body, field, self._labels[target] - (field + 4))
         return bytes(body), self._locals
 
-    def compile(self) -> bytes:
+    def compile(self, *, global_bytes: int = 0) -> bytes:
         """Return a self-contained RBF image. Safe to call repeatedly."""
         code, local_bytes = self.instructions()
         body = code + ev.opObject_End
         start = IMAGE.size + THREAD.size
-        image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, 0)
+        image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, global_bytes)
         thread = THREAD.pack(start, 0, 0, local_bytes)
         return image + thread + body

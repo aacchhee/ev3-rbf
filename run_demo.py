@@ -1,64 +1,44 @@
-"""Start one verified, already uploaded example via Bluetooth and monitor its status."""
+"""Launch a hardware-tested reference once, without changing the stored file."""
 
 import argparse
 from hashlib import sha256
 import socket
 import struct
-import time
 
 import ev3_dc as ev
+from ev3_dc.exceptions import DirCmdError, NoEV3, SysCmdError
 
+from runner import run_verified, start_once, wait_idle
 from upload import brick_id
 
 
-# Only allow the exact two images tested on hardware. No automatic retries.
+# Both images were run on V1.09E. Older Drive2s images are intentionally excluded.
 VERIFIED = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "1298549adb0a354800f49f869f6a0f1c5eae40f25544edeeeb8763fa1eb86489",
+    "Drive2s": "8da363119d34e308fc6dcc837fd3a072e2f53f106bf9e94080af192ca7a27a1d",
 }
 
 
-def status(brick):
-    ops = b"".join((
-        ev.opProgram_Info, ev.GET_STATUS, ev.USER_SLOT, ev.GVX(0),
-        ev.opProgram_Info, ev.GET_PRGRESULT, ev.USER_SLOT, ev.GVX(1),
-        ev.opOutput_Read, ev.LCX(0), ev.LCX(1), ev.GVX(2), ev.GVX(4),
-        ev.opOutput_Read, ev.LCX(0), ev.LCX(2), ev.GVX(3), ev.GVX(8),
-    ))
-    reply = brick.send_direct_cmd(ops, global_mem=12, sync_mode=ev.SYNC)
-    return struct.unpack("<ccbb", reply[:4])  # state, result, B and C speeds
-
-
-def run_once(brick, name):
+def run_once(brick, name, *, allow_motion=False):
+    if name not in VERIFIED:
+        raise ValueError("example has no hardware approval")
+    if name == "Drive2s" and allow_motion is not True:
+        raise PermissionError("raise the wheels and add --drive to allow movement")
     path = f"../prjs/PyRBF/{name}.rbf"
-    if sha256(brick.read_file(path)).hexdigest() != VERIFIED[name]:
+    data = brick.read_file(path)
+    if sha256(data).hexdigest() != VERIFIED[name]:
         raise RuntimeError(f"{path} does not match the tested image")
     if name == "Drive2s":
-        motors = brick.sensors_as_dict
-        if any(motors[p] != ev.EV3_LARGE_MOTOR for p in (ev.PORT_B_SENSOR, ev.PORT_C_SENSOR)):
-            raise RuntimeError("remote drive test expects large motors on B and C")
-    state, _, b, c = status(brick)
-    if state != ev.STOPPED or b or c:
-        raise RuntimeError("user program or motors already active")
-
-    # LOAD_IMAGE returns the image size and pointer in two DATA32 locals.
-    command = b"".join((
-        ev.opFile, ev.LOAD_IMAGE, ev.USER_SLOT, ev.LCS(path), ev.LVX(0), ev.LVX(4),
-        ev.opProgram_Start, ev.USER_SLOT, ev.LVX(0), ev.LVX(4), ev.LCX(0),
-    ))
-    start = time.monotonic()
-    brick.send_direct_cmd(command, local_mem=8, sync_mode=ev.SYNC)
-    while time.monotonic() - start < 6:
-        time.sleep(0.15)
-        state, result, b, c = status(brick)
-        print(f"{time.monotonic() - start:.2f}s  state={state.hex()}  "
-              f"result={result.hex()}  B={b}%  C={c}%")
-        if state == ev.STOPPED:
-            if result != ev.OK:
-                raise RuntimeError("EV3 program did not complete successfully")
-            if b == c == 0:
-                return
-    raise TimeoutError("could not verify completion and idle motors")
+        devices = brick.sensors_as_dict
+        if any(devices[p] != ev.EV3_LARGE_MOTOR for p in (ev.PORT_B_SENSOR, ev.PORT_C_SENSOR)):
+            raise RuntimeError("the reference drive expects two large motors on B and C")
+        print("The drive can continue after disconnect. Wheels can roll after release.", flush=True)
+        run_verified(brick, path, len(data), (ev.PORT_B, ev.PORT_C), steps=1, budget_ms=3000)
+        print("Drive2s completed")
+        return
+    wait_idle(brick, ())
+    start_once(brick, path, len(data))
+    print("Chime started. This original file has no completion signal.")
 
 
 if __name__ == "__main__":
@@ -68,7 +48,11 @@ if __name__ == "__main__":
     parser.add_argument("--drive", action="store_true", help="allow physical movement")
     args = parser.parse_args()
     if args.program == "Drive2s" and not args.drive:
-        parser.error("clear the path or lift the wheels before adding --drive")
-    socket.setdefaulttimeout(15)
-    with ev.FileSystem(protocol=ev.BLUETOOTH, host=args.brick) as fs:
-        run_once(fs, args.program)
+        parser.error("raise the wheels before adding --drive")
+    socket.setdefaulttimeout(5)
+    try:
+        with ev.FileSystem(protocol=ev.BLUETOOTH, host=args.brick) as fs:
+            run_once(fs, args.program, allow_motion=args.drive)
+    except (NoEV3, SysCmdError, DirCmdError, OSError, struct.error, RuntimeError,
+            KeyboardInterrupt) as error:
+        parser.exit(1, f"{error or 'Interrupted'}. Check the EV3 before trying again.\n")
