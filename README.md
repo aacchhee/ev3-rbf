@@ -36,6 +36,13 @@ a transfer error, upload again and verify before using the brick menu.
 
 ## Decisions and loops on the brick
 
+**No brick nearby?** Run `python rehearse.py` for 14 simulated cases.
+For a custom example, try `python rehearse.py buttons --samples 0 100 0`.
+You should see three notes at 440, 880 and 440 Hz. The tool displays the
+expected sounds and messages without playing audio, saving files or
+connecting to an EV3. See the [sensor bench guide](BENCH.md) for the
+corresponding physical checks.
+
 Plug an EV3 or NXT touch sensor into input 1. Run `python lesson.py --buttons`
 to build this example offline. It saves `Lesson.rbf` and shows both branches.
 Add `--live $id` to play it or `--upload $id` to store it for a menu launch.
@@ -157,6 +164,7 @@ other Python 3.10+ environment, first run `python -m pip install -r requirements
 ```sh
 python lesson.py
 python build.py
+python rehearse.py
 python -m unittest discover -s tests -v
 python -O -m unittest discover -s tests -v
 ```
@@ -280,8 +288,8 @@ included 20 successful consecutive-drive trials, a missing-motor report
 on A+D, a two-note sound lesson and an identical upload with no extra write.
 The original Chime is unchanged.
 
-All five [reference assemblies](tests/reference/) matched EV3Basic byte for
-byte. Tests include an [instruction trace](tests/test_programs.py), [live
+All seven [reference assemblies](tests/reference/) matched EV3Basic byte for
+byte. Tests include an [instruction trace](vm_trace.py), [live
 protocol checks](tests/test_robot.py) and [file transfers](tests/test_upload.py)
 over simulated channels. See [DESIGN.md](DESIGN.md) for their limits.
 
