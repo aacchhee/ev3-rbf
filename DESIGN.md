@@ -167,20 +167,22 @@ from simulation. The public firmware source can differ from V1.09E.
 Keep the wheels raised, use low speed, keep a means of cutting power close
 and have an operator present. Stop if any result is unexpected.
 
-The operator verified the empty-port warning from both the menu and PC.
-The current scope leaves the following checks open until observed.
+The operator verified the empty-port warning and the curved-arrow Back
+button from both the menu and PC. On both runs Back stopped motion and
+skipped the high tone. On the PC, a stopped slot during the drive produced
+unconfirmed completion. See the [raw log](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7997217564).
 
-1. Confirm Back stops an active drive from both launch methods and skips
-   the final tone. On a PC launch, expect unconfirmed completion.
-2. Test a real double Ctrl-C from the keyboard on a three-second drive.
+Remaining checks for a supervised bench session follow.
+
+1. Test a real double Ctrl-C from the keyboard on a three-second drive.
    The software-signal check covers the handler and Bluetooth protocol.
-3. Check loss of each motor separately under supervision from the menu.
+2. Check loss of each motor separately under supervision from the menu.
    Verify the other motor stops and the correct fault appears. Repeat
    live only after both stored tests pass.
-4. Compare free wheel rotation after both launch modes. Once the raised
+3. Compare free wheel rotation after both launch modes. Once the raised
    tests pass, compare stopping distance on a clear, level floor with and
    without a trailing beep. Zero speed cannot prove release or distance.
-5. Verify physical EV3 and NXT 53793 touch with a beep only. Test held at
+4. Verify physical EV3 and NXT 53793 touch with a beep only. Test held at
    startup, release, press, wrong device, unplugging and timeout. Check
    EV3 reflected light with bright and dark surfaces and a mode switch.
 

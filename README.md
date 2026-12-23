@@ -54,8 +54,10 @@ to a PC launch. Starting a stored lesson on the brick can move it immediately.
 
 **Raise the wheels for first tests. The entire lesson can continue after
 Bluetooth disconnects**, including later drives. Use one controller. Keep a
-clear path and stay close to the brick. On a healthy Bluetooth link,
-Ctrl-C requests a stop. Repeated presses share that request. Keep a way to cut power within reach.
+clear path and stay close to the brick. To stop from the brick, press the
+**curved-arrow Back button** at the upper left below the display. On a
+healthy Bluetooth link, Ctrl-C requests a stop. Repeated presses share
+that request. Keep a way to cut power within reach.
 The motors are released at the end, so the robot can roll on a slope.
 If a launch or result is uncertain, check the brick before running again.
 
@@ -156,10 +158,13 @@ poll. These are separate samples with Bluetooth latency.
 * The operator saw “No touch on port 1” and heard the low tone from both
   the menu and PC launches with input 1 empty.
 
-**Back during motion remains unverified.** The first PC test reached its
-final beep instruction and the operator heard the final beep after a menu
-launch. Keep wheels raised until both early stops have been confirmed.
-See the [bench checklist](DESIGN.md#bench-checks) for remaining checks.
+The operator verified that the curved-arrow **Back** button stopped a
+three-second 15% drive early and skipped the high final beep from both
+the menu and PC. The PC observed the slot stop during step 5 and reported
+unconfirmed completion. A separate check confirmed both speeds reached zero.
+The initial runs used another button. The repeat used identical program
+bytes. See the [timestamped readings](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7997217564)
+and the [remaining bench checks](DESIGN.md#bench-checks).
 
 Earlier checks on the [previous build](https://github.com/aacchhee/ev3-rbf/pull/2)
 included 20 successful consecutive-drive trials, a missing-motor report
