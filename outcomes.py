@@ -1,0 +1,33 @@
+"""Protocol shared by the emitted lesson and its live monitor."""
+
+from enum import IntEnum
+
+
+# DATA8 globals in this order. Write the result last, after releasing motors.
+MAGIC = 73
+GLOBAL_BYTES = 4
+SUCCESS_MS = 800
+FAULT_MS = 2000
+
+
+class Result(IntEnum):
+    ACTIVE = 0
+    DONE = 1
+    NO_MOTOR = 2
+    MIXED = 3
+    LOST_MOTOR = 4
+    DEADLINE = 5
+    NO_TOUCH = 6
+    TOUCH_TIMEOUT = 7
+
+    def message(self, port: int) -> str:
+        """ASCII text that fits one line of the brick display."""
+        if self in (Result.NO_MOTOR, Result.LOST_MOTOR):
+            motor = "ABCD"[port - 1]
+            return f"No motor on {motor}" if self == Result.NO_MOTOR else f"Lost motor on {motor}"
+        return {
+            Result.MIXED: "Motor types differ",
+            Result.DEADLINE: "Drive deadline",
+            Result.NO_TOUCH: f"No touch on port {port}",
+            Result.TOUCH_TIMEOUT: f"Touch timeout on {port}",
+        }[self]

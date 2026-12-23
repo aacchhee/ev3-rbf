@@ -2,7 +2,7 @@
 
 import struct
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import Mock, call, patch
 
 import ev3_dc as ev
 
@@ -54,29 +54,38 @@ class Upload(unittest.TestCase):
         with self.assertRaisesRegex(OSError, "mismatch"):
             transfer(fs, "Chime", chime())
 
-    @patch("run_demo.time.sleep")
-    def test_one_start_and_read_only_monitoring(self, _sleep):
+    def test_edit_then_repeat_preserves_other_files(self):
         fs = Mock(spec=ev.FileSystem)
-        fs.read_file.return_value = drive_2s()
-        fs.sensors_as_dict = {ev.PORT_B_SENSOR: 7, ev.PORT_C_SENSOR: 7}
-        idle = b"\x40\x00\x00\x00" + bytes(8)
-        moving = b"\x10\x01\x19\x19" + bytes(8)
-        fs.send_direct_cmd.side_effect = [idle, b"", moving, idle]
-        with patch("builtins.print"):
-            run_once(fs, "Drive2s")
-        requests = [c.args[0] for c in fs.send_direct_cmd.call_args_list]
-        self.assertEqual([r[0] for r in requests], [0x0C, 0xC0, 0x0C, 0x0C])
-        self.assertIn(b"../prjs/PyRBF/Drive2s.rbf\x00", requests[1])
-        self.assertTrue(requests[1].endswith(b"\x03\x01\x40\x44\x00"))
+        files = {"Chime.rbf": chime(), "Drive2s.rbf": drive_2s(), "notes.txt": b"keep"}
+        original = files.copy()
+        fs.list_dir.side_effect = lambda path: (("PyRBF",), [(name,) for name in files])
+        fs.read_file.side_effect = lambda path: files[path.split("/")[-1]]
+        fs.write_file.side_effect = lambda path, data, check: files.update({"Lesson.rbf": data})
+        for data in (b"A", b"B", b"B"):
+            transfer(fs, "Lesson", data)
+        self.assertEqual(files, {**original, "Lesson.rbf": b"B"})
+        self.assertEqual(fs.write_file.call_args_list, [
+            call("../prjs/PyRBF/Lesson.rbf", data, check=False) for data in (b"A", b"B")
+        ])
+        self.assertEqual(fs.read_file.call_count, 4)
+        fs.del_file.assert_not_called()
+        for name in ("../Lesson", "lesson", "Lesson.rbf", "other"):
+            with self.assertRaises(ValueError):
+                transfer(fs, name, b"anything")
 
-    def test_refuse_unverified_or_busy(self):
+    def test_verified_chime_only(self):
         fs = Mock(spec=ev.FileSystem)
+        with self.assertRaises(ValueError):
+            run_once(fs, "Drive2s")
         fs.read_file.return_value = drive_2s()
         with self.assertRaisesRegex(RuntimeError, "tested image"):
             run_once(fs, "Chime")
         fs.send_direct_cmd.assert_not_called()
         fs.read_file.return_value = chime()
-        fs.send_direct_cmd.return_value = b"\x10\x01" + bytes(10)
+        fs.send_direct_cmd.return_value = b"\x10"
         with self.assertRaisesRegex(RuntimeError, "active"):
             run_once(fs, "Chime")
-        fs.send_direct_cmd.assert_called_once()
+        fs.send_direct_cmd.side_effect = [b"\x40", b"\x10"]
+        with patch("builtins.print"):
+            run_once(fs, "Chime")
+        self.assertIn(b"../prjs/PyRBF/Chime.rbf\0", fs.send_direct_cmd.call_args.args[0])

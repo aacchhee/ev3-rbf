@@ -5,7 +5,14 @@ from pathlib import Path
 
 import ev3_dc as ev
 
+from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from rbf import Program
+from runner import run_lesson
+
+
+MAX_STEPS = 100
+DRIVE_GRACE_MS = 500
+POLL_MS = 20
 
 
 @dataclass(frozen=True)
@@ -54,23 +61,32 @@ class Robot:
         self._ports = (_PORTS[motors[0]], _PORTS[motors[1]])
         self._actions: list[_Action] = []
 
+    def _record(self, action: _Action) -> None:
+        if len(self._actions) >= MAX_STEPS:
+            raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
+        self._actions.append(action)
+
+    def steps(self) -> list[str]:
+        """Preview the operations in the order the EV3 will execute them."""
+        return [f"{i}. {_describe(a)}" for i, a in enumerate(self._actions, 1)]
+
     def beep(self, hz: int = 440, *, seconds: float = 0.15, volume: int = 20) -> None:
         """Play a tone and wait until it finishes."""
         if type(hz) is not int or not 250 <= hz <= 10000:
             raise ValueError("use a frequency of 250 to 10000 Hz")
         if type(volume) is not int or not 0 <= volume <= 100:
             raise ValueError("use an integer volume from 0 to 100")
-        self._actions.append(_Beep(hz, _ms(seconds), volume))
+        self._record(_Beep(hz, _ms(seconds), volume))
 
     def wait(self, seconds: float) -> None:
         """Pause using the brick's clock."""
-        self._actions.append(_Wait(_ms(seconds)))
+        self._record(_Wait(_ms(seconds)))
 
-    def drive(self, *, seconds: float, speed: int = 25) -> None:
+    def drive(self, seconds: float, *, speed: int = 25) -> None:
         """Drive straight at a signed speed percentage and brake when time expires."""
         if type(speed) is not int or not 1 <= abs(speed) <= 100:
             raise ValueError("speed must be a nonzero integer from -100 to 100")
-        self._actions.append(_Drive(speed, _ms(seconds), self._ports))
+        self._record(_Drive(speed, _ms(seconds), self._ports))
 
     def wait_for_touch(self, port: int = 1, *, timeout: float = 5) -> None:
         """Wait for release then press on an EV3 or NXT touch sensor. Poll every 0.1 s."""
@@ -79,116 +95,180 @@ class Robot:
         ms = _ms(timeout)
         if ms < 200:
             raise ValueError("allow at least 0.2 seconds to sample release and press")
-        self._actions.append(_Touch(port - 1, (ms + 99) // 100))
+        self._record(_Touch(port - 1, (ms + 99) // 100))
 
     def compile(self) -> bytes:
         """Build one standalone program offline."""
-        return _emit(tuple(self._actions)).compile()
+        return _compile(tuple(self._actions))
 
     def save(self, path: str | Path) -> None:
         """Write the standalone program to a local file."""
         Path(path).write_bytes(self.compile())
 
-    def run_live(self, brick: ev.EV3, *, allow_motion: bool = False) -> None:
-        """Run one synchronous direct command per action, stopping on any error."""
+    def run_live(self, brick: ev.FileSystem, *, allow_motion: bool = False) -> None:
+        """Verify and start the entire lesson once. It can continue after disconnect.
+
+        Supply a fresh connection in a with block. Discard it after any link error.
+        """
         actions = tuple(self._actions)
-        if not actions:
-            raise ValueError("add at least one action")
-        if allow_motion is not True and any(isinstance(a, _Drive) for a in actions):
-            raise PermissionError("clear the path and set allow_motion=True to drive")
-        # Build the entire plan before the first physical side effect.
-        packets = [_emit((a,), live=True).instructions() for a in actions]
-        for index, (code, size) in enumerate(packets, 1):
-            response = brick.send_direct_cmd(
-                code, local_mem=size, global_mem=1, sync_mode=ev.SYNC
-            )
-            if response == b"\x02":
-                raise RuntimeError(f"step {index}: brick or drive motors already busy")
-            if response == b"\x00":
-                raise RuntimeError(f"step {index}: missing device or touch timeout")
-            if response != b"\x01":
-                raise RuntimeError(f"step {index}: invalid reply, execution uncertain")
+        ports = self._ports if any(isinstance(a, _Drive) for a in actions) else ()
+        if ports and allow_motion is not True:
+            raise PermissionError("the whole lesson can run offline. Clear the path and "
+                                  "set allow_motion=True to drive")
+        image = _compile(actions)
+        # Include every sensor poll, motor deadline, VM scheduling slack and fault display.
+        budget_ms = sum(_duration(a) + 100 for a in actions)
+        run_lesson(brick, image, ports, len(actions), budget_ms / 1000 * 1.2 + 5)
 
 
-def _emit(actions: tuple[_Action, ...], *, live: bool = False) -> Program:
-    """Share the action instructions. Only direct commands have a reply byte."""
+def _duration(action: _Action) -> int:
+    if isinstance(action, _Touch):
+        return action.ticks * 100
+    return action.ms + (DRIVE_GRACE_MS if isinstance(action, _Drive) else 0)
+
+
+def _describe(action: _Action) -> str:
+    if isinstance(action, _Touch):
+        return f"Wait for touch on {action.port + 1} (up to {action.ticks / 10:g} s)"
+    duration = f"{action.ms / 1000:g} s"
+    if isinstance(action, _Drive):
+        letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
+        return f"Drive {letters} at {action.speed}% for {duration}"
+    if isinstance(action, _Beep):
+        return f"Beep {action.hz} Hz at {action.volume}% for {duration}"
+    return f"Wait {duration}"
+
+
+def _compile(actions: tuple[_Action, ...]) -> bytes:
     if not actions:
         raise ValueError("add at least one action")
-    p = Program()
-    guarded = any(isinstance(a, (_Drive, _Touch)) for a in actions)
-    if guarded:
-        device, mode = p.local(), p.local()
-    if any(isinstance(a, _Touch) for a in actions):
-        ticks, reading, armed = p.local(), p.local(), p.local()
+    program = _Lesson(actions)
+    for step, action in enumerate(actions, 1):
+        program.emit_step(step, action)
+    return program.finish()
 
-    if live:
-        # Direct commands can run concurrently with the user program.
-        flag = p.local()
-        p.emit(ev.opProgram_Info, ev.GET_STATUS, ev.USER_SLOT, flag)
-        # STOPPED is a raw status byte (0x40). As an operand 0x40 means local 0.
-        p.jump(ev.opJr_Neq8, "busy", flag, ev.STOPPED[0])
 
-    for i, action in enumerate(actions):
+class _Lesson:
+    """One thread with shared scratch space and one exit per distinct fault."""
+
+    def __init__(self, actions: tuple[_Action, ...]):
+        p = self.p = Program()
+        self.faults: dict[tuple[Result, int], str] = {}
+        self.mask = 0
+        if any(isinstance(a, (_Drive, _Touch)) for a in actions):
+            self.device, self.mode = p.local(), p.local()
+        drive = next((a for a in actions if isinstance(a, _Drive)), None)
+        if drive:
+            self.mask = drive.ports[0] | drive.ports[1]
+            self.kind, self.busy = p.local(), p.local()
+            self.start, self.elapsed = p.local(4), p.local(4)
+        if any(isinstance(a, _Touch) for a in actions):
+            self.ticks, self.reading, self.armed = p.local(), p.local(), p.local()
+        p.emit(ev.opMove8_8, Result.ACTIVE, ev.GVX(3))
+        p.emit(ev.opMove8_8, 0, ev.GVX(2))
+        p.emit(ev.opMove8_8, MAGIC, ev.GVX(0))
+
+    def fault(self, code: Result, port: int = 0) -> str:
+        return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
+
+    def emit_step(self, step: int, action: _Action) -> None:
+        self.p.emit(ev.opMove8_8, step, ev.GVX(1))
         if isinstance(action, _Beep):
-            p.tone(action.hz, action.ms, action.volume)
+            self.p.tone(action.hz, action.ms, action.volume)
         elif isinstance(action, _Wait):
-            p.wait(action.ms)
+            self.p.wait(action.ms)
         elif isinstance(action, _Drive):
-            left, right = action.ports
-            mask = left | right
-            if live:
-                p.emit(ev.opOutput_Test, 0, mask, flag)
-                p.jump(ev.opJr_True, "busy", flag)
-                tacho = p.local(4)
-                for port in action.ports:
-                    p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, flag, tacho)
-                    p.jump(ev.opJr_Neq8, "busy", flag, 0)
-            for port in action.ports:
-                p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
-                       device, mode)
-                p.jump(ev.opJr_Lt8, "failed", device, ev.EV3_LARGE_MOTOR)
-                p.jump(ev.opJr_Gt8, "failed", device, ev.EV3_MEDIUM_MOTOR)
-            p.emit(ev.opOutput_Time_Sync, 0, mask, action.speed, 0, action.ms, 1)
-            p.emit(ev.opOutput_Ready, 0, mask)
+            self.drive(step, action)
         elif isinstance(action, _Touch):
-            # Both sensor types report 0..100 in mode 0. The firmware handles
-            # the opposite raw polarities. Require a release before arming.
-            poll, sample, pressed, again, done = (
-                f"{label}_{i}" for label in ("poll", "sample", "pressed", "again", "done")
-            )
-            p.emit(ev.opMove8_8, action.ticks, ticks)
-            p.emit(ev.opMove8_8, 0, armed)
-            p.label(poll)
-            p.wait(100)
-            p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, action.port, device, mode)
-            p.jump(ev.opJr_Eq8, sample, device, ev.EV3_TOUCH)
-            p.jump(ev.opJr_Neq8, "failed", device, ev.NXT_TOUCH)
-            p.label(sample)
-            p.emit(ev.opInput_Read, 0, action.port, 0, 0, reading)
-            p.jump(ev.opJr_Lt8, again, reading, 0)
-            p.jump(ev.opJr_Gteq8, pressed, reading, 50)
-            p.emit(ev.opMove8_8, 1, armed)
-            p.jump(ev.opJr, again)
-            p.label(pressed)
-            p.jump(ev.opJr_True, done, armed)
-            p.label(again)
-            p.emit(ev.opSub8, ticks, 1, ticks)
-            p.jump(ev.opJr_Gt8, poll, ticks, 0)
-            p.jump(ev.opJr, "failed")
-            p.label(done)
+            self.sensor(step, action)
         else:
             raise TypeError(f"unsupported action {action!r}")
 
-    if live:
-        p.emit(ev.opMove8_8, 1, ev.GVX(0))
-        p.jump(ev.opJr, "end")
-        p.label("busy")
-        p.emit(ev.opMove8_8, 2, ev.GVX(0))
-    if guarded:
-        p.jump(ev.opJr, "end")
-        p.label("failed")
-        p.tone(262, 400)
-        if live:
-            p.emit(ev.opMove8_8, 0, ev.GVX(0))
-    p.label("end")
-    return p
+    def drive(self, step: int, action: _Drive) -> None:
+        p = self.p
+        for index, port in enumerate(action.ports):
+            missing = self.fault(Result.NO_MOTOR, port.bit_length())
+            p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
+                   self.device, self.mode)
+            p.jump(ev.opJr_Lt8, missing, self.device, ev.EV3_LARGE_MOTOR)
+            p.jump(ev.opJr_Gt8, missing, self.device, ev.EV3_MEDIUM_MOTOR)
+            if index == 0:
+                p.emit(ev.opMove8_8, self.device, self.kind)
+            else:
+                p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
+
+        moving, done = f"moving_{step}", f"done_{step}"
+        p.emit(ev.opTimer_Read, self.start)
+        p.emit(ev.opOutput_Time_Sync, 0, self.mask, action.speed, 0, action.ms, 1)
+        p.label(moving)
+        p.wait(POLL_MS)
+        for port in action.ports:
+            p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
+                   self.device, self.mode)
+            p.jump(ev.opJr_Neq8, self.fault(Result.LOST_MOTOR, port.bit_length()),
+                   self.device, self.kind)
+        p.emit(ev.opOutput_Test, 0, self.mask, self.busy)
+        p.jump(ev.opJr_False, done, self.busy)
+        p.emit(ev.opTimer_Read, self.elapsed)
+        p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
+        p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, _duration(action))
+        p.jump(ev.opJr, moving)
+        p.label(done)
+
+    def sensor(self, step: int, action: _Touch) -> None:
+        p = self.p
+        poll, sample, pressed, again, done = (
+            f"{label}_{step}" for label in ("poll", "sample", "pressed", "again", "done")
+        )
+        port = action.port
+        p.emit(ev.opMove8_8, action.ticks, self.ticks)
+        p.emit(ev.opMove8_8, 0, self.armed)
+        p.label(poll)
+        p.wait(100)
+        p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, port, self.device, self.mode)
+        p.jump(ev.opJr_Eq8, sample, self.device, ev.EV3_TOUCH)
+        p.jump(ev.opJr_Neq8, self.fault(Result.NO_TOUCH, port + 1), self.device, ev.NXT_TOUCH)
+        p.label(sample)
+        p.emit(ev.opInput_Read, 0, port, 0, 0, self.reading)
+        p.jump(ev.opJr_Neq8, again, self.mode, 0)
+        p.emit(ev.opInput_Test, 0, port, self.device)
+        p.jump(ev.opJr_True, again, self.device)
+        p.jump(ev.opJr_Lt8, again, self.reading, 0)
+        p.jump(ev.opJr_Gt8, again, self.reading, 100)
+        p.jump(ev.opJr_Gteq8, pressed, self.reading, 50)
+        p.emit(ev.opMove8_8, 1, self.armed)
+        p.jump(ev.opJr, again)
+        p.label(pressed)
+        p.jump(ev.opJr_True, done, self.armed)
+        p.label(again)
+        p.emit(ev.opSub8, self.ticks, 1, self.ticks)
+        p.jump(ev.opJr_Gt8, poll, self.ticks, 0)
+        p.jump(ev.opJr, self.fault(Result.TOUCH_TIMEOUT, port + 1))
+        p.label(done)
+
+    def release(self) -> None:
+        if self.mask:
+            self.p.emit(ev.opOutput_Stop, 0, self.mask, 0)
+
+    def finish(self) -> bytes:
+        p = self.p
+        self.release()
+        p.emit(ev.opMove8_8, Result.DONE, ev.GVX(3))
+        p.wait(SUCCESS_MS)
+        if self.faults:
+            p.jump(ev.opJr, "end")
+            for (code, port), label in self.faults.items():
+                p.label(label)
+                self.release()
+                p.emit(ev.opMove8_8, port, ev.GVX(2))
+                p.emit(ev.opMove8_8, code, ev.GVX(3))
+                message = code.message(port).encode("ascii")
+                p.emit(ev.opUI_Draw, ev.CLEAN)
+                p.emit(ev.opUI_Draw, ev.TEXT, 1, 2, 40, b"\x80" + message + b"\0")
+                p.emit(ev.opUI_Draw, ev.UPDATE)
+                p.jump(ev.opJr, "alarm")
+            p.label("alarm")
+            p.tone(262, 400)
+            p.wait(FAULT_MS)
+            p.label("end")
+        return p.compile(global_bytes=GLOBAL_BYTES)

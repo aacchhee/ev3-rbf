@@ -14,13 +14,13 @@ from rbf import Program
 # Assembled from tests/reference/*.lms by EV3Basic LMSAssembler at 762f3638.
 REFERENCE = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "1298549adb0a354800f49f869f6a0f1c5eae40f25544edeeeb8763fa1eb86489",
+    "Drive2s": "1275ae8aa2ac8bd1ebc15fde6fac1d25abcdf3702c3dbbd0dbf56b9e5740896b",
     "TouchTurn": "25042196c278129685f296cd900dfe69e8593bf52234142f0067c5c8e9c5bac4",
 }
 
 
 def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
-          reply=None, slot=0x40, speed=0):
+          reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
@@ -31,11 +31,18 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             raise AssertionError(f"invalid VM instruction or header near byte {pc}")
 
     check((magic, size, version, count) == (b"LEGO", len(image), 104, 1))
-    check(shared == (0 if reply is None else len(reply)))
+    if reply is None:
+        reply = bytearray(shared)
+    check(shared == len(reply))
     check((pc, owner, triggers) == (28, 0, 0))
     memory = [0] * local_size
     touch = chain(samples, repeat(0))
     events = []
+    now = 12345
+    moving = False
+    mode = chain(modes, repeat(0))
+    busy = chain(settling, repeat(0))
+    types = chain(sensor if isinstance(sensor, list) else (), repeat(sensor))
 
     def byte():
         nonlocal pc
@@ -65,58 +72,72 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             pc += delta
             check(28 <= pc < len(image))
 
-    for _ in range(3000):
+    for _ in range(100000):
         op = byte()
         if op == 0x0A:
             check(pc == len(image))
             return events
-        elif op == 0x0C:
-            check((read(), read()) == (22, 1))
-            memory[local()] = slot
+        elif op == 0x84:
+            check(read() == 1 and byte() == 0x84 and read() == 5)
+            check((read(), read(), read()) == (1, 2, 40))
+            check(byte() == 0x80)
+            end = image.index(b"\0", pc)
+            events.append(("text", image[pc:end].decode("ascii")))
+            pc = end + 1
+            check(byte() == 0x84 and read() == 0)
+        elif op == 0x87:
+            memory[local()] = now
+        elif op == 0x9B:
+            check((read(), read()) == (0, sensor_port - 1))
+            memory[local()] = next(busy)
         elif op == 0x94:
             check(read() == 1)
             events.append(("tone", read(), read(), read()))
             check(byte() == 0x96)
         elif op == 0x99:
             check((read(), read()) == (5, 0))
-            kind = {sensor_port - 1: sensor, 17: b, 18: c}[read()]
+            port = read()
+            if port == sensor_port - 1:
+                kind, current_mode = next(types), next(mode)
+            else:
+                check(16 <= port <= 19 and (mask & (1 << (port - 16))))
+                kind, current_mode = {16: 7, 17: b, 18: c, 19: 7}[port], 0
+                if moving and port == lost:
+                    kind = 126
             memory[local()] = kind
-            memory[local()] = 0
+            memory[local()] = current_mode
         elif op == 0x9A:
             check((read(), read(), read(), read()) == (0, sensor_port - 1, 0, 0))
             memory[local()] = next(touch)
         elif op == 0x85:
             events.append(("wait", read()))
+            now += events[-1][1] + clock_step
             timer = local()
             check(timer % 4 == 0 and timer + 4 <= local_size)
             check(byte() == 0x86 and local() == timer)
         elif op == 0x30:
             value, target = read(), byte()
-            if target == 0x60 and reply is not None:
-                reply[0] = value
+            if 0x60 <= target < 0x60 + shared:
+                reply[target - 0x60] = value
             else:
                 memory[local(target)] = value
-        elif op == 0x14:
+        elif op in (0x14, 0x16):
             memory[local()] = read() - read()
         elif op == 0x40:
             branch(True)
         elif op in (0x41, 0x42):
             branch(bool(read()) == (op == 0x42))
-        elif op in (0x64, 0x68, 0x6C, 0x70, 0x78):
+        elif op in (0x64, 0x68, 0x6C, 0x70, 0x78, 0x7A):
             x, y = read(), read()
             branch({0x64: x < y, 0x68: x > y, 0x6C: x == y,
-                    0x70: x != y, 0x78: x >= y}[op])
-        elif op == 0xA8:
-            check((read(), read()) in ((0, 1), (0, 2)))
-            memory[local()] = speed
-            tacho = local()
-            check(tacho % 4 == 0 and tacho + 4 <= local_size)
+                    0x70: x != y, 0x78: x >= y, 0x7A: x >= y}[op])
         elif op == 0xA9:
-            check((read(), read()) == (0, 2 if reply is None else 6))
+            check((read(), read()) == (0, 2 if not shared else mask))
             memory[local()] = int(busy_ticks > 0)
             busy_ticks -= 1
-        elif op in (0xB1, 0xAA, 0xAE, 0xA3):
-            name, n = {0xB1: ("sync", 6), 0xAA: ("ready", 2),
+        elif op in (0xB1, 0xAE, 0xA3):
+            moving = op == 0xB1
+            name, n = {0xB1: ("sync", 6),
                        0xAE: ("step", 7), 0xA3: ("stop", 3)}[op]
             events.append((name, *(read() for _ in range(n))))
         else:
@@ -140,13 +161,29 @@ class Programs(unittest.TestCase):
     def test_drive(self):
         for kind in (7, 8):
             self.assertEqual(trace(drive_2s(), b=kind, c=kind), [
-                ("sync", 0, 6, 25, 0, 2000, 1), ("ready", 0, 6)
+                ("sync", 0, 6, 25, 0, 2000, 1), ("wait", 20), ("stop", 0, 6, 0), ("wait", 800)
             ])
-        for b, c in [(126, 7), (7, 126), (0, 0)]:
-            self.assertEqual(trace(drive_2s(), b=b, c=c), [("tone", 20, 262, 400)])
+        for b, c in [(126, 7), (7, 126), (0, 0), (7, 8), (8, 7)]:
+            events = trace(drive_2s(), b=b, c=c)
+            self.assertEqual([e[0] for e in events], ["stop", "text", "tone", "wait"])
+            self.assertEqual(events[2], ("tone", 20, 262, 400))
         self.assertEqual(trace(drive_2s(-25))[0][3], -25)
         with self.assertRaises(ValueError):
             drive_2s(0)
+
+    def test_busy_deadline_uses_elapsed_time(self):
+        for extra, polls in [(0, 125), (5, 100)]:
+            result = bytearray(4)
+            events = trace(drive_2s(), busy_ticks=1000, clock_step=extra, reply=result)
+            self.assertEqual(events.count(("wait", 20)), polls)
+            self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Drive deadline"),
+                                           ("tone", 20, 262, 400), ("wait", 2000)])
+            self.assertEqual(list(result), [73, 1, 0, 5])
+
+    def test_lost_motor_even_when_busy_clears(self):
+        for port, name in [(17, "B"), (18, "C")]:
+            events = trace(drive_2s(), lost=port)
+            self.assertEqual(events[2:4], [("stop", 0, 6, 0), ("text", f"Lost motor on {name}")])
 
     def test_touch_requires_release_and_press(self):
         for values in [dict(sensor=126), dict(samples=[100] * 100), {},

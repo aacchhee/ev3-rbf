@@ -1,18 +1,101 @@
+DATA8 signature
+DATA8 stepno
+DATA8 portno
+DATA8 result
 VMTHREAD MAIN
 {
     DATA8 device
     DATA8 mode
+    DATA8 kind
+    DATA8 busy
+    DATA32 started
+    DATA32 elapsed
+    DATA32 timer
+    MOVE8_8 0 result
+    MOVE8_8 0 portno
+    MOVE8_8 73 signature
+    MOVE8_8 1 stepno
     INPUT_DEVICE GET_TYPEMODE 0 17 device mode
-    JR_LT8 device 7 missing
-    JR_GT8 device 8 missing
+    JR_LT8 device 7 missingB
+    JR_GT8 device 8 missingB
+    MOVE8_8 device kind
     INPUT_DEVICE GET_TYPEMODE 0 18 device mode
-    JR_LT8 device 7 missing
-    JR_GT8 device 8 missing
+    JR_LT8 device 7 missingC
+    JR_GT8 device 8 missingC
+    JR_NEQ8 device kind mixed
+    TIMER_READ started
     OUTPUT_TIME_SYNC 0 6 25 0 2000 1
-    OUTPUT_READY 0 6
+moving:
+    TIMER_WAIT 20 timer
+    TIMER_READY timer
+    INPUT_DEVICE GET_TYPEMODE 0 17 device mode
+    JR_NEQ8 device kind lostB
+    INPUT_DEVICE GET_TYPEMODE 0 18 device mode
+    JR_NEQ8 device kind lostC
+    OUTPUT_TEST 0 6 busy
+    JR_FALSE busy done
+    TIMER_READ elapsed
+    SUB32 elapsed started elapsed
+    JR_GTEQ32 elapsed 2500 deadline
+    JR moving
+done:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 1 result
+    TIMER_WAIT 800 timer
+    TIMER_READY timer
     JR finish
-missing:
+missingB:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 2 portno
+    MOVE8_8 2 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'No motor on B'
+    UI_DRAW UPDATE
+    JR alarm
+missingC:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 3 portno
+    MOVE8_8 2 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'No motor on C'
+    UI_DRAW UPDATE
+    JR alarm
+mixed:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 0 portno
+    MOVE8_8 3 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'Motor types differ'
+    UI_DRAW UPDATE
+    JR alarm
+lostB:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 2 portno
+    MOVE8_8 4 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'Lost motor on B'
+    UI_DRAW UPDATE
+    JR alarm
+lostC:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 3 portno
+    MOVE8_8 4 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'Lost motor on C'
+    UI_DRAW UPDATE
+    JR alarm
+deadline:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 0 portno
+    MOVE8_8 5 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'Drive deadline'
+    UI_DRAW UPDATE
+    JR alarm
+alarm:
     SOUND TONE 20 262 400
     SOUND_READY
+    TIMER_WAIT 2000 timer
+    TIMER_READY timer
 finish:
 }

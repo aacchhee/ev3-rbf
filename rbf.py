@@ -87,11 +87,11 @@ class Program:
             struct.pack_into("<i", body, field, self._labels[target] - (field + 4))
         return bytes(body), self._locals
 
-    def compile(self) -> bytes:
+    def compile(self, *, global_bytes: int = 0) -> bytes:
         """Return a self-contained RBF image. Safe to call repeatedly."""
         code, local_bytes = self.instructions()
         body = code + ev.opObject_End
         start = IMAGE.size + THREAD.size
-        image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, 0)
+        image = IMAGE.pack(b"LEGO", start + len(body), VERSION, 1, global_bytes)
         thread = THREAD.pack(start, 0, 0, local_bytes)
         return image + thread + body
