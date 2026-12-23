@@ -1,60 +1,78 @@
 # One Python lesson, two ways to run it on the EV3
 
-Edit [lesson.py](lesson.py) to start. The same sequence runs live over
-Bluetooth or becomes a standalone file for the stock EV3 firmware.
+Edit `lesson()` in [lesson.py](lesson.py). Each call **records a step**.
+Python runs loops on the computer and copies the steps into the lesson.
+The brick executes those steps when you launch it. The limit is 100 steps.
 
 ```python
 from robot import Robot
 
-robot = Robot()                  # drive motors on B and C
+robot = Robot()
 robot.beep(523)
 robot.wait(0.1)
 robot.beep(784, seconds=0.25)
+print(*robot.steps(), sep="\n")
 robot.save("Lesson.rbf")
 ```
 
-To try a moving lesson, replace the three sound and wait lines with
-`robot.drive(seconds=2, speed=25)`. For a touch start, put
-`robot.wait_for_touch(port=1, timeout=5)` before the drive. Leave the
-button released for at least one sample, then press it. The new sensor action
-accepts EV3 and NXT touch sensors on an EV3 brick. Both are simulated so far.
-
-With dependencies installed, run `python lesson.py` anywhere to save
-`Lesson.rbf`. For Bluetooth, use the Windows setup below and choose one command.
+`python lesson.py` saves the file offline. For Bluetooth, follow the
+[Windows setup](#transfer-from-windows) below, then choose one command.
 
 ```powershell
-# Run the lesson directly without uploading a file
+# Upload, verify, start once and watch the result on the computer
 .\.venv\Scripts\python.exe lesson.py --live $id
 
-# Or store it in PyRBF and start it yourself from File Navigation
+# Upload and verify only. Start it later from File Navigation → PyRBF → Lesson
 .\.venv\Scripts\python.exe lesson.py --upload $id
 ```
 
-Live motion requires adding `--drive` after clearing the path. A drive already
-sent to the brick may finish even if the PC disconnects. In live mode the PC
-waits for each action's reply before sending the next action. Bluetooth adds
-time between actions. The standalone file runs the entire sequence locally.
+Both commands own **PyRBF/Lesson.rbf**. They replace an edited lesson
+automatically and skip an identical copy. Save anything you want to keep
+under another name. An interrupted write can leave a partial file. After
+a transfer error, upload again and verify before using the brick menu.
 
-Read the [API design and limitations](DESIGN.md) and the
-[pre-development review prompt](CLAUDE_AUDIT.md).
+## Try a sensor or a drive
 
-## Original reference programs
+Replace the three recorded steps inside `lesson()`, keeping `return robot`.
+Try a beep after a fresh touch on input 1. Leave the button released for
+at least one sample, then press it.
 
-Generate a LEGO `.rbf` executable with [ev3_dc](https://github.com/ChristophGaukel/ev3-python3).
-Python builds the file on your computer or in the cloud. The stock EV3 virtual
-machine runs the stored instructions, including timing and branches. After
-transfer, you can disconnect and start the program from the brick. No firmware
-change or microSD card is needed.
+```python
+robot.wait_for_touch(port=1, timeout=5)
+robot.beep(880)
+```
+
+For reflected light, try `robot.wait_for_reflection(port=3, below=35, timeout=5)`
+with an EV3 color sensor. It triggers on the first valid reading below 35%.
+These sensor paths still need physical sensor tests. Sensor waits act on the
+brick and return `None` in Python. Put the next step directly after the wait.
+A missing sensor or timeout skips later steps and requests a message and low tone.
+
+For a drive, use `robot.drive(2, speed=25)` with matching EV3 motors on B and C.
+Add `--drive` to the `--live` command to allow motion. The flag applies only
+to a PC launch. Starting a stored lesson on the brick can move it immediately.
+
+**Raise the wheels for first tests. The entire lesson can continue after
+Bluetooth disconnects**, including later drives. Use one controller. Keep a
+clear path and stay close to the brick. Ctrl-C requests a stop over a healthy
+connection. Back on the brick still needs a supervised test with this build.
+The motors are released at the end, so the robot can roll on a slope.
+If a launch or result is uncertain, check the brick before running again.
+
+See the [API and failure rules](DESIGN.md), [bench checks](DESIGN.md#bench-checks)
+and [Claude review request](CLAUDE_AUDIT.md).
+
+## Reference programs
+
+Python and [ev3_dc](https://github.com/ChristophGaukel/ev3-python3) build stock
+EV3 executables. Timing, branches and device checks run in the brick's VM.
+No firmware change or microSD card is needed.
 
 | Program | What happens | Hardware |
 | --- | --- | --- |
-| [Chime](programs/Chime.rbf) | Three ascending tones | Brick only |
-| [Drive2s](programs/Drive2s.rbf) | Drives straight for 2 seconds at 25% with braking requested. A low tone indicates a missing motor. | B and C, tested with two EV3 large motors |
-| [TouchTurn](programs/TouchTurn.rbf) | After the beep, release and press the sensor within about 10 seconds. Motor B turns once. A 4-second timeout stops a stalled motor. | EV3 touch sensor on 1, motor on B |
-
-**First drive** — lift the wheels clear of the surface. Forward assumes both
-motors drive the robot forward at positive speed. If both wheels run backwards,
-change the default speed in [build.py](build.py) to `-25` and rebuild.
+| [Chime](programs/Chime.rbf) | Original three ascending tones | Brick only |
+| [Drive2s](programs/Drive2s.rbf) | 2 s at 25%, bounded drive and release. This revision needs a bench retest. | B and C, two large or two medium EV3 motors |
+| [TouchTurn](programs/TouchTurn.rbf) | Separate low-level demo. After a fresh press, motor B turns once. A stalled turn times out after 40 polls. | EV3 touch sensor on 1, motor on B |
 
 ## Build and test in the cloud
 
@@ -63,13 +81,15 @@ The [dev container](.devcontainer/devcontainer.json) installs dependencies. In a
 other Python 3.10+ environment, first run `python -m pip install -r requirements.txt`.
 
 ```sh
+python lesson.py
 python build.py
 python -m unittest discover -s tests -v
+python -O -m unittest discover -s tests -v
 ```
 
 The build writes the three binaries in [programs/](programs/). It never connects
 to hardware. Commit any changed binaries alongside the source so a local
-checkout can upload the same files. The tests pin the original examples to
+checkout can upload the same files. The tests pin the examples to
 independently assembled binaries. If you intentionally change an example,
 update its reference assembly and verify the new output before changing the
 expected digest.
@@ -97,46 +117,41 @@ $id = Read-Host "EV3 brick ID"
 .\.venv\Scripts\python.exe upload.py Drive2s $id
 ```
 
-`info` is read-only. Uploads check the local build, create `../prjs/PyRBF` if
-needed, read each file back and compare its bytes. The uploader leaves an
-existing different file untouched. Rename or remove the previous copy on
-the brick before replacing it. Uploading never starts a program.
-An optional `--usb` flag requires a working [PyUSB backend](https://ev3-dc.readthedocs.io/en/latest/examples_ev3.html).
+`info` is read-only. The reference uploader checks the local build, creates
+`../prjs/PyRBF` if needed and reads each file back. A different reference
+file is preserved. Move the old copy before uploading a new one. An older
+Drive2s may still have the unbounded motor wait. Retire it before testing.
+The optional `--usb` flag on `upload.py` needs a working
+[PyUSB backend](https://ev3-dc.readthedocs.io/en/latest/examples_ev3.html).
 
-**Run without the PC** — close the connection, open **File Navigation → PyRBF**
-on the brick, select **Chime** or **Drive2s**, and press the center button.
-
-## Optional Bluetooth launch of stored reference programs
-
-[run_demo.py](run_demo.py) checks the stored file against the tested image,
-launches it once and polls for completion. Only the original Chime and Drive2s
-images are accepted. Remote driving also checks for two large motors and
-requires an explicit movement flag. Clear the path before running the second
-command. Disconnecting Bluetooth will not cancel a running program.
-
-```powershell
-.\.venv\Scripts\python.exe run_demo.py Chime $id
-.\.venv\Scripts\python.exe run_demo.py Drive2s $id --drive
-```
+To run without the PC, disconnect and use **File Navigation → PyRBF**.
+The optional `run_demo.py Chime $id` launches only the original verified
+Chime. It confirms startup. That file has no completion marker. The Drive2s
+remote shortcut is disabled pending verification of the rebuilt image.
 
 ## What was verified
 
-* The new [two-note lesson](lesson.py) ran live on firmware **V1.09E**.
-  The brick acknowledged two tones and a pause, and the operator heard them.
-  Its 55-byte standalone file matched EV3Basic's assembly offline. Live driving
-  and touch handling through the new API still need hardware tests.
-* On an EV3 running **V1.09E**, both Chime and Drive2s were uploaded over
-  Bluetooth and read back byte for byte. The stored programs were launched
-  remotely. The operator heard the chime and saw the robot move. B and C
-  reported about 25% speed during the drive, the VM reported success by
-  2.09 seconds and both motors settled at zero. Travel distance was not measured.
-* The Bluetooth tests used the same EV3 load and start operations now in
-  `run_demo.py`. A disconnected launch from the brick menu, USB transfer,
-  Codespaces startup and physical TouchTurn operation have not been tested.
-* All three images matched the output of EV3Basic's LMSAssembler byte for
-  byte. [Reference assembly](tests/reference/) and a small [instruction
-  trace](tests/test_programs.py) cover branches, timing, missing hardware
-  and a simulated stall. [Transfer tests](tests/test_upload.py) use a mock connection.
+On a stock **V1.09E** brick over Bluetooth with large motors on B and C,
+the new live runner completed the two-note lesson. An empty input returned
+`step 1: No touch on port 1` to the PC. Screen visibility was unobserved.
+A separate sound-only run injected a Ctrl-C handler call during the first
+active monitor reply. The PC sent one program stop and confirmed an idle slot.
+
+In one supervised run with wheels raised, the same RBF ran **two consecutive
+0.6 s drives at 15%**. Speed telemetry showed movement in both steps. Both
+motors still reported 8% at the first completion sample, then both reached
+zero before the user slot stopped. The 84-byte sound lesson was restored
+and verified. Repeating that upload issued no additional write.
+
+The original three-note Chime and the **previous** Drive2s were observed
+on V1.09E before this revision. Only Chime retains its hardware-approved
+digest. The new Drive2s, physical sensor readings, menu launch, Back, motor
+unplugging, slope behavior, USB and Codespaces startup remain unverified.
+
+All four [reference assemblies](tests/reference/) matched EV3Basic byte for
+byte. Tests include an [instruction trace](tests/test_programs.py), [live
+protocol checks](tests/test_robot.py) and [file transfers](tests/test_upload.py)
+over simulated channels. See [DESIGN.md](DESIGN.md) for their limits.
 
 ## How it works
 

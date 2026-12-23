@@ -1,8 +1,9 @@
-# Python API prototype for stock EV3
+# How one Python lesson runs on a stock EV3
 
-The first goal is a short robotics lesson someone can read aloud and try
-without knowing about Bluetooth packets, VM slots or motor masks. The second
-is to preserve the lesson when the robot leaves the computer.
+The [recorded decisions](https://github.com/aacchhee/ev3-rbf/pull/1#issuecomment-7995397176)
+and [follow-up decisions](https://github.com/aacchhee/ev3-rbf/pull/1#issuecomment-7995457873)
+choose one executable for menu and live launches. Both run in the EV3 user
+slot. The PC records actions, builds the image and optionally monitors it.
 
 ## Public contract
 
@@ -12,90 +13,154 @@ from robot import Robot
 robot = Robot(motors="BC")
 robot.beep()
 robot.wait_for_touch(port=1, timeout=5)
-robot.drive(seconds=2, speed=25)
+robot.drive(2, speed=25)
 robot.wait(0.5)
 robot.beep(880)
-
-# Pick one destination. Saving is always offline.
+print(*robot.steps(), sep="\n")
 robot.save("Start.rbf")
-# robot.run_live(brick, allow_motion=True)  # caller supplies an open ev3_dc.EV3
 ```
 
 | Call | Meaning |
 | --- | --- |
-| `Robot(motors="BC")` | Two distinct output letters A–D. The physical build determines forward direction. |
-| `beep(hz=440, seconds=0.15, volume=20)` | Play a tone to completion. Frequency 250–10,000 Hz, volume 0–100. |
-| `wait(seconds)` | Delay on the brick. |
-| `drive(seconds=2, speed=25)` | Time is required. A signed integer speed of 1–100% selects direction. Run the two motors together with zero steering and request braking. |
-| `wait_for_touch(port=1, timeout=5)` | Poll every 100 ms until a released sample is followed by a pressed one. Ports 1–4. Timeout 0.2–10 s, rounded up to a poll interval. |
-| `compile()`, `save(path)` | Return bytes or write an RBF file locally. |
-| `run_live(brick, allow_motion=False)` | Block while the host sends each action once. Require explicit consent for any motor action. |
+| `Robot(motors="BC")` | Two distinct A–D outputs. Use matching large or matching medium EV3 motors. The physical build determines forward. |
+| `beep(hz=440, seconds=0.15, volume=20)` | Wait for a tone. Frequency 250–10,000 Hz, volume 0–100. |
+| `wait(seconds)` | Pause on the brick. |
+| `drive(seconds, speed=25)` | Straight synchronized motion. Use keyword `speed` with a signed, nonzero integer percentage from −100 to 100. |
+| `wait_for_touch(port=1, timeout=5)` | Require release below 50%, then press at or above 50%. |
+| `wait_for_reflection(port=3, below=35, timeout=5)` | First settled EV3 color reading strictly below the required `below` threshold (1–100%). |
+| `steps()` | Return numbered descriptions in execution order. |
+| `compile()`, `save(path)` | Return RBF bytes or write them locally. Neither requires hardware. |
+| `run_live(brick, allow_motion=False)` | Verify, launch once and monitor using an open `ev3_dc.FileSystem`. Any drive requires `allow_motion=True`. |
 
-Times use seconds rounded to milliseconds. The prototype accepts 0.001–10 s
-per timed action except for the touch minimum. These are API choices. The
-CLI uses a 15 s Bluetooth socket timeout. Callers providing their own connection
-control its timeout. The touch timeout counts samples and excludes VM overhead.
+Use 0.001–10 seconds per timed action, rounded to milliseconds. Sensor timeouts
+are 0.2–10 seconds, rounded up from milliseconds to whole 100 ms polls.
+The timeout counts samples and excludes VM overhead. For instance, 0.25 s
+allows three samples. Ports use the physical numbers 1–4.
 
-## Where decisions happen
+Calls append immutable steps and return `None`. Python functions and loops
+run immediately. A loop recording four beeps creates four steps. An
+unbounded recording loop raises at step 101. This limit cannot interrupt
+arbitrary Python that never records another step. A wait cannot supply a
+Python `if` condition. A failed wait ends the whole lesson on the brick.
 
-1. Calls record a list of immutable action values. No connection is opened.
-   Python variables, functions and `for` loops build this list immediately.
-   A sensor wait runs later on the EV3. The API has no Python boolean sensor
-   value to use in `if`, or general-purpose compiler for arbitrary Python.
-2. Both targets take a snapshot and use [one emitter](robot.py). Stored mode
-   resolves branches across the whole sequence. [Program](rbf.py) adds a
-   single VMTHREAD header and OBJECT_END. Existing Chime and Drive2s retain
-   their original bytes. TouchTurn remains a separate low-level example.
-3. Live mode prepares a small VM snippet per action before sending any of
-   them. Each snippet gets fresh locals. The firmware appends OBJECT_END.
-   The PC sends the next action only after an explicit success reply. No
-   program file is written. This is different from starting an uploaded file
-   with [run_demo.py](run_demo.py).
+## Compilation and transfer
 
-The targets aim for the same ordered actions and device checks. They differ
-in transport latency, when subsequent actions become independent of the PC,
-and the extra idle checks performed by the live runner. Sensor sampling and
-wall-clock results can therefore differ. A single packet for a whole lesson
-would remove the round trips but also commit all subsequent movement to the
-brick before the host got any feedback.
+[Robot](robot.py) snapshots the list and emits one VMTHREAD via
+[Program](rbf.py). Per-lesson locals are reused and aligned. Each step
+updates the step number in globals. Fault handlers are shared by code and
+port. User programs include `OBJECT_END`. The firmware supplies that
+terminator for the short control commands.
 
-## Failure and motion
+The live runner checks the user slot and [transfers](transfer.py) exactly
+the image produced by the offline compiler.
+Only `../prjs/PyRBF/Lesson.rbf` can be overwritten. Existing identical files
+are read and reused. New writes use `check=False` to avoid ev3_dc's
+content-based shortcut, then compare the exact path byte for byte. A failed
+or interrupted write prevents launch. Replacement is in place and has no
+rollback. The reference programs keep their own names and are protected.
 
-* Missing or incompatible hardware and touch timeout jump to a low tone and
-  skip the rest of the sequence. Live reply byte 0 reports this failure,
-  1 means completion and 2 indicates a busy user program or motor. The stored
-  program ends normally even after the error tone.
-* Live drives also check the selected motor busy bits and speeds. These
-  checks do not reserve the motors. A second controller can still interfere,
-  and residual speed can block a closely spaced second drive. Use one
-  controller. A timed command limits the requested motion, not travel distance.
-* No automatic retries. An exception or malformed reply ends host sequencing.
-  A lost reply leaves the last action's outcome uncertain. Disconnecting is
-  not an emergency stop. A stalled VM or a missing reply can outlast the
-  requested action duration. The prototype has no independent watchdog.
+Before launch, [runner.py](runner.py) checks the slot again, checks the
+configured pair's busy mask and allows up to 500 ms for either sign of
+residual speed to settle. There is no PC speed check between drives.
+One short direct command loads the verified file, checks its length, requests
+a single start and reads the slot state. Use a single controller throughout.
+These checks cannot reserve the slot or file against another client.
 
-## Hardware scope and next decision
+## Motion and cancellation
 
-The host is always a stock EV3. Its [firmware type table](https://github.com/mindboards/ev3sources/blob/master/lms2012/lms2012/Linux_AM1808/sys/settings/typedata.rcf)
-defines NXT touch as type 1 and EV3 touch as 16. Mode 0 normalizes opposite
-raw polarities to 0–100. A value of at least 50 means pressed. Invalid
-negative samples do not count as a release. Very short presses can be missed.
-Only simulated traces cover these sensor paths. A physical check must include
-startup while held, release, press, wrong device, unplugging and timeout
-for each type. Start with a sound as the response.
+Each drive reads the motor type at both ports before issuing
+`OUTPUT_TIME_SYNC` with steering zero and braking requested. Every 20 ms
+plus VM overhead, the program rechecks both types and tests the pair's busy
+bits. A changed type or a busy pair at or beyond requested duration + 500 ms
+jumps to a fault. The deadline uses elapsed brick time. The program issues
+`OUTPUT_STOP` for both motors with brake off before reporting any fault or
+finishing normally. A brake can remain applied between steps.
 
-Before adding color, distance, gyro, third-party devices or multiple bricks,
-decide how a device declares its type IDs, modes, units, invalid samples,
-settling time and support on each target. An NXT peripheral on an EV3 and
-programming an NXT brick are different tasks. Only the former is in scope.
+The [motor driver](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/d_pwm/Linuxmod_AM1808/d_pwm.c#L2283-L2317)
+motivates checking both ports and bounding the wait. Firmware detection
+latency, a stalled VM and physical coasting can extend motion. This is a
+software deadline, with no independent watchdog. The robot can roll after
+release. Timing does not determine distance.
 
-## Evidence
+**A disconnected PC leaves the entire lesson on the EV3.** The live runner
+polls at approximately 50 ms plus transport latency. Its deadline includes
+the sum of action budgets and drive grace periods, 100 ms per step, 20%
+slack and five extra seconds. Socket reads may outlast that deadline.
+The CLI sets a five-second Bluetooth socket timeout. Library callers should
+set a finite timeout before opening a fresh connection in a `with` block.
+The live path is tested over Bluetooth. USB reads in the pinned ev3_dc
+release can block indefinitely.
 
-* [Hardware notes](README.md#what-was-verified) separate hardware runs from simulations.
-* [Communication kit, page 4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt09ac3101d9df2051/5f88037a69efd81ab4debf2e/lego-mindstorms-ev3-communication-developer-kit.pdf#page=4)
-  and [firmware direct command handling](https://github.com/mindboards/ev3sources/blob/master/lms2012/c_com/source/c_com.c)
-  describe the direct slot and reply memory. Source snapshots can differ
-  from V1.09E.
-* [Parity tests](tests/test_robot.py) run the two encodings through the same
-  small instruction interpreter. They can miss shared errors. EV3Basic's
-  assembler independently checked the four programs with reference assembly.
+On deadline or Ctrl-C with a healthy link, the PC checks for a running
+lesson, requests `PROGRAM_STOP` and checks the slot and selected motors
+for idle. With the default signal handler on the main thread, the first
+Ctrl-C during a Bluetooth command waits for the reply so ev3_dc can release
+its lock. A second interrupt can abort the exchange. On a transport error,
+discard the connection. A failed read can leave ev3_dc's lock held.
+There is no automatic retry or stop on that connection. Check the brick
+directly before another launch.
+
+## Completion and diagnostics
+
+[Back](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lmssrc/ui/ui.lms#L164-L175)
+can lead to the [same OK result as normal termination](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lms2012/source/lms2012.c#L1555-L1597).
+[VM globals are available only while active](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lms2012/source/lms2012.c#L4355-L4379).
+The monitor therefore needs evidence from the running lesson.
+
+| Global byte | Meaning |
+| --- | --- |
+| 0 | Signature 73 identifies the layout. It is the same on every run. |
+| 1 | Step 1–100 |
+| 2 | Port 1–4 (A–D for motors), or 0 for the pair or success |
+| 3 | [Result](outcomes.py), initially 0, published last after release |
+
+At success the brick publishes 1 and waits 800 ms. Failures publish
+a distinct code for missing motor, mismatched pair, lost motor, deadline,
+missing touch, touch timeout, missing color or light timeout. The brick
+draws the corresponding text, plays a 262 Hz tone for 400 ms and waits
+two seconds. These intervals also apply to a standalone launch.
+
+The PC reports success only after observing the final step's success
+marker while running, followed by a stopped slot with OK and idle selected
+motors. A recorded fault reports the step and the same text as the brick.
+Missing the terminal interval, including an early Back or a long Bluetooth
+delay, leaves completion unconfirmed. Back after publication can shorten
+the display interval after all lesson actions have finished.
+
+## Sensor scope
+
+[Sensor descriptions](sensors.py) select type IDs, mode, units, valid range,
+poll interval and failure codes. Both current waits use `INPUT_READ` in
+mode 0, with type 0 in the read to preserve the detected type. Ignore the
+sample on a mode change, while the port reports busy, or outside 0–100%.
+The firmware [type table](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lms2012/Linux_AM1808/sys/settings/typedata.rcf)
+shows NXT touch (1) and EV3 touch (16) have opposite raw polarities.
+Percentage mode normalizes them. The EV3 color sensor (29) uses reflected
+light. Brief changes between samples can be missed. These are experimental
+paths for peripherals plugged into an EV3.
+
+## Bench checks
+
+[Recorded results](README.md#what-was-verified) distinguish device telemetry
+from simulation. The public firmware source can differ from V1.09E.
+Keep the wheels raised, use low speed, keep a means of cutting power close
+and have an operator present. Stop if any result is unexpected.
+
+1. Confirm on-screen text for an empty port, then verify physical touch
+   on EV3 and NXT 53793 with a beep only. Test held at startup, release,
+   press, wrong device, unplugging and timeout. Test reflected light
+   with bright and dark surfaces, including a switch from another mode.
+2. Test Back during an active step from both a menu and PC launch. Verify
+   actual motion stops, later steps are skipped and the PC reports uncertainty.
+3. Check loss of each motor separately in a supervised stored test. Check
+   that both motors stop and the other motor cannot keep running. Repeat
+   live only after the stored tests pass.
+4. Repeat consecutive drives for 20 trials. Compare free wheel rotation
+   after both launch modes. Retest the exact rebuilt Drive2s before adding
+   any new digest to the remote allowlist.
+
+The available Education 45544-1 and Home 31313-1 sets and extra NXT sensors
+also provide future test cases. NXT light 55969, ultrasonic 53792, both
+bb0802 temperature probes, EV3 ultrasonic, gyro and infrared remain outside
+this API. Check the two temperature probes together and swap ports when
+adding support.
