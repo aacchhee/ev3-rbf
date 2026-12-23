@@ -15,13 +15,14 @@ from robot import Robot
 # Assembled from tests/reference/*.lms by EV3Basic LMSAssembler at 762f3638.
 REFERENCE = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "a05ab046a1e2a40e2fa8b30659c7d004a31c698a7dc9bc24f6a77cde9848234a",
+    "Drive2s": "8da363119d34e308fc6dcc837fd3a072e2f53f106bf9e94080af192ca7a27a1d",
     "TouchTurn": "25042196c278129685f296cd900dfe69e8593bf52234142f0067c5c8e9c5bac4",
 }
 
 
 def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
-          reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0, speeds=()):
+          reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0, speeds=(),
+          counts=lambda index, ms: ms, lost_after_stop=None):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
@@ -41,6 +42,7 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
     events = []
     now = 12345
     moving = False
+    released_at = None
     mode = chain(modes, repeat(0))
     busy = chain(settling, repeat(0))
     speed_samples = chain(speeds, repeat((0, 0)))
@@ -106,7 +108,8 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             else:
                 check(16 <= port <= 19 and (mask & (1 << (port - 16))))
                 kind, current_mode = {16: 7, 17: b, 18: c, 19: 7}[port], 0
-                if moving and port == lost:
+                if (moving and port == lost) or (
+                        port == lost_after_stop and released_at is not None and now - released_at >= 100):
                     kind = 126
             memory[local()] = kind
             memory[local()] = current_mode
@@ -118,8 +121,9 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             now += events[-1][1] + clock_step
             timer = local()
             check(timer % 4 == 0 and timer + 4 <= local_size)
+            memory[timer] = now
             check(byte() == 0x86 and local() == timer)
-        elif op == 0x30:
+        elif op in (0x30, 0x3A):
             value, target = read(), byte()
             if 0x60 <= target < 0x60 + shared:
                 reply[target - 0x60] = value
@@ -131,10 +135,15 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             branch(True)
         elif op in (0x41, 0x42):
             branch(bool(read()) == (op == 0x42))
-        elif op in (0x64, 0x68, 0x6C, 0x70, 0x78, 0x7A):
+        elif op in (0x64, 0x68, 0x6C, 0x6E, 0x70, 0x78, 0x7A):
             x, y = read(), read()
-            branch({0x64: x < y, 0x68: x > y, 0x6C: x == y,
+            branch({0x64: x < y, 0x68: x > y, 0x6C: x == y, 0x6E: x == y,
                     0x70: x != y, 0x78: x >= y, 0x7A: x >= y}[op])
+        elif op == 0xB3:
+            layer, index, target = read(), read(), local()
+            check(layer == 0 and index in indexes)
+            check(target % 4 == 0 and target + 4 <= local_size)
+            memory[target] = counts(index, now - 12345)
         elif op == 0xA8:
             layer, index = read(), read()
             check(layer == 0 and index in indexes and index not in sampled)
@@ -152,6 +161,8 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             memory[local()] = int(busy_ticks > 0)
             busy_ticks -= 1
         elif op in (0xB1, 0xAE, 0xA3):
+            if op == 0xA3:
+                released_at = now
             moving = op == 0xB1
             name, n = {0xB1: ("sync", 6),
                        0xAE: ("step", 7), 0xA3: ("stop", 3)}[op]

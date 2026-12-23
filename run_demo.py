@@ -12,10 +12,9 @@ from runner import run_verified, start_once, wait_idle
 from upload import brick_id
 
 
-# Both images were run on V1.09E. Older Drive2s images are intentionally excluded.
+# The encoder-monitored Drive2s requires a fresh hardware run.
 VERIFIED = {
     "Chime": "c3e298c0554fe93a2836edd3f36a25b69021c5ba771fbf13a45daa92c38ee5d6",
-    "Drive2s": "a05ab046a1e2a40e2fa8b30659c7d004a31c698a7dc9bc24f6a77cde9848234a",
 }
 
 

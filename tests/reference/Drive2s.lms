@@ -9,11 +9,11 @@ VMTHREAD MAIN
     DATA8 kind
     DATA8 busy
     DATA32 started
-    DATA32 elapsed
-    DATA32 timer
-    DATA8 speedB
-    DATA8 speedC
-    DATA32 tacho
+    DATA32 scratch
+    DATA32 countB
+    DATA32 countC
+    DATA32 lastB
+    DATA32 lastC
     MOVE8_8 0 result
     MOVE8_8 0 portno
     MOVE8_8 73 signature
@@ -26,40 +26,64 @@ VMTHREAD MAIN
     JR_LT8 device 7 missingC
     JR_GT8 device 8 missingC
     JR_NEQ8 device kind mixed
+    OUTPUT_GET_COUNT 0 1 countB
+    OUTPUT_GET_COUNT 0 2 countC
     TIMER_READ started
+    MOVE32_32 started lastB
+    MOVE32_32 started lastC
     OUTPUT_TIME_SYNC 0 6 25 0 2000 1
 moving:
-    TIMER_WAIT 20 timer
-    TIMER_READY timer
+    TIMER_WAIT 20 scratch
+    TIMER_READY scratch
     INPUT_DEVICE GET_TYPEMODE 0 17 device mode
     JR_NEQ8 device kind lostB
     INPUT_DEVICE GET_TYPEMODE 0 18 device mode
     JR_NEQ8 device kind lostC
+    OUTPUT_GET_COUNT 0 1 scratch
+    JR_EQ32 scratch countB sameB
+    MOVE32_32 scratch countB
+    TIMER_READ lastB
+    JR checkedB
+sameB:
+    TIMER_READ scratch
+    SUB32 scratch lastB scratch
+    JR_GTEQ32 scratch 250 stallB
+checkedB:
+    OUTPUT_GET_COUNT 0 2 scratch
+    JR_EQ32 scratch countC sameC
+    MOVE32_32 scratch countC
+    TIMER_READ lastC
+    JR checkedC
+sameC:
+    TIMER_READ scratch
+    SUB32 scratch lastC scratch
+    JR_GTEQ32 scratch 250 stallC
+checkedC:
     OUTPUT_TEST 0 6 busy
     JR_FALSE busy done
-    TIMER_READ elapsed
-    SUB32 elapsed started elapsed
-    JR_GTEQ32 elapsed 2500 deadline
+    TIMER_READ scratch
+    SUB32 scratch started scratch
+    JR_GTEQ32 scratch 2500 deadline
     JR moving
 done:
     TIMER_READ started
 settle:
-    OUTPUT_READ 0 1 speedB tacho
-    OUTPUT_READ 0 2 speedC tacho
-    JR_NEQ8 speedB 0 checktime
-    JR_EQ8 speedC 0 release
+    OUTPUT_READ 0 1 device countB
+    OUTPUT_READ 0 2 mode countB
+    JR_NEQ8 device 0 checktime
+    JR_EQ8 mode 0 release
 checktime:
-    TIMER_READ elapsed
-    SUB32 elapsed started elapsed
-    JR_GTEQ32 elapsed 300 release
-    TIMER_WAIT 20 timer
-    TIMER_READY timer
+    TIMER_READ scratch
+    SUB32 scratch started scratch
+    JR_GTEQ32 scratch 300 release
+    TIMER_WAIT 20 scratch
+    TIMER_READY scratch
     JR settle
 release:
     OUTPUT_STOP 0 6 0
     MOVE8_8 1 result
-    TIMER_WAIT 800 timer
-    TIMER_READY timer
+    TIMER_WAIT 800 scratch
+    TIMER_READY scratch
     JR finish
 missingB:
     OUTPUT_STOP 0 6 0
@@ -87,6 +111,7 @@ mixed:
     JR alarm
 lostB:
     OUTPUT_STOP 0 6 0
+lostBreleased:
     MOVE8_8 2 portno
     MOVE8_8 4 result
     UI_DRAW CLEAN
@@ -95,10 +120,47 @@ lostB:
     JR alarm
 lostC:
     OUTPUT_STOP 0 6 0
+lostCreleased:
     MOVE8_8 3 portno
     MOVE8_8 4 result
     UI_DRAW CLEAN
     UI_DRAW TEXT 1 2 40 'Lost motor on C'
+    UI_DRAW UPDATE
+    JR alarm
+stallB:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 10 busy
+retryB:
+    TIMER_WAIT 50 scratch
+    TIMER_READY scratch
+    INPUT_DEVICE GET_TYPEMODE 0 17 device mode
+    JR_NEQ8 device kind lostBreleased
+    INPUT_DEVICE GET_TYPEMODE 0 18 device mode
+    JR_NEQ8 device kind lostCreleased
+    SUB8 busy 1 busy
+    JR_GT8 busy 0 retryB
+    MOVE8_8 2 portno
+    MOVE8_8 10 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'No rotation on B'
+    UI_DRAW UPDATE
+    JR alarm
+stallC:
+    OUTPUT_STOP 0 6 0
+    MOVE8_8 10 busy
+retryC:
+    TIMER_WAIT 50 scratch
+    TIMER_READY scratch
+    INPUT_DEVICE GET_TYPEMODE 0 17 device mode
+    JR_NEQ8 device kind lostBreleased
+    INPUT_DEVICE GET_TYPEMODE 0 18 device mode
+    JR_NEQ8 device kind lostCreleased
+    SUB8 busy 1 busy
+    JR_GT8 busy 0 retryC
+    MOVE8_8 3 portno
+    MOVE8_8 10 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'No rotation on C'
     UI_DRAW UPDATE
     JR alarm
 deadline:
@@ -112,7 +174,7 @@ deadline:
 alarm:
     SOUND TONE 20 262 400
     SOUND_READY
-    TIMER_WAIT 2000 timer
-    TIMER_READY timer
+    TIMER_WAIT 2000 scratch
+    TIMER_READY scratch
 finish:
 }

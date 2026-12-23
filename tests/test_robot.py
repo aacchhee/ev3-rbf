@@ -129,6 +129,54 @@ class SameLesson(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, f"step {step}: {message}"):
                 run_both(robot, mask=6, **hardware)
 
+    def test_encoder_loss_with_stale_motor_types(self, _sleep):
+        robot = Robot()
+        robot.beep()
+        robot.drive(3, speed=15)
+        robot.beep(1000)
+        for index, name in [(1, "B"), (2, "C")]:
+            for disconnected in (True, False):
+                with self.subTest(port=name, disconnected=disconnected):
+                    # V1.09E kept reporting two large motors until after release.
+                    # The bad encoder stops at 600 ms, the other keeps turning.
+                    def counts(i, ms):
+                        return 137 + (min(ms, 600) if i == index else ms)
+
+                    hardware = dict(busy_ticks=149, counts=counts,
+                                    lost_after_stop=16 + index if disconnected else None)
+                    result = bytearray(4)
+                    events = trace(robot.compile(), reply=result, **hardware)
+                    message = ("Lost motor" if disconnected else "No rotation") + " on " + name
+                    self.assertEqual(list(result), [73, 2, index + 1, 4 if disconnected else 10])
+                    self.assertEqual(events[2:], [("wait", 20)] * 43 + [
+                        ("stop", 0, 6, 0)] + [("wait", 50)] * (2 if disconnected else 10) + [
+                        ("text", message), ("tone", 20, 262, 400), ("wait", 2000)])
+                    with self.assertRaisesRegex(RuntimeError, f"step 2: {message}"):
+                        run_both(robot, mask=6, **hardware)
+
+    def test_rotation_deadline_checks_final_poll_and_rechecks_both_ports(self, _sleep):
+        robot = Robot("DA")
+        robot.drive(1, speed=-15)
+        # Both encoders freeze. Even if D is checked first, A is the lost port.
+        with self.assertRaisesRegex(RuntimeError, "step 1: Lost motor on A"):
+            run_both(robot, mask=9, counts=lambda i, ms: -42, busy_ticks=9,
+                     clock_step=5, lost_after_stop=16)
+        events = trace(robot.compile(), mask=9, counts=lambda i, ms: 0, busy_ticks=9,
+                       clock_step=5)
+        self.assertEqual(events[1:12], [("wait", 20)] * 10 + [("stop", 0, 9, 0)])
+        self.assertEqual(events[-3], ("text", "No rotation on D"))
+
+    def test_intermittent_reverse_rotation_and_fresh_baselines(self, _sleep):
+        robot = Robot()
+        robot.drive(1, speed=-10)
+        robot.wait(1)
+        robot.drive(0.1)
+        # Each encoder advances at least once per 240 ms. A long gap between
+        # drives must not count against the second drive's rotation window.
+        events, _ = run_both(robot, mask=6, busy_ticks=49,
+                             counts=lambda i, ms: -(min(ms, 1000) + i * 40) // 240)
+        self.assertEqual(events[-2:], [("stop", 0, 6, 0), ("wait", 800)])
+
     def test_reflection_waits_for_settled_mode_and_strict_threshold(self, _sleep):
         robot = Robot()
         robot.wait_for_reflection(below=35, timeout=0.6)
@@ -403,7 +451,7 @@ class SameLesson(unittest.TestCase):
 
 
 class Recording(unittest.TestCase):
-    def test_mixed_lesson_reuses_locals_and_budgets_one_final_brake(self):
+    def test_mixed_lesson_reuses_locals_and_budgets_one_final_brake_or_recheck(self):
         robot = Robot()
         for _ in range(25):
             robot.drive(1)
@@ -413,7 +461,7 @@ class Recording(unittest.TestCase):
         self.assertLessEqual(struct.unpack_from("<I", robot.compile(), 24)[0], 28)
         with patch("robot.run_lesson") as run:
             robot.run_live(fake_brick(), allow_motion=True)
-        self.assertEqual(run.call_args.args[-1], 25 * (1500 + 300 + 300 + 150) + 300)
+        self.assertEqual(run.call_args.args[-1], 25 * (1500 + 300 + 300 + 150) + 500)
 
     def test_touch_after_diagnostics(self):
         robot = Robot()

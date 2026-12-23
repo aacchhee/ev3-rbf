@@ -104,29 +104,11 @@ class Upload(unittest.TestCase):
             with self.assertRaises(ValueError):
                 transfer(fs, name, b"anything")
 
-    @patch("runner.time.sleep")
-    def test_drive_shortcut_requires_opt_in_verified_file_and_large_pair(self, _sleep):
+    def test_rebuilt_drive_awaits_hardware_approval(self):
         fs = Mock(spec=ev.FileSystem)
-        with self.assertRaises(PermissionError):
-            run_once(fs, "Drive2s")
-        fs.read_file.assert_not_called()
-        fs.read_file.return_value = b"earlier image"
-        with self.assertRaisesRegex(RuntimeError, "tested image"):
+        with self.assertRaisesRegex(ValueError, "hardware approval"):
             run_once(fs, "Drive2s", allow_motion=True)
-        fs.read_file.return_value = drive_2s()
-        fs.sensors_as_dict = {ev.PORT_B_SENSOR: 7, ev.PORT_C_SENSOR: 8}
-        with self.assertRaisesRegex(RuntimeError, "large motors"):
-            run_once(fs, "Drive2s", allow_motion=True)
-        fs.send_direct_cmd.assert_not_called()
-        fs.sensors_as_dict[ev.PORT_C_SENSOR] = 7
-        idle = b"\x40" + bytes(3)
-        fs.send_direct_cmd.side_effect = [
-            idle, b"\x10", bytes([16, 1, 0, 0, 73, 1, 0, 1]), b"\x40" + bytes(7), idle
-        ]
-        with patch("builtins.print"):
-            run_once(fs, "Drive2s", allow_motion=True)
-        self.assertIn(b"../prjs/PyRBF/Drive2s.rbf\0", fs.send_direct_cmd.call_args_list[1].args[0])
-        fs.write_file.assert_not_called()
+        self.assertFalse(fs.mock_calls)
 
     def test_verified_chime(self):
         fs = Mock(spec=ev.FileSystem)
