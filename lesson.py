@@ -32,18 +32,40 @@ def buttons(robot: Robot):
         robot.wait(0.5)
 
 
+@brick_lesson
+def touch(robot: Robot):
+    """Listen for a fresh press, including release if already held."""
+    robot.beep(440)
+    robot.wait_for_touch(port=1, timeout=5)
+    robot.beep(880, seconds=0.4)
+
+
+@brick_lesson
+def light(robot: Robot):
+    """Wait for reflected light strictly below 35 percent."""
+    robot.beep(440)
+    robot.wait_for_reflection(port=3, below=35, timeout=5)
+    robot.beep(880, seconds=0.4)
+
+
+EXAMPLES = {"buttons": buttons, "touch": touch, "light": light}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     target = parser.add_mutually_exclusive_group()
     target.add_argument("--live", type=brick_id, metavar="ID", help="play via Bluetooth")
     target.add_argument("--upload", type=brick_id, metavar="ID", help="store on the EV3")
     parser.add_argument("--drive", action="store_true", help="allow live motor actions")
-    parser.add_argument("--buttons", action="store_true", help="try the touch and loop example on 1")
+    examples = parser.add_mutually_exclusive_group()
+    for name, example in EXAMPLES.items():
+        examples.add_argument("--" + name, dest="example", action="store_const",
+                              const=name, help=example.__doc__)
     args = parser.parse_args()
     if args.drive and not args.live:
         parser.error("--drive requires --live")
     try:
-        robot = buttons() if args.buttons else lesson()
+        robot = (EXAMPLES[args.example] if args.example else lesson)()
         print(*robot.steps(), sep="\n")
         if not (args.live or args.upload):
             robot.save("Lesson.rbf")

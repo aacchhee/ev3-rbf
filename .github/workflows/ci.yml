@@ -30,6 +30,7 @@ jobs:
       - run: python -m pip check
       - run: python build.py
       - run: python lesson.py
+      - run: python rehearse.py
       - run: git diff --exit-code -- programs/
       - run: python -m unittest discover -s tests -v
       - run: python -O -m unittest discover -s tests -v
