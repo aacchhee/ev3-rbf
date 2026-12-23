@@ -1,16 +1,19 @@
 # One Python lesson, two ways to run it on the EV3
 
-Edit `lesson()` in [lesson.py](lesson.py). Each call **records a step**.
-Python runs loops on the computer and copies the steps into the lesson.
-The brick executes those steps when you launch it. The limit is 100 steps.
+Edit the decorated function in [lesson.py](lesson.py). The PC compiles it
+into a program. The EV3 reads the sensors, makes decisions and repeats
+steps, even after Bluetooth disconnects. Both launch modes use the same file.
 
 ```python
-from robot import Robot
+from robot import Robot, brick_lesson
 
-robot = Robot()
-robot.beep(523)
-robot.wait(0.1)
-robot.beep(784, seconds=0.25)
+@brick_lesson
+def lesson(robot: Robot):
+    robot.beep(523)
+    robot.wait(0.1)
+    robot.beep(784, seconds=0.25)
+
+robot = lesson()
 print(*robot.steps(), sep="\n")
 robot.save("Lesson.rbf")
 ```
@@ -31,9 +34,62 @@ automatically and skip an identical copy. Save anything you want to keep
 under another name. An interrupted write can leave a partial file. After
 a transfer error, upload again and verify before using the brick menu.
 
+## Decisions and loops on the brick
+
+Plug an EV3 or NXT touch sensor into input 1. Run `python lesson.py --buttons`
+to build this example offline. It saves `Lesson.rbf` and shows both branches.
+Add `--live $id` to play it or `--upload $id` to store it for a menu launch.
+
+```python
+@brick_lesson
+def buttons(robot: Robot):
+    for _ in range(3):
+        if robot.pressed(1):
+            robot.beep(880)
+        else:
+            robot.beep(440)
+        robot.wait(0.5)
+```
+
+Each pass checks the button again. A held button gives a high tone.
+Try this second lesson by replacing the decorated `lesson` function and
+running the same commands without `--buttons`.
+
+```python
+@brick_lesson(max_iterations=10)
+def lesson(robot: Robot):
+    while not robot.pressed(1):
+        if robot.reflection(3) < 35 and not robot.pressed(2):
+            robot.beep(660)
+        robot.wait(0.25)
+    robot.beep(880)
+```
+
+This uses two touch sensors and an EV3 color sensor. Press button 1 to
+finish. Button 2 silences the dark-surface tone. Conditions read left to
+right and skip unnecessary readings. A missing required sensor or a
+reading that stays invalid stops the lesson with a diagnostic.
+
+- Use `if`, `elif`, `else`, `and`, `or`, `not`, `break` and `continue`.
+  Compare `robot.reflection(3)` with an integer percentage using
+  `<`, `<=`, `==`, `!=`, `>=` or `>`.
+- `for _ in range(3)` repeats a block three times. `while` checks before
+  each pass. After 10 passes by default, a still-true condition ends the
+  lesson with “Loop limit reached” and skips subsequent steps.
+- Keep decorated functions in readable `.py` files. Use literal numbers
+  for arguments. Assignments, arithmetic, custom function calls and using
+  the loop index in the body are outside this first subset.
+- A preview includes both branches and numbered block ends. The limit is
+  100 preview steps and 100 action calls counting repeats and both branches.
+  See the [full limits](DESIGN.md#decisions-and-loops).
+
+The original `robot = Robot()` recording API also works. Ordinary Python
+outside a decorated function runs on the PC. Use it to calculate arguments
+or generate a fixed sequence of actions.
+
 ## Try a sensor or a drive
 
-Replace the three recorded steps inside `lesson()`, keeping `return robot`.
+Replace the three recorded steps inside `lesson(robot)`.
 Try a beep after a fresh touch on input 1. Leave the button released for
 at least one sample, then press it.
 
@@ -72,8 +128,7 @@ power within reach.
 The motors are released at the end, so the robot can roll on a slope.
 If a launch or result is uncertain, check the brick before running again.
 
-See the [API and failure rules](DESIGN.md), [bench checks](DESIGN.md#bench-checks)
-and [Claude review request](CLAUDE_AUDIT.md).
+See the [API and failure rules](DESIGN.md) and [bench checks](DESIGN.md#bench-checks).
 
 ## Reference programs
 
@@ -88,6 +143,10 @@ No firmware change or microSD card is needed.
 | [TouchTurn](programs/TouchTurn.rbf) | Separate low-level demo. After a fresh press, motor B turns once. A stalled turn times out after 40 polls. | EV3 touch sensor on 1, motor on B |
 
 ## Build and test in the cloud
+
+[GitHub Actions](.github/workflows/ci.yml) rebuilds the examples, checks
+the tracked binaries and runs both test modes on pushes and pull requests.
+The matrix covers Python 3.10–3.14 on Linux and 3.12 on Windows.
 
 Open this repository in [GitHub Codespaces](https://codespaces.new/aacchhee/ev3-rbf).
 The [dev container](.devcontainer/devcontainer.json) installs dependencies. In any
@@ -130,7 +189,23 @@ $id = Read-Host "EV3 brick ID"
 .\.venv\Scripts\python.exe upload.py Drive2s $id
 ```
 
-`info` is read-only. The reference uploader checks the local build, creates
+`info` is read-only. For a more detailed inspection, use one of these commands.
+
+```powershell
+.\.venv\Scripts\python.exe inspect_brick.py $id
+.\.venv\Scripts\python.exe inspect_brick.py $id --watch
+```
+
+Omit the ID to be prompted or add `--usb` for USB. The inspector refreshes
+the device list, signed motor speeds and rotation counts. For each sensor it
+shows the current mode, first value and unit supplied by the brick. For
+example, a color sensor in reflected-light mode shows a percentage. It shows
+a color name in color mode. The inspector leaves modes alone and never
+starts a lesson. `--watch` repeats once per second plus transport time.
+Ctrl+C ends monitoring. Use one controller at a time. Seeing a device here
+does not imply it has a lesson API.
+
+The reference uploader checks the local build, creates
 `../prjs/PyRBF` if needed and reads each file back. A different reference
 file is preserved. Move the old copy before uploading a new one. An older
 Drive2s may still have the unbounded motor wait. Retire it before testing.
@@ -151,6 +226,11 @@ The 464-byte and 516-byte versions lack encoder monitoring.
 ```
 
 ## What was verified
+
+The new decision and loop instructions have been tested offline. A comparison
+against ordinary Python exercised 1,000 sets of simulated inputs. The Buttons
+lesson and inspector still need physical tests. The earlier hardware results
+below cover the original actions and runner.
 
 Tests on a stock **V1.09E** brick with large motors on B and C used
 Bluetooth and raised wheels. Only `PyRBF/Lesson.rbf` was replaced.
@@ -198,7 +278,7 @@ included 20 successful consecutive-drive trials, a missing-motor report
 on A+D, a two-note sound lesson and an identical upload with no extra write.
 The original Chime is unchanged.
 
-All four [reference assemblies](tests/reference/) matched EV3Basic byte for
+All five [reference assemblies](tests/reference/) matched EV3Basic byte for
 byte. Tests include an [instruction trace](tests/test_programs.py), [live
 protocol checks](tests/test_robot.py) and [file transfers](tests/test_upload.py)
 over simulated channels. See [DESIGN.md](DESIGN.md) for their limits.
@@ -208,8 +288,9 @@ over simulated channels. See [DESIGN.md](DESIGN.md) for their limits.
 [rbf.py](rbf.py) uses `ev3_dc` opcodes, `LCX` constants and `LVX` local operands.
 It writes a 16-byte image header and one 12-byte VMTHREAD header, resolves
 relative jumps from the end of each displacement, and appends `OBJECT_END`.
-The builder supports one thread and 32 bytes of locals. Ordinary Python loops
-run at build time. Use `label` and `jump` to make the brick itself loop.
+The builder supports one thread and 32 bytes of locals. [The lesson reader](logic.py)
+recognizes selected Python syntax and [the compiler](robot.py) emits
+labels, comparisons, jumps and loop counters for that thread.
 Arbitrary Python source and libraries cannot run inside this VM.
 
 * [LEGO Firmware Developer Kit](https://www.lego.com/cdn/cs/set/assets/blt77bd61c3ac436ea3/LEGO_MINDSTORMS_EV3_Firmware_Developer_Kit.pdf)

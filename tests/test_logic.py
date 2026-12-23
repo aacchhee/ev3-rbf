@@ -3,6 +3,7 @@
 from contextlib import redirect_stdout
 from hashlib import sha256
 from io import StringIO
+from random import Random
 import struct
 import unittest
 from unittest.mock import patch
@@ -37,6 +38,52 @@ def approach(robot):
 
 @patch("runner.time.sleep")
 class Conditions(unittest.TestCase):
+    def test_same_choices_as_python_on_simulated_sensors(self, _sleep):
+        @brick_lesson
+        def signals(robot):
+            for _ in range(3):
+                if robot.pressed(1) and not robot.pressed(2) or robot.reflection(3) < 35:
+                    robot.beep(880)
+                    continue
+                elif robot.pressed(2) and robot.reflection(3) == 50:
+                    break
+                else:
+                    for _ in range(2):
+                        if robot.reflection(3) >= 45:
+                            robot.beep(440)
+                        else:
+                            robot.beep(550)
+            while robot.pressed(4):
+                if robot.pressed(2):
+                    break
+                robot.beep(660)
+            robot.beep(990)
+
+        class Model:
+            def __init__(self, samples):
+                self.samples = {i: iter(values) for i, values in samples.items()}
+                self.played = []
+
+            def pressed(self, port):
+                return next(self.samples[port]) >= 50
+
+            def reflection(self, port):
+                return next(self.samples[port])
+
+            def beep(self, hz):
+                self.played.append(hz)
+
+        image = signals().compile()
+        rng = Random(17)
+        for trial in range(1000):
+            samples = {i: rng.choices([0, 1, 34, 35, 45, 49, 50, 100], k=32)
+                       for i in range(1, 5)}
+            samples[4][5] = 0  # force the Python loop to terminate
+            model = Model(samples)
+            signals.__wrapped__(model)  # Python is the reference only in this test.
+            inputs = {i: (29 if i == 3 else 16, values) for i, values in samples.items()}
+            self.assertEqual(tones(trace(image, inputs=inputs)), model.played, f"trial {trial}")
+
     def test_level_at_threshold_and_join_as_final_step(self, _sleep):
         for kind in (ev.NXT_TOUCH, ev.EV3_TOUCH):
             for value, expected in [(0, 440), (49, 440), (50, 880), (100, 880)]:
@@ -192,6 +239,43 @@ class Conditions(unittest.TestCase):
 
         with self.assertRaisesRegex(RuntimeError, "Loop limit reached"):
             run_both(check(), samples=[100] * 3)
+
+    def test_nested_loop_limits_and_late_edits(self, _sleep):
+        @brick_lesson
+        def deep(r):
+            for _ in range(1):
+                for _ in range(1):
+                    for _ in range(1):
+                        for _ in range(1):
+                            for _ in range(1):
+                                r.beep()
+
+        @brick_lesson
+        def product(r):
+            for _ in range(11):
+                for _ in range(10):
+                    pass
+
+        @brick_lesson
+        def full(r):
+            for _ in range(100):
+                r.beep()
+
+        with self.assertRaisesRegex(ValueError, "4 nested loops"):
+            deep()
+        with self.assertRaisesRegex(ValueError, "100 iterations"):
+            product()
+        for limit in [True, 0, 101, 1.5]:
+            with self.assertRaisesRegex(ValueError, "max_iterations"):
+                brick_lesson(max_iterations=limit)
+        robot = full()
+        robot.beep()
+        with self.assertRaisesRegex(ValueError, "100 recorded actions"):
+            robot.compile()
+        fs = fake_brick()
+        with self.assertRaisesRegex(ValueError, "100 recorded actions"):
+            robot.run_live(fs)
+        self.assertFalse(fs.mock_calls)
 
     def test_unsupported_python_and_limits_fail_before_transfer(self, _sleep):
         @brick_lesson
