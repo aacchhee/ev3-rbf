@@ -54,8 +54,8 @@ to a PC launch. Starting a stored lesson on the brick can move it immediately.
 
 **Raise the wheels for first tests. The entire lesson can continue after
 Bluetooth disconnects**, including later drives. Use one controller. Keep a
-clear path and stay close to the brick. Ctrl-C requests a stop over a healthy
-connection. Back on the brick still needs a supervised test with this build.
+clear path and stay close to the brick. On a healthy Bluetooth link,
+Ctrl-C requests a stop. Repeated presses share that request. Keep a way to cut power within reach.
 The motors are released at the end, so the robot can roll on a slope.
 If a launch or result is uncertain, check the brick before running again.
 
@@ -128,7 +128,7 @@ To run without the PC, disconnect and use **File Navigation → PyRBF**.
 The optional reference launcher checks the stored file against the exact
 hardware-tested bytes. Chime confirms startup only, since the original
 image has no completion marker. Drive2s requires large motors on B+C and
-uses the live monitor. The older Drive2s fails the digest check.
+uses the live monitor. Only the 516-byte Drive2s tested with this revision matches the new digest.
 
 ```powershell
 .\.venv\Scripts\python.exe run_demo.py Chime $id
@@ -138,36 +138,33 @@ uses the live monitor. The older Drive2s fails the digest check.
 
 ## What was verified
 
-On a stock **V1.09E** brick over Bluetooth with large motors on B and C,
-the new live runner completed the two-note lesson. An empty input returned
-`step 1: No touch on port 1` to the PC. Screen visibility was unobserved.
-A separate sound-only run injected a Ctrl-C handler call during the first
-active monitor reply. The PC sent one program stop and confirmed an idle slot.
+Tests on a stock **V1.09E** brick with large motors on B and C used
+Bluetooth and raised wheels. Only `PyRBF/Lesson.rbf` was replaced.
+The reference launcher checks the digest of the hardware-tested bytes.
+An extra read-only command sampled signed B+C speeds after each status
+poll. These are separate samples with Bluetooth latency.
 
-In one supervised run with wheels raised, the same RBF ran **two consecutive
-0.6 s drives at 15%**. Speed telemetry showed movement in both steps. Both
-motors still reported 8% at the first completion sample, then both reached
-zero before the user slot stopped. Repeating an identical upload issued
-no additional write.
+* The new **516-byte Drive2s** ran at about 25%. The last two active speed
+  samples were 13/12% and −5/−6%. At the first completion sample (2.335 s)
+  both readings were zero. This cannot establish floor stopping distance
+  or whether the 300 ms limit was reached before the speeds settled.
+* Two software-generated SIGINT events in one sound-only monitor reply,
+  and another pair across the monitor and stop replies during a 15%
+  drive, each resulted in one guarded stop. The prior handler was restored after each run.
+  In the drive test the runner confirmed idle and zero speeds 0.58 s after
+  the first signal. These tests used Python’s `signal.raise_signal`.
+* The operator saw “No touch on port 1” and heard the low tone from both
+  the menu and PC launches with input 1 empty.
 
-Further Bluetooth checks on the same raised robot used only the Lesson
-path for uploads. An extra read-only command sampled B+C speeds after
-each status poll. The times below include Bluetooth latency.
+**Back during motion remains unverified.** The first PC test reached its
+final beep instruction and the operator heard the final beep after a menu
+launch. Keep wheels raised until both early stops have been confirmed.
+See the [bench checklist](DESIGN.md#bench-checks) for remaining checks.
 
-* **20 of 20** launches of two one-second drives at 15% showed movement on
-  both motors in both steps, then zero speed. There were no busy errors.
-* The exact rebuilt 464-byte Drive2s ran as Lesson.rbf. The speeds settled
-  near 25%, the first completion sample arrived at 2.07 s and both speeds
-  reached zero by 2.52 s. This is the new reference launcher's approved digest.
-* A Ctrl-C handler call injected about 0.45 s into a three-second drive
-  resulted in one program stop. The runner confirmed an idle user slot and
-  zero speeds by 1.13 s. The empty A+D check returned “No motor on A”
-  with no movement on B+C. The 84-byte sound lesson was restored and verified.
-
-The original three-note Chime was observed on V1.09E before this revision.
-Physical sensor readings, display visibility, menu launch, physical Back,
-motor unplugging, resistance after release, USB and Codespaces startup
-remain unverified. The reference launcher itself was tested offline.
+Earlier checks on the [previous build](https://github.com/aacchhee/ev3-rbf/pull/2)
+included 20 successful consecutive-drive trials, a missing-motor report
+on A+D, a two-note sound lesson and an identical upload with no extra write.
+The earlier 464-byte Drive2s is retired. The original Chime is unchanged.
 
 All four [reference assemblies](tests/reference/) matched EV3Basic byte for
 byte. Tests include an [instruction trace](tests/test_programs.py), [live
