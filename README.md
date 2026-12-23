@@ -55,7 +55,10 @@ to a PC launch. Starting a stored lesson on the brick can move it immediately.
 If either motor's rotation count stays unchanged for 250 ms during a drive,
 the brick releases both motors and skips later steps. Check the named cable
 for “Lost motor” and look for a jam or a loose plug for “No rotation”.
-Short drives and disconnects near the end of a drive can escape this check.
+The step preview flags drives shorter than 0.3 seconds. Each drive restarts
+the 250 ms timer, so even a series of short drives can miss a stall or a
+disconnected motor. A disconnect near the end of a longer drive can also
+go undetected.
 
 **Raise the wheels for first tests. The entire lesson can continue after
 Bluetooth disconnects**, including later drives. Use one controller. Keep a

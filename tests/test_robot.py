@@ -477,6 +477,40 @@ class Recording(unittest.TestCase):
                 robot.beep()
         self.assertEqual(len(robot.steps()), 100)
 
+    def test_short_drive_warning_uses_recorded_duration(self):
+        robot = Robot("AD")
+        robot.drive(0.2)
+        robot.drive(0.299, speed=-15)
+        robot.drive(0.2999)  # rounds to 300 ms
+        robot.drive(0.3)
+        robot.wait(0.1)
+        robot.beep()
+        image = robot.compile()
+        warning = ". Short drive. A stalled or disconnected motor may go undetected."
+        self.assertEqual(robot.steps(), [
+            "1. Drive AD at 25% for 0.2 s" + warning,
+            "2. Drive AD at -15% for 0.299 s" + warning,
+            "3. Drive AD at 25% for 0.3 s",
+            "4. Drive AD at 25% for 0.3 s",
+            "5. Wait 0.1 s",
+            "6. Beep 440 Hz at 20% for 0.15 s",
+        ])
+        self.assertEqual(robot.compile(), image)
+
+    def test_live_preview_warns_for_each_repeated_short_drive(self):
+        robot = Robot()
+        for _ in range(20):
+            robot.drive(0.24)
+        with patch("sys.argv", ["lesson.py", "--live", "001122334455", "--drive"]), \
+                patch("lesson.lesson", return_value=robot), patch("lesson.ev.FileSystem"), \
+                patch("lesson.socket.setdefaulttimeout"), patch("robot.run_lesson") as run, \
+                redirect_stdout(StringIO()) as out:
+            main()
+        self.assertEqual(out.getvalue().count("Short drive."), 20)
+        self.assertEqual(out.getvalue().splitlines()[:20], robot.steps())
+        run.assert_called_once()
+        self.assertEqual(run.call_args.args[1], robot.compile())
+
     def test_reject_drive_without_live(self):
         with patch("sys.argv", ["lesson.py", "--drive"]), redirect_stderr(StringIO()) as err:
             with self.assertRaises(SystemExit):

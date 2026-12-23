@@ -12,6 +12,7 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 
 MAX_STEPS = 100
+SHORT_DRIVE_WARNING_MS = 300  # Preview only. Allow a margin for encoder polling.
 DRIVE_GRACE_MS = 500
 BRAKE_LIMIT_MS = 300
 POLL_MS = 20
@@ -155,7 +156,10 @@ def _describe(action: _Action) -> str:
     duration = f"{action.ms / 1000:g} s"
     if isinstance(action, _Drive):
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
-        return f"Drive {letters} at {action.speed}% for {duration}"
+        description = f"Drive {letters} at {action.speed}% for {duration}"
+        if action.ms < SHORT_DRIVE_WARNING_MS:
+            description += ". Short drive. A stalled or disconnected motor may go undetected."
+        return description
     if isinstance(action, _Beep):
         return f"Beep {action.hz} Hz at {action.volume}% for {duration}"
     return f"Wait {duration}"
