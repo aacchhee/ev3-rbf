@@ -21,11 +21,14 @@ class Result(IntEnum):
     TOUCH_TIMEOUT = 7
     NO_COLOR = 8
     LIGHT_TIMEOUT = 9
+    NO_ROTATION = 10
 
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
-        if self in (Result.NO_MOTOR, Result.LOST_MOTOR):
+        if self in (Result.NO_MOTOR, Result.LOST_MOTOR, Result.NO_ROTATION):
             motor = "ABCD"[port - 1]
+            if self == Result.NO_ROTATION:
+                return f"No rotation on {motor}"
             return f"No motor on {motor}" if self == Result.NO_MOTOR else f"Lost motor on {motor}"
         return {
             Result.MIXED: "Motor types differ",

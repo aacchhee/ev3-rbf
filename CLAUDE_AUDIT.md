@@ -1,22 +1,32 @@
-# Claude re-review of the EV3 lesson runner
+# Focused re-review of the EV3 stop and brake fixes
 
-Review the draft from `codex/lesson-runner` into `codex/dual-mode-api` in
-`aacchhee/ev3-rbf`. **Post one review summary on that draft**, including
-the reviewed head SHA. Use inline comments for specific defects and keep
-follow-up discussion on the new pull request. Keep all material private.
-If you cannot post, say so explicitly. Leave code, branches, merge state,
-hardware and firmware unchanged. Run offline checks only.
+Review the draft from `codex/braking-and-cancellation` into
+`codex/lesson-runner` in `aacchhee/ev3-rbf`. Compare with `997898f`.
+**Post your review on this new draft** with the head SHA. Keep follow-up
+discussion in this private repo. Use offline checks only. Leave code,
+branches, merge state, hardware and firmware unchanged.
 
-Read the [original audit](https://github.com/aacchhee/ev3-rbf/pull/1#pullrequestreview-6480621775),
-[execution decision](https://github.com/aacchhee/ev3-rbf/pull/1#issuecomment-7995397176),
-[remaining decisions](https://github.com/aacchhee/ev3-rbf/pull/1#issuecomment-7995457873)
-and [Codex assessment](https://github.com/aacchhee/ev3-rbf/pull/1#issuecomment-7995598062).
-Compare against `f3d0c68`. Check the implementation independently of
-the test interpreter and the author's bench notes.
+Read [the PR #2 audit](https://github.com/aacchhee/ev3-rbf/pull/2#pullrequestreview-6481223341)
+and [the response](https://github.com/aacchhee/ev3-rbf/pull/2#issuecomment-7996821711).
+Focus on the two remaining blockers and regressions in this diff.
 
-## Reproduce
+1. **Cancellation.** Trace two Ctrl-C events in one Bluetooth reply and
+   across monitor, guarded stop and idle confirmation. Inspect the actual
+   direct command, including branch offsets, a slot that has already stopped,
+   a missing or wrong signature, startup, invalid results and a lost reply.
+   Can this stop an unrelated program, miss a requested stop, replay an
+   uncertain command or leave the signal handler installed?
+2. **Final brake.** Check both configured outputs, signed readings, timer and
+   local alignment. Trace immediate zero, one motor still moving, 300 ms
+   with nonzero readings, a trailing step, consecutive drives, loss and
+   deadline faults. Check that release precedes result publication and
+   faults bypass settling. Verify the rebuilt Drive2s reference and digest.
+3. **Evidence.** Revisit the four surviving mutations. Compare the
+   timestamped bench log on the PR with the claims. Separate software
+   SIGINT from physical keys, and reported speed from wheel resistance and
+   stopping distance. Identify only checks still needed for merge.
 
-In a disposable checkout with requirements installed, run these offline.
+In a disposable checkout with requirements installed, run these checks.
 
 ```sh
 python lesson.py
@@ -26,30 +36,7 @@ python -O -m unittest discover -s tests -v
 git diff --exit-code -- programs/
 ```
 
-## Questions for this review
-
-1. For each original finding 1–9 and each decision 1–6, what is fixed,
-   still open or waiting for physical evidence? Check whether the saved
-   bytes reach the user slot unchanged. Trace Back, a missed result, a
-   failed launch, Ctrl-C during a reply, socket timeout and no replay.
-2. Inspect the actual VM operands and jumps. Check a busy bit that never
-   clears, loss of either motor, matching types, both signs of residual
-   speed, A+D, back-to-back drives and release on every relevant exit.
-   Can any fault start a later step or leave an output powered?
-3. Probe the upload boundary. Check A → B → B, a partial transfer, read-back
-   mismatch, larger files, preservation of other files and the limits of
-   using a single name. Check that the Drive2s shortcut rejects the old
-   digest and requires explicit motion consent and two large motors.
-4. Inspect the result protocol and test a false success. Check port,
-   step, message and terminal timing on the brick and PC. Separate firmware
-   assumptions from observed V1.09E results in [README.md](README.md).
-5. Compare touch bytes before and after the sensor refactor (`d18d678`
-   versus `7ab32f5`). Check mode changes, invalid values, 49/50, three
-   samples at 0.25 s, NXT polarity and the strict reflected-light threshold.
-   Evaluate recording, step limits, warnings and API clarity for beginners.
-
-Lead with **Proceed**, **Revise first** or **Redesign**. Separate merge
-blockers, outstanding bench checks and optional improvements. Give file and
-line, a reproducible failure, supporting evidence, the smallest correction
-and a regression test for each significant finding. List commands actually
-run and any remaining uncertainty. Keep the re-review on this draft.
+Give a verdict for A and B, the commands you ran and any remaining bench
+requirements. For each blocking defect cite the file and line, a reproducible
+case, the smallest fix and a test. Use one summary and inline findings as
+needed. Leave hardware checks to the operator.

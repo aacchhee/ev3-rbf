@@ -46,7 +46,10 @@ Python `if` condition. A failed wait ends the whole lesson on the brick.
 ## Compilation and transfer
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via
-[Program](rbf.py). Per-lesson locals are reused and aligned. Each step
+[Program](rbf.py). Per-lesson locals are reused and aligned. A mixed lesson uses 28 of
+32 short local bytes. Each drive initializes its own counts and timestamps.
+Sensor waits borrow three drive locals. The timer doubles as a temporary
+DATA32 outside `TIMER_WAIT` / `TIMER_READY` pairs. Each step
 updates the step number in globals. Fault handlers are shared by code and
 port. User programs include `OBJECT_END`. The firmware supplies that
 terminator for the short control commands.
@@ -68,13 +71,38 @@ These checks cannot reserve the slot or file against another client.
 
 ## Motion and cancellation
 
-Each drive reads the motor type at both ports before issuing
-`OUTPUT_TIME_SYNC` with steering zero and braking requested. Every 20 ms
-plus VM overhead, the program rechecks both types and tests the pair's busy
-bits. A changed type or a busy pair at or beyond requested duration + 500 ms
-jumps to a fault. The deadline uses elapsed brick time. The program issues
-`OUTPUT_STOP` for both motors with brake off before reporting any fault or
-finishing normally. A brake can remain applied between steps.
+Each drive checks both motor types, samples both encoder counts, then
+issues `OUTPUT_TIME_SYNC` with steering zero and braking requested.
+Every 20 ms plus VM overhead, it checks both types and counts before
+testing the busy bits, including the last poll. A changed type, a count
+unchanged for 250 ms, or a busy pair at or beyond the requested duration
+plus 500 ms triggers a fault. Timers use elapsed brick time. Faults skip
+normal settling and immediately issue `OUTPUT_STOP` for both motors with
+brake off. The wheels can coast.
+
+[On V1.09E](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7998116901),
+`GET_TYPEMODE` continued to report a disconnected motor until after release.
+`OUTPUT_GET_COUNT` reads the [cumulative encoder count](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/c_output/source/c_output.c#L1779-L1796).
+Either direction of change resets that motor's timer. After a count
+stops changing, the program releases the pair first, then rechecks both
+types up to ten times at 50 ms intervals. A changed type reports
+`Lost motor on B` (or the corresponding port). Otherwise the first
+frozen encoder reports `No rotation on B` (or its port). Both paths
+skip all later steps.
+
+The 250 ms window is provisional. Short drives, losses near the end
+of a drive or intermittent counts can evade it. Very slow or obstructed
+motors can trigger it with both cables connected. The program checks
+encoder activity only during a drive and cannot detect wheel slip.
+
+On normal completion of a lesson containing motion, the timed command’s
+brake stays active while the VM samples both configured motor speeds.
+It releases the pair when both report zero in one poll or at the first
+poll at or beyond 300 ms of elapsed brick time, then publishes success.
+Polls are 20 ms apart plus VM overhead. This check runs once, after all
+actions, including any trailing sound or wait. It adds no delay between
+consecutive drives. The [driver’s stop functions](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/d_pwm/Linuxmod_AM1808/d_pwm.c#L1412-L1437)
+can reset the speed field, so both samples come before the release command.
 
 The [motor driver](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/d_pwm/Linuxmod_AM1808/d_pwm.c#L2283-L2317)
 motivates checking both ports and bounding the wait. Firmware detection
@@ -84,21 +112,44 @@ release. Timing does not determine distance.
 
 **A disconnected PC leaves the entire lesson on the EV3.** The live runner
 polls at approximately 50 ms plus transport latency. Its deadline includes
-the sum of action budgets and drive grace periods, 100 ms per step, 20%
-slack and five extra seconds. Socket reads may outlast that deadline.
-The CLI sets a five-second Bluetooth socket timeout. Library callers should
-set a finite timeout before opening a fresh connection in a `with` block.
-The live path is tested over Bluetooth. USB reads in the pinned ev3_dc
-release can block indefinitely.
+the sum of action budgets and drive grace periods, one 500 ms allowance
+for either the final brake or port rechecks in a moving lesson, 100 ms per
+step, 20% slack and five extra seconds. Socket reads may outlast that
+deadline. The CLI sets a five-second
+Bluetooth socket timeout. Library callers must set a positive finite timeout
+before opening a fresh Bluetooth connection in a `with` block. The check
+reads the connected socket on pinned ev3_dc 0.9.10.2 because it exposes no
+public timeout getter. USB reads can still block indefinitely.
 
-On deadline or Ctrl-C with a healthy link, the PC checks for a running
-lesson, requests `PROGRAM_STOP` and checks the slot and selected motors
-for idle. With the default signal handler on the main thread, the first
-Ctrl-C during a Bluetooth command waits for the reply so ev3_dc can release
-its lock. A second interrupt can abort the exchange. On a transport error,
-discard the connection. A failed read can leave ev3_dc's lock held.
-There is no automatic retry or stop on that connection. Check the brick
-directly before another launch.
+With the default SIGINT handler on the main thread, a Bluetooth launch
+captures Ctrl-C as a request. Further presses during monitoring, cancellation
+and idle confirmation set the same flag. They cannot interrupt an exchange
+while ev3_dc holds its lock. The prior handler is restored on exit. Custom
+handlers retain their own semantics. Ctrl-C before launch cancels without
+starting a lesson when detected before dispatch. A request during the
+final idle check of a successful run raises `KeyboardInterrupt` after
+restoring the handler. This breaks a caller's loop without sending a
+redundant stop. An existing error still propagates.
+
+On cancellation, deadline or an inconsistent terminal marker from a
+recognized lesson, the PC sends one direct command. It reads user-slot
+status, checks the signature and conditionally executes `PROGRAM_STOP`.
+Only a running slot with signature 73 takes the stop branch. A zero signature
+while running means that branch was skipped. The runner allows one more
+check after 50 ms for a thread that has just started. A different signature
+leaves the slot untouched. After cancellation the PC polls the stopped
+slot and selected motors for up to two seconds, plus transport latency.
+A clear busy flag and zero speeds confirm idle. If the slot stays stopped
+but activity persists, the error reports the busy state or motion and
+the last signed speed readings. A lost reply or a slot that becomes active
+again leaves the stop unconfirmed. These checks send only reads. Entry
+and normal completion retain the 500 ms settling window and refuse a
+busy pair immediately.
+
+A failed exchange can leave ev3_dc's lock held. Discard that connection.
+There is no automatic launch replay, second stop after a lost reply or
+automatic reconnection. A new connection cannot identify a specific run
+by this shared signature. Check the brick directly before another launch.
 
 ## Completion and diagnostics
 
@@ -116,8 +167,8 @@ The monitor therefore needs evidence from the running lesson.
 
 At success the brick publishes 1 and waits 800 ms. Failures publish
 a distinct code for missing motor, mismatched pair, lost motor, deadline,
-missing touch, touch timeout, missing color or light timeout. The brick
-draws the corresponding text, plays a 262 Hz tone for 400 ms and waits
+missing touch, touch timeout, missing color, light timeout or no rotation.
+The brick draws the corresponding text, plays a 262 Hz tone for 400 ms and waits
 two seconds. These intervals also apply to a standalone launch.
 
 The PC reports success only after observing the final step's success
@@ -146,18 +197,29 @@ from simulation. The public firmware source can differ from V1.09E.
 Keep the wheels raised, use low speed, keep a means of cutting power close
 and have an operator present. Stop if any result is unexpected.
 
-1. Confirm on-screen text for an empty port, then verify physical touch
-   on EV3 and NXT 53793 with a beep only. Test held at startup, release,
-   press, wrong device, unplugging and timeout. Test reflected light
-   with bright and dark surfaces, including a switch from another mode.
-2. Test Back during an active step from both a menu and PC launch. Verify
-   actual motion stops, later steps are skipped and the PC reports uncertainty.
-3. Check loss of each motor separately in a supervised stored test. Check
-   that both motors stop and the other motor cannot keep running. Repeat
-   live only after the stored tests pass.
-4. Compare free wheel rotation after both launch modes. The 20 live
-   consecutive-drive trials passed on raised wheels. Zero speed alone
-   does not establish whether a brake remains applied.
+The operator verified the empty-port warning and the curved-arrow Back
+button from both the menu and PC. On both runs Back stopped motion and
+skipped the high tone. On the PC, a stopped slot during the drive produced
+unconfirmed completion. See the [raw log](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7997217564).
+
+After an initial false success, [separate B and C unplug tests](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7998116901)
+passed from the menu. Start with both motors connected and unplug one
+at the brick while the wheels are turning. Verify that the other motor
+stops, the lost port is correct and the high final tone is skipped.
+The operator also [compared wheel resistance and tested physical Ctrl+C](https://github.com/aacchhee/ev3-rbf/pull/3#issuecomment-7998278497).
+The repeated keyboard trial recorded two handler calls and one stop.
+
+Follow-up checks outside this raised-wheel session include the following.
+
+1. Assess stopping distance on a clear, level floor with and without a
+   trailing beep. Zero reported speed cannot prove release or distance.
+2. Compare the rotation threshold across speeds, loads and motor types.
+   Only large B+C motors at 15% and 25% were used with the new image.
+   The connected-motor no-rotation fallback and live loss diagnostics
+   have offline coverage. Physical unplug tests used menu launches.
+3. Verify physical EV3 and NXT 53793 touch with a beep only. Test held at
+   startup, release, press, wrong device, unplugging and timeout. Check
+   EV3 reflected light with bright and dark surfaces and a mode switch.
 
 The available Education 45544-1 and Home 31313-1 sets and extra NXT sensors
 also provide future test cases. NXT light 55969, ultrasonic 53792, both

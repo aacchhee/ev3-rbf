@@ -6,7 +6,7 @@ from unittest.mock import Mock, call, patch
 
 import ev3_dc as ev
 
-from build import chime, drive_2s
+from build import EXAMPLES, chime, drive_2s
 from robot import Robot
 from run_demo import run_once
 from upload import brick_id, transfer
@@ -66,14 +66,17 @@ class Upload(unittest.TestCase):
         self.assertEqual(sent[-1], b"\x95\x02" + struct.pack("<H", len(data) - 1012))
 
     def test_existing_file_is_preserved(self):
-        fs = Mock(spec=ev.FileSystem)
-        fs.list_dir.return_value = (("PyRBF",), (("Chime.rbf", 1, ""),))
-        fs.read_file.return_value = b"other program"
-        with self.assertRaises(FileExistsError):
-            transfer(fs, "Chime", chime())
-        fs.read_file.return_value = chime()
-        transfer(fs, "Chime", chime())
-        fs.write_file.assert_not_called()
+        for name, make in EXAMPLES.items():
+            with self.subTest(name=name):
+                fs = Mock(spec=ev.FileSystem)
+                fs.list_dir.return_value = (("PyRBF",), ((f"{name}.rbf", 1, ""),))
+                fs.read_file.return_value = b"other program"
+                with self.assertRaises(FileExistsError):
+                    transfer(fs, name, make())
+                fs.read_file.return_value = make()
+                transfer(fs, name, make())
+                fs.write_file.assert_not_called()
+                fs.del_file.assert_not_called()
 
     def test_bad_read_back(self):
         fs = Mock(spec=ev.FileSystem)

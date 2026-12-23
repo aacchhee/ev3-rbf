@@ -13,7 +13,11 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 MAX_STEPS = 100
 DRIVE_GRACE_MS = 500
+BRAKE_LIMIT_MS = 300
 POLL_MS = 20
+NO_ROTATION_MS = 250
+RECHECK_MS = 50
+RECHECK_POLLS = 10
 
 
 @dataclass(frozen=True)
@@ -86,7 +90,7 @@ class Robot:
         self._record(_Wait(_ms(seconds)))
 
     def drive(self, seconds: float, *, speed: int = 25) -> None:
-        """Drive straight at a signed speed percentage and brake when time expires."""
+        """Drive straight at a signed speed percentage. Brake at expiry, release at exit."""
         if type(speed) is not int or not 1 <= abs(speed) <= 100:
             raise ValueError("speed must be a nonzero integer from -100 to 100")
         self._record(_Drive(speed, _ms(seconds), self._ports))
@@ -131,6 +135,9 @@ class Robot:
         image = _compile(actions)
         # Include every sensor poll, motor deadline, VM scheduling slack and fault display.
         budget_ms = sum(_duration(a) for a in actions)
+        if ports:
+            # The final brake and the post-release fault check are exclusive.
+            budget_ms += max(BRAKE_LIMIT_MS, RECHECK_MS * RECHECK_POLLS)
         run_lesson(brick, image, ports, len(actions), budget_ms)
 
 
@@ -174,11 +181,19 @@ class _Lesson:
             self.device, self.mode = p.local(), p.local()
         drive = next((a for a in actions if isinstance(a, _Drive)), None)
         if drive:
+            self.ports = drive.ports
             self.mask = drive.ports[0] | drive.ports[1]
             self.kind, self.busy = p.local(), p.local()
-            self.start, self.elapsed = p.local(4), p.local(4)
+            self.start, self.elapsed = p.local(4), p.timer_local()
+            self.counts = p.local(4), p.local(4)
+            self.changed = p.local(4), p.local(4)
         if any(isinstance(a, _SensorWait) for a in actions):
-            self.ticks, self.reading, self.armed = p.local(), p.local(), p.local()
+            if drive:
+                # Sensor waits and drives never overlap. The next drive rewrites
+                # all three values, including the full DATA32 start time.
+                self.ticks, self.reading, self.armed = self.kind, self.busy, self.start
+            else:
+                self.ticks, self.reading, self.armed = p.local(), p.local(), p.local()
         p.emit(ev.opMove8_8, Result.ACTIVE, ev.GVX(3))
         p.emit(ev.opMove8_8, 0, ev.GVX(2))
         p.emit(ev.opMove8_8, MAGIC, ev.GVX(0))
@@ -213,7 +228,11 @@ class _Lesson:
                 p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
 
         moving, done = f"moving_{step}", f"done_{step}"
+        for port, count in zip(action.ports, self.counts):
+            p.emit(ev.opOutput_Get_Count, 0, port.bit_length() - 1, count)
         p.emit(ev.opTimer_Read, self.start)
+        for last in self.changed:
+            p.emit(ev.opMove32_32, self.start, last)
         p.emit(ev.opOutput_Time_Sync, 0, self.mask, action.speed, 0, action.ms, 1)
         p.label(moving)
         p.wait(POLL_MS)
@@ -222,6 +241,22 @@ class _Lesson:
                    self.device, self.mode)
             p.jump(ev.opJr_Neq8, self.fault(Result.LOST_MOTOR, port.bit_length()),
                    self.device, self.kind)
+        # GET_TYPEMODE can remain stale throughout a disconnected drive.
+        # Check each encoder independently, including the final busy poll.
+        for port, count, last in zip(action.ports, self.counts, self.changed):
+            index = port.bit_length() - 1
+            same, checked = f"same_{step}_{index}", f"checked_{step}_{index}"
+            p.emit(ev.opOutput_Get_Count, 0, index, self.elapsed)
+            p.jump(ev.opJr_Eq32, same, self.elapsed, count)
+            p.emit(ev.opMove32_32, self.elapsed, count)
+            p.emit(ev.opTimer_Read, last)
+            p.jump(ev.opJr, checked)
+            p.label(same)
+            p.emit(ev.opTimer_Read, self.elapsed)
+            p.emit(ev.opSub32, self.elapsed, last, self.elapsed)
+            p.jump(ev.opJr_Gteq32, self.fault(Result.NO_ROTATION, index + 1),
+                   self.elapsed, NO_ROTATION_MS)
+            p.label(checked)
         p.emit(ev.opOutput_Test, 0, self.mask, self.busy)
         p.jump(ev.opJr_False, done, self.busy)
         p.emit(ev.opTimer_Read, self.elapsed)
@@ -270,12 +305,49 @@ class _Lesson:
         p.jump(ev.opJr, self.fault(sensor.timeout, port + 1))
         p.label(done)
 
+    def settle(self) -> None:
+        """Retain TIME_SYNC's brake until both speeds settle or the limit expires."""
+        p = self.p
+        left, right, tacho = self.device, self.mode, self.counts[0]
+        # OUTPUT_STOP (even with brake on) can clear the reported speed.
+        # Sample before issuing a stop, and only at normal lesson completion.
+        p.emit(ev.opTimer_Read, self.start)
+        p.label("settle")
+        for port, speed in zip(self.ports, (left, right)):
+            p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, speed, tacho)
+        p.jump(ev.opJr_Neq8, "check_time", left, 0)
+        p.jump(ev.opJr_Eq8, "release", right, 0)
+        p.label("check_time")
+        p.emit(ev.opTimer_Read, self.elapsed)
+        p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
+        p.jump(ev.opJr_Gteq32, "release", self.elapsed, BRAKE_LIMIT_MS)
+        p.wait(POLL_MS)
+        p.jump(ev.opJr, "settle")
+        p.label("release")
+
     def release(self) -> None:
         if self.mask:
             self.p.emit(ev.opOutput_Stop, 0, self.mask, 0)
 
+    def recheck_ports(self, label: str) -> None:
+        """After releasing the pair, allow the firmware to identify a lost cable."""
+        p = self.p
+        retry = label + "_recheck"
+        p.emit(ev.opMove8_8, RECHECK_POLLS, self.busy)
+        p.label(retry)
+        p.wait(RECHECK_MS)
+        for port in self.ports:
+            p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
+                   self.device, self.mode)
+            lost = self.faults[Result.LOST_MOTOR, port.bit_length()]
+            p.jump(ev.opJr_Neq8, lost + "_released", self.device, self.kind)
+        p.emit(ev.opSub8, self.busy, 1, self.busy)
+        p.jump(ev.opJr_Gt8, retry, self.busy, 0)
+
     def finish(self) -> bytes:
         p = self.p
+        if self.mask:
+            self.settle()
         self.release()
         p.emit(ev.opMove8_8, Result.DONE, ev.GVX(3))
         p.wait(SUCCESS_MS)
@@ -284,6 +356,10 @@ class _Lesson:
             for (code, port), label in self.faults.items():
                 p.label(label)
                 self.release()
+                if code == Result.LOST_MOTOR:
+                    p.label(label + "_released")
+                if code == Result.NO_ROTATION:
+                    self.recheck_ports(label)
                 p.emit(ev.opMove8_8, port, ev.GVX(2))
                 p.emit(ev.opMove8_8, code, ev.GVX(3))
                 message = code.message(port).encode("ascii")
