@@ -7,16 +7,16 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from models import COMMUNITY_PROFILES, KINDS, PROFILES, STANDARD_MODELS
+from models import BONUS_MODELS, COMMUNITY_PROFILES, KINDS, PROFILES, STANDARD_MODELS
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
 from vm_trace import trace
 
 
-COLLECTIONS = {"sets": STANDARD_MODELS, "community": COMMUNITY_PROFILES,
-               "ev3lessons": COMMUNITY_PROFILES}
-SINGLE_KEY = {"wytch3", "porter", "flipper-sumo"}
+COLLECTIONS = {"sets": STANDARD_MODELS, "community": {**COMMUNITY_PROFILES, **BONUS_MODELS},
+               "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS}
+SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
 
 
 @dataclass
@@ -130,8 +130,8 @@ def main():
             for name, model in COLLECTIONS[args.name].items():
                 print(f"{str(model.kit):7}  {name:17} {model.name:23} {model.ports()}")
             if args.name == "sets":
-                print("For EV3Lessons builds, use python -m examples ev3lessons.")
-            else:
+                print("Other collections include ev3lessons and robotsquare.")
+            elif args.name in ("community", "ev3lessons"):
                 print("NXT+EV3 means an EV3 conversion. These files require an EV3 brick.")
             return
         if args.name == "list":

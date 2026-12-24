@@ -14,7 +14,7 @@ python -m examples all
 
 The first command lists every name. A single example prints the simulated
 display, motor requests and any timestamped CSV rows. The last command
-rehearses all 81 scenarios. Every example uses fixed synthetic inputs
+rehearses all 90 scenarios. Every example uses fixed synthetic inputs
 from [catalog.py](catalog.py). The trace checks the emitted instructions.
 It does not predict the real position, stopping distance, balance, timing
 or tracking accuracy of a robot.
@@ -48,6 +48,10 @@ hammer variant to the 44 entries in the ev3dev2 table below. The
 Try `python -m examples enterprise-range --steps`
 for infrared proximity or `python -m examples discovery-dual --csv simulated-stripe.csv`
 for two reflected-light readings and a steering decision per row.
+
+The [12 Home bonus builds](../ROBOTSQUARE.md) add nine new scenarios.
+DINOR3X, EV3D4 and EL3CTRIC GUITAR reuse the dinosaur, droid and guitar
+programs below. List them with `python -m examples robotsquare`.
 
 Use `--csv name.csv` for **simulated** readings and `--build name.rbf`
 for a local image. Both require a new filename. The image reads real

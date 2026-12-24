@@ -2,6 +2,7 @@
 
 from models import Ev3rstorm, Gripp3r, R3ptar, Spik3r, Track3r
 from robot import brick_lesson, command
+from robotsquare import Dinor3x, Ev3d4
 
 
 class Hammer(Track3r):
@@ -67,7 +68,7 @@ claw = brick_lesson(tracks, robot=Claw, max_iterations=10)
 spinner = brick_lesson(tracks, robot=Spinner, max_iterations=10)
 hammer = brick_lesson(tracks, robot=Hammer, max_iterations=10)
 ball = brick_lesson(tracks, robot=BallArm, max_iterations=10)
-droid = brick_lesson(tracks, robot=Track3r, motors="CB", max_iterations=10)
+droid = brick_lesson(tracks, robot=Ev3d4, max_iterations=10)
 
 
 @brick_lesson(max_iterations=12)
@@ -175,7 +176,7 @@ def storm(robot):
     robot.led("off")
 
 
-@brick_lesson(max_iterations=10)
+@brick_lesson(robot=Dinor3x, max_iterations=10)
 def dinosaur(robot):
     """Change gait speed by color. The beacon opens the jaw, release closes it."""
     ticks = 0
@@ -193,9 +194,9 @@ def dinosaur(robot):
             speed = 10
         robot.log(key, shade, speed)
         if previous == 9 and key != 9:
-            robot.motor("A", degrees=45, speed=-15)
+            robot.close_jaw()
         if key == 9 and previous != 9:
-            robot.motor("A", degrees=45, speed=15)
+            robot.open_jaw()
             robot.show("Roar!")
         elif key == 5:
             robot.drive(0.2, speed=speed)

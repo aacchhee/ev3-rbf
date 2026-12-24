@@ -15,7 +15,8 @@ brick pending review and supervised testing.
 
 ```powershell
 python -m examples sets
-python -m examples community
+python -m examples ev3lessons
+python -m examples robotsquare
 python -m examples puppy --steps
 python -m examples gripp3r --steps
 python -m examples color-sorter --csv simulated-sort.csv
@@ -170,8 +171,9 @@ preview, feedback checks and release mask.
 
 ## Future read-only wiring check
 
-The inspector accepts the ten standard names and all 31 EV3Lessons
-lesson names. For example, `discovery` requires only B and C, while
+The inspector accepts the ten standard names, all 31 EV3Lessons
+lesson names and the [12 Home bonus builds](ROBOTSQUARE.md).
+For example, `discovery` requires only B and C, while
 `discovery-dual` also requires color sensors on 1 and 3. After the
 offline phase, with the project environment active and the brick ID in
 `$id`, `python inspect_brick.py $id --model puppy` would compare current
@@ -190,7 +192,5 @@ automatic model selection, upload or physical validation takes place.
 
 For a specific mechanism, [FLLCasts](https://www.fllcasts.com/materials?tag=ev3)
 filters EV3 builds by action, attachment type and competition. Check each
-parts list for expansion pieces. [Robotsquare](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/)
-collects the twelve Home bonus models. These links are for selecting
-future builds. Check port order, wheel sizes and gearing before adapting
-a lesson.
+parts list for expansion pieces. The [Robotsquare guide](ROBOTSQUARE.md)
+covers all twelve Home bonus models and their offline exercises.

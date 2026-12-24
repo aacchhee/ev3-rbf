@@ -5,6 +5,7 @@ from typing import Callable
 
 from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
 from examples import ev3lessons as el
+from examples import robotsquare as sq
 from robot import Robot
 
 
@@ -29,6 +30,7 @@ ED = "robots/EDUCATOR/"
 READ = "README.rst"
 CONSOLE = "docs/console.rst"
 EV3L = "https://ev3lessons.com/en/RobotDesigns.html"
+BONUS = "https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/"
 ENTERPRISE = "https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf"
 DISCOVERY = "https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf"
 
@@ -47,6 +49,19 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),
+    "robodoz3r": Demo(sq.robodoz3r, BONUS, "One blade excursion", ir((9,))),
+    "bobb3e": Demo(sq.bobb3e, BONUS, "Check the unloaded fork", ir((9,))),
+    "ev3meg": Demo(sq.ev3meg, BONUS, "Edge following with a proximity stop",
+                   {3: (29, (45, 10, 55, 85, 45)), **ir((80, 70, 50, 26, 25))}),
+    "kraz3": Demo(sq.kraz3, BONUS, "Touch and red inhibit remote actions",
+                  {1: (16, (0,)), 3: (29, (3,)), **ir((9,))}),
+    "mr-b3am": Demo(sq.mr_b3am, BONUS, "Count feed increments for one beam",
+                    {3: (29, (70, 60, 45, 15))}, (2, 2, 2)),
+    "plott3r": Demo(sq.plott3r, BONUS, "Check three empty axes", buttons=(2,)),
+    "wack3m": Demo(sq.wack3m, BONUS, "One center paddle and a simulated hit",
+                   {1: (16, (0, 100)), **ir((80,))}, (2,)),
+    "sh3ll-game": Demo(sq.sh3ll_game, BONUS, "Trace a virtual ball through two swaps", buttons=(2, 4)),
     "enterprise": Demo(community.enterprise, ENTERPRISE, "Home base, half a rotation out and back"),
     "discovery": Demo(community.discovery, DISCOVERY, "Core base, half a rotation out and back"),
     "enterprise-range": Demo(community.enterprise_range, ENTERPRISE, "Approach using infrared proximity",
