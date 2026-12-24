@@ -494,6 +494,7 @@ class Recording(unittest.TestCase):
             "4. Drive AD at 25% for 0.3 s",
             "5. Wait 0.1 s",
             "6. Beep 440 Hz at 20% for 0.15 s",
+            "Maximum driving time: 1.099 s (up to 4 drives)",
         ])
         self.assertEqual(robot.compile(), image)
 
@@ -507,7 +508,8 @@ class Recording(unittest.TestCase):
                 redirect_stdout(StringIO()) as out:
             main()
         self.assertEqual(out.getvalue().count("Short drive."), 20)
-        self.assertEqual(out.getvalue().splitlines()[:20], robot.steps())
+        self.assertEqual(out.getvalue().splitlines()[:21], robot.steps())
+        self.assertEqual(robot.steps()[-1], "Maximum driving time: 4.8 s (up to 20 drives)")
         run.assert_called_once()
         self.assertEqual(run.call_args.args[1], robot.compile())
 

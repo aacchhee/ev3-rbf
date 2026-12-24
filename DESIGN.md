@@ -28,7 +28,7 @@ robot.save("Start.rbf")
 | `drive(seconds, speed=25)` | Straight synchronized motion. Use keyword `speed` with a signed, nonzero integer percentage from −100 to 100. |
 | `wait_for_touch(port=1, timeout=5)` | Require release below 50%, then press at or above 50%. |
 | `wait_for_reflection(port=3, below=35, timeout=5)` | First settled EV3 color reading strictly below the required `below` threshold (1–100%). |
-| `steps()` | Preview numbered steps, including both arms and block ends. |
+| `steps()` | Preview numbered steps, including both arms and block ends, with an unnumbered summary for motion. |
 | `compile()`, `save(path)` | Return RBF bytes or write them locally. Neither requires hardware. |
 | `run_live(brick, allow_motion=False)` | Verify, launch once and monitor using an open `ev3_dc.FileSystem`. Any drive requires `allow_motion=True`. |
 
@@ -86,6 +86,14 @@ retries and the extra while test. Any recorded drive requires motion opt-in
 and reserves the configured pair for the whole run, even on a path that
 skips it. The existing release and idle checks still apply to that pair.
 
+The motion summary maximizes commanded milliseconds and drive calls
+independently. A path with many short drives may take less time than one
+long drive. Each calculation works backwards from the end, chooses the
+larger reachable branch, and follows `break` and `continue` to their
+destinations within the bounded repetitions. Only the rounded drive
+durations contribute to time. Waits and fault handling affect the live
+deadline separately.
+
 ## Compilation and transfer
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via
@@ -134,10 +142,17 @@ types up to ten times at 50 ms intervals. A changed type reports
 frozen encoder reports `No rotation on B` (or its port). Both paths
 skip all later steps.
 
-The 250 ms window is provisional. Short drives, losses near the end
-of a drive or intermittent counts can evade it. Very slow or obstructed
-motors can trigger it with both cables connected. The program checks
-encoder activity only during a drive and cannot detect wheel slip.
+Inside a compiled `for` or `while`, a drive under 300 ms must also show
+at least one count change on each port. At the final poll, a last-change
+time still equal to the drive start means that motor never moved in any
+sample. The first sample follows a 20 ms wait. This check reuses the same
+fault path before a repeat, branch, exit or later action can run. It needs
+no additional locals. Each new drive starts with fresh baselines.
+
+Very short or slow moves can report no rotation even with healthy motors.
+Late losses after a count change, intermittent counts and wheel slip can
+escape detection. Outside compiled loops, including sequences recorded
+by Python on the PC, only the original 250 ms window applies.
 
 On normal completion of a lesson containing motion, the timed command’s
 brake stays active while the VM samples both configured motor speeds.

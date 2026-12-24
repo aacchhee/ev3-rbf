@@ -90,6 +90,9 @@ reading that stays invalid stops the lesson with a diagnostic.
 - A preview includes both branches and numbered block ends. There are
   limits of 100 preview steps and 100 drive calls across all repetitions.
   For example, with two drives per pass, use `max_iterations=50` or less.
+  For lessons with motors, the last line shows the maximum total driving
+  time and drive count. A 10 s drive in a loop of 100 can request 1000 s
+  of motion. Waits, braking and coasting are outside that total.
   See the [full limits](DESIGN.md#decisions-and-loops).
 
 The original `robot = Robot()` recording API also works. Ordinary Python
@@ -120,10 +123,12 @@ to a PC launch. Starting a stored lesson on the brick can move it immediately.
 If either motor's rotation count stays unchanged for 250 ms during a drive,
 the brick releases both motors and skips later steps. Check the named cable
 for “Lost motor” and look for a jam or a loose plug for “No rotation”.
-The step preview flags drives shorter than 0.3 seconds. Each drive restarts
-the 250 ms timer, so even a series of short drives can miss a stall or a
-disconnected motor. A disconnect near the end of a longer drive can also
-go undetected.
+The preview flags drives shorter than 0.3 seconds. Inside a
+`@brick_lesson` loop, each such drive must see both rotation counts
+change before it can finish successfully. Very short or slow moves can
+therefore report “No rotation” even with both cables connected. A loss
+after the last observed movement can still go undetected. Short drives
+recorded outside a brick loop each restart the 250 ms timer.
 
 **Raise the wheels for first tests. The entire lesson can continue after
 Bluetooth disconnects**, including later drives. Use one controller. Keep a
