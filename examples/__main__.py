@@ -7,7 +7,7 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from models import (BONUS_MODELS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
+from models import (BONUS_MODELS, BUILDERS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
                     PROFILES, STANDARD_MODELS, WORKSHOP)
 from outcomes import Result
 from readings import Readings, decode
@@ -16,6 +16,7 @@ from vm_trace import trace
 
 
 COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES, "workshop": WORKSHOP,
+               "builders": BUILDERS,
                "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
                "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
 SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
@@ -175,7 +176,8 @@ def main():
                 print(*run.steps, sep="\n")
             if args.name != "all":
                 for event in run.events:
-                    if event[0] in ("show", "led", "time", "step", "sync", "step_sync", "stop"):
+                    if event[0] in ("show", "led", "time", "step", "sync", "step_sync", "stop",
+                                    "pixel", "line", "clear"):
                         print("  ", *event)
                 if run.data:
                     run.data.write_csv(sys.stdout)

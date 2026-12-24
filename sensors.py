@@ -40,7 +40,9 @@ SOURCES = {
     "proximity": (_raw(ev.EV3_IR, 0, "relative", 100), 4),
     "remote": (_raw(ev.EV3_IR, 2, "button code", 11), 4),
 }
+BEACON = _raw(ev.EV3_IR, 1, "relative", 100, -25, count=2)
 GROUPS = {
+    "beacon": (BEACON, 4),
     "rgb": (_raw(ev.EV3_COLOR, 4, "raw", 1023, count=3), 3),
     "remote_channels": (_raw(ev.EV3_IR, 2, "button code", 11, count=4), 4),
 }

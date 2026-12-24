@@ -1,0 +1,15 @@
+// Encoding fixture only. Never transfer or launch this file.
+VMTHREAD MAIN
+{
+    DATA32 heading
+    DATA32 range
+    DATA16 column
+    INPUT_READEXT 0 3 0 1 18 2 heading range
+    MOVE32_16 heading column
+    UI_DRAW CLEAN
+    UI_DRAW UPDATE
+    UI_DRAW PIXEL 1 89 64
+    UI_DRAW UPDATE
+    UI_DRAW LINE 1 0 0 column 127
+    UI_DRAW UPDATE
+}

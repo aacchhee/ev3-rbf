@@ -16,7 +16,7 @@ from rbf import Program
 from recording import MAX_ROWS, Recording
 from runner import run_lesson
 from runtime import COMPARE32, Values
-from sensors import REFLECTION, SOURCES, TOUCH, Sensor
+from sensors import BEACON, REFLECTION, SOURCES, TOUCH, Sensor
 
 
 MAX_STEPS = 100
@@ -238,6 +238,10 @@ class Robot(PanelCommands):
     def remote(self, port: int = 4) -> int:
         """Infrared button code on channel one."""
         raise TypeError("use remote() inside @brick_lesson")
+
+    def beacon(self, port: int = 4) -> tuple[int, int]:
+        """Channel-one IR heading and relative range. Range -1 means no beacon."""
+        raise TypeError("use beacon() inside @brick_lesson")
 
     def remote_channels(self, port: int = 4) -> tuple[int, int, int, int]:
         """One infrared sample for all four channels."""
@@ -936,6 +940,20 @@ class _Lesson:
         p.jump(ev.opJr_Neq8, again, self.mode, sensor.mode)
         p.emit(ev.opInput_Test, 0, port, self.device)
         p.jump(ev.opJr_True, again, self.device)
+        if sensor == BEACON:
+            heading, distance = readings
+            valid = sample + "_seen"
+            p.jump(ev.opJr_Neq32, valid, distance, -2147483648)
+            p.emit(ev.opMove32_32, 0, heading)
+            p.emit(ev.opMove32_32, -1, distance)
+            p.jump(ev.opJr, sample + "_done")
+            p.label(valid)
+            p.jump(ev.opJr_Lt32, again, heading, -25)
+            p.jump(ev.opJr_Gt32, again, heading, 25)
+            p.jump(ev.opJr_Lt32, again, distance, 0)
+            p.jump(ev.opJr_Gt32, again, distance, 100)
+            p.label(sample + "_done")
+            return readings
         if sensor.raw_count:
             for value in readings:
                 p.jump(ev.opJr_Lt32, again, value, sensor.minimum)

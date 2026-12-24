@@ -5,6 +5,7 @@ from dataclasses import dataclass
 import ev3_dc as ev
 
 from logic import Expr, command
+from outcomes import Result
 
 
 COLORS = ("off", "green", "red", "orange", "green_flash", "red_flash",
@@ -18,9 +19,27 @@ class Panel:
     numbers: tuple[Expr, ...] = ()
     font: int = 0
     led: int | None = None
+    drawing: str = ""
 
     def emit(self, p, values):
-        if self.led is not None:
+        if self.drawing:
+            if self.drawing == "clear":
+                p.emit(ev.opUI_Draw, ev.CLEAN)
+            else:
+                coords = []
+                for operand, limit in zip(self.numbers, (177, 127, 177, 127)):
+                    value = values.evaluate(operand)
+                    if isinstance(value, int):
+                        coords.append(value)
+                    else:
+                        p.jump(ev.opJr_Lt32, values.fault(Result.SCREEN), value, 0)
+                        p.jump(ev.opJr_Gt32, values.fault(Result.SCREEN), value, limit)
+                        small = p.local(2)
+                        p.emit(ev.opMove32_16, value, small)
+                        coords.append(small)
+                p.emit(ev.opUI_Draw, ev.LINE if len(coords) == 4 else ev.PIXEL, 1, *coords)
+            p.emit(ev.opUI_Draw, ev.UPDATE)
+        elif self.led is not None:
             p.emit(ev.opUI_Write, ev.LED, self.led)
         elif self.label is not None:
             p.emit(ev.opUI_Draw, ev.CLEAN)
@@ -37,6 +56,25 @@ class Panel:
 
 
 class PanelCommands:
+    @command
+    def clear_screen(self):
+        self._record(Panel("Clear screen", drawing="clear"))
+
+    def _draw(self, name, *coords):
+        for value, limit in zip(coords, (177, 127, 177, 127)):
+            if not (isinstance(value, Expr) and value.op == "var"
+                    or type(value) is int and 0 <= value <= limit):
+                raise ValueError("use named values or screen coordinates in x=0..177 and y=0..127")
+        self._record(Panel(name + " " + ", ".join(map(str, coords)), numbers=coords, drawing=name))
+
+    @command
+    def pixel(self, x, y):
+        self._draw("Pixel", x, y)
+
+    @command
+    def line(self, x1, y1, x2, y2):
+        self._draw("Line", x1, y1, x2, y2)
+
     @command
     def led(self, color: str):
         """Set both status lights to a stock EV3 pattern."""

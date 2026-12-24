@@ -109,8 +109,19 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             check(1 <= key <= 5)
             put(local(), int(next(keys) == key), 1)
         elif op == 0x84:
-            check(read() == 1 and byte() == 0x84)
+            draw = read()
+            if draw in (2, 3):
+                check(read() == 1)
+                coords = tuple(read(2) for _ in range(2 if draw == 2 else 4))
+                check(all(0 <= v <= m for v, m in zip(coords, (177, 127, 177, 127))))
+                check(byte() == 0x84 and read() == 0)
+                events.append(("pixel" if draw == 2 else "line", *coords))
+                continue
+            check(draw == 1 and byte() == 0x84)
             sub = read()
+            if sub == 0:
+                events.append(("clear",))
+                continue
             if sub == 17:
                 font = read()
                 check(0 <= font <= 3 and byte() == 0x84 and read() == 5)

@@ -14,7 +14,7 @@ _DEFAULT = object()
 KINDS = {
     "pressed": "touch", "reflection": "color", "rgb": "color", "color": "color",
     "distance_mm": "ultrasonic", "angle": "gyro", "gyro_rate": "gyro",
-    "proximity": "infrared", "remote": "infrared", "remote_channels": "infrared",
+    "proximity": "infrared", "remote": "infrared", "remote_channels": "infrared", "beacon": "infrared",
 }
 
 
