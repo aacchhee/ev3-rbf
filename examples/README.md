@@ -14,7 +14,7 @@ python -m examples all
 
 The first command lists every name. A single example prints the simulated
 display, motor requests and any timestamped CSV rows. The last command
-rehearses all 56 scenarios. Every example uses fixed synthetic inputs
+rehearses all 81 scenarios. Every example uses fixed synthetic inputs
 from [catalog.py](catalog.py). The trace checks the emitted instructions.
 It does not predict the real position, stopping distance, balance, timing
 or tracking accuracy of a robot.
@@ -42,10 +42,10 @@ def measure(robot):
 
 For a standard LEGO build, use `python -m examples sets`. The
 [model guide](../MODELS.md) adds five Core lessons and a TRACK3R
-hammer variant to the 44 entries in the ev3dev2 table below. The six
-[EV3Lessons examples](community.py) use two more builds. List their
-[wiring options](../MODELS.md#enterprise-and-discovery) with
-`python -m examples community`. Try `python -m examples enterprise-range --steps`
+hammer variant to the 44 entries in the ev3dev2 table below. The
+[EV3Lessons guide](../EV3LESSONS.md) covers 31 further exercises across
+27 designs. List their wiring with `python -m examples ev3lessons`.
+Try `python -m examples enterprise-range --steps`
 for infrared proximity or `python -m examples discovery-dual --csv simulated-stripe.csv`
 for two reflected-light readings and a steering decision per row.
 

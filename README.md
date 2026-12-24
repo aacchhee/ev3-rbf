@@ -42,14 +42,15 @@ for the Education Core 45544 and Home 31313 sets. Try
 These are offline exercises. Gyro Boy uses a PC balance model and
 a sensor-only brick program.
 
-For the [Enterprise and Discovery builds](MODELS.md#enterprise-and-discovery)
-from EV3Lessons, run `python -m examples community`. Start with the bare
+Run `python -m examples ev3lessons` to list [all 27 EV3Lessons builds](EV3LESSONS.md).
+Seven NXT designs use an EV3 conversion. For the
+[Enterprise and Discovery builds](MODELS.md#enterprise-and-discovery), start with the bare
 chassis, add a range sensor or compare two color readings with
 `python -m examples discovery-dual --csv simulated-stripe.csv`.
 
 ## Explore the examples offline
 
-Start with `python -m examples` for the [catalog of 56 scenarios](examples/README.md).
+Start with `python -m examples` for the [catalog of 81 scenarios](examples/README.md).
 Each runs in memory with simulated inputs. These commands never connect
 to a brick.
 

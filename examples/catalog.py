@@ -4,6 +4,7 @@ from dataclasses import dataclass
 from typing import Callable
 
 from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
+from examples import ev3lessons as el
 from robot import Robot
 
 
@@ -27,6 +28,7 @@ TRACK = "robots/TRACK3R/"
 ED = "robots/EDUCATOR/"
 READ = "README.rst"
 CONSOLE = "docs/console.rst"
+EV3L = "https://ev3lessons.com/en/RobotDesigns.html"
 ENTERPRISE = "https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf"
 DISCOVERY = "https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf"
 
@@ -55,6 +57,38 @@ DEMOS = {
                             stripe()),
     "discovery-dual": Demo(community.discovery_dual, DISCOVERY, "Core base with two color sensors",
                            stripe()),
+    "droidbot-2": Demo(el.droidbot_2, EV3L, "Compare the two stripe edges", stripe()),
+    "cor3": Demo(el.cor3, EV3L, "Move, dip the tool and reverse", buttons=(2,)),
+    "droidbot-jr": Demo(el.droidbot_jr, EV3L, "Stop for a nearby object", ir((70, 50, 25))),
+    "homi3": Demo(el.homi3, EV3L, "Follow an edge using port 1", {1: (29, (45, 30, 10, 50, 80))}),
+    "endeavour": Demo(el.endeavour, EV3L, "Stop on range or bumper",
+                      {1: (16, (0, 0, 100)), 4: (30, (500, 400, 300))}),
+    "driving-bas3": Demo(el.driving_bas3, EV3L, "Try the front fork then reverse", buttons=(2,)),
+    "compact-bot": Demo(el.compact_bot, EV3L, "Reverse and test a large attachment", buttons=(2,)),
+    "cyberbot": Demo(el.cyberbot, EV3L, "Compare bumper and floor", {1: (1, (100,)), 3: (29, (60,))}),
+    "nxt-rov3r": Demo(el.nxt_rov3r, EV3L, "Clear either bumper",
+                      {1: (1, (0, 0, 0)), 2: (1, (0, 0, 100))}),
+    "nxtbot": Demo(el.nxtbot, EV3L, "Choose an escape by touch", {1: (1, (100,)), 2: (16, (0,))}),
+    "nxt-driving-base": Demo(el.nxt_driving_base, EV3L, "Motor travel on a converted NXT chassis"),
+    "nxt-camp-bot": Demo(el.nxt_camp_bot, EV3L, "Nudge once on Enter", buttons=(2,)),
+    "domabot": Demo(el.domabot, EV3L, "Reverse with an indicator", {1: (1, (100,))}),
+    "triple-torque": Demo(el.triple_torque, EV3L, "3 to 1 reduction and edge guard",
+                          {1: (29, (30,)), 3: (29, (20,)), 4: (30, (400,))}),
+    "simple-sugo": Demo(el.simple_sugo, EV3L, "Retreat from a bright edge",
+                        {1: (29, (20,)), 4: (29, (80,))}),
+    "sambot": Demo(el.sambot, EV3L, "Face the nearer reading", {2: (30, (350,)), 4: (30, (600,))}),
+    "four-wheel-sumo": Demo(el.four_wheel_sumo, EV3L, "Edge before range",
+                             {3: (29, (65,)), 4: (30, (400,))}),
+    "flipper-sumo": Demo(el.flipper_sumo, EV3L, "Guard the flipper with a floor reading",
+                         {3: (29, (30,)), **ir((9,))}),
+    "quadcopter": Demo(el.quadcopter, EV3L, "Mix pitch and roll on screen only",
+                       buttons=(1, 0, 3, 0, 0, 5, 0, 0, 0, 4)),
+    "wytch3": Demo(el.wytch3, EV3L, "Twirl on the beacon key", ir((9,))),
+    "seesaw": Demo(el.seesaw, EV3L, "Alternate two riders", buttons=(2,)),
+    "porter": Demo(el.porter, EV3L, "Step or steer the empty barrow", ir((5,))),
+    "im-possible-too": Demo(el.im_possible_too, EV3L, "One quarter turn of the crank", buttons=(2,)),
+    "roost3r": Demo(el.roost3r, EV3L, "Advance the linkage on proximity", ir((20,))),
+    "east3r-bunny": Demo(el.east3r_bunny, EV3L, "Twitch and flex on Enter", buttons=(2,)),
     "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
     "color-sorter": Demo(core.color_sorter, "45544", "Route a yellow piece and check the belt",
                          {1: (16, (100, 100)), 3: (29, (4,))}, (2,)),

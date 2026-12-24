@@ -48,9 +48,9 @@ class CommunityProfiles(unittest.TestCase):
             main()
         listing = out.getvalue()
         self.assertIn("OFFLINE", listing)
-        self.assertEqual({line.split()[1] for line in listing.splitlines() if line[:1].isdigit()},
-                         {base + suffix for base in ("enterprise", "discovery")
-                          for suffix in ("", "-range", "-dual")})
+        for base in ("enterprise", "discovery"):
+            for suffix in ("", "-range", "-dual"):
+                self.assertIn(base + suffix + " ", listing)
         with TemporaryDirectory() as tmp:
             csv, rbf = Path(tmp, "trace.csv"), Path(tmp, "sample.rbf")
             args = ["examples", "discovery-dual", "--steps", "--build", str(rbf), "--csv", str(csv)]

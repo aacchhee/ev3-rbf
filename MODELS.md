@@ -3,8 +3,9 @@
 The five entries for 45544 cover the [LEGO Education Core Set models
 and Robot Educator](https://education.lego.com/en-us/product-resources/mindstorms-ev3/downloads/building-instructions/).
 The five entries for 31313 are the [main Home set builds](https://www.lego.com/en-gb/product/lego-mindstorms-ev3-31313).
-[Enterprise and Discovery](#enterprise-and-discovery) are two additional
-EV3Lessons designs for the same sets. See also the [example catalog](examples/README.md).
+See the [27 EV3Lessons designs](EV3LESSONS.md) for additional builds,
+including [Enterprise and Discovery](#enterprise-and-discovery), or open
+the [example catalog](examples/README.md).
 
 **Offline development.** Every command in this section compiles a lesson
 with Python and feeds simulated inputs to its EV3 instructions. Nothing
@@ -21,8 +22,9 @@ python -m examples color-sorter --csv simulated-sort.csv
 python -m examples gyro-boy --csv simulated-balance.csv
 ```
 
-Use the name in the first column with `python -m examples`. The twelve
-[Python classes](models.py) can also be used in your own decorated lessons.
+Use the name in the first column with `python -m examples`. The
+[standard classes](models.py) and [EV3Lessons classes](ev3lessons.py)
+can also be used in your own decorated lessons.
 Read the roles on the wiring table before choosing a program. A motor
 on A can be a gripper, a leg or a steering mechanism.
 
@@ -168,7 +170,7 @@ preview, feedback checks and release mask.
 
 ## Future read-only wiring check
 
-The inspector accepts the ten standard names and all six community
+The inspector accepts the ten standard names and all 31 EV3Lessons
 lesson names. For example, `discovery` requires only B and C, while
 `discovery-dual` also requires color sensors on 1 and 3. After the
 offline phase, with the project environment active and the brick ID in

@@ -4,18 +4,10 @@ Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
 """
 
-from dataclasses import dataclass
-
-import ev3_dc as ev
-
+from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
+from model_base import BASE, KINDS, Mechanism, Model, travel
 from robot import Robot, command
 from vehicle import TwoWheelVehicle
-
-
-def _travel(degrees, maximum):
-    if type(degrees) is not int or not 1 <= abs(degrees) <= maximum:
-        raise ValueError(f"choose nonzero whole degrees up to {maximum}")
-    return abs(degrees)
 
 
 class DrivingBase(TwoWheelVehicle):
@@ -26,38 +18,7 @@ class DrivingBase(TwoWheelVehicle):
 
     @command
     def lift(self, degrees=90):
-        self.motor("A", degrees=_travel(degrees, 90), speed=15 if degrees > 0 else -15)
-
-
-class _ModularBase(TwoWheelVehicle):
-    """EV3Lessons chassis. Supply measured geometry only for distance and arc commands."""
-
-    def __init__(self, *, wheel_diameter=None, track_width=None):
-        super().__init__("BC", wheel_diameter=wheel_diameter, track_width=track_width)
-
-    @command
-    def tool(self, degrees):
-        """Move the optional front motor by signed motor degrees."""
-        self.motor("A", degrees=_travel(degrees, 180), speed=15 if degrees > 0 else -15)
-
-
-class Enterprise(_ModularBase):
-    """EV3Lessons Home build. Proximity is a relative infrared reading."""
-
-    range_sensor = "infrared"
-
-
-class Discovery(_ModularBase):
-    """EV3Lessons Education build. Ultrasonic distance is measured in mm."""
-
-    range_sensor = "ultrasonic"
-
-
-class Mechanism(Robot):
-    """A mechanism does not have a differential drive pair."""
-
-    def drive(self, *args, **kwargs):
-        raise ValueError("this build has no two-wheel drive")
+        self.motor("A", degrees=travel(degrees, 90), speed=15 if degrees > 0 else -15)
 
 
 class ColorSorter(Mechanism):
@@ -95,12 +56,12 @@ class RobotArmH25(Mechanism):
     @command
     def swivel(self, degrees):
         """Positive is away from the base switch. The gear ratio is 3 to 1."""
-        self.motor("C", degrees=3 * _travel(degrees, 160), speed=-15 if degrees > 0 else 15)
+        self.motor("C", degrees=3 * travel(degrees, 160), speed=-15 if degrees > 0 else 15)
 
     @command
     def elbow(self, degrees):
         """Positive lifts the arm. The gear ratio is 5 to 1."""
-        self.motor("B", degrees=5 * _travel(degrees, 40), speed=-15 if degrees > 0 else 15)
+        self.motor("B", degrees=5 * travel(degrees, 40), speed=-15 if degrees > 0 else 15)
 
     @command
     def grasp(self):
@@ -167,7 +128,7 @@ class R3ptar(Mechanism):
 
     @command
     def steer(self, degrees):
-        self.motor("A", degrees=_travel(degrees, 15), speed=15 if degrees > 0 else -15)
+        self.motor("A", degrees=travel(degrees, 15), speed=15 if degrees > 0 else -15)
 
     @command
     def strike(self):
@@ -191,45 +152,6 @@ class Spik3r(Mechanism):
         self.motor("D", degrees=220, speed=20)
 
 
-# The inspector checks device types. It cannot identify how a motor is mounted.
-KINDS = {
-    "large": (ev.EV3_LARGE_MOTOR,),
-    "medium": (ev.EV3_MEDIUM_MOTOR,),
-    "motor": (ev.EV3_LARGE_MOTOR, ev.EV3_MEDIUM_MOTOR),
-    "touch": (ev.EV3_TOUCH, ev.NXT_TOUCH),
-    "color": (ev.EV3_COLOR,),
-    "gyro": (ev.EV3_GYRO,),
-    "ultrasonic": (ev.EV3_ULTRASONIC,),
-    "infrared": (ev.EV3_IR,),
-}
-
-
-@dataclass(frozen=True)
-class Model:
-    kit: int
-    name: str
-    robot: type[Robot]
-    lesson: str
-    wiring: dict[str, str]
-    optional: str = ""
-
-    def ports(self):
-        return "  ".join(f"{p} {role}" + ("*" if p in self.optional else "")
-                         for p, role in self.wiring.items())
-
-    def mismatches(self, connected):
-        """Report missing or wrong devices. Ignore unused ports and absent add-ons."""
-        errors = []
-        for port, role in self.wiring.items():
-            kind = connected.get(port, 126)
-            if kind == 126 and port in self.optional:
-                continue
-            if kind not in KINDS[role]:
-                errors.append(f"{port} expects {role}")
-        return errors
-
-
-BASE = {"B": "large", "C": "large"}
 TRACKS = {"A": "medium", **BASE, "4": "infrared"}
 LEGS = {"A": "large", "C": "medium", "D": "large"}
 BODY = {"A": "medium", "B": "large", "D": "large", "4": "infrared"}
@@ -254,29 +176,5 @@ STANDARD_MODELS = {
 }
 
 
-def _community(kit, robot):
-    # A project convention. The two EV3Lessons assembly guides omit cable routing.
-    return Model(kit, robot.__name__, robot, robot.__name__.lower(),
-                 {"A": "medium", **BASE, "1": "touch", "2": "gyro",
-                  "3": "color", "4": robot.range_sensor}, "A1234")
-
-
-COMMUNITY_MODELS = {
-    "enterprise": _community(31313, Enterprise),
-    "discovery": _community(45544, Discovery),
-}
 MODELS = {**STANDARD_MODELS, **COMMUNITY_MODELS}
-
-
-def _configurations(model):
-    """Keep the two sensor configurations distinct from the bare robot."""
-    yield model
-    yield Model(model.kit, model.name + " range", model.robot, model.lesson + "-range",
-                model.wiring, "A123")
-    yield Model(model.kit, model.name + " dual", model.robot, model.lesson + "-dual",
-                {**model.wiring, "1": "color"}, "A24")
-
-
-COMMUNITY_PROFILES = {profile.lesson: profile for model in COMMUNITY_MODELS.values()
-                      for profile in _configurations(model)}
 PROFILES = {**STANDARD_MODELS, **COMMUNITY_PROFILES}
