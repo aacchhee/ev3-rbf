@@ -9,7 +9,7 @@ from dataclasses import dataclass
 import inspect
 import textwrap
 
-from sensors import REFLECTION, TOUCH, Sensor
+from sensors import GROUPS, REFLECTION, SOURCES, TOUCH, Sensor
 
 
 @dataclass(frozen=True)
@@ -24,13 +24,17 @@ class Test:
 class Expr:
     """A bounded integer expression. Sensor leaves each request one fresh sample."""
     op: str
-    value: int | str | None = None
+    value: int | str | tuple[int, ...] | None = None
     args: tuple["Expr", ...] = ()
 
     def __str__(self):
         if self.op in ("var", "int"):
             return str(self.value)
-        if self.op in ("pressed", "reflection"):
+        if self.op == "button":
+            return f"button({self.value})"
+        if self.op == "lookup":
+            return f"{self.value}[{self.args[0]}]"
+        if self.op in SOURCES:
             return f"{self.op}({self.value + 1})"
         if self.op == "neg":
             return f"(-{self.args[0]})"
@@ -39,10 +43,13 @@ class Expr:
         return f"({self.args[0]} {self.op} {self.args[1]})"
 
     def sensors(self):
-        if self.op in ("reflection", "pressed"):
-            yield REFLECTION if self.op == "reflection" else TOUCH
+        if self.op in SOURCES:
+            yield SOURCES[self.op][0]
         for arg in self.args:
             yield from arg.sensors()
+
+    def reads_input(self):
+        return self.op in SOURCES or self.op == "button" or any(a.reads_input() for a in self.args)
 
 
 @dataclass(frozen=True)
@@ -55,6 +62,14 @@ class Assign:
 @dataclass(frozen=True)
 class Log:
     names: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class SampleGroup:
+    names: tuple[str, ...]
+    sensor: Sensor
+    port: int
+    text: str
 
 
 @dataclass(frozen=True)
@@ -190,8 +205,19 @@ class _Recorder:
                 self.error(node, "use integer values from -32767 to 32767")
             return Expr("int", node.value)
         method = self.method(node)
-        if method in ("pressed", "reflection"):
-            return Expr(method, self.port(node, 1 if method == "pressed" else 3))
+        if method in SOURCES:
+            return Expr(method, self.port(node, SOURCES[method][1]))
+        if method == "button" and len(node.args) == 1 and not node.keywords:
+            key = self.number(node.args[0])
+            if type(key) is not int or not 1 <= key <= 5:
+                self.error(node, "choose a button from 1 to 5. Back is reserved")
+            return Expr("button", key)
+        if isinstance(node, ast.Subscript) and isinstance(node.value, ast.Tuple):
+            values = tuple(self.number(item) for item in node.value.elts)
+            if not 1 <= len(values) <= 16 or any(type(x) is not int or abs(x) > VALUE_LIMIT
+                                                 for x in values):
+                self.error(node, "use a tuple of 1 to 16 small integers")
+            return Expr("lookup", values, (self.expr(node.slice, depth + 1),))
         if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
             return Expr("neg", args=(self.expr(node.operand, depth + 1),))
         if isinstance(node, ast.BinOp) and type(node.op) in ARITHMETIC:
@@ -205,6 +231,19 @@ class _Recorder:
 
     def assign(self, node):
         targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+        group = self.method(node.value)
+        if group in GROUPS and len(targets) == 1 and isinstance(targets[0], ast.Tuple):
+            sensor, default = GROUPS[group]
+            names = tuple(t.id for t in targets[0].elts if isinstance(t, ast.Name))
+            if (len(names) != len(targets[0].elts) or len(names) != sensor.raw_count
+                    or len(set(names)) != len(names)
+                    or any(n in (self.name, "range", "min", "max", "abs", *self.indices)
+                           for n in names)):
+                self.error(node, f"assign {sensor.raw_count} distinct variables for {group}")
+            self.robot._record(SampleGroup(names, sensor, self.port(node.value, default),
+                                           ast.unparse(node)))
+            self.assigned.update(names)
+            return
         if len(targets) != 1 or not isinstance(targets[0], ast.Name):
             self.error(node, "assign to one variable")
         name = targets[0].id
@@ -237,7 +276,7 @@ class _Recorder:
                     self.error(node, "reflection threshold must be an integer from 0 to 100")
                 return Test(REFLECTION, self.port(node.left, 3), op, level)
             return Compare(self.expr(node.left), op, self.expr(rhs))
-        if isinstance(node, ast.Name):
+        if isinstance(node, ast.Name) or self.method(node) == "button":
             return Compare(self.expr(node), "!=", Expr("int", 0))
         self.error(node, f"use {self.name}.pressed(1) or a comparison like "
                          f"{self.name}.reflection(3) < 35")
@@ -251,7 +290,7 @@ class _Recorder:
         if self.literal(node):
             return self.number(node)
         expr = self.expr(node)
-        if any(expr.sensors()):
+        if expr.reads_input():
             # Evaluate reads in Python argument order, even with reordered
             # keywords. A temporary cannot collide with a Python identifier.
             key = f"drive.{name}"
@@ -278,14 +317,25 @@ class _Recorder:
         if (not inspect.isfunction(method) or not getattr(method, "__brick_command__", False)
                 or name.startswith("_") or any(kw.arg is None for kw in node.keywords)):
             self.error(node, "expected a supported robot action")
-        args = [self.drive_arg(arg, "seconds") if name == "drive" else self.number(arg)
-                for arg in node.args]
+
+        def argument(arg, key):
+            labels = {"motor": "port", "show": "label", "led": "color"}
+            if name in labels and key in (0, labels[name]) and isinstance(arg, ast.Constant):
+                return arg.value
+            if name == "show" and isinstance(key, int) and key > 0:
+                if not isinstance(arg, ast.Name):
+                    self.error(arg, "display a named lesson variable")
+                return self.expr(arg)
+            if name == "drive":
+                return self.drive_arg(arg, "seconds" if isinstance(key, int) else key)
+            return self.number(arg)
+
+        args = [argument(arg, i) for i, arg in enumerate(node.args)]
         kwargs = {}
         for kw in node.keywords:
             if kw.arg in kwargs:
                 self.error(node, f"duplicate argument {kw.arg}")
-            kwargs[kw.arg] = (self.drive_arg(kw.value, kw.arg) if name == "drive"
-                              else self.number(kw.value))
+            kwargs[kw.arg] = argument(kw.value, kw.arg)
         try:
             method(self.robot, *args, **kwargs)
         except (ValueError, TypeError, ArithmeticError) as error:

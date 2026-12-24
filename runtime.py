@@ -4,7 +4,7 @@ import ev3_dc as ev
 
 from logic import Expr, VALUE_LIMIT
 from outcomes import Result
-from sensors import REFLECTION, TOUCH
+from sensors import SOURCES
 
 
 COMPARE32 = {"<": ev.opJr_Lt32, "<=": ev.opJr_Lteq32, "==": ev.opJr_Eq32,
@@ -26,10 +26,12 @@ class Values:
         return f"value_{self.serial}"
 
     def assign(self, action):
-        source = self.evaluate(action.expr)
-        if action.name not in self.variables:
-            self.variables[action.name] = self.p.local(4)
-        self.p.emit(ev.opMove32_32, source, self.variables[action.name])
+        self.store(action.name, self.evaluate(action.expr))
+
+    def store(self, name, source):
+        if name not in self.variables:
+            self.variables[name] = self.p.local(4)
+        self.p.emit(ev.opMove32_32, source, self.variables[name])
 
     def absolute(self, source):
         result, done = self.p.local(4), self.label()
@@ -48,8 +50,16 @@ class Values:
             return expr.value
         if op == "var":
             return self.variables[expr.value]
-        if op in ("reflection", "pressed"):
-            raw = self.sample(TOUCH if op == "pressed" else REFLECTION, expr.value, self.label())
+        if op == "button":
+            key, result = p.local(), p.local(4)
+            p.emit(ev.opUI_Button, ev.PRESSED, expr.value, key)
+            p.emit(ev.opMove8_32, key, result)
+            return result
+        if op in SOURCES:
+            sensor = SOURCES[op][0]
+            raw = self.sample(sensor, expr.value, self.label())
+            if sensor.raw_count:
+                return raw[0]
             result = p.local(4)
             if op == "reflection":
                 p.emit(ev.opMove8_32, raw, result)
@@ -64,6 +74,18 @@ class Values:
         if op == "abs":
             return self.absolute(x)
         result = p.local(4)
+        if op == "lookup":
+            # A small literal table becomes branches. No indirect memory accesses.
+            done = self.label()
+            for i, item in enumerate(expr.value):
+                next_item = self.label()
+                p.jump(ev.opJr_Neq32, next_item, x, i)
+                p.emit(ev.opMove32_32, item, result)
+                p.jump(ev.opJr, done)
+                p.label(next_item)
+            p.jump(ev.opJr, self.fault(Result.MATH))
+            p.label(done)
+            return result
         if op == "neg":
             p.emit(ev.opSub32, 0, x, result)
             return result

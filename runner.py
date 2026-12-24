@@ -71,13 +71,13 @@ def wait_idle(brick, ports: tuple[int, ...], *, after_cancel: bool = False) -> N
     p = Program()
     p.emit(ev.opProgram_Info, ev.GET_STATUS, ev.USER_SLOT, ev.GVX(0))
     if ports:
-        p.emit(ev.opOutput_Test, 0, ports[0] | ports[1], ev.GVX(1))
+        p.emit(ev.opOutput_Test, 0, sum(set(ports)), ev.GVX(1))
         tacho = p.local(4)
         for i, port in enumerate(ports):
             p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, ev.GVX(2 + i), tacho)
     deadline = time.monotonic() + (2.0 if after_cancel else 0.5)
     while True:
-        reply = _send(brick, p, 4 if ports else 1)
+        reply = _send(brick, p, 2 + len(ports) if ports else 1)
         if reply[:1] != ev.STOPPED:
             raise RuntimeError("user program already active")
         if not any(reply[1:]):
@@ -85,7 +85,7 @@ def wait_idle(brick, ports: tuple[int, ...], *, after_cancel: bool = False) -> N
         if (reply[1] and not after_cancel) or time.monotonic() >= deadline:
             if not after_cancel:
                 raise RuntimeError("drive motors busy or still moving")
-            speeds = struct.unpack("<bb", reply[2:])
+            speeds = struct.unpack(f"<{len(ports)}b", reply[2:])
             readings = ", ".join(f"{'ABCD'[port.bit_length() - 1]} {speed}%"
                                  for port, speed in zip(ports, speeds))
             state = "still busy" if reply[1] else "still reporting motion"

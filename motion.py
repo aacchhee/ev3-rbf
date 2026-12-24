@@ -27,7 +27,7 @@ class Drive:
 
     speed: int | Expr
     ms: int
-    ports: tuple[int, int]  # left, right
+    ports: tuple[int, ...]  # one motor, or left and right
     turn: int | Expr = 0
     degrees: int | Expr | None = None  # positive travel of the faster motor
     rotations: float | Expr | None = None
@@ -63,6 +63,8 @@ class Drive:
     def wire_turn(self) -> int:
         # Positive firmware turn makes the lower-numbered output faster.
         # Positive lesson turn makes the right wheel faster.
+        if len(self.ports) == 1:
+            return 0
         left, right = self.ports
         return -self.turn if left < right else self.turn
 
