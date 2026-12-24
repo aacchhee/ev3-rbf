@@ -14,7 +14,7 @@ python -m examples all
 
 The first command lists every name. A single example prints the simulated
 display, motor requests and any timestamped CSV rows. The last command
-rehearses all 44 scenarios. Every example uses fixed synthetic inputs
+rehearses all 50 scenarios. Every example uses fixed synthetic inputs
 from [catalog.py](catalog.py). The trace checks the emitted instructions.
 It does not predict the real position, stopping distance, balance, timing
 or tracking accuracy of a robot.
@@ -39,6 +39,10 @@ def measure(robot):
         robot.log(mm)
         robot.wait(0.2)
 ```
+
+For a standard LEGO build, use `python -m examples sets`. The
+[model guide](../MODELS.md) adds five Core lessons and a TRACK3R
+hammer variant to the 44 entries in the ev3dev2 table below.
 
 Use `--csv name.csv` for **simulated** readings and `--build name.rbf`
 for a local image. Both require a new filename. The image reads real
@@ -79,7 +83,7 @@ python -m examples jog --port D --degrees -90 --speed 15 --steps
 In the claw example, the two consecutive 9s cause a single closing
 movement. A 0 releases the beacon. The prerecorded scenario pads unused
 slots with idle codes. Try other sequences with `tracker`, `claw`,
-`spinner`, `ball`, `droid`, `web` and `balance-remote`.
+`spinner`, `hammer`, `ball`, `droid`, `web` and `balance-remote`.
 Open [remote.html](remote.html) from a local checkout in a browser to
 compose up to ten commands with touch, mouse or keyboard.
 

@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Callable
 
-from examples import classroom as c, control, cube, interface as ui, robots as r
+from examples import classroom as c, control, core, cube, interface as ui, robots as r
 from robot import Robot
 
 
@@ -38,6 +38,18 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
+    "color-sorter": Demo(core.color_sorter, "45544", "Route a yellow piece and check the belt",
+                         {1: (16, (100, 100)), 3: (29, (4,))}, (2,)),
+    "gyro-boy": Demo(core.gyro_boy, "45544", "Sensor decisions and PC-only balancing",
+                     {1: (29, (5, 3, 3, 4, 2, 6, 3, 3, 3, 5, 5, 0)),
+                      2: (32, (0, 3, 2, -2, -3, 0, 1, 1, -1, 0, 0, 0)),
+                      4: (30, (500, 400, 310, 300, 300, 280, 250, 249, 200, 120, 400, 2550))}),
+    "puppy": Demo(core.puppy, "45544", "React to a pat and a colored treat",
+                  {1: (16, TOUCH), 4: (29, (0, 0, 0, 0, 5, 5, 0, 0, 0, 0))}),
+    "robot-arm": Demo(core.robot_arm, "45544", "Pick from the right and return by the center",
+                      {1: (16, (100, 100)), 3: (29, (50, 50, 50))}, (0, 4)),
+    "hammer": Demo(r.hammer, "31313", "TRACK3R hammer on the beacon edge", ir()),
     "color": Demo(c.color, ED + "color.py", "Identify colors on the LCD", {3: (29, (1, 5, 3, 6))}),
     "square": Demo(c.square, ED + "square.py", "Timed sides and measured turns"),
     "gyro-square": Demo(c.square_gyro, ED + "square-gyro.py", "Turn until the gyro changes by 90 degrees",

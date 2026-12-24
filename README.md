@@ -34,9 +34,17 @@ automatically and skip an identical copy. Save anything you want to keep
 under another name. An interrupted write can leave a partial file. After
 a transfer error, upload again and verify before using the brick menu.
 
+## Choose a standard EV3 robot
+
+Run `python -m examples sets` to see the [ten robot profiles](MODELS.md)
+for the Education Core 45544 and Home 31313 sets. Try
+`python -m examples puppy --steps` or `python -m examples gripp3r --steps`.
+These are offline exercises. Gyro Boy uses a PC balance model and
+a sensor-only brick program.
+
 ## Explore the ev3dev2 examples offline
 
-Start with `python -m examples` for the [catalog of 44 scenarios](examples/README.md).
+Start with `python -m examples` for the [catalog of 50 scenarios](examples/README.md).
 Each runs in memory with simulated inputs. These commands never connect
 to a brick.
 

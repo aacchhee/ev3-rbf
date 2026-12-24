@@ -1,31 +1,22 @@
 """Bounded robot adaptations. One command finishes before the next sensor poll."""
 
-from robot import Robot, brick_lesson, command
+from models import Ev3rstorm, Gripp3r, R3ptar, Spik3r, Track3r
+from robot import brick_lesson, command
 
 
-class Tracker(Robot):
-    """Channel 1 controls the tracks. Override either beacon edge for a tool."""
-
+class Hammer(Track3r):
     @command
     def engage(self):
-        self.led("orange")
-
-    @command
-    def release(self):
-        self.led("off")
-
-    @command
-    def held(self):
-        self.wait(0.1)
+        self.hammer()
 
 
-class BallArm(Tracker):
+class BallArm(Track3r):
     @command
     def engage(self):
         self.motor("A", rotations=3, speed=25)
 
 
-class Claw(Tracker):
+class Claw(Track3r):
     @command
     def engage(self):
         self.motor("A", degrees=75, speed=-20)
@@ -35,7 +26,7 @@ class Claw(Tracker):
         self.motor("A", degrees=75, speed=20)
 
 
-class Spinner(Tracker):
+class Spinner(Track3r):
     @command
     def engage(self):
         self.held()
@@ -71,11 +62,12 @@ def tracks(robot):
     robot.led("off")
 
 
-tracker = brick_lesson(tracks, robot=Tracker, max_iterations=10)
+tracker = brick_lesson(tracks, robot=Track3r, max_iterations=10)
 claw = brick_lesson(tracks, robot=Claw, max_iterations=10)
 spinner = brick_lesson(tracks, robot=Spinner, max_iterations=10)
+hammer = brick_lesson(tracks, robot=Hammer, max_iterations=10)
 ball = brick_lesson(tracks, robot=BallArm, max_iterations=10)
-droid = brick_lesson(tracks, robot=Tracker, motors="CB", max_iterations=10)
+droid = brick_lesson(tracks, robot=Track3r, motors="CB", max_iterations=10)
 
 
 @brick_lesson(max_iterations=12)
@@ -129,7 +121,7 @@ def explorer_remote(robot):
     robot.led("off")
 
 
-@brick_lesson(max_iterations=10)
+@brick_lesson(robot=Gripp3r, max_iterations=10)
 def gripper(robot):
     """Channel 4 controls the claw. A fresh touch closes it by one increment."""
     ticks = 0
@@ -140,9 +132,9 @@ def gripper(robot):
         hit = robot.pressed(1)
         robot.log(key, claw, hit)
         if claw == 2:
-            robot.motor("A", degrees=30, speed=-15)
+            robot.open_claw()
         elif claw == 1 or (hit and not previous):
-            robot.motor("A", degrees=30, speed=15)
+            robot.close_claw()
         elif 0 < key and key <= 8:
             speed = (0, 25, -25, 25, -25, 25, 25, 25, -25)[key]
             turn = (0, -100, -100, 100, 100, 0, -200, 200, 0)[key]
@@ -152,7 +144,7 @@ def gripper(robot):
         previous = hit
 
 
-@brick_lesson(max_iterations=10)
+@brick_lesson(robot=Ev3rstorm, max_iterations=10)
 def storm(robot):
     """Channel 2 selects the direction of the attachment. Touch ends the lesson."""
     robot.show("   (o)   (o)   ")
@@ -165,9 +157,9 @@ def storm(robot):
         key, tool, ch3, ch4 = robot.remote_channels(4)
         robot.log(key, tool)
         if tool != previous and (tool == 1 or tool == 3):
-            robot.motor("A", rotations=3, speed=-25)
+            robot.cycle_tool(-1)
         elif tool != previous and (tool == 2 or tool == 4):
-            robot.motor("A", rotations=3, speed=25)
+            robot.cycle_tool(1)
         elif 0 < key and key <= 8:
             speed = (0, 25, -25, 25, -25, 25, 25, 25, -25)[key]
             turn = (0, -100, -100, 100, 100, 0, -200, 200, 0)[key]
@@ -221,7 +213,7 @@ def dinosaur(robot):
         previous = key
 
 
-@brick_lesson(max_iterations=8)
+@brick_lesson(robot=R3ptar, max_iterations=8)
 def snake(robot):
     """One IR sensor alternates proximity and remote modes. No concurrent actions."""
     ticks = 0
@@ -234,23 +226,22 @@ def snake(robot):
         if distance < 30:
             if not near:
                 robot.show("Strike")
-                robot.motor("D", seconds=0.5, speed=20)
-                robot.motor("D", seconds=0.5, speed=-20)
+                robot.strike()
             near = 1
         else:
             near = 0
             if key == 1 or key == 5 or key == 6:
-                robot.motor("B", seconds=0.2, speed=20)
+                robot.slither(20)
             elif key == 2 or key == 7 or key == 8:
-                robot.motor("B", seconds=0.2, speed=-20)
+                robot.slither(-20)
             if key == 3 or key == 5 or key == 7:
-                robot.motor("A", degrees=15, speed=15)
+                robot.steer(15)
             elif key == 4 or key == 6 or key == 8:
-                robot.motor("A", degrees=15, speed=-15)
+                robot.steer(-15)
         robot.wait(0.1)
 
 
-@brick_lesson(max_iterations=10)
+@brick_lesson(robot=Spik3r, max_iterations=10)
 def scorpion(robot):
     ticks = 0
     last = 0
@@ -260,15 +251,13 @@ def scorpion(robot):
         key = robot.remote(4)
         robot.log(hit, key)
         if hit:
-            robot.motor("A", seconds=1, speed=25)
-            robot.motor("A", seconds=0.3, speed=-25)
+            robot.snap()
         if key == 5:
-            robot.motor("B", seconds=0.2, speed=30)
+            robot.crawl(30)
         elif key == 3:
-            robot.motor("B", seconds=0.2, speed=-30)
+            robot.crawl(-30)
         elif key == 9 and last != 9:
-            robot.motor("D", degrees=220, speed=-20)
-            robot.motor("D", degrees=220, speed=20)
+            robot.tail()
         else:
             robot.wait(0.1)
         last = key
