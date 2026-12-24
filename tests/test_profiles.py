@@ -47,12 +47,13 @@ ARGS = {
     "led": '"orange"', "matches": "5", "move": "0.3", "paddle": "2",
     "scan_sticker": "1", "show": '"Test"', "sort_bin": "1", "steer": "10",
     "swivel": "20", "tool": "10", "turn_to": "0", "wait": "0.2",
-    "wait_for_reflection": "below=35",
+    "wait_for_reflection": "below=35", "letter_number": "5", "print_letter": "1",
 }
 VALUES = set("""
     across_stripe angle at_edge at_home at_intersection bin_number bumped button clear_ahead
     color count_marks direction distance_mm drifted fret gyro_rate has_piece heading line_error
     matches nearest_mm obstacle_ahead on_line path_clear pressed proximity read_card ready
+    read_code letter_number
     reflection remote score_side tipping unlocked vibrating
 """.split())
 
@@ -96,7 +97,7 @@ def fixture(cls, name):
 @patch("ev3_dc.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES), 201)
+        self.assertEqual(len(PROFILES), 203)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]

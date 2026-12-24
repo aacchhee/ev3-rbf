@@ -198,7 +198,10 @@ def configure(model, *, ports=None, wheel_diameter=None, track_width=None, gear_
     if not ratio:
         raise ValueError("gear_ratio must be nonzero")
     dimensions = Geometry(wheel_diameter, track_width)
-    base = [_Bound, behavior_for(model.lesson)]
+    base = [_Bound]
+    behavior = behavior_for(model.lesson)
+    if behavior is not None:
+        base.append(behavior)
     if chassis == "differential":
         if not issubclass(original, Navigation):
             base.extend((Navigation, _Paths))

@@ -10,6 +10,7 @@ from model_base import BASE, KINDS, Mechanism, Model, travel
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
 from vehicle import TwoWheelVehicle
+from workshop import WORKSHOP
 
 
 class DrivingBase(TwoWheelVehicle):
@@ -254,8 +255,10 @@ EXAMPLE_PROFILES = {
 }
 
 
-MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS}
-PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS}
+MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS,
+          **WORKSHOP}
+PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS,
+            **WORKSHOP}
 
 
 def robot_for(name, **settings):
