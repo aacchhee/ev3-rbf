@@ -44,7 +44,9 @@ class _Scope(ast.NodeTransformer):
             if node.id == self.receiver:
                 node.id = self.name
             else:
-                return ast.copy_location(deepcopy(self.arguments[node.id]), node)
+                arg = ast.copy_location(deepcopy(self.arguments[node.id]), node)
+                arg.brick_column = node.id
+                return arg
         elif node.id not in ("range", "min", "max", "abs"):
             node.id = self.prefix + node.id
         return node
@@ -83,7 +85,7 @@ class Expander(ast.NodeTransformer):
                 or not node.args.args or node.args.posonlyargs or node.args.vararg or node.args.kwarg):
             raise ValueError("use a normal brick method with self and named parameters")
         receiver = node.args.args[0].arg
-        prefix = f"{fn.__name__}{self.calls}."
+        prefix = f"{fn.__name__}.{self.calls}."
         arguments, before = {}, []
         kwargs = {kw.arg: kw.value for kw in call.keywords}
         if None in kwargs or len(kwargs) != len(call.keywords):

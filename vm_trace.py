@@ -95,7 +95,9 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             pc += delta
             check(28 <= pc < len(image))
 
-    for _ in range(100000):
+    # Up to 100 timed actions x 500 polls, including encoder and guard branches.
+    # Keep a finite ceiling to catch bad jumps in generated images.
+    for _ in range(10_000_000):
         op = byte()
         if op == 0x0A:
             check(pc == len(image) and not sampled and opened is None)
@@ -303,4 +305,4 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
                 motion_until = now
         else:
             raise AssertionError(f"unknown opcode {op:#x} at {pc - 1}")
-    raise AssertionError("program did not terminate")
+    raise AssertionError("offline instruction budget exceeded")
