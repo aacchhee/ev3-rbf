@@ -21,16 +21,60 @@ class Test:
 
 
 @dataclass(frozen=True)
+class Expr:
+    """A bounded integer expression. Sensor leaves each request one fresh sample."""
+    op: str
+    value: int | str | None = None
+    args: tuple["Expr", ...] = ()
+
+    def __str__(self):
+        if self.op in ("var", "int"):
+            return str(self.value)
+        if self.op in ("pressed", "reflection"):
+            return f"{self.op}({self.value + 1})"
+        if self.op == "neg":
+            return f"(-{self.args[0]})"
+        if self.op in ("min", "max", "abs"):
+            return f"{self.op}({', '.join(map(str, self.args))})"
+        return f"({self.args[0]} {self.op} {self.args[1]})"
+
+    def sensors(self):
+        if self.op in ("reflection", "pressed"):
+            yield REFLECTION if self.op == "reflection" else TOUCH
+        for arg in self.args:
+            yield from arg.sensors()
+
+
+@dataclass(frozen=True)
+class Assign:
+    name: str
+    expr: Expr
+    text: str
+
+
+@dataclass(frozen=True)
+class Log:
+    names: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Compare:
+    left: Expr
+    op: str
+    right: Expr
+
+
+@dataclass(frozen=True)
 class Logic:
     op: str
-    parts: tuple["Test | Logic", ...]
+    parts: tuple["Test | Compare | Logic", ...]
 
 
 @dataclass(frozen=True)
 class Block:
     kind: str  # if, while or for
     text: str
-    condition: Test | Logic | None
+    condition: Test | Compare | Logic | None
     limit: int = 0
     has_else: bool = False
 
@@ -43,6 +87,8 @@ class Marker:
 
 COMPARISONS = {ast.Lt: "<", ast.LtE: "<=", ast.Eq: "==", ast.NotEq: "!=",
                ast.GtE: ">=", ast.Gt: ">"}
+ARITHMETIC = {ast.Add: "+", ast.Sub: "-", ast.Mult: "*", ast.FloorDiv: "//", ast.Mod: "%"}
+VALUE_LIMIT = 32767  # Even a product of two allowed values fits in a signed DATA32.
 SAMPLE_TRIES = 10
 MAX_LOOP_DEPTH = 4  # one DATA8 per level, even in lessons using 28 motor bytes
 
@@ -61,13 +107,16 @@ def command(method):
     return method
 
 
-def tests(condition):
-    """Leaves in evaluation order. Used for conservative time and size limits."""
+def condition_sensors(condition):
+    """Count all possible sensor reads, including short-circuited tests."""
     if isinstance(condition, Test):
-        yield condition
+        yield condition.sensor
+    elif isinstance(condition, Compare):
+        yield from condition.left.sensors()
+        yield from condition.right.sensors()
     elif isinstance(condition, Logic):
         for part in condition.parts:
-            yield from tests(part)
+            yield from condition_sensors(part)
 
 
 def record(function, robot, max_iterations):
@@ -96,6 +145,8 @@ class _Recorder:
         self.first = first
         self.loops = []
         self.test_count = 0
+        self.assigned = set()
+        self.indices = []
 
     def error(self, node, message):
         raise ValueError(f"lesson line {self.first + node.lineno - 1}: {message}")
@@ -127,6 +178,46 @@ class _Recorder:
             self.error(call, "choose a sensor port from 1 to 4")
         return port - 1
 
+    def expr(self, node, depth=0):
+        if depth > 16:
+            self.error(node, "split this expression across assignments")
+        if isinstance(node, ast.Name):
+            if node.id not in self.assigned or node.id in self.indices:
+                self.error(node, f"assign {node.id} before using it on every path")
+            return Expr("var", node.id)
+        if isinstance(node, ast.Constant):
+            if type(node.value) is not int or abs(node.value) > VALUE_LIMIT:
+                self.error(node, "use integer values from -32767 to 32767")
+            return Expr("int", node.value)
+        method = self.method(node)
+        if method in ("pressed", "reflection"):
+            return Expr(method, self.port(node, 1 if method == "pressed" else 3))
+        if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
+            return Expr("neg", args=(self.expr(node.operand, depth + 1),))
+        if isinstance(node, ast.BinOp) and type(node.op) in ARITHMETIC:
+            return Expr(ARITHMETIC[type(node.op)], args=(self.expr(node.left, depth + 1),
+                                                        self.expr(node.right, depth + 1)))
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name) and not node.keywords:
+            op = node.func.id
+            if op in ("min", "max", "abs") and len(node.args) == (1 if op == "abs" else 2):
+                return Expr(op, args=tuple(self.expr(arg, depth + 1) for arg in node.args))
+        self.error(node, "use integer arithmetic (+, -, *, //, %), abs, min or max")
+
+    def assign(self, node):
+        targets = node.targets if isinstance(node, ast.Assign) else [node.target]
+        if len(targets) != 1 or not isinstance(targets[0], ast.Name):
+            self.error(node, "assign to one variable")
+        name = targets[0].id
+        if name in (self.name, "range", "min", "max", "abs", *self.indices):
+            self.error(node, "choose a different variable name")
+        expr = self.expr(node.value)
+        if isinstance(node, ast.AugAssign):
+            if type(node.op) not in ARITHMETIC:
+                self.error(node, "unsupported assignment operator")
+            expr = Expr(ARITHMETIC[type(node.op)], args=(self.expr(node.target), expr))
+        self.robot._record(Assign(name, expr, ast.unparse(node)))
+        self.assigned.add(name)
+
     def condition(self, node):
         if isinstance(node, ast.BoolOp):
             op = "and" if isinstance(node.op, ast.And) else "or"
@@ -138,28 +229,66 @@ class _Recorder:
             self.error(node, "limit of 100 sensor tests in the source")
         if self.method(node) == "pressed":
             return Test(TOUCH, self.port(node, 1), ">=", 50)
-        if (isinstance(node, ast.Compare) and len(node.ops) == 1
-                and self.method(node.left) == "reflection"
-                and type(node.ops[0]) in COMPARISONS):
-            level = self.number(node.comparators[0])
-            if type(level) is not int or not 0 <= level <= 100:
-                self.error(node, "reflection threshold must be an integer from 0 to 100")
-            return Test(REFLECTION, self.port(node.left, 3), COMPARISONS[type(node.ops[0])], level)
+        if isinstance(node, ast.Compare) and len(node.ops) == 1 and type(node.ops[0]) in COMPARISONS:
+            rhs, op = node.comparators[0], COMPARISONS[type(node.ops[0])]
+            if self.method(node.left) == "reflection" and self.literal(rhs):
+                level = self.number(rhs)
+                if type(level) is not int or not 0 <= level <= 100:
+                    self.error(node, "reflection threshold must be an integer from 0 to 100")
+                return Test(REFLECTION, self.port(node.left, 3), op, level)
+            return Compare(self.expr(node.left), op, self.expr(rhs))
+        if isinstance(node, ast.Name):
+            return Compare(self.expr(node), "!=", Expr("int", 0))
         self.error(node, f"use {self.name}.pressed(1) or a comparison like "
                          f"{self.name}.reflection(3) < 35")
 
+    @staticmethod
+    def literal(node):
+        return isinstance(node, ast.Constant) or (
+            isinstance(node, ast.UnaryOp) and isinstance(node.operand, ast.Constant))
+
+    def drive_arg(self, node, name):
+        if self.literal(node):
+            return self.number(node)
+        expr = self.expr(node)
+        if any(expr.sensors()):
+            # Evaluate reads in Python argument order, even with reordered
+            # keywords. A temporary cannot collide with a Python identifier.
+            key = f"drive.{name}"
+            self.robot._record(Assign(key, expr, f"{key} = {ast.unparse(node)}"))
+            return Expr("var", key)
+        return expr
+
     def action(self, node):
         name = self.method(node)
+        if name == "log":
+            if node.keywords or not 1 <= len(node.args) <= 6:
+                self.error(node, "log one to six named values")
+            names = []
+            for arg in node.args:
+                if (not isinstance(arg, ast.Name) or not arg.id.isascii() or len(arg.id) > 32
+                        or arg.id in names or arg.id == "elapsed_ms"):
+                    self.error(arg, "log distinct variable names of up to 32 ASCII characters")
+                self.expr(arg)
+                names.append(arg.id)
+            self.robot._record(Log(tuple(names)))
+            return
         # Resolve the method without running properties or __getattr__.
         method = inspect.getattr_static(type(self.robot), name, None) if name else None
         if (not inspect.isfunction(method) or not getattr(method, "__brick_command__", False)
                 or name.startswith("_") or any(kw.arg is None for kw in node.keywords)):
             self.error(node, "expected a supported robot action")
-        args = [self.number(arg) for arg in node.args]
-        kwargs = {kw.arg: self.number(kw.value) for kw in node.keywords}
+        args = [self.drive_arg(arg, "seconds") if name == "drive" else self.number(arg)
+                for arg in node.args]
+        kwargs = {}
+        for kw in node.keywords:
+            if kw.arg in kwargs:
+                self.error(node, f"duplicate argument {kw.arg}")
+            kwargs[kw.arg] = (self.drive_arg(kw.value, kw.arg) if name == "drive"
+                              else self.number(kw.value))
         try:
             method(self.robot, *args, **kwargs)
-        except (ValueError, TypeError) as error:
+        except (ValueError, TypeError, ArithmeticError) as error:
             self.error(node, str(error))
 
     def loop(self, node, step):
@@ -180,9 +309,17 @@ class _Recorder:
             if type(count) is not int or not 1 <= count <= 100:
                 self.error(node, "repeat count must be an integer from 1 to 100")
             block = Block("for", f"repeat {count} times", None, count)
+            if node.target.id in self.assigned:
+                self.error(node, "loop index would replace a lesson variable")
+            self.indices.append(node.target.id)
         self.robot._record(block)
         self.loops.append(step)
+        before = self.assigned.copy()
         self.statements(node.body)
+        # A while may never run. A break/continue can skip a definition.
+        self.assigned = before
+        if block.kind == "for":
+            self.indices.pop()
         self.loops.pop()
         self.robot._record(Marker("end", step))
 
@@ -191,13 +328,19 @@ class _Recorder:
             step = len(self.robot._actions) + 1
             if isinstance(node, ast.Expr):
                 self.action(node.value)
+            elif isinstance(node, (ast.Assign, ast.AugAssign)):
+                self.assign(node)
             elif isinstance(node, ast.If):
                 self.robot._record(Block("if", f"if {ast.unparse(node.test)}",
                                          self.condition(node.test), has_else=bool(node.orelse)))
+                before = self.assigned.copy()
                 self.statements(node.body)
+                yes = self.assigned
+                self.assigned = before
                 if node.orelse:
                     self.robot._record(Marker("else", step))
                     self.statements(node.orelse)
+                self.assigned = self.assigned & yes
                 self.robot._record(Marker("end", step))
             elif isinstance(node, (ast.For, ast.While)):
                 self.loop(node, step)

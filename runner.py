@@ -177,7 +177,8 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
                 outcome = Result(code)
             except ValueError:
                 raise _InvalidResult("unknown lesson result") from None
-            has_port = outcome not in (Result.DONE, Result.MIXED, Result.DEADLINE, Result.LOOP_LIMIT)
+            has_port = outcome not in (Result.DONE, Result.MIXED, Result.DEADLINE,
+                                       Result.LOOP_LIMIT, Result.MATH, Result.PARAMETERS)
             if not (1 <= step <= steps and (1 <= port <= 4 if has_port else port == 0)):
                 raise _InvalidResult("invalid lesson result")
             if outcome == Result.DONE and step != steps:

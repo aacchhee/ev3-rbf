@@ -1,0 +1,107 @@
+DATA8 signature
+DATA8 stepno
+DATA8 portno
+DATA8 result
+VMTHREAD MAIN
+{
+    DATA8 device
+    DATA8 mode
+    DATA8 ticks
+    DATA8 level
+    DATA8 armed
+    DATA16 fileid
+    DATA8 rows
+    DATA32 started
+    DATA32 scratch
+    DATA16 length
+    // FILE WRITE_BYTES needs byte pointers to the aligned arrays at 24 and 424.
+    ARRAY32 times 100
+    ARRAY32 lights 100
+    DATA8 remaining
+    DATA32 timer
+    DATA32 sample
+    DATA32 light
+    MOVE8_8 0 result
+    MOVE8_8 0 portno
+    MOVE8_8 73 signature
+    FILE OPEN_WRITE '../prjs/PyRBF/Samples.bin' fileid
+    FILE WRITE_TEXT fileid 0 'PyRBF1 elapsed_ms,light\n'
+    MOVE8_8 0 rows
+    TIMER_READ started
+    MOVE8_8 20 remaining
+again:
+    MOVE8_8 1 stepno
+    MOVE8_8 2 stepno
+    MOVE8_8 10 ticks
+poll:
+    INPUT_DEVICE GET_TYPEMODE 0 2 device mode
+    JR_NEQ8 device 29 absent
+    INPUT_READ 0 2 0 0 level
+    JR_NEQ8 mode 0 retry
+    INPUT_TEST 0 2 device
+    JR_TRUE device retry
+    JR_LT8 level 0 retry
+    JR_GT8 level 100 retry
+    JR ready
+retry:
+    SUB8 ticks 1 ticks
+    JR_FALSE ticks timeout
+    TIMER_WAIT 100 timer
+    TIMER_READY timer
+    JR poll
+ready:
+    MOVE8_32 level sample
+    MOVE32_32 sample light
+    MOVE8_8 3 stepno
+    TIMER_READ scratch
+    SUB32 scratch started scratch
+    WRITE32 scratch rows times
+    WRITE32 light rows lights
+    ADD8 rows 1 rows
+    MOVE8_8 4 stepno
+    TIMER_WAIT 100 timer
+    TIMER_READY timer
+    SUB8 remaining 1 remaining
+    JR_GT8 remaining 0 again
+    MOVE8_8 5 stepno
+    FILE WRITE_BYTES fileid 1 rows
+    MOVE8_32 rows scratch
+    MUL32 scratch 4 scratch
+    MOVE32_16 scratch length
+    FILE WRITE_BYTES fileid length device+24
+    FILE WRITE_BYTES fileid length device+424
+    FILE WRITE_TEXT fileid 0 'DONE'
+    FILE CLOSE fileid
+    MOVE8_8 1 result
+    TIMER_WAIT 800 timer
+    TIMER_READY timer
+    JR finish
+absent:
+    MOVE8_8 3 portno
+    MOVE8_8 8 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'No color on port 3'
+    UI_DRAW UPDATE
+    JR alarm
+timeout:
+    MOVE8_8 3 portno
+    MOVE8_8 9 result
+    UI_DRAW CLEAN
+    UI_DRAW TEXT 1 2 40 'Light timeout on 3'
+    UI_DRAW UPDATE
+    JR alarm
+alarm:
+    FILE WRITE_BYTES fileid 1 rows
+    MOVE8_32 rows scratch
+    MUL32 scratch 4 scratch
+    MOVE32_16 scratch length
+    FILE WRITE_BYTES fileid length device+24
+    FILE WRITE_BYTES fileid length device+424
+    FILE WRITE_TEXT fileid 0 'FAIL'
+    FILE CLOSE fileid
+    SOUND TONE 20 262 400
+    SOUND_READY
+    TIMER_WAIT 2000 timer
+    TIMER_READY timer
+finish:
+}

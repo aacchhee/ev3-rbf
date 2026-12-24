@@ -27,6 +27,8 @@ robot.save("Start.rbf")
 | `wait(seconds)` | Pause on the brick. |
 | `drive(2, speed=25, turn=0)` | Two seconds. Signed nonzero integer speed from −100 to 100, integer steering from −200 to 200. |
 | `drive(degrees=720)`, `drive(rotations=2)` | Equivalent faster-wheel travel. Supply exactly one of seconds, degrees or rotations. Each form takes `speed` and `turn`. |
+| `light = robot.reflection(3)`, `hit = robot.pressed(1)` | In a lesson, store reflected light in percent or the touch level as 0 or 1. |
+| `robot.log(light, hit)` | Append a timestamped row for [CSV retrieval](SENSORS.md). |
 | `TwoWheelVehicle.drive_straight(distance, speed=25)` | Signed metres, positive speed 1–100. Requires `wheel_diameter` in metres. |
 | `TwoWheelVehicle.drive_turn(angle, radius=0, speed=25)` | Signed heading in degrees, positive left. Radius in metres at the axle midpoint. Requires `wheel_diameter` and `track_width`. |
 | `wait_for_touch(port=1, timeout=5)` | Require release below 50%, then press at or above 50%. |
@@ -97,9 +99,9 @@ parses it using `ast`, and records both paths without calling the body.
 Save it in a readable Python source file. Importing the module still runs
 ordinary Python outside that function, so use trusted files.
 
-The supported statements are literal calls to marked robot methods,
+The supported statements are assignments, logging, calls to marked methods,
 `if` / `elif` / `else`, fixed `for _ in range(n)`, sensor-driven `while`,
-`break`, `continue` and `pass`. No index values, assignments, helper calls,
+`break`, `continue` and `pass`. No index values, unmarked helper calls,
 loop `else`, chained comparisons or arbitrary Python expressions are evaluated.
 Rejected syntax and invalid arguments include the source line where available.
 
@@ -140,11 +142,65 @@ destinations within the bounded repetitions. Timed drives contribute
 their rounded durations and measured drives contribute their full 10 s
 deadlines. Waits and fault handling affect the live deadline separately.
 
+## Values calculated by the brick
+
+Assign one name with `=`, or update it with `+=`, `-=`, `*=`, `//=` or `%=`.
+Names must be defined on every incoming path. The [reader](logic.py)
+intersects defined names at branch joins. Initialize a variable before a
+loop if needed after the loop. Reading a variable reuses its value. Each
+sensor call performs a fresh validated read, with up to ten attempts
+included in the live deadline.
+
+[Integer expressions](runtime.py) accept values from −32767 through 32767,
+unary minus, `+`, `-`, `*`, `//`, `%`, `abs(x)`, `min(x, y)` and `max(x, y)`.
+Conditions accept comparisons and bare variables, which test nonzero.
+Runtime expressions use integers. Literal fractional seconds and motor
+rotations still work. Each intermediate result stays within the integer
+limits, so the largest product fits in signed DATA32. Division by zero
+and out-of-range results use fault 12. The VM divides towards zero.
+Adjust the quotient and remainder when the remainder has the opposite
+sign from the divisor to match Python floor division.
+
+All five `drive()` arguments accept expressions. Direct sensor arguments
+expand to numbered reads in source order. Before narrowing speed to DATA8
+or steering to DATA16 the brick checks ranges and the inner motor's speed
+and travel. Calculated travel must be positive. For whole seconds the
+preview budgets the full 10 s cap and the brick enforces the chosen
+duration plus 500 ms grace. Other commands, including geometric paths,
+still take fixed numbers.
+
+Every calculated drive requires feedback from each moving motor by the
+final poll. Steering +100 exempts the left encoder, −100 the right.
+Both types are checked. An invalid parameter uses fault 13 before motion.
+Both new faults use port 0 and release the pair before publication.
+
+## Log format and retrieval
+
+The [logger](recording.py) opens `../prjs/PyRBF/Samples.bin` for replacement
+at startup and writes the ASCII header `PyRBF1 elapsed_ms,`, then comma-
+separated names and LF. Each column has 100 aligned DATA32 slots. The
+compiler bounds total log visits at 100 to keep the
+[WRITE32 index](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/lms2012/source/c_move.c#L713-L724)
+inside signed DATA8. The loop only updates RAM. After motor release, the
+brick writes one row-count byte, each column's used prefix in little-endian
+order, then `DONE` or `FAIL` and closes the file. The
+[sensor-only reference](tests/reference/Readings.lms) shows the layout.
+
+The [PC reader](readings.py) requires an idle user slot, bounds the file
+size before reading, checks the header, marker, row count, ranges and
+exact length, and transposes the columns for CSV. A previous log remains
+until another logging lesson opens the file. There is no automatic history
+or recovery after power loss. Simulations use an in-memory file dictionary.
+
 ## Compilation and transfer
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via
-[Program](rbf.py). Per-lesson locals are reused and aligned. A mixed lesson uses
+[Program](rbf.py). Per-lesson locals are aligned. A basic mixed lesson uses
 28 short local bytes plus one DATA8 per active loop depth, up to four.
+Variables and calculation temporaries use dedicated DATA32 slots. Log
+arrays reserve additional space. Starting at offset 128, the builder
+emits a two-byte local index to avoid signed-byte packing in the pinned
+library. The total local frame is capped at 32767 bytes.
 Each drive initializes its own counts and timestamps.
 Sensor waits borrow three drive locals. The timer doubles as a temporary
 DATA32 outside `TIMER_WAIT` / `TIMER_READY` pairs. Each step
@@ -204,7 +260,7 @@ no additional locals. Each new drive starts with fresh baselines.
 
 Very short or slow moves can report no rotation even with healthy motors.
 Late losses after a count change, intermittent counts and wheel slip can
-escape detection. Timed drives outside compiled loops, including sequences
+escape detection. Fixed timed drives outside compiled loops, including sequences
 recorded by Python on the PC, use the original 250 ms window.
 
 On normal completion of a lesson containing motion, the last drive’s
@@ -274,13 +330,13 @@ The monitor therefore needs evidence from the running lesson.
 | --- | --- |
 | 0 | Signature 73 identifies the layout. It is the same on every run. |
 | 1 | Step 1–100 |
-| 2 | Port 1–4 (A–D for motors), or 0 for the pair or success |
+| 2 | Port 1–4 (A–D for motors), or 0 for success and faults without a specific port |
 | 3 | [Result](outcomes.py), initially 0, published last after release |
 
 At success the brick publishes 1 and waits 800 ms. Failures publish
 a distinct code for missing motor, mismatched pair, lost motor, deadline,
-missing touch, touch timeout, missing color, light timeout, no rotation
-or loop limit reached.
+missing touch, touch timeout, missing color, light timeout, no rotation,
+loop limit reached, arithmetic error or invalid drive parameters.
 The brick draws the corresponding text, plays a 262 Hz tone for 400 ms and waits
 two seconds. These intervals also apply to a standalone launch.
 

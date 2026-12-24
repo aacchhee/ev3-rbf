@@ -23,15 +23,19 @@ class Program:
         self._forward: list[tuple[int, str]] = []
         self._timer = None
 
-    def local(self, size: int = 1) -> bytes:
-        """Reserve an aligned DATA8, DATA16 or DATA32 local and return its operand."""
-        if size not in (1, 2, 4):
-            raise ValueError("local size must be 1, 2 or 4 bytes")
+    def local(self, size: int = 1, *, count: int = 1) -> bytes:
+        """Reserve aligned scalar or array storage in this thread."""
+        if size not in (1, 2, 4) or type(count) is not int or count < 1:
+            raise ValueError("use one or more locals of 1, 2 or 4 bytes")
         offset = (self._locals + size - 1) // size * size
-        if offset + size > 32:
-            raise ValueError("this demo supports 32 bytes of short locals")
-        self._locals = offset + size
-        return ev.LVX(offset)
+        end = offset + size * count
+        if end > 32767:
+            raise ValueError("lesson needs more than 32767 local bytes")
+        self._locals = end
+        # ev3_dc packs LV1 with a signed byte, which fails at 128.
+        if offset < 128:
+            return ev.LVX(offset)
+        return b"\xc2" + struct.pack("<H", offset)
 
     def emit(self, opcode: bytes, *args: int | bytes) -> None:
         self._code.extend(opcode)
