@@ -95,7 +95,9 @@ def snapshot(brick, model=None):
         if kind < 125:
             reading = f"{_reading(kind, mode, busy, value, symbol):<18} mode {mode} {_text(label)}"
         lines.append(f"  {port}  {name:<17} {reading}".rstrip())
-    if model is not None:
+    if model is not None and not model.wiring:
+        lines.append(f"{model.name} uses brick buttons only. No external devices to compare.")
+    elif model is not None:
         issues = model.mismatches(connected)
         lines.append(f"{model.name} device types")
         lines.extend(issues or ["Expected types present. Check orientation and calibration separately."])
@@ -107,7 +109,8 @@ def main():
     parser.add_argument("brick", type=brick_id, nargs="?", help="brick ID (prompt if omitted)")
     parser.add_argument("--usb", action="store_true", help="use USB instead of Bluetooth")
     parser.add_argument("--watch", action="store_true", help="refresh every second until Ctrl+C")
-    parser.add_argument("--model", choices=PROFILES, help="compare device types with a build or lesson")
+    parser.add_argument("--model", metavar="NAME", choices=PROFILES,
+                        help="compare device types with a build or lesson from python -m examples")
     args = parser.parse_args()
     try:
         host = args.brick or brick_id(input("Brick Info ID: ").strip())

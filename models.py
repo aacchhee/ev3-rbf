@@ -5,6 +5,7 @@ live inputs inside the student's @brick_lesson function.
 """
 
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
+from fllcasts import FLL_MODELS
 from model_base import BASE, KINDS, Mechanism, Model, travel
 from robot import Robot, command
 from robotsquare import BONUS_MODELS
@@ -177,5 +178,5 @@ STANDARD_MODELS = {
 }
 
 
-MODELS = {**STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS}
-PROFILES = {**STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS}
+MODELS = {**STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS}
+PROFILES = {**STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS}

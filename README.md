@@ -51,9 +51,15 @@ chassis, add a range sensor or compare two color readings with
 Run `python -m examples robotsquare` for [12 Home bonus models](ROBOTSQUARE.md).
 Try `python -m examples rac3r --keys 1 --steps` to preview rack steering.
 
+Search [FLLCasts robot exercises](FLLCASTS.md) by name or material number
+with `python -m examples fllcasts --find SUV`. Try
+`python -m examples fll-554 --csv simulated-alignment.csv` to compare
+two reflected-light readings with a gyro heading change. Wiring in this
+draft is provisional.
+
 ## Explore the examples offline
 
-Start with `python -m examples` for the [catalog of 90 scenarios](examples/README.md).
+Start with `python -m examples` for the [catalog of 135 scenarios](examples/README.md).
 Each runs in memory with simulated inputs. These commands never connect
 to a brick.
 
