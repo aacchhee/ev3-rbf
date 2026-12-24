@@ -84,9 +84,10 @@ reading that stays invalid stops the lesson with a diagnostic.
   each pass. The default is **100 passes**. If the condition is still true
   after the last pass, the lesson stops with “Loop limit reached”.
   Use `@brick_lesson(max_iterations=20)` for a shorter limit.
-- Keep decorated functions in readable `.py` files. Use literal numbers
-  for arguments. Assignments, arithmetic, custom function calls and using
-  the loop index in the body are outside this first subset.
+- Keep decorated lessons in readable `.py` files. Use literal numbers
+  for arguments. Put calculations and reusable sequences in a
+  [robot command](#build-your-own-robot-class). The lesson itself cannot
+  assign variables, do arithmetic or use the loop index.
 - A preview includes both branches and numbered block ends. There are
   limits of 100 preview steps and 100 drive calls across all repetitions.
   For example, with two drives per pass, use `max_iterations=50` or less.
@@ -120,12 +121,12 @@ For a drive, use `robot.drive(2, speed=25)` with matching EV3 motors on B and C.
 Add `--drive` to the `--live` command to allow motion. The flag applies only
 to a PC launch. Starting a stored lesson on the brick can move it immediately.
 
-If either motor's rotation count stays unchanged for 250 ms during a drive,
+If a motor expected to move shows no rotation for 250 ms during a drive,
 the brick releases both motors and skips later steps. Check the named cable
 for “Lost motor” and look for a jam or a loose plug for “No rotation”.
 The preview flags drives shorter than 0.3 seconds. Inside a
-`@brick_lesson` loop, each such drive must see both rotation counts
-change before it can finish successfully. Very short or slow moves can
+`@brick_lesson` loop, each such drive must see movement on each active
+wheel before it can finish successfully. Very short or slow moves can
 therefore report “No rotation” even with both cables connected. A loss
 after the last observed movement can still go undetected. Short drives
 recorded outside a brick loop each restart the 250 ms timer.
@@ -143,6 +144,78 @@ The motors are released at the end, so the robot can roll on a slope.
 If a launch or result is uncertain, check the brick before running again.
 
 See the [API and failure rules](DESIGN.md) and [bench checks](DESIGN.md#bench-checks).
+
+## Steering, distance and turns
+
+**Offline examples.** Steering, measured travel and motor loops still
+need hardware verification. Use `python example_vehicle.py` to see a
+preview without connecting, uploading or starting a program.
+
+Start with `Robot(motors="BC")`. The first output drives the left wheel.
+Choose one measure of travel per call.
+
+```python
+robot.drive(2, speed=30, turn=50)           # Two seconds on a left curve
+robot.drive(degrees=180, speed=30, turn=100)  # Right wheel turns half a rotation
+robot.drive(rotations=1, speed=30, turn=200) # Wheels turn in opposite directions
+```
+
+For forward motion, positive steering turns left and negative turns right.
+Use 0 for straight, ±100 to pivot around a stationary wheel and ±200 to
+spin in place. Negative speed reverses the wheel directions. Degrees and
+rotations measure the faster **motor**. A full motor rotation rarely
+turns the **robot** through 360 degrees.
+
+To specify the path instead, use [TwoWheelVehicle](vehicle.py). Measure
+the diameter of one wheel and the distance between the wheel centres in
+metres. The example assumes equal, directly driven wheels.
+
+```python
+from robot import brick_lesson
+from vehicle import TwoWheelVehicle
+
+@brick_lesson(robot=TwoWheelVehicle, wheel_diameter=0.056, track_width=0.112)
+def lesson(robot):
+    robot.drive_straight(0.5)      # Half a metre forward
+    robot.drive_turn(90, 0)        # Turn left in place
+    robot.drive_turn(-90, 0.2)     # Turn right on a 20 cm radius
+    robot.drive_straight(-0.1)     # Reverse 10 cm
+```
+
+Radius describes the path of the midpoint between the wheels. A radius
+of half the track width gives a pivot. The EV3 rounds steering and motor
+degrees, so the radius and final heading are approximate. The preview
+shows the resulting motor commands. Each measured move contributes its
+**10 second deadline** to the maximum time. A long or slow move can reach
+that deadline before covering the requested distance.
+
+## Build your own robot class
+
+Start with `Robot` or extend `TwoWheelVehicle`. Mark a method with
+`@command` to use it inside a lesson. Here is the idea behind
+[example_vehicle.py](example_vehicle.py).
+
+```python
+from robot import brick_lesson, command
+from vehicle import TwoWheelVehicle
+
+class Rover(TwoWheelVehicle):
+    @command
+    def corner(self, side):
+        self.drive_straight(side)
+        self.drive_turn(90, 0)
+
+@brick_lesson(robot=Rover, wheel_diameter=0.056, track_width=0.112)
+def square(robot):
+    for _ in range(4):
+        robot.corner(0.25)
+```
+
+The PC expands `corner()` into two drives once. The EV3 repeats the pair
+four times. Put sensor decisions such as `if robot.pressed(1):` in the
+lesson so the brick can make them when it runs. Command methods are
+ordinary trusted Python and execute while building **both** branches.
+Keep them free of device access and other side effects.
 
 ## Reference programs
 

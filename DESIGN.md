@@ -22,10 +22,13 @@ robot.save("Start.rbf")
 
 | Call | Meaning |
 | --- | --- |
-| `Robot(motors="BC")` | Two distinct A–D outputs. Use matching large or matching medium EV3 motors. The physical build determines forward. |
+| `Robot(motors="BC")` | Two distinct A–D outputs, left first. Use matching large or matching medium EV3 motors. The physical build determines forward. |
 | `beep(hz=440, seconds=0.15, volume=20)` | Wait for a tone. Frequency 250–10,000 Hz, volume 0–100. |
 | `wait(seconds)` | Pause on the brick. |
-| `drive(seconds, speed=25)` | Straight synchronized motion. Use keyword `speed` with a signed, nonzero integer percentage from −100 to 100. |
+| `drive(2, speed=25, turn=0)` | Two seconds. Signed nonzero integer speed from −100 to 100, integer steering from −200 to 200. |
+| `drive(degrees=720)`, `drive(rotations=2)` | Equivalent faster-wheel travel. Supply exactly one of seconds, degrees or rotations. Each form takes `speed` and `turn`. |
+| `TwoWheelVehicle.drive_straight(distance, speed=25)` | Signed metres, positive speed 1–100. Requires `wheel_diameter` in metres. |
+| `TwoWheelVehicle.drive_turn(angle, radius=0, speed=25)` | Signed heading in degrees, positive left. Radius in metres at the axle midpoint. Requires `wheel_diameter` and `track_width`. |
 | `wait_for_touch(port=1, timeout=5)` | Require release below 50%, then press at or above 50%. |
 | `wait_for_reflection(port=3, below=35, timeout=5)` | First settled EV3 color reading strictly below the required `below` threshold (1–100%). |
 | `steps()` | Preview numbered steps, including both arms and block ends, with an unnumbered summary for motion. |
@@ -37,21 +40,64 @@ are 0.2–10 seconds, rounded up from milliseconds to whole 100 ms polls.
 The timeout counts samples and excludes VM overhead. For instance, 0.25 s
 allows three samples. Ports use the physical numbers 1–4.
 
-Direct calls to the five recording methods append immutable actions and
+Direct calls to recording methods append immutable actions and
 return `None`. A normal Python loop recording four beeps creates four
 steps. For decisions and loops on the EV3 use a decorated function.
 A failed wait ends the whole lesson on the brick.
 
+## Student commands and wheel geometry
+
+`@brick_lesson(robot=Rover, ...)` creates a fresh instance of the selected
+`Robot` subclass for each build. Extra keywords configure its constructor.
+The reader checks the class for a plain method marked with `@command`
+without invoking descriptors. The five built-in recording primitives use
+the same decorator. A student can add a command without changing the parser,
+bytecode emitter or monitor. See [the square example](example_vehicle.py).
+
+The class and command bodies are trusted Python on the PC. They run at
+build time, including calls in skipped branches. A command can calculate
+arguments and compose other commands. Keep I/O out of these methods.
+An ordinary loop in a command records copies. A loop in the lesson uses
+the brick's counters. Put sensor-dependent control flow in the lesson.
+Expanded primitives determine the preview, step numbers, motion opt-in,
+limits and faults. There is no extra VM instruction for a method call.
+
+[TwoWheelVehicle](vehicle.py) uses the public `drive()` primitive. Its
+geometry calculation takes equal, directly driven wheels and returns signed
+left and right motor degrees. A distance of one wheel circumference gives
+360 degrees on each motor. For a turn through angle A, radius R, track
+width T and wheel diameter D, the outside wheel travels `abs(A) * (2R + T) / D`
+degrees and the inside wheel travels `abs(A) * (2R - T) / D`. A negative
+inside distance reverses that wheel. A zero radius spins in place.
+
+The [upstream controller](https://github.com/ChristophGaukel/ev3-python3/blob/b12071cd5af52767e21f67d0a5ae46b6025ad873/ev3_dc/vehicle.py)
+uses a Python task to adjust progress. Here the geometry is computed once.
+The stock EV3 accepts an integer steering ratio. Round 100 times the
+right-minus-left difference divided by outer travel. Use that rounded
+ratio to recalculate outer travel, preserving the requested heading as
+closely as whole motor degrees allow. The implied radius can differ from
+the request. A curve that rounds to straight is rejected. Wheel slip and
+the effective track width still affect real turns.
+
+The first configured port is left. With forward speed, positive steering
+turns left. The [firmware](https://github.com/mindboards/ev3sources/blob/78ebaf5b6f8fe31cc17aa5dce0f8e4916a4fc072/lms2012/d_pwm/Linuxmod_AM1808/d_pwm.c#L2830-L2914)
+uses output number order, so the compiler flips the sign when the left
+output has the lower number. Steering magnitude 100 parks the inside
+wheel, and 200 reverses it at full relative speed. Reject nonzero inner
+ratios whose integer speed or degree target would truncate to zero.
+Reject a zero step target because the firmware interprets it as unlimited
+motion. The step cap also protects the signed 32-bit multiply by 100.
+
 ## Decisions and loops
 
 `@brick_lesson` accepts a function with one robot parameter. Calling
-the decorated function with no arguments creates a fresh `Robot`.
+the decorated function with no arguments creates a fresh recorder.
 [The reader](logic.py) obtains the function's source with `inspect`,
 parses it using `ast`, and records both paths without calling the body.
 Save it in a readable Python source file. Importing the module still runs
 ordinary Python outside that function, so use trusted files.
 
-The supported statements are literal calls to the five recording methods,
+The supported statements are literal calls to marked robot methods,
 `if` / `elif` / `else`, fixed `for _ in range(n)`, sensor-driven `while`,
 `break`, `continue` and `pass`. No index values, assignments, helper calls,
 loop `else`, chained comparisons or arbitrary Python expressions are evaluated.
@@ -90,9 +136,9 @@ The motion summary maximizes commanded milliseconds and drive calls
 independently. A path with many short drives may take less time than one
 long drive. Each calculation works backwards from the end, chooses the
 larger reachable branch, and follows `break` and `continue` to their
-destinations within the bounded repetitions. Only the rounded drive
-durations contribute to time. Waits and fault handling affect the live
-deadline separately.
+destinations within the bounded repetitions. Timed drives contribute
+their rounded durations and measured drives contribute their full 10 s
+deadlines. Waits and fault handling affect the live deadline separately.
 
 ## Compilation and transfer
 
@@ -123,12 +169,18 @@ These checks cannot reserve the slot or file against another client.
 
 ## Motion and cancellation
 
-Each drive checks both motor types, samples both encoder counts, then
-issues `OUTPUT_TIME_SYNC` with steering zero and braking requested.
-Every 20 ms plus VM overhead, it checks both types and counts before
-testing the busy bits, including the last poll. A changed type, a count
-unchanged for 250 ms, or a busy pair at or beyond the requested duration
-plus 500 ms triggers a fault. Timers use elapsed brick time. Faults skip
+Each drive checks both motor types and samples both initial counts.
+Timed drives use `OUTPUT_TIME_SYNC` with a deadline of the requested
+duration plus 500 ms. Measured drives reset the command counters before
+sampling, then issue `OUTPUT_STEP_SYNC` with a 10 s deadline. Both request
+braking. The firmware handles completion. The monitor checks movement
+and deadlines without independently measuring final position error.
+
+Every 20 ms plus VM overhead, the program checks both types and the
+counts of wheels expected to move before testing the busy bits, including
+the last poll. Both types are still required on pivots. A changed type,
+an active wheel unchanged for 250 ms or a busy pair at the deadline
+triggers a fault. Timers use elapsed brick time. Faults skip
 normal settling and immediately issue `OUTPUT_STOP` for both motors with
 brake off. The wheels can coast.
 
@@ -142,8 +194,9 @@ types up to ten times at 50 ms intervals. A changed type reports
 frozen encoder reports `No rotation on B` (or its port). Both paths
 skip all later steps.
 
-Inside a compiled `for` or `while`, a drive under 300 ms must also show
-at least one count change on each port. At the final poll, a last-change
+Every measured drive and every timed drive under 300 ms in a compiled
+loop must show at least one count change on each moving port.
+At the final poll, a last-change
 time still equal to the drive start means that motor never moved in any
 sample. The first sample follows a 20 ms wait. This check reuses the same
 fault path before a repeat, branch, exit or later action can run. It needs
@@ -151,10 +204,10 @@ no additional locals. Each new drive starts with fresh baselines.
 
 Very short or slow moves can report no rotation even with healthy motors.
 Late losses after a count change, intermittent counts and wheel slip can
-escape detection. Outside compiled loops, including sequences recorded
-by Python on the PC, only the original 250 ms window applies.
+escape detection. Timed drives outside compiled loops, including sequences
+recorded by Python on the PC, use the original 250 ms window.
 
-On normal completion of a lesson containing motion, the timed command’s
+On normal completion of a lesson containing motion, the last drive’s
 brake stays active while the VM samples both configured motor speeds.
 It releases the pair when both report zero in one poll or at the first
 poll at or beyond 300 ms of elapsed brick time, then publishes success.
