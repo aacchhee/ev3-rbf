@@ -34,6 +34,23 @@ automatically and skip an identical copy. Save anything you want to keep
 under another name. An interrupted write can leave a partial file. After
 a transfer error, upload again and verify before using the brick menu.
 
+## Explore the ev3dev2 examples offline
+
+Start with `python -m examples` for the [catalog of 44 scenarios](examples/README.md).
+Each runs in memory with simulated inputs. These commands never connect
+to a brick.
+
+```powershell
+python -m examples color --steps
+python -m examples ultrasonic --steps
+python -m examples heading --csv simulated-heading.csv
+python -m examples all
+```
+
+The catalog maps the upstream scripts to original classroom lessons and
+explains which features use a PC model or a visual substitute. Keep the
+motor and attachment examples off hardware pending review and bench tests.
+
 ## Read a sensor and bring the data back to the PC
 
 Assign a reading to a variable to reuse the same sample. The brick adds
@@ -109,8 +126,10 @@ reading that stays invalid stops the lesson with a diagnostic.
   after the last pass, the lesson stops with “Loop limit reached”.
   Use `@brick_lesson(max_iterations=20)` for a shorter limit.
 - Keep decorated lessons in readable `.py` files. Use integer variables
-  and calculations for decisions and `drive()` parameters. Other commands
-  take literal numbers. Put reusable sequences in a
+  and calculations for decisions and `drive()` parameters. Use
+  `show("Heading", angle)` to display a named value, or
+  `motor("A", degrees=90, speed=20)` for a single output. Use literal
+  motor settings and port names. Put reusable sequences in a
   [robot command](#build-your-own-robot-class). Loop indices are unavailable.
 - A preview includes both branches and numbered block ends. There are
   limits of 100 preview steps and 100 drive calls across all repetitions.

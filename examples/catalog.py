@@ -1,0 +1,109 @@
+"""The runnable inventory. Every input is synthetic and every scenario is finite."""
+
+from dataclasses import dataclass
+from typing import Callable
+
+from examples import classroom as c, control, cube, interface as ui, robots as r
+from robot import Robot
+
+
+@dataclass(frozen=True)
+class Demo:
+    lesson: Callable[[], Robot]
+    source: str
+    description: str
+    inputs: dict | None = None
+    buttons: tuple = ()
+
+
+# Remote codes run through movement, idle, a held beacon, its release and a spin.
+REMOTE = (5, 1, 3, 0, 9, 9, 0, 6, 8, 0)
+TOUCH = (0, 100, 100, 0, 0, 0, 0, 0, 0, 0)
+REFLECT = (60, 40, 30, 25, 30, 45, 55, 40, 30, 40)
+STICKERS = cube.apply(cube.SOLVED, ("R", "U", "F2", "L'", "D"))
+PALETTE = dict(zip(cube.FACES, ((800, 800, 800), (700, 55, 65), (40, 650, 90),
+                              (770, 700, 80), (800, 320, 35), (20, 90, 650))))
+TRACK = "robots/TRACK3R/"
+ED = "robots/EDUCATOR/"
+READ = "README.rst"
+CONSOLE = "docs/console.rst"
+
+
+def ir(keys=REMOTE):
+    return {4: (33, keys)}
+
+
+def balance_inputs(keys):
+    return {2: (32, (3, 1, 0, -1, 0, 1) * 10), **ir(tuple(key for key in keys for _ in range(6)))}
+
+
+DEMOS = {
+    "color": Demo(c.color, ED + "color.py", "Identify colors on the LCD", {3: (29, (1, 5, 3, 6))}),
+    "square": Demo(c.square, ED + "square.py", "Timed sides and measured turns"),
+    "gyro-square": Demo(c.square_gyro, ED + "square-gyro.py", "Turn until the gyro changes by 90 degrees",
+                        {2: (32, tuple(-90*i - d for i in range(4) for d in (0, 40, 90)))}),
+    "touch": Demo(c.touch, ED + "touch.py", "Back away from a bumper hit", {1: (16, (0, 0, 100))}),
+    "ultrasonic": Demo(c.ultrasonic, ED + "ultrasonic.py", "Retrieve a block with motor A",
+                       {4: (30, (180, 75, 36, 35))}),
+    "distance-motor": Demo(c.distance_motor, "platform/brickpi3-motor-and-sensor.py",
+                           "Select motor direction at 500 mm", {1: (30, (501, 500, 499, 70, 740, 2550))}),
+    "balance-drive": Demo(control.balance_log, "robots/BALANC3R/drive.py",
+                          "Gyro log and PC pattern simulation", balance_inputs((1,) + (0,)*9)),
+    "balance-remote": Demo(control.balance_log, "robots/BALANC3R/remote.py",
+                           "Gyro log and PC remote simulation", balance_inputs(REMOTE)),
+    "dinosaur": Demo(r.dinosaur, "robots/DINOR3X/dinor3x.py", "Gait speed, jaw and leg index switch",
+                     {1: (16, (100,)), 3: (29, (5, 3, 6, 0, 0, 0, 3, 5, 0, 6)),
+                      **ir((5, 5, 5, 1, 9, 0, 3, 8, 4, 2))}),
+    "guitar": Demo(ui.guitar, "robots/EL3CTRIC_GUITAR/el3ctric_guitar.py",
+                   "Silent touch and fret indicator", {1: (16, TOUCH), **ir(REFLECT)}),
+    "droid": Demo(r.droid, "robots/EV3D4/EV3D4RemoteControl.py", "IR tank on C+B", ir()),
+    "web": Demo(r.droid, "robots/EV3D4/EV3D4WebControl.py",
+                "Replay the local HTML controller on C+B", ir()),
+    "storm": Demo(r.storm, "robots/EV3RSTORM/ev3rstorm.py", "Two-channel tank and attachment",
+                  {1: (16, (0, 0, 0, 0, 100)), **ir(((5, 0, 0, 0), (0, 1, 0, 0),
+                                                       (0, 2, 0, 0), (8, 0, 0, 0)))}),
+    "explore": Demo(r.explore, "robots/EXPLOR3R/auto-drive.py", "Proximity speed and bumper escape",
+                    {1: (16, (0, 0, 100, 0, 0, 0) * 2), **ir((90, 55, 0, 30, 60, 80)*2)}),
+    "explorer-remote": Demo(r.explorer_remote, "robots/EXPLOR3R/remote-control.py",
+                            "Remote with bumper override", {1: (16, TOUCH), **ir()}),
+    "gripper": Demo(r.gripper, "robots/GRIPP3R/GRIPP3R.py", "Claw on touch or remote channel four",
+                    {1: (16, TOUCH), **ir(tuple((k, 0, 0, a) for k, a in
+                                                zip(REMOTE, (0, 0, 0, 2, 1, 2, 0, 0, 0, 0))))}),
+    "white": Demo(c.white, "robots/MINDCUB3R/calibrate_white.py", "White calibration from eight samples",
+                  {3: (29, ((800, 800, 800),)*8)}),
+    "cube": Demo(c.scan, "robots/MINDCUB3R/mindcuber.py", "Manual sticker scan and PC solution plan",
+                 {3: (29, tuple(PALETTE[f] for f in STICKERS))}),
+    "snake": Demo(r.snake, "robots/R3PTAR/r3ptar.py", "Alternate proximity and remote modes",
+                  ir((90, 1, 20, 0, 20, 0, 60, 2, 70, 3, 80, 4, 90, 5, 40, 0))),
+    "scorpion": Demo(r.scorpion, "robots/SPIK3R/spik3r.py", "Touch claw, drive and beacon tail",
+                     {1: (16, TOUCH), **ir()}),
+    "tracker": Demo(r.tracker, TRACK + "TRACK3R.py", "Base class with beacon events", ir()),
+    "ball": Demo(r.ball, TRACK + "TRACK3RWithBallShooter", "One attachment cycle per rising edge", ir()),
+    "claw": Demo(r.claw, TRACK + "TRACK3RWithClaw", "Claw on beacon press and release", ir()),
+    "spinner": Demo(r.spinner, TRACK + "TRACK3RWithSpinner", "Bounded spinner while held", ir()),
+    "menu": Demo(ui.menu, "robots/misc/console_menu.py", "Up, Down and Enter select missions",
+                 {1: (16, (100,))}, (0, 3, 0, 0, 0, 0, 0, 0, 2)),
+    "leds": Demo(ui.leds, "robots/misc/leds.py", "Traffic lights, flash and pulse"),
+    "signals": Demo(ui.signals, "robots/misc/sound.py", "Silent visual timing cues"),
+    "fonts": Demo(ui.fonts, "utils/console_fonts.py", "Compare the four EV3 font IDs"),
+    "tune": Demo(control.pid, "utils/line-follower-find-kp-ki-kd.py",
+                 "PID line lesson and PC gain search", {3: (29, REFLECT*3)}),
+    "circle": Demo(c.circle, "utils/move_differential.py", "One-foot diameter circle"),
+    "jog": Demo(c.jog, "utils/move_motor.py", "Adjust one motor by relative degrees"),
+    "brake": Demo(c.brake, "utils/stop_all_motors.py", "Brake all four outputs"),
+    "touch-led": Demo(c.touch_led, READ, "Bumper controls both LEDs", {1: (16, TOUCH)}),
+    "motor": Demo(c.one_motor, READ, "Five rotations on A"),
+    "tank": Demo(c.tank, READ, "Unequal left and right speeds"),
+    "welcome": Demo(ui.welcome, READ, "Visual greeting"),
+    "hello": Demo(ui.hello, CONSOLE, "Write a greeting to the display"),
+    "hold": Demo(c.hold, "docs/rpyc.rst", "Touch-operated single motor", {1: (16, TOUCH)}),
+    "rpm": Demo(c.rpm, "docs/motors.rst", "RPM to speed percentage"),
+    "steering": Demo(c.steering, "ev3dev2/motor.py", "MoveSteering conversion"),
+    "route": Demo(c.route, "ev3dev2/motor.py", "Arcs and open-loop coordinates"),
+    "heading": Demo(control.hold_heading, "ev3dev2/motor.py", "Follow the starting gyro angle",
+                    {2: (32, (0,) + (0, 5, 12, -2, 0)*6)}),
+    "gyro-turn": Demo(control.gyro_turn, "ev3dev2/motor.py", "Turn 30 degrees with gyro feedback",
+                      {2: (32, (4, 12, 23, 34))}),
+    "instruments": Demo(ui.instruments, CONSOLE, "Show gyro and two reflected-light readings",
+                        {1: (29, REFLECT), 2: (32, tuple(range(-4, 4))), 3: (29, REFLECT[::-1])}),
+}

@@ -36,6 +36,11 @@ sensor calibration remain unverified.
 
 ## 2. Choose what to read
 
+The [full reading table](examples/README.md#start-with-an-observation)
+includes raw RGB, color ID, gyro, EV3 ultrasonic, infrared and brick
+buttons. Try `python -m examples instruments --csv instruments.csv`
+for a simulated gyro and two color sensors.
+
 | Inside a decorated lesson | Reading |
 |---|---|
 | `light = robot.reflection(3)` | EV3 color sensor on input 3, reflected light from 0 to 100 percent |

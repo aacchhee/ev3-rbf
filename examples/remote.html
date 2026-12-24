@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>EV3D4 · Offline controller</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:clamp(16px,5vw,68px);background:#f1efe8;color:#172d2c;font:16px/1.45 system-ui,sans-serif}
+main{max-width:860px;margin:auto}
+header,.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{padding-bottom:15px;border-bottom:2px solid}
+small,b{font: bold 13px monospace;letter-spacing:.07em}
+small{background:#d9e8bd;border-radius:20px;padding:6px 15px}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1;letter-spacing:-.055em;margin:32px 0 16px}
+p{max-width:60ch;margin:0 0 24px}
+fieldset{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+button{cursor:pointer;background:#fff;color:inherit;border:1px solid #b7c0b9;box-shadow:0 2px #abb7ad;border-radius:10px;
+padding:12px 6px;font:600 clamp(.82rem,2vw,1rem) system-ui}
+button:hover:enabled{background:#d9e8bd}
+button:focus-visible{outline:3px solid #238074;outline-offset:2px}
+button:active:enabled{transform:translateY(2px);box-shadow:none}
+button:disabled{opacity:.48;cursor:default}
+strong{font:26px monospace;display:block}
+[data-key="0"]{background:#ffbd91}
+aside{background:#183432;color:white;border-radius:16px;padding:20px;margin-top:26px}
+aside button{background:#294f4b;border-color:#6c8580;box-shadow:none;padding:7px 15px}
+aside button:hover:enabled{color:#183432}
+ol{padding:0;list-style:none;display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
+li{border:1px dashed #759a90;border-radius:6px;text-align:center;padding:7px 0;font:bold 18px monospace}
+li.filled{background:#d9e8bd;color:#183432;border-color:#d9e8bd}
+output{display:block;overflow-wrap:anywhere;font:15px/1.7 monospace;padding:14px;background:#0d2523;border-radius:8px;user-select:all}
+footer{margin:14px 0;font-size:.9rem}
+@media(max-width:500px){ol{grid-template-columns:repeat(5,1fr)}aside{padding:14px}fieldset{gap:6px}}
+</style>
+<main>
+<header><b>EV3D4 / C + B</b><small>OFFLINE ONLY</small></header>
+<h1>Plan a drive</h1>
+<p>Tap up to ten commands. Each move requests 200 ms at 25% speed. The arrow keys turn or drive straight. Press Space to add a pause.</p>
+<fieldset aria-label="Drive controls">
+<button data-key="3"><strong>↖</strong>Pivot left</button>
+<button data-key="5"><strong>↑</strong>Forward</button>
+<button data-key="1"><strong>↗</strong>Pivot right</button>
+<button data-key="7"><strong>↶</strong>Spin left</button>
+<button data-key="0"><strong>Ⅱ</strong>Pause</button>
+<button data-key="6"><strong>↷</strong>Spin right</button>
+<button data-key="4"><strong>↙</strong>Right track back</button>
+<button data-key="8"><strong>↓</strong>Reverse</button>
+<button data-key="2"><strong>↘</strong>Left track back</button>
+</fieldset>
+<aside>
+<div class="bar"><b id="count"></b><div><button id="undo">Undo</button> <button id="clear">Clear</button></div></div>
+<ol aria-label="Remote codes"></ol>
+<output aria-live="polite"></output>
+</aside>
+<footer>Select the command and copy it into the project terminal. The simulator fills empty slots with pauses. This page has no network or brick connection.</footer>
+</main>
+<script>
+const find = selector => document.querySelector(selector)
+const controls = Array.from(document.querySelectorAll("[data-key]"))
+const keys = []
+function render() {
+  find("#count").textContent = keys.length + " / 10   IR CODES"
+  find("#undo").disabled = find("#clear").disabled = !keys.length
+  for (const control of controls) control.disabled = keys.length === 10
+  const slots = Array.from({length: 10}, (_, i) => {
+    const item = document.createElement("li")
+    item.textContent = keys[i] ?? "·"
+    if (i < keys.length) item.className = "filled"
+    return item
+  })
+  find("ol").replaceChildren(...slots)
+  find("output").textContent = keys.length ? "python -m examples web --keys " + keys.join(" ") : "Choose the first move above."
+}
+function add(key) {
+  if (keys.length < 10) keys.push(key)
+  render()
+}
+for (const control of controls) control.onclick = () => add(Number(control.dataset.key))
+find("#undo").onclick = () => { keys.pop(); render() }
+find("#clear").onclick = () => { keys.length = 0; render() }
+document.addEventListener("keydown", e => {
+  const key = {ArrowLeft:7, ArrowUp:5, ArrowRight:6, ArrowDown:8, " ":0}[e.key]
+  if (key === undefined || e.altKey || e.metaKey || e.ctrlKey) return
+  e.preventDefault()
+  if (!e.repeat) add(key)
+})
+render()
+</script>
+</html>
