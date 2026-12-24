@@ -27,6 +27,7 @@ class Result(IntEnum):
     PARAMETERS = 13
     WRONG_SENSOR = 14
     INVALID_SAMPLE = 15
+    TARGET = 16
 
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
@@ -39,6 +40,7 @@ class Result(IntEnum):
             Result.MIXED: "Motor types differ",
             Result.DEADLINE: "Drive deadline",
             Result.LOOP_LIMIT: "Loop limit reached",
+            Result.TARGET: "Target not reached",
             Result.MATH: "Arithmetic error",
             Result.PARAMETERS: "Invalid drive",
             Result.WRONG_SENSOR: f"Check sensor on {port}",

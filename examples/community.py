@@ -61,5 +61,5 @@ def follow_stripe(robot):
         robot.drive(0.15, speed=speed, turn=steering)
 
 
-enterprise_dual = brick_lesson(follow_stripe, robot=Enterprise)
-discovery_dual = brick_lesson(follow_stripe, robot=Discovery)
+enterprise_dual = brick_lesson(follow_stripe, robot=Enterprise.configure(left_color=1, right_color=3))
+discovery_dual = brick_lesson(follow_stripe, robot=Discovery.configure(left_color=1, right_color=3))

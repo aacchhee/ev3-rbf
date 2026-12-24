@@ -22,6 +22,16 @@ def finite_number(value, name: str) -> float:
 
 
 @dataclass(frozen=True)
+class Guard:
+    """All configured inputs must satisfy the predicate in one poll."""
+
+    sources: tuple[tuple[str, int], ...]  # method name and zero-based port
+    op: str
+    threshold: int | Expr
+    tolerance: int = 0  # nonzero for a signed gyro heading target
+
+
+@dataclass(frozen=True)
 class Drive:
     """ms is the commanded duration for TIME_SYNC or the deadline for STEP_SYNC."""
 
@@ -32,6 +42,8 @@ class Drive:
     degrees: int | Expr | None = None  # positive travel of the faster motor
     rotations: float | Expr | None = None
     seconds: Expr | None = None  # when computed, ms is its maximum
+
+    guard: Guard | None = None
 
     def __post_init__(self):
         if not isinstance(self.speed, Expr) and (

@@ -4,6 +4,9 @@ Edit the decorated function in [lesson.py](lesson.py). The PC compiles it
 into a program. The EV3 reads the sensors, makes decisions and repeats
 steps, even after Bluetooth disconnects. Both launch modes use the same file.
 
+For Enterprise and Discovery, see [reusable methods, sensor-guided drives
+and PC data export](NAVIGATION.md). These additions are for offline testing.
+
 ```python
 from robot import Robot, brick_lesson
 

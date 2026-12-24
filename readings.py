@@ -3,6 +3,7 @@
 import argparse
 import csv
 from dataclasses import dataclass
+from html import escape
 from pathlib import Path
 import socket
 import struct
@@ -27,6 +28,40 @@ class Readings:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(self.columns)
         writer.writerows(self.rows)
+
+    def to_csv(self, path):
+        """Create a new file, leaving any previous experiment intact."""
+        with Path(path).open("x", encoding="utf-8", newline="") as stream:
+            self.write_csv(stream)
+
+    def plot(self, path="experiment.svg", *, x="elapsed_ms", y):
+        """Save one series as a self-contained SVG, with units from the column names."""
+        if not self.rows or x not in self.columns or y not in self.columns:
+            raise ValueError("choose two recorded columns from a nonempty log")
+        xs, ys = ([row[self.columns.index(name)] for row in self.rows] for name in (x, y))
+
+        def scale(values, start, length):
+            lo, hi = min(values), max(values)
+            return [start + length * ((v - lo) / (hi - lo) if hi > lo else 0.5) for v in values]
+
+        coords = list(zip(scale(xs, 82, 510), scale(ys, 272, -208)))
+        points = " ".join(f"{a:.2f},{b:.2f}" for a, b in coords)
+        dots = "".join(f'<circle cx="{a:.2f}" cy="{b:.2f}" r="3"/>' for a, b in coords)
+        title = escape(y) + (" (partial log)" if not self.complete else "")
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340">
+<rect width="640" height="340" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#1c3243">
+<text x="82" y="32" font-size="20">{title}</text>
+<text x="337" y="323" text-anchor="middle">{escape(x)}</text>
+<text x="82" y="297">{min(xs)}</text><text x="592" y="297" text-anchor="end">{max(xs)}</text>
+<text x="72" y="70" text-anchor="end">{max(ys)}</text>
+<text x="72" y="276" text-anchor="end">{min(ys)}</text></g>
+<path d="M82 64V272H592" stroke="#617589" fill="none"/>
+<polyline points="{points}" fill="none" stroke="#006d70" stroke-width="2"/>
+<g fill="#006d70">{dots}</g></svg>"""
+        with Path(path).open("x", encoding="utf-8") as stream:
+            stream.write(svg)
+        return Path(path)
 
 
 def decode(data: bytes) -> Readings:
@@ -66,6 +101,11 @@ def fetch(brick: ev.FileSystem) -> Readings:
     if len(data) != size:
         raise ValueError("sensor log changed or transfer was incomplete")
     return decode(data)
+
+
+def download_data(brick: ev.FileSystem) -> Readings:
+    """Read the latest run with the same idle and integrity checks as the CLI."""
+    return fetch(brick)
 
 
 def simulate(example, samples):

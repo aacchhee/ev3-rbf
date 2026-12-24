@@ -9,6 +9,7 @@ from dataclasses import dataclass
 import inspect
 import textwrap
 
+from methods import expand_methods
 from sensors import GROUPS, REFLECTION, SOURCES, TOUCH, Sensor
 
 
@@ -62,6 +63,10 @@ class Assign:
 @dataclass(frozen=True)
 class Log:
     names: tuple[str, ...]
+
+    @property
+    def columns(self):
+        return tuple(n.split('.')[-1] for n in self.names)
 
 
 @dataclass(frozen=True)
@@ -147,6 +152,7 @@ def record(function, robot, max_iterations):
             or node.args.posonlyargs or node.args.kwonlyargs or node.args.defaults
             or node.args.vararg or node.args.kwarg):
         raise ValueError("Use a function with one robot parameter, e.g. def lesson(robot):")
+    node = expand_methods(node, robot)
     parser = _Recorder(robot, node.args.args[0].arg, max_iterations, first)
     body = node.body[1:] if ast.get_docstring(node) is not None else node.body
     parser.statements(body)
@@ -181,8 +187,14 @@ class _Recorder:
         return None
 
     def port(self, call, default):
-        if not call.args and not call.keywords:
-            return default - 1
+        explicit = bool(call.args or call.keywords)
+        port = self.port_number(call) if explicit else None
+        try:
+            return self.robot._sensor_port(self.method(call), port, default) - 1
+        except ValueError as error:
+            self.error(call, str(error))
+
+    def port_number(self, call):
         if len(call.args) == 1 and not call.keywords:
             port = self.number(call.args[0])
         elif not call.args and len(call.keywords) == 1 and call.keywords[0].arg == "port":
@@ -191,7 +203,14 @@ class _Recorder:
             self.error(call, "expected one sensor port")
         if type(port) is not int or port not in range(1, 5):
             self.error(call, "choose a sensor port from 1 to 4")
-        return port - 1
+        return port
+
+    def marked(self, node, marker):
+        name = self.method(node)
+        if name and not name.startswith("_"):
+            fn = inspect.getattr_static(type(self.robot), name, None)
+            return inspect.isfunction(fn) and getattr(fn, marker, False)
+        return False
 
     def expr(self, node, depth=0):
         if depth > 16:
@@ -205,6 +224,10 @@ class _Recorder:
                 self.error(node, "use integer values from -32767 to 32767")
             return Expr("int", node.value)
         method = self.method(node)
+        if self.marked(node, "__brick_value__"):
+            if method == "heading" and "gyro.zero" not in self.assigned:
+                self.error(node, "call reset_heading() on every path first")
+            return self.action(node)
         if method in SOURCES:
             return Expr(method, self.port(node, SOURCES[method][1]))
         if method == "button" and len(node.args) == 1 and not node.keywords:
@@ -249,7 +272,22 @@ class _Recorder:
         name = targets[0].id
         if name in (self.name, "range", "min", "max", "abs", *self.indices):
             self.error(node, "choose a different variable name")
-        expr = self.expr(node.value)
+        if isinstance(node, ast.Assign) and self.marked(node.value, "__brick_goal__"):
+            expr = self.action(node.value, capture=True)
+        elif isinstance(node, ast.Assign) and (isinstance(node.value, (ast.Compare, ast.BoolOp))
+                or isinstance(node.value, ast.UnaryOp) and isinstance(node.value.op, ast.Not)
+                or self.marked(node.value, "__brick_predicate__")):
+            condition = self.condition(node.value)
+            start = len(self.robot._actions) + 1
+            self.robot._record(Block("if", f"if {ast.unparse(node.value)}", condition, has_else=True))
+            self.robot._record(Assign(name, Expr("int", 1), f"{name} = 1"))
+            self.robot._record(Marker("else", start))
+            self.robot._record(Assign(name, Expr("int", 0), f"{name} = 0"))
+            self.robot._record(Marker("end", start))
+            self.assigned.add(name)
+            return
+        else:
+            expr = self.expr(node.value)
         if isinstance(node, ast.AugAssign):
             if type(node.op) not in ARITHMETIC:
                 self.error(node, "unsupported assignment operator")
@@ -266,6 +304,8 @@ class _Recorder:
         self.test_count += 1
         if self.test_count > 100:
             self.error(node, "limit of 100 sensor tests in the source")
+        if self.marked(node, "__brick_predicate__"):
+            return self.action(node)
         if self.method(node) == "pressed":
             return Test(TOUCH, self.port(node, 1), ">=", 50)
         if isinstance(node, ast.Compare) and len(node.ops) == 1 and type(node.ops[0]) in COMPARISONS:
@@ -298,15 +338,16 @@ class _Recorder:
             return Expr("var", key)
         return expr
 
-    def action(self, node):
+    def action(self, node, *, capture=False):
         name = self.method(node)
         if name == "log":
             if node.keywords or not 1 <= len(node.args) <= 6:
                 self.error(node, "log one to six named values")
             names = []
             for arg in node.args:
-                if (not isinstance(arg, ast.Name) or not arg.id.isascii() or len(arg.id) > 32
-                        or arg.id in names or arg.id == "elapsed_ms"):
+                column = arg.id.split(".")[-1] if isinstance(arg, ast.Name) else ""
+                if (not column or not column.isascii() or len(column) > 32
+                        or column in Log(tuple(names)).columns or column == "elapsed_ms"):
                     self.error(arg, "log distinct variable names of up to 32 ASCII characters")
                 self.expr(arg)
                 names.append(arg.id)
@@ -326,6 +367,12 @@ class _Recorder:
                 if not isinstance(arg, ast.Name):
                     self.error(arg, "display a named lesson variable")
                 return self.expr(arg)
+            if name == "drive_straight" and key == "gyro" and isinstance(arg, ast.Constant):
+                return arg.value
+            if name == "drive_until_color" and isinstance(arg, ast.Name) and arg.id not in self.assigned:
+                colors = ("NONE", "BLACK", "BLUE", "GREEN", "YELLOW", "RED", "WHITE", "BROWN")
+                if arg.id in colors:
+                    return colors.index(arg.id)
             if name == "drive":
                 return self.drive_arg(arg, "seconds" if isinstance(key, int) else key)
             return self.number(arg)
@@ -337,7 +384,15 @@ class _Recorder:
                 self.error(node, f"duplicate argument {kw.arg}")
             kwargs[kw.arg] = argument(kw.value, kw.arg)
         try:
-            method(self.robot, *args, **kwargs)
+            if name == "turn_to" and "gyro.zero" not in self.assigned:
+                self.error(node, "call reset_heading() on every path first")
+            builder = getattr(method, "__brick_builder__", method)
+            result = builder(self.robot, *args, **kwargs)
+            if name == "reset_heading" and result == "gyro.zero":
+                self.assigned.add(result)
+            if getattr(method, "__brick_goal__", False) and not capture:
+                self.robot._require_target()
+            return result
         except (ValueError, TypeError, ArithmeticError) as error:
             self.error(node, str(error))
 
@@ -381,8 +436,17 @@ class _Recorder:
             elif isinstance(node, (ast.Assign, ast.AugAssign)):
                 self.assign(node)
             elif isinstance(node, ast.If):
-                self.robot._record(Block("if", f"if {ast.unparse(node.test)}",
-                                         self.condition(node.test), has_else=bool(node.orelse)))
+                test = node.test
+                invert = isinstance(test, ast.UnaryOp) and isinstance(test.op, ast.Not)
+                call = test.operand if invert else test
+                if self.marked(call, "__brick_goal__"):
+                    result = self.action(call, capture=True)
+                    condition = Compare(result, "==" if invert else "!=", Expr("int", 0))
+                    step = len(self.robot._actions) + 1
+                else:
+                    condition = self.condition(test)
+                self.robot._record(Block("if", f"if {ast.unparse(test)}",
+                                         condition, has_else=bool(node.orelse)))
                 before = self.assigned.copy()
                 self.statements(node.body)
                 yes = self.assigned
