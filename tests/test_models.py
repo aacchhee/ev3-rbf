@@ -1,4 +1,4 @@
-"""Offline checks for the two standard EV3 sets."""
+"""Offline checks for standard and community builds using the two EV3 sets."""
 
 from contextlib import redirect_stdout
 from io import StringIO
@@ -9,7 +9,7 @@ from examples import core
 from examples.__main__ import main, replay
 from examples.catalog import DEMOS
 from inspect_brick import snapshot
-from models import ColorSorter, GyroBoy, KINDS, MODELS, Puppy, RobotArmH25
+from models import ColorSorter, GyroBoy, KINDS, PROFILES, Puppy, RobotArmH25, STANDARD_MODELS
 from outcomes import Result
 from robot import brick_lesson
 from tests.test_devices import simulate
@@ -21,12 +21,14 @@ def moves(events):
 
 
 class ModelProfiles(unittest.TestCase):
-    def test_each_standard_model_uses_expected_class_and_declared_outputs(self):
-        self.assertEqual({k for k, m in MODELS.items() if m.kit == 45544},
+    def test_standard_sets(self):
+        self.assertEqual({k for k, m in STANDARD_MODELS.items() if m.kit == 45544},
                          {"driving-base", "puppy", "color-sorter", "gyro-boy", "robot-arm"})
-        self.assertEqual({k for k, m in MODELS.items() if m.kit == 31313},
+        self.assertEqual({k for k, m in STANDARD_MODELS.items() if m.kit == 31313},
                          {"gripp3r", "r3ptar", "track3r", "spik3r", "ev3rstorm"})
-        for alias, model in MODELS.items():
+
+    def test_each_profile_uses_expected_class_and_declared_devices(self):
+        for alias, model in PROFILES.items():
             with self.subTest(model=alias):
                 demo = DEMOS[model.lesson]
                 lesson = demo.lesson()
@@ -44,7 +46,7 @@ class ModelProfiles(unittest.TestCase):
 
     @patch("ev3_dc.FileSystem", side_effect=AssertionError("unexpected connection"))
     def test_set_cli_and_aliases_are_offline(self, connection):
-        for name in ("sets", *MODELS):
+        for name in ("sets", *PROFILES):
             with patch("sys.argv", ["examples", name]), redirect_stdout(StringIO()) as output:
                 main()
             text = output.getvalue()
@@ -53,20 +55,20 @@ class ModelProfiles(unittest.TestCase):
                 self.assertEqual(text.count("45544"), 5)
                 self.assertEqual(text.count("31313"), 5)
             else:
-                self.assertIn(MODELS[name].name, text)
-                self.assertIn(MODELS[name].lesson, text)
+                self.assertIn(PROFILES[name].name, text)
+                self.assertIn(PROFILES[name].lesson, text)
         connection.assert_not_called()
 
     def test_inspector_uses_same_two_read_packets(self):
         device = brick(MOTORS, INPUTS)
-        summary = snapshot(device, MODELS["driving-base"])
+        summary = snapshot(device, PROFILES["driving-base"])
         self.assertIn("2 expects gyro", summary)
         self.assertNotIn("1 expects touch", summary)  # NXT touch is compatible.
         self.assertNotIn("A expects", summary)  # No optional attachment.
         self.assertEqual([call.args[0] for call in device.send_direct_cmd.call_args_list],
                          [MOTOR_READS, INPUT_READS])
         devices = {"A": 7, "B": 8, "C": 7, "1": 16, "3": 29}
-        self.assertEqual(MODELS["robot-arm"].mismatches(devices), ["A expects medium", "B expects large"])
+        self.assertEqual(PROFILES["robot-arm"].mismatches(devices), ["A expects medium", "B expects large"])
 
     def test_unsupported_pair_and_unbounded_travel_rejected(self):
         for robot in (ColorSorter(), GyroBoy(), RobotArmH25()):

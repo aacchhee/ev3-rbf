@@ -3,7 +3,7 @@
 from dataclasses import dataclass
 from typing import Callable
 
-from examples import classroom as c, control, core, cube, interface as ui, robots as r
+from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
 from robot import Robot
 
 
@@ -27,6 +27,13 @@ TRACK = "robots/TRACK3R/"
 ED = "robots/EDUCATOR/"
 READ = "README.rst"
 CONSOLE = "docs/console.rst"
+ENTERPRISE = "https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf"
+DISCOVERY = "https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf"
+
+
+def stripe():
+    return {1: (29, (40, 20, 10, 40, 65, 80, 40, 75)),
+            3: (29, (40, 30, 85, 40, 50, 15, 40, 75))}
 
 
 def ir(keys=REMOTE):
@@ -38,6 +45,16 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    "enterprise": Demo(community.enterprise, ENTERPRISE, "Home base, half a rotation out and back"),
+    "discovery": Demo(community.discovery, DISCOVERY, "Core base, half a rotation out and back"),
+    "enterprise-range": Demo(community.enterprise_range, ENTERPRISE, "Approach using infrared proximity",
+                             {4: (33, (85, 60, 40, 26, 25))}),
+    "discovery-range": Demo(community.discovery_range, DISCOVERY, "Approach using ultrasonic distance",
+                            {4: (30, (900, 520, 350, 201, 200))}),
+    "enterprise-dual": Demo(community.enterprise_dual, ENTERPRISE, "Home base with two color sensors",
+                            stripe()),
+    "discovery-dual": Demo(community.discovery_dual, DISCOVERY, "Core base with two color sensors",
+                           stripe()),
     "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
     "color-sorter": Demo(core.color_sorter, "45544", "Route a yellow piece and check the belt",
                          {1: (16, (100, 100)), 3: (29, (4,))}, (2,)),

@@ -10,7 +10,7 @@ import ev3_dc as ev
 from ev3_dc.exceptions import DirCmdError, NoEV3
 from usb.core import NoBackendError
 
-from models import MODELS
+from models import PROFILES
 from rbf import Program
 from upload import brick_id
 
@@ -107,14 +107,14 @@ def main():
     parser.add_argument("brick", type=brick_id, nargs="?", help="brick ID (prompt if omitted)")
     parser.add_argument("--usb", action="store_true", help="use USB instead of Bluetooth")
     parser.add_argument("--watch", action="store_true", help="refresh every second until Ctrl+C")
-    parser.add_argument("--model", choices=MODELS, help="compare device types with a set model")
+    parser.add_argument("--model", choices=PROFILES, help="compare device types with a build or lesson")
     args = parser.parse_args()
     try:
         host = args.brick or brick_id(input("Brick Info ID: ").strip())
         socket.setdefaulttimeout(5)
         with ev.EV3(protocol=ev.USB if args.usb else ev.BLUETOOTH, host=host) as brick:
             while True:
-                print(snapshot(brick, MODELS.get(args.model)), flush=True)
+                print(snapshot(brick, PROFILES.get(args.model)), flush=True)
                 if not args.watch:
                     return
                 time.sleep(1)

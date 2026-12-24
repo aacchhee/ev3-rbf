@@ -1,4 +1,4 @@
-"""Reusable robot classes for LEGO EV3 Education 45544 and Home 31313.
+"""Reusable classes for standard and community builds using 45544 and 31313.
 
 Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
@@ -27,6 +27,30 @@ class DrivingBase(TwoWheelVehicle):
     @command
     def lift(self, degrees=90):
         self.motor("A", degrees=_travel(degrees, 90), speed=15 if degrees > 0 else -15)
+
+
+class _ModularBase(TwoWheelVehicle):
+    """EV3Lessons chassis. Supply measured geometry only for distance and arc commands."""
+
+    def __init__(self, *, wheel_diameter=None, track_width=None):
+        super().__init__("BC", wheel_diameter=wheel_diameter, track_width=track_width)
+
+    @command
+    def tool(self, degrees):
+        """Move the optional front motor by signed motor degrees."""
+        self.motor("A", degrees=_travel(degrees, 180), speed=15 if degrees > 0 else -15)
+
+
+class Enterprise(_ModularBase):
+    """EV3Lessons Home build. Proximity is a relative infrared reading."""
+
+    range_sensor = "infrared"
+
+
+class Discovery(_ModularBase):
+    """EV3Lessons Education build. Ultrasonic distance is measured in mm."""
+
+    range_sensor = "ultrasonic"
 
 
 class Mechanism(Robot):
@@ -210,7 +234,7 @@ TRACKS = {"A": "medium", **BASE, "4": "infrared"}
 LEGS = {"A": "large", "C": "medium", "D": "large"}
 BODY = {"A": "medium", "B": "large", "D": "large", "4": "infrared"}
 
-MODELS = {
+STANDARD_MODELS = {
     "driving-base": Model(45544, "Robot Educator", DrivingBase, "driving-base",
                           {"A": "medium", **BASE, "1": "touch", "2": "gyro",
                            "3": "color", "4": "ultrasonic"}, "A1234"),
@@ -228,3 +252,31 @@ MODELS = {
     "r3ptar": Model(31313, "R3PTAR", R3ptar, "snake", BODY),
     "spik3r": Model(31313, "SPIK3R", Spik3r, "scorpion", {**BODY, "1": "touch"}),
 }
+
+
+def _community(kit, robot):
+    # A project convention. The two EV3Lessons assembly guides omit cable routing.
+    return Model(kit, robot.__name__, robot, robot.__name__.lower(),
+                 {"A": "medium", **BASE, "1": "touch", "2": "gyro",
+                  "3": "color", "4": robot.range_sensor}, "A1234")
+
+
+COMMUNITY_MODELS = {
+    "enterprise": _community(31313, Enterprise),
+    "discovery": _community(45544, Discovery),
+}
+MODELS = {**STANDARD_MODELS, **COMMUNITY_MODELS}
+
+
+def _configurations(model):
+    """Keep the two sensor configurations distinct from the bare robot."""
+    yield model
+    yield Model(model.kit, model.name + " range", model.robot, model.lesson + "-range",
+                model.wiring, "A123")
+    yield Model(model.kit, model.name + " dual", model.robot, model.lesson + "-dual",
+                {**model.wiring, "1": "color"}, "A24")
+
+
+COMMUNITY_PROFILES = {profile.lesson: profile for model in COMMUNITY_MODELS.values()
+                      for profile in _configurations(model)}
+PROFILES = {**STANDARD_MODELS, **COMMUNITY_PROFILES}
