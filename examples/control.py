@@ -3,10 +3,11 @@
 from itertools import product
 from math import cos, degrees, radians, sin
 
+from models import Balanc3r
 from robot import brick_lesson
 
 
-@brick_lesson
+@brick_lesson(robot=Balanc3r)
 def balance_log(robot):
     """Record actual controller inputs without attempting to balance a machine."""
     tick = 0

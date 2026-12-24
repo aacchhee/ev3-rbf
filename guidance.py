@@ -111,8 +111,11 @@ class Inputs:
         return _op("-", ZERO, self._read("angle"))
 
 
-class Navigation(Inputs):
-    """Differential drive on a known pair. Controller parameters are build-time literals."""
+class Approach(Inputs):
+    """Straight sensor stops are also useful for vehicles with a steering linkage."""
+
+    def _control(self, drive):
+        self._record(drive)
 
     def _approach(self, names, op, threshold, speed, timeout, tolerance=0):
         _integer(speed, 1, 100, "speed")
@@ -121,7 +124,7 @@ class Navigation(Inputs):
             raise ValueError("allow at least 0.1 s for feedback")
         guard = Guard(tuple((expr.op, expr.value) for expr in names), op, threshold, tolerance)
         turn = Expr("var", "goal.turn") if tolerance else 0
-        self._record(Drive(speed, ms, self._ports, turn, guard=guard))
+        self._control(Drive(speed, ms, self._ports, turn, guard=guard))
         return GOAL
 
     @_goal
@@ -157,6 +160,10 @@ class Navigation(Inputs):
     def drive_until_intersection(self, *, speed=20, timeout=5, below=35):
         return self._approach(self._colors(), "<", _integer(below, 1, 100, "light"), speed, timeout)
 
+
+class Navigation(Approach):
+    """Differential drive on a known pair. Controller parameters are build-time literals."""
+
     @_goal
     def turn_to(self, heading, *, speed=15, timeout=5, tolerance=3):
         target = _op("-", ZERO, _integer(heading, -32767, 32767, "heading"))
@@ -182,7 +189,7 @@ class Navigation(Inputs):
         size, extra = divmod(ms, n)
         for count, duration in ((n - extra, size), (extra, size + 1)):
             if count:
-                self._repeat(count, lambda: self._record(Drive(speed, duration, self._ports, turn)))
+                self._repeat(count, lambda: self._control(Drive(speed, duration, self._ports, turn)))
 
     @command
     def follow_line(self, seconds, *, speed=25, target=45, kp=2, port=None):
@@ -218,7 +225,7 @@ class Navigation(Inputs):
         self._record(Assign(GOAL.value, Expr("int", 1), "Aligned"))
         self._record(Marker("break", step))
         self._record(Marker("end", test))
-        self._record(Drive(speed, ms // count, self._ports, _op("*", 100, _op("-", a, b))))
+        self._control(Drive(speed, ms // count, self._ports, _op("*", 100, _op("-", a, b))))
         self._record(Marker("end", step))
         check = len(self._actions) + 1
         self._record(Block("if", "if final sample needed", Compare(GOAL, "==", Expr("int", 0))))
@@ -246,7 +253,7 @@ class Navigation(Inputs):
         size, extra = divmod(total, n)
         for count, amount in ((n - extra, size), (extra, size + 1)):
             if count:
-                self._repeat(count, lambda: self._record(
+                self._repeat(count, lambda: self._control(
                     motor_travel(self._ports, speed, turn, amount, None)))
 
 

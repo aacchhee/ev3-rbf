@@ -2,6 +2,7 @@
 
 from math import atan2, degrees, hypot
 
+from models import MindCub3r
 from robot import Robot, brick_lesson
 from vehicle import TwoWheelVehicle
 
@@ -142,7 +143,7 @@ def brake(robot):
     robot.stop_all()
 
 
-@brick_lesson
+@brick_lesson(robot=MindCub3r)
 def white(robot):
     """Place a white center under input 3 and record the mean raw RGB values."""
     sum_r = 0
@@ -161,7 +162,7 @@ def white(robot):
     robot.wait(2)
 
 
-@brick_lesson
+@brick_lesson(robot=MindCub3r)
 def scan(robot):
     """Present one sticker every two seconds in URFDLB order, each face row major."""
     n = 0

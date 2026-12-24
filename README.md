@@ -7,6 +7,9 @@ steps, even after Bluetooth disconnects. Both launch modes use the same file.
 For Enterprise and Discovery, see [reusable methods, sensor-guided drives
 and PC data export](NAVIGATION.md). These additions are for offline testing.
 
+For every existing robot, see the [catalog Python API](ROBOT_API.md).
+Try `python -m examples fll-554 --api` for one build's methods and wiring.
+
 ```python
 from robot import Robot, brick_lesson
 
