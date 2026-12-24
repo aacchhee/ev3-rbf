@@ -70,15 +70,65 @@ class Rehearsal(unittest.TestCase):
                 rehearse.main()
             self.assertIn(expected, out.getvalue())
 
-    def test_invalid_args_and_regressions_exit_nonzero(self):
+    def test_invalid_args_exit_nonzero(self):
         for args in (["--samples", "0"], ["light", "--samples", "101"],
                      ["light", "--nxt", "--samples", "10"], ["--live", "001122334455"]):
             with patch("sys.argv", ["rehearse.py", *args]), redirect_stderr(StringIO()), \
                     self.assertRaises(SystemExit) as error:
                 rehearse.main()
             self.assertEqual(error.exception.code, 2)
-        with patch("sys.argv", ["rehearse.py", "buttons"]), redirect_stdout(StringIO()), \
-                patch("rehearse.play", return_value=((880,), "Completed")), redirect_stderr(StringIO()), \
+
+    def assert_mismatch(self, name, expected, actual):
+        with patch("sys.argv", ["rehearse.py", name]), redirect_stdout(StringIO()) as out, \
+                redirect_stderr(StringIO()) as err, \
                 self.assertRaises(SystemExit) as error:
             rehearse.main()
         self.assertEqual(error.exception.code, 1)
+        self.assertIn(name, err.getvalue())
+        self.assertIn(expected, err.getvalue())
+        self.assertIn(actual, err.getvalue())
+        self.assertNotIn("All selected cases matched", out.getvalue())
+
+    def test_wrong_pitch(self):
+        wrong = rehearse.Playback(((880, 150), (880, 150), (440, 150)), 2300, "Completed")
+        with patch("rehearse.play", return_value=wrong):
+            self.assert_mismatch("buttons", "440 880 440 Hz", "880 880 440 Hz")
+
+    def test_short_final_note(self):
+        beep = lesson.Robot.beep
+
+        def shortened(robot, hz, **options):
+            if options.get("seconds") == 0.4:
+                options["seconds"] = 0.04
+            beep(robot, hz, **options)
+
+        with patch.object(lesson.Robot, "beep", shortened):
+            for name in ("touch", "light"):
+                with self.subTest(name=name):
+                    self.assert_mismatch(name, "150 400 ms", "150 40 ms")
+
+    def test_long_buttons_wait(self):
+        wait = lesson.Robot.wait
+
+        def lengthened(robot, seconds):
+            self.assertEqual(seconds, 0.5)
+            wait(robot, 5)
+
+        with patch.object(lesson.Robot, "wait", lengthened):
+            self.assert_mismatch("buttons", "wait 2300 ms", "wait 15800 ms")
+
+    def test_short_fault_display(self):
+        with patch("robot.FAULT_MS", 200):
+            self.assert_mismatch("touch", "wait 7000 ms", "wait 5200 ms")
+
+    def test_buttons_busy_sample_costs_one_poll(self):
+        image = lesson.buttons().compile()
+        ready = rehearse.play("buttons", image, [0, 100, 0])
+        retried = rehearse.play("buttons", image, [100, 0, 100, 0], settling=[1, 0])
+        self.assertEqual(retried.tones, ready.tones)
+        self.assertEqual(retried.outcome, "Completed")
+        self.assertEqual(retried.wait_ms - ready.wait_ms, 100)
+
+    def test_buttons_missing_retry(self):
+        with patch("robot.SAMPLE_TRIES", 1):
+            self.assert_mismatch("buttons", "wait 2400 ms", "Step 2. Touch timeout on 1")

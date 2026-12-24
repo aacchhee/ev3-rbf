@@ -36,7 +36,7 @@ a transfer error, upload again and verify before using the brick menu.
 
 ## Decisions and loops on the brick
 
-**No brick nearby?** Run `python rehearse.py` for 14 simulated cases.
+**No brick nearby?** Run `python rehearse.py` for 15 simulated cases.
 For a custom example, try `python rehearse.py buttons --samples 0 100 0`.
 You should see three notes at 440, 880 and 440 Hz. The tool displays the
 expected sounds and messages without playing audio, saving files or

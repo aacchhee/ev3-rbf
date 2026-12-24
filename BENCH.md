@@ -16,8 +16,15 @@ python rehearse.py light --samples 70 35 34
 Each number is a percentage for one sensor read. The last number repeats
 until the lesson ends. For example, `light --samples 35` times out and
 `light --samples 35 34` succeeds. With no arguments, the tool compares
-14 scripted cases to expected tones and messages, including faults.
-An unexpected result exits nonzero. A custom run simply displays the outcome.
+15 scripted cases against expected pitches, note durations, total simulated
+wait time and outcomes, including faults. Durations follow the pitches in
+order. The wait total includes pauses, sensor polling and the final success
+or fault delay. Note durations are separate. A mismatch exits nonzero and
+shows both results. A custom run only displays the simulated result.
+
+The busy `buttons` case discards the first reading and retries after 100 ms.
+It plays the same three notes as the ready case, with 2400 ms of waits
+instead of 2300 ms.
 
 [The offline trace](vm_trace.py) follows instructions in the actual compiled
 file in memory. The digest identifies the bytes to compare with the build.
