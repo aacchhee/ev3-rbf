@@ -40,6 +40,12 @@ class _Bound:
         logical = super()._sensor_port(method, port, default)
         return int(self.connections[str(logical)])
 
+    def _encoder_port(self, port):
+        self._output(port)
+        if port not in self.connections:
+            raise ValueError(f"motor {port} is not configured for {self.profile.name}")
+        return _PORTS[self.connections[port]]
+
     def _record(self, action):
         if isinstance(action, Drive):
             if self.passive:
@@ -72,7 +78,12 @@ class _Bound:
             if name in ("drive_until_obstacle", "obstacle_ahead") and not (
                     {"ultrasonic", "infrared"} & cls.sensor_roles.keys()):
                 continue
-            if cls.passive and name in ("motor", "stop_all"):
+            if cls.passive and name in ("motor", "motors", "stop_all", "motor_angle",
+                                        "reset_motor_angle", "home_motor", "motor_to"):
+                continue
+            if name == "motors" and sum(k in "ABCD" for k in cls.connections) < 2:
+                continue
+            if name == "home_motor" and "touch" not in cls.sensor_roles:
                 continue
             if name == "check_linkage" and "A" not in cls.connections:
                 continue

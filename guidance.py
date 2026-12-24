@@ -314,8 +314,13 @@ class ClassroomBase(Navigation):
             raise ValueError("configure a tool motor")
         self.motor(self.tool_motor, degrees=travel(degrees, 180), speed=15 if degrees > 0 else -15)
 
+    def _output(self, port):
+        mask = super()._output(port)
+        if port != self.tool_motor and mask not in self._ports:
+            raise ValueError("choose a configured motor")
+        return mask
+
     @command
     def motor(self, port, **settings):
-        if port != self.tool_motor and _PORTS.get(port) not in self._ports:
-            raise ValueError("choose a configured motor")
+        self._output(port)
         super().motor(port, **settings)

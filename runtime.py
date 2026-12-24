@@ -14,10 +14,11 @@ COMPARE32 = {"<": ev.opJr_Lt32, "<=": ev.opJr_Lteq32, "==": ev.opJr_Eq32,
 class Values:
     """Use aligned DATA32 storage and check every arithmetic result before reuse."""
 
-    def __init__(self, program, fault, sample):
+    def __init__(self, program, fault, sample, encoder=None):
         self.p = program
         self.fault = fault
         self.sample = sample
+        self.encoder = encoder
         self.variables = {}
         self.serial = 0
 
@@ -50,6 +51,8 @@ class Values:
             return expr.value
         if op == "var":
             return self.variables[expr.value]
+        if op == "encoder":
+            return self.encoder(expr.value)
         if op == "button":
             key, result = p.local(), p.local(4)
             p.emit(ev.opUI_Button, ev.PRESSED, expr.value, key)
@@ -155,6 +158,8 @@ class Values:
         p.label(pivot)
         wire_speed, wire_turn = p.local(), p.local(2)
         p.emit(ev.opMove32_8, speed, wire_speed)
+        if len(action.ports) == 1:
+            return wire_speed, 0, 0, amount
         if action.ports[0] < action.ports[1]:
             p.emit(ev.opSub32, 0, turn, product)
             p.emit(ev.opMove32_16, product, wire_turn)

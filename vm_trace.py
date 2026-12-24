@@ -152,7 +152,8 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             elif port == sensor_port - 1 and inputs is None:
                 kind, current_mode = next(types), next(mode)
             else:
-                check(16 <= port <= 19 and (mask & (1 << (port - 16))))
+                # A read-only encoder may be outside the commanded output mask.
+                check(16 <= port <= 19)
                 kind = motor_types.get(port - 16, {16: 7, 17: b, 18: c, 19: 7}[port])
                 current_mode = 0
                 if (moving and port == lost and active_mask & (1 << (port - 16))) or (
@@ -241,7 +242,7 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
                     events.append(("write", length))
         elif op == 0xB3:
             layer, index, target = read(), read(), local()
-            check(layer == 0 and index in indexes)
+            check(layer == 0 and index in range(4))
             check(target % 4 == 0 and target + 4 <= local_size)
             put(target, counts(index, now - 12345), 4)
         elif op == 0xA8:
@@ -277,7 +278,13 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
                       0xA3: (1, 1, 1)}[op]
             events.append((name, *(read(width) for width in widths)))
             if moving:
-                active_mask = events[-1][2]
+                selected = events[-1][2]
+                # Independent timed motors start in the same VM tick before the first wait.
+                if op == 0xAF and len(events) >= 2 and events[-2][0] == "time":
+                    check(active_mask & selected == 0 and events[-2][5] == events[-1][5])
+                    active_mask |= selected
+                else:
+                    active_mask = selected
                 check(active_mask > 0 and active_mask & mask == active_mask)
             if op in (0xB1, 0xAF):
                 motion_until = now + events[-1][5]

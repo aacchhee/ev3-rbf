@@ -9,7 +9,7 @@ import ev3_dc as ev
 from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES, SampleGroup,
                    command, condition_sensors, record)
 from methods import brick_method
-from motion import Drive as _Drive, motor_travel
+from motion import Drive as _Drive, Guard, motor_travel
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from panel import Panel, PanelCommands
 from rbf import Program
@@ -48,6 +48,11 @@ class _BrakeAll:
 
 
 @dataclass(frozen=True)
+class _Zero:
+    port: int
+
+
+@dataclass(frozen=True)
 class _RequireTarget:
     text: str = "End lesson with a fault if target not reached"
 
@@ -61,7 +66,7 @@ class _SensorWait:
 
 
 _Action = (_Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
-           | SampleGroup | Panel | _BrakeAll | _RequireTarget)
+           | SampleGroup | Panel | _BrakeAll | _RequireTarget | _Zero)
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
@@ -98,6 +103,82 @@ class Robot(PanelCommands):
 
     def _sensor_port(self, method, port, default):
         return default if port is None else port
+
+    def _output(self, port):
+        if type(port) is not str or port not in _PORTS:
+            raise ValueError("choose motor A, B, C or D")
+        if not getattr(type(self).motor, "__brick_command__", False):
+            raise ValueError("this build leaves all outputs idle")
+        return _PORTS[port]
+
+    def _encoder_port(self, port):
+        return self._output(port)
+
+    @command
+    def motor_angle(self, port):
+        """Signed motor degrees from the firmware count or last software zero."""
+        return Expr("encoder", self._encoder_port(port))
+
+    motor_angle.__brick_value__ = True
+
+    @command
+    def reset_motor_angle(self, port):
+        """Remember the current encoder count without modifying the firmware count."""
+        self._record(_Zero(self._encoder_port(port)))
+
+    @command
+    def motor_to(self, port, angle, *, speed=15, tolerance=3):
+        """Move relative to software zero. Never send zero as a travel command."""
+        if (type(angle) is not int or abs(angle) > 32767 or type(speed) is not int
+                or not 1 <= speed <= 100 or type(tolerance) is not int or not 0 <= tolerance <= 30):
+            raise ValueError("choose ±32767 degrees, speed 1 to 100 and tolerance 0 to 30")
+        reading = self.motor_angle(port)
+        delta = Expr("-", args=(Expr("int", angle), reading))
+        diff, velocity = Expr("var", "axis.delta"), Expr("var", "axis.speed")
+        distance = Expr("abs", args=(diff,))
+        self._record(Assign(diff.value, delta, f"Motor {port} target {angle} degrees"))
+        start = len(self._actions) + 1
+        self._record(Block("if", f"if outside tolerance {tolerance}",
+                           Compare(distance, ">", Expr("int", tolerance))))
+        self._record(Assign(velocity.value, Expr("int", speed), f"Set axis speed {speed}"))
+        reverse = len(self._actions) + 1
+        self._record(Block("if", "if target behind", Compare(diff, "<", Expr("int", 0))))
+        self._record(Assign(velocity.value, Expr("int", -speed), "Reverse axis speed"))
+        self._record(Marker("end", reverse))
+        self._record(motor_travel((self._output(port),), velocity, 0, distance, None))
+        self.wait(0.1)
+        self._record(Assign(diff.value, delta, f"Check motor {port} position"))
+        check = len(self._actions) + 1
+        self._record(Block("if", "if position missed", Compare(distance, ">", Expr("int", tolerance))))
+        self._record(Assign("goal.result", Expr("int", 0), "Position missed"))
+        self._require_target()
+        self._record(Marker("end", check))
+        self._record(Marker("end", start))
+
+    @command
+    def motors(self, first, second, *, seconds, first_speed, second_speed):
+        """Start two finite TIME_SPEED commands before waiting for either output."""
+        ports = self._output(first), self._output(second)
+        self._record(_Drive(first_speed, _ms(seconds), ports, second_speed=second_speed))
+
+    @command
+    def home_motor(self, port, *, touch=None, speed, timeout=2):
+        """Seek a touch level, brake, confirm contact and set a software zero."""
+        output = self._output(port)
+        sensor = self._sensor_port("pressed", touch, 1)
+        if type(sensor) is not int or sensor not in range(1, 5):
+            raise ValueError("choose a touch input from 1 to 4")
+        ms = _ms(timeout)
+        if type(speed) is not int or not 1 <= abs(speed) <= 25 or not 100 <= ms <= 5000:
+            raise ValueError("home at 1 to 25 percent in either direction for 0.1 to 5 seconds")
+        guard = Guard((("pressed", sensor - 1),), ">=", 50)
+        self._record(_Drive(speed, ms, (output,), guard=guard))
+        self._require_target()
+        self.wait(0.1)
+        self._record(Assign("goal.result", Expr("pressed", sensor - 1),
+                            f"Confirm contact on {sensor}"))
+        self._require_target()
+        self.reset_motor_angle(port)
 
     @property
     def motor_mask(self) -> int:
@@ -386,7 +467,7 @@ def _budget(actions) -> int:
 
 
 def _duration(action: _Action) -> int:
-    if isinstance(action, (Assign, Log, SampleGroup, Panel, _BrakeAll, _RequireTarget)):
+    if isinstance(action, (Assign, Log, SampleGroup, Panel, _BrakeAll, _RequireTarget, _Zero)):
         return 0
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
@@ -396,6 +477,8 @@ def _duration(action: _Action) -> int:
 
 
 def _describe(action: _Action) -> str:
+    if isinstance(action, _Zero):
+        return f"Zero encoder on {'ABCD'[action.port.bit_length() - 1]} in this lesson"
     if isinstance(action, (Assign, Block, SampleGroup, Panel, _BrakeAll, _RequireTarget)):
         return action.text
     if isinstance(action, Log):
@@ -413,6 +496,9 @@ def _describe(action: _Action) -> str:
                        else f"Drive {letters} at {action.speed}%")
         if len(action.ports) == 1:
             description = f"Motor {letters} at {action.speed}%"
+        if action.second_speed is not None:
+            description = (f"Motors {letters[0]} at {action.speed}% and "
+                           f"{letters[1]} at {action.second_speed}%")
         details = []
         if isinstance(action.turn, Expr):
             details.append(f"turn={action.turn}")
@@ -476,6 +562,7 @@ class _Lesson:
         if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
         self.ports = _outputs(actions)
+        self.kinds = {}
         drive = bool(self.ports)
         if drive:
             self.mask = sum(self.ports)
@@ -488,6 +575,8 @@ class _Lesson:
                         if previous != action.ports:
                             self.rechecks[port] = (port,)
             self.kind, self.busy = p.local(), p.local()
+            if any(isinstance(a, _Drive) and a.second_speed is not None for a in actions):
+                self.kinds = {port: p.local() for port in self.ports}
             self.start, self.elapsed = p.local(4), p.timer_local()
             self.counts = p.local(4), p.local(4)
             self.changed = p.local(4), p.local(4)
@@ -501,7 +590,12 @@ class _Lesson:
         p.emit(ev.opMove8_8, Result.ACTIVE, ev.GVX(3))
         p.emit(ev.opMove8_8, 0, ev.GVX(2))
         p.emit(ev.opMove8_8, MAGIC, ev.GVX(0))
-        self.values = Values(p, self.fault, self.sample)
+        self.origins = {}
+        for action in actions:
+            if isinstance(action, _Zero) and action.port not in self.origins:
+                self.origins[action.port] = p.local(4)
+                p.emit(ev.opMove32_32, 0, self.origins[action.port])
+        self.values = Values(p, self.fault, self.sample, self.encoder)
         log = next((a for a in actions if isinstance(a, Log)), None)
         self.recording = Recording(p, log.columns) if log else None
 
@@ -518,6 +612,8 @@ class _Lesson:
         self.p.emit(ev.opMove8_8, step, ev.GVX(1))
         if isinstance(action, Assign):
             self.values.assign(action)
+        elif isinstance(action, _Zero):
+            self.encoder(action.port, zero=True)
         elif isinstance(action, SampleGroup):
             readings = self.sample(action.sensor, action.port, f"group_{step}")
             for name, reading in zip(action.names, readings):
@@ -626,6 +722,23 @@ class _Lesson:
         p.label(ready)
         return result
 
+    def encoder(self, port, *, zero=False):
+        p = self.p
+        device, mode, count = p.local(), p.local(), p.local(4)
+        missing = self.fault(Result.NO_MOTOR, port.bit_length())
+        p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port), device, mode)
+        p.jump(ev.opJr_Lt8, missing, device, ev.EV3_LARGE_MOTOR)
+        p.jump(ev.opJr_Gt8, missing, device, ev.EV3_MEDIUM_MOTOR)
+        p.emit(ev.opOutput_Get_Count, 0, port.bit_length() - 1, count)
+        if zero:
+            p.emit(ev.opMove32_32, count, self.origins[port])
+            return
+        if port in self.origins:
+            p.emit(ev.opSub32, count, self.origins[port], count)
+        p.jump(ev.opJr_Lt32, self.fault(Result.MATH), count, -32767)
+        p.jump(ev.opJr_Gt32, self.fault(Result.MATH), count, 32767)
+        return count
+
     def guard(self, step, guard, *, moving):
         """Prime modes at rest. Never wait for a bad sensor with motors running."""
         p = self.p
@@ -691,9 +804,11 @@ class _Lesson:
                    self.device, self.mode)
             p.jump(ev.opJr_Lt8, missing, self.device, ev.EV3_LARGE_MOTOR)
             p.jump(ev.opJr_Gt8, missing, self.device, ev.EV3_MEDIUM_MOTOR)
+            if self.kinds:
+                p.emit(ev.opMove8_8, self.device, self.kinds[port])
             if index == 0:
                 p.emit(ev.opMove8_8, self.device, self.kind)
-            else:
+            elif action.second_speed is None:
                 p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
 
         moving, done = f"moving_{step}", f"done_{step}"
@@ -706,7 +821,10 @@ class _Lesson:
         p.emit(ev.opTimer_Read, self.start)
         for last in self.changed:
             p.emit(ev.opMove32_32, self.start, last)
-        if len(action.ports) == 1:
+        if action.second_speed is not None:
+            for port, velocity in zip(action.ports, (speed, action.second_speed)):
+                p.emit(ev.opOutput_Time_Speed, 0, port, velocity, 0, amount, 0, 1)
+        elif len(action.ports) == 1:
             opcode = ev.opOutput_Step_Speed if action.measured else ev.opOutput_Time_Speed
             p.emit(opcode, 0, mask, speed, 0, amount, 0, 1)
         else:
@@ -718,7 +836,7 @@ class _Lesson:
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
                    self.device, self.mode)
             p.jump(ev.opJr_Neq8, self.fault(Result.LOST_MOTOR, port.bit_length()),
-                   self.device, self.kind)
+                   self.device, self.kinds.get(port, self.kind))
         # GET_TYPEMODE can remain stale throughout a disconnected drive.
         # Check each encoder independently, including the final busy poll.
         for port, count, last in zip(action.ports, self.counts, self.changed):
@@ -752,6 +870,7 @@ class _Lesson:
             self.values.store("goal.result", 1)
         p.label(done)
         if (len(action.ports) == 1 or action.calculated or action.measured or action.guard
+                or action.second_speed is not None
                 or (self.loops and action.ms < SHORT_DRIVE_MS)):
             # A short pass can finish before the stall timer expires. After
             # at least one wait, last == start means no count ever changed.
@@ -863,7 +982,7 @@ class _Lesson:
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
                    self.device, self.mode)
             lost = self.faults[Result.LOST_MOTOR, port.bit_length()]
-            p.jump(ev.opJr_Neq8, lost + "_released", self.device, self.kind)
+            p.jump(ev.opJr_Neq8, lost + "_released", self.device, self.kinds.get(port, self.kind))
         p.emit(ev.opSub8, self.busy, 1, self.busy)
         p.jump(ev.opJr_Gt8, retry, self.busy, 0)
 

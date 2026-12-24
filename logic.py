@@ -33,6 +33,8 @@ class Expr:
             return str(self.value)
         if self.op == "button":
             return f"button({self.value})"
+        if self.op == "encoder":
+            return f"motor_angle({'ABCD'[self.value.bit_length() - 1]})"
         if self.op == "lookup":
             return f"{self.value}[{self.args[0]}]"
         if self.op in SOURCES:
@@ -50,7 +52,7 @@ class Expr:
             yield from arg.sensors()
 
     def reads_input(self):
-        return self.op in SOURCES or self.op == "button" or any(a.reads_input() for a in self.args)
+        return self.op in SOURCES or self.op in ("button", "encoder") or any(a.reads_input() for a in self.args)
 
 
 @dataclass(frozen=True)
@@ -360,7 +362,11 @@ class _Recorder:
             self.error(node, "expected a supported robot action")
 
         def argument(arg, key):
-            labels = {"motor": "port", "show": "label", "led": "color"}
+            labels = {"motor": "port", "show": "label", "led": "color",
+                      "home_motor": "port", "motor_angle": "port", "reset_motor_angle": "port",
+                      "motor_to": "port"}
+            if name == "motors" and key in (0, 1, "first", "second") and isinstance(arg, ast.Constant):
+                return arg.value
             if name in labels and key in (0, labels[name]) and isinstance(arg, ast.Constant):
                 return arg.value
             if name == "show" and isinstance(key, int) and key > 0:
