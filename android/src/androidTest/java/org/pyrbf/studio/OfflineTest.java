@@ -180,7 +180,7 @@ public final class OfflineTest {
             assertTrue(intent.hasExtra("android.support.customtabs.extra.SESSION"));
             assertEquals("https", intent.getData().getScheme());
             assertEquals("aacchhee.github.io", intent.getData().getHost());
-            assertEquals("/ev3-rbf/", intent.getData().getPath());
+            assertEquals("/ev3-rbf/editor/build.html", intent.getData().getPath());
             assertEquals("guides", intent.getData().getQueryParameter("view"));
             assertEquals(eval(app, "language"), "\"" + intent.getData().getQueryParameter("lang") + "\"");
             assertEquals("true", eval(app, "document.getElementById('book') === null"));

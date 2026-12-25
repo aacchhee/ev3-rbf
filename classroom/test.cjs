@@ -459,7 +459,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#seePage').click();
     assert.equal(await book.locator('#page').inputValue(),'8');
     const guideEntry=await page.context().newPage();
-    await guideEntry.goto(root+'?view=guides&lang=ru');
+    await guideEntry.goto(root+'editor/build.html?view=guides&lang=ru');
     await guideEntry.frameLocator('#buildFrame').locator('html[lang=ru] #downloadGuides').waitFor();
     await guideEntry.close();
     assert.deepEqual(unexpected,[]);

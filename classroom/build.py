@@ -111,6 +111,7 @@ def offline():
     guide_source = ROOT / "studio/guides"
     rebuilt = set(json.loads((guide_source / "cad/models.json").read_text(encoding="utf-8")))
     rebuilt.update(json.loads((guide_source / "cad/pages.json").read_text(encoding="utf-8")))
+    rebuilt.update(p.stem.removesuffix("-reference") for p in (illustrations / "assemblies").glob("*-reference.png"))
     cards = json.loads((guide_source / "card-pages.json").read_text(encoding="utf-8"))
     thumbnails = {legacy / model / f"{page}.webp" for model, (page, *_) in cards.items()}
     resources = [p.relative_to(editor).as_posix() for p in sorted(illustrations.rglob("*"))

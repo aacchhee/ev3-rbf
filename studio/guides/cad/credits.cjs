@@ -11,6 +11,7 @@ const designs={
   'compact-bot':['Brian Wheeler, Hoosier Girlz','compact-bot_ball-caster.lxf'],
   'triple-torque':['David Luders','TripleTorqueBattlebot.lxf'],
   'droidbot-2':[brothers+' (instructions by XCode Monks)','droidbot2instructions.pdf#page=138'],
+  'droidbot-jr':[brothers+' (instructions by Anderson Harayashiki Moreira)','DroidJR.pdf'],
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
   'nxt-camp-bot':['Sam Last','campbotNXT.lxf'],

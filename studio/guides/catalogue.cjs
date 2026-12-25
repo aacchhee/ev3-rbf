@@ -31,9 +31,14 @@ module.exports=function catalogue(get,urls,dir,dist) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
       assert.ok(Object.hasOwn(urls,id) && !supplements[id] && /^[\w-]+(\/[\w-]+)?$/.test(id),id);
-      const {pages=0,credit,license,chapters}=lesson;
+      const {pages=0,credit,license,chapters,sourceOnly,finishedPose}=lesson;
       assert.ok(Number.isInteger(pages) && pages>=0 && pages<=2000 && chapters.length,id);
       translations(credit);
+      if (sourceOnly) {
+        assert.equal(pages,0,id);
+        supplements[id]={sourceOnly:true};
+        continue;
+      }
       if (license) assert.equal(license,'https://creativecommons.org/licenses/by-nc-sa/4.0/');
       let bytes=0;
       for (let page=1;page<=pages;page++) {
@@ -44,6 +49,7 @@ module.exports=function catalogue(get,urls,dir,dist) {
         fs.copyFileSync(input,art+'/'+path);
       }
       supplements[id]={pages,bytes,credit,license};
+      if (finishedPose) supplements[id].finishedPose=true;
       if (lesson.cover) supplements[id].cover=plateName(lesson.cover);
       html.push('<div id="guide-'+id+'" class="course" hidden>');
       let count=0;

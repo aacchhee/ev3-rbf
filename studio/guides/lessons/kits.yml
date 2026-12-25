@@ -621,6 +621,7 @@ balanc3r:
           text: ["For the HiTechnic gyro, use the black mount on the speaker side instead. Connect this sensor to 2.", "Med HiTechnic-gyro bruker du i stedet det svarte festet på høyttalersiden. Koble sensoren til 2.", "Для гироскопа HiTechnic используйте чёрное крепление со стороны динамика. Подключите датчик ко входу 2.", "Nutze für den HiTechnic-Gyrosensor stattdessen den schwarzen Halter auf der Lautsprecherseite. Schließe ihn an 2 an."]
 
 mindcub3r:
+  sourceOnly: true
   credit: ["David Gilday · MindCuber. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "David Gilday · MindCuber. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "David Gilday · MindCuber. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "David Gilday · MindCuber. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:
     - title: ["Home set 31313", "Hjemmesett 31313", "Домашний набор 31313", "Heimset 31313"]
@@ -655,6 +656,7 @@ mindcub3r:
           text: ["Follow the 35 cm and 50 cm cable paths in order. Fit the EV3 screen up, leaving the empty turntable clear.", "Følg først kabelbanen på 35 cm og så den på 50 cm. Sett EV3 med skjermen opp og hold den tomme dreieskiven fri.", "Проложите по рисункам кабели 35 см и 50 см по очереди. Поставьте EV3 экраном вверх и оставьте столик пустым.", "Verlege zuerst das 35-cm-Kabel, dann das 50-cm-Kabel wie gezeigt. Setze den EV3 mit dem Display nach oben ein und lass den Drehtisch frei."]
 
 mindcub3r/45544:
+  sourceOnly: true
   credit: ["David Gilday · MindCuber. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "David Gilday · MindCuber. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "David Gilday · MindCuber. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "David Gilday · MindCuber. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:
     - title: ["Education frame 45544", "Education-ramme 45544", "Рама Education 45544", "Education-Rahmen 45544"]

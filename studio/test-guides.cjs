@@ -26,6 +26,9 @@ module.exports=async book=>{
     if(id==='track3r'){
       assert.equal(file,'illustrations/assemblies/track3r-cover.png');
       assert.equal(Math.max(w,h),720);
+    } else if (id==='droidbot-jr') {
+      assert.equal(file,'illustrations/assemblies/droidbot-jr-reference.png');
+      assert.equal(Math.max(w,h),1100);
     } else if(pages[id]){
       const [n,width,height]=pages[id];
       assert.deepEqual([file,w,h],['illustrations/ev3lessons/'+id+'/'+n+'.webp',width,height]);
@@ -125,7 +128,24 @@ module.exports=async book=>{
     }
     await book.locator('#list').click();
   }
-  assert.equal(await book.locator('#guideContent .course').count(),206);
+  assert.equal(await book.locator('#guideContent .course').count(),202);
+  for (const id of ['telegraph','luuma','mindcub3r']) {
+    await book.locator('[data-id="'+id+'"]').click();
+    assert.equal(await book.locator('#workshop').isVisible(),false);
+    assert.match(await book.locator('#link').getAttribute('href'),/^https:\/\//);
+    await book.locator('#list').click();
+  }
+  for (const id of ['driving-bas3','nxt-rov3r','roost3r','east3r-bunny'])
+    assert.match(await book.locator('[data-id="'+id+'"] .chip').innerText(),/Finished pose/);
+  await book.locator('[data-id=droidbot-jr]').click();
+  assert.match(await book.locator('#plateCredit').textContent(),/Brick Studio.*LDraw\.org/);
+  assert.equal(await book.locator('#stepNumber option').count(),12);
+  await book.locator('#stepNumber').selectOption('4');
+  assert.match(await book.locator('.step:visible').innerText(),/hollow ends/);
+  const droidbotPlate=book.locator('#drawings .plate');
+  assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-reference-05\.png$/);
+  await droidbotPlate.evaluate(img=>img.decode());
+  await book.locator('#list').click();
   const shared=[];
   for (const id of ['wytch3','track3r']) {
     await book.locator('[data-id="'+id+'"]').click();

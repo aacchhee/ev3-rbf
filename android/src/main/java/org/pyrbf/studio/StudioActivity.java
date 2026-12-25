@@ -151,7 +151,7 @@ public final class StudioActivity extends Activity {
                             submit(id, raw, selected);
                             break;
                         case "guide":
-                            Uri guides = Uri.parse("https://aacchhee.github.io/ev3-rbf/").buildUpon()
+                            Uri guides = Uri.parse("https://aacchhee.github.io/ev3-rbf/editor/build.html").buildUpon()
                                 .appendQueryParameter("view", "guides")
                                 .appendQueryParameter("lang", req.getString("language"))
                                 .build();

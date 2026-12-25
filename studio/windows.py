@@ -37,7 +37,7 @@ class Bridge:
         if method == "guide":
             import webbrowser
             query = urlencode({"view": "guides", "lang": req["language"]})
-            if not webbrowser.open(f"https://aacchhee.github.io/ev3-rbf/?{query}"):
+            if not webbrowser.open(f"https://aacchhee.github.io/ev3-rbf/editor/build.html?{query}"):
                 raise ValueError("problem")
             return {}
         if method == "open":
@@ -127,7 +127,8 @@ def main(*, verify=False):
                 view.evaluate_js("document.getElementById('guides').click()")
                 for _ in range(100):
                     if launch.called:
-                        launch.assert_called_once_with("https://aacchhee.github.io/ev3-rbf/?view=guides&lang=en")
+                        launch.assert_called_once_with(
+                            "https://aacchhee.github.io/ev3-rbf/editor/build.html?view=guides&lang=en")
                         passed = True
                         return
                     time.sleep(.1)

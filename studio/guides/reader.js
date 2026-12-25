@@ -1,6 +1,11 @@
 'use strict';
 const el = id => document.getElementById(id);
 const args = new URLSearchParams(location.search);
+if (parent===window && args.get('view')==='guides') {
+  const classroom=new URL('../',location.href);
+  classroom.search=location.search;
+  location.replace(classroom);
+}
 const languages = {en:'English', nb:'Norsk bokmål', ru:'Русский', de:'Deutsch'};
 let savedLanguage;
 try { savedLanguage=localStorage.getItem('lesson-language'); } catch {}
@@ -469,7 +474,10 @@ function drawCards() {
     const button = document.createElement('button');
     const ready = hasPictures(item.id);
     const course = sheets.has(item.id);
-    const chip = node('span',ready ? (course || sequences[item.id] ? t('guided') : t('pages')) : t(item.kind));
+    const chipLabel = supplements[item.id]?.finishedPose ? 'finishedPose' :
+      supplements[item.id]?.sourceOnly ? 'sourceOnly' :
+      ready ? (course || sequences[item.id] ? 'guided' : 'pages') : item.kind;
+    const chip = node('span',t(chipLabel));
     chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
@@ -520,7 +528,7 @@ for (const tab of [el('buildTab'),el('ideasTab')]) {
 }
 function introduction(id) {
   const {summary,projects}=introductions[id];
-  el('summary').textContent=summary[locale];
+  el('summary').textContent=summary[locale]+(supplements[id]?.finishedPose ? ' '+t('poseInstructions') : '');
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
   el('ideas').replaceChildren(...projects.map(key=>{

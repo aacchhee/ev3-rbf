@@ -1248,6 +1248,7 @@ fll-1330:
         - text: *check_case
 
 telegraph:
+  sourceOnly: true
   credit: &credit_jk ["Video by Jason Allemann, JK Brickworks. Use these checks alongside the demonstration.", "Video av Jason Allemann, JK Brickworks. Bruk sjekkpunktene mens du ser demonstrasjonen.", "Видео Джейсона Аллеманна, JK Brickworks. Сверяйте сборку с демонстрацией.", "Video von Jason Allemann, JK Brickworks. Vergleiche dein Modell mit der Vorführung."]
   chapters:
     - title: &title_video ["What to look for in the video", "Se etter dette i videoen", "На что обратить внимание в видео", "Worauf du im Video achten kannst"]
@@ -1258,6 +1259,7 @@ telegraph:
         - text: *check_touch
 
 luuma:
+  sourceOnly: true
   credit: *credit_jk
   chapters:
     - title: *title_video

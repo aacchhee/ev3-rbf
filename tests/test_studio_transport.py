@@ -137,4 +137,5 @@ class StudioLink(unittest.TestCase):
         with patch("webbrowser.open", return_value=True) as launch:
             result = bridge.request('{"method":"guide","language":"nb"}')
         self.assertEqual(json.loads(result), {})
-        launch.assert_called_once_with("https://aacchhee.github.io/ev3-rbf/?view=guides&lang=nb")
+        launch.assert_called_once_with(
+            "https://aacchhee.github.io/ev3-rbf/editor/build.html?view=guides&lang=nb")

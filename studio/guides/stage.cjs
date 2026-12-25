@@ -24,7 +24,7 @@ module.exports = function stage(dist) {
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
   const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  assert.deepEqual(courses.sort(),Object.keys(urls).sort());
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).sort());
   const pieces=require('./cad/step-parts.json'), details={};
   for (const id of Object.keys(pieces)) {
     for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
