@@ -34,6 +34,30 @@ automatically and skip an identical copy. Save anything you want to keep
 under another name. An interrupted write can leave a partial file. After
 a transfer error, upload again and verify before using the brick menu.
 
+## Read a sensor and bring the data back to the PC
+
+Assign a reading to a variable to reuse the same sample. The brick adds
+`elapsed_ms` to every row of `robot.log()`.
+
+```python
+@brick_lesson
+def readings(robot):
+    for _ in range(20):
+        light = robot.reflection(3)
+        robot.log(light)
+        robot.wait(0.1)
+```
+
+Try the whole path offline with `python readings.py --demo readings`.
+For the proportional line follower, run
+`python readings.py --demo line --out simulated-line.csv`.
+These commands use simulated inputs and an in-memory brick file.
+
+The [sensor and CSV guide](SENSORS.md) covers the two examples, the
+read-only inspector, and retrieval after a PC or menu launch. A logging
+lesson replaces **PyRBF/Samples.bin** when it starts. Fetch results before
+starting another logging run. The new examples have only been tested offline.
+
 ## Decisions and loops on the brick
 
 **No brick nearby?** Run `python rehearse.py` for 14 simulated cases.
@@ -84,10 +108,10 @@ reading that stays invalid stops the lesson with a diagnostic.
   each pass. The default is **100 passes**. If the condition is still true
   after the last pass, the lesson stops with “Loop limit reached”.
   Use `@brick_lesson(max_iterations=20)` for a shorter limit.
-- Keep decorated lessons in readable `.py` files. Use literal numbers
-  for arguments. Put calculations and reusable sequences in a
-  [robot command](#build-your-own-robot-class). The lesson itself cannot
-  assign variables, do arithmetic or use the loop index.
+- Keep decorated lessons in readable `.py` files. Use integer variables
+  and calculations for decisions and `drive()` parameters. Other commands
+  take literal numbers. Put reusable sequences in a
+  [robot command](#build-your-own-robot-class). Loop indices are unavailable.
 - A preview includes both branches and numbered block ends. There are
   limits of 100 preview steps and 100 drive calls across all repetitions.
   For example, with two drives per pass, use `max_iterations=50` or less.
@@ -124,9 +148,10 @@ to a PC launch. Starting a stored lesson on the brick can move it immediately.
 If a motor expected to move shows no rotation for 250 ms during a drive,
 the brick releases both motors and skips later steps. Check the named cable
 for “Lost motor” and look for a jam or a loose plug for “No rotation”.
-The preview flags drives shorter than 0.3 seconds. Inside a
-`@brick_lesson` loop, each such drive must see movement on each active
-wheel before it can finish successfully. Very short or slow moves can
+The preview flags drives shorter than 0.3 seconds. Each such drive in a
+`@brick_lesson` loop must see movement on each active wheel before it
+can finish successfully. The same check applies to every drive with
+calculated parameters. Very short or slow moves can
 therefore report “No rotation” even with both cables connected. A loss
 after the last observed movement can still go undetected. Short drives
 recorded outside a brick loop each restart the 250 ms timer.
@@ -376,7 +401,8 @@ over simulated channels. See [DESIGN.md](DESIGN.md) for their limits.
 [rbf.py](rbf.py) uses `ev3_dc` opcodes, `LCX` constants and `LVX` local operands.
 It writes a 16-byte image header and one 12-byte VMTHREAD header, resolves
 relative jumps from the end of each displacement, and appends `OBJECT_END`.
-The builder supports one thread and 32 bytes of locals. [The lesson reader](logic.py)
+The builder supports one thread with aligned short and extended locals.
+[The lesson reader](logic.py)
 recognizes selected Python syntax and [the compiler](robot.py) emits
 labels, comparisons, jumps and loop counters for that thread.
 Arbitrary Python source and libraries cannot run inside this VM.

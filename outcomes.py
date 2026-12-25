@@ -23,6 +23,8 @@ class Result(IntEnum):
     LIGHT_TIMEOUT = 9
     NO_ROTATION = 10
     LOOP_LIMIT = 11
+    MATH = 12
+    PARAMETERS = 13
 
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
@@ -35,6 +37,8 @@ class Result(IntEnum):
             Result.MIXED: "Motor types differ",
             Result.DEADLINE: "Drive deadline",
             Result.LOOP_LIMIT: "Loop limit reached",
+            Result.MATH: "Arithmetic error",
+            Result.PARAMETERS: "Invalid drive",
             Result.NO_TOUCH: f"No touch on port {port}",
             Result.TOUCH_TIMEOUT: f"Touch timeout on {port}",
             Result.NO_COLOR: f"No color on port {port}",

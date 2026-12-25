@@ -51,6 +51,33 @@ def light(robot: Robot):
 EXAMPLES = {"buttons": buttons, "touch": touch, "light": light}
 
 
+@brick_lesson
+def readings(robot: Robot):
+    """Record 20 reflected-light readings from port 3 without moving."""
+    for _ in range(20):
+        light = robot.reflection(3)
+        robot.log(light)
+        robot.wait(0.1)
+
+
+@brick_lesson
+def line(robot: Robot):
+    """Experimental proportional line following on B+C using reflected light on 3."""
+    target = 40
+    gain = 2
+    speed = 20
+    for _ in range(16):
+        light = robot.reflection(3)
+        error = light - target
+        steering = max(-60, min(60, gain * error))
+        robot.log(light, error, steering)
+        robot.drive(0.15, speed=speed, turn=steering)
+
+
+# The original sound-only rehearsal has its own fixed set of examples.
+LESSONS = {**EXAMPLES, "readings": readings, "line": line}
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     target = parser.add_mutually_exclusive_group()
@@ -58,14 +85,14 @@ def main() -> None:
     target.add_argument("--upload", type=brick_id, metavar="ID", help="store on the EV3")
     parser.add_argument("--drive", action="store_true", help="allow live motor actions")
     examples = parser.add_mutually_exclusive_group()
-    for name, example in EXAMPLES.items():
+    for name, example in LESSONS.items():
         examples.add_argument("--" + name, dest="example", action="store_const",
                               const=name, help=example.__doc__)
     args = parser.parse_args()
     if args.drive and not args.live:
         parser.error("--drive requires --live")
     try:
-        robot = (EXAMPLES[args.example] if args.example else lesson)()
+        robot = (LESSONS[args.example] if args.example else lesson)()
         print(*robot.steps(), sep="\n")
         if not (args.live or args.upload):
             robot.save("Lesson.rbf")

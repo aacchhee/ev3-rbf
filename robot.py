@@ -6,11 +6,14 @@ from pathlib import Path
 
 import ev3_dc as ev
 
-from logic import Block, Logic, Marker, SAMPLE_TRIES, command, record, tests
+from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES,
+                   command, condition_sensors, record)
 from motion import Drive as _Drive, motor_travel
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from rbf import Program
+from recording import MAX_ROWS, Recording
 from runner import run_lesson
+from runtime import COMPARE32, Values
 from sensors import REFLECTION, TOUCH, Sensor
 
 
@@ -45,7 +48,7 @@ class _SensorWait:
     threshold: int
 
 
-_Action = _Beep | _Wait | _Drive | _SensorWait | Block | Marker
+_Action = _Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
@@ -92,12 +95,16 @@ class Robot:
         return lines
 
     def pressed(self, port: int = 1) -> bool:
-        """Current touch level in an @brick_lesson condition."""
-        raise TypeError("use pressed() in an if or while inside @brick_lesson")
+        """Current touch level as 0 or 1 in a lesson."""
+        raise TypeError("use pressed() inside @brick_lesson")
 
     def reflection(self, port: int = 3) -> int:
-        """Reflected light percentage in an @brick_lesson comparison."""
-        raise TypeError("use reflection() in an if or while inside @brick_lesson")
+        """Reflected light percentage in a lesson."""
+        raise TypeError("use reflection() inside @brick_lesson")
+
+    def log(self, *values: int) -> None:
+        """Save a timestamp and up to six named lesson variables for PC retrieval."""
+        raise TypeError("use log() with named variables inside @brick_lesson")
 
     @command
     def beep(self, hz: int = 440, *, seconds: float = 0.15, volume: int = 20) -> None:
@@ -119,7 +126,9 @@ class Robot:
         """Choose seconds, motor degrees or motor rotations. Positive turn bends left."""
         if sum(x is not None for x in (seconds, degrees, rotations)) != 1:
             raise ValueError("choose exactly one of seconds, degrees or rotations")
-        if seconds is not None:
+        if isinstance(seconds, Expr):
+            self._record(_Drive(speed, _ms(10), self._ports, turn, seconds=seconds))
+        elif seconds is not None:
             self._record(_Drive(speed, _ms(seconds), self._ports, turn))
         else:
             self._record(motor_travel(self._ports, speed, turn, degrees, rotations))
@@ -229,10 +238,19 @@ def _max_drive(actions, cost) -> int:
     return region(1, len(actions) + 1, 0)
 
 
+def _reads(action):
+    if isinstance(action, Assign):
+        yield from action.expr.sensors()
+    elif isinstance(action, Block):
+        yield from condition_sensors(action.condition)
+
+
 def _budget(actions) -> int:
     """Count both arms and all possible iterations, including the final while test."""
     total = calls = drives = 0
     repeats = fixed_repeats = 1
+    columns = None
+    rows = 0
     for action in actions:
         visits = repeats
         if isinstance(action, Block):
@@ -244,7 +262,6 @@ def _budget(actions) -> int:
                 fixed_repeats *= action.limit
             if action.kind == "while":
                 visits += repeats
-            total += visits * sum(t.sensor.poll_ms * SAMPLE_TRIES for t in tests(action.condition))
         elif isinstance(action, Marker):
             if action.kind == "end":
                 block = actions[action.start - 1]
@@ -261,23 +278,35 @@ def _budget(actions) -> int:
                 drives += repeats
                 if drives > MAX_STEPS:
                     raise ValueError(f"loops exceed {MAX_STEPS} drive calls. Lower max_iterations")
+            if isinstance(action, Log):
+                if columns is not None and columns != action.names:
+                    raise ValueError("use the same log columns in the same order throughout a lesson")
+                columns = action.names
+                rows += repeats
+                if rows > MAX_ROWS:
+                    raise ValueError(f"limit of {MAX_ROWS} logged rows across all paths")
             total += repeats * _duration(action)
+        total += visits * sum(s.poll_ms * SAMPLE_TRIES for s in _reads(action))
         # The runner already budgets one visit to every recorded step.
         total += 100 * (visits - 1)
     return total
 
 
-def _duration(action: _Beep | _Wait | _Drive | _SensorWait) -> int:
+def _duration(action: _Beep | _Wait | _Drive | _SensorWait | Assign | Log) -> int:
+    if isinstance(action, (Assign, Log)):
+        return 0
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
-    if isinstance(action, _Drive) and action.degrees is None:
+    if isinstance(action, _Drive) and not action.measured:
         return action.ms + DRIVE_GRACE_MS
     return action.ms
 
 
 def _describe(action: _Action) -> str:
-    if isinstance(action, Block):
+    if isinstance(action, (Assign, Block)):
         return action.text
+    if isinstance(action, Log):
+        return f"Log elapsed_ms, {', '.join(action.names)} to Samples.bin"
     if isinstance(action, Marker):
         return action.kind
     if isinstance(action, _SensorWait):
@@ -287,13 +316,19 @@ def _describe(action: _Action) -> str:
     duration = f"{action.ms / 1000:g} s"
     if isinstance(action, _Drive):
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
-        description = f"Drive {letters} at {action.speed}%"
+        description = (f"Drive {letters} with speed={action.speed}" if isinstance(action.speed, Expr)
+                       else f"Drive {letters} at {action.speed}%")
         details = []
-        if action.turn:
+        if isinstance(action.turn, Expr):
+            details.append(f"turn={action.turn}")
+        elif action.turn:
             details.append(f"steering {action.turn:+d}")
         if action.stationary is not None:
             details.append(f"{'ABCD'[action.stationary.bit_length() - 1]} stationary")
-        if action.degrees is not None:
+        if isinstance(action.rotations, Expr):
+            description += f" for {action.rotations} motor rotations"
+            details.append(f"limit {duration}")
+        elif action.measured:
             travel = f"{action.degrees} motor deg"
             if action.rotations is not None:
                 description += f" for {action.rotations:g} motor rotations"
@@ -301,8 +336,13 @@ def _describe(action: _Action) -> str:
             else:
                 description += f" for {travel}"
             details.append(f"limit {duration}")
+        elif action.seconds is not None:
+            description += f" for {action.seconds} s"
+            details.append(f"limit {duration}")
         else:
             description += f" for {duration}"
+        if action.calculated:
+            details.append("checked on brick")
         if details:
             description += f" ({', '.join(details)})"
         if action.ms < SHORT_DRIVE_MS:
@@ -332,8 +372,7 @@ class _Lesson:
         self.mask = 0
         self.loops = []
         self.counters = []
-        sensors = any(isinstance(a, _SensorWait) or
-                      (isinstance(a, Block) and a.condition is not None) for a in actions)
+        sensors = any(isinstance(a, _SensorWait) or any(_reads(a)) for a in actions)
         if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
         drive = next((a for a in actions if isinstance(a, _Drive)), None)
@@ -354,6 +393,9 @@ class _Lesson:
         p.emit(ev.opMove8_8, Result.ACTIVE, ev.GVX(3))
         p.emit(ev.opMove8_8, 0, ev.GVX(2))
         p.emit(ev.opMove8_8, MAGIC, ev.GVX(0))
+        self.values = Values(p, self.fault, self.sample)
+        log = next((a for a in actions if isinstance(a, Log)), None)
+        self.recording = Recording(p, log.names) if log else None
 
     def fault(self, code: Result, port: int = 0) -> str:
         return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
@@ -366,7 +408,11 @@ class _Lesson:
             self.block(step, action)
             return
         self.p.emit(ev.opMove8_8, step, ev.GVX(1))
-        if isinstance(action, _Beep):
+        if isinstance(action, Assign):
+            self.values.assign(action)
+        elif isinstance(action, Log):
+            self.recording.append(self.values.variables)
+        elif isinstance(action, _Beep):
             self.p.tone(action.hz, action.ms, action.volume)
         elif isinstance(action, _Wait):
             self.p.wait(action.ms)
@@ -431,21 +477,46 @@ class _Lesson:
                 p.label(next_part)
             self.condition(condition.parts[-1], label + "_last", yes, no)
             return
-        sensor, port = condition.sensor, condition.port
-        again = label + "_again"
+        if isinstance(condition, Compare):
+            left = self.values.evaluate(condition.left)
+            right = self.values.evaluate(condition.right)
+            p.jump(COMPARE32[condition.op], yes, left, right)
+            p.jump(ev.opJr, no)
+            return
+        self.sample(condition.sensor, condition.port, label, branch=(condition, yes, no))
+
+    def sample(self, sensor, port, label, *, branch=None):
+        """Retry invalid readings. Branch immediately or leave the value in a local."""
+        p = self.p
+        again, ready = label + "_again", label + "_ready"
         p.emit(ev.opMove8_8, SAMPLE_TRIES, self.ticks)
         p.label(label)
         self.read_sensor(sensor, port, label + "_sample", again)
-        p.jump(_COMPARE[condition.op], yes, self.reading, condition.threshold)
-        p.jump(ev.opJr, no)
+        if branch is None:
+            p.jump(ev.opJr, ready)
+        else:
+            condition, yes, no = branch
+            p.jump(_COMPARE[condition.op], yes, self.reading, condition.threshold)
+            p.jump(ev.opJr, no)
         p.label(again)
         p.emit(ev.opSub8, self.ticks, 1, self.ticks)
         p.jump(ev.opJr_False, self.fault(sensor.timeout, port + 1), self.ticks)
         p.wait(sensor.poll_ms)
         p.jump(ev.opJr, label)
+        p.label(ready)
+        return self.reading
 
     def drive(self, step: int, action: _Drive) -> None:
         p = self.p
+        deadline = _duration(action)
+        if action.calculated:
+            speed, wire_turn, turn, amount = self.values.drive(action)
+            if action.seconds is not None:
+                deadline = p.local(4)
+                p.emit(ev.opAdd32, amount, DRIVE_GRACE_MS, deadline)
+        else:
+            speed, wire_turn, turn = action.speed, action.wire_turn, action.turn
+            amount = action.degrees if action.measured else action.ms
         for index, port in enumerate(action.ports):
             missing = self.fault(Result.NO_MOTOR, port.bit_length())
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
@@ -458,7 +529,7 @@ class _Lesson:
                 p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
 
         moving, done = f"moving_{step}", f"done_{step}"
-        if action.degrees is not None:
+        if action.measured:
             # Reset the command counters, leaving the sensor counts intact.
             p.emit(ev.opOutput_Reset, 0, self.mask)
         for port, count in zip(action.ports, self.counts):
@@ -466,11 +537,8 @@ class _Lesson:
         p.emit(ev.opTimer_Read, self.start)
         for last in self.changed:
             p.emit(ev.opMove32_32, self.start, last)
-        if action.degrees is None:
-            p.emit(ev.opOutput_Time_Sync, 0, self.mask, action.speed, action.wire_turn, action.ms, 1)
-        else:
-            p.emit(ev.opOutput_Step_Sync, 0, self.mask, action.speed, action.wire_turn,
-                   action.degrees, 1)
+        opcode = ev.opOutput_Step_Sync if action.measured else ev.opOutput_Time_Sync
+        p.emit(opcode, 0, self.mask, speed, wire_turn, amount, 1)
         p.label(moving)
         p.wait(POLL_MS)
         for port in action.ports:
@@ -485,6 +553,8 @@ class _Lesson:
                 continue
             index = port.bit_length() - 1
             same, checked = f"same_{step}_{index}", f"checked_{step}_{index}"
+            if isinstance(action.turn, Expr):
+                p.jump(ev.opJr_Eq32, checked, turn, 100 if port == action.ports[0] else -100)
             p.emit(ev.opOutput_Get_Count, 0, index, self.elapsed)
             p.jump(ev.opJr_Eq32, same, self.elapsed, count)
             p.emit(ev.opMove32_32, self.elapsed, count)
@@ -500,17 +570,21 @@ class _Lesson:
         p.jump(ev.opJr_False, done, self.busy)
         p.emit(ev.opTimer_Read, self.elapsed)
         p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
-        p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, _duration(action))
+        p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, deadline)
         p.jump(ev.opJr, moving)
         p.label(done)
-        if action.degrees is not None or (self.loops and action.ms < SHORT_DRIVE_MS):
+        if action.calculated or action.measured or (self.loops and action.ms < SHORT_DRIVE_MS):
             # A short pass can finish before the stall timer expires. After
             # at least one wait, last == start means no count ever changed.
             # A measured move can also finish in a single poll.
             for port, last in zip(action.ports, self.changed):
                 if port != action.stationary:
+                    skip = f"stationary_{step}_{port}"
+                    if isinstance(action.turn, Expr):
+                        p.jump(ev.opJr_Eq32, skip, turn, 100 if port == action.ports[0] else -100)
                     p.jump(ev.opJr_Eq32, self.fault(Result.NO_ROTATION, port.bit_length()),
                            last, self.start)
+                    p.label(skip)
 
     def sensor(self, step: int, action: _SensorWait) -> None:
         p = self.p
@@ -600,6 +674,8 @@ class _Lesson:
         if self.mask:
             self.settle()
         self.release()
+        if self.recording:
+            self.recording.finish(True)
         p.emit(ev.opMove8_8, Result.DONE, ev.GVX(3))
         p.wait(SUCCESS_MS)
         if self.faults:
@@ -619,6 +695,8 @@ class _Lesson:
                 p.emit(ev.opUI_Draw, ev.UPDATE)
                 p.jump(ev.opJr, "alarm")
             p.label("alarm")
+            if self.recording:
+                self.recording.finish(False)
             p.tone(262, 400)
             p.wait(FAULT_MS)
             p.label("end")
