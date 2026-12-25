@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Brick Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="blockly_compressed.js"></script>
+  <script defer src="en.js"></script>
+  <script defer src="blocks.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header>
+    <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
+      <path fill="#8be6cf" d="M2 8h6V4h8v4h4V4h8v4h6v12H23v4h-9v-4H2z"/>
+      <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
+    </svg>
+    <strong>Brick Studio</strong><span class="badge">EV3</span>
+    <span class="spacer"></span>
+    <button id="connect"><i></i><span>Connect EV3</span></button>
+    <button id="simulate" class="go" disabled>▶ &nbsp; Simulate</button>
+  </header>
+  <nav>
+    <div class="mode">
+      <button id="blocks" aria-pressed="true">Blocks</button>
+      <button id="python" aria-pressed="false">Python</button>
+    </div>
+    <button id="convert" disabled>Convert to Python →</button>
+    <div class="spacer"></div>
+    <select id="sample" aria-label="Example lessons">
+      <option value="">Examples</option>
+      <option value="chime">Two tones</option>
+      <option value="touch">Touch &amp; tell</option>
+      <option value="loops">Turn &amp; repeat</option>
+      <option value="message">Team signals</option>
+      <option value="empty">Start fresh</option>
+    </select>
+    <button id="open">Open .py</button><button id="save">Save .py</button>
+    <button id="inspect" aria-expanded="false">Preview</button>
+  </nav>
+  <main>
+    <section id="workbench">
+      <div id="canvas"></div>
+      <textarea id="code" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Lesson Python" hidden></textarea>
+      <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button></div>
+    </section>
+    <aside>
+      <div class="title"><h2>Virtual brick</h2><span class="badge">OFFLINE</span><button id="close" aria-label="Close preview">×</button></div>
+      <div class="device">
+        <canvas id="screen" width="178" height="128" aria-label="Simulated EV3 screen"></canvas>
+        <div class="keypad"><span id="led"></span></div>
+      </div>
+      <div id="angles"></div>
+      <details>
+        <summary>Sensor inputs</summary>
+        <label>Port <select id="port"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+        <div id="sensorFields"></div>
+        <label>Brick button <select id="button"></select></label>
+        <label>Preview length (s) <input id="limit" type="number" value="10" min="1" max="60"></label>
+      </details>
+      <div class="title"><h2>Run log</h2><span id="elapsed"></span></div>
+      <div id="events">Press Simulate to try your lesson.</div>
+      <div class="actions">
+        <button id="compile">Check .rbf</button>
+        <button id="play" disabled>Play on EV3</button>
+      </div>
+      <small>EV3 playback accepts sound and wait blocks only.</small>
+    </aside>
+  </main>
+  <footer role="status">Starting the offline editor…</footer>
+  <dialog id="pair">
+    <form method="dialog">
+      <h2>Choose a paired EV3</h2>
+      <p>Enter the ID from Settings → Brick Info.</p>
+      <input id="address" placeholder="00:16:53:00:00:00" aria-label="Brick ID">
+      <div class="actions"><button value="cancel">Cancel</button><button value="ok">Connect</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

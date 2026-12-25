@@ -1,0 +1,126 @@
+// The Python catalogue is the single source of block signatures and menus.
+function createEditor(blocks, groups) {
+  const B = Blockly;
+  const isName = x => typeof x === 'string' && x.startsWith('@');
+  const field = (x, name) => {
+    if (Array.isArray(x)) return {type:'field_dropdown', name, options:x.map(v => [v,v])};
+    if (isName(x)) return {type:'field_input', name, text:x.slice(1)};
+    return {type:'input_value', name};
+  };
+  const literal = {
+    number: {type:'field_number', value:1},
+    string: {type:'field_input', text:'Hello'},
+    boolean: {type:'field_dropdown', options:[['true','true'],['false','false']]}
+  };
+  const definitions = Object.entries(literal).map(([type, spec]) => ({
+    type:'lit_'+type, message0:'%1', args0:[{...spec, name:'VALUE'}],
+    output:type === 'boolean' ? 'Boolean' : null, colour:'#445071'
+  }));
+  const categories = Object.entries(groups).map(([name, colour]) => ({
+    kind:'category', name, colour, contents:[]
+  }));
+  for (const [op, spec] of Object.entries(blocks)) {
+    const {group, label, args, kind} = spec;
+    const def = {type:'ev_'+op, message0:label.replace(/%(?!\d)/g,'%%'),
+      args0:Object.values(args).map((d,i) => field(d,'A'+i)), inputsInline:true, colour:groups[group]};
+    if (['bool','value'].includes(kind)) def.output = kind === 'bool' ? 'Boolean' : null;
+    else {
+      def.nextStatement = null;
+      if (kind !== 'hat') def.previousStatement = null;
+      if (['loop','branch'].includes(kind)) {
+        def.message1 = '%1';
+        def.args1 = [{type:'input_statement', name:'BODY'}];
+        if (kind === 'branch') {
+          def.message2 = 'else %1';
+          def.args2 = [{type:'input_statement', name:'OTHER'}];
+        }
+      }
+    }
+    definitions.push(def);
+    const argsDefault = Object.values(args).map(x => Array.isArray(x) ? x[0] : isName(x) ? x.slice(1) : x);
+    const initial = encode({op, args:argsDefault});
+    categories.find(c => c.name === group).contents.push({kind:'block', ...initial});
+  }
+  for (const key of Object.keys(literal)) {
+    categories.find(c => c.name === 'Operators').contents.push({kind:'block', type:'lit_'+key});
+  }
+  B.defineBlocksWithJsonArray(definitions);
+  const workspace = B.inject('canvas', {
+    renderer:'zelos', media:'media/', sounds:false, trashcan:true,
+    toolbox:{kind:'categoryToolbox', contents:categories},
+    grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
+    zoom:{controls:true, wheel:false, pinch:true, startScale:innerWidth < 710 ? .62 : .88, minScale:.35, maxScale:1.6},
+    move:{scrollbars:true,drag:true,wheel:true}
+  });
+  function stack(body) {
+    return body?.length ? {block:body.reduceRight((next,b) => encode(b, next), null)} : undefined;
+  }
+  function encode(b, next) {
+    const fields = {}, inputs = {};
+    b.args.forEach((v,i) => {
+      const name = 'A'+i, d = Object.values(blocks[b.op].args)[i];
+      if (Array.isArray(d) || isName(d)) fields[name] = v;
+      else {
+        const value = typeof v === 'object' ? d : v;
+        inputs[name] = {shadow:{type:'lit_'+typeof value, fields:{VALUE:String(value)}}};
+        if (typeof v === 'object') inputs[name].block = encode(v);
+      }
+    });
+    if (blocks[b.op].kind === 'hat') next = stack(b.body)?.block;
+    else if (b.body?.length) inputs.BODY = stack(b.body);
+    if (b.otherwise?.length) inputs.OTHER = stack(b.otherwise);
+    const result = {type:'ev_'+b.op, fields, inputs};
+    if (next) result.next = {block:next};
+    return result;
+  }
+  function sequence(child) {
+    const out = [];
+    for (let b=child; b; b=b.getNextBlock()) out.push(decode(b));
+    return out;
+  }
+  function decode(b) {
+    if (!b) throw Error('Fill the empty socket before continuing.');
+    if (b.type.startsWith('lit_')) {
+      const v = b.getFieldValue('VALUE');
+      if (b.type === 'lit_number') return Number(v);
+      return b.type === 'lit_boolean' ? v === 'true' : v;
+    }
+    const op = b.type.slice(3), {kind,args} = blocks[op];
+    const result = {op, args:Object.values(args).map((x,i) => {
+      const name = 'A'+i;
+      return Array.isArray(x) || isName(x) ? b.getFieldValue(name) : decode(b.getInputTargetBlock(name));
+    })};
+    if (kind === 'hat') result.body = sequence(b.getNextBlock());
+    if (['loop','branch'].includes(kind)) result.body = sequence(b.getInputTargetBlock('BODY'));
+    if (kind === 'branch') result.otherwise = sequence(b.getInputTargetBlock('OTHER'));
+    return result;
+  }
+  const restore = data => {
+    B.serialization.workspaces.load(data,workspace);
+    workspace.clearUndo();
+    workspace.scroll(0,0);
+  };
+  return {
+    workspace, restore,
+    resize:() => B.svgResize(workspace),
+    snapshot:() => B.serialization.workspaces.save(workspace),
+    load(program) {
+      const saved = program.map((b,i) => ({...encode(b), x:innerWidth < 710 ? 15 : 55, y:70+i*40}));
+      restore({blocks:{languageVersion:0,blocks:saved}});
+      let y = 65;
+      for (const b of workspace.getTopBlocks(true)) {
+        b.moveBy(0, y-b.getRelativeToSurfaceXY().y);
+        y += b.getHeightWidth().height+40;
+      }
+      workspace.scroll(0,0);
+      workspace.clearUndo();
+    },
+    read() {
+      return workspace.getTopBlocks(true).map(b => {
+        if (blocks[b.type.slice(3)]?.kind !== 'hat')
+          throw Error('Snap each loose block onto an event or a My Block definition.');
+        return decode(b);
+      });
+    }
+  };
+}

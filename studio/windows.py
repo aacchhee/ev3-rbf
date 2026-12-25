@@ -1,0 +1,85 @@
+"""Windows shell for the same local editor, with explicit native dialogs."""
+
+import json
+from pathlib import Path
+import re
+import socket
+from threading import Lock
+
+from .api import respond
+
+
+def address(value):
+    value = value.replace(":", "").replace("-", "").strip().upper()
+    if not re.fullmatch(r"[0-9A-F]{12}", value):
+        raise ValueError("Use the 12 digits from Brick Info > ID")
+    return ":".join(value[i:i + 2] for i in range(0, 12, 2))
+
+
+class Bridge:
+    def __init__(self):
+        self._device = None
+        self._lock = Lock()
+
+    def request(self, raw):
+        try:
+            if len(raw) > 120000:
+                raise ValueError("This lesson is too large")
+            with self._lock:
+                return json.dumps(self._handle(json.loads(raw)), allow_nan=False)
+        except Exception as error:
+            return json.dumps({"error": str(error) or "Check the lesson or connection"})
+
+    def _handle(self, req):
+        method = req["method"]
+        if method == "open":
+            import webview
+            paths = self._window.create_file_dialog(webview.FileDialog.OPEN, file_types=("Python (*.py)",))
+            if not paths:
+                raise ValueError("Open cancelled")
+            with Path(paths[0]).open(encoding="utf-8-sig") as file:
+                return {"source": file.read(40001)}
+        if method == "export":
+            import webview
+            path = self._window.create_file_dialog(
+                webview.FileDialog.SAVE, save_filename="my_lesson.py", file_types=("Python (*.py)",))
+            if not path:
+                raise ValueError("Export cancelled")
+            path = Path(path if isinstance(path, str) else path[0])
+            if path.suffix.lower() != ".py":
+                raise ValueError("Save your lesson with the .py extension")
+            path.write_text(req["source"], encoding="utf-8")
+            return {}
+        if method not in ("connect", "play"):
+            return respond(req)
+        import ev3_dc as ev
+        if method == "connect":
+            mac = address(req["address"])
+            req = {"method": "battery"}
+        else:
+            mac = self._device
+            if not mac or not self._window.create_confirmation_dialog(
+                    "Play on EV3?", f"Replace PyRBF/Lesson.rbf on {mac} and start it once?"):
+                raise ValueError("Playback cancelled")
+        with ev.FileSystem(protocol=ev.BLUETOOTH, host=mac) as brick:
+            result = respond(req, brick)
+        if method == "connect":
+            self._device = mac
+            result["device"] = "EV3 " + mac[-5:]
+        return result
+
+
+def main():
+    import webview
+    socket.setdefaulttimeout(8)
+    editor = Path(__file__).resolve().parent / "dist" / "editor" / "index.html"
+    if not editor.exists():
+        raise SystemExit("Build the local editor with npm --prefix studio run build first")
+    api = Bridge()
+    api._window = webview.create_window(
+        "Brick Studio", editor.as_uri(), js_api=api, width=1250, height=800, min_size=(700, 480))
+    webview.start(gui="edgechromium", private_mode=False)
+
+
+if __name__ == "__main__":
+    main()

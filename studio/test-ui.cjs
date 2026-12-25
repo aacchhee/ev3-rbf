@@ -1,0 +1,109 @@
+// Exercise the real, local Blockly build against a Python subprocess. No device methods.
+const {chromium} = require('playwright');
+const {spawn} = require('node:child_process');
+const fs = require('node:fs'), path = require('node:path');
+const {pathToFileURL} = require('node:url');
+const assert = require('node:assert/strict');
+const {createInterface} = require('node:readline');
+process.chdir(__dirname);
+const venv = path.resolve('../.venv/Scripts/python.exe');
+const proc = spawn(fs.existsSync(venv) ? venv : 'python', ['-u', '-c',
+  'import sys; from studio.api import request_json\nfor line in sys.stdin: print(request_json(line))'],
+  {cwd:'..', stdio:['pipe','pipe','inherit'], env:{...process.env, PYTHONIOENCODING:'utf-8'}});
+const waiting = [];
+createInterface({input:proc.stdout}).on('line',line => waiting.shift()(line));
+let browser, page, file;
+(async () => {
+  browser = await chromium.launch({channel:process.platform === 'win32' ? 'msedge' : 'chromium',
+                                   args:['--disable-background-networking']});
+  const errors = [];
+  page = await browser.newPage({viewport:{width:1250,height:800}});
+  page.setDefaultTimeout(7000);
+  page.on('pageerror',e => { console.error(e); errors.push(e.message); });
+  page.on('dialog', dialog => dialog.accept());
+  page.on('request', req => {
+    if (/^https?:/.test(req.url())) errors.push(req.url());
+  });
+  await page.context().setOffline(true);
+  await page.exposeFunction('nativeRequest', raw => {
+    const req = JSON.parse(raw);
+    if (req.method === 'export') { file = req.source; return '{}'; }
+    if (req.method === 'open') return JSON.stringify({source:file});
+    assert.ok(['init','convert','compile','simulate'].includes(req.method));
+    return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
+  });
+  await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
+  await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
+  await page.waitForSelector('#simulate:enabled');
+  const done = () => page.waitForFunction(() => !busy);
+  const click = async id => { await page.click('#'+id); await done(); };
+  const status = () => page.textContent('footer');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/523 Hz.*784 Hz/);
+  await click('compile');
+  assert.match(await status(),/84 bytes/);
+  await page.screenshot({path:'desktop.png'});
+  await click('convert');
+  const initial = await page.inputValue('#code');
+  assert.match(initial,/from studio import classroom/);
+  await page.fill('#code','import os');
+  await click('convert');
+  assert.equal(await page.inputValue('#code'),'import os');
+  assert.match(await status(),/no matching block/);
+  await page.fill('#code',initial.replace('523','600'));
+  await click('convert');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/600 Hz/);
+  await click('save');
+  assert.match(file,/600/);
+  await click('open');
+  assert.equal(await page.inputValue('#code'),file);
+  await page.reload();
+  await page.waitForSelector('#simulate:enabled');
+  assert.equal(await page.inputValue('#code'),file);
+  await page.setViewportSize({width:900,height:620});
+  await page.selectOption('#sample','touch');
+  await done();
+  await click('inspect');
+  await page.click('summary');
+  await page.selectOption('#sensorFields select:first-of-type','1');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/Hello!/);
+  await click('close');
+  await page.screenshot({path:'tablet.png'});
+  await page.setViewportSize({width:400,height:750});
+  await page.selectOption('#sample','message');
+  await done();
+  await click('python');
+  assert.match(await page.inputValue('#code'),/broadcast_wait/);
+  await click('blocks');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/smile/);
+  await click('close');
+  await page.screenshot({path:'phone.png'});
+  const count = await page.evaluate(async () => {
+    const {blocks} = await send('init');
+    const start = body => [{op:'start', args:[], body}];
+    for (const [op, {kind,args}] of Object.entries(blocks)) {
+      const b = {op, args:Object.values(args).map(x => Array.isArray(x) ? x[0] :
+        typeof x === 'string' && x.startsWith('@') ? x.slice(1) : x)};
+      if (['hat','loop','branch'].includes(kind)) b.body = [{op:'wait',args:[1]}];
+      if (kind === 'branch') b.otherwise = [{op:'clear',args:[]}];
+      const program = kind === 'hat' ? [b] : start(['bool','value'].includes(kind) ?
+        [{op:'set',args:['result', b]}] : [b]);
+      editor.load(program);
+      const actual = editor.read();
+      if (JSON.stringify(actual) !== JSON.stringify(program)) throw Error(op+' was changed by Blockly');
+    }
+    const toolbox = editor.workspace.getToolbox();
+    for (const item of toolbox.getToolboxItems()) toolbox.setSelectedItem(item);
+    return Object.keys(blocks).length;
+  });
+  assert.ok(count >= 108);
+  assert.deepEqual(errors,[]);
+  console.log(count+' blocks round-tripped. Desktop, tablet and phone passed offline.');
+})().catch(async error => {
+  console.error(error);
+  if (page) console.error(await page.textContent('footer').catch(() => 'No footer'));
+  process.exitCode = 1;
+}).finally(async () => { proc.kill(); if (browser) await browser.close(); });

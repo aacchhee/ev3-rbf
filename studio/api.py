@@ -1,0 +1,59 @@
+"""Small JSON boundary shared by both local views. Never interpret arbitrary Python."""
+
+import json
+from hashlib import sha256
+
+from . import Lesson
+from .catalog import BLOCKS, GROUPS
+from .language import from_python, node
+
+CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
+                             node("wait", .1), node("beep", 784, .25)])]
+
+
+def lesson(request):
+    if "source" in request:
+        return Lesson(from_python(request["source"]))
+    return Lesson(request["program"])
+
+
+def respond(request, brick=None):
+    method = request["method"]
+    if method == "init":
+        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS)
+    if method == "battery":
+        level = brick.battery.percentage
+        if not 0 <= level <= 100:
+            raise ValueError("Check the connected brick")
+        return {"battery": level}
+    project = lesson(request)
+    if method == "convert":
+        return dict(program=project.program, source=project.python())
+    if method == "simulate":
+        return project.simulate(request.get("inputs"), request.get("seconds", 10))
+    if method in ("compile", "play"):
+        robot = project.robot()
+        image = robot.compile()
+        playable = (not robot.motor_mask and len(project.program) == 1 and
+                    all(b["op"] in ("volume", "beep", "wait", "note", "sound")
+                        for b in project.program[0]["body"]))
+        if method == "play":
+            if not playable:
+                raise ValueError("Only a sound and wait stack can be sent in this preview")
+            robot.run_live(brick)
+        return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(),
+                    mask=robot.motor_mask, playable=playable)
+    raise ValueError("Unknown editor action")
+
+
+def request_json(text, channel=None):
+    try:
+        if len(text) > 120000:
+            raise ValueError("This lesson is too large")
+        brick = None
+        if channel is not None:
+            from .mobile import AndroidBrick
+            brick = AndroidBrick(channel)
+        return json.dumps(respond(json.loads(text), brick), allow_nan=False)
+    except Exception as error:
+        return json.dumps({"error": str(error) or "Check the lesson or EV3 connection"})
