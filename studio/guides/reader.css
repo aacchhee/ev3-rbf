@@ -6,7 +6,6 @@ header,.bar,.filters,.source{display:flex;gap:.6rem;align-items:center;flex-wrap
 header{background:white;border-bottom:1px solid #d9dfee;padding:.35rem .7rem}
 .tabbed header{display:none}
 .tabbed main{padding-top:.6rem}
-.tabbed #detail>.bar{margin-top:0}
 header strong{margin-right:auto;font-size:1.2rem}
 button,input,select,a{font:inherit;max-width:100%;min-width:0}
 button,select,input:not([type=checkbox]):not([type=radio]),a{padding:.56rem .82rem;min-height:2.8rem;border-radius:.65rem;border:1px solid #cbd4e3;color:#192846;background:white}
@@ -44,8 +43,8 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #cards button.guided{border-color:#9bcbc5;background:linear-gradient(120deg,#fff,#e8f8f3)}
 #cards button.guided:hover{border-color:#117364}
 #workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
-#chapters{display:flex;flex-wrap:wrap;gap:.36rem;margin-bottom:1.1rem}
-#chapters button{flex:1 1 auto;font-weight:600;color:#364765;padding:.4rem .65rem}
+#chapters{display:flex;gap:.36rem;overflow-x:auto;margin-bottom:.8rem;padding:.25rem .22rem .38rem}
+#chapters button{flex:1 0 auto;font-weight:600;color:#364765;padding:.4rem .65rem;white-space:nowrap}
 #chapters [aria-current]{background:#146759;color:white;border-color:#146759}
 #guideContent{max-width:53rem;margin:auto;line-height:1.5}
 #guideContent h2{font-size:1.35rem;line-height:1.23;letter-spacing:-.025em}
@@ -102,15 +101,20 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #cards .chip.ready{background:#cdf5ea;color:#125347}
 h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #detail{max-width:64rem;margin:auto}
+#guideNav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;
+  padding:.45rem;background:white;border:1px solid #d9dfee;border-radius:.85rem;margin-bottom:.7rem}
+.guideChoice{display:flex;flex-wrap:wrap;align-items:center;gap:.36rem;max-width:100%}
+.guideChoice select{max-width:100%;text-overflow:ellipsis}
+#list{white-space:nowrap}
+#guideNav [role=tablist]{display:flex;gap:.25rem;max-width:100%;padding:.18rem;background:#eef2f8;border-radius:.7rem}
+#guideNav [role=tab]{border:0;border-radius:.58rem;background:transparent;font-weight:600;padding-inline:.8rem}
+#guideNav [aria-selected=true]{background:#146759;color:white}
 #intro{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
 #portrait{flex:0 1 15rem;max-width:100%;margin:auto}
 #portrait:empty{display:none}
 #intro>div:last-child{flex:1 1 18rem;min-width:0}
 #intro h1{margin:0;line-height:1.15}
 #summary{font-size:1.12rem;margin:.55rem 0 1rem;max-width:58ch}
-#intro [role=tablist]{display:flex;flex-wrap:wrap;gap:.35rem}
-#intro button{border-radius:2rem;font-weight:600;padding-inline:1.1rem}
-#intro [aria-selected=true]{background:#146759;color:white;border-color:#146759}
 #ideas{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;padding:0}
 #ideas li{display:flex;flex-direction:column;align-items:start;gap:.5rem;padding:1rem;border-radius:1rem;border:1px solid #ccdbeb;background:white}
 #ideas dl,#ideas dd{margin:0}
@@ -120,12 +124,22 @@ h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #ideas a{margin-top:auto;color:#125a51;background:transparent;font-size:.89rem;padding:.65rem 0 0;border:0;min-height:2.75rem;text-underline-offset:.2em}
 #credit{margin-top:1rem;font-size:.94rem}
 @media(max-width:580px){
+  #guideNav{gap:.4rem;padding:.4rem}
+  .guideChoice{flex:1 1 10rem;min-width:0;flex-wrap:nowrap}
+  .guideChoice:has(#variant:not([hidden])):has(#module:not([hidden])){flex-basis:100%;flex-wrap:wrap}
+  .guideChoice select{flex:1 1 5rem;padding-inline:.4rem}
+  #guideNav #list,#guideNav [role=tab]{padding-inline:.5rem;font-size:.94rem}
   #intro{gap:.65rem}
-  #portrait{flex-basis:12rem}
-  #portrait .portrait{height:9rem}
-  #portrait .portrait>img{height:7.9rem}
-  #portrait .cutout{max-width:calc(7.9rem * var(--ratio))}
-  #summary{font-size:1rem}
+  #intro>div:last-child{flex:1 1 10rem}
+  #intro h1{font-size:1.4rem}
+  #portrait{flex:0 0 min(7rem,32%);margin:0}
+  #portrait .portrait{height:6.6rem;padding:.25rem}
+  #portrait .portrait>img{height:6.1rem}
+  #portrait .cutout{max-width:calc(6.1rem * var(--ratio))}
+  #summary{font-size:.95rem;margin:.35rem 0 0}
+  #chapters{gap:.25rem}
+  #chapters button{flex-grow:0;font-size:.89rem;padding-inline:.34rem}
+  #chapters .chapterIndex{display:none}
 }
 .source{padding:1rem 0}
 .source p{margin:0;flex:1 1 18rem}
@@ -171,7 +185,15 @@ h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 article{background:white;border:1px solid #d9dfee;border-radius:1rem;padding:1rem}
 h2{font-size:1.2rem;margin:0}
 #lesson{margin-bottom:0;font-family:monospace}
-@media(max-width:580px){header,main{padding:.7rem}header strong{order:-1;width:100%}#reader .bar{position:static}}
+@media(max-width:580px){
+  main{padding:.65rem}
+  header{padding:.35rem .5rem;gap:.35rem}
+  header strong{display:none}
+  header #back{padding-inline:.45rem}
+  header #lang{flex:1 1 4.2rem;max-width:9rem;padding-inline:.4rem}
+  header #guideZoom{width:8.3rem}
+  #reader .bar{position:static}
+}
 @media(max-height:520px){#reader .bar{position:static}}
 
 /* The count is text, and each part occupies its own fixed-aspect cell. */

@@ -116,6 +116,13 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .tiny aside #close { position:sticky; top:0; margin-left:auto }
 .tiny .history { position:absolute; right:0; top:auto; bottom:0 }
 .tiny header { gap:4px }
+.android-compact header { flex-wrap:nowrap; max-height:none }
+.android-compact header>button { white-space:nowrap }
+.android-compact header #connect { flex:1 0 6rem; min-width:0 }
+.android-compact.tiny header>button { padding-inline:7px }
+.android-compact #connect i { flex:none }
+.android-compact #connect span { min-width:0; overflow:hidden; text-overflow:ellipsis }
+.android-compact nav .scale { color:white }
 .tiny nav,.tiny header { scrollbar-width:thin }
 .tiny #code { white-space:pre-wrap; overflow-wrap:anywhere; padding:10px }
 .tiny footer { max-height:calc(16vh / var(--size)) }

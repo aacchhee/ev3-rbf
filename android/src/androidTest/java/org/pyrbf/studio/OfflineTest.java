@@ -1,6 +1,8 @@
 package org.pyrbf.studio;
 
+import android.os.Build;
 import android.view.ViewGroup;
+import android.view.WindowInsets;
 import android.webkit.WebView;
 import android.app.Activity;
 import android.content.Intent;
@@ -19,12 +21,16 @@ import static org.junit.Assert.*;
 
 @RunWith(AndroidJUnit4.class)
 public final class OfflineTest {
+    private WebView webView(Activity activity) {
+        ViewGroup root = activity.findViewById(android.R.id.content);
+        ViewGroup container = (ViewGroup) root.getChildAt(0);
+        return (WebView) container.getChildAt(0);
+    }
+
     private String eval(ActivityScenario<StudioActivity> app, String code) throws Exception {
         var result = new CompletableFuture<String>();
         app.onActivity(activity -> {
-            ViewGroup root = activity.findViewById(android.R.id.content);
-            WebView view = (WebView) root.getChildAt(0);
-            view.evaluateJavascript(code, result::complete);
+            webView(activity).evaluateJavascript(code, result::complete);
         });
         return result.get(10, TimeUnit.SECONDS);
     }
@@ -62,6 +68,46 @@ public final class OfflineTest {
             assertEquals("\"file\"", importViaPicker(app, text.getBytes("windows-1252")));
             assertEquals("\"file\"", importViaPicker(app, new byte[]{35, 32, (byte) 0xc3}));
             assertEquals("false", eval(app, "'source' in window.fileResult"));
+        }
+    }
+
+    @Test public void compactToolbarFitsBelowAndroidSystemBars() throws Exception {
+        try (var app = ActivityScenario.launch(StudioActivity.class)) {
+            until(app, "document.querySelector('#simulate:enabled') !== null");
+            app.onActivity(activity -> {
+                WebView web = webView(activity);
+                if (Build.VERSION.SDK_INT >= 35) {
+                    var insets = web.getRootWindowInsets();
+                    assertNotNull(insets);
+                    var bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+                    var bounds = activity.getWindowManager().getCurrentWindowMetrics().getBounds();
+                    int[] position = new int[2];
+                    web.getLocationOnScreen(position);
+                    assertTrue("WebView top covers the Android status bar", position[1] >= bounds.top + bars.top);
+                    assertTrue("WebView bottom covers the Android navigation bar",
+                            position[1] + web.getHeight() <= bounds.bottom - bars.bottom);
+                }
+                var layout = web.getLayoutParams();
+                layout.width = Math.min(web.getWidth(),
+                        Math.round(350 * activity.getResources().getDisplayMetrics().density));
+                web.setLayoutParams(layout);
+            });
+            until(app, "document.documentElement.classList.contains('android-compact')");
+            assertEquals("true", eval(app, """
+                    (() => {
+                        const bar = document.querySelector('header');
+                        const buttons = ['menu','connect','simulate','play'].map(id => document.getElementById(id));
+                        const rects = buttons.map(button => button.getBoundingClientRect());
+                        return getComputedStyle(bar).flexWrap === 'nowrap' && bar.scrollWidth <= bar.clientWidth &&
+                            rects.every(rect => rect.width > 0 && rect.top < rects[0].bottom &&
+                                rect.bottom > rects[0].top) &&
+                            document.querySelector('#tools #language') !== null &&
+                            document.querySelector('#tools .scale') !== null;
+                    })()
+                    """));
+            eval(app, "document.getElementById('menu').click();document.getElementById('larger').click()");
+            until(app, "document.getElementById('scale').textContent==='125%' && " +
+                    "document.getElementById('menu').getAttribute('aria-expanded')==='true'");
         }
     }
 

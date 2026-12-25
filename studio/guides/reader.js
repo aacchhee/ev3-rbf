@@ -15,7 +15,7 @@ function view(detail) {
   el('library').hidden=detail;
   el('detail').hidden=!detail;
   // The classroom already supplies the title and language in its tab bar.
-  if (tabbed) document.querySelector(detail?'#detail > .bar':'#results').append(el('guideZoom'));
+  if (tabbed) el(detail?'guideNav':'results').append(el('guideZoom'));
 }
 let book, selected, section, current = 1, image, scale = 100;
 function sourceFor(key,index) {
@@ -219,6 +219,13 @@ el('savePictures').onclick=async()=>{
   } catch { state.failed=true; }
   if(section===id) downloadControl();
 };
+function revealChapter() {
+  const strip=el('chapters'), active=strip.querySelector('[aria-current]');
+  if (!active || strip.scrollWidth<=strip.clientWidth) return;
+  const view=strip.getBoundingClientRect(), chapter=active.getBoundingClientRect();
+  if (chapter.left<view.left) strip.scrollLeft+=chapter.left-view.left;
+  else if (chapter.right>view.right) strip.scrollLeft+=chapter.right-view.right;
+}
 function showCourse() {
   const course = courses.get(section);
   downloadControl();
@@ -251,7 +258,10 @@ function showCourse() {
   });
   const buttons = chapters.map((chapter,i)=>{
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
-    const button=node('button',(i+1)+' · '+title);
+    const button=node('button','');
+    const number=node('span',(i+1)+' · ');
+    number.className='chapterIndex';
+    button.append(number,title);
     button.onclick=()=>choose(route.findIndex(r=>r.step===chapter.querySelector('.step')),true);
     return button;
   });
@@ -273,6 +283,7 @@ function showCourse() {
       if (!chapter.hidden) buttons[i].setAttribute('aria-current','step');
       else buttons[i].removeAttribute('aria-current');
     });
+    revealChapter();
     for (const s of steps) s.parentElement.hidden=s!==step;
     select.selectedIndex=position;
     el('stepPrev').disabled=position===0;
@@ -378,6 +389,13 @@ function cataloguePicture(id) {
   }
   return wrapper;
 }
+function variantOptions(item) {
+  return item.profiles.map(profile=>{
+    const suffix=profile.id===item.id?'base':profile.id.slice(item.id.length+1);
+    const key='variant-'+suffix;
+    return [profile.id,Object.hasOwn(labels,key)?t(key):profileName(profile)];
+  });
+}
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
   const cards = [];
@@ -404,7 +422,7 @@ function drawCards() {
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
-      options('variant',item.profiles.map(p=>[p.id,profileName(p)]),item.id);
+      options('variant',variantOptions(item),item.id);
       options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
       el('variant').hidden = item.profiles.length === 1;
       el('module').hidden = !item.modules;
@@ -427,6 +445,7 @@ function selectTab(active) {
     tab.tabIndex=tab===active ? 0 : -1;
     el(tab.getAttribute('aria-controls')).hidden=tab!==active;
   }
+  if (active===el('buildTab')) revealChapter();
 }
 for (const tab of [el('buildTab'),el('ideasTab')]) {
   tab.onclick=()=>selectTab(tab);
@@ -444,7 +463,7 @@ function introduction(id) {
   const {summary,projects}=introductions[id];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
-  el('ideasTab').textContent=t('ideasTab')+' ('+projects.length+')';
+  el('ideasTab').textContent=t('ideasTab');
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');
@@ -560,7 +579,7 @@ function translate() {
   if (selected) {
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
-    options('variant',selected.profiles.map(p=>[p.id,profileName(p)]),el('variant').value);
+    options('variant',variantOptions(selected),el('variant').value);
     options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],section);
     show();
     if (reading) {

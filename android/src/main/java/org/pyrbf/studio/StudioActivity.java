@@ -13,6 +13,9 @@ import android.net.Uri;
 import android.webkit.ValueCallback;
 import android.os.Build;
 import android.os.Bundle;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.widget.FrameLayout;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
@@ -57,13 +60,30 @@ public final class StudioActivity extends Activity {
         } catch (Exception e) {
             throw new IllegalStateException("Missing bundled languages", e);
         }
+        // Size the WebView itself to the safe area. Padding a WebView does
+        // not reliably inset the web page painted inside it.
+        var content = new FrameLayout(this);
+        content.setBackgroundColor(0xff172541);
         view = new WebView(this);
-        view.setOnApplyWindowInsetsListener((v, insets) -> {
-            v.setPadding(insets.getSystemWindowInsetLeft(), insets.getSystemWindowInsetTop(),
-                         insets.getSystemWindowInsetRight(), insets.getSystemWindowInsetBottom());
-            return insets;
-        });
-        setContentView(view);
+        content.addView(view, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        if (Build.VERSION.SDK_INT >= 35) {
+            content.setOnApplyWindowInsetsListener((container, insets) -> {
+                var safe = insets.getInsets(WindowInsets.Type.systemBars()
+                        | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                container.setPadding(safe.left, safe.top, safe.right, safe.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        }
+        setContentView(content);
+        if (Build.VERSION.SDK_INT >= 35) {
+            var controls = getWindow().getInsetsController();
+            if (controls != null) {
+                controls.setSystemBarsAppearance(0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
+            }
+            content.requestApplyInsets();
+        }
         var settings = view.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);

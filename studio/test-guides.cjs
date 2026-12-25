@@ -67,6 +67,13 @@ module.exports=async ({page,click})=>{
     assert.equal(await book.locator('.course:visible .chapter:visible').count(),1);
     const tabs=book.locator('#chapters button');
     assert.equal(await tabs.count(),5);
+    assert.equal(await book.locator('#guideNav').locator('button, select:visible').evaluateAll(controls=>
+      ['list','variant','buildTab','ideasTab'].every(id=>controls.some(control=>control.id===id))),true);
+    const rowTops=await tabs.evaluateAll(buttons=>buttons.map(button=>button.getBoundingClientRect().top));
+    assert.equal(new Set(rowTops).size,1,'all chapters use the same row');
+    const stepTops=await book.locator('.stepBar > *').evaluateAll(controls=>
+      controls.map(control=>control.getBoundingClientRect().top));
+    assert.equal(new Set(stepTops).size,1,'Back, Step and Next share one row');
     const count=id==='enterprise'?24:20;
     const steps=book.locator('#stepNumber');
     assert.equal(await steps.locator('option').count(),count);

@@ -259,7 +259,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#more').click();
     assert.equal(await book.locator('#scale').textContent(),'125%');
     await book.locator('[data-id=enterprise]').click();
-    assert.equal(await book.locator('#detail #guideZoom').isVisible(),true);
+    assert.equal(await book.locator('#guideNav #guideZoom').isVisible(),true);
     await book.locator('#scale').click();
     assert.equal(await book.locator('#scale').textContent(),'100%');
     const picture=await book.locator('[data-id=enterprise] img').getAttribute('src');
@@ -308,6 +308,9 @@ async function checkFirstMobileConnection(browser,root) {
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);
     assert.ok(fs.readFileSync(path.join(site,'editor/build.html')).equals(fs.readFileSync('studio/dist/editor/build.html')));
     assert.equal(await book.locator('#chapters button').count(),5);
+    assert.equal(await book.locator('#guideNav #variant').isVisible(),true);
+    assert.ok(await book.locator('#chapters').evaluate(strip=>
+      new Set([...strip.children].map(button=>button.getBoundingClientRect().top)).size===1));
     assert.equal(await book.locator('#reader').isVisible(),false);
     assert.match(await book.locator('#link').getAttribute('href'),/Enterprise.pdf#page=3$/);
     assert.equal(await page.locator('#siteLanguage').isVisible(),true);
