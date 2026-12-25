@@ -1,10 +1,11 @@
-# Robots in the two standard EV3 sets
+# Robots for the two standard EV3 sets
 
 The five entries for 45544 cover the [LEGO Education Core Set models
 and Robot Educator](https://education.lego.com/en-us/product-resources/mindstorms-ev3/downloads/building-instructions/).
 The five entries for 31313 are the [main Home set builds](https://www.lego.com/en-gb/product/lego-mindstorms-ev3-31313).
-Expansion Set builds and fan designs are separate. The
-[example catalog](examples/README.md) includes some of them.
+See the [27 EV3Lessons designs](EV3LESSONS.md) for additional builds,
+including [Enterprise and Discovery](#enterprise-and-discovery), or open
+the [example catalog](examples/README.md).
 
 **Offline development.** Every command in this section compiles a lesson
 with Python and feeds simulated inputs to its EV3 instructions. Nothing
@@ -14,14 +15,16 @@ brick pending review and supervised testing.
 
 ```powershell
 python -m examples sets
+python -m examples community
 python -m examples puppy --steps
 python -m examples gripp3r --steps
 python -m examples color-sorter --csv simulated-sort.csv
 python -m examples gyro-boy --csv simulated-balance.csv
 ```
 
-Use the name in the first column with `python -m examples`. The ten
-[Python classes](models.py) can also be used in your own decorated lessons.
+Use the name in the first column with `python -m examples`. The
+[standard classes](models.py) and [EV3Lessons classes](ev3lessons.py)
+can also be used in your own decorated lessons.
 Read the roles on the wiring table before choosing a program. A motor
 on A can be a gripper, a leg or a steering mechanism.
 
@@ -88,6 +91,59 @@ still work. Attachment motions are uncalibrated. Keep launchers empty.
 Try `python -m examples hammer --keys 5 9 9 0 --steps` to inspect a
 forward request followed by a single hammer cycle on a held beacon.
 
+## Enterprise and Discovery
+
+Sanjay and Arvind Seshan designed these modular bases. See the
+[EV3Lessons parts notes](https://ev3lessons.com/en/RobotDesigns.html)
+and the assembly guides below. The [six Python lessons](examples/community.py)
+are original exercises for those builds.
+
+| Kit and assembly guide | Bare base | With forward sensor on 4 | With two downward color sensors |
+|---|---|---|---|
+| 31313 · [Enterprise PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | `enterprise` | `enterprise-range` · infrared | `enterprise-dual` |
+| 45544 · [Discovery PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | `discovery` | `discovery-range` · ultrasonic | `discovery-dual` |
+
+**Project wiring.** The guides show the attachments and leave the cable
+routing open. We use large motors on B (left) and C (right), looking
+forward from the driver's position. Optional connections are A for a
+medium tool motor, 1 for touch, 2 for gyro, 3 for color and 4 for range.
+The dual setup replaces touch on 1 with the **left** color sensor and
+uses 3 for the **right** one. Each set supplies one color sensor, so
+borrow the second from the other set for this exercise. A gyro on
+Enterprise would also be an extra part. No lesson here needs the gyro
+or tool.
+
+```powershell
+python -m examples enterprise --steps
+python -m examples enterprise-range --csv simulated-ir.csv
+python -m examples discovery-range --csv simulated-distance.csv
+python -m examples discovery-dual --csv simulated-stripe.csv
+```
+
+1. **Bare base.** Both classes use the same Python function. Drive half
+   a wheel rotation at 20%, pause for 0.3 seconds, reverse half a rotation.
+   Wheel diameter and track width are deliberately unset. Supply a measured
+   `wheel_diameter` in metres for `drive_straight` and also a measured
+   `track_width` for `drive_turn`. The optional `robot.tool(degrees)`
+   uses signed whole motor degrees from −180 to 180, excluding zero.
+2. **Approach.** Sample and log before each of at most eight 0.2-second
+   moves at 15%. Enterprise stops at infrared proximity 25 or lower.
+   This is a relative scale. Discovery stops at 200 mm or closer, or on
+   the ultrasonic no-echo reading of 2550 mm. Each move finishes before
+   the next sample, so an object can be missed between readings.
+3. **Follow a dark stripe.** Place the sensors near opposite edges of a
+   broad stripe. Both classes share a proportional controller. A darker
+   left reading calls for a left turn. For example, left 20 and right 30
+   give steering +20. The controller limits steering to ±60 and requests
+   at most eight 0.15-second moves at 20%. Two readings at or below 20,
+   or two at or above 70, end the lesson with a `Check stripe` message.
+   The last row then records zero speed and steering. No new move starts.
+
+Open the simulated stripe CSV to compare `elapsed_ms,left,right,speed,steering`.
+The last two fields are requests. The trace cannot verify the actual
+path. Wheel direction, tool travel, stripe width and sensor thresholds
+need calibration on each build. Keep these lessons offline for now.
+
 ## Write a class-based lesson
 
 ```python
@@ -114,7 +170,9 @@ preview, feedback checks and release mask.
 
 ## Future read-only wiring check
 
-The existing inspector accepts the same ten model names. After the
+The inspector accepts the ten standard names and all 31 EV3Lessons
+lesson names. For example, `discovery` requires only B and C, while
+`discovery-dual` also requires color sensors on 1 and 3. After the
 offline phase, with the project environment active and the brick ID in
 `$id`, `python inspect_brick.py $id --model puppy` would compare current
 device types with the Puppy profile using the existing two read requests.
@@ -128,16 +186,7 @@ motors, sensor alignment, gearing or mechanism position. The inspector
 is advisory. Compiled commands retain their own device checks. No
 automatic model selection, upload or physical validation takes place.
 
-## Community builds for these sets
-
-[EV3Lessons Robot Designs](https://ev3lessons.com/en/RobotDesigns.html)
-lists the kit and any extra parts for each design. Two modular builds
-make a good pair for teaching the same driving lesson on both sets.
-
-| Set | Building instructions | First experiment |
-|---|---|---|
-| 31313 | [Enterprise PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | Build the 82-piece base, then add the infrared module for obstacle detection. |
-| 45544 | [Discovery PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | Start with the color sensor. Borrow the Home set's second color sensor for a two-sensor line follower. |
+## More designs
 
 For a specific mechanism, [FLLCasts](https://www.fllcasts.com/materials?tag=ev3)
 filters EV3 builds by action, attachment type and competition. Check each

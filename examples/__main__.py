@@ -7,11 +7,16 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from models import KINDS, MODELS
+from models import COMMUNITY_PROFILES, KINDS, PROFILES, STANDARD_MODELS
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
 from vm_trace import trace
+
+
+COLLECTIONS = {"sets": STANDARD_MODELS, "community": COMMUNITY_PROFILES,
+               "ev3lessons": COMMUNITY_PROFILES}
+SINGLE_KEY = {"wytch3", "porter", "flipper-sumo"}
 
 
 @dataclass
@@ -23,7 +28,7 @@ class Replay:
 
 
 def replay(name, *, keys=None, jog=None):
-    name = MODELS[name].lesson if name in MODELS else name
+    name = PROFILES[name].lesson if name in PROFILES else name
     demo = DEMOS[name]
     lesson = classroom.jog(*jog) if jog else demo.lesson()
     image, status, files = lesson.compile(), bytearray(4), {}
@@ -34,11 +39,15 @@ def replay(name, *, keys=None, jog=None):
         padded = tuple(keys) + (0,) * (10 - len(keys))
         if name in ("web", "droid", "ball", "spinner", "claw", "tracker", "hammer"):
             inputs = ir(padded)
+        elif name in SINGLE_KEY:
+            if len(keys) != 1:
+                raise ValueError(f"{name} takes one remote code")
+            inputs = {**inputs, **ir(keys)}
         elif name == "balance-remote":
             inputs = {**inputs, **ir(tuple(key for key in padded for _ in range(6)))}
         else:
-            raise ValueError("use --keys with a track or balance-remote example")
-    model = next((m for m in MODELS.values() if m.lesson == name), None)
+            raise ValueError("use --keys with a remote-control example")
+    model = next((m for m in PROFILES.values() if m.lesson == name), None)
     types = {} if not model else {
         "ABCD".index(p): KINDS[role][0] for p, role in model.wiring.items() if p in "ABCD"
     }
@@ -80,7 +89,7 @@ def solution(state):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("name", nargs="?", default="list",
-                        choices=["list", "sets", "all", *dict.fromkeys([*DEMOS, *MODELS])])
+                        choices=["list", "all", *COLLECTIONS, *dict.fromkeys([*DEMOS, *PROFILES])])
     parser.add_argument("--steps", action="store_true", help="print the student preview")
     parser.add_argument("--build", type=Path, help="save a new local .rbf")
     parser.add_argument("--csv", type=Path, help="new file for simulated sensor readings")
@@ -91,11 +100,11 @@ def main():
     parser.add_argument("--scan", type=Path, help="cube sticker CSV")
     parser.add_argument("--white", type=Path, help="cube calibration CSV")
     args = parser.parse_args()
-    if args.name in MODELS:
-        model = MODELS[args.name]
+    if args.name in PROFILES:
+        model = PROFILES[args.name]
         print(model.name, model.kit, model.ports(), "  (* optional)")
         args.name = model.lesson
-    if args.name in ("all", "list", "sets") and (args.build or args.csv or args.keys):
+    if args.name in ("all", "list", *COLLECTIONS) and (args.build or args.csv or args.keys):
         parser.error("choose one example for file output or remote input")
     if args.build and args.build.suffix.lower() != ".rbf":
         parser.error("choose a new .rbf file")
@@ -116,10 +125,14 @@ def main():
             print("Reading the two supplied CSVs for PC analysis only.")
             solution(cube.classify(args.scan, args.white))
             return
-        if args.name == "sets":
+        if args.name in COLLECTIONS:
             print("Choose a model with python -m examples NAME. * means optional.")
-            for name, model in MODELS.items():
-                print(f"{model.kit}  {name:14} {model.name:17} {model.ports()}")
+            for name, model in COLLECTIONS[args.name].items():
+                print(f"{str(model.kit):7}  {name:17} {model.name:23} {model.ports()}")
+            if args.name == "sets":
+                print("For EV3Lessons builds, use python -m examples ev3lessons.")
+            else:
+                print("NXT+EV3 means an EV3 conversion. These files require an EV3 brick.")
             return
         if args.name == "list":
             for name, demo in DEMOS.items():
