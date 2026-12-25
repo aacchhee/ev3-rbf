@@ -7,6 +7,7 @@ import socket
 from threading import Lock
 
 from .api import respond
+from .language import MAX_SOURCE_CHARS
 
 
 def address(value):
@@ -38,7 +39,10 @@ class Bridge:
             if not paths:
                 raise ValueError("cancelled")
             with Path(paths[0]).open(encoding="utf-8-sig") as file:
-                return {"source": file.read(40001)}
+                text = file.read(MAX_SOURCE_CHARS + 1)
+            if len(text) > MAX_SOURCE_CHARS:
+                raise ValueError("tooLarge")
+            return {"source": text}
         if method == "export":
             import webview
             path = self._window.create_file_dialog(

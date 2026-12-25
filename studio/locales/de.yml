@@ -325,3 +325,7 @@ ui:
   idHint: "Gib die 12 Zeichen aus Brick Info → ID ein."
   tooLarge: "Diese Lektion ist zu groß."
   langChanged: "Sprache geändert. Der Python-Code bleibt gleich."
+  disabledBlock: "Der Arbeitsbereich enthält einen deaktivierten Block. Nichts wurde ausgeführt oder exportiert. Prüfe die grauen Blöcke, bevor du sie entfernst."
+  blockComment: "Blockkommentare können nicht exportiert werden. Kopiere deine Notizen, bevor du sie entfernst. Der Arbeitsbereich bleibt unverändert."
+  untilNotice: "„Wiederholen bis“ stoppt die Lektion, wenn die Bedingung nach {limit} Durchläufen noch falsch ist."
+  untilFault: "Lektion gestoppt. Die Bedingung von „Wiederholen bis“ war nach {limit} Durchläufen noch falsch."

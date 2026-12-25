@@ -12,6 +12,8 @@ A student can start with blocks on an Android tablet, convert the lesson to Pyth
 4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
 5. Use **Save .py** before switching lessons. **Open .py** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
 
+Save lesson files as UTF-8 and keep them within 40,000 characters. Windows and Android refuse oversized files and invalid UTF-8 before replacing the editor text. If a file is refused, keep the original and use a separate copy to change its encoding or shorten it.
+
 ### Work across languages
 
 Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the toolbar or the compact Menu. The choice stays on the device. The left categories, block labels, menus, examples menu, simulation controls, warnings and app prompts change language. The program, variable names, student text, comments and Python keywords stay as written. File and permission dialogs use the operating system language. Low-level Python diagnostics can appear in English.
@@ -19,6 +21,8 @@ Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the 
 For example, start with English blocks. Convert to Python, put `# min første lyd` above the first beep, select Русский and convert back to blocks. The start block should now read “когда программа запущена”. Save the file from Blocks, switch back to Python, select Deutsch and save again. The two files should match exactly.
 
 Studio writes a shared Python format in UTF-8 with LF line endings. Supported code is normalized on export. Comment text stays in the source. A comment can move if a statement is rewritten, removed or split across lines. An orphaned comment goes before the next surviving statement or at file end. Comments are visible in Python and need no extra project file.
+
+Use Python `#` comments for notes. Studio hides Blockly's **Add Comment** and **Disable Block** menu items. If an older workspace has a block note or a disabled block, Studio keeps the workspace and warns before simulation, compilation, playback, saving or conversion. Copy any notes and check the grey blocks before removing them to continue.
 
 Try writing `import math`. A warning appears as you type, and conversion leaves your last valid workspace intact. Syntax mistakes and unsupported constructs have different warnings. You can still edit or save the source directly. Studio does not execute that text. Use VS Code for unrestricted Python and run only trusted files.
 
@@ -59,14 +63,16 @@ if __name__ == "__main__":
     lesson.run()
 ```
 
-**Run Python File** runs an exported, trusted file like any other Python script, including any other code in that file. The generated entry point only simulates. **Simulate the current Studio lesson** in Run and Debug reads a file as a restricted lesson without executing its source. The following equivalent terminal commands use the selected environment.
+**Run Python File** executes all top-level code in the file. Use it only for trusted scripts. To read a student's file as a lesson, use **Simulate the current Studio lesson** in Run and Debug from this trusted checkout, or use the installed environment in a terminal.
 
 ```powershell
-python -m studio my_lesson.py
-python -m studio my_lesson.py --save my_lesson.rbf
+python -I -m studio my_lesson.py
+python -I -m studio my_lesson.py --save my_lesson.rbf
 ```
 
-The first command prints a simulation. The second writes a local file for a compatible lesson. Neither opens a connection. The decorator requires source on disk. To try a timeline in a separate Python script, import a trusted lesson and supply a virtual touch at 0.2 s.
+The first command prints a simulation. The second writes a local file for a compatible lesson. Neither opens a connection. Keep `-I` so Python starts in isolated mode and leaves the working directory and `PYTHONPATH` off its import path. Without isolation, names such as `studio.py`, `random.py`, `robot.py`, `logic.py`, `motion.py` and `sensors.py` can hide installed modules. Python can even load a local `studio.py` before Studio starts. Keep student files outside the installed checkout.
+
+The decorator requires source on disk. To try a timeline in a separate Python script, import a trusted lesson and supply a virtual touch at 0.2 s.
 
 ```python
 from my_lesson import lesson
@@ -104,6 +110,10 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 | **Simulate** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
 | **Check .rbf** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
 | **Play on EV3** | Future bench work only. One confirmed sound/wait stack. Replaces `../prjs/PyRBF/Lesson.rbf`, reads back and verifies the bytes, then requests one start. There is no app path to start motors. |
+
+**Repeat until** allows up to 100 rounds each time you enter the loop. The simulator and the compiled lesson both check the condition before the first round and once more after round 100. If it is still false, the lesson stops with a fault and skips the next block. For example, 100 waits of 0.1 s take about 10 s. A press at 15 s is too late. **Check .rbf** shows this limit for lessons with a repeat-until loop.
+
+Two other [brick limits](DESIGN.md) can stop a lesson even when a preview succeeds. Measured drives have a 10 s deadline, and runtime integer expressions must stay between −32,767 and 32,767.
 
 Events, open-ended motion, full display, lists, text, custom blocks, unbounded loops and other host-only behavior require the simulator in this draft. A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 400 blocks, 24 nested levels, 64 simultaneous stacks, 20,000 scheduled operations, 1,000 list entries and 500 displayed trace events. Do not retire Classroom on the basis of these offline checks.
 

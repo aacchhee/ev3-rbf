@@ -7,7 +7,8 @@ from hashlib import sha256
 
 from . import Lesson
 from .catalog import BLOCKS, GROUPS
-from .language import from_python, node, to_python
+from .language import MAX_SOURCE_CHARS, UNTIL_LIMIT, from_python, node, to_python
+from .machine import UntilLimitError
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
                              node("wait", .1), node("beep", 784, .25)])]
@@ -19,6 +20,11 @@ def lesson(request):
     return Lesson(request["program"])
 
 
+def has_until(blocks):
+    return any(b["op"] == "until" or has_until(b.get("body", ())) or
+               has_until(b.get("otherwise", ())) for b in blocks)
+
+
 def respond(request, brick=None):
     method = request["method"]
     if method == "init":
@@ -26,7 +32,7 @@ def respond(request, brick=None):
     if method == "check":
         try:
             text = request["source"]
-            if len(text) > 40000:
+            if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("The editor accepts up to 40,000 characters")
             ast.parse(text)
             from_python(text)
@@ -49,7 +55,10 @@ def respond(request, brick=None):
             from_python(previous)
         return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
-        return project.simulate(request.get("inputs"), request.get("seconds", 10))
+        try:
+            return project.simulate(request.get("inputs"), request.get("seconds", 10))
+        except UntilLimitError:
+            return {"error": "untilFault", "limit": UNTIL_LIMIT}
     if method in ("compile", "play"):
         robot = project.robot()
         image = robot.compile()
@@ -61,7 +70,8 @@ def respond(request, brick=None):
                 raise ValueError("Only a sound and wait stack can be sent in this preview")
             robot.run_live(brick)
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(),
-                    mask=robot.motor_mask, playable=playable)
+                    mask=robot.motor_mask, playable=playable,
+                    untilLimit=UNTIL_LIMIT if has_until(project.program) else None)
     raise ValueError("Unknown editor action")
 
 

@@ -21,7 +21,7 @@ async function send(method, args={}) {
   const data = JSON.parse(response);
   if ('error' in data) {
     const message = data.error;
-    if (Object.hasOwn(pack().ui,message)) throw Error(t(message));
+    if (Object.hasOwn(pack().ui,message)) throw Error(t(message,{limit:data.limit}));
     const kind = /classroom runtime/.test(message) ? 'simOnly' : 'problem';
     throw Error(language === 'en' ? message : t(kind)+' · '+message);
   }
@@ -33,6 +33,7 @@ function status(message, error=false) {
   bar.classList.toggle('error',error);
 }
 function active() {
+  if (python) editor.checkWorkspace();
   return python ? {source:$('code').value} : {program:editor.read()};
 }
 function persist() {
@@ -243,6 +244,7 @@ async function start() {
     status(t('example'));
   });
   $('save').onclick = action(async () => {
+    editor.checkWorkspace();
     const raw = python && await checkSource();
     const source = raw ? $('code').value : (await generate()).source;
     await send('export',{source});
@@ -262,7 +264,8 @@ async function start() {
       {...active(),inputs,seconds:Number($('limit').value)})));
   $('compile').onclick = action(async () => {
     const result = await send('compile',active());
-    status(t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')}));
+    const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
+    status(result.untilLimit ? summary+' · '+t('untilNotice',{limit:result.untilLimit}) : summary);
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile) {

@@ -5,8 +5,11 @@ import ast
 from logic import _Recorder
 from robot import Robot
 
-from .language import render, validate
-from .machine import SOUNDS, COLORS, BUTTONS
+from .language import UNTIL_LIMIT, render, validate
+from .machine import SOUNDS, COLORS
+
+# opUI_Button IDs differ from Classroom's numeric button reporter.
+EV3_KEYS = {"up": 1, "center": 2, "down": 3, "right": 4, "left": 5}
 
 
 class NeedsHost(ValueError):
@@ -100,7 +103,7 @@ def build(program):
     tree = ast.parse(source)
     tree = ast.fix_missing_locations(Reports().visit(tree))
     out = Robot(wheels)
-    _Recorder(out, "robot", 100, 1).statements(tree.body)
+    _Recorder(out, "robot", UNTIL_LIMIT, 1).statements(tree.body)
     out.compile()
     return out
 
@@ -116,7 +119,7 @@ class Reports(ast.NodeTransformer):
             released = ast.literal_eval(call.args.pop()) == "released"
             if name == "button_is":
                 call.func.attr = "button"
-                call.args = [ast.Constant(BUTTONS.index(ast.literal_eval(call.args[0])))]
+                call.args = [ast.Constant(EV3_KEYS[ast.literal_eval(call.args[0])])]
             return ast.UnaryOp(ast.Not(), call) if released else call
         if name in ("color_is", "angle_is", "light_is", "distance_is"):
             call.func.attr = {"color_is":"color", "light_is":"reflection", "angle_is":"angle",

@@ -325,3 +325,7 @@ ui:
   idHint: "Use the 12 digits from Brick Info → ID."
   tooLarge: "This lesson is too large."
   langChanged: "Language changed. Your Python stays the same."
+  disabledBlock: "This workspace contains a disabled block. Nothing was run or exported. Check the grey blocks before removing them."
+  blockComment: "Block comments cannot be exported. Copy your notes before removing them. The workspace is unchanged."
+  untilNotice: "Repeat until stops the lesson if the condition is still false after {limit} rounds."
+  untilFault: "Lesson stopped. The repeat-until condition was still false after {limit} rounds."

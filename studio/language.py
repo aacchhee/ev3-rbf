@@ -8,6 +8,9 @@ from textwrap import indent
 from .catalog import BLOCKS
 from .comments import preserve
 
+MAX_SOURCE_CHARS = 40000
+UNTIL_LIMIT = 100
+
 OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
        "less": "<", "equal": "==", "greater": ">", "and": "and", "or": "or"}
 BINARY = {ast.Add: "plus", ast.Sub: "minus", ast.Mult: "multiply", ast.Div: "divide",
@@ -278,7 +281,7 @@ def simple_def(fn):
 
 
 def from_python(source):
-    if len(source) > 40000:
+    if len(source) > MAX_SOURCE_CHARS:
         raise ValueError("The editor accepts up to 40,000 characters")
     try:
         body = ast.parse(source).body

@@ -20,6 +20,7 @@ import com.chaquo.python.Python;
 import com.chaquo.python.android.AndroidPlatform;
 import org.json.JSONObject;
 import java.io.IOException;
+import java.nio.charset.CodingErrorAction;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.UUID;
@@ -177,7 +178,10 @@ public final class StudioActivity extends Activity {
             worker.execute(() -> {
                 try (var input = getContentResolver().openInputStream(data.getData())) {
                     if (input == null) throw new IOException();
-                    var reader = new java.io.InputStreamReader(input, StandardCharsets.UTF_8);
+                    var decoder = StandardCharsets.UTF_8.newDecoder()
+                            .onMalformedInput(CodingErrorAction.REPORT)
+                            .onUnmappableCharacter(CodingErrorAction.REPORT);
+                    var reader = new java.io.InputStreamReader(input, decoder);
                     char[] buffer = new char[2048];
                     var source = new StringBuilder();
                     for (int n; (n = reader.read(buffer)) != -1;) {

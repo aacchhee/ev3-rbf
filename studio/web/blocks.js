@@ -49,6 +49,7 @@ function createEditor(blocks, groups) {
   B.defineBlocksWithJsonArray(definitions);
   const workspace = B.inject('canvas', {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
+    comments:false, disable:false,
     toolbox:{kind:'categoryToolbox', contents:categories},
     grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
     zoom:{controls:false, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
@@ -97,13 +98,21 @@ function createEditor(blocks, groups) {
     if (kind === 'branch') result.otherwise = sequence(b.getInputTargetBlock('OTHER'));
     return result;
   }
+  function checkWorkspace() {
+    // A previously saved workspace can contain state that the Python format
+    // cannot express, including notes on reporters and disabled nested blocks.
+    const all = workspace.getAllBlocks(false);
+    if (all.some(b => !b.isEnabled())) throw Error(t('disabledBlock'));
+    if (workspace.getTopComments().length || all.some(b => b.getCommentText() !== null))
+      throw Error(t('blockComment'));
+  }
   const restore = data => {
     B.serialization.workspaces.load(data,workspace);
     workspace.clearUndo();
     workspace.scroll(0,0);
   };
   return {
-    workspace, restore,
+    workspace, restore, checkWorkspace,
     resize() { B.svgResize(workspace); workspace.resize(); },
     snapshot:() => B.serialization.workspaces.save(workspace),
     load(program) {
@@ -118,6 +127,7 @@ function createEditor(blocks, groups) {
       workspace.clearUndo();
     },
     read() {
+      checkWorkspace();
       return workspace.getTopBlocks(true).map(b => {
         if (blocks[b.type.slice(3)]?.kind !== 'hat')
           throw Error(t('loose'));

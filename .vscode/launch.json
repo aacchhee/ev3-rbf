@@ -6,6 +6,8 @@
             "type": "debugpy",
             "request": "launch",
             "module": "studio",
+            "pythonArgs": ["-I"],
+            "cwd": "${workspaceFolder}/.vscode",
             "args": ["${file}"],
             "console": "integratedTerminal"
         }
