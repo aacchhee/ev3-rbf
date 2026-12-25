@@ -2,7 +2,7 @@
   <button id="back" hidden>←</button>
   <strong id="heading"></strong>
   <select id="lang"></select>
-  <button id="less">−</button><button id="scale">100%</button><button id="more">+</button>
+  <div id="guideZoom"><button id="less">−</button><button id="scale">100%</button><button id="more">+</button></div>
 </header>
 <main>
 <section id="library">
@@ -10,23 +10,37 @@
     <input id="find" type="search">
     <select id="kit"></select>
     <select id="group"></select>
-    <button id="load"></button>
-    <input hidden id="pack" type="file">
   </div>
-  <div class="bar"><label><input type="checkbox" id="local"> <span id="only"></span></label>
-    <output id="count"></output></div>
-  <details><summary id="quick"></summary><p id="steps"></p></details>
-  <p id="notice" role="status"></p>
+  <div class="bar" id="results">
+    <div><label><input type="checkbox" id="local"> <span id="only"></span></label>
+      <output id="count"></output>
+      <button id="downloadGuides" type="button" aria-live="polite" hidden></button></div>
+  </div>
   <div id="cards"></div>
 </section>
 <section id="detail" hidden>
-  <div class="bar">
-    <button id="list">←</button>
-    <select id="variant"></select>
-    <select id="module"></select>
+  <nav id="guideNav" aria-labelledby="title">
+    <div class="guideChoice">
+      <button id="list">←</button>
+      <select id="variant"></select>
+      <select id="module"></select>
+    </div>
+    <div role="tablist" aria-labelledby="title">
+      <button id="buildTab" role="tab" aria-controls="instructions" aria-selected="true"></button>
+      <button id="ideasTab" role="tab" aria-controls="projects" aria-selected="false" tabindex="-1"></button>
+    </div>
+  </nav>
+  <div id="intro">
+    <div id="portrait"></div>
+    <div>
+      <h1 id="title" tabindex="-1"></h1>
+      <p id="summary"></p>
+    </div>
   </div>
-  <h1 id="title" tabindex="-1"></h1>
-  <div id="credit"></div>
+  <div id="projects" role="tabpanel" aria-labelledby="ideasTab" tabindex="0" hidden>
+    <ol id="ideas"></ol>
+  </div>
+  <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
   <button id="savePictures" hidden></button>
   <section id="workshop" hidden>
     <nav id="chapters"></nav>
@@ -65,7 +79,10 @@
     <input id="jump" type="range" min="1" value="1">
     <div id="lens"><p></p><div tabindex="0"><img alt=""></div></div>
   </div>
+  </div>
+  <div id="credit"></div>
   <aside id="attribution" hidden><span id="credits"></span> <a id="licence" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+    <div id="plateSource" hidden><span id="plateCredit"></span><a href="https://library.ldraw.org/omr/sets/1018" target="_blank" rel="noopener noreferrer">TRACK3R · Philippe Hurbain</a> · <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener noreferrer">CC BY 2.0</a></div>
     <div id="cadSources" class="bar"><a id="description" target="_blank" rel="noopener noreferrer"></a><a id="originalPicture" target="_blank" rel="noopener noreferrer"></a></div>
   </aside>
   <div class="source"><p id="access"></p><a id="link" target="_blank" rel="noopener noreferrer"></a></div>

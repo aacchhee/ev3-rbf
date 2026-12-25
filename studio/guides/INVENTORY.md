@@ -4,18 +4,18 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 
 | Collection | Models | Profiles | Guide sections | With pictures | With redraws | Profile and method pairs |
 |---|---:|---:|---:|---:|---:|---:|
-| [LEGO](#lego) | 10 | 14 | 17 | 0 | 0 | 438 |
+| [LEGO](#lego) | 10 | 14 | 17 | 1 | 1 | 438 |
 | [EV3Lessons](#ev3lessons) | 27 | 31 | 28 | 26 | 16 | 981 |
 | [Robotsquare](#robotsquare) | 18 | 20 | 18 | 0 | 0 | 562 |
 | [FLLCasts](#fllcasts) | 138 | 138 | 138 | 0 | 0 | 3031 |
 | [MindCuber](#mindcuber) | 1 | 2 | 2 | 0 | 0 | 32 |
 | [YouTube](#youtube) | 3 | 3 | 3 | 0 | 0 | 68 |
-| **Total** | 197 | 208 | 206 | 26 | 16 | 5112 |
+| **Total** | 197 | 208 | 206 | 27 | 17 | 5112 |
 
 ## How to read the table
 
 - A profile is a wiring or mechanism variant. The guide count includes the seven Robot Educator modules, the Quadcopter controller and the Education edition of MINDCUB3R.
-- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 315 [new drawings](lessons/DRAWING-AUDIT.md) include 71 reusable part images and 11 separate CAD covers. The other 15 illustrated cards show a framed view of a source page. The table describes views inside each guide. All redraws use [CC BY-NC-SA 4.0](lessons/README.md#redrawn-views).
+- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 344 [new drawings](lessons/DRAWING-AUDIT.md) include 71 reusable part images and 12 separate CAD covers. Count the 23 views used by both tracked builds once. The other 15 illustrated cards show a framed view of a source page. The table describes views inside each guide. The [credits](lessons/README.md#redrawn-views) distinguish the 315 EV3Lessons adaptations from the 29 TRACK3R views.
 - Companion guides provide setup checks and a link. Books, videos, private manuals and subscriptions may require separate access. A blank picture count means no bundled pictures for that design.
 - Each profile ID is followed by its method count. Across the [Python API](../../ROBOT_API.md) there are 199 distinct names. Every profile has a mission. Try `python -m examples enterprise --api` or `robot_for("enterprise").api()`. These are offline programming options. The [browser hardware path](../../classroom/README.md) accepts only sounds and waits. See [test coverage](../../API_COVERAGE.md) and the [bench plan](../../BENCH_PLAN.md).
 
@@ -28,7 +28,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 | [Gyro Boy](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) | Companion |  |  | `gyro-boy` (23) |
 | [Puppy](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us) | Companion |  |  | `puppy` (28) |
 | [Robot Arm H25](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us) | Companion |  |  | `robot-arm` (30) |
-| [TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) | Companion |  |  | `track3r` (32)<br>`track3r-ball` (31)<br>`track3r-claw` (31)<br>`track3r-hammer` (32)<br>`track3r-spinner` (31) |
+| [TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) | Spinner build and notes for alternatives |  | 23 base stages, 5 panel and spinner stages | `track3r` (32)<br>`track3r-ball` (31)<br>`track3r-claw` (31)<br>`track3r-hammer` (32)<br>`track3r-spinner` (31) |
 | [GRIPP3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) | Companion |  |  | `gripp3r` (35) |
 | [EV3RSTORM](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) | Companion |  |  | `ev3rstorm` (42) |
 | [R3PTAR](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) | Companion |  |  | `r3ptar` (25) |
@@ -59,7 +59,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 | [SamBot](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | Manual with milestones | 51 |  | `sambot` (27) |
 | [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | Model views | 1 | 6 overviews and 48 steps | `flipper-sumo` (37) |
 | [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | Manual with milestones and controller | 65 |  | `quadcopter` (11) |
-| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | Manual with milestones | 97 | 4 details | `wytch3` (29) |
+| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | Manual with milestones | 97 | 23 shared base stages, 4 details | `wytch3` (29) |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | Manual with milestones | 16 |  | `seesaw` (18) |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | Manual with milestones | 18 |  | `porter` (24) |
 | [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | Manual with milestones | 60 |  | `im-possible-too` (17) |

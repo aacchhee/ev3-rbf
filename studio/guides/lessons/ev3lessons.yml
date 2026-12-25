@@ -540,10 +540,11 @@ wytch3:
   license: https://creativecommons.org/licenses/by-nc-sa/4.0/
   pages: 97
   chapters:
-    - title: ["Tracked base and broom", "Belteunderstell og kost", "Гусеничное шасси и метла", "Kettenfahrwerk und Besen"]
+    - include: tracked-base
+    - title: ["Broom", "Kost", "Метла", "Besen"]
       steps:
         - page: 2
-          text: ["Start with the assembled tracked base shown here. The photo sequence begins after the tracks and motors are fitted.", "Start med det ferdige belteunderstellet på bildet. Bildeserien begynner etter at belter og motorer er montert.", "Начните с показанного гусеничного шасси. На первом фото гусеницы и моторы уже установлены.", "Beginne mit dem abgebildeten Kettenfahrwerk. In der Fotoreihe sind Ketten und Motoren bereits montiert."]
+          text: ["Compare your base with the photo. Leave the sides bare. The broom goes on the medium motor.", "Sammenlign understellet med bildet. La sidene være åpne. Kosten festes til den mellomstore motoren.", "Сравните шасси с фотографией. Оставьте боковые стороны открытыми. Метла крепится к среднему мотору.", "Vergleiche das Fahrgestell mit dem Foto. Lass die Seiten frei. Der Besen kommt an den mittleren Motor."]
         - page: 4
           text: ["Fit the grey disc to the medium motor with the red axle.", "Fest den grå skiven til den mellomstore motoren med den røde akselen.", "Установите серый диск на средний мотор с помощью красной оси.", "Befestige die graue Scheibe mit der roten Achse am mittleren Motor."]
         - page: 10

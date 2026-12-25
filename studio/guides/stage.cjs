@@ -60,9 +60,39 @@ module.exports = function stage(dist) {
     assert.ok(page>0 && page<=supplements[id].pages && width>0 && height>0 &&
       x>=0 && y>=0 && x+width<=w && y+height<=h,id);
   }
-  const data = JSON.stringify({items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
+  // Related robots can share a challenge without copying four translations.
+  const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
+  const introductions={};
+  const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
+  const projectFields=['setup','task','check'];
+  for (const [id,project] of Object.entries(activities)) {
+    assert.deepEqual(Object.keys(project).sort(),['check','setup','task'],id);
+    for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
+  }
+  const used=new Set();
+  for (const {models,summary,projects} of robots) {
+    assert.ok(translated(summary),String(models));
+    assert.ok(projects.length>=3 && projects.length<=5 && new Set(projects).size===projects.length,String(models));
+    for (const key of projects) {
+      assert.ok(Object.hasOwn(activities,key),key);
+      used.add(key);
+    }
+    for (let lang=0;lang<4;lang++)
+      assert.equal(new Set(projects.map(k=>projectFields.map(field=>activities[k][field][lang]).join('\n'))).size,projects.length,String(models));
+    for (const id of models) {
+      assert.ok(!introductions[id],id);
+      introductions[id]={summary,projects};
+    }
+  }
+  assert.deepEqual(Object.keys(introductions).sort(),items.map(i=>i.id).sort());
+  assert.deepEqual([...used].sort(),Object.keys(activities).sort());
+  for (const [key,[author,url]] of Object.entries(sources)) {
+    assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
+    urls['project/'+key]=url;
+  }
+  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);
