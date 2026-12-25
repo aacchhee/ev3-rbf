@@ -2,7 +2,22 @@
 from math import cos, sin, pi, dist
 from guide import Guide, V, X, Y, Z, B, G, D, W, R, U, H, T, sides
 
-book = Guide(__file__, "Color Sorter", "https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us")
+# In 57518 the two mounting bores are 17 LDU along the link, 20
+# either side of centre. Their rims sit 14 LDU outside the pitch line.
+# The 55615 corner centre is another half stud above those rims.
+pitch = 1.5
+radius = pitch/(2*sin(pi/10))
+shift = V(17/20,2-radius-14/20-.5,-2)
+
+
+class Sorter(Guide):
+    def part(self, pid, colour, at, x=X, y=Y):
+        if self.n >= 17 and pid != 57518:
+            at = V(*at) + shift
+        super().part(pid, colour, at, x, y)
+
+
+book = Sorter(__file__, "Color Sorter", "https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us")
 chapter, step, part, beam = book.chapter, book.step, book.part, book.beam
 face, rod, axle = book.face, book.rod, book.axle
 right = (0.8, -0.6, 1)
@@ -178,54 +193,69 @@ chapter("Feed gate|Materport|Заслонка|Zuführklappe")
 # the feed path and h the offset from its bed towards the open side.
 rise, normal = -.6*Y-.8*Z, -.8*Y+.6*Z
 def ramp(x, q, h=0):
-    return V(-9,-6.6,4.8) + x*X + q*rise + h*normal
+    return V(-9,-6.4,4.8) + x*X + q*rise + h*normal
 
 
 gate = step("62-64", "Insert a short red axle and sleeve in the medium motor. Build the crank around the tan pin with two grey blocks. Add a black 4L axle, bush and two yellow half bushes.|Sett en kort rød aksling og hylse i den mellomstore motoren. Bygg sveiven rundt den beige pinnen med to grå blokker. Monter svart 4L-aksling, bøssing og to gule halvbøssinger.|Вставьте короткую красную ось и муфту в средний мотор. Соберите кривошип из двух серых блоков вокруг бежевого штифта. Добавьте чёрную ось 4L, втулку и две жёлтые полувтулки.|Stecke kurze rote Achse und Hülse in den mittleren Motor. Baue die Kurbel mit zwei grauen Blöcken um den beigen Stift. Ergänze schwarze 4L-Achse, Buchse und zwei gelbe Halbbuchsen.",17,right)
-part(99455,W,ramp(0,5,-2),X,normal)
-axle(2,ramp(0,5,-2),rise)
-face(59443,R,ramp(0,3.5,-2),rise,X)
+part(99455,W,ramp(0,3.5,-2),X,normal)
+axle(2,ramp(0,3.5,-2),rise)
+face(59443,R,ramp(0,2.5,-2),rise,X)
 # The black crank shaft is coaxial with the motor and the sleeve.
 # The tan pivot crosses the next hole down, between the two cheeks.
-part(48989,G,ramp(0,1,-3),rise,normal)
-rod(32556,T,ramp(0,1,-3),X)
+part(48989,G,ramp(0,0,-1),rise,normal)
+rod(32556,T,ramp(0,0,-1),X)
 for s in sides:
-    part(63869,G,ramp(s,0,-3),normal,rise)
-axle(4,ramp(0,1.5,-2),rise)
-face(60483,B,ramp(0,0,-2),-normal,rise)
-face(6590,G,ramp(0,2,-2),rise,X)
-axle(2,ramp(-1,0,-2.5),normal)
-for h in (-2.25,-1.75):
-    face("32123a",H,ramp(-1,0,h),normal,X)
+    part(63869,G,ramp(s,-s,-2),normal,s*rise)
+axle(4,ramp(0,.5,-2),rise)
+face(60483,B,ramp(0,-1,-2),-normal,rise)
+face(6590,G,ramp(0,1,-2),rise,X)
+axle(2,ramp(-1,1,-1.5),normal)
+for h in (-1.25,-.75):
+    face("32123a",H,ramp(-1,1,h),normal,X)
 
 step("65-68", "Pin a bent grey beam on either side of the motor. Slide the black coupling between the two corner connectors. Lock the outer joints with the two tan studded axles.|Fest en grå vinkelbjelke på hver side av motoren. Skyv den svarte koblingen mellom hjørneblokkene. Lås leddene med de to beige akslingene med knott.|Установите серые изогнутые балки по бокам мотора. Поместите чёрный соединитель между угловыми блоками. Зафиксируйте шарниры двумя бежевыми осями с выступом.|Befestige je einen grauen Winkelbalken seitlich am Motor. Schiebe den schwarzen Verbinder zwischen die Eckstücke. Sichere die äußeren Gelenke mit den beiden beigen Achsen mit Noppe.",gate,right)
 for s in sides:
-    face(32271,G,ramp(2*s,6,-1),-rise,-X)
-    rod(3673,G,ramp(1.5*s,5.5,-1),X)
-    rod(6558,U,ramp(2*s,0,-1),s*X)
-    part(55615,G,ramp(3*s,0,-1),X,-rise)
-    rod(6587,T,ramp(2*s,-1.2,-2.6),s*X)
-face(32034,B,ramp(0,-1.2,-2.6),X,Y)
+    face(32271,G,ramp(2*s,6,-3),-rise,-X)
+    rod(3673,G,ramp(1.5*s,4,-3),X)
+    rod(6558,U,ramp(2*s,0,-3),s*X)
+    part(55615,G,ramp(3*s,-1.2,-4.6),X,Z)
+    rod(6587,T,ramp(2*s,-1.2,-4.6),s*X)
+face(32034,B,ramp(0,-1.2,-4.6),X,Y)
 
 step("69-74", "Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links. The crank position is inferred. Check that the two black links stay parallel and clear of the bushes.|Koble to nihulls armer med 5L-aksling og røde pinner. Lås den grå hylsen mellom gule og grå bøssinger på 9L-akslingen. Heng armene på motoren og sett på de tynne svarte leddene. Sveivstillingen er anslått. Sjekk at de to svarte leddene står parallelt og går klar av bøssingene.|Соедините рычаги на девять отверстий осью 5L и красными штифтами. На оси 9L зажмите серую муфту жёлтыми и серыми втулками. Закрепите рычаги на моторе и добавьте тонкие чёрные тяги. Положение кривошипа приблизительное. Проверьте параллельность чёрных тяг и зазор между тягами и втулками.|Verbinde zwei Neunerarme mit einer 5L-Achse und roten Stiften. Halte die graue Hülse auf der 9L-Achse mit gelben und grauen Buchsen fest. Stecke die Arme an den Motor und ergänze die dünnen schwarzen Laschen. Die Kurbelstellung ist geschätzt. Prüfe, dass die beiden schwarzen Laschen parallel stehen und Abstand zu den Buchsen haben.",gate,back)
+# The 9L arms turn about the last round hole of the 32271. Their cross
+# shaft is five holes away. Each thin link reaches two holes to the
+# open end of the 55615. Use the rear intersection of those circles.
+hinge = ramp(0,5,-3)
+fixed = V(-9,-2,1)
+span = dist(hinge,fixed)
+axis = (1/span)*(fixed-hinge)
+a = (span**2+5**2-2**2)/(2*span)
+crossbar = hinge+a*axis-(25-a*a)**.5*X.cross(axis)
+arm = .2*(crossbar-hinge)
+link = .5*(fixed-crossbar)
+
+
+def rocker(x, d):
+    return hinge+x*X+d*arm
+
+
 for s in sides:
-    beam(9,(-9+3*s,-5,-2),Y,X)
-    rod(2780,B,(-9+3.5*s,-2,-2),X)
-    rod(32054,R,(-9+3*s,-8,-2),-s*X)
-    rod(32054,R,(-9+3*s,-1,-2),s*X)
-    face(6590,G,(-9+s*2,-3,-2),X,Y)
-    face("32123a",H,(-9+s*1.25,-3,-2),X,Y)
-    face("33299a",B,(-9+4*s,-3,-2),Y,s*X)
-axle(5,(-9,-1,-2),X)
-axle(9,(-9,-3,-2),X)
-rod(62462,G,(-9,-3,-2),X)
+    beam(9,rocker(3*s,3),arm,X)
+    rod(2780,B,rocker(3.5*s,6),X)
+    rod(32054,R,rocker(3*s,0),-s*X)
+    rod(32054,R,rocker(3*s,7),s*X)
+    face(6590,G,rocker(2*s,5),X,Y)
+    face("32123a",H,rocker(1.25*s,5),X,Y)
+    face("33299a",B,rocker(4*s,5),link,-s*X)
+axle(5,rocker(0,7),X)
+axle(9,crossbar,X)
+rod(62462,G,crossbar,X)
 
 step("75-78", "Snap seven links together across the gate. Fit the two end stops with short red axles. Turn the unit over and attach the pair of red elbows to the four-pin blocks.|Klikk sju ledd sammen på tvers av porten. Fest de to stopperne med korte røde akslinger. Snu enheten og monter de to røde vinklene på blokkene med fire pinner.|Защёлкните семь звеньев поперёк заслонки. Установите два ограничителя с короткими красными осями. Переверните узел и поставьте красные уголки на блоки с четырьмя штифтами.|Verbinde sieben Glieder quer an der Klappe. Setze beide Anschläge mit kurzen roten Achsen ein. Drehe die Einheit um und befestige die roten Winkel an den Vierstiftblöcken.",gate,under)
 # The seven starter links belong to the upper run, just as in LEGO's
 # final loop. The 57518 hinges are 30 LDU apart. Each roller takes a
 # five-link half turn at a ten-tooth pitch radius.
-pitch = 1.5
-radius = pitch/(2*sin(pi/10))
 nodes = [V((j-10)*pitch,-radius,0) for j in range(20)]
 nodes += [V(15+radius*sin(j*pi/5),-radius*cos(j*pi/5),0) for j in range(5)]
 nodes += [-p for p in nodes]
@@ -241,27 +271,28 @@ def links(indices):
 
 links(range(1,8))
 for s in sides:
-    part(42003,D,(-9+s*4,-2,-1),Y,-Z)
-    part(32291,B,(-9+s*4,-3,0),Y,-Z)
-    axle(2,(-9+s*4,-2.5,0),Y)
-    part(48989,G,(-9+s*4,-2,-2),X,Y)
-    face(32140,R,(-9+s*5,-1,-2),-Y,X)
+    outside = arm.cross(X)
+    part(42003,D,rocker(3*s,7.5)+outside,arm,-s*X)
+    part(32291,B,rocker(4*s,6.5)+outside,arm,-outside)
+    axle(2,rocker(4*s,7)+outside,arm)
+    part(48989,G,rocker(4*s,3),X.cross(arm),arm)
+    face(32140,R,rocker(5*s,5),-arm,X)
 
 def pillar(s):
-    x = -9 + 4*s
-    beam(5,(x,-2,3),Y,X)
+    x = -9 + 3*s
+    beam(5,(x,-2,5),Y,X)
     for y in (-4,-2):
-        rod(6558,U,(x,y,3),s*X)
-    for y in (-3,-1):
-        rod(2780,B,(x+s*.5,y,3),X)
-    part(32291,B,(x+s,-1.5,2),Y,Z)
-    part(42003,D,(x+s,0,3),Y,Z)
-    axle(2,(x+s,-.5,2),Y)
-    face(60484,B,(x+s,-3,1),Z,X)
-    part(63869,G,(x-s,-3,2),Y,-s*X)
-    axle(3,(x-s,-3,2),Y)
+        rod(6558,U,(x,y,5),s*X)
+    for y in (-1,0):
+        rod(2780,B,(x+s*.5,y,5),X)
+    part(32291,B,(x+s,-.5,6),Y,-Z)
+    part(42003,D,(x,.5,6),Y,-s*X)
+    axle(2,(x+s,0,6),Y)
+    face(60484,B,(x+s,-3,3),Z,X)
+    part(63869,G,(x-s,-3,4),Y,s*X)
+    axle(3,(x-s,-3,4),Y)
     for y in (-4,-2):
-        part(6536,G,(x-s,y,2),Y,Z)
+        part(6536,G,(x-s,y,4),Y,Z)
 
 
 step("79-84", "Start a five-hole post with two black and two long blue pins. Add the elbow block, red axle and black T. Trap the 3L axle between the grey connectors and press the post onto the left corner.|Sett to svarte og to lange blå pinner i en femhullsstolpe. Monter vinkelblokk, rød aksling og svart T. Lås 3L-akslingen mellom de grå koblingene og fest stolpen i venstre hjørne.|Вставьте в стойку на пять отверстий два чёрных и два длинных синих штифта. Добавьте угловой блок, красную ось и чёрную Т-балку. Зажмите ось 3L серыми соединителями и поставьте стойку слева.|Bestücke einen Fünferpfosten mit zwei schwarzen und zwei langen blauen Stiften. Ergänze Winkelblock, rote Achse und schwarzes T. Halte die 3L-Achse zwischen grauen Verbindern und stecke den Pfosten links auf.",21)
@@ -270,7 +301,7 @@ step("85-90", "Make a mirrored post. Put the grey connectors on the inside first
 pillar(1)
 
 chapter("Feed chute and belt|Materenne og bånd|Лоток и лента|Rutsche und Band")
-step("91-96", "Pin the 11-hole spine between two short rails. Insert the three cross axles. Extend the top with twin seven-hole beams, a black spacer and a 3L axle.|Fest midtbjelken med 11 hull mellom to korte bjelker. Sett inn de tre tverrakslingene. Forleng toppen med to sjuhullsbjelker, et svart avstandsstykke og en 3L-aksling.|Закрепите среднюю балку на 11 отверстий между двумя короткими. Вставьте три поперечные оси. Нарастите верх двумя балками на семь отверстий, чёрной проставкой и осью 3L.|Befestige den Elferbalken zwischen zwei kurzen Schienen. Setze drei Querachsen ein. Verlängere das obere Ende mit zwei Siebenerbalken, schwarzem Abstandhalter und 3L-Achse.",gate,right)
+step("91-96", "Fit both 5L beams on the existing grey pegs. The 5L axle pictured on page 91 goes through the motor mount on page 92. Insert the 7L axle and its black link near the mouth. Extend the spine with twin 7L beams, a black link and a 3L axle.|Sett begge 5L-bjelkene på de grå tappene som alt er der. Bruk 5L-akslingen fra side 91 i motorfestet på side 92. Sett inn 7L-akslingen og det svarte leddet ved åpningen. Forleng midtbjelken med to 7L-bjelker, et svart ledd og en 3L-aksling.|Установите обе балки 5L на уже имеющиеся серые штифты. Ось 5L со страницы 91 вставьте в крепление мотора на странице 92. У выхода поставьте ось 7L с чёрным звеном. Удлините основание двумя балками 7L, чёрным звеном и осью 3L.|Setze beide 5L-Balken auf die vorhandenen grauen Zapfen. Stecke die 5L-Achse von Seite 91 auf Seite 92 durch die Motorhalterung. Setze die 7L-Achse mit schwarzem Verbinder am Auslass ein. Verlängere die Mitte mit zwei 7L-Balken, einem schwarzen Verbinder und einer 3L-Achse.",gate,right)
 beam(11,ramp(0,8),rise,X)
 for q in (3,4,14):
     rod(6558,U,ramp(0,q),X)
@@ -279,57 +310,57 @@ for q in (2,9,13):
 for s in sides:
     beam(5,ramp(s,2),rise,X)
     beam(7,ramp(s,12),rise,X)
-for q,n in ((0,5),(6,5),(1,7),(15,3)):
+for q,n in ((6,5),(1,7),(15,3)):
     axle(n,ramp(0,q),X)
 for q in (1,15):
     face(60483,B,ramp(0,q),rise if q==1 else -rise,X)
 
 def slide(s):
-    # The first rail hole projects two positions beyond the 5L shaft.
+    # The first rail hole projects two positions beyond the grey cheek peg.
     # The transverse bearings are offset one hole from their retaining pins.
     beam(13,ramp(s*2,4,1),rise,normal)
     for q in (-2,2,7):
-        rod(2780,B,ramp(s*2,q,1.5 if q==-2 else .5),normal)
-    part(44809,R,ramp(s*2,2,0),X,normal)
+        rod(2780,B,ramp(s*2,q,.5),normal)
+    part(44809,R,ramp(s*2,1,0),rise,X)
     part(6536,G,ramp(s*2,6,0),X,rise)
-    face(32140,R,ramp(s*2,0,2),-rise,s*normal)
-    rod(43093,U,ramp(s*2,0,1.5),normal)
+    face(32140,R,ramp(s*2,0,0),-rise,s*normal)
+    rod(43093,U,ramp(s*2,0,.5),-normal)
 
 
-step("97-98", "Build the left guide on a 13-hole beam. Count black pins from the outlet at holes 1, 5 and 10. Add the red angle, grey connector and red elbow, then lower onto the cross axles. The drawing uses an alternative mount. The elbow sits on the outer face with the blue axle pin in hole 3 to clear the 5L cross axle.|Bygg venstre føring på en bjelke med 13 hull. Sett svarte pinner i hull 1, 5 og 10 fra utløpet. Monter rød vinkel, grå kobling og rød vinkelbjelke og senk ned på akslingene. Tegningen viser en alternativ montering. Vinkelbjelken sitter på utsiden med blå akselpinne i hull 3 for å gå klar av den tverrgående 5L-akslingen.|Возьмите левую направляющую на 13 отверстий. От выхода отсчитайте отверстия 1, 5 и 10 для чёрных штифтов. Установите красный уголок, серый соединитель и красную Г-балку. Опустите на оси. Здесь показан другой вариант крепления. Красная Г-балка стоит снаружи, с синим штифтом-полуосью в отверстии 3, чтобы не задеть поперечную ось 5L.|Baue die linke Führung auf einem Dreizehnerbalken. Zähle vom Auslass ab und stecke schwarze Stifte in Loch 1, 5 und 10. Ergänze roten Winkel, grauen Verbinder und roten Winkelbalken. Setze die Führung auf die Achsen. Die Zeichnung zeigt eine alternative Befestigung. Der Winkelbalken sitzt außen mit dem blauen Achsstift in Loch 3, damit die 5L-Querachse frei bleibt.",gate,(-1,-.6,.6))
+step("97-98", "Use black pins in holes 1, 5 and 10 of the left 13-hole guide, counting from the outlet. Put the red elbow underneath and fit its blue axle pin in hole 3. Slide the red block onto the 7L shaft and the grey block onto the 5L shaft.|Sett svarte pinner i hull 1, 5 og 10 på venstre 13-hullsføring, regnet fra utløpet. Legg den røde vinkelbjelken under og sett den blå akselpinnen i hull 3. Skyv den røde blokken på 7L-akslingen og den grå på 5L-akslingen.|Вставьте чёрные штифты в отверстия 1, 5 и 10 левой направляющей на 13 отверстий, считая от выхода. Под ней закрепите красную Г-балку синим штифтом-полуосью в отверстии 3. Наденьте красный блок на ось 7L, серый на ось 5L.|Setze schwarze Stifte in Loch 1, 5 und 10 der linken 13er-Führung, vom Auslass gezählt. Befestige den roten Winkel darunter mit dem blauen Achsstift in Loch 3. Schiebe den roten Block auf die 7L-Achse und den grauen auf die 5L-Achse.",gate,(-1,-.6,.6))
 slide(-1)
-step("99-100", "Build the matching right guide with the narrow red return pointing inward. Check that the gap stays straight. Use the same outer mounting as on the left.|Bygg høyre føring med den korte røde armen innover. Kontroller at spalten er rett. Bruk samme utvendige feste som på venstre side.|Соберите правую направляющую коротким красным концом внутрь. Проверьте прямолинейность щели. Закрепите Г-балку снаружи, как и слева.|Baue die rechte Führung mit dem kurzen roten Schenkel nach innen. Prüfe, ob der Spalt gerade bleibt. Befestige den Winkelbalken wie links außen.",gate,right)
+step("99-100", "Mirror the right guide with the short red end pointing inward. Keep the same pin pattern and check both guide faces are parallel.|Speil føringen på høyre side med den korte røde enden innover. Bruk samme pinnemønster og sjekk at føringene er parallelle.|Соберите правую направляющую зеркально, коротким красным концом внутрь. Сохраните расположение штифтов и проверьте параллельность направляющих.|Spiegle die Führung rechts mit dem kurzen roten Ende nach innen. Verwende dasselbe Stiftmuster und prüfe, ob beide Seiten parallel sind.",gate,right)
 slide(1)
 
-step("101-102", "Sandwich the black and grey blocks between two red elbows on four 3L axles. Add the bush and blue pin and mount the retainer across the outlet. The retainer depth is estimated. Compare pin alignment with LEGO page 102 before pressing it in.|Legg den svarte og den grå blokken mellom to røde vinkelbjelker på fire 3L-akslinger. Monter bøssing og blå pinne. Fest holderen på tvers ved utløpet. Dybden på holderen er anslått. Sjekk pinnens plassering mot LEGO side 102 før du trykker den inn.|Соедините красные уголки четырьмя осями 3L с чёрным и серым блоками между ними. Добавьте втулку и синий штифт. Закрепите упор поперёк выхода. Глубина установки упора приблизительная. Перед установкой сверьте положение штифта со страницей 102 инструкции LEGO.|Verbinde zwei rote Winkel über vier 3L-Achsen mit schwarzem und grauem Block dazwischen. Ergänze Buchse und blauen Stift. Montiere den Halter quer am Auslass. Die Einbautiefe des Halters ist geschätzt. Prüfe die Stiftposition vor dem Eindrücken auf Seite 102 der LEGO-Anleitung.",gate,right)
-for h in (-2,0):
-    face(32140,R,ramp(-1.5,-1,h),X,normal)
-for x,q in ((-1.5,-1),(-.5,-1),(1.5,-1),(1.5,-2)):
-    axle(3,ramp(x,q,-1),normal)
-face(6590,G,ramp(-1.5,-1,-1),normal,X)
-part(32184,B,ramp(.5,-1,-1),normal,X)
-part(63869,G,ramp(1.5,-2,-1),normal,-X)
-rod(6558,U,ramp(.5,-2,-1),-rise)
+step("101-102", "Join the two red cheeks with four 3L cross axles and the bush. Pass the blue pin through the grey and black blocks. Lower the retainer between the cheeks of the outlet with the blue pin pointing downhill. Check its sliding stop against page 102.|Sett sammen de røde sidene med fire 3L-akslinger og bøssingen. Før den blå pinnen gjennom grå og svart blokk. Senk holderen mellom sidene på utløpet med den blå pinnen nedover langs rennen. Sjekk endestillingen på side 102.|Соедините красные боковины четырьмя поперечными осями 3L и втулкой. Проденьте синий штифт сквозь серый и чёрный блоки. Опустите упор между стенками выхода, направив синий штифт вниз вдоль лотка. Сверьте крайнее положение со страницей 102.|Verbinde die roten Seiten mit vier 3L-Querachsen und der Buchse. Schiebe den blauen Stift durch den grauen und den schwarzen Block. Senke den Halter in die Öffnung. Der blaue Stift zeigt die Rutsche hinunter. Vergleiche die Endlage mit Seite 102.",gate,right)
+for s in sides:
+    face(32140,R,ramp(s,-2,-3),normal,X)
+for q,h in ((-2,-3),(-2,-2),(-2,0),(-1,0)):
+    axle(3,ramp(0,q,h),X)
+face(6590,G,ramp(0,-2,-3),X,Y)
+part(32184,B,ramp(0,-2,-1),X,normal)
+part(63869,G,ramp(0,-1,0),X,-normal)
+rod(6558,U,ramp(0,-2,-1),-rise)
 
 step("103-105", "Brace the mouth with one thin triangle below and a pair above. Make the upper stops with red sleeves. Use black pins on the left and long blue pins on the right.|Avstiv åpningen med én tynn trekant under og to over. Bygg øvre stoppere med røde hylser. Bruk svarte pinner til venstre og lange blå til høyre.|Укрепите выход одной тонкой треугольной пластиной снизу и двумя сверху. Соберите верхние упоры с красными муфтами. Слева используйте чёрные штифты, справа длинные синие.|Versteife die Öffnung unten mit einem dünnen Dreieck und oben mit zweien. Baue die oberen Anschläge mit roten Hülsen. Verwende links schwarze und rechts lange blaue Stifte.",gate,right)
-for q,h in ((-3,2.75),(1,1.75),(1,2.25)):
+for q,h in ((-3,.75),(1,1.75),(1,2.25)):
     face(99773,G,ramp(0,q,h),rise if q>0 else -rise,normal)
 for s in sides:
     for q in (-3,1):
-        rod(43093,U,ramp(2*s,q,2.5 if q==-3 else 1.5),normal)
-    axle(3,ramp(2*s,11,1),rise)
-    face(59443,R,ramp(2*s,12.5,1),rise,X)
-    part(41678,B,ramp(2*s,10.5,1),rise,X)
-    for q in (10,11):
+        rod(43093,U,ramp(2*s,q,.5 if q==-3 else 1.5),normal)
+    axle(3,ramp(2*s,12,1),rise)
+    face(59443,R,ramp(2*s,13.5,1),rise,X)
+    part(41678,B,ramp(2*s,11.5,1),rise,X)
+    for q in (11,12):
         rod(2780 if s<0 else 6558,B if s<0 else U,ramp((1.5 if s<0 else 2)*s,q,0),X)
 
 step("106-110", "Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre. The panel spacing is estimated. Check a sample can slide between the guides without catching.|Fest korte paneler 2 og 1 ved utløpet med grå dreieblokker. Sett bredt panel 18 til venstre og 17 til høyre. Hold rennen åpen i midten. Panelavstanden er anslått. Sjekk at en prøve kan gli mellom føringene uten å sette seg fast.|Закрепите у выхода короткие панели 2 и 1 серыми поворотными блоками. Установите широкую панель 18 слева, 17 справа. Оставьте середину лотка открытой. Расстояние между панелями приблизительное. Проверьте, что образец свободно скользит между направляющими.|Befestige die kurzen Verkleidungen 2 und 1 mit grauen Drehblöcken am Auslass. Setze die breiten Schalen 18 links und 17 rechts ein. Lasse die Mitte der Rutsche offen. Der Schalenabstand ist geschätzt. Prüfe, dass eine Probe zwischen den Führungen hindurchgleitet, ohne hängen zu bleiben.",gate,right)
 for s in sides:
-    rod(87082,G,ramp(3*s,2,0),normal)
-    rod(6558,U,ramp(s*3,3,0),s*X)
-    part(6536,G,ramp(s*3,2,1),normal,rise)
-    part(87086 if s<0 else 87080,B,ramp(s*3,1,1),X,normal)
-    part(64682 if s<0 else 64392,B,ramp(s*3,5,1),X,normal)
+    part(87082,G,ramp(3*s,0,1),normal,rise)
+    rod(6558,U,ramp(3*s,1,1),rise)
+    part(6536,G,ramp(3*s,1,0),X,normal)
+    part(87086 if s<0 else 87080,B,ramp(s*4,-1,2),-X,-rise)
+    part(64682 if s<0 else 64392,B,ramp(s*4,2,-2),-X,-normal)
 
 step("111-114", "Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm. Belt tension is unverified. Check engagement at both ends and clearance below the outlet. Keep leads outside the moving loop.|Føy sammen de siste 43 leddene. Tre dem under porten og rundt de fire beltehjulene og lukk løkken. Monter porten over drivenden og koble den mellomstore motoren til A med 35 cm. Båndstrammingen er ukjent. Sjekk inngrepet i begge ender og klaringen under utløpet. Hold ledningene unna båndet.|Соедините оставшиеся 43 звена. Проведите ленту под заслонкой вокруг четырёх колёс и замкните её. Установите заслонку над приводом. Подключите средний мотор к A кабелем 35 см. Натяжение ленты не проверялось. Проверьте зацепление с обоих концов и зазор под выходом лотка. Отведите кабели от ленты.|Verbinde die übrigen 43 Glieder. Führe sie unter der Klappe um die vier Kettenräder und schließe das Band. Setze die Klappe auf die Antriebsseite und verbinde den mittleren Motor über 35 cm mit A. Die Kettenspannung ist ungeprüft. Prüfe den Eingriff an beiden Enden und den Abstand unter dem Auslass. Halte die Kabel von der laufenden Kette fern.",1,right)
 links([0,*range(8,50)])

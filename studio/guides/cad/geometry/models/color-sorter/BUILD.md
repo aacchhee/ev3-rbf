@@ -192,15 +192,15 @@ Make a mirrored post. Put the grey connectors on the inside first, then the blac
 
 ### 23 · [LEGO pp. 91-96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=91)
 
-Pin the 11-hole spine between two short rails. Insert the three cross axles. Extend the top with twin seven-hole beams, a black spacer and a 3L axle.
+Fit both 5L beams on the existing grey pegs. The 5L axle pictured on page 91 goes through the motor mount on page 92. Insert the 7L axle and its black link near the mouth. Extend the spine with twin 7L beams, a black link and a 3L axle.
 
-1 × light grey `32525` · 3 × blue `6558` · 3 × tan `32556` · 2 × light grey `32316` · 2 × light grey `32524` · 2 × light grey `32073` · 1 × light grey `44294` · 1 × light grey `4519` · 2 × black `60483`
+1 × light grey `32525` · 3 × blue `6558` · 3 × tan `32556` · 2 × light grey `32316` · 2 × light grey `32524` · 1 × light grey `32073` · 1 × light grey `44294` · 1 × light grey `4519` · 2 × black `60483`
 
 ![Step 23](steps/color-sorter-23.png)
 
 ### 24 · [LEGO pp. 97-98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=97)
 
-Build the left guide on a 13-hole beam. Count black pins from the outlet at holes 1, 5 and 10. Add the red angle, grey connector and red elbow, then lower onto the cross axles. The drawing uses an alternative mount. The elbow sits on the outer face with the blue axle pin in hole 3 to clear the 5L cross axle.
+Use black pins in holes 1, 5 and 10 of the left 13-hole guide, counting from the outlet. Put the red elbow underneath and fit its blue axle pin in hole 3. Slide the red block onto the 7L shaft and the grey block onto the 5L shaft.
 
 1 × light grey `41239` · 3 × black `2780` · 1 × red `44809` · 1 × light grey `6536` · 1 × red `32140` · 1 × blue `43093`
 
@@ -208,7 +208,7 @@ Build the left guide on a 13-hole beam. Count black pins from the outlet at hole
 
 ### 25 · [LEGO pp. 99-100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=99)
 
-Build the matching right guide with the narrow red return pointing inward. Check that the gap stays straight. Use the same outer mounting as on the left.
+Mirror the right guide with the short red end pointing inward. Keep the same pin pattern and check both guide faces are parallel.
 
 1 × light grey `41239` · 3 × black `2780` · 1 × red `44809` · 1 × light grey `6536` · 1 × red `32140` · 1 × blue `43093`
 
@@ -216,7 +216,7 @@ Build the matching right guide with the narrow red return pointing inward. Check
 
 ### 26 · [LEGO pp. 101-102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=101)
 
-Sandwich the black and grey blocks between two red elbows on four 3L axles. Add the bush and blue pin and mount the retainer across the outlet. The retainer depth is estimated. Compare pin alignment with LEGO page 102 before pressing it in.
+Join the two red cheeks with four 3L cross axles and the bush. Pass the blue pin through the grey and black blocks. Lower the retainer between the cheeks of the outlet with the blue pin pointing downhill. Check its sliding stop against page 102.
 
 2 × red `32140` · 4 × light grey `4519` · 1 × light grey `6590` · 1 × black `32184` · 1 × light grey `63869` · 1 × blue `6558`
 
