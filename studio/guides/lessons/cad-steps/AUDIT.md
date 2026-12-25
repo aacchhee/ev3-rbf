@@ -87,9 +87,16 @@ Brace the chassis, then fit the opposite pinion, axle, wheel and retaining bush.
 | [20](triple-torque-s20.png) | 1 × [2780](../cad/2780.png), 2 × [32140](../cad/32140.png), 1 × [41239_0](../cad-parts/41239_0.png) | 125 130 131 76 | LXF |
 | [21](triple-torque-s21.png) | 4 × [2780](../cad/2780.png) | 77 78 75 58 | LXF |
 | [22](triple-torque-s22.png) | 1 × [2780](../cad/2780.png), 1 × [41239_0](../cad-parts/41239_0.png), 1 × [933c01_47](../cad-parts/933c01_47.png) | 59 60 8 | LXF |
+
+### From 23
+
+Steps 23 and 24 seat four blue axle ends in the chassis. In steps 24 and 25, fit the hollow ends of the four red stop pins over the exposed round blue ends. The four pairs sit along the same beam.
+
+| LXF | Parts to add | LXF references | Camera |
+|---|---|---|---|
 | [23](triple-torque-s23.png) | 2 × [43093](../cad/43093.png), 2 × [933c01_47](../cad-parts/933c01_47.png) | 3 6 27 22 | LXF |
-| [24](triple-torque-s24.png) | 2 × [32054](../cad/32054.png), 2 × [43093](../cad/43093.png) | 29 24 26 21 | LXF |
-| [25](triple-torque-s25.png) | 2 × [32054](../cad/32054.png), 1 × [32524_0](../cad-parts/32524_0.png), 1 × [32270_0](../cad-parts/32270_0.png) | 28 23 25 43 | LXF |
+| [24](triple-torque-s24.png) | 2 × [32054](../cad/32054.png), 2 × [43093](../cad/43093.png) | 29 24 26 21 | Adjusted |
+| [25](triple-torque-s25.png) | 2 × [32054](../cad/32054.png), 1 × [32524_0](../cad-parts/32524_0.png), 1 × [32270_0](../cad-parts/32270_0.png) | 28 23 25 43 | Adjusted |
 | [26](triple-torque-s26.png) | 1 × [3705_0](../cad-parts/3705_0.png) | 44 | Adjusted |
 | [27](triple-torque-s27.png) | 1 × [41897](../cad/41897.png), 1 × [56908](../cad/56908.png) | 98 97 | LXF |
 | [28](triple-torque-s28.png) | 1 × [32123a](../cad/32123a.png) | 99 | LXF |

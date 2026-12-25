@@ -17,10 +17,10 @@
 
 ## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#discovery-frame}
 
-[[Pin the two large motors to the frame. Match the red wheel hubs and leave a blue pin projecting at each side.]{lang="en"}
-[Fest de to store motorene til rammen med pinner. Plasser de røde hjulnavene rett overfor hverandre. La en blå pinne stikke ut på hver side.]{lang="nb"}
-[Закрепите два больших мотора на раме. Выровняйте красные ступицы колёс. С каждой стороны должен выступать один синий штифт.]{lang="ru"}
-[Befestige die beiden großen Motoren am Rahmen. Richte die roten Radnaben aufeinander aus. Auf jeder Seite steht ein blauer Stift heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="103 60 496 186" data-build="511 66 656 191"}
+[[Pin the two large motors to the frame and line up the red wheel hubs. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out.]{lang="en"}
+[Fest de to store motorene til rammen med pinner, og plasser de røde hjulnavene rett overfor hverandre. På hver side stikker du den runde enden av en blå akselpinne inn i den hule enden av den røde pinnen som vist på detaljbildet. Den blå akselenden skal stikke ut.]{lang="nb"}
+[Закрепите два больших мотора на раме и выровняйте красные ступицы колёс. С каждой стороны вставьте круглый конец синего штифта с осью в полый конец красного штифта, как на крупном плане. Синий конец с осью должен выступать наружу.]{lang="ru"}
+[Befestige die beiden großen Motoren am Rahmen und richte die roten Radnaben aufeinander aus. Stecke auf jeder Seite das runde Ende eines blauen Achsstifts in das hohle Ende des roten Stifts wie in der Detailansicht. Das blaue Achsende steht heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="103 60 496 186" data-build="511 66 656 191"}
 
 [[Add the long axle and one white angled beam beside the motor. Keep the other end of the axle clear.]{lang="en"}
 [Sett inn den lange akslingen og en hvit vinkelbjelke ved motoren. La den andre enden av akslingen være fri.]{lang="nb"}

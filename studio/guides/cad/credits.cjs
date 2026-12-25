@@ -12,6 +12,8 @@ const designs={
   'triple-torque':['David Luders','TripleTorqueBattlebot.lxf'],
   'droidbot-2':[brothers+' (instructions by XCode Monks)','droidbot2instructions.pdf#page=138'],
   'droidbot-jr':[brothers+' (instructions by Anderson Harayashiki Moreira)','DroidJR.pdf'],
+  sambot:['Anderson Harayashiki Moreira','SamBot.pdf'],
+  'im-possible-too':['Stu Nicholls','impossible-too.pdf'],
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
   'nxt-camp-bot':['Sam Last','campbotNXT.lxf'],

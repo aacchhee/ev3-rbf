@@ -42,9 +42,11 @@ Rebuild using the [rendering instructions](../cad/README.md), [camera and step t
 
 [Original page 3](enterprise/page-3.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=3) · [Four languages](_enterprise.qmd#L20) · parts 592×180, build 294×292
 
-Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end. **Check** — Both red hubs face out. There are two red stops and one projecting blue pin per side.
+Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out. **Check** — Both red hubs face out. Page 3 shows two red stop pins per side, one sleeved over the round end of a projecting blue axle pin.
 
 4 × [32054](cad/32054.png), 2 × [43093](cad/43093.png), 2 × [95658](cad/95658.png), 1 × [64178](cad/64178.png) · [Assembly](cad/enterprise-1.png) · camera `y` · added `1 52 54 55 56 57 58 59 80`
+
+- [Detail 1](cad/enterprise-1-d1.png) · camera `a` · `54 55 56`
 
 ### enterprise 2
 
@@ -256,9 +258,11 @@ For the dual version, fit a second colour sensor at the same height. Use ports 1
 
 [Original page 3](discovery/page-3.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=3) · [Four languages](_discovery.qmd#L20) · parts 786×252, build 290×250
 
-Pin the two large motors to the frame. Match the red wheel hubs and leave a blue pin projecting at each side. **Check** — Looking underneath, both hub ends line up, with a short blue pin on either side of the lower frame.
+Pin the two large motors to the frame and line up the red wheel hubs. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out. **Check** — Both wheel hubs line up. Page 3 shows the round end of each blue axle pin inside the hollow red stop pin, with the blue axle end out.
 
 4 × [32054](cad/32054.png), 2 × [43093](cad/43093.png), 1 × [64178](cad/64178.png), 2 × [95658](cad/95658.png) · [Assembly](cad/discovery-1.png) · camera `u` · added `6 8 104 105 106 120 121 122 129`
+
+- [Detail 1](cad/discovery-1-d1.png) · camera `d` · `104 105 120`
 
 ### discovery 2
 
