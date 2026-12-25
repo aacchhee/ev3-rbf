@@ -48,9 +48,12 @@ Seven NXT designs use an EV3 conversion. For the
 chassis, add a range sensor or compare two color readings with
 `python -m examples discovery-dual --csv simulated-stripe.csv`.
 
+Run `python -m examples robotsquare` for [12 Home bonus models](ROBOTSQUARE.md).
+Try `python -m examples rac3r --keys 1 --steps` to preview rack steering.
+
 ## Explore the examples offline
 
-Start with `python -m examples` for the [catalog of 81 scenarios](examples/README.md).
+Start with `python -m examples` for the [catalog of 90 scenarios](examples/README.md).
 Each runs in memory with simulated inputs. These commands never connect
 to a brick.
 

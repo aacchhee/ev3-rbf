@@ -1,6 +1,7 @@
 """Brick controls. The visual sound and guitar exercises deliberately stay silent."""
 
 from robot import brick_lesson
+from robotsquare import El3ctricGuitar
 
 
 @brick_lesson
@@ -121,7 +122,7 @@ def signals(robot):
     robot.wait(1)
 
 
-@brick_lesson
+@brick_lesson(robot=El3ctricGuitar)
 def guitar(robot):
     """Silent fret indicator. Read proximity, light the LED on a touch and save the gesture."""
     for _ in range(10):
