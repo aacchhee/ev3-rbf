@@ -24,7 +24,7 @@ Insert two black pins upright in the long frame. Fit the white elbows on the sid
 
 ### 3 · [LEGO pp. 8-12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=8)
 
-Fit the battery. Insert the grey and long blue side pins. Plug 35 cm into 1 and 25 cm into 3. Tilt the EV3 forward between two upright 11-hole beams.
+Fit the battery. Insert the grey and long blue side pins. Plug 35 cm into 1 and 25 cm into 3. Tilt the EV3 forward between two upright 11-hole beams. The tilt is estimated. Check both pins enter the same side holes on the EV3.
 
 1 × white `95646c01` · 1 × light grey `3673` · 1 × blue `6558` · 2 × light grey `32525`
 
@@ -66,7 +66,7 @@ Close the rollers with a second rail and its cross block. Pin a seven-hole tie u
 
 ### 8 · [LEGO pp. 28-31](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=28)
 
-Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve.
+Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve. Gear phase is estimated. Check that each knob sits between two knobs of the other wheel.
 
 1 × white `32009` · 2 × dark grey `87083` · 2 × black `32184` · 1 × black `2780` · 1 × light grey `60485` · 2 × black `32072` · 1 × light grey `32073` · 1 × red `59443` · 2 × yellow `32123a`
 
@@ -82,7 +82,7 @@ Lock the rear T-beam with two red pins and a bush. Add the four-pin block and wh
 
 ### 10 · [LEGO pp. 36-37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=36)
 
-Slide the red hub onto the long shaft, then fit the two large grey gears side by side at the exposed end.
+Slide the red hub onto the long shaft, then fit the two large grey gears side by side at the exposed end. The support angle is approximate. Check the shaft enters the hub without bending the frame.
 
 1 × light grey `95658` · 2 × dark grey `32498`
 
@@ -90,7 +90,7 @@ Slide the red hub onto the long shaft, then fit the two large grey gears side by
 
 ### 11 · [LEGO pp. 38-40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=38)
 
-Slide the touch sensor onto the 10L cross axle with its button toward the belt. Add the front white upright, tooth and grey L-brace. Leave the cable socket accessible.
+Slide the touch sensor onto the 10L cross axle with its button toward the belt. Add the front white upright, tooth and grey L-brace. Leave the cable socket accessible. The pivot angle is estimated. Check that the button can move without rubbing the rail.
 
 1 × black `3737` · 1 × light grey `95648` · 1 × white `32009` · 1 × white `41669` · 1 × light grey `32526` · 2 × blue `6558` · 2 × black `2780`
 
@@ -132,7 +132,7 @@ Join the two ends at the rear bridge. Make two spacers from 3L axles and red sto
 
 ### 16 · [LEGO pp. 57-61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=57)
 
-Fit two nine-hole feet to the front frame with dark grey blocks. Press onto the blue pins. Swing the feet back and tie them with the two 8L axles and thin beams. Connect touch to 1 and the large motor to D with 50 cm.
+Fit two nine-hole feet to the front frame with dark grey blocks. Press onto the blue pins. Swing the feet back and tie them with the two 8L axles and thin beams. Connect touch to 1 and the large motor to D with 50 cm. The lower ties are inferred. Check both feet lie flat and neither cable crosses a sprocket.
 
 1 × light grey `64179` · 2 × light grey `40490` · 2 × dark grey `42003` · 2 × blue `43093` · 4 × black `2780` · 2 × black `32449` · 2 × black `3707`
 
@@ -158,7 +158,7 @@ Pin a bent grey beam on either side of the motor. Slide the black coupling betwe
 
 ### 19 · [LEGO pp. 69-74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=69)
 
-Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links.
+Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links. The crank position is inferred. Check that the two black links stay parallel and clear of the bushes.
 
 2 × light grey `40490` · 2 × black `2780` · 4 × red `32054` · 2 × light grey `6590` · 2 × yellow `32123a` · 2 × black `33299a` · 1 × light grey `32073` · 1 × light grey `60485` · 1 × light grey `62462`
 
@@ -182,7 +182,7 @@ Start a five-hole post with two black and two long blue pins. Add the elbow bloc
 
 ### 22 · [LEGO pp. 85-90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=85)
 
-Make a mirrored post. Put the grey connectors on the inside first, then the black T outside. Fit both posts with their feet pointing down.
+Make a mirrored post. Put the grey connectors on the inside first, then the black T outside. Fit both posts with their feet pointing down. The lower mounts are inferred. Check both posts reach the same height before seating the pins.
 
 1 × light grey `32316` · 2 × blue `6558` · 2 × black `2780` · 1 × black `32291` · 1 × dark grey `42003` · 1 × red `32062` · 1 × black `60484` · 1 × light grey `63869` · 1 × light grey `4519` · 2 × light grey `6536`
 
@@ -232,7 +232,7 @@ Brace the mouth with one thin triangle below and a pair above. Make the upper st
 
 ### 28 · [LEGO pp. 106-110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=106)
 
-Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre.
+Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre. The panel spacing is estimated. Check a sample can slide between the guides without catching.
 
 2 × light grey `87082` · 2 × blue `6558` · 2 × light grey `6536` · 1 × black `87086` · 1 × black `64682` · 1 × black `87080` · 1 × black `64392`
 
@@ -240,7 +240,7 @@ Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide p
 
 ### 29 · [LEGO pp. 111-114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm.
+Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm. Belt tension is unverified. Check engagement at both ends and clearance below the outlet. Keep leads outside the moving loop.
 
 43 × black `57518`
 

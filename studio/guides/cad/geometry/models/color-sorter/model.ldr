@@ -50,7 +50,7 @@
 1 1 -90 100 -260 1 0 0 0 -1 0 0 0 -1 43093.dat
 1 71 0 40 -100 0 0 -1 -1 0 0 0 1 0 64179.dat
 0 STEP
-0 // Fit the battery. Insert the grey and long blue side pins. Plug 35 cm into 1 and 25 cm into 3. Tilt the EV3 forward between two upright 11-hole beams.
+0 // Fit the battery. Insert the grey and long blue side pins. Plug 35 cm into 1 and 25 cm into 3. Tilt the EV3 forward between two upright 11-hole beams. The tilt is estimated. Check both pins enter the same side holes on the EV3.
 1 15 0 -64 -212 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 95646c01.dat
 1 71 90 -100 -260 -1 0 0 0 -1 0 0 0 1 3673.dat
 1 1 -100 -100 -260 -1 0 0 0 -1 0 0 0 1 6558.dat
@@ -108,7 +108,7 @@
 1 1 340 0 -80 0 0 -1 0 -1 0 -1 0 0 6558.dat
 1 0 340 80 -90 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve.
+0 // Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve. Gear phase is estimated. Check that each knob sits between two knobs of the other wheel.
 1 15 340 -60 -100 1 0 0 0 0 -1 0 1 0 32009.dat
 1 72 340 -20 -130 0 0 1 0 -1 0 1 0 0 87083.dat
 1 72 340 20 -130 0 0 1 0 -1 0 1 0 0 87083.dat
@@ -136,12 +136,12 @@
 1 0 370 0 -160 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 1 360 0 -200 1 0 0 0 -1 0 0 0 -1 6558.dat
 0 STEP
-0 // Slide the red hub onto the long shaft, then fit the two large grey gears side by side at the exposed end.
+0 // Slide the red hub onto the long shaft, then fit the two large grey gears side by side at the exposed end. The support angle is approximate. Check the shaft enters the hub without bending the frame.
 1 71 420 0 -140 1 0 0 0 -1 0 0 0 -1 95658.dat
 1 72 460 0 -140 0 0 -1 0 1 0 1 0 0 32498.dat
 1 72 480 0 -140 0 0 -1 0 1 0 1 0 0 32498.dat
 0 STEP
-0 // Slide the touch sensor onto the 10L cross axle with its button toward the belt. Add the front white upright, tooth and grey L-brace. Leave the cable socket accessible.
+0 // Slide the touch sensor onto the 10L cross axle with its button toward the belt. Add the front white upright, tooth and grey L-brace. Leave the cable socket accessible. The pivot angle is estimated. Check that the button can move without rubbing the rail.
 1 0 420 -60 10 0 0 1 0 1 0 -1 0 0 3737.dat
 1 71 400 -60 -80 0 0 1 0 1 0 -1 0 0 95648.dat
 1 15 340 -60 100 1 0 0 0 0 -1 0 1 0 32009.dat
@@ -208,7 +208,7 @@
 1 1 60 0 80 0 0 1 0 -1 0 1 0 0 6558.dat
 1 1 -60 0 80 0 0 1 0 -1 0 1 0 0 6558.dat
 0 STEP
-0 // Fit two nine-hole feet to the front frame with dark grey blocks. Press onto the blue pins. Swing the feet back and tie them with the two 8L axles and thin beams. Connect touch to 1 and the large motor to D with 50 cm.
+0 // Fit two nine-hole feet to the front frame with dark grey blocks. Press onto the blue pins. Swing the feet back and tie them with the two 8L axles and thin beams. Connect touch to 1 and the large motor to D with 50 cm. The lower ties are inferred. Check both feet lie flat and neither cable crosses a sprocket.
 1 71 0 40 100 0 0 -1 -1 0 0 0 1 0 64179.dat
 1 71 60 100 0 0 -1 0 1 0 0 0 0 1 40490.dat
 1 72 40 100 80 0 0 1 -1 0 0 0 -1 0 42003.dat
@@ -253,7 +253,7 @@
 1 19 140 -101.6 73.2 -1 0 0 0 -1 0 0 0 1 6587.dat
 1 0 180 -101.6 73.2 0 0 -1 0 1 0 1 0 0 32034.dat
 0 STEP
-0 // Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links.
+0 // Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links. The crank position is inferred. Check that the two black links stay parallel and clear of the bushes.
 1 71 240 -100 -40 0 -1 0 0 0 1 -1 0 0 40490.dat
 1 0 250 -40 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 4 240 -160 -40 -1 0 0 0 -1 0 0 0 1 32054.dat
@@ -306,7 +306,7 @@
 1 71 240 -80 60 0 0 1 -1 0 0 0 -1 0 6536.dat
 1 71 240 -40 60 0 0 1 -1 0 0 0 -1 0 6536.dat
 0 STEP
-0 // Make a mirrored post. Put the grey connectors on the inside first, then the black T outside. Fit both posts with their feet pointing down.
+0 // Make a mirrored post. Put the grey connectors on the inside first, then the black T outside. Fit both posts with their feet pointing down. The lower mounts are inferred. Check both posts reach the same height before seating the pins.
 1 71 100 -40 60 0 -1 0 0 0 1 -1 0 0 32316.dat
 1 1 100 -80 60 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 1 100 -40 60 -1 0 0 0 -1 0 0 0 1 6558.dat
@@ -391,7 +391,7 @@
 1 1 150 -276 -96 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 1 150 -288 -112 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre.
+0 // Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre. The panel spacing is estimated. Check a sample can slide between the guides without catching.
 1 71 240 -156 64 0 -1 0 0.8 0 0.6 -0.6 0 0.8 87082.dat
 1 1 240 -168 48 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 71 240 -172 76 0 0 -1 0.8 -0.6 0 -0.6 -0.8 0 6536.dat
@@ -403,7 +403,7 @@
 1 0 120 -160 92 1 0 0 0 -0.8 -0.6 0 0.6 -0.8 87080.dat
 1 0 120 -208 28 1 0 0 0 -0.8 -0.6 0 0.6 -0.8 64392.dat
 0 STEP
-0 // Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm.
+0 // Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm. Belt tension is unverified. Check engagement at both ends and clearance below the outlet. Keep leads outside the moving loop.
 1 0 300 -48.5410197 0 0 0 1 0 1 0 -1 0 0 57518.dat
 1 0 60 -48.5410197 0 0 0 1 0 1 0 -1 0 0 57518.dat
 1 0 30 -48.5410197 0 0 0 1 0 1 0 -1 0 0 57518.dat
