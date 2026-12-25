@@ -45,11 +45,11 @@
 0 // Push a 6L axle into each orange hub from outside, flush inside. Follow with one bush per side. Seat both knobby tyres on their rims and slide on until the inner hubs touch the bushes. Check equal gaps.
 1 0 -170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
 1 71 -180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -211 -10 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 71 -211 -10 60 0 0 -1 0 1 0 1 0 0 56145.dat
 1 0 -211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
 1 0 170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
 1 71 180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 211 -10 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 71 211 -10 60 0 0 1 0 1 0 -1 0 0 56145.dat
 1 0 211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
 0 STEP
 0 // Push a double pin into the front two top holes per side. Facing the four sockets, put ultrasound on your left and sound on your right, both facing you. Check that both orange rings clear the case.

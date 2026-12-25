@@ -94,7 +94,7 @@ stage(page(10, 11, 12), [.7, -.43, 1],
 for s in sides:
     put(3706, black, s*170, -10, 60)
     put(3713, grey, s*180, -10, 60, 'Zyx')
-    put(56145, grey, s*211, -10, 60, 'zyX' if s == 1 else 'Zyx')
+    put(56145, grey, s*211, -10, 60, 'Zyx' if s == 1 else 'zyX')
     put(55976, black, s*211, -10, 60, 'Zyx')
 
 stage(page(13, 14), [-.64, -.58, 1],
