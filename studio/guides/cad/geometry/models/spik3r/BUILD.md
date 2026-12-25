@@ -84,11 +84,11 @@ Make the magazine cap separately. Pass a long pin through the red connector and 
 
 ### 10
 
-Join the two red blocks with a 3L axle. Fit the magazine and clip it to the launcher.
+Join the two red blocks with a 3L axle. Fit the magazine and clip it to the launcher. Centre the 3L axle so both red blocks sit against the grey connector.
 
 [LEGO pp. 21-22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=21) · 2 × red `32184` · 1 × grey `4519` · 1 × grey `32039` · 1 × black `53550`
 
-![Join the two red blocks with a 3L axle. Fit the magazine and clip it to the launcher.](steps/spik3r-10.png)
+![Join the two red blocks with a 3L axle. Fit the magazine and clip it to the launcher. Centre the 3L axle so both red blocks sit against the grey connector.](steps/spik3r-10.png)
 
 ### 11
 
@@ -190,11 +190,13 @@ Make four upper arms. Each 7L beam carries two pins, a red connector and a ball 
 
 ### 23
 
-Fit tyres to both outer pulleys. Add the short cranks with opposite offsets as shown in the two insets.
+![Crank up](crank-1.png) ![Crank down](crank-2.png)
+
+Fit tyres to both outer pulleys. Add the short cranks with opposite offsets as shown in the two insets. Point one round hole straight up and the other straight down.
 
 [LEGO pp. 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=44) · 2 × grey `4185a` · 2 × rubber black `2815` · 2 × black `74695`
 
-![Fit tyres to both outer pulleys. Add the short cranks with opposite offsets as shown in the two insets.](steps/spik3r-23.png)
+![Fit tyres to both outer pulleys. Add the short cranks with opposite offsets as shown in the two insets. Point one round hole straight up and the other straight down.](steps/spik3r-23.png)
 
 ## Legs and body
 
@@ -256,19 +258,21 @@ Make three more outer legs. Insert a short axle at each outer pivot and fit all 
 
 ### 31
 
-Fit two ball ends to the red cross block. Pin it to one crank and snap the long links onto the front and rear balls.
+Fit two ball ends to the red cross block. Pin it to one crank and snap the long links onto the front and rear balls. Use the upper crank hole first. The two long links run on the same side of the chassis.
 
 [LEGO pp. 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × grey `3673` · 1 × red `32184` · 2 × grey `2736` · 2 × black `32293`
 
-![Fit two ball ends to the red cross block. Pin it to one crank and snap the long links onto the front and rear balls.](steps/spik3r-31.png)
+![Fit two ball ends to the red cross block. Pin it to one crank and snap the long links onto the front and rear balls. Use the upper crank hole first. The two long links run on the same side of the chassis.](steps/spik3r-31.png)
 
 ### 32
 
-Repeat on the other crank. Check all four outer sockets from above. Keep the cable between the rails.
+![Four walking links from above](links.png)
+
+Repeat on the other crank. Check all four outer sockets from above. Keep the cable between the rails. Use the lower crank hole and put the two links on the remaining side.
 
 [LEGO pp. 58-59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × grey `3673` · 1 × red `32184` · 2 × grey `2736` · 2 × black `32293`
 
-![Repeat on the other crank. Check all four outer sockets from above. Keep the cable between the rails.](steps/spik3r-32.png)
+![Repeat on the other crank. Check all four outer sockets from above. Keep the cable between the rails. Use the lower crank hole and put the two links on the remaining side.](steps/spik3r-32.png)
 
 ### 33
 
@@ -280,21 +284,21 @@ Attach two 5L braces with red stop pins at their tips. Connect a 25 cm cable to 
 
 ### 34
 
-Lower the tail and EV3 onto the four supports and press in the red pins. Connect the medium motor to A and the walking motor to B. Fit the rear white panels.
+Lower the tail and EV3 onto the four supports and press in the red pins. Connect the medium motor to A and the walking motor to B. Fit the rear white panels. The two rear pins enter the frame and the front pair enters the EV3.
 
 [LEGO pp. 62-63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=62) · 1 × white `64391` · 1 × white `64683`
 
-![Lower the tail and EV3 onto the four supports and press in the red pins. Connect the medium motor to A and the walking motor to B. Fit the rear white panels.](steps/spik3r-34.png)
+![Lower the tail and EV3 onto the four supports and press in the red pins. Connect the medium motor to A and the walking motor to B. Fit the rear white panels. The two rear pins enter the frame and the front pair enters the EV3.](steps/spik3r-34.png)
 
 ### 35
 
 ![Inner face and pins](pins-35.png)
 
-Join panels 4 and 5 around a black 3L beam with two long pins. Use three black pins to attach them to the brick, long tip forwards.
+Join panels 4 and 5 around a black 3L beam with two long pins. Use three black pins to attach them to the brick, long tip forwards. Use the end holes of the black beam. Leave the middle hole of the long panel’s three side holes free.
 
 [LEGO pp. 64-65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=64) · 1 × black `32523` · 2 × blue `6558` · 1 × white `64391` · 1 × white `64681` · 3 × black `2780`
 
-![Join panels 4 and 5 around a black 3L beam with two long pins. Use three black pins to attach them to the brick, long tip forwards.](steps/spik3r-35.png)
+![Join panels 4 and 5 around a black 3L beam with two long pins. Use three black pins to attach them to the brick, long tip forwards. Use the end holes of the black beam. Leave the middle hole of the long panel’s three side holes free.](steps/spik3r-35.png)
 
 ### 36
 

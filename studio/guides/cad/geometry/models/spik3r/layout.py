@@ -3,6 +3,7 @@
 Original LDraw assembly by Philippe Hurbain [Philo]. Changes in AUDIT.md.
 https://library.ldraw.org/omr/sets/1018 · https://creativecommons.org/licenses/by/2.0/
 """
+from math import hypot, sqrt
 from pathlib import Path
 import sys
 
@@ -19,7 +20,55 @@ def read():
             index, col, *data, name = line.split()
             xyz = list(map(float, data))
             section[int(index)] = (name, int(col), Vec(*xyz[:3]), *[Vec(*xyz[i::3]) for i in (3, 4, 5)])
+    close_links(records["body"])
+    # The first ball bears on the jaws. Preserve the guide path in this pose
+    # and give successive 16.5 mm balls their nominal centre spacing.
+    tail = records["tail"]
+    prev = tail[62][2]
+    for i in (68, 69):
+        pid, col, point, *basis = tail[i]
+        prev += (point-prev).unit()*41.25
+        tail[i] = pid, col, prev, *basis
     return records
+
+
+def close_links(body):
+    """Solve p.59 in the horizontal plane without stretching any link.
+
+    Keep the two opposed crank pins and the four tan pivots fixed. A 6628
+    ball is 10 LDU behind its pin origin and a 2736 ball is 12 LDU behind
+    its axle origin. Their centres are eight holes apart on a 32293.
+    """
+    for i, (leg, axle, link) in enumerate(((120, 116, 132), (119, 115, 131),
+                                           (117, 113, 125), (118, 114, 126))):
+        lower, upper = 60+3*i, 72+5*i
+        pivot = body[lower][2] - 40*Y
+        start = body[link][2]
+        offset = start - pivot
+        planar = offset - offset.y*Y
+        d = hypot(*planar)
+        along = (40**2 + d**2 - (160**2-offset.y**2))/(2*d)
+        side = -1 if i < 2 else 1
+        n = Y.cross(planar).unit()
+        if side*n.x < 0:
+            n = -n
+        radial = planar.unit()*along + n*sqrt(40**2-along**2)
+        former = body[upper+3][2] - 10*Y - pivot
+        a, b = former.unit(), radial.unit()
+        c = sum(x*y for x,y in zip(a,b))
+        s = a.cross(b).y
+
+        def rotate(v):
+            return Vec(c*v.x+s*v.z, v.y, c*v.z-s*v.x)
+
+        # Rotate the whole output arm including its blades as a single unit.
+        for idx in (*range(lower, lower+3), *range(upper, upper+5), axle, leg):
+            pid, col, point, *basis = body[idx]
+            body[idx] = pid, col, pivot + rotate(point-pivot), *map(rotate, basis)
+        pid, col, _, _, up, _ = body[link]
+        z = (pivot+radial-start).unit()
+        x = up.cross(z).unit()
+        body[link] = pid, col, start, x, z.cross(x), z
 
 
 class Frame:
