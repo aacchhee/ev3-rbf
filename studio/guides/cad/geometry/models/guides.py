@@ -76,6 +76,20 @@ def document(key):
     return "\n".join(lines) + "\n", jobs
 
 
+def meshes(prepare, ids, prefix):
+    """Add the local third-party sensor envelope to the standard parts library."""
+    prepare.geometry(ids - {"sugoeyes"}, prefix=prefix)
+    if "sugoeyes" in ids:
+        file = prepare.BUILD / (prefix+"cad.json")
+        data = json.loads(file.read_text(encoding="utf8"))
+        board = HERE / "simple-sugo/sugoeyes.dat"
+        panels = [line for line in board.read_text(encoding="ascii").splitlines() if line.startswith("4 ")]
+        if not panels or any(len(line.split()) != 14 for line in panels):
+            raise ValueError("Invalid SumoEyes housing")
+        data["sugoeyes.dat"] = panels
+        file.write_text(json.dumps(data), encoding="utf8")
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("models", nargs="*", help="Model folder(s). Default: all.")
@@ -91,7 +105,7 @@ def main():
         sys.path.insert(0, str(HERE.parents[1]))
         import prepare
         prepare.BUILD = args.render.resolve()
-        prepare.geometry({part[0] for job in jobs for part in job[2]}, prefix="gallery-")
+        meshes(prepare, {part[0] for job in jobs for part in job[2]}, prefix="gallery-")
         subprocess.run(["node", str(HERE / "render.cjs"), str(prepare.BUILD / "gallery-cad.json")],
                        input=json.dumps(jobs), text=True, check=True)
     for path, *_ in jobs:
