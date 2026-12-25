@@ -17,10 +17,10 @@
 
 ## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#enterprise-frame}
 
-[[Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end.]{lang="en"}
-[Fest de to store motorene til den rektangulære rammen med pinner. De røde navene skal vende utover og kabelkontaktene mot samme ende.]{lang="nb"}
-[Закрепите два больших мотора на прямоугольной раме штифтами. Красные ступицы должны смотреть наружу, а разъёмы для кабелей — в одну сторону.]{lang="ru"}
-[Befestige die beiden großen Motoren mit Stiften am rechteckigen Rahmen. Die roten Naben zeigen nach außen, die Kabelbuchsen zum selben Ende.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="110 87 406 177" data-build="465 54 612 200"}
+[[Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out.]{lang="en"}
+[Fest de to store motorene til den rektangulære rammen med pinner. De røde navene skal vende utover og kabelkontaktene mot samme ende. På hver side stikker du den runde enden av en blå akselpinne inn i den hule enden av den røde pinnen som vist på detaljbildet. Den blå akselenden skal stikke ut.]{lang="nb"}
+[Закрепите два больших мотора на прямоугольной раме штифтами. Красные ступицы должны смотреть наружу, а разъёмы для кабелей — в одну сторону. С каждой стороны вставьте круглый конец синего штифта с осью в полый конец красного штифта, как на крупном плане. Синий конец с осью должен выступать наружу.]{lang="ru"}
+[Befestige die beiden großen Motoren mit Stiften am rechteckigen Rahmen. Die roten Naben zeigen nach außen, die Kabelbuchsen zum selben Ende. Stecke auf jeder Seite das runde Ende eines blauen Achsstifts in das hohle Ende des roten Stifts wie in der Detailansicht. Das blaue Achsende steht heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="110 87 406 177" data-build="465 54 612 200"}
 
 [[Fix the short black beam to the frame with two black pins. Leave the two blue pins pointing out.]{lang="en"}
 [Fest den korte svarte bjelken til rammen med to svarte pinner. La de to blå pinnene peke utover.]{lang="nb"}
