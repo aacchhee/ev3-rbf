@@ -10,7 +10,6 @@
     "3023": "~Moved to 3023b",
     "3028": "Plate  6 x 12",
     "3029": "Plate  4 x 12",
-    "3034": "Plate  2 x  8",
     "3035": "Plate  4 x  8",
     "3036": "Plate  6 x  8",
     "3068b": "Tile  2 x  2 with Groove",
@@ -52,9 +51,7 @@
     "43093": "Technic Axle Pin with Friction",
     "44309": "Tyre 22/ 30 x 30 ZR",
     "4477": "Plate  1 x 10",
-    "4519": "Technic Axle  3",
     "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
-    "55013": "Technic Axle  8 with Stop",
     "56145": "Wheel Rim 20 x 30 with  6 Dual Spokes and External Ribs",
     "60484": "Technic Beam  3 x  3 T-shaped",
     "63864": "Tile  1 x  3",
@@ -63,7 +60,6 @@
     "6558": "Technic Pin Long with Friction and Slot",
     "6636": "Tile  1 x  6",
     "87082": "Technic Pin Long with Pin Hole Type 1",
-    "87083": "Technic Axle  4 with Stop",
     "95646": "Electric Mindstorms EV3",
     "95650": "Electric Mindstorms EV3 Colour Sensor",
     "95654": "Electric Mindstorms EV3 Infrared Sensor",
@@ -73,9 +69,12 @@
   "details": [
     "steps/luuma-reference-04-detail.png",
     "steps/luuma-reference-05-detail.png",
+    "steps/luuma-reference-07-detail.png",
     "steps/luuma-reference-09-detail.png",
+    "steps/luuma-reference-10-detail.png",
     "steps/luuma-reference-11-detail.png",
     "steps/luuma-reference-18-detail.png",
+    "steps/luuma-reference-20-detail.png",
     "steps/luuma-reference-23-detail.png"
   ]
 }

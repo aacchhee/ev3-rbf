@@ -19,6 +19,9 @@ rz = {"x": "Zyx", "X": "zyX", "y": "xZy", "Y": "xzY", "z": "xyz", "Z": "XyZ"}
 
 
 def place(pid, color, x, h, z, axes="xyz"):
+    # The moving deck uses the half-stud centres of the two base frames.
+    if len(notes) in (6,7,8,9,13,14,15):
+        x += .5
     part(rows, pid, color, 20*x, -20*h, 20*z, axes)
 
 
@@ -88,201 +91,205 @@ for s in sides:
 place(48989,71,-7.5,0,0,"yzx")
 
 core("13–15", """
-Lay a 15L beam along each long side with the holes facing out. Align the centre holes. Pin the beams through the frame side holes two pitches either side of each frame centre. Keep the bottom holes clear for the later red rails.
-Legg en 15L-bjelke langs hver langside med hullene ut. Rett inn midten. Fest gjennom sidehullene to hullavstander på hver side av rammesentrene. Hold bunnhullene åpne for de røde skinnene.
-Приложите с каждой стороны по 15L отверстиями наружу. Совместите середины. Закрепите в боковых отверстиях на два шага в обе стороны от центра каждой рамы. Оставьте нижние отверстия под красные рейки.
-Lege außen je einen 15L-Träger mit den Löchern nach außen an. Richte die Mitten aus. Befestige ihn an den seitlichen Löchern zwei Raster beiderseits jeder Rahmenmitte. Halte die unteren Löcher für die roten Schienen frei.
+Centre the two 15L rails along the long edges. Join each with four pins. Use two blue 3L pins at the front left through the frame. Let them project one pitch inside for the uprights in step 6.
+Sentrer begge 15L langs langsidene og fest hver med fire pinner. Bruk to blå 3L foran til venstre gjennom rammen. La dem stikke ett hull inn for stolpene i trinn 6.
+Выровняйте две балки 15L по длинным сторонам и закрепите каждую четырьмя штифтами. Спереди слева пропустите два синих 3L сквозь раму. Выпустите их на шаг внутрь для стоек шага 6.
+Zentriere beide 15L an den Längsseiten und befestige jede mit vier Stiften. Stecke vorne links zwei blaue 3L durch den Rahmen. Lass sie für die Stützen in Schritt 6 eine Noppe nach innen ragen.
 """, back)
 for s in sides:
     beam(15,.5,0,3*s)
     for x in (-5.5,-1.5,1.5,5.5):
-        pin(x,0,2.5*s,"z")
+        if s<0 and x<0:
+            pin(x,0,-2,"z",6558)
+        else:
+            pin(x,0,2.5*s,"z")
 
 core("9–11", """
-Assemble four wheels, spokes outward. Push each 6L axle through its hub with a red bush inside and a yellow half bush against the outer rim. Press on the tyres with all four sidewalls seated evenly.
-Bygg fire hjul med eikene ut. Skyv hver 6L-aksel gjennom navet med rød hylse innenfor og gul halv hylse mot ytre felg. Trykk på dekkene med jevne sidevegger.
-Соберите четыре колеса спицами наружу. Вставьте ось 6L через ступицу, с красной втулкой внутри и жёлтой полувтулкой снаружи. Наденьте шины и проверьте равномерную посадку.
-Baue vier Räder mit Speichen nach außen. Schiebe je eine 6L durch die Nabe mit roter Buchse innen und gelber Halbbuchse am äußeren Felgenrand. Ziehe die Reifen gleichmäßig auf.
+Fit tyres to all four rims with the spokes out. Slide a yellow half bush then a red bush onto each 6L from the inside. Follow with the hub and another half bush. Leave two pitches of shaft inboard and one outboard.
+Sett dekk på alle fire felger med eikene ut. Skyv en gul halv bøssing og en rød bøssing på hver 6L innenfra, så navet og en gul halv bøssing. La to lengder stå fri inne og én ute.
+Наденьте шины, спицы наружу. На каждую ось 6L изнутри поставьте жёлтую полувтулку, красную втулку, ступицу и ещё полувтулку. Оставьте два шага оси внутри и один снаружи.
+Setze die Reifen mit den Speichen nach außen auf. Schiebe von innen eine gelbe Halbbuchse und eine rote Buchse auf jede 6L, dann die Nabe und eine weitere Halbbuchse. Lass innen zwei Noppen und außen eine frei.
 """, (.9,-1,-.7),3)
 for s in sides:
     for z in (-6,6):
-        wheel(12*s,0,z,s)
-        axle(6,12*s,0,z)
-        bush(11.5*s,0,z)
-        bush(13.25*s,0,z,half=True)
+        wheel(11.5*s,0,z,s)
+        axle(6,11*s,0,z)
+        bush(10.25*s,0,z,half=True)
+        bush(11*s,0,z)
+        bush(12.75*s,0,z,half=True)
 
 core("10–11", """
-Pass the shafts through holes 2 and 14 of each inner 15L. Fit the outer 13L over the free ends. Stack the 5L and 3L spacers on the grey eyes at the middle. Check the inner rails are parallel before joining the frame.
-Tre akslene gjennom hull 2 og 14 i hver indre 15L. Sett ytre 13L på de frie endene. Stable 5L og 3L på de grå øynene i midten. Sjekk at de indre skinnene er parallelle.
-Проденьте оси через отверстия 2 и 14 внутренних балок 15L. Наденьте наружные 13L на концы. Закрепите 5L и 3L на серых проушинах в центре. Внутренние рейки должны быть параллельны.
-Führe die Achsen durch Loch 2 und 14 der inneren 15L. Stecke die äußeren 13L auf die freien Enden. Staple 5L und 3L auf die grauen Ösen in der Mitte. Prüfe parallele Innenschienen.
+Fit the grey connectors in holes 6 and 10 of the inner 15L. Stack the 5L and 3L across their ends. Pass the wheel axles through holes 2 and 14 in both 15L rails. Tie the outer rail to the stack with two blue 3L pins and a black centre pin.
+Sett grå koblinger i hull 6 og 10 i indre 15L. Legg 5L og 3L over endene. Før hjulakslene gjennom hull 2 og 14 i begge 15L. Fest ytre bjelke med to blå 3L og én svart pinne i midten.
+Вставьте серые соединители в отверстия 6 и 10 внутренней балки 15L. Наберите на них 5L и 3L. Пропустите оси через отверстия 2 и 14 обеих балок 15L. Скрепите наружную балку двумя синими 3L и чёрным штифтом посередине.
+Stecke graue Verbinder in Loch 6 und 10 der inneren 15L. Setze die 5L und 3L darüber. Führe die Radachsen durch Loch 2 und 14 beider 15L. Befestige die äußere Schiene mit zwei blauen 3L und einem schwarzen Mittelstift.
 """, (.55,-1,-1),3)
 for s in sides:
-    beam(15,10*s,0,0,"Yxz")
-    beam(13,14*s,0,0,"Yxz")
-    beam(5,12*s,0,0,"Yxz")
-    beam(3,13*s,0,0,"Yxz")
+    beam(15,9.5*s,0,0,"Yxz")
+    beam(15,13.5*s,0,0,"Yxz")
+    beam(5,11.5*s,0,0,"Yxz")
+    beam(3,12.5*s,0,0,"Yxz")
     for z in (-2,2):
-        place(87082,71,11*s,0,z,"xZy")
+        place(87082,71,10.5*s,0,z,"xZy")
     for z in (-1,1):
-        pin(12.5*s,0,z)
-    pin(13.5*s,0,0)
+        pin(12.5*s,0,z,"x",6558)
+    pin(13*s,0,0)
 
 core("17–23", """
-Slide both wheel units onto the end connectors. Add the drive motor beside the rear right wheel, output facing right. Extend its axle into the red output before tightening the supports. Check the opposite wheels can turn independently.
-Skyv hjulenhetene på endefestene. Monter drivmotoren ved høyre bakhjul med utgang mot høyre. Før akselen inn i det røde navet før støttene festes. Sjekk at de andre hjulene kan rotere uavhengig.
-Надвиньте колёсные узлы на торцы. У правого заднего колеса установите мотор выходом вправо. Введите ось в красный выход до фиксации опор. Остальные колёса должны свободно вращаться.
-Schiebe die Radeinheiten auf die Endverbinder. Setze den Fahrmotor ans rechte Hinterrad, Abtrieb nach rechts. Schiebe die Achse vor dem Befestigen ins rote Rad. Prüfe die anderen Räder auf unabhängigen Lauf.
+Pin the ends of each 7L to holes 5 and 11 of an inner rail, then press the middle onto the grey frame pins. Insert the rear right shaft one pitch into D. Pin both T supports to the motor, feet down. Pin the inner foot to the rear rail. Check all wheels turn.
+Fest endene på hver 7L i hull 5 og 11 i indre bjelke. Trykk midten på rammepinnene. Før høyre bakaksel ett hull inn i D. Fest begge T-støttene til motoren med foten ned, så indre fot til bakbjelken. Sjekk at alle hjul går rundt.
+Прикрепите концы каждой 7L к отверстиям 5 и 11 внутренней балки и наденьте середину на штифты рамы. Введите правую заднюю ось на шаг в D. Закрепите обе Т-опоры на моторе ножками вниз, внутреннюю ножку на задней балке. Проверьте вращение колёс.
+Befestige die Enden jeder 7L an Loch 5 und 11 der Innenschiene. Drücke die Mitte auf die Rahmenstifte. Stecke die rechte Hinterachse eine Noppe in D. Befestige beide T-Stützen mit dem Fuß unten am Motor und den inneren Fuß an der hinteren Schiene. Prüfe alle Räder.
 """,back)
 place(99455,15,9,0,6,"ZYX")
 for s in sides:
-    beam(3,9*s,0,0,"Yxz")
-    for z in (-1,1):
-        pin(9.5*s,0,z)
-place(60484,0,6.5,2,4,"xzY")
-place(60484,0,6.5,2,8,"xzY")
+    beam(7,8.5*s,0,0,"Yxz")
+    for z in (-3,3):
+        pin(9*s,0,z)
+place(60484,0,6.5,0,4,"xzY")
+place(60484,0,6.5,0,8,"xzY")
 for x in (5.5,7.5):
     pin(x,2,4.5,"z")
     pin(x,2,7.5,"z")
-pin(6.5,1.5,3,"Y",43093)
+pin(6.5,0,3.5,"z")
 
 core("13–16", """
-Stand the 7L and 9L uprights inside the left frame, separated by three pitches. Face the shorter one forward. Pin the long bent arms to the foot with their tips extending left. Use a grey 3L axle through the low cross holes, blue pins through the round holes. Match the pivot heights.
-Sett 7L og 9L opp i venstre ramme med tre hullavstanders mellomrom. Den korte vender forover. Fest de bøyde armene i foten med endene til venstre. Tre en grå 3L-aksel gjennom nederste krysshull og blå tapper gjennom runde hull. Begge øvre dreiepunkter skal ha samme høyde.
-Установите стойки 7L и 9L внутри левой рамы с интервалом три шага, короткую вперёд. Прикрепите гнутые балки к основанию концами влево. Через нижние крестовые отверстия проденьте серую ось 3L, через круглые — синие штифты. Совместите верхние шарниры по высоте.
-Stelle 7L und 9L im Abstand von drei Rastern in den linken Rahmen, den kürzeren nach vorn. Stecke die geknickten Arme mit den Enden nach links an den Fuß. Schiebe eine graue 3L-Achse durch die unteren Kreuzlöcher und blaue Stifte durch runde Löcher. Beide oberen Drehpunkte müssen gleich hoch sein.
+For this alternate arm support, stand the two 9L uprights on the projecting blue pins, four pitches apart. Span their third and fifth holes with 5L ties. Leave the upper left hole for the long pin in step 7.
+Sett de to 9L-stolpene på de utstikkende blå pinnene med fire hulls avstand. I denne varianten binder to 5L sammen tredje og femte hull. La øvre venstre hull stå åpent til trinn 7.
+Для этого варианта опоры наденьте две стойки 9L на выступающие синие штифты на расстоянии четырёх шагов. Соедините третьи и пятые отверстия балками 5L. Слева вверху оставьте отверстие под длинный штифт шага 7.
+Setze für diese Armvariante zwei 9L im Abstand von vier Noppen auf die blauen Stifte. Verbinde das dritte und fünfte Loch mit je einer 5L. Lass das Loch links oben für den langen Stift in Schritt 7 frei.
 """)
-beam(7,-5,3,-1,"Xzy")
-beam(9,-2,4,-1,"Xzy")
-for z in (-2,0):
-    place(32009,0,-2,5,z,"yzx")
-axle(3,-2,1,-1,"z")
-pin(-5,5,-1,"z",6558)
-beam(3,-2,1,1,"Xzy")
-axle(4,-2,2,-2,"Z")
-pin(-4,5,-1,"z",6558)
+for x in (-6,-2):
+    beam(9,x,4,-1,"Xzy")
+for h in (2,4):
+    beam(5,-4,h,-2)
+    pin(-2,h,-1.5,"z")
+pin(-6,2,-1.5,"z")
 
 core("16–19", """
-Feed the long stop axle from behind at the fourth hole of the tall upright. Add the short link and L brace toward the left. Fit one free grey pin through each moving eye. Check the arm can swing without clamping the bearing.
-Før den lange stoppakselen bakfra gjennom fjerde hull i den høye stolpen. Sett kort ledd og L-støtte til venstre. Sett en glatt grå pinne i hvert bevegelig øye. Armen skal kunne svinge fritt.
-Вставьте длинную ось с упором сзади в четвёртое отверстие высокой стойки. Установите короткое звено и уголок влево. Вставьте гладкие серые штифты в шарниры. Рычаг должен качаться без зажима.
-Führe die lange Anschlagachse von hinten durchs vierte Loch des hohen Pfostens. Setze das kurze Glied und die L-Stütze nach links. Verwende glatte graue Stifte in den beweglichen Augen. Der Arm muss frei schwenken.
+Fasten the two 7L braces behind the left upright. Put the tan axle pin into its top hole with the cross end in the short L, toe up. Join the next hole left to one end of the 5L rod. Put the smooth 3L pin through its other end and the centre of the upright 3L spacer.
+Fest to 7L bak venstre stolpe. Sett den beige akselpinnen øverst med kryssenden i den korte L-en, tå opp. Fest neste hull til venstre til enden av 5L-stangen. Før glatt 3L gjennom motsatt ende og midten av det stående 3L-mellomstykket.
+Прикрепите две распорки 7L за левой стойкой. В верхнее отверстие вставьте бежевый штифт крестовым концом в короткий уголок, выступом вверх. Свяжите соседнее отверстие слева с концом тяги 5L. Гладкий 3L пройдёт через другой конец и середину вертикальной 3L.
+Setze zwei 7L hinter die linke Stütze. Stecke den beigen Achsstift oben mit dem Kreuzende in den kurzen Winkel, Spitze nach oben. Verbinde das nächste Loch links mit der 5L-Stange. Führe den glatten 3L durch das andere Ende und die Mitte der senkrechten 3L.
 """,back)
-axle(8,-2,3,0,"z")
-place(32526,0,-9,6,-1,"xZy")
-beam(7,-5,3,1)
-beam(7,-5,7,1)
-for h in (3,7):
-    pin(-5,h,.5,"z",3673)
-    pin(-8,h,1.5,"z",3673)
-    beam(5,-6,h,2)
-    pin(-4,h,1.5,"z")
-beam(7,-2,4,2,"Xzy")
-for h in (2,6):
-    pin(-2,h,1.5,"z")
+# One-stud input and follower cranks with a four-pitch connecting rod.
+place(32140,0,-6,8,0,"YzX")
+pin(-6,8,-.5,"z",3749)
+beam(5,-5,8,1)
+pin(-7,8,.5,"z",3673)
+beam(3,-3,8,2,"Xzy")
+pin(-3,8,2,"z",32556)
+for h in (4,6):
+    beam(7,-6,h,0)
+    pin(-9,h,.5,"z")
+pin(-6,4,-1,"z",6558)
+pin(-6,6,-.5,"z")
 
 core("17–19", """
-Mount the large arm motor with the cable socket to the left and its red hub high. Seat the rear lugs on the tall end support. Insert smooth pivot pins through the top links and sight along them for parallelism.
-Monter den store armmotoren med kontakten mot venstre og rødt nav høyt. Fest bakre ører på endestøtten. Sett glatte pinner i toppleddene og sjekk at de er parallelle.
-Закрепите большой мотор рычага разъёмом влево и красной ступицей вверх. Посадите задние ушки на торцевую опору. Вставьте гладкие штифты в верхние звенья и проверьте параллельность.
-Montiere den großen Armmotor mit der Buchse links und der roten Nabe oben. Befestige die hinteren Laschen an der Endstütze. Setze glatte Gelenkstifte in die oberen Glieder und prüfe die parallele Ausrichtung.
+Fit the large L to the left ends of the braces. Place C behind it with the socket left. Bridge the rear mounting holes with a 9L and the front holes with a 3L. Insert the rod pin into the red hub one pitch left of centre. Turn by hand until the short L rises.
+Fest stor L til venstre på avstiverne. Plasser C bak med kontakten mot venstre. Koble bakre festehull med 9L og fremre med 3L. Sett stangpinnen i rødt nav ett hull til venstre for sentrum. Drei for hånd til kort L løftes.
+Установите большой уголок на левые концы распорок. Разместите за ним C разъёмом влево. Свяжите задние отверстия балкой 9L, передние балкой 3L. Вставьте штифт тяги в красную ступицу на шаг левее центра. Вручную поднимите короткий уголок поворотом ступицы.
+Befestige den großen Winkel links an den Streben. Setze C mit der Buchse nach links dahinter. Verbinde die hinteren Löcher mit der 9L und die vorderen mit der 3L. Stecke den Stangenstift ein Loch links der Nabenmitte ein. Drehe von Hand, bis der kurze Winkel steigt.
 """,back)
 place(95658,15,-2,8,4,"zYx")
 place(32526,0,-9,4,1,"XZY")
-place(60484,0,-9,0,3,"xzY")
+beam(3,-10,8,2)
 for x in (-11,-9):
-    pin(x,8,2.5,"z")
+    pin(x,8,2,"z",6558)
     pin(x,8,5.5,"z")
-beam(9,-6,8,6)
-pin(-2,8,5.5,"z",43093)
+beam(9,-7,8,6)
 
 core("20–23", """
-Place the second large motor lower, hub pointing toward the back and socket right. Bridge the two motors at the rear with the 13L. Leave the lower hub free to retract the switch carriage. Check the plugs remain accessible.
-Plasser den andre store motoren lavere, med nav bakover og kontakt mot høyre. Bind motorene sammen bak med 13L. Hold nedre nav fritt for brytervognen. Sjekk tilgang til kontaktene.
-Второй большой мотор поставьте ниже, ступицей назад и разъёмом вправо. Соедините моторы сзади балкой 13L. Оставьте нижнюю ступицу свободной для отвода переключателя. Проверьте доступ к разъёмам.
-Setze den zweiten großen Motor tiefer, Nabe hinten, Buchse rechts. Verbinde beide Motoren hinten mit dem 13L. Lass die untere Nabe für den Schalterrückzug frei. Prüfe den Zugang zu den Buchsen.
+Set B lower with the socket right. Pin the 3L spacer and inverted T to the upper lugs. Join the T to C’s rear beam with a 13L. Fit the L and 5L to the right lugs. Let both blue pins project forward for step 10.
+Plasser B lavere med kontakten mot høyre. Fest 3L og omvendt T på øvre ører. Koble T til bakbjelken på C med en 13L. Fest L og 5L til høyre ører. La begge blå pinner stikke fram til trinn 10.
+Установите B ниже, разъёмом вправо. Прикрепите 3L и перевёрнутую Т-деталь к верхним ушкам. Свяжите её с задней балкой C через 13L. К правым ушкам прикрепите уголок и 5L. Два синих штифта выпустите вперёд для шага 10.
+Setze B tiefer, Buchse nach rechts. Befestige 3L und umgedrehtes T an den oberen Laschen. Verbinde das T über eine 13L mit dem hinteren Träger von C. Setze Winkel und 5L an die rechten Laschen. Lass beide blauen Stifte für Schritt 10 vorn überstehen.
 """,back)
 place(95658,15,1,4,4,"zyX")
 beam(13,0,8,7)
-for x in (-4,-1):
+for x in (-5,-3):
     pin(x,8,6.5,"z")
 for x in (3,5):
     pin(x,7,5,"z",6558)
-place(32526,0,8,0,2,"xzY")
+place(32526,0,8,4,2,"yzx")
+place(60484,0,4,9,6,"Xzy")
+beam(3,4,7,5)
+pin(4,8,6.5,"z")
 for x in (8,10):
-    pin(x,4,2.5,"z")
+    pin(x,4,2,"z",6558)
     pin(x,4,5.5,"z")
 beam(5,9,4,6)
-pin(10,0,3.5,"z",43093)
+pin(12,2,2.5,"z")
+
 
 core("24–30", """
-Build the sensor tower on the right end beam. Lock the angled stay at its lowest axle eye, then add the 7L and L uprights, holes facing forward. Insert the red stop pins from outside. Check that the wheel still clears the lower bracket.
-Bygg sensortårnet på høyre endebjelke. Lås skråstøtten i nederste akselhull og sett på 7L og L-stolper med hullene frem. Sett røde stoppeplugger utenfra. Sjekk klaringen til hjulet.
-Постройте башню датчиков справа. Зафиксируйте наклонную опору в нижнем осевом отверстии, добавьте 7L и уголки отверстиями вперёд. Введите красные фиксаторы снаружи. Колесо не должно цеплять кронштейн.
-Baue den Sensorturm rechts auf. Sichere die Schrägstütze im untersten Achsloch. Setze 7L und Winkel mit Löchern nach vorn an. Stecke die roten Stifte von außen ein. Das Rad muss frei bleiben.
+Press the bent stay onto the two blue pins. Key the red blocks into holes 6 and 10 of the outer right rail with blue axle pins. Bridge them to the 3L and 5L ties. Stand the rear 7L upright. Lay the other 7L flat over the two grey connector eyes.
+Trykk vinkelstøtten på de blå pinnene. Fest de røde klossene i hull 6 og 10 i ytre høyre bjelke med blå akselpinner. Koble til 3L og 5L. Reis bakre 7L og legg den andre flatt over de to grå koblingene.
+Наденьте гнутую балку на синие штифты. Прикрепите красные блоки синими полуосями к отверстиям 6 и 10 правой наружной балки. Свяжите их с 3L и 5L. Заднюю 7L поставьте вертикально, другую положите на два серых соединителя.
+Drücke die Winkelstrebe auf die blauen Stifte. Setze rote Blöcke mit blauen Achsstiften in Loch 6 und 10 der rechten Außenschiene. Verbinde sie mit 3L und 5L. Stelle die hintere 7L aufrecht. Lege die zweite 7L flach über die beiden grauen Verbinder.
 """)
-place(32009,0,15,4,1,"yzx")
-beam(7,13,3,3,"Xzy")
-place(32526,0,11,1,-1,"YZx")
-beam(3,14,5,-2,"Xzy")
-beam(9,11,3,-3)
+place(32009,0,14.5,4,1,"yzx")
+beam(7,13.5,4,2,"Xzy")
 for z in (-2,2):
-    place(42003,4,15,1,z,"XYz")
-    pin(15,1,z*.75,"z")
-for z in (-3,3):
-    pin(14,0,z,"X",32054)
-pin(15,2,0,"Z",6558)
-pin(11,3,-2,"z",6558)
+    place(42003,4,14.5,1,z,"XYz")
+    pin(14,0,z,"x",43093)
+    beam(5,12.5,2,1.5*z)
+    beam(3,13.5,1,1.5*z)
+    for h in (1,2):
+        if z>0:
+            pin(14.5,h,2,"z",6558)
+            pin(13.5,h,2.5,"z")
+        else:
+            pin(14.5,h,-2.5,"z")
+for x in (10.5,11.5):
+    place(87082,71,x,2,-2,"yzx")
+    pin(x,2,-2.5,"z")
+beam(3,11.5,1,-2,"Zyx")
+beam(7,8.5,3,-2,"Zyx")
 
 core("28–31", """
-Put the colour sensor on the horizontal shelf facing left toward the lower red flag. Turn the IR eyes upward beside the right edge. Check the two sight lines separately. The IR window will be in the roof.
-Sett fargesensoren på hyllen mot det nedre røde flagget til venstre. Vend IR-øynene opp ved høyre kant. Sjekk begge siktlinjene separat. IR-vinduet kommer i taket.
-Направьте датчик цвета с полки влево на нижний красный флажок. Разверните ИК-датчик вверх у правого края. Проверьте оба направления отдельно. В крыше будет окно для ИК-датчика.
-Richte den Farbsensor auf der Ablage nach links zur unteren roten Fahne. Drehe die IR-Augen am rechten Rand nach oben. Prüfe beide Sichtlinien einzeln. Das IR-Fenster kommt in den Deckel.
+Hang the colour sensor below the shelf with vertical pins two pitches apart. The lens faces left, level with the red flag. Pin the IR sensor to the upright with its eyes toward the roof. Check the two sight lines separately.
+Heng fargesensoren under hyllen med loddrette pinner to hull fra hverandre. Linsen vender til venstre i høyde med det røde flagget. Fest IR til stolpen med øynene opp. Sjekk begge siktlinjene hver for seg.
+Подвесьте датчик цвета под полкой на двух вертикальных штифтах через два шага. Линза смотрит влево на уровне красного флажка. Закрепите ИК-датчик на стойке глазами вверх. Проверьте оба направления отдельно.
+Hänge den Farbsensor mit zwei senkrechten Stiften im Abstand von zwei Noppen unter den Träger. Die Linse zeigt nach links auf Höhe der roten Fahne. Setze den IR-Sensor mit den Augen nach oben an die Stütze. Prüfe beide Sichtlinien einzeln.
 """)
-place(95650,15,10,4,-2,"Zyx")
+place(95650,15,8.5,2,-2,"YZx")
 place(95654,15,13.5,5,0,"ZXy")
-for x in (9,11):
-    pin(x,4,-2.5,"z")
+for x in (7.5,9.5):
+    pin(x,2.5,-2,"Y")
 for h in (4,6):
-    pin(14,h,2.5,"z")
-
-pin(14,3,-2,"Z",32054)
+    pin(13.5,h,1.5,"z")
 
 core("31–32", """
-Fit the 5 × 11 frame flat in front for the controller. Run the upper 13L and lower 9L links left from the switch end. Bush the short axle at the upper joint on both sides. Leave room for the lid to lift.
-Sett 5 × 11-rammen flatt foran til styreenheten. La øvre 13L og nedre 9L gå mot venstre fra bryteren. Sett halvforinger på begge sider av kortakselen i øvre ledd. La lokket ha løfterom.
-Положите спереди раму 5 × 11 для блока. От переключателя проведите влево верхнюю 13L и нижнюю 9L. Поставьте полувтулки по обе стороны верхней короткой оси. Оставьте место для подъёма крышки.
-Lege den 5 × 11-Rahmen vorn für den EV3 flach ein. Führe oben 13L und unten 9L vom Schalter nach links. Sichere die kurze Achse beidseitig mit Halbbuchsen. Lass Raum für die Klappe.
+Pin the flat 5 × 11 frame in front for the EV3. Place the 3L spacer against the right upright. Pivot the 13L above the 9L with smooth pins through the spacer. The two free right ends must stay two pitches apart.
+Fest den flate rammen 5 × 11 foran for EV3. Legg 3L mot høyre stolpe. Heng 13L over 9L på glatte pinner gjennom mellomstykket. Hold to hulls avstand mellom de frie endene til høyre.
+Спереди закрепите плоскую раму 5 × 11 для EV3. Приложите 3L к правой стойке. Подвесьте 13L над 9L на гладких штифтах через 3L. Расстояние между свободными правыми концами должно составлять два шага.
+Stecke den flachen Rahmen 5 × 11 vorn für den EV3 an. Lege die 3L an die rechte Stütze. Lagere die 13L über der 9L mit glatten Stiften durch die 3L. Halte zwei Noppen Abstand zwischen den freien rechten Enden.
 """,(.4,-1,-1))
 place(64178,71,.5,0,-6,"Zyx")
 for x in (-3.5,4.5):
     pin(x,0,-3.5,"z")
-beam(13,-6,8,-3)
-beam(9,-4,6,-3)
-place(48989,71,-11,6,-2,"Yxz")
-axle(2,-1,8,-3,"z")
-for z in (-3.75,-2.25):
-    bush(-1,8,z,"z",True)
-for x in (-11,-9):
-    pin(x,8,-2.5,"z")
-pin(-5,6,-2.5,"z")
+beam(13,-5.5,8,-3)
+beam(9,-3.5,6,-3)
+beam(3,-1.5,7,-2,"Xzy")
+for h in (6,8):
+    pin(-1.5,h,-2,"z",32556)
 
 core("4–5", """
-Make a red toggle with two straight No. 2 connectors joined by a 2L axle. Add the short sleeve above and the elbow below on the remaining axles. Put the tiny grey wheel on a tan pivot. Let the elbow point toward the colour lens.
-Lag en rød spak av to rette nr. 2-koblinger og en 2L-aksel. Sett den korte hylsen øverst og vinkelen nederst på de andre akslene. Sett det lille grå hjulet på en lysebrun tapp. Vinkelen peker mot fargelinsen.
-Соедините две прямые красные муфты № 2 осью 2L. На остальных осях добавьте короткую муфту сверху и уголок снизу. Поставьте малый серый диск на бежевый штифт. Уголок направлен к датчику цвета.
-Baue den roten Hebel aus zwei geraden Verbindern Nr. 2 und einer 2L-Achse. Montiere die kurze Muffe oben und den Winkel unten auf die anderen Achsen. Setze die kleine graue Felge auf einen beigen Stift. Der Winkel zeigt zum Farbsensor.
+Build the toggle with a red 2L axle between each pair of sleeves. Point the lower elbow right. Slide the tan pivot through the lower straight sleeve, then the grey wheel. Keep one pitch free for the bearing.
+Bygg spaken med én rød 2L-aksel mellom hvert par hylser. Vend nedre vinkel mot høyre. Sett beige pinne gjennom nedre rette hylse og deretter det grå hjulet. La ett hull stå fritt for lageret.
+Соедините каждую пару красных муфт осью 2L. Нижнее колено направьте вправо. Проденьте бежевый штифт через нижнюю прямую муфту и серое колёсико. Оставьте один шаг для опоры.
+Verbinde je zwei rote Hülsen mit einer 2L-Achse. Richte den unteren Winkel nach rechts. Stecke den beigen Stift durch die untere gerade Hülse und das graue Rad. Lass eine Noppe für die Lagerung frei.
 """, front,13)
-# 14 degrees from upright in this study. The elbow is below the pivot.
-theta = radians(14)
+# The elbow faces the colour lens, eight degrees toward the far stop.
+theta = radians(8)
 def toggle(pid,col,h,orient):
     a=cos(theta)
     b=sin(theta)
     old=basis(orient)
     mat=(*(a*x-b*y for x,y in zip(old[:3],old[3:6])),
          *(b*x+a*y for x,y in zip(old[:3],old[3:6])),*old[6:])
-    place(pid,col,2+h*b,5+h*a,0,mat)
+    place(pid,col,3+h*b,5+h*a,0,mat)
 
 
 for h in (0,3):
@@ -291,38 +298,38 @@ toggle(32013,4,6,"ZxY")
 toggle(32014,4,-3,"ZXy")
 for h in (1.5,4.5):
     toggle(32062,4,h,"Yxz")
-toggle(4519,71,-1.5,"Yxz")
-place(42610,71,2,5,1)
-pin(2,5,0,"z",32556)
+toggle(32062,4,-1.5,"Yxz")
+place(42610,71,3,5,1)
+pin(3,5,0,"z",32556)
 
 
 core("6–8", """
-Frame the lever between the two short L pieces. Run the 5L across the front with two blue pins at its ends. Add the lower support and check the flag can rock freely around the tan pivot.
-Sett spaken mellom to korte L-stykker. Legg 5L foran med blå tapper i endene. Sett på den nedre støtten og sjekk at flagget vipper fritt rundt den lysebrune tappen.
-Зажмите рычаг между короткими уголками. Спереди поставьте 5L с синими штифтами по краям. Добавьте нижнюю опору и проверьте свободное качание флажка на бежевом шарнире.
-Setze den Hebel zwischen die kurzen Winkel. Befestige den 5L vorn mit zwei blauen Stiften an den Enden. Ergänze die untere Stütze. Die Fahne soll frei um den hellbraunen Stift kippen.
+Seat the pivot in the middle hole of the lower 5L. Fit one short L at each end using blue axle pins, toes out. Tie the tops with the second 5L. Pin the large L behind them with its short arm down on the left. Check the wheel turns.
+Sett dreiepinnen i midten av nedre 5L. Fest korte L-er i endene med blå akselpinner, tærne ut. Koble toppene med den andre 5L. Sett stor L bak med kort arm ned til venstre. Sjekk hjulet.
+Вставьте ось в центр нижней балки 5L. Синими полуосями прикрепите к концам малые уголки выступами наружу. Свяжите их сверху второй 5L. Сзади установите большой уголок коротким плечом вниз слева. Проверьте вращение колёсика.
+Stecke den Drehstift ins mittlere Loch der unteren 5L. Setze die kurzen Winkel mit blauen Achsstiften an beide Enden, Spitzen nach außen. Verbinde sie oben mit der zweiten 5L. Befestige den großen Winkel hinten, kurzer Arm links unten. Prüfe das Rad.
 """,(.6,-.65,-1),13)
-place(32140,0,1,5,-1,"xzY")
-place(32140,0,1,8,1,"Xzy")
-place(32526,0,5,4,-1,"XZY")
-beam(5,3,8,-2)
-beam(3,2,5,-2)
+beam(5,3,5,-1)
+beam(5,3,8,-1)
+place(32140,0,1,5,0,"XZY")
+place(32140,0,5,5,0,"xzY")
+place(32526,0,5,7,1,"yZX")
 for x in (1,5):
-    pin(x,8,-1,"z",6558)
-pin(1,5,-1.5,"z",43093)
-pin(3,5,-1.5,"z")
+    pin(x,5,-.5,"z",43093)
+    pin(x,7,.5,"z")
+pin(5,8,-.5,"z")
 
 core("33", """
-Hang the switch module from the front links. Seat the top pivot first, then the lower link. Couple the back L to the hole one pitch above the low motor axle with the blue 3L. Slide the frame by hand. Compare the two end positions with the sensor lens before fitting the EV3.
-Heng brytermodulen på de fremre leddene. Sett i øvre tapp før nedre arm. Koble bakre L til hullet rett over nedre motoraksel med blå 3L. Skyv rammen for hånd og sammenlign endestillingene med sensoren før EV3 monteres.
-Подвесьте узел к передним тягам. Сначала установите верхний шарнир, затем нижнюю тягу. Соедините задний уголок с отверстием на шаг выше оси нижнего мотора синим 3L. Вручную передвиньте рамку и сравните крайние положения с линзой до установки EV3.
-Hänge den Schalter an die vorderen Streben. Setze erst das obere Gelenk und dann die untere Strebe ein. Verbinde den hinteren Winkel per blauem 3L mit dem Loch direkt über der unteren Motorachse. Verschiebe den Rahmen und prüfe beide Endlagen vor der Linse, bevor du den EV3 einsetzt.
+Connect the right ends of the long links to the last short L using two grey pins. Swing the frame onto the projecting upper corner with a tan 3L. Couple the rear L to the hole one pitch above the centre of B with a second tan 3L. Rock gently before fitting the EV3.
+Koble høyre ender av de lange stengene til siste korte L med to grå pinner. Heng rammen på øvre hjørne med en beige 3L. Koble bakre L til hullet ett hakk over sentrum i B med en ny beige 3L. Vipp forsiktig før EV3 monteres.
+Свяжите правые концы длинных тяг с последним малым уголком двумя серыми штифтами. Подвесьте рамку на верхний выступ бежевым 3L. Вторым бежевым 3L соедините задний уголок с отверстием на шаг выше центра B. Осторожно покачайте до установки EV3.
+Verbinde beide rechten Stangenenden über zwei graue Stifte mit dem letzten kurzen Winkel. Hänge den Rahmen mit einem beigen 3L an der oberen Ecke ein. Verbinde den hinteren Winkel über einen zweiten beigen 3L ein Loch über der Mitte von B. Bewege ihn vorsichtig vor dem Einbau des EV3.
 """)
-place(32140,0,0,5,-2,"XZY")
-pin(0,6,-2.5,"z")
-pin(0,8,-2.5,"z")
-pin(2,8,-2.5,"z")
-pin(1,5,2,"z",6558)
+place(32140,0,0,5,-2,"xzY")
+pin(0,6,-2.5,"z",3673)
+pin(0,8,-2.5,"z",3673)
+pin(1,8,-1,"z",32556)
+pin(1,5,2,"z",32556)
 
 core("34–35", """
 Set the EV3 upright on the projecting grey frame, display outward, numbered sockets right. Turn the core over with support under the motors. Insert two red stop pins through the lower frame into the EV3.
@@ -354,19 +361,21 @@ def brick(pid,x,h,z,turn=False):
 
 
 case("3–9", """
-Clip two socket blocks to each wheel rail, one near each end. Face the studs up and cap each pair of perforated bricks with a 2 × 4. Check the blocks sit level with a straight beam.
-Fest to festegrupper til hver hjulbjelke, én ved hver ende. Vend knottene opp. Dekk hvert par hullklosser med en 2 × 4. Sjekk høyden med en rett bjelke.
-Закрепите два блока на каждой колёсной балке ближе к концам. Шипы направьте вверх. Накройте каждую пару дырчатых кирпичей деталью 2 × 4. Проверьте высоту прямой балкой.
-Befestige zwei Auflagen nahe den Enden jeder Radstrebe. Die Noppen zeigen nach oben. Setze auf jedes Paar Lochsteine einen 2 × 4. Vergleiche die Höhe mit einem geraden Balken.
+At each wheel end use two 3L pins, one either side of the axle, through the rail and both perforated bricks. Cap with a 2 × 4 brick, reinforce underneath and lay a smooth 1 × 8 tile along the outer row, centred above the axle. The four tiles must be level.
+Bruk to 3L ved hvert hjul, én på hver side av akselen, gjennom bjelken og begge hullklossene. Legg 2 × 4 øverst og en plate under. Sentrer en glatt 1 × 8 langs ytre rad over hver aksel. Alle fire skal ligge i samme plan.
+У каждого колеса пропустите два 3L по обе стороны оси через балку и оба кирпича с отверстиями. Накройте кирпичом 2 × 4, укрепите снизу пластиной. По наружному ряду положите гладкую 1 × 8 центром над осью. Все четыре опоры должны быть в одной плоскости.
+Setze an jedem Rad zwei 3L neben der Achse durch Schiene und beide Lochsteine. Lege oben einen 2 × 4 und unten eine Platte an. Zentriere eine glatte 1 × 8-Fliese über der Achse auf der Außenreihe. Prüfe alle vier auf gleiche Höhe.
 """,(.76,-.72,-1))
 for s in sides:
     for k in sides:
-        z=5*k
-        brick(3701,15*s,.5,z,True)
-        brick(3701,16*s,.5,z,True)
-        pin(15*s,0,4*k,"x" if s>0 else "X",6558)
-        brick(3001,15.5*s,1.7,z,True)
-        brick(3022,15.5*s,-.7,6*k)
+        z=6*k
+        brick(3701,14.5*s,.5,z,True)
+        brick(3701,15.5*s,.5,z,True)
+        for q in (5,7):
+            pin(14.5*s,0,q*k,"x" if s>0 else "X",6558)
+        brick(3001,15*s,1.7,z,True)
+        brick(3022,15*s,-.7,6*k)
+        brick(4162,15.5*s,2.1,6*k,True)
 
 case("10–11", """
 Set the chassis aside. Make a separate 16 × 8 hatch. Lay the eight plates with staggered joints. Cover with 32 square tiles, four rows of eight, spanning the joints. Keep all four edges flush.
@@ -384,29 +393,31 @@ for x in range(-16,0,2):
         brick("3068b",x,9.7,z)
 
 case("12–13", """
-Turn over the hatch. Mount two 1 × 8 Technic bricks parallel to its long edges. Join the short L levers and 5L links with smooth pins. Use the round hole at the opposite end from each cross hole for the tan 3L hinge pins. Check the free edge lifts under light pressure.
-Snu luken. Monter to 1 × 8 Technic-klosser langs langsidene. Sett sammen korte L-armer og 5L med glatte tapper. Bruk det runde hullet i motsatt ende av krysshullet til lysebrune 3L-tapper. Sjekk at den frie kanten løftes lett.
-Переверните люк. Вдоль длинных сторон поставьте два кирпича Technic 1 × 8. Гладкими штифтами соедините короткие уголки с 5L. Вставьте бежевые штифты 3L в круглые отверстия на противоположном от крестовых конце. Свободный край должен легко подниматься.
-Drehe die Klappe um. Setze zwei 1 × 8-Lochsteine parallel zu den Längskanten ein. Verbinde kurze Winkel und 5L mit glatten Stiften. Nimm für die hellbraunen 3L-Stifte das Rundloch am Ende gegenüber dem Kreuzloch. Der freie Rand soll sich leicht anheben lassen.
+Under the hatch fit the two 1 × 8 bricks. Use holes 2 and 7 for the L and 5L links, axle pin in the L. Span their free ends with another 5L using smooth 3L pins. The left and right links have three and four pitches between axes. Leave the pins projecting outward.
+Sett to 1 × 8 under luken. Bruk hull 2 og 7 til L og 5L, akselpinnen i L. Koble frie ender med en ny 5L og glatte 3L. Venstre og høyre arm har tre og fire hullavstander mellom aksene. La pinnene stikke ut.
+Под люком поставьте два кирпича 1 × 8. В отверстиях 2 и 7 закрепите уголок и 5L, крестовым концом в уголок. Свяжите свободные концы ещё одной 5L на гладких 3L. Между осями слева три шага, справа четыре. Выпустите штифты наружу.
+Setze beide 1 × 8 unter die Klappe. Verbinde Winkel und 5L in Loch 2 und 7, Kreuzende im Winkel. Verbinde die freien Enden mit einer weiteren 5L und glatten 3L. Die Achsabstände links und rechts betragen drei und vier Noppen. Lass die Stifte außen überstehen.
 """,below,19)
 for s in sides:
-    brick(3702,-12,8.9,1.5*s)
+    brick(3702,-11,8.9,1.5*s)
     place(32140,0,-13,9.2,2.5*s,"yZX")
     beam(5,-10,9.2,2.5*s)
     pin(-13,9.2,2*s,"z" if s>0 else "Z",3749)
-    pin(-10,9.2,2*s,"z",3673)
-    pin(-16,9.2,3.5*s,"z" if s>0 else "Z",32556)
+    pin(-8,9.2,2*s,"z",3673)
+    beam(5,-14,9.2,3.5*s)
+    for x in (-16,-12):
+        pin(x,9.2,3.5*s,"z" if s>0 else "Z",32556)
 
 case("14–16", """
-Work upside down on the fixed roof. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Fit the cross plate along the left edge. Keep exactly 16 × 8 clear for the loose hatch.
-Bygg det faste taket opp ned. Legg en 6 × 12 og en 6 × 6 på hver side av åpningen. Legg tverrplaten til venstre. Hold 16 × 8 ledig til luken.
-Собирайте крышу вверх дном. С каждой стороны проёма положите 6 × 12 и 6 × 6. Замкните левый торец поперечной пластиной. Оставьте проём ровно 16 × 8 для люка.
-Baue das feste Dach kopfüber. Lege auf beiden Seiten der Öffnung jeweils eine 6 × 12 und eine 6 × 6 zusammen. Verbinde sie links mit der Querplatte. Lasse genau 16 × 8 für die Klappe frei.
+Work upside down. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Put a 1 × 8 across the far left edge. This version leaves a 17 × 8 opening so the hatch can shift one pitch toward that edge.
+Arbeid opp ned. Legg 6 × 12 og 6 × 6 sammen på hver side av åpningen. Sett 1 × 8 langs venstre ytterkant. Denne utgaven har en åpning på 17 × 8 så luken kan gli ett hakk mot kanten.
+Работайте вверх дном. Соедините 6 × 12 с 6 × 6 по обе стороны проёма. Вдоль левого края поставьте 1 × 8. В этом варианте проём 17 × 8 позволяет люку сдвигаться на шаг к краю.
+Arbeite kopfüber. Lege je eine 6 × 12 und 6 × 6 neben die Öffnung. Setze eine 1 × 8 an die linke Außenkante. Die Öffnung misst hier 17 × 8, damit die Klappe eine Noppe zur Kante rücken kann.
 """,below,21)
 for s in sides:
     brick(3028,-13,9.3,s*7)
     brick(3958,-4,9.3,s*7)
-brick(3034,-18,9.3,0,True)
+brick(3460,-18.5,9.3,0,True)
 
 case("17–19", """
 Extend right with paired 6 × 8 and 4 × 12 plates. Fill between them as shown. Leave a 3 × 2 slot for the switch and a 2 × 4 window at the right. Check from both faces.
@@ -424,10 +435,10 @@ brick(3020,18,9.3,0,True)
 brick(3710,1.5,9.3,0,True)
 
 case("20–21", """
-Make the roof 38 × 22 with a one-stud strip along front and back. Bridge the joints below with six 2 × 16 plates. Press along every seam before turning it over.
-Utvid taket til 38 × 22 med en smal rad foran og bak. Dekk skjøtene under med seks 2 × 16. Trykk langs alle skjøtene før du snur.
-Доведите крышу до 38 × 22, добавив спереди и сзади полосы шириной в шип. Снизу перекройте стыки шестью 2 × 16. Прижмите все швы перед переворотом.
-Ergänze vorn und hinten je eine Reihe auf 38 × 22. Überbrücke unten die Fugen mit sechs 2 × 16-Platten. Drücke alle Nähte an, bevor du das Dach wendest.
+Complete the 38 × 22 roof with a one-stud strip front and back. Use five 2 × 16 plates underneath. Run two 1 × 8 plates end to end along the left edge to preserve the clearance strip.
+Fullfør taket på 38 × 22 med én rad foran og bak. Bruk fem 2 × 16 under. Legg to 1 × 8 etter hverandre langs venstre kant for å bevare klaringen.
+Завершите крышу 38 × 22 полосками в один ряд спереди и сзади. Снизу поставьте пять пластин 2 × 16. Вдоль левого края положите две 1 × 8 встык, сохранив зазор.
+Ergänze das Dach auf 38 × 22 mit je einer Reihe vorne und hinten. Setze fünf 2 × 16 darunter. Lege links zwei 1 × 8 hintereinander, damit der Spalt frei bleibt.
 """,below,21)
 for s in sides:
     for x in (-15,-7):
@@ -437,7 +448,11 @@ for s in sides:
     brick(4477,14,9.3,s*10.5)
     for x in (-8,8):
         brick(4282,x,8.9,10*s)
-    brick(4282,18*s,8.9,0,True)
+    if s > 0:
+        brick(4282,18,8.9,0,True)
+    else:
+        for z in (-4,4):
+            brick(3460,-18.5,8.9,z,True)
     for z in (-8.5,8.5):
         brick(3023,18*s,8.9,z)
     for x in (-17.5,17.5):
@@ -455,20 +470,21 @@ for s in sides:
     brick(6636,0,9.7,s*10.5)
     for z in (1.5,2.5,3.5):
         brick(63864,3.5,9.7,s*z)
+brick(4162,-18.5,9.7,0,True)
 for x in (1.5,5.5,6.5):
     brick(4162,x,9.7,0,True)
 for x in range(-18,19,2):
     for z in range(-9,10,2):
-        if (abs(z)<4 and (-17<x<-1 or 1<x<7)) or (x==16 and abs(z)<2):
+        if (abs(z)<4 and (-19<x<-1 or 1<x<7)) or (x==16 and abs(z)<2):
             continue
         brick("3068b",x,9.7,z)
 
 
 case("25–27", """
-Turn the roof over again. Lower the hatch into the large opening and capture both pivots beside it with perforated bricks. Frame the perimeter with 28 double-width bricks. Overlap each corner by two studs. Check for rubbing before adding the walls.
-Snu taket igjen. Sett luken i den store åpningen og fest begge hengslene med hullklosser på sidene. Lag ytterrammen med 28 doble klosser. Overlapp hvert hjørne med to knotter. Sjekk at luken ikke subber.
-Снова переверните крышу. Опустите люк в большой проём и закрепите шарниры дырчатыми кирпичами по бокам. Обведите край 28 двойными кирпичами, перекрывая углы на два шипа. Убедитесь, что люк не трёт.
-Wende das Dach erneut. Setze die Klappe in die große Öffnung. Fange die Gelenke seitlich mit Lochsteinen ab. Baue den Rand aus 28 Doppelsteinen mit zwei Noppen Überlappung an den Ecken. Prüfe, ob die Klappe schleift.
+Turn the roof over. Place the hatch flush with the right edge of the opening. Seat each pair of projecting pivots in holes 1 and 5 of a 1 × 8 brick. Anchor these bricks under the roof. Build the wide perimeter course. Lift gently and check both sides move together.
+Snu taket. Legg luken mot åpningens høyre kant. Sett hvert pinnepar i hull 1 og 5 i en 1 × 8. Fest klossene under taket. Bygg det brede kantlaget. Løft forsiktig og sjekk at sidene går likt.
+Переверните крышу. Прижмите люк к правому краю проёма. Вставьте каждую пару штифтов в отверстия 1 и 5 кирпича 1 × 8. Закрепите кирпичи под крышей. Соберите широкий ряд по периметру. Осторожно поднимите люк и проверьте синхронность сторон.
+Drehe das Dach um. Lege die Klappe an die rechte Öffnungskante. Setze beide Stiftpaare in Loch 1 und 5 je eines 1 × 8-Steins. Befestige diese unter dem Dach. Baue die breite Randlage. Hebe vorsichtig an und prüfe den Gleichlauf.
 """,below,19)
 for s in sides:
     brick(3702,-13,8.9,4.5*s)

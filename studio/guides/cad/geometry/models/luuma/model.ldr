@@ -12,10 +12,10 @@
 1 71 150 0 20 1 0 0 0 1 0 0 0 1 87082.dat
 1 71 -150 0 0 0 0 1 1 0 0 0 1 0 48989.dat
 0 STEP
-0 // Lay a 15L beam along each long side with the holes facing out. Align the centre holes. Pin the beams through the frame side holes two pitches either side of each frame centre. Keep the bottom holes clear for the later red rails.
+0 // Centre the two 15L rails along the long edges. Join each with four pins. Use two blue 3L pins at the front left through the frame. Let them project one pitch inside for the uprights in step 6.
 1 0 10 0 -60 0 0 1 1 0 0 0 1 0 32278.dat
-1 0 -110 0 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -30 0 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 -110 0 -40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -30 0 -40 0 0 1 0 -1 0 1 0 0 6558.dat
 1 0 30 0 -50 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 110 0 -50 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 10 0 60 0 0 1 1 0 0 0 1 0 32278.dat
@@ -24,184 +24,190 @@
 1 0 30 0 50 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 110 0 50 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Assemble four wheels, spokes outward. Push each 6L axle through its hub with a red bush inside and a yellow half bush against the outer rim. Press on the tyres with all four sidewalls seated evenly.
-1 0 -240 0 -120 0 0 1 0 1 0 -1 0 0 56145.dat
-1 0 -240 0 -120 0 0 1 0 1 0 -1 0 0 44309.dat
-1 0 -240 0 -120 1 0 0 0 1 0 0 0 1 3706.dat
-1 4 -230 0 -120 0 0 1 0 1 0 -1 0 0 3713.dat
-1 14 -265 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
-1 0 -240 0 120 0 0 1 0 1 0 -1 0 0 56145.dat
-1 0 -240 0 120 0 0 1 0 1 0 -1 0 0 44309.dat
-1 0 -240 0 120 1 0 0 0 1 0 0 0 1 3706.dat
-1 4 -230 0 120 0 0 1 0 1 0 -1 0 0 3713.dat
-1 14 -265 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
-1 0 240 0 -120 0 0 -1 0 1 0 1 0 0 56145.dat
-1 0 240 0 -120 0 0 -1 0 1 0 1 0 0 44309.dat
-1 0 240 0 -120 1 0 0 0 1 0 0 0 1 3706.dat
-1 4 230 0 -120 0 0 1 0 1 0 -1 0 0 3713.dat
-1 14 265 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
-1 0 240 0 120 0 0 -1 0 1 0 1 0 0 56145.dat
-1 0 240 0 120 0 0 -1 0 1 0 1 0 0 44309.dat
-1 0 240 0 120 1 0 0 0 1 0 0 0 1 3706.dat
-1 4 230 0 120 0 0 1 0 1 0 -1 0 0 3713.dat
-1 14 265 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
+0 // Fit tyres to all four rims with the spokes out. Slide a yellow half bush then a red bush onto each 6L from the inside. Follow with the hub and another half bush. Leave two pitches of shaft inboard and one outboard.
+1 0 -230 0 -120 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -230 0 -120 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 -220 0 -120 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -205 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 4 -220 0 -120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -255 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 0 -230 0 120 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -230 0 120 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 -220 0 120 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -205 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 4 -220 0 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -255 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 0 230 0 -120 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 230 0 -120 0 0 -1 0 1 0 1 0 0 44309.dat
+1 0 220 0 -120 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 205 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 4 220 0 -120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 255 0 -120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 0 230 0 120 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 230 0 120 0 0 -1 0 1 0 1 0 0 44309.dat
+1 0 220 0 120 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 205 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 4 220 0 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 255 0 120 0 0 1 0 1 0 -1 0 0 4265c.dat
 0 STEP
-0 // Pass the shafts through holes 2 and 14 of each inner 15L. Fit the outer 13L over the free ends. Stack the 5L and 3L spacers on the grey eyes at the middle. Check the inner rails are parallel before joining the frame.
-1 0 -200 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
-1 0 -280 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
-1 0 -240 0 0 0 1 0 -1 0 0 0 0 1 32316.dat
-1 0 -260 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
-1 71 -220 0 -40 1 0 0 0 0 1 0 -1 0 87082.dat
-1 71 -220 0 40 1 0 0 0 0 1 0 -1 0 87082.dat
-1 0 -250 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -250 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -270 0 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 200 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
-1 0 280 0 0 0 1 0 -1 0 0 0 0 1 41239.dat
-1 0 240 0 0 0 1 0 -1 0 0 0 0 1 32316.dat
-1 0 260 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
-1 71 220 0 -40 1 0 0 0 0 1 0 -1 0 87082.dat
-1 71 220 0 40 1 0 0 0 0 1 0 -1 0 87082.dat
-1 0 250 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 250 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 270 0 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Fit the grey connectors in holes 6 and 10 of the inner 15L. Stack the 5L and 3L across their ends. Pass the wheel axles through holes 2 and 14 in both 15L rails. Tie the outer rail to the stack with two blue 3L pins and a black centre pin.
+1 0 -190 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -270 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -230 0 0 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -250 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 -210 0 -40 1 0 0 0 0 1 0 -1 0 87082.dat
+1 71 -210 0 40 1 0 0 0 0 1 0 -1 0 87082.dat
+1 1 -250 0 -20 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -250 0 20 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -260 0 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 270 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 230 0 0 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 250 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 210 0 -40 1 0 0 0 0 1 0 -1 0 87082.dat
+1 71 210 0 40 1 0 0 0 0 1 0 -1 0 87082.dat
+1 1 250 0 -20 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 250 0 20 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 260 0 0 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Slide both wheel units onto the end connectors. Add the drive motor beside the rear right wheel, output facing right. Extend its axle into the red output before tightening the supports. Check the opposite wheels can turn independently.
+0 // Pin the ends of each 7L to holes 5 and 11 of an inner rail, then press the middle onto the grey frame pins. Insert the rear right shaft one pitch into D. Pin both T supports to the motor, feet down. Pin the inner foot to the rear rail. Check all wheels turn.
 1 15 180 0 120 0 0 -1 0 -1 0 -1 0 0 99455.dat
-1 0 -180 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
-1 0 -190 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -190 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 180 0 0 0 1 0 -1 0 0 0 0 1 32523.dat
-1 0 190 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 190 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 130 -40 80 1 0 0 0 0 -1 0 1 0 60484.dat
-1 0 130 -40 160 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 -170 0 0 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 -180 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -180 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 0 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 180 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 180 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 80 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 130 0 160 1 0 0 0 0 -1 0 1 0 60484.dat
 1 0 110 -40 90 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 110 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 150 -40 90 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 150 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
-1 1 130 -30 60 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 130 0 70 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Stand the 7L and 9L uprights inside the left frame, separated by three pitches. Face the shorter one forward. Pin the long bent arms to the foot with their tips extending left. Use a grey 3L axle through the low cross holes, blue pins through the round holes. Match the pivot heights.
-1 0 -100 -60 -20 -1 0 0 0 0 1 0 1 0 32524.dat
-1 0 -40 -80 -20 -1 0 0 0 0 1 0 1 0 40490.dat
-1 0 -40 -100 -40 0 0 1 1 0 0 0 1 0 32009.dat
-1 0 -40 -100 0 0 0 1 1 0 0 0 1 0 32009.dat
-1 71 -40 -20 -20 0 0 1 0 -1 0 1 0 0 4519.dat
-1 1 -100 -100 -20 0 0 1 0 -1 0 1 0 0 6558.dat
-1 0 -40 -20 20 -1 0 0 0 0 1 0 1 0 32523.dat
-1 72 -40 -40 -40 0 0 1 0 1 0 -1 0 0 87083.dat
-1 1 -80 -100 -20 0 0 1 0 -1 0 1 0 0 6558.dat
+0 // For this alternate arm support, stand the two 9L uprights on the projecting blue pins, four pitches apart. Span their third and fifth holes with 5L ties. Leave the upper left hole for the long pin in step 7.
+1 0 -110 -80 -20 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 -30 -80 -20 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 -70 -40 -40 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -30 -40 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -70 -80 -40 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -30 -80 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -110 -40 -30 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Feed the long stop axle from behind at the fourth hole of the tall upright. Add the short link and L brace toward the left. Fit one free grey pin through each moving eye. Check the arm can swing without clamping the bearing.
-1 72 -40 -60 0 0 0 1 0 -1 0 1 0 0 55013.dat
-1 0 -180 -120 -20 1 0 0 0 0 1 0 -1 0 32526.dat
-1 0 -100 -60 20 0 0 1 1 0 0 0 1 0 32524.dat
-1 0 -100 -140 20 0 0 1 1 0 0 0 1 0 32524.dat
-1 71 -100 -60 10 0 0 1 0 -1 0 1 0 0 3673.dat
-1 71 -160 -60 30 0 0 1 0 -1 0 1 0 0 3673.dat
-1 0 -120 -60 40 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 -80 -60 30 0 0 1 0 -1 0 1 0 0 2780.dat
-1 71 -100 -140 10 0 0 1 0 -1 0 1 0 0 3673.dat
-1 71 -160 -140 30 0 0 1 0 -1 0 1 0 0 3673.dat
-1 0 -120 -140 40 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 -80 -140 30 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -40 -80 40 -1 0 0 0 0 1 0 1 0 32524.dat
-1 0 -40 -40 30 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -40 -120 30 0 0 1 0 -1 0 1 0 0 2780.dat
+0 // Fasten the two 7L braces behind the left upright. Put the tan axle pin into its top hole with the cross end in the short L, toe up. Join the next hole left to one end of the 5L rod. Put the smooth 3L pin through its other end and the centre of the upright 3L spacer.
+1 0 -110 -160 0 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 19 -110 -160 -10 0 0 1 0 -1 0 1 0 0 3749.dat
+1 0 -90 -160 20 0 0 1 1 0 0 0 1 0 32316.dat
+1 71 -130 -160 10 0 0 1 0 -1 0 1 0 0 3673.dat
+1 0 -50 -160 40 -1 0 0 0 0 1 0 1 0 32523.dat
+1 19 -50 -160 40 0 0 1 0 -1 0 1 0 0 32556.dat
+1 0 -110 -80 0 0 0 1 1 0 0 0 1 0 32524.dat
+1 0 -170 -80 10 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -110 -120 0 0 0 1 1 0 0 0 1 0 32524.dat
+1 0 -170 -120 10 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 -110 -80 -20 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 -110 -120 -10 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Mount the large arm motor with the cable socket to the left and its red hub high. Seat the rear lugs on the tall end support. Insert smooth pivot pins through the top links and sight along them for parallelism.
-1 15 -40 -160 80 0 0 1 0 -1 0 1 0 0 95658.dat
-1 0 -180 -80 20 -1 0 0 0 0 -1 0 -1 0 32526.dat
-1 0 -180 0 60 1 0 0 0 0 -1 0 1 0 60484.dat
-1 0 -220 -160 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -220 -160 110 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -180 -160 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -180 -160 110 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -120 -160 120 0 0 1 1 0 0 0 1 0 40490.dat
-1 1 -40 -160 110 0 0 1 0 -1 0 1 0 0 43093.dat
+0 // Fit the large L to the left ends of the braces. Place C behind it with the socket left. Bridge the rear mounting holes with a 9L and the front holes with a 3L. Insert the rod pin into the red hub one pitch left of centre. Turn by hand until the short L rises.
+1 15 -30 -160 80 0 0 1 0 -1 0 1 0 0 95658.dat
+1 0 -170 -80 20 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 0 -190 -160 40 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 -210 -160 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 -210 -160 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 -170 -160 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 -170 -160 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -130 -160 120 0 0 1 1 0 0 0 1 0 40490.dat
 0 STEP
-0 // Place the second large motor lower, hub pointing toward the back and socket right. Bridge the two motors at the rear with the 13L. Leave the lower hub free to retract the switch carriage. Check the plugs remain accessible.
-1 15 20 -80 80 0 0 -1 0 1 0 1 0 0 95658.dat
-1 0 0 -160 140 0 0 1 1 0 0 0 1 0 41239.dat
-1 0 -80 -160 130 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -20 -160 130 0 0 1 0 -1 0 1 0 0 2780.dat
-1 1 60 -140 100 0 0 1 0 -1 0 1 0 0 6558.dat
-1 1 100 -140 100 0 0 1 0 -1 0 1 0 0 6558.dat
-1 0 160 0 40 1 0 0 0 0 -1 0 1 0 32526.dat
-1 0 160 -80 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 160 -80 110 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 200 -80 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 200 -80 110 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 180 -80 120 0 0 1 1 0 0 0 1 0 32316.dat
-1 1 200 0 70 0 0 1 0 -1 0 1 0 0 43093.dat
+0 // Set B lower with the socket right. Pin the 3L spacer and inverted T to the upper lugs. Join the T to C’s rear beam with a 13L. Fit the L and 5L to the right lugs. Let both blue pins project forward for step 10.
+1 15 30 -80 80 0 0 -1 0 1 0 1 0 0 95658.dat
+1 0 10 -160 140 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -90 -160 130 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -50 -160 130 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 70 -140 100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 110 -140 100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 170 -80 40 0 0 1 1 0 0 0 1 0 32526.dat
+1 0 90 -180 120 -1 0 0 0 0 1 0 1 0 60484.dat
+1 0 90 -140 100 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 90 -160 130 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 170 -80 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 170 -80 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 210 -80 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 210 -80 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 190 -80 120 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 250 -40 50 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Build the sensor tower on the right end beam. Lock the angled stay at its lowest axle eye, then add the 7L and L uprights, holes facing forward. Insert the red stop pins from outside. Check that the wheel still clears the lower bracket.
-1 0 300 -80 20 0 0 1 1 0 0 0 1 0 32009.dat
-1 0 260 -60 60 -1 0 0 0 0 1 0 1 0 32524.dat
-1 0 220 -20 -20 0 0 1 -1 0 0 0 -1 0 32526.dat
-1 0 280 -100 -40 -1 0 0 0 0 1 0 1 0 32523.dat
-1 0 220 -60 -60 0 0 1 1 0 0 0 1 0 40490.dat
-1 4 300 -20 -40 -1 0 0 0 -1 0 0 0 1 42003.dat
-1 0 300 -20 -30 0 0 1 0 -1 0 1 0 0 2780.dat
-1 4 300 -20 40 -1 0 0 0 -1 0 0 0 1 42003.dat
-1 0 300 -20 30 0 0 1 0 -1 0 1 0 0 2780.dat
-1 4 280 0 -60 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 4 280 0 60 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 1 300 -40 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 220 -60 -40 0 0 1 0 -1 0 1 0 0 6558.dat
+0 // Press the bent stay onto the two blue pins. Key the red blocks into holes 6 and 10 of the outer right rail with blue axle pins. Bridge them to the 3L and 5L ties. Stand the rear 7L upright. Lay the other 7L flat over the two grey connector eyes.
+1 0 290 -80 20 0 0 1 1 0 0 0 1 0 32009.dat
+1 0 270 -80 40 -1 0 0 0 0 1 0 1 0 32524.dat
+1 4 290 -20 -40 -1 0 0 0 -1 0 0 0 1 42003.dat
+1 1 280 0 -40 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 250 -40 -60 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 270 -20 -60 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 290 -20 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 290 -40 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 4 290 -20 40 -1 0 0 0 -1 0 0 0 1 42003.dat
+1 1 280 0 40 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 250 -40 60 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 270 -20 60 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 290 -20 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 270 -20 50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 290 -40 40 0 0 1 0 -1 0 1 0 0 6558.dat
+1 0 270 -40 50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 71 210 -40 -40 0 0 1 1 0 0 0 1 0 87082.dat
+1 0 210 -40 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 71 230 -40 -40 0 0 1 1 0 0 0 1 0 87082.dat
+1 0 230 -40 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 230 -20 -40 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 170 -60 -40 0 0 1 0 1 0 -1 0 0 32524.dat
 0 STEP
-0 // Put the colour sensor on the horizontal shelf facing left toward the lower red flag. Turn the IR eyes upward beside the right edge. Check the two sight lines separately. The IR window will be in the roof.
-1 15 200 -80 -40 0 0 1 0 1 0 -1 0 0 95650.dat
+0 // Hang the colour sensor below the shelf with vertical pins two pitches apart. The lens faces left, level with the red flag. Pin the IR sensor to the upright with its eyes toward the roof. Check the two sight lines separately.
+1 15 170 -40 -40 0 0 1 -1 0 0 0 -1 0 95650.dat
 1 15 270 -100 0 0 -1 0 0 0 1 -1 0 0 95654.dat
-1 0 180 -80 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 220 -80 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 280 -80 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 280 -120 50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 4 280 -60 -40 0 0 1 0 1 0 -1 0 0 32054.dat
+1 0 150 -50 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 190 -50 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 270 -80 30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 270 -120 30 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Fit the 5 × 11 frame flat in front for the controller. Run the upper 13L and lower 9L links left from the switch end. Bush the short axle at the upper joint on both sides. Leave room for the lid to lift.
+0 // Pin the flat 5 × 11 frame in front for the EV3. Place the 3L spacer against the right upright. Pivot the 13L above the 9L with smooth pins through the spacer. The two free right ends must stay two pitches apart.
 1 71 10 0 -120 0 0 1 0 1 0 -1 0 0 64178.dat
 1 0 -70 0 -70 0 0 1 0 -1 0 1 0 0 2780.dat
 1 0 90 0 -70 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -120 -160 -60 0 0 1 1 0 0 0 1 0 41239.dat
-1 0 -80 -120 -60 0 0 1 1 0 0 0 1 0 40490.dat
-1 71 -220 -120 -40 0 1 0 -1 0 0 0 0 1 48989.dat
-1 4 -20 -160 -60 0 0 1 0 -1 0 1 0 0 32062.dat
-1 14 -20 -160 -75 1 0 0 0 1 0 0 0 1 4265c.dat
-1 14 -20 -160 -45 1 0 0 0 1 0 0 0 1 4265c.dat
-1 0 -220 -160 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -180 -160 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 -100 -120 -50 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -110 -160 -60 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -70 -120 -60 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 -30 -140 -40 -1 0 0 0 0 1 0 1 0 32523.dat
+1 19 -30 -120 -40 0 0 1 0 -1 0 1 0 0 32556.dat
+1 19 -30 -160 -40 0 0 1 0 -1 0 1 0 0 32556.dat
 0 STEP
-0 // Make a red toggle with two straight No. 2 connectors joined by a 2L axle. Add the short sleeve above and the elbow below on the remaining axles. Put the tiny grey wheel on a tan pivot. Let the elbow point toward the colour lens.
-1 4 40 -100 0 0 0.970296 -0.241922 0 0.241922 0.970296 1 0 0 32034.dat
-1 4 54.515314 -158.217744 0 0 0.970296 -0.241922 0 0.241922 0.970296 1 0 0 32034.dat
-1 4 69.030627 -216.435487 0 0 0.970296 0.241922 0 0.241922 -0.970296 -1 0 0 32013.dat
-1 4 25.484686 -41.782256 0 0 -0.970296 -0.241922 0 -0.241922 0.970296 -1 0 0 32014.dat
-1 4 47.257657 -129.108872 0 0.241922 0.970296 0 -0.970296 0.241922 0 0 0 1 32062.dat
-1 4 61.772971 -187.326615 0 0.241922 0.970296 0 -0.970296 0.241922 0 0 0 1 32062.dat
-1 71 32.742343 -70.891128 0 0.241922 0.970296 0 -0.970296 0.241922 0 0 0 1 4519.dat
-1 71 40 -100 20 1 0 0 0 1 0 0 0 1 42610.dat
-1 19 40 -100 0 0 0 1 0 -1 0 1 0 0 32556.dat
+0 // Build the toggle with a red 2L axle between each pair of sleeves. Point the lower elbow right. Slide the tan pivot through the lower straight sleeve, then the grey wheel. Keep one pitch free for the bearing.
+1 4 70 -100 0 0 0.990268 -0.139173 0 0.139173 0.990268 1 0 0 32034.dat
+1 4 78.350386 -159.416084 0 0 0.990268 -0.139173 0 0.139173 0.990268 1 0 0 32034.dat
+1 4 86.700772 -218.832168 0 0 0.990268 0.139173 0 0.139173 -0.990268 -1 0 0 32013.dat
+1 4 61.649614 -40.583916 0 0 -0.990268 -0.139173 0 -0.139173 0.990268 -1 0 0 32014.dat
+1 4 74.175193 -129.708042 0 0.139173 0.990268 0 -0.990268 0.139173 0 0 0 1 32062.dat
+1 4 82.525579 -189.124126 0 0.139173 0.990268 0 -0.990268 0.139173 0 0 0 1 32062.dat
+1 4 65.824807 -70.291958 0 0.139173 0.990268 0 -0.990268 0.139173 0 0 0 1 32062.dat
+1 71 70 -100 20 1 0 0 0 1 0 0 0 1 42610.dat
+1 19 70 -100 0 0 0 1 0 -1 0 1 0 0 32556.dat
 0 STEP
-0 // Frame the lever between the two short L pieces. Run the 5L across the front with two blue pins at its ends. Add the lower support and check the flag can rock freely around the tan pivot.
-1 0 20 -100 -20 1 0 0 0 0 -1 0 1 0 32140.dat
-1 0 20 -160 20 -1 0 0 0 0 1 0 1 0 32140.dat
-1 0 100 -80 -20 -1 0 0 0 0 -1 0 -1 0 32526.dat
-1 0 60 -160 -40 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 40 -100 -40 0 0 1 1 0 0 0 1 0 32523.dat
-1 1 20 -160 -20 0 0 1 0 -1 0 1 0 0 6558.dat
-1 1 100 -160 -20 0 0 1 0 -1 0 1 0 0 6558.dat
-1 1 20 -100 -30 0 0 1 0 -1 0 1 0 0 43093.dat
-1 0 60 -100 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+0 // Seat the pivot in the middle hole of the lower 5L. Fit one short L at each end using blue axle pins, toes out. Tie the tops with the second 5L. Pin the large L behind them with its short arm down on the left. Check the wheel turns.
+1 0 70 -100 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 70 -160 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 30 -100 0 -1 0 0 0 0 -1 0 -1 0 32140.dat
+1 0 110 -100 0 1 0 0 0 0 -1 0 1 0 32140.dat
+1 0 110 -140 20 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 1 30 -100 -10 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 30 -140 10 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 110 -100 -10 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 110 -140 10 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 110 -160 -10 0 0 1 0 -1 0 1 0 0 2780.dat
 0 STEP
-0 // Hang the switch module from the front links. Seat the top pivot first, then the lower link. Couple the back L to the hole one pitch above the low motor axle with the blue 3L. Slide the frame by hand. Compare the two end positions with the sensor lens before fitting the EV3.
-1 0 0 -100 -40 -1 0 0 0 0 -1 0 -1 0 32140.dat
-1 0 0 -120 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 0 -160 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 0 40 -160 -50 0 0 1 0 -1 0 1 0 0 2780.dat
-1 1 20 -100 40 0 0 1 0 -1 0 1 0 0 6558.dat
+0 // Connect the right ends of the long links to the last short L using two grey pins. Swing the frame onto the projecting upper corner with a tan 3L. Couple the rear L to the hole one pitch above the centre of B with a second tan 3L. Rock gently before fitting the EV3.
+1 0 10 -100 -40 1 0 0 0 0 -1 0 1 0 32140.dat
+1 71 10 -120 -50 0 0 1 0 -1 0 1 0 0 3673.dat
+1 71 10 -160 -50 0 0 1 0 -1 0 1 0 0 3673.dat
+1 19 30 -160 -20 0 0 1 0 -1 0 1 0 0 32556.dat
+1 19 30 -100 40 0 0 1 0 -1 0 1 0 0 32556.dat
 0 STEP
 0 // Set the EV3 upright on the projecting grey frame, display outward, numbered sockets right. Turn the core over with support under the motors. Insert two red stop pins through the lower frame into the EV3.
 1 15 10 -100 -160 0 0 -1 -1 0 0 0 1 0 95646.dat
@@ -230,27 +236,35 @@
 1 0 90 10 40 0 1 0 -1 0 0 0 0 1 2780.dat
 1 0 130 10 40 0 1 0 -1 0 0 0 0 1 2780.dat
 0 STEP
-0 // Clip two socket blocks to each wheel rail, one near each end. Face the studs up and cap each pair of perforated bricks with a 2 × 4. Check the blocks sit level with a straight beam.
-1 0 -300 -10 -100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 0 -320 -10 -100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 1 -300 0 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 0 -310 -34 -100 0 0 1 0 1 0 -1 0 0 3001.dat
-1 0 -310 14 -120 1 0 0 0 1 0 0 0 1 3022.dat
-1 0 -300 -10 100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 0 -320 -10 100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 1 -300 0 80 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 0 -310 -34 100 0 0 1 0 1 0 -1 0 0 3001.dat
-1 0 -310 14 120 1 0 0 0 1 0 0 0 1 3022.dat
-1 0 300 -10 -100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 0 320 -10 -100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 1 300 0 -80 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 310 -34 -100 0 0 1 0 1 0 -1 0 0 3001.dat
-1 0 310 14 -120 1 0 0 0 1 0 0 0 1 3022.dat
-1 0 300 -10 100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 0 320 -10 100 0 0 1 0 1 0 -1 0 0 3701.dat
-1 1 300 0 80 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 310 -34 100 0 0 1 0 1 0 -1 0 0 3001.dat
-1 0 310 14 120 1 0 0 0 1 0 0 0 1 3022.dat
+0 // At each wheel end use two 3L pins, one either side of the axle, through the rail and both perforated bricks. Cap with a 2 × 4 brick, reinforce underneath and lay a smooth 1 × 8 tile along the outer row, centred above the axle. The four tiles must be level.
+1 0 -290 -10 -120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 -310 -10 -120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 1 -290 0 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -290 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -300 -34 -120 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 -300 14 -120 1 0 0 0 1 0 0 0 1 3022.dat
+1 0 -310 -42 -120 0 0 1 0 1 0 -1 0 0 4162.dat
+1 0 -290 -10 120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 -310 -10 120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 1 -290 0 100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -290 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -300 -34 120 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 -300 14 120 1 0 0 0 1 0 0 0 1 3022.dat
+1 0 -310 -42 120 0 0 1 0 1 0 -1 0 0 4162.dat
+1 0 290 -10 -120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 310 -10 -120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 1 290 0 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 290 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 300 -34 -120 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 300 14 -120 1 0 0 0 1 0 0 0 1 3022.dat
+1 0 310 -42 -120 0 0 1 0 1 0 -1 0 0 4162.dat
+1 0 290 -10 120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 0 310 -10 120 0 0 1 0 1 0 -1 0 0 3701.dat
+1 1 290 0 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 290 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 300 -34 120 0 0 1 0 1 0 -1 0 0 3001.dat
+1 0 300 14 120 1 0 0 0 1 0 0 0 1 3022.dat
+1 0 310 -42 120 0 0 1 0 1 0 -1 0 0 4162.dat
 0 STEP
 0 // Set the chassis aside. Make a separate 16 × 8 hatch. Lay the eight plates with staggered joints. Cover with 32 square tiles, four rows of eight, spanning the joints. Keep all four edges flush.
 1 0 -240 -202 -60 1 0 0 0 1 0 0 0 1 3832.dat
@@ -294,26 +308,30 @@
 1 0 -40 -210 20 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -40 -210 60 1 0 0 0 1 0 0 0 1 3068b.dat
 0 STEP
-0 // Turn over the hatch. Mount two 1 × 8 Technic bricks parallel to its long edges. Join the short L levers and 5L links with smooth pins. Use the round hole at the opposite end from each cross hole for the tan 3L hinge pins. Check the free edge lifts under light pressure.
-1 0 -240 -194 -30 1 0 0 0 1 0 0 0 1 3702.dat
+0 // Under the hatch fit the two 1 × 8 bricks. Use holes 2 and 7 for the L and 5L links, axle pin in the L. Span their free ends with another 5L using smooth 3L pins. The left and right links have three and four pitches between axes. Leave the pins projecting outward.
+1 0 -220 -194 -30 1 0 0 0 1 0 0 0 1 3702.dat
 1 0 -260 -184 -50 0 0 -1 1 0 0 0 -1 0 32140.dat
 1 0 -200 -184 -50 0 0 1 1 0 0 0 1 0 32316.dat
 1 19 -260 -184 -40 0 0 1 0 1 0 -1 0 0 3749.dat
-1 71 -200 -184 -40 0 0 1 0 -1 0 1 0 0 3673.dat
+1 71 -160 -184 -40 0 0 1 0 -1 0 1 0 0 3673.dat
+1 0 -280 -184 -70 0 0 1 1 0 0 0 1 0 32316.dat
 1 19 -320 -184 -70 0 0 1 0 1 0 -1 0 0 32556.dat
-1 0 -240 -194 30 1 0 0 0 1 0 0 0 1 3702.dat
+1 19 -240 -184 -70 0 0 1 0 1 0 -1 0 0 32556.dat
+1 0 -220 -194 30 1 0 0 0 1 0 0 0 1 3702.dat
 1 0 -260 -184 50 0 0 -1 1 0 0 0 -1 0 32140.dat
 1 0 -200 -184 50 0 0 1 1 0 0 0 1 0 32316.dat
 1 19 -260 -184 40 0 0 1 0 -1 0 1 0 0 3749.dat
-1 71 -200 -184 40 0 0 1 0 -1 0 1 0 0 3673.dat
+1 71 -160 -184 40 0 0 1 0 -1 0 1 0 0 3673.dat
+1 0 -280 -184 70 0 0 1 1 0 0 0 1 0 32316.dat
 1 19 -320 -184 70 0 0 1 0 -1 0 1 0 0 32556.dat
+1 19 -240 -184 70 0 0 1 0 -1 0 1 0 0 32556.dat
 0 STEP
-0 // Work upside down on the fixed roof. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Fit the cross plate along the left edge. Keep exactly 16 × 8 clear for the loose hatch.
+0 // Work upside down. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Put a 1 × 8 across the far left edge. This version leaves a 17 × 8 opening so the hatch can shift one pitch toward that edge.
 1 0 -260 -202 -140 1 0 0 0 1 0 0 0 1 3028.dat
 1 0 -80 -202 -140 1 0 0 0 1 0 0 0 1 3958.dat
 1 0 -260 -202 140 1 0 0 0 1 0 0 0 1 3028.dat
 1 0 -80 -202 140 1 0 0 0 1 0 0 0 1 3958.dat
-1 0 -360 -202 0 0 0 1 0 1 0 -1 0 0 3034.dat
+1 0 -370 -202 0 0 0 1 0 1 0 -1 0 0 3460.dat
 0 STEP
 0 // Extend right with paired 6 × 8 and 4 × 12 plates. Fill between them as shown. Leave a 3 × 2 slot for the switch and a 2 × 4 window at the right. Check from both faces.
 1 0 60 -202 -140 1 0 0 0 1 0 0 0 1 3036.dat
@@ -339,7 +357,7 @@
 1 0 360 -202 0 0 0 1 0 1 0 -1 0 0 3020.dat
 1 0 30 -202 0 0 0 1 0 1 0 -1 0 0 3710.dat
 0 STEP
-0 // Make the roof 38 × 22 with a one-stud strip along front and back. Bridge the joints below with six 2 × 16 plates. Press along every seam before turning it over.
+0 // Complete the 38 × 22 roof with a one-stud strip front and back. Use five 2 × 16 plates underneath. Run two 1 × 8 plates end to end along the left edge to preserve the clearance strip.
 1 0 -300 -202 -210 1 0 0 0 1 0 0 0 1 3460.dat
 1 0 -140 -202 -210 1 0 0 0 1 0 0 0 1 3460.dat
 1 0 0 -202 -210 1 0 0 0 1 0 0 0 1 3666.dat
@@ -347,7 +365,8 @@
 1 0 280 -202 -210 1 0 0 0 1 0 0 0 1 4477.dat
 1 0 -160 -194 -200 1 0 0 0 1 0 0 0 1 4282.dat
 1 0 160 -194 -200 1 0 0 0 1 0 0 0 1 4282.dat
-1 0 -360 -194 0 0 0 1 0 1 0 -1 0 0 4282.dat
+1 0 -370 -194 -80 0 0 1 0 1 0 -1 0 0 3460.dat
+1 0 -370 -194 80 0 0 1 0 1 0 -1 0 0 3460.dat
 1 0 -360 -194 -170 1 0 0 0 1 0 0 0 1 3023.dat
 1 0 -360 -194 170 1 0 0 0 1 0 0 0 1 3023.dat
 1 0 -350 -194 -200 1 0 0 0 1 0 0 0 1 3021.dat
@@ -382,16 +401,13 @@
 1 0 70 -210 30 1 0 0 0 1 0 0 0 1 63864.dat
 1 0 70 -210 50 1 0 0 0 1 0 0 0 1 63864.dat
 1 0 70 -210 70 1 0 0 0 1 0 0 0 1 63864.dat
+1 0 -370 -210 0 0 0 1 0 1 0 -1 0 0 4162.dat
 1 0 30 -210 0 0 0 1 0 1 0 -1 0 0 4162.dat
 1 0 110 -210 0 0 0 1 0 1 0 -1 0 0 4162.dat
 1 0 130 -210 0 0 0 1 0 1 0 -1 0 0 4162.dat
 1 0 -360 -210 -180 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -360 -210 -140 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -360 -210 -100 1 0 0 0 1 0 0 0 1 3068b.dat
-1 0 -360 -210 -60 1 0 0 0 1 0 0 0 1 3068b.dat
-1 0 -360 -210 -20 1 0 0 0 1 0 0 0 1 3068b.dat
-1 0 -360 -210 20 1 0 0 0 1 0 0 0 1 3068b.dat
-1 0 -360 -210 60 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -360 -210 100 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -360 -210 140 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 -360 -210 180 1 0 0 0 1 0 0 0 1 3068b.dat
@@ -530,7 +546,7 @@
 1 0 360 -210 140 1 0 0 0 1 0 0 0 1 3068b.dat
 1 0 360 -210 180 1 0 0 0 1 0 0 0 1 3068b.dat
 0 STEP
-0 // Turn the roof over again. Lower the hatch into the large opening and capture both pivots beside it with perforated bricks. Frame the perimeter with 28 double-width bricks. Overlap each corner by two studs. Check for rubbing before adding the walls.
+0 // Turn the roof over. Place the hatch flush with the right edge of the opening. Seat each pair of projecting pivots in holes 1 and 5 of a 1 × 8 brick. Anchor these bricks under the roof. Build the wide perimeter course. Lift gently and check both sides move together.
 1 0 -260 -194 -90 1 0 0 0 1 0 0 0 1 3702.dat
 1 0 340 -186 -200 1 0 0 0 1 0 0 0 1 3001.dat
 1 0 260 -186 -200 1 0 0 0 1 0 0 0 1 3001.dat

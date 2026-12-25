@@ -1,6 +1,6 @@
 # LuuMa EV3
 
-Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LDraw](model.ldr) · [× 746](INVENTORY.md) · [Notes](AUDIT.md)
+Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LDraw](model.ldr) · [× 762](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -34,15 +34,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 13–15](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=13)
 
-**EN** · Lay a 15L beam along each long side with the holes facing out. Align the centre holes. Pin the beams through the frame side holes two pitches either side of each frame centre. Keep the bottom holes clear for the later red rails.
+**EN** · Centre the two 15L rails along the long edges. Join each with four pins. Use two blue 3L pins at the front left through the frame. Let them project one pitch inside for the uprights in step 6.
 
-**NB** · Legg en 15L-bjelke langs hver langside med hullene ut. Rett inn midten. Fest gjennom sidehullene to hullavstander på hver side av rammesentrene. Hold bunnhullene åpne for de røde skinnene.
+**NB** · Sentrer begge 15L langs langsidene og fest hver med fire pinner. Bruk to blå 3L foran til venstre gjennom rammen. La dem stikke ett hull inn for stolpene i trinn 6.
 
-**RU** · Приложите с каждой стороны по 15L отверстиями наружу. Совместите середины. Закрепите в боковых отверстиях на два шага в обе стороны от центра каждой рамы. Оставьте нижние отверстия под красные рейки.
+**RU** · Выровняйте две балки 15L по длинным сторонам и закрепите каждую четырьмя штифтами. Спереди слева пропустите два синих 3L сквозь раму. Выпустите их на шаг внутрь для стоек шага 6.
 
-**DE** · Lege außen je einen 15L-Träger mit den Löchern nach außen an. Richte die Mitten aus. Befestige ihn an den seitlichen Löchern zwei Raster beiderseits jeder Rahmenmitte. Halte die unteren Löcher für die roten Schienen frei.
+**DE** · Zentriere beide 15L an den Längsseiten und befestige jede mit vier Stiften. Stecke vorne links zwei blaue 3L durch den Rahmen. Lass sie für die Stützen in Schritt 6 eine Noppe nach innen ragen.
 
-2 × `32278` (0) · 8 × `2780` (0)
+2 × `32278` (0) · 2 × `6558` (1) · 6 × `2780` (0)
 
 ![LuuMa EV3 · 2](steps/luuma-reference-02.png)
 
@@ -50,15 +50,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 9–11](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=9)
 
-**EN** · Assemble four wheels, spokes outward. Push each 6L axle through its hub with a red bush inside and a yellow half bush against the outer rim. Press on the tyres with all four sidewalls seated evenly.
+**EN** · Fit tyres to all four rims with the spokes out. Slide a yellow half bush then a red bush onto each 6L from the inside. Follow with the hub and another half bush. Leave two pitches of shaft inboard and one outboard.
 
-**NB** · Bygg fire hjul med eikene ut. Skyv hver 6L-aksel gjennom navet med rød hylse innenfor og gul halv hylse mot ytre felg. Trykk på dekkene med jevne sidevegger.
+**NB** · Sett dekk på alle fire felger med eikene ut. Skyv en gul halv bøssing og en rød bøssing på hver 6L innenfra, så navet og en gul halv bøssing. La to lengder stå fri inne og én ute.
 
-**RU** · Соберите четыре колеса спицами наружу. Вставьте ось 6L через ступицу, с красной втулкой внутри и жёлтой полувтулкой снаружи. Наденьте шины и проверьте равномерную посадку.
+**RU** · Наденьте шины, спицы наружу. На каждую ось 6L изнутри поставьте жёлтую полувтулку, красную втулку, ступицу и ещё полувтулку. Оставьте два шага оси внутри и один снаружи.
 
-**DE** · Baue vier Räder mit Speichen nach außen. Schiebe je eine 6L durch die Nabe mit roter Buchse innen und gelber Halbbuchse am äußeren Felgenrand. Ziehe die Reifen gleichmäßig auf.
+**DE** · Setze die Reifen mit den Speichen nach außen auf. Schiebe von innen eine gelbe Halbbuchse und eine rote Buchse auf jede 6L, dann die Nabe und eine weitere Halbbuchse. Lass innen zwei Noppen und außen eine frei.
 
-4 × `56145` (0) · 4 × `44309` (0) · 4 × `3706` (0) · 4 × `3713` (4) · 4 × `4265c` (14)
+4 × `56145` (0) · 4 × `44309` (0) · 4 × `3706` (0) · 8 × `4265c` (14) · 4 × `3713` (4)
 
 ![LuuMa EV3 · 3](steps/luuma-reference-03.png)
 
@@ -66,15 +66,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 10–11](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=10)
 
-**EN** · Pass the shafts through holes 2 and 14 of each inner 15L. Fit the outer 13L over the free ends. Stack the 5L and 3L spacers on the grey eyes at the middle. Check the inner rails are parallel before joining the frame.
+**EN** · Fit the grey connectors in holes 6 and 10 of the inner 15L. Stack the 5L and 3L across their ends. Pass the wheel axles through holes 2 and 14 in both 15L rails. Tie the outer rail to the stack with two blue 3L pins and a black centre pin.
 
-**NB** · Tre akslene gjennom hull 2 og 14 i hver indre 15L. Sett ytre 13L på de frie endene. Stable 5L og 3L på de grå øynene i midten. Sjekk at de indre skinnene er parallelle.
+**NB** · Sett grå koblinger i hull 6 og 10 i indre 15L. Legg 5L og 3L over endene. Før hjulakslene gjennom hull 2 og 14 i begge 15L. Fest ytre bjelke med to blå 3L og én svart pinne i midten.
 
-**RU** · Проденьте оси через отверстия 2 и 14 внутренних балок 15L. Наденьте наружные 13L на концы. Закрепите 5L и 3L на серых проушинах в центре. Внутренние рейки должны быть параллельны.
+**RU** · Вставьте серые соединители в отверстия 6 и 10 внутренней балки 15L. Наберите на них 5L и 3L. Пропустите оси через отверстия 2 и 14 обеих балок 15L. Скрепите наружную балку двумя синими 3L и чёрным штифтом посередине.
 
-**DE** · Führe die Achsen durch Loch 2 und 14 der inneren 15L. Stecke die äußeren 13L auf die freien Enden. Staple 5L und 3L auf die grauen Ösen in der Mitte. Prüfe parallele Innenschienen.
+**DE** · Stecke graue Verbinder in Loch 6 und 10 der inneren 15L. Setze die 5L und 3L darüber. Führe die Radachsen durch Loch 2 und 14 beider 15L. Befestige die äußere Schiene mit zwei blauen 3L und einem schwarzen Mittelstift.
 
-2 × `32278` (0) · 2 × `41239` (0) · 2 × `32316` (0) · 2 × `32523` (0) · 4 × `87082` (71) · 6 × `2780` (0)
+4 × `32278` (0) · 2 × `32316` (0) · 2 × `32523` (0) · 4 × `87082` (71) · 4 × `6558` (1) · 2 × `2780` (0)
 
 ![LuuMa EV3 · 4](steps/luuma-reference-04.png)
 
@@ -84,15 +84,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 17–23](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=17)
 
-**EN** · Slide both wheel units onto the end connectors. Add the drive motor beside the rear right wheel, output facing right. Extend its axle into the red output before tightening the supports. Check the opposite wheels can turn independently.
+**EN** · Pin the ends of each 7L to holes 5 and 11 of an inner rail, then press the middle onto the grey frame pins. Insert the rear right shaft one pitch into D. Pin both T supports to the motor, feet down. Pin the inner foot to the rear rail. Check all wheels turn.
 
-**NB** · Skyv hjulenhetene på endefestene. Monter drivmotoren ved høyre bakhjul med utgang mot høyre. Før akselen inn i det røde navet før støttene festes. Sjekk at de andre hjulene kan rotere uavhengig.
+**NB** · Fest endene på hver 7L i hull 5 og 11 i indre bjelke. Trykk midten på rammepinnene. Før høyre bakaksel ett hull inn i D. Fest begge T-støttene til motoren med foten ned, så indre fot til bakbjelken. Sjekk at alle hjul går rundt.
 
-**RU** · Надвиньте колёсные узлы на торцы. У правого заднего колеса установите мотор выходом вправо. Введите ось в красный выход до фиксации опор. Остальные колёса должны свободно вращаться.
+**RU** · Прикрепите концы каждой 7L к отверстиям 5 и 11 внутренней балки и наденьте середину на штифты рамы. Введите правую заднюю ось на шаг в D. Закрепите обе Т-опоры на моторе ножками вниз, внутреннюю ножку на задней балке. Проверьте вращение колёс.
 
-**DE** · Schiebe die Radeinheiten auf die Endverbinder. Setze den Fahrmotor ans rechte Hinterrad, Abtrieb nach rechts. Schiebe die Achse vor dem Befestigen ins rote Rad. Prüfe die anderen Räder auf unabhängigen Lauf.
+**DE** · Befestige die Enden jeder 7L an Loch 5 und 11 der Innenschiene. Drücke die Mitte auf die Rahmenstifte. Stecke die rechte Hinterachse eine Noppe in D. Befestige beide T-Stützen mit dem Fuß unten am Motor und den inneren Fuß an der hinteren Schiene. Prüfe alle Räder.
 
-1 × `99455` (15) · 2 × `32523` (0) · 8 × `2780` (0) · 2 × `60484` (0) · 1 × `43093` (1)
+1 × `99455` (15) · 2 × `32524` (0) · 9 × `2780` (0) · 2 × `60484` (0)
 
 ![LuuMa EV3 · 5](steps/luuma-reference-05.png)
 
@@ -102,15 +102,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 13–16](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=13)
 
-**EN** · Stand the 7L and 9L uprights inside the left frame, separated by three pitches. Face the shorter one forward. Pin the long bent arms to the foot with their tips extending left. Use a grey 3L axle through the low cross holes, blue pins through the round holes. Match the pivot heights.
+**EN** · For this alternate arm support, stand the two 9L uprights on the projecting blue pins, four pitches apart. Span their third and fifth holes with 5L ties. Leave the upper left hole for the long pin in step 7.
 
-**NB** · Sett 7L og 9L opp i venstre ramme med tre hullavstanders mellomrom. Den korte vender forover. Fest de bøyde armene i foten med endene til venstre. Tre en grå 3L-aksel gjennom nederste krysshull og blå tapper gjennom runde hull. Begge øvre dreiepunkter skal ha samme høyde.
+**NB** · Sett de to 9L-stolpene på de utstikkende blå pinnene med fire hulls avstand. I denne varianten binder to 5L sammen tredje og femte hull. La øvre venstre hull stå åpent til trinn 7.
 
-**RU** · Установите стойки 7L и 9L внутри левой рамы с интервалом три шага, короткую вперёд. Прикрепите гнутые балки к основанию концами влево. Через нижние крестовые отверстия проденьте серую ось 3L, через круглые — синие штифты. Совместите верхние шарниры по высоте.
+**RU** · Для этого варианта опоры наденьте две стойки 9L на выступающие синие штифты на расстоянии четырёх шагов. Соедините третьи и пятые отверстия балками 5L. Слева вверху оставьте отверстие под длинный штифт шага 7.
 
-**DE** · Stelle 7L und 9L im Abstand von drei Rastern in den linken Rahmen, den kürzeren nach vorn. Stecke die geknickten Arme mit den Enden nach links an den Fuß. Schiebe eine graue 3L-Achse durch die unteren Kreuzlöcher und blaue Stifte durch runde Löcher. Beide oberen Drehpunkte müssen gleich hoch sein.
+**DE** · Setze für diese Armvariante zwei 9L im Abstand von vier Noppen auf die blauen Stifte. Verbinde das dritte und fünfte Loch mit je einer 5L. Lass das Loch links oben für den langen Stift in Schritt 7 frei.
 
-1 × `32524` (0) · 1 × `40490` (0) · 2 × `32009` (0) · 1 × `4519` (71) · 2 × `6558` (1) · 1 × `32523` (0) · 1 × `87083` (72)
+2 × `40490` (0) · 2 × `32316` (0) · 3 × `2780` (0)
 
 ![LuuMa EV3 · 6](steps/luuma-reference-06.png)
 
@@ -118,31 +118,33 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 16–19](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=16)
 
-**EN** · Feed the long stop axle from behind at the fourth hole of the tall upright. Add the short link and L brace toward the left. Fit one free grey pin through each moving eye. Check the arm can swing without clamping the bearing.
+**EN** · Fasten the two 7L braces behind the left upright. Put the tan axle pin into its top hole with the cross end in the short L, toe up. Join the next hole left to one end of the 5L rod. Put the smooth 3L pin through its other end and the centre of the upright 3L spacer.
 
-**NB** · Før den lange stoppakselen bakfra gjennom fjerde hull i den høye stolpen. Sett kort ledd og L-støtte til venstre. Sett en glatt grå pinne i hvert bevegelig øye. Armen skal kunne svinge fritt.
+**NB** · Fest to 7L bak venstre stolpe. Sett den beige akselpinnen øverst med kryssenden i den korte L-en, tå opp. Fest neste hull til venstre til enden av 5L-stangen. Før glatt 3L gjennom motsatt ende og midten av det stående 3L-mellomstykket.
 
-**RU** · Вставьте длинную ось с упором сзади в четвёртое отверстие высокой стойки. Установите короткое звено и уголок влево. Вставьте гладкие серые штифты в шарниры. Рычаг должен качаться без зажима.
+**RU** · Прикрепите две распорки 7L за левой стойкой. В верхнее отверстие вставьте бежевый штифт крестовым концом в короткий уголок, выступом вверх. Свяжите соседнее отверстие слева с концом тяги 5L. Гладкий 3L пройдёт через другой конец и середину вертикальной 3L.
 
-**DE** · Führe die lange Anschlagachse von hinten durchs vierte Loch des hohen Pfostens. Setze das kurze Glied und die L-Stütze nach links. Verwende glatte graue Stifte in den beweglichen Augen. Der Arm muss frei schwenken.
+**DE** · Setze zwei 7L hinter die linke Stütze. Stecke den beigen Achsstift oben mit dem Kreuzende in den kurzen Winkel, Spitze nach oben. Verbinde das nächste Loch links mit der 5L-Stange. Führe den glatten 3L durch das andere Ende und die Mitte der senkrechten 3L.
 
-1 × `55013` (72) · 1 × `32526` (0) · 3 × `32524` (0) · 4 × `3673` (71) · 2 × `32316` (0) · 4 × `2780` (0)
+1 × `32140` (0) · 1 × `3749` (19) · 1 × `32316` (0) · 1 × `3673` (71) · 1 × `32523` (0) · 1 × `32556` (19) · 2 × `32524` (0) · 3 × `2780` (0) · 1 × `6558` (1)
 
 ![LuuMa EV3 · 7](steps/luuma-reference-07.png)
+
+![LuuMa EV3 · 7 +](steps/luuma-reference-07-detail.png)
 
 ## 8 / 30
 
 [5981luuma 17–19](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=17)
 
-**EN** · Mount the large arm motor with the cable socket to the left and its red hub high. Seat the rear lugs on the tall end support. Insert smooth pivot pins through the top links and sight along them for parallelism.
+**EN** · Fit the large L to the left ends of the braces. Place C behind it with the socket left. Bridge the rear mounting holes with a 9L and the front holes with a 3L. Insert the rod pin into the red hub one pitch left of centre. Turn by hand until the short L rises.
 
-**NB** · Monter den store armmotoren med kontakten mot venstre og rødt nav høyt. Fest bakre ører på endestøtten. Sett glatte pinner i toppleddene og sjekk at de er parallelle.
+**NB** · Fest stor L til venstre på avstiverne. Plasser C bak med kontakten mot venstre. Koble bakre festehull med 9L og fremre med 3L. Sett stangpinnen i rødt nav ett hull til venstre for sentrum. Drei for hånd til kort L løftes.
 
-**RU** · Закрепите большой мотор рычага разъёмом влево и красной ступицей вверх. Посадите задние ушки на торцевую опору. Вставьте гладкие штифты в верхние звенья и проверьте параллельность.
+**RU** · Установите большой уголок на левые концы распорок. Разместите за ним C разъёмом влево. Свяжите задние отверстия балкой 9L, передние балкой 3L. Вставьте штифт тяги в красную ступицу на шаг левее центра. Вручную поднимите короткий уголок поворотом ступицы.
 
-**DE** · Montiere den großen Armmotor mit der Buchse links und der roten Nabe oben. Befestige die hinteren Laschen an der Endstütze. Setze glatte Gelenkstifte in die oberen Glieder und prüfe die parallele Ausrichtung.
+**DE** · Befestige den großen Winkel links an den Streben. Setze C mit der Buchse nach links dahinter. Verbinde die hinteren Löcher mit der 9L und die vorderen mit der 3L. Stecke den Stangenstift ein Loch links der Nabenmitte ein. Drehe von Hand, bis der kurze Winkel steigt.
 
-1 × `95658` (15) · 1 × `32526` (0) · 1 × `60484` (0) · 4 × `2780` (0) · 1 × `40490` (0) · 1 × `43093` (1)
+1 × `95658` (15) · 1 × `32526` (0) · 1 × `32523` (0) · 2 × `6558` (1) · 2 × `2780` (0) · 1 × `40490` (0)
 
 ![LuuMa EV3 · 8](steps/luuma-reference-08.png)
 
@@ -150,15 +152,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 20–23](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=20)
 
-**EN** · Place the second large motor lower, hub pointing toward the back and socket right. Bridge the two motors at the rear with the 13L. Leave the lower hub free to retract the switch carriage. Check the plugs remain accessible.
+**EN** · Set B lower with the socket right. Pin the 3L spacer and inverted T to the upper lugs. Join the T to C’s rear beam with a 13L. Fit the L and 5L to the right lugs. Let both blue pins project forward for step 10.
 
-**NB** · Plasser den andre store motoren lavere, med nav bakover og kontakt mot høyre. Bind motorene sammen bak med 13L. Hold nedre nav fritt for brytervognen. Sjekk tilgang til kontaktene.
+**NB** · Plasser B lavere med kontakten mot høyre. Fest 3L og omvendt T på øvre ører. Koble T til bakbjelken på C med en 13L. Fest L og 5L til høyre ører. La begge blå pinner stikke fram til trinn 10.
 
-**RU** · Второй большой мотор поставьте ниже, ступицей назад и разъёмом вправо. Соедините моторы сзади балкой 13L. Оставьте нижнюю ступицу свободной для отвода переключателя. Проверьте доступ к разъёмам.
+**RU** · Установите B ниже, разъёмом вправо. Прикрепите 3L и перевёрнутую Т-деталь к верхним ушкам. Свяжите её с задней балкой C через 13L. К правым ушкам прикрепите уголок и 5L. Два синих штифта выпустите вперёд для шага 10.
 
-**DE** · Setze den zweiten großen Motor tiefer, Nabe hinten, Buchse rechts. Verbinde beide Motoren hinten mit dem 13L. Lass die untere Nabe für den Schalterrückzug frei. Prüfe den Zugang zu den Buchsen.
+**DE** · Setze B tiefer, Buchse nach rechts. Befestige 3L und umgedrehtes T an den oberen Laschen. Verbinde das T über eine 13L mit dem hinteren Träger von C. Setze Winkel und 5L an die rechten Laschen. Lass beide blauen Stifte für Schritt 10 vorn überstehen.
 
-1 × `95658` (15) · 1 × `41239` (0) · 6 × `2780` (0) · 2 × `6558` (1) · 1 × `32526` (0) · 1 × `32316` (0) · 1 × `43093` (1)
+1 × `95658` (15) · 1 × `41239` (0) · 6 × `2780` (0) · 4 × `6558` (1) · 1 × `32526` (0) · 1 × `60484` (0) · 1 × `32523` (0) · 1 × `32316` (0)
 
 ![LuuMa EV3 · 9](steps/luuma-reference-09.png)
 
@@ -168,31 +170,33 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 24–30](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=24)
 
-**EN** · Build the sensor tower on the right end beam. Lock the angled stay at its lowest axle eye, then add the 7L and L uprights, holes facing forward. Insert the red stop pins from outside. Check that the wheel still clears the lower bracket.
+**EN** · Press the bent stay onto the two blue pins. Key the red blocks into holes 6 and 10 of the outer right rail with blue axle pins. Bridge them to the 3L and 5L ties. Stand the rear 7L upright. Lay the other 7L flat over the two grey connector eyes.
 
-**NB** · Bygg sensortårnet på høyre endebjelke. Lås skråstøtten i nederste akselhull og sett på 7L og L-stolper med hullene frem. Sett røde stoppeplugger utenfra. Sjekk klaringen til hjulet.
+**NB** · Trykk vinkelstøtten på de blå pinnene. Fest de røde klossene i hull 6 og 10 i ytre høyre bjelke med blå akselpinner. Koble til 3L og 5L. Reis bakre 7L og legg den andre flatt over de to grå koblingene.
 
-**RU** · Постройте башню датчиков справа. Зафиксируйте наклонную опору в нижнем осевом отверстии, добавьте 7L и уголки отверстиями вперёд. Введите красные фиксаторы снаружи. Колесо не должно цеплять кронштейн.
+**RU** · Наденьте гнутую балку на синие штифты. Прикрепите красные блоки синими полуосями к отверстиям 6 и 10 правой наружной балки. Свяжите их с 3L и 5L. Заднюю 7L поставьте вертикально, другую положите на два серых соединителя.
 
-**DE** · Baue den Sensorturm rechts auf. Sichere die Schrägstütze im untersten Achsloch. Setze 7L und Winkel mit Löchern nach vorn an. Stecke die roten Stifte von außen ein. Das Rad muss frei bleiben.
+**DE** · Drücke die Winkelstrebe auf die blauen Stifte. Setze rote Blöcke mit blauen Achsstiften in Loch 6 und 10 der rechten Außenschiene. Verbinde sie mit 3L und 5L. Stelle die hintere 7L aufrecht. Lege die zweite 7L flach über die beiden grauen Verbinder.
 
-1 × `32009` (0) · 1 × `32524` (0) · 1 × `32526` (0) · 1 × `32523` (0) · 1 × `40490` (0) · 2 × `42003` (4) · 2 × `2780` (0) · 2 × `32054` (4) · 2 × `6558` (1)
+1 × `32009` (0) · 2 × `32524` (0) · 2 × `42003` (4) · 2 × `43093` (1) · 2 × `32316` (0) · 3 × `32523` (0) · 6 × `2780` (0) · 2 × `6558` (1) · 2 × `87082` (71)
 
 ![LuuMa EV3 · 10](steps/luuma-reference-10.png)
+
+![LuuMa EV3 · 10 +](steps/luuma-reference-10-detail.png)
 
 ## 11 / 30
 
 [5981luuma 28–31](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=28)
 
-**EN** · Put the colour sensor on the horizontal shelf facing left toward the lower red flag. Turn the IR eyes upward beside the right edge. Check the two sight lines separately. The IR window will be in the roof.
+**EN** · Hang the colour sensor below the shelf with vertical pins two pitches apart. The lens faces left, level with the red flag. Pin the IR sensor to the upright with its eyes toward the roof. Check the two sight lines separately.
 
-**NB** · Sett fargesensoren på hyllen mot det nedre røde flagget til venstre. Vend IR-øynene opp ved høyre kant. Sjekk begge siktlinjene separat. IR-vinduet kommer i taket.
+**NB** · Heng fargesensoren under hyllen med loddrette pinner to hull fra hverandre. Linsen vender til venstre i høyde med det røde flagget. Fest IR til stolpen med øynene opp. Sjekk begge siktlinjene hver for seg.
 
-**RU** · Направьте датчик цвета с полки влево на нижний красный флажок. Разверните ИК-датчик вверх у правого края. Проверьте оба направления отдельно. В крыше будет окно для ИК-датчика.
+**RU** · Подвесьте датчик цвета под полкой на двух вертикальных штифтах через два шага. Линза смотрит влево на уровне красного флажка. Закрепите ИК-датчик на стойке глазами вверх. Проверьте оба направления отдельно.
 
-**DE** · Richte den Farbsensor auf der Ablage nach links zur unteren roten Fahne. Drehe die IR-Augen am rechten Rand nach oben. Prüfe beide Sichtlinien einzeln. Das IR-Fenster kommt in den Deckel.
+**DE** · Hänge den Farbsensor mit zwei senkrechten Stiften im Abstand von zwei Noppen unter den Träger. Die Linse zeigt nach links auf Höhe der roten Fahne. Setze den IR-Sensor mit den Augen nach oben an die Stütze. Prüfe beide Sichtlinien einzeln.
 
-1 × `95650` (15) · 1 × `95654` (15) · 4 × `2780` (0) · 1 × `32054` (4)
+1 × `95650` (15) · 1 × `95654` (15) · 4 × `2780` (0)
 
 ![LuuMa EV3 · 11](steps/luuma-reference-11.png)
 
@@ -202,15 +206,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 31–32](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=31)
 
-**EN** · Fit the 5 × 11 frame flat in front for the controller. Run the upper 13L and lower 9L links left from the switch end. Bush the short axle at the upper joint on both sides. Leave room for the lid to lift.
+**EN** · Pin the flat 5 × 11 frame in front for the EV3. Place the 3L spacer against the right upright. Pivot the 13L above the 9L with smooth pins through the spacer. The two free right ends must stay two pitches apart.
 
-**NB** · Sett 5 × 11-rammen flatt foran til styreenheten. La øvre 13L og nedre 9L gå mot venstre fra bryteren. Sett halvforinger på begge sider av kortakselen i øvre ledd. La lokket ha løfterom.
+**NB** · Fest den flate rammen 5 × 11 foran for EV3. Legg 3L mot høyre stolpe. Heng 13L over 9L på glatte pinner gjennom mellomstykket. Hold to hulls avstand mellom de frie endene til høyre.
 
-**RU** · Положите спереди раму 5 × 11 для блока. От переключателя проведите влево верхнюю 13L и нижнюю 9L. Поставьте полувтулки по обе стороны верхней короткой оси. Оставьте место для подъёма крышки.
+**RU** · Спереди закрепите плоскую раму 5 × 11 для EV3. Приложите 3L к правой стойке. Подвесьте 13L над 9L на гладких штифтах через 3L. Расстояние между свободными правыми концами должно составлять два шага.
 
-**DE** · Lege den 5 × 11-Rahmen vorn für den EV3 flach ein. Führe oben 13L und unten 9L vom Schalter nach links. Sichere die kurze Achse beidseitig mit Halbbuchsen. Lass Raum für die Klappe.
+**DE** · Stecke den flachen Rahmen 5 × 11 vorn für den EV3 an. Lege die 3L an die rechte Stütze. Lagere die 13L über der 9L mit glatten Stiften durch die 3L. Halte zwei Noppen Abstand zwischen den freien rechten Enden.
 
-1 × `64178` (71) · 5 × `2780` (0) · 1 × `41239` (0) · 1 × `40490` (0) · 1 × `48989` (71) · 1 × `32062` (4) · 2 × `4265c` (14)
+1 × `64178` (71) · 2 × `2780` (0) · 1 × `41239` (0) · 1 × `40490` (0) · 1 × `32523` (0) · 2 × `32556` (19)
 
 ![LuuMa EV3 · 12](steps/luuma-reference-12.png)
 
@@ -218,15 +222,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 4–5](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=4)
 
-**EN** · Make a red toggle with two straight No. 2 connectors joined by a 2L axle. Add the short sleeve above and the elbow below on the remaining axles. Put the tiny grey wheel on a tan pivot. Let the elbow point toward the colour lens.
+**EN** · Build the toggle with a red 2L axle between each pair of sleeves. Point the lower elbow right. Slide the tan pivot through the lower straight sleeve, then the grey wheel. Keep one pitch free for the bearing.
 
-**NB** · Lag en rød spak av to rette nr. 2-koblinger og en 2L-aksel. Sett den korte hylsen øverst og vinkelen nederst på de andre akslene. Sett det lille grå hjulet på en lysebrun tapp. Vinkelen peker mot fargelinsen.
+**NB** · Bygg spaken med én rød 2L-aksel mellom hvert par hylser. Vend nedre vinkel mot høyre. Sett beige pinne gjennom nedre rette hylse og deretter det grå hjulet. La ett hull stå fritt for lageret.
 
-**RU** · Соедините две прямые красные муфты № 2 осью 2L. На остальных осях добавьте короткую муфту сверху и уголок снизу. Поставьте малый серый диск на бежевый штифт. Уголок направлен к датчику цвета.
+**RU** · Соедините каждую пару красных муфт осью 2L. Нижнее колено направьте вправо. Проденьте бежевый штифт через нижнюю прямую муфту и серое колёсико. Оставьте один шаг для опоры.
 
-**DE** · Baue den roten Hebel aus zwei geraden Verbindern Nr. 2 und einer 2L-Achse. Montiere die kurze Muffe oben und den Winkel unten auf die anderen Achsen. Setze die kleine graue Felge auf einen beigen Stift. Der Winkel zeigt zum Farbsensor.
+**DE** · Verbinde je zwei rote Hülsen mit einer 2L-Achse. Richte den unteren Winkel nach rechts. Stecke den beigen Stift durch die untere gerade Hülse und das graue Rad. Lass eine Noppe für die Lagerung frei.
 
-2 × `32034` (4) · 1 × `32013` (4) · 1 × `32014` (4) · 2 × `32062` (4) · 1 × `4519` (71) · 1 × `42610` (71) · 1 × `32556` (19)
+2 × `32034` (4) · 1 × `32013` (4) · 1 × `32014` (4) · 3 × `32062` (4) · 1 × `42610` (71) · 1 × `32556` (19)
 
 ![LuuMa EV3 · 13](steps/luuma-reference-13.png)
 
@@ -234,15 +238,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 6–8](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=6)
 
-**EN** · Frame the lever between the two short L pieces. Run the 5L across the front with two blue pins at its ends. Add the lower support and check the flag can rock freely around the tan pivot.
+**EN** · Seat the pivot in the middle hole of the lower 5L. Fit one short L at each end using blue axle pins, toes out. Tie the tops with the second 5L. Pin the large L behind them with its short arm down on the left. Check the wheel turns.
 
-**NB** · Sett spaken mellom to korte L-stykker. Legg 5L foran med blå tapper i endene. Sett på den nedre støtten og sjekk at flagget vipper fritt rundt den lysebrune tappen.
+**NB** · Sett dreiepinnen i midten av nedre 5L. Fest korte L-er i endene med blå akselpinner, tærne ut. Koble toppene med den andre 5L. Sett stor L bak med kort arm ned til venstre. Sjekk hjulet.
 
-**RU** · Зажмите рычаг между короткими уголками. Спереди поставьте 5L с синими штифтами по краям. Добавьте нижнюю опору и проверьте свободное качание флажка на бежевом шарнире.
+**RU** · Вставьте ось в центр нижней балки 5L. Синими полуосями прикрепите к концам малые уголки выступами наружу. Свяжите их сверху второй 5L. Сзади установите большой уголок коротким плечом вниз слева. Проверьте вращение колёсика.
 
-**DE** · Setze den Hebel zwischen die kurzen Winkel. Befestige den 5L vorn mit zwei blauen Stiften an den Enden. Ergänze die untere Stütze. Die Fahne soll frei um den hellbraunen Stift kippen.
+**DE** · Stecke den Drehstift ins mittlere Loch der unteren 5L. Setze die kurzen Winkel mit blauen Achsstiften an beide Enden, Spitzen nach außen. Verbinde sie oben mit der zweiten 5L. Befestige den großen Winkel hinten, kurzer Arm links unten. Prüfe das Rad.
 
-2 × `32140` (0) · 1 × `32526` (0) · 1 × `32316` (0) · 1 × `32523` (0) · 2 × `6558` (1) · 1 × `43093` (1) · 1 × `2780` (0)
+2 × `32316` (0) · 2 × `32140` (0) · 1 × `32526` (0) · 2 × `43093` (1) · 3 × `2780` (0)
 
 ![LuuMa EV3 · 14](steps/luuma-reference-14.png)
 
@@ -250,15 +254,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5981luuma 33](https://bricksafe.com/files/JKBrickworks/instructions/5981luuma.pdf#page=33)
 
-**EN** · Hang the switch module from the front links. Seat the top pivot first, then the lower link. Couple the back L to the hole one pitch above the low motor axle with the blue 3L. Slide the frame by hand. Compare the two end positions with the sensor lens before fitting the EV3.
+**EN** · Connect the right ends of the long links to the last short L using two grey pins. Swing the frame onto the projecting upper corner with a tan 3L. Couple the rear L to the hole one pitch above the centre of B with a second tan 3L. Rock gently before fitting the EV3.
 
-**NB** · Heng brytermodulen på de fremre leddene. Sett i øvre tapp før nedre arm. Koble bakre L til hullet rett over nedre motoraksel med blå 3L. Skyv rammen for hånd og sammenlign endestillingene med sensoren før EV3 monteres.
+**NB** · Koble høyre ender av de lange stengene til siste korte L med to grå pinner. Heng rammen på øvre hjørne med en beige 3L. Koble bakre L til hullet ett hakk over sentrum i B med en ny beige 3L. Vipp forsiktig før EV3 monteres.
 
-**RU** · Подвесьте узел к передним тягам. Сначала установите верхний шарнир, затем нижнюю тягу. Соедините задний уголок с отверстием на шаг выше оси нижнего мотора синим 3L. Вручную передвиньте рамку и сравните крайние положения с линзой до установки EV3.
+**RU** · Свяжите правые концы длинных тяг с последним малым уголком двумя серыми штифтами. Подвесьте рамку на верхний выступ бежевым 3L. Вторым бежевым 3L соедините задний уголок с отверстием на шаг выше центра B. Осторожно покачайте до установки EV3.
 
-**DE** · Hänge den Schalter an die vorderen Streben. Setze erst das obere Gelenk und dann die untere Strebe ein. Verbinde den hinteren Winkel per blauem 3L mit dem Loch direkt über der unteren Motorachse. Verschiebe den Rahmen und prüfe beide Endlagen vor der Linse, bevor du den EV3 einsetzt.
+**DE** · Verbinde beide rechten Stangenenden über zwei graue Stifte mit dem letzten kurzen Winkel. Hänge den Rahmen mit einem beigen 3L an der oberen Ecke ein. Verbinde den hinteren Winkel über einen zweiten beigen 3L ein Loch über der Mitte von B. Bewege ihn vorsichtig vor dem Einbau des EV3.
 
-1 × `32140` (0) · 3 × `2780` (0) · 1 × `6558` (1)
+1 × `32140` (0) · 2 × `3673` (71) · 2 × `32556` (19)
 
 ![LuuMa EV3 · 15](steps/luuma-reference-15.png)
 
@@ -298,15 +302,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5982luumaFrame 3–9](https://bricksafe.com/files/JKBrickworks/instructions/5982luumaFrame.pdf#page=3)
 
-**EN** · Clip two socket blocks to each wheel rail, one near each end. Face the studs up and cap each pair of perforated bricks with a 2 × 4. Check the blocks sit level with a straight beam.
+**EN** · At each wheel end use two 3L pins, one either side of the axle, through the rail and both perforated bricks. Cap with a 2 × 4 brick, reinforce underneath and lay a smooth 1 × 8 tile along the outer row, centred above the axle. The four tiles must be level.
 
-**NB** · Fest to festegrupper til hver hjulbjelke, én ved hver ende. Vend knottene opp. Dekk hvert par hullklosser med en 2 × 4. Sjekk høyden med en rett bjelke.
+**NB** · Bruk to 3L ved hvert hjul, én på hver side av akselen, gjennom bjelken og begge hullklossene. Legg 2 × 4 øverst og en plate under. Sentrer en glatt 1 × 8 langs ytre rad over hver aksel. Alle fire skal ligge i samme plan.
 
-**RU** · Закрепите два блока на каждой колёсной балке ближе к концам. Шипы направьте вверх. Накройте каждую пару дырчатых кирпичей деталью 2 × 4. Проверьте высоту прямой балкой.
+**RU** · У каждого колеса пропустите два 3L по обе стороны оси через балку и оба кирпича с отверстиями. Накройте кирпичом 2 × 4, укрепите снизу пластиной. По наружному ряду положите гладкую 1 × 8 центром над осью. Все четыре опоры должны быть в одной плоскости.
 
-**DE** · Befestige zwei Auflagen nahe den Enden jeder Radstrebe. Die Noppen zeigen nach oben. Setze auf jedes Paar Lochsteine einen 2 × 4. Vergleiche die Höhe mit einem geraden Balken.
+**DE** · Setze an jedem Rad zwei 3L neben der Achse durch Schiene und beide Lochsteine. Lege oben einen 2 × 4 und unten eine Platte an. Zentriere eine glatte 1 × 8-Fliese über der Achse auf der Außenreihe. Prüfe alle vier auf gleiche Höhe.
 
-8 × `3701` (0) · 4 × `6558` (1) · 4 × `3001` (0) · 4 × `3022` (0)
+8 × `3701` (0) · 8 × `6558` (1) · 4 × `3001` (0) · 4 × `3022` (0) · 4 × `4162` (0)
 
 ![LuuMa EV3 · 18](steps/luuma-reference-18.png)
 
@@ -332,31 +336,33 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5982luumaFrame 12–13](https://bricksafe.com/files/JKBrickworks/instructions/5982luumaFrame.pdf#page=12)
 
-**EN** · Turn over the hatch. Mount two 1 × 8 Technic bricks parallel to its long edges. Join the short L levers and 5L links with smooth pins. Use the round hole at the opposite end from each cross hole for the tan 3L hinge pins. Check the free edge lifts under light pressure.
+**EN** · Under the hatch fit the two 1 × 8 bricks. Use holes 2 and 7 for the L and 5L links, axle pin in the L. Span their free ends with another 5L using smooth 3L pins. The left and right links have three and four pitches between axes. Leave the pins projecting outward.
 
-**NB** · Snu luken. Monter to 1 × 8 Technic-klosser langs langsidene. Sett sammen korte L-armer og 5L med glatte tapper. Bruk det runde hullet i motsatt ende av krysshullet til lysebrune 3L-tapper. Sjekk at den frie kanten løftes lett.
+**NB** · Sett to 1 × 8 under luken. Bruk hull 2 og 7 til L og 5L, akselpinnen i L. Koble frie ender med en ny 5L og glatte 3L. Venstre og høyre arm har tre og fire hullavstander mellom aksene. La pinnene stikke ut.
 
-**RU** · Переверните люк. Вдоль длинных сторон поставьте два кирпича Technic 1 × 8. Гладкими штифтами соедините короткие уголки с 5L. Вставьте бежевые штифты 3L в круглые отверстия на противоположном от крестовых конце. Свободный край должен легко подниматься.
+**RU** · Под люком поставьте два кирпича 1 × 8. В отверстиях 2 и 7 закрепите уголок и 5L, крестовым концом в уголок. Свяжите свободные концы ещё одной 5L на гладких 3L. Между осями слева три шага, справа четыре. Выпустите штифты наружу.
 
-**DE** · Drehe die Klappe um. Setze zwei 1 × 8-Lochsteine parallel zu den Längskanten ein. Verbinde kurze Winkel und 5L mit glatten Stiften. Nimm für die hellbraunen 3L-Stifte das Rundloch am Ende gegenüber dem Kreuzloch. Der freie Rand soll sich leicht anheben lassen.
+**DE** · Setze beide 1 × 8 unter die Klappe. Verbinde Winkel und 5L in Loch 2 und 7, Kreuzende im Winkel. Verbinde die freien Enden mit einer weiteren 5L und glatten 3L. Die Achsabstände links und rechts betragen drei und vier Noppen. Lass die Stifte außen überstehen.
 
-2 × `3702` (0) · 2 × `32140` (0) · 2 × `32316` (0) · 2 × `3749` (19) · 2 × `3673` (71) · 2 × `32556` (19)
+2 × `3702` (0) · 2 × `32140` (0) · 4 × `32316` (0) · 2 × `3749` (19) · 2 × `3673` (71) · 4 × `32556` (19)
 
 ![LuuMa EV3 · 20](steps/luuma-reference-20.png)
+
+![LuuMa EV3 · 20 +](steps/luuma-reference-20-detail.png)
 
 ## 21 / 30
 
 [5982luumaFrame 14–16](https://bricksafe.com/files/JKBrickworks/instructions/5982luumaFrame.pdf#page=14)
 
-**EN** · Work upside down on the fixed roof. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Fit the cross plate along the left edge. Keep exactly 16 × 8 clear for the loose hatch.
+**EN** · Work upside down. Pair a 6 × 12 with a 6 × 6 on each side of the opening. Put a 1 × 8 across the far left edge. This version leaves a 17 × 8 opening so the hatch can shift one pitch toward that edge.
 
-**NB** · Bygg det faste taket opp ned. Legg en 6 × 12 og en 6 × 6 på hver side av åpningen. Legg tverrplaten til venstre. Hold 16 × 8 ledig til luken.
+**NB** · Arbeid opp ned. Legg 6 × 12 og 6 × 6 sammen på hver side av åpningen. Sett 1 × 8 langs venstre ytterkant. Denne utgaven har en åpning på 17 × 8 så luken kan gli ett hakk mot kanten.
 
-**RU** · Собирайте крышу вверх дном. С каждой стороны проёма положите 6 × 12 и 6 × 6. Замкните левый торец поперечной пластиной. Оставьте проём ровно 16 × 8 для люка.
+**RU** · Работайте вверх дном. Соедините 6 × 12 с 6 × 6 по обе стороны проёма. Вдоль левого края поставьте 1 × 8. В этом варианте проём 17 × 8 позволяет люку сдвигаться на шаг к краю.
 
-**DE** · Baue das feste Dach kopfüber. Lege auf beiden Seiten der Öffnung jeweils eine 6 × 12 und eine 6 × 6 zusammen. Verbinde sie links mit der Querplatte. Lasse genau 16 × 8 für die Klappe frei.
+**DE** · Arbeite kopfüber. Lege je eine 6 × 12 und 6 × 6 neben die Öffnung. Setze eine 1 × 8 an die linke Außenkante. Die Öffnung misst hier 17 × 8, damit die Klappe eine Noppe zur Kante rücken kann.
 
-2 × `3028` (0) · 2 × `3958` (0) · 1 × `3034` (0)
+2 × `3028` (0) · 2 × `3958` (0) · 1 × `3460` (0)
 
 ![LuuMa EV3 · 21](steps/luuma-reference-21.png)
 
@@ -380,15 +386,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5982luumaFrame 20–21](https://bricksafe.com/files/JKBrickworks/instructions/5982luumaFrame.pdf#page=20)
 
-**EN** · Make the roof 38 × 22 with a one-stud strip along front and back. Bridge the joints below with six 2 × 16 plates. Press along every seam before turning it over.
+**EN** · Complete the 38 × 22 roof with a one-stud strip front and back. Use five 2 × 16 plates underneath. Run two 1 × 8 plates end to end along the left edge to preserve the clearance strip.
 
-**NB** · Utvid taket til 38 × 22 med en smal rad foran og bak. Dekk skjøtene under med seks 2 × 16. Trykk langs alle skjøtene før du snur.
+**NB** · Fullfør taket på 38 × 22 med én rad foran og bak. Bruk fem 2 × 16 under. Legg to 1 × 8 etter hverandre langs venstre kant for å bevare klaringen.
 
-**RU** · Доведите крышу до 38 × 22, добавив спереди и сзади полосы шириной в шип. Снизу перекройте стыки шестью 2 × 16. Прижмите все швы перед переворотом.
+**RU** · Завершите крышу 38 × 22 полосками в один ряд спереди и сзади. Снизу поставьте пять пластин 2 × 16. Вдоль левого края положите две 1 × 8 встык, сохранив зазор.
 
-**DE** · Ergänze vorn und hinten je eine Reihe auf 38 × 22. Überbrücke unten die Fugen mit sechs 2 × 16-Platten. Drücke alle Nähte an, bevor du das Dach wendest.
+**DE** · Ergänze das Dach auf 38 × 22 mit je einer Reihe vorne und hinten. Setze fünf 2 × 16 darunter. Lege links zwei 1 × 8 hintereinander, damit der Spalt frei bleibt.
 
-4 × `3460` (0) · 4 × `3666` (0) · 2 × `4477` (0) · 6 × `4282` (0) · 4 × `3023` (0) · 4 × `3021` (0)
+6 × `3460` (0) · 4 × `3666` (0) · 2 × `4477` (0) · 5 × `4282` (0) · 4 × `3023` (0) · 4 × `3021` (0)
 
 ![LuuMa EV3 · 23](steps/luuma-reference-23.png)
 
@@ -406,7 +412,7 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 **DE** · Wende das Dach. Fasse die Längskanten und den Hebelschlitz mit schmalen Fliesen ein. Verlege zehn Reihen quadratische Fliesen. Alle drei Öffnungen bleiben frei.
 
-11 × `4162` (0) · 2 × `6636` (0) · 6 × `63864` (0) · 144 × `3068b` (0)
+12 × `4162` (0) · 2 × `6636` (0) · 6 × `63864` (0) · 140 × `3068b` (0)
 
 ![LuuMa EV3 · 24](steps/luuma-reference-24.png)
 
@@ -414,13 +420,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=6xCd55oSgO4) · [LD
 
 [5982luumaFrame 25–27](https://bricksafe.com/files/JKBrickworks/instructions/5982luumaFrame.pdf#page=25)
 
-**EN** · Turn the roof over again. Lower the hatch into the large opening and capture both pivots beside it with perforated bricks. Frame the perimeter with 28 double-width bricks. Overlap each corner by two studs. Check for rubbing before adding the walls.
+**EN** · Turn the roof over. Place the hatch flush with the right edge of the opening. Seat each pair of projecting pivots in holes 1 and 5 of a 1 × 8 brick. Anchor these bricks under the roof. Build the wide perimeter course. Lift gently and check both sides move together.
 
-**NB** · Snu taket igjen. Sett luken i den store åpningen og fest begge hengslene med hullklosser på sidene. Lag ytterrammen med 28 doble klosser. Overlapp hvert hjørne med to knotter. Sjekk at luken ikke subber.
+**NB** · Snu taket. Legg luken mot åpningens høyre kant. Sett hvert pinnepar i hull 1 og 5 i en 1 × 8. Fest klossene under taket. Bygg det brede kantlaget. Løft forsiktig og sjekk at sidene går likt.
 
-**RU** · Снова переверните крышу. Опустите люк в большой проём и закрепите шарниры дырчатыми кирпичами по бокам. Обведите край 28 двойными кирпичами, перекрывая углы на два шипа. Убедитесь, что люк не трёт.
+**RU** · Переверните крышу. Прижмите люк к правому краю проёма. Вставьте каждую пару штифтов в отверстия 1 и 5 кирпича 1 × 8. Закрепите кирпичи под крышей. Соберите широкий ряд по периметру. Осторожно поднимите люк и проверьте синхронность сторон.
 
-**DE** · Wende das Dach erneut. Setze die Klappe in die große Öffnung. Fange die Gelenke seitlich mit Lochsteinen ab. Baue den Rand aus 28 Doppelsteinen mit zwei Noppen Überlappung an den Ecken. Prüfe, ob die Klappe schleift.
+**DE** · Drehe das Dach um. Lege die Klappe an die rechte Öffnungskante. Setze beide Stiftpaare in Loch 1 und 5 je eines 1 × 8-Steins. Befestige diese unter dem Dach. Baue die breite Randlage. Hebe vorsichtig an und prüfe den Gleichlauf.
 
 2 × `3702` (0) · 28 × `3001` (0)
 
