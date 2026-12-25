@@ -1,0 +1,67 @@
+# Shared Quarto chapters. Plate files are local, with one copy per build action.
+tracked-base:
+  - title: ["Frame","Ramme","Рама","Rahmen"]
+    steps:
+      - plate: track3r-01
+        text: ["Join the two small grey frames with the middle connector. Insert four black pins on each side.","Koble de to små grå rammene med koblingen i midten. Sett inn fire svarte pinner på hver side.","Соедините две малые серые рамки в центре. Вставьте по четыре чёрных штифта с каждой стороны.","Verbinde die beiden kleinen grauen Rahmen in der Mitte. Setze auf jeder Seite vier schwarze Stifte ein."]
+      - plate: track3r-02
+        text: ["Attach the two long end frames. Add two grey connectors to each.","Fest de lange rammene i hver ende. Sett to grå koblinger på hver ramme.","Прикрепите длинные рамки с обоих концов. Установите по два серых соединителя на каждую.","Stecke die langen Rahmen an die beiden Enden. Setze je zwei graue Verbinder ein."]
+      - plate: track3r-03
+        text: ["Fit the first large motor with its red hub facing out. Insert two red pins and four upright black pins for the EV3.","Monter den første store motoren med det røde navet utover. Sett inn to røde pinner og fire svarte pinner som peker opp mot EV3-klossen.","Установите первый большой мотор красной ступицей наружу. Вставьте два красных штифта и четыре чёрных штифта вверх для блока EV3.","Setze den ersten großen Motor mit der roten Nabe nach außen ein. Stecke zwei rote Stifte ein und vier schwarze nach oben für den EV3."]
+      - plate: track3r-04
+        text: ["Fit the other motor with two red pins. Press the EV3 onto the four black pins with the screen facing up.","Fest den andre motoren med to røde pinner. Trykk EV3-klossen på de fire svarte pinnene med skjermen opp.","Закрепите второй мотор двумя красными штифтами. Установите блок EV3 экраном вверх на четыре чёрных штифта.","Befestige den zweiten Motor mit zwei roten Stiften. Drücke den EV3 mit dem Display nach oben auf die vier schwarzen Stifte."]
+  - title: ["Tracks","Belter","Гусеницы","Ketten"]
+    steps:
+      - plate: track3r-05
+        text: ["Build the first track separately. Pin a short black beam at each end of the 13-hole rail. Add the long blue pin.","Bygg det første beltet for seg. Fest en kort svart bjelke i hver ende av bjelken med 13 hull. Sett inn den lange blå pinnen.","Соберите первую гусеницу отдельно. Прикрепите короткие чёрные балки к концам балки с 13 отверстиями. Вставьте длинный синий штифт.","Baue das erste Laufwerk separat. Befestige an jedem Ende des 13-Loch-Balkens einen kurzen schwarzen Balken. Stecke den langen blauen Stift ein."]
+      - plate: track3r-06
+        text: &track6 ["Slide in the two dark grey axles. Fit one rim, a yellow half bush and two short black spacers.","Skyv inn de to mørkegrå akslingene. Sett på én felg, en gul halvbøssing og to korte svarte avstandsstykker.","Вставьте две тёмно-серые оси. Установите один обод, жёлтую полувтулку и две короткие чёрные проставки.","Schiebe die beiden dunkelgrauen Achsen ein. Setze eine Felge, eine gelbe Halbbuchse und zwei kurze schwarze Abstandhalter auf."]
+      - plate: track3r-07
+        text: &track7 ["Add the third black spacer and pin. Fit the large gears on the middle axle with a red bush between them.","Sett på det tredje svarte avstandsstykket og pinnen. Monter de store tannhjulene på den midterste akslingen med en rød bøssing mellom.","Добавьте третью чёрную проставку и штифт. Установите большие шестерни на среднюю ось, поместив между ними красную втулку.","Setze den dritten schwarzen Abstandhalter und den Stift ein. Stecke die großen Zahnräder mit einer roten Buchse dazwischen auf die mittlere Achse."]
+      - plate: track3r-08
+        text: &track8 ["Insert the remaining light grey axle. Fit the second rim and yellow half bush.","Sett inn den siste lysegrå akslingen. Monter den andre felgen og den gule halvbøssingen.","Вставьте оставшуюся светло-серую ось. Установите второй обод и жёлтую полувтулку.","Setze die übrige hellgraue Achse ein. Stecke die zweite Felge und die gelbe Halbbuchse auf."]
+      - plate: track3r-09
+        text: &track9 ["Close the other side with the long rail. Stretch one rubber track over both rims and gears. Fit the unit to the motor.","Lukk den andre siden med den lange bjelken. Tre ett gummibelte rundt felgene og tannhjulene. Fest enheten til motoren.","Закройте вторую сторону длинной балкой. Наденьте одну резиновую гусеницу на оба обода и шестерни. Прикрепите узел к мотору.","Schließe die zweite Seite mit dem langen Balken. Spanne ein Gummiband um beide Felgen und Zahnräder. Setze das Laufwerk an den Motor."]
+      - plate: track3r-10
+        text: ["Build the second track in mirror image. Start with the 13-hole rail, short beams and pins.","Bygg det andre beltet speilvendt. Start med bjelken med 13 hull, de korte bjelkene og pinnene.","Соберите вторую гусеницу зеркально. Начните с балки с 13 отверстиями, коротких балок и штифтов.","Baue das zweite Laufwerk spiegelverkehrt. Beginne mit dem 13-Loch-Balken, den kurzen Balken und den Stiften."]
+      - plate: track3r-11
+        text: *track6
+      - plate: track3r-12
+        text: *track7
+      - plate: track3r-13
+        text: *track8
+      - plate: track3r-14
+        text: *track9
+  - title: ["Motor and sensor","Motor og sensor","Мотор и датчик","Motor und Sensor"]
+    steps:
+      - plate: track3r-15
+        text: ["Insert a red pin above each drive motor. Route the drive cables to B and C, clear of the tracks.","Sett inn en rød pinne over hver drivmotor. Før kablene til B og C, unna beltene.","Вставьте по красному штифту над каждым приводным мотором. Проведите кабели к B и C так, чтобы они не касались гусениц.","Stecke über jedem Antriebsmotor einen roten Stift ein. Führe die Kabel zu B und C und halte sie von den Ketten fern."]
+      - plate: track3r-16
+        text: ["Build the medium motor unit separately. Slide a grey axle through the mount. Fit the first red angle connectors and pins.","Bygg den mellomstore motoren med feste for seg. Skyv en grå aksling gjennom festet. Sett på de første røde vinkelkoblingene og pinnene.","Соберите узел среднего мотора отдельно. Вставьте серую ось в крепление. Установите первые красные уголки и штифты.","Baue den mittleren Motor mit seiner Halterung separat. Schiebe eine graue Achse durch die Halterung. Setze die ersten roten Winkelverbinder und Stifte ein."]
+      - plate: track3r-17
+        text: ["Mirror the two red connectors. Leave the blue axle pins pointing out.","Speilvend de to røde koblingene. La de blå akselpinnene peke utover.","Установите два красных соединителя зеркально. Синие штифты с полуосями должны смотреть наружу.","Setze die beiden roten Verbinder spiegelverkehrt ein. Die blauen Achsstifte zeigen nach außen."]
+      - plate: track3r-18
+        text: ["Slide the long grey axle through the mount. Fit a red bush and a red axle joiner on each side.","Skyv den lange grå akslingen gjennom festet. Sett en rød bøssing og en rød akselkobling på hver side.","Вставьте длинную серую ось в крепление. Установите с каждой стороны красную втулку и красную соединительную муфту.","Schiebe die lange graue Achse durch die Halterung. Setze auf jeder Seite eine rote Buchse und einen roten Achsverbinder auf."]
+      - plate: track3r-19
+        text: ["Fit the short axles and bent black supports. Add a white tooth at each end.","Monter de korte akslingene og de bøyde svarte støttene. Sett en hvit tann i hver ende.","Установите короткие оси и изогнутые чёрные опоры. Добавьте по белому зубцу с каждого конца.","Setze die kurzen Achsen und die gebogenen schwarzen Stützen ein. Stecke an jedes Ende einen weißen Zahn."]
+      - plate: track3r-20
+        text: ["Add the last two black braces. Mount the medium motor between the tracks and connect it to A.","Monter de to siste svarte støttene. Fest den mellomstore motoren mellom beltene og koble den til A.","Добавьте две оставшиеся чёрные опоры. Установите средний мотор между гусеницами и подключите его к A.","Befestige die letzten beiden schwarzen Streben. Setze den mittleren Motor zwischen die Ketten und verbinde ihn mit A."]
+      - plate: track3r-21
+        text: ["Secure both sides with the short axles and red bushes.","Fest begge sider med de korte akslingene og de røde bøssingene.","Зафиксируйте обе стороны короткими осями и красными втулками.","Sichere beide Seiten mit den kurzen Achsen und den roten Buchsen."]
+      - plate: track3r-22
+        text: ["Build the sensor bracket separately. Put the grey axle and two long blue pins into the black L-shaped beam.","Bygg sensorfestet for seg. Sett den grå akslingen og to lange blå pinner i den svarte L-bjelken.","Соберите крепление датчика отдельно. Вставьте серую ось и два длинных синих штифта в чёрную Г-образную балку.","Baue die Sensorhalterung separat. Stecke die graue Achse und zwei lange blaue Stifte in den schwarzen L-Balken."]
+      - plate: track3r-23
+        text: ["Fit the infrared sensor facing away from the medium motor. Attach its bracket and connect it to input 4. TRACK3R and Wytch3 share steps 1–23.","Monter IR-sensoren slik at den vender bort fra den mellomstore motoren. Fest braketten og koble sensoren til inngang 4. Trinn 1–23 er felles for TRACK3R og Wytch3.","Направьте ИК-датчик в сторону от среднего мотора. Закрепите кронштейн и подключите датчик ко входу 4. Шаги 1–23 одинаковы для TRACK3R и Wytch3.","Der Infrarotsensor zeigt vom mittleren Motor weg. Befestige die Halterung und schließe den Sensor an Eingang 4 an. Die Schritte 1–23 sind für TRACK3R und Wytch3 gleich."]
+spinner:
+  - title: ["Panels and spinner","Paneler og rotor","Панели и ротор","Verkleidung und Rotor"]
+    steps:
+      - plate: track3r-24
+        text: ["Attach the first white side panel above the track. Fit its black L-beam, blue axle pin and white tooth.","Fest det første hvite sidepanelet over beltet. Monter den svarte L-bjelken, den blå akselpinnen og den hvite tannen.","Закрепите первую белую панель над гусеницей. Добавьте чёрную Г-образную балку, синий штифт с полуосью и белый зубец.","Befestige die erste weiße Seitenverkleidung über der Kette. Ergänze den schwarzen L-Balken, den blauen Achsstift und den weißen Zahn."]
+      - plate: track3r-25
+        text: ["Mirror the panel, beam and tooth over the other track.","Monter panelet, bjelken og tannen speilvendt over det andre beltet.","Зеркально установите панель, балку и зубец над второй гусеницей.","Baue Verkleidung, Balken und Zahn spiegelbildlich über der zweiten Kette an."]
+      - plate: track3r-26
+        text: ["Build the spinner separately. Join the bent arms with red connectors and short grey axles.","Bygg rotoren for seg. Sett sammen de bøyde armene med røde koblinger og korte grå akslinger.","Соберите ротор отдельно. Соедините изогнутые рычаги красными соединителями и короткими серыми осями.","Baue den Rotor separat. Verbinde die gebogenen Arme mit roten Verbindern und kurzen grauen Achsen."]
+      - plate: track3r-27
+        text: ["Insert the blue axle pins. Add the two black cams and the centre axle.","Sett inn de blå akselpinnene. Monter de to svarte kamskivene og akslingen i midten.","Вставьте синие штифты с полуосями. Добавьте два чёрных кулачка и центральную ось.","Stecke die blauen Achsstifte ein. Setze die beiden schwarzen Nockenscheiben und die mittlere Achse ein."]
+      - plate: track3r-28
+        text: ["Fit the red axles and grey end brackets. Pin the white blades in pairs. Seat the spinner on the motor shaft.","Monter de røde akslingene og de grå endefestene. Fest de hvite bladene parvis. Sett rotoren på motorakslingen.","Установите красные оси и серые крепления на концах. Закрепите белые лопасти попарно. Посадите ротор на вал мотора.","Setze die roten Achsen und die grauen Endhalter ein. Befestige die weißen Blätter paarweise. Stecke den Rotor auf die Motorachse."]

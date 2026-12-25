@@ -46,6 +46,11 @@ def document(robot):
         if not (HERE / robot / plate).is_file():
             raise FileNotFoundError(plate)
         lines += [f"## {n}", ""]
+        if n == 5:
+            booklet = "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page="
+            lines += [f"Set aside the four black 13-hole beams (41239) from the [31313 parts list]({booklet}47). "
+                      f"Use one as the [first rail]({booklet}15) and one to [close the track]({booklet}19). "
+                      f"Save the other two for the [second track]({booklet}20). Each short black beam has three holes.", ""]
         if witch and n > COMMON:
             first, last, label = re.fullmatch(r"(\d+)-(\d+)\. (.+)", label).groups()
             photos = "../../../../lessons/ev3lessons/wytch3/"

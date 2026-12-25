@@ -23,6 +23,8 @@ Original PDF SHA-256 digests
 
 ## Redrawn views
 
+The [tracked chassis](cad-tracked/AUDIT.md) is adapted from [Philippe Hurbain’s TRACK3R](https://library.ldraw.org/omr/sets/1018). The 29 drawings in `cad-tracked/` retain [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) attribution. [The shared chapters](assemblies.yml) supply the same 23 steps to Wytch3 and TRACK3R. Each guide then continues with its own attachments. The Quarto build expands each `include` in place, assigns local numbers and copies each PNG once. When reusing a section, verify all pins, orientation and cable routing. Keep any differences outside the shared section.
+
 The [CAD process](../cad/README.md) renders geometry from the authors' digital models and
 the [LDraw.org parts library](https://library.ldraw.org/). New instructional drawings and
 captions for the EV3Lessons models are shared under the same CC BY-NC-SA 4.0 as the manuals.

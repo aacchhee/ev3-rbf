@@ -1,6 +1,6 @@
 # Brick Studio geometry archive
 
-**[Open the 17 standalone models, build notes and review pictures](models/README.md)** · [Additional design sources](models/SOURCES.md)
+**[Open 27 robot models, a separate controller, build notes and pictures](models/README.md)** · [Additional design sources](models/SOURCES.md)
 
 The source branch keeps the inputs for 315 teaching views. The website and apps use the rendered pictures. Recovering a scene needs no network, LDraw installation, conversion map or physical brick.
 
@@ -24,6 +24,14 @@ Open `views.json` and select a key such as `cad-covers/enterprise.png`, `cad-ste
 * The seven original renderer mesh sets and their corresponding credit lists are recovered byte for byte. The early `nxt-geometry.json` is identical to `nxt-cad.json` and `nxt-credits.json` duplicates the same credit mapping in a different order. The archive also contains the recorded build order, cameras, trays, step inventories, page mappings and pilot plates.
 
 ## Source and verification
+
+Run `python studio/guides/cad/geometry/check.py build/ldraw-library.zip` with
+NumPy and the official LDraw library. The checker examines every `model.ldr`,
+including module variants. It reports pins that miss a hole, crooked joints,
+socket surrounds that share space, and part surfaces that enter a pin's core.
+The overlap check covers material around the holes. Use the source instructions
+to review other contacts and assembly order. An exception belongs in
+`joint-exceptions.json` with the model path, finding, placement numbers and reason.
 
 [geometry.json.xz](geometry.json.xz) uses lossless XZ compression. [manifest.json](manifest.json) gives SHA-256 digests for the compressed and uncompressed JSON, recovered files, licence texts and source models. Verification also checks references, pose dimensions and attribution. The checked-in [author index](AUTHORS.md) corresponds to the complete per-file attribution records in the extracted `notices.json`.
 

@@ -1,0 +1,304 @@
+[
+  {
+    "eye": [
+      0.5,
+      -0.4,
+      -1
+    ],
+    "text": [
+      "Set both red hubs forward, 6 holes apart. Insert two black pins in each rear row, leaving the middle holes free.",
+      "Vend begge røde nav fremover med seks hulls avstand. Sett to svarte pinner i hver bakre rad og la midthullene stå åpne.",
+      "Направьте красные ступицы вперёд с разносом в 6 шагов. В каждый задний ряд вставьте два чёрных штифта, оставив середину пустой.",
+      "Richte die roten Naben nach vorn aus, Abstand 6 Lochabstände. Stecke hinten in jede Reihe zwei schwarze Stifte. Die Mitte bleibt frei."
+    ],
+    "source": "#282 · Motor pair. Proposed rear mounting holes.",
+    "first": 1,
+    "last": 10
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.25,
+      -1
+    ],
+    "text": [
+      "Press one 13L beam across each row. Use holes 3, 5, 9 and 11. Keep the sockets between the beams accessible.",
+      "Trykk en 13L-bjelke på hver rad i hull 3, 5, 9 og 11. Hold kontaktene mellom bjelkene åpne.",
+      "Наденьте на каждый ряд балку 13L через отверстия 3, 5, 9 и 11. Оставьте разъёмы между балками открытыми.",
+      "Drücke pro Reihe einen 13L-Balken auf die Stifte in Löchern 3, 5, 9 und 11. Lass die Buchsen dazwischen frei."
+    ],
+    "source": "#429 · Two 13L beams. The 15L demonstration pair is a separate option.",
+    "first": 11,
+    "last": 12
+  },
+  {
+    "eye": [
+      0.35,
+      0.5,
+      -1
+    ],
+    "text": [
+      "Pin the socket behind the lower beam at holes 6 and 8. Point the open cup down. Keep the centre clear.",
+      "Fest holderen bak den nedre bjelken i hull 6 og 8. Vend åpningen ned og hold midten fri.",
+      "Закрепите обойму за нижней балкой в отверстиях 6 и 8. Чашку поверните вниз, центр оставьте свободным.",
+      "Befestige die Fassung hinter dem unteren Balken an Loch 6 und 8. Die Schale öffnet sich nach unten. Halte die Mitte frei."
+    ],
+    "source": "#282 · Rear ball mount, inferred from the rear support and the socket geometry.",
+    "focus": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "detail_eye": [
+      -0.6,
+      0.5,
+      -1
+    ],
+    "first": 13,
+    "last": 15
+  },
+  {
+    "eye": [
+      0.45,
+      0.95,
+      -1
+    ],
+    "text": [
+      "Seat the steel ball from below, past the retaining lip. Check that it stays captured and rolls in every direction.",
+      "Trykk stålkulen inn nedenfra forbi kanten. Sjekk at den sitter fast og ruller i alle retninger.",
+      "Вдавите стальной шар снизу за кромку. Убедитесь, что он удерживается и свободно катится во все стороны.",
+      "Drücke die Stahlkugel von unten über den Halterand. Prüfe, ob sie gehalten wird und frei in alle Richtungen rollt."
+    ],
+    "source": "#282 · Ball and socket.",
+    "focus": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "detail_eye": [
+      0.95,
+      0.22,
+      -0.5
+    ],
+    "first": 16,
+    "last": 16
+  },
+  {
+    "eye": [
+      0.25,
+      -0.7,
+      1
+    ],
+    "text": [
+      "Inside each motor tab, point the two round holes of a cross block up and forward. Push a red 2L axle sideways through each pair of crosses.",
+      "Legg en krysskloss innenfor hvert motorfeste med de to runde hullene opp og frem. Skyv en rød 2L-aksel sidelengs gjennom hvert par krysshull.",
+      "Поставьте блоки изнутри креплений, два круглых отверстия сверху и впереди. Вставьте красные оси 2L сбоку в совмещённые крестовые отверстия.",
+      "Setze die Verbinder innen an die Motorlaschen. Die runden Löcher zeigen nach oben und liegen vorn. Schiebe die roten 2L-Achsen seitlich durch die Kreuzlöcher."
+    ],
+    "source": "#282 · Proposed hidden front support.",
+    "focus": [
+      0,
+      1,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detail_eye": [
+      -1,
+      -0.35,
+      0.25
+    ],
+    "first": 17,
+    "last": 20
+  },
+  {
+    "eye": [
+      0.4,
+      -0.9,
+      0.65
+    ],
+    "text": [
+      "Put two black pins into each block from above. Seat holes 1 and 2 of each 9L beam on them. Point the long ends forward.",
+      "Sett to svarte pinner i hver kloss ovenfra. Trykk hull 1 og 2 i hver 9L-bjelke på dem. Vend de lange endene fremover.",
+      "Вставьте сверху по два чёрных штифта в блоки. Нажмите на отверстия 1 и 2 балок 9L. Длинные концы направьте вперёд.",
+      "Stecke von oben zwei schwarze Stifte in jeden Verbinder. Drücke Loch 1 und 2 der 9L-Balken darauf. Die langen Enden zeigen nach vorn."
+    ],
+    "source": "#282 · Proposed hidden front support.",
+    "focus": [
+      16,
+      17,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "detail_eye": [
+      0.6,
+      0.8,
+      0.9
+    ],
+    "first": 21,
+    "last": 26
+  },
+  {
+    "eye": [
+      -0.6,
+      -0.5,
+      1
+    ],
+    "text": [
+      "Pin a black 3L spacer over holes 7–9 of each beam at hole 7. Feed blue 3L pins up through hole 9, leaving one length above.",
+      "Fest et svart 3L-mellomstykke over hull 7–9 på hver bjelke med en pinne i hull 7. Før blå 3L-pinner opp i hull 9 med én lengde fri over.",
+      "Закрепите чёрные проставки 3L над отверстиями 7–9 штифтами в отверстии 7. Введите синие штифты 3L в отверстие 9 снизу, оставив один шаг сверху.",
+      "Setze schwarze 3L-Abstandhalter über Loch 7–9 und sichere sie an Loch 7. Schiebe blaue 3L-Stifte von unten durch Loch 9, oben eine Länge frei."
+    ],
+    "source": "#282 · Front pins below the screen end. Proposed spacers.",
+    "focus": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "detail_eye": [
+      0.9,
+      0.5,
+      0.3
+    ],
+    "first": 27,
+    "last": 32
+  },
+  {
+    "eye": [
+      -0.5,
+      -0.6,
+      1
+    ],
+    "text": [
+      "Lower the EV3 screen up, A–D forward. Engage the middle hole of each front underside row. Push the round ends of the blue pins into the lowest rear side holes.",
+      "Senk EV3 med skjermen opp og A–D frem. Treff midthullet i hver fremre rad på undersiden. Trykk de runde blå endene i de nederste sidehullene bak.",
+      "Опустите EV3 экраном вверх, A–D вперёд. Попадите в средние отверстия передних рядов снизу. Вставьте круглые концы синих штифтов в нижние боковые отверстия сзади.",
+      "Senke den EV3 mit Display oben und A–D vorn auf die mittleren Löcher der beiden vorderen Bodenreihen. Stecke die runden blauen Enden hinten in die unteren Seitenlöcher."
+    ],
+    "source": "#282 · Display and ports as shown.",
+    "focus": [
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "detail_eye": [
+      0.7,
+      0.55,
+      -0.9
+    ],
+    "first": 33,
+    "last": 35
+  },
+  {
+    "eye": [
+      1,
+      0.3,
+      -0.55
+    ],
+    "text": [
+      "Fit one short red axle in each lower motor cross and a pin one hole forward. Slide the white bends on from outside, long leg up over the blue axle end.",
+      "Sett en kort rød aksel i hvert nedre motorkryss og en pinne ett hull frem. Skyv de hvite vinkelbjelkene inn fra siden med den lange armen opp på det blå akselkrysset.",
+      "В нижние кресты моторов вставьте короткие красные оси, на шаг впереди поставьте штифты. Надвиньте белые балки снаружи длинной частью вверх на синие оси.",
+      "Stecke unten je eine kurze rote Achse ins Motorkreuz und einen Stift ein Loch weiter vorn. Schiebe die weißen Winkel von außen auf, langer Schenkel nach oben über das blaue Achsende."
+    ],
+    "source": "#282 · White side braces. Check these joints before fitting the wheels.",
+    "focus": [
+      0,
+      1,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "detail_eye": [
+      -1,
+      0.12,
+      0.25
+    ],
+    "first": 36,
+    "last": 41
+  },
+  {
+    "eye": [
+      0.9,
+      -0.15,
+      1
+    ],
+    "text": [
+      "Leave the four upper red pins one hole proud as shown. Slide a 7L axle through each red output, flush with its inner face.",
+      "La de fire øvre røde pinnene stikke ett hull ut som vist. Skyv en 7L-aksel gjennom hvert røde nav til den flukter på innsiden.",
+      "Оставьте четыре верхних красных штифта выдвинутыми на один шаг. Проведите оси 7L через красные ступицы заподлицо с внутренней стороной.",
+      "Lass die vier oberen roten Stifte wie gezeigt eine Lochbreite vorstehen. Schiebe je eine 7L-Achse von außen innen bündig durch die rote Nabe."
+    ],
+    "source": "#282 · Upper pins and output shafts.",
+    "focus": [
+      0,
+      1,
+      32,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "detail_eye": [
+      -0.9,
+      0.1,
+      -0.65
+    ],
+    "first": 42,
+    "last": 47
+  },
+  {
+    "eye": [
+      -0.95,
+      -0.45,
+      0.85
+    ],
+    "text": [
+      "Seat each tyre on a grey rim first. Slide both wheels onto the axles, recesses out. Measure 15 holes between tyre centres. Check the ball and both tyres touch together.",
+      "Legg hvert dekk på en grå felg først. Skyv hjulene på akslene med fordypningen ut. Mål 15 hull mellom dekkmidtene. Sjekk at kulen og begge dekk berører gulvet samtidig.",
+      "Сначала наденьте шины на серые диски. Насадите колёса углублением наружу. Между центрами шин 15 шагов. Проверьте одновременное касание пола шаром и обеими шинами.",
+      "Ziehe die Reifen zuerst auf die grauen Felgen. Schiebe die Räder mit der Vertiefung nach außen auf die Achsen. Prüfe 15 Lochabstände zwischen Reifenmitten und alle drei Bodenkontakte."
+    ],
+    "source": "#282 · Wheel pair and rear contact.",
+    "focus": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "detail_eye": [
+      0.95,
+      0.15,
+      1
+    ],
+    "first": 48,
+    "last": 51
+  }
+]

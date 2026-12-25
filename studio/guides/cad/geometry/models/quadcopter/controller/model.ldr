@@ -1,0 +1,73 @@
+0 EV3 Quadcopter Controller - reconstructed reference assembly
+0 Name: model.ldr
+0 Author: Brick Studio, after Sanjay and Arvind Seshan
+0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
+0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 https://ev3lessons.com/RobotDesigns/instructions/Controller.pdf
+0 See AUDIT.md for placement assumptions. +Y down.
+0 // Page 4. Start with the EV3 and the first stand.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
+1 71 100 20 -80 0 1 0 0 0 1 1 0 0 32271.dat
+1 1 90 20 -80 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 176 -32 0 -1 0 0.8 0 0.6 -0.6 0 0.8 32525.dat
+1 0 110 140 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 110 164 -48 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 100 120 80 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Page 6. Crossbar and opposite stand.
+1 71 0 252 36 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 41239.dat
+1 71 100 236 48 0 0 -1 0.6 0.8 0 0.8 -0.6 0 55615.dat
+1 71 -100 236 48 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 55615.dat
+1 71 -100 20 -80 0 1 0 0 0 1 1 0 0 32271.dat
+1 1 -90 20 -80 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -120 176 -32 0 -1 0 0.8 0 0.6 -0.6 0 0.8 32525.dat
+1 0 -110 140 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 164 -48 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Page 9. Motor and remaining upright.
+1 15 -120 -10 40 -1 0 0 0 0 1 0 1 0 99455.dat
+1 71 -120 120 80 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -120 60 80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Page 11. Motor crank.
+1 71 -120 -1 40 0 -1 0 1 0 0 0 0 1 4519.dat
+1 72 -120 -20 60 0 0 1 1 0 0 0 1 0 32184.dat
+1 71 -120 -40 80 0 -1 0 1 0 0 0 0 1 4519.dat
+1 72 -120 -60 100 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Page 13. Control frame and colour markers.
+1 71 140 0 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 1 100 0 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 120 0 -100 0 -1 0 1 0 0 0 0 1 32523.dat
+1 1 100 0 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 2 120 0 100 0 -1 0 1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Page 19. Inward-facing touch sensors.
+1 15 140 0 -100 1 0 0 0 -1 0 0 0 -1 95648.dat
+1 1 140 0 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 160 0 -100 0 -1 0 1 0 0 0 0 1 32523.dat
+1 4 180 0 -80 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 71 140 0 -100 1 0 0 0 1 0 0 0 1 32073.dat
+1 15 140 0 100 -1 0 0 0 -1 0 0 0 1 95648.dat
+1 1 140 0 120 1 0 0 0 1 0 0 0 1 6558.dat
+1 2 160 0 100 0 -1 0 1 0 0 0 0 1 32523.dat
+1 4 180 0 80 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 71 140 0 100 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Page 20. Lever pivot and spacers.
+1 71 140 0 0 0 -1 0 1 0 0 0 0 1 87082.dat
+1 71 140 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 120 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 140 -30 0 0 -1 0 1 0 0 0 0 1 62462.dat
+1 71 160 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 140 30 0 0 -1 0 1 0 0 0 0 1 62462.dat
+0 STEP
+0 // Page 21. Pair of control discs.
+1 1 140 -50 0 0 1 0 -1 0 0 0 0 1 43093.dat
+1 72 140 -55 0 1 0 0 0 0 1 0 -1 0 4185a.dat
+1 72 140 -65 0 1 0 0 0 0 1 0 -1 0 4185a.dat

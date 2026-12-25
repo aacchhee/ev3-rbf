@@ -1,0 +1,226 @@
+[
+  {
+    "page": 6,
+    "text": [
+      "Turn the medium motor so its lugs point up. Fit two red brackets and stack the black, grey and black beams across its output.",
+      "Snu den mellomstore motoren med festene opp. Fest to røde beslag og legg en svart, en grå og en svart bjelke foran akselutgangen.",
+      "Поверните средний мотор креплениями вверх. Поставьте два красных кронштейна и три балки перед выходом мотора в порядке чёрная, серая, чёрная.",
+      "Drehe den mittleren Motor mit den Laschen nach oben. Montiere zwei rote Halter und vor dem Antrieb nacheinander einen schwarzen, grauen und schwarzen Balken."
+    ],
+    "eye": [
+      -0.8,
+      -0.5,
+      1
+    ]
+  },
+  {
+    "page": 9,
+    "text": [
+      "Put the 7L axle in the motor and four 9L axles beside it. Fit three 8-tooth gears between two 24-tooth gears.",
+      "Sett 7L-akslingen i motoren og fire 9L-akslinger ved siden av. Monter tre tannhjul med 8 tenner mellom to med 24 tenner.",
+      "Вставьте в мотор ось 7L, по бокам четыре оси 9L. Между двумя шестернями на 24 зуба поставьте три шестерни на 8 зубьев.",
+      "Stecke die 7L-Achse in den Motor und vier 9L-Achsen daneben. Setze drei Zahnräder mit 8 Zähnen zwischen zwei mit 24 Zähnen."
+    ],
+    "eye": [
+      -0.8,
+      -0.64,
+      1
+    ]
+  },
+  {
+    "page": 13,
+    "text": [
+      "Slide on the three short bearings. Hold four bushes between the two seven-hole beams.",
+      "Tre på de tre korte lagrene. Plasser fire bøssinger mellom de to bjelkene med sju hull.",
+      "Наденьте три короткие опоры. Поставьте четыре втулки между двумя балками на семь отверстий.",
+      "Schiebe die drei kurzen Lager auf. Setze vier Buchsen zwischen die beiden 7er-Balken."
+    ],
+    "eye": [
+      -0.8,
+      -0.7,
+      1
+    ]
+  },
+  {
+    "page": 18,
+    "text": [
+      "Close the axle row with the remaining bearing beams. Centre the four-pin connector on the front beam.",
+      "Lukk akselrekken med resten av lagerbjelkene. Sett koblingsstykket med fire pinner midt på den fremste bjelken.",
+      "Закройте ряд осей остальными опорными балками. По центру передней балки поставьте соединитель с четырьмя штифтами.",
+      "Schließe die Achsreihe mit den übrigen Lagerbalken. Setze den Vierfachverbinder mittig auf den vorderen Balken."
+    ],
+    "eye": [
+      -0.8,
+      -0.55,
+      1
+    ]
+  },
+  {
+    "page": 22,
+    "text": [
+      "Lock the short black beam to the front. Stack two nine-hole beams above it and leave the two outer blue pins pointing up.",
+      "Lås den korte svarte bjelken foran. Legg to bjelker med ni hull over den og la de to ytterste blå pinnene peke opp.",
+      "Закрепите короткую чёрную балку спереди. Поставьте сверху две балки на девять отверстий. Крайние синие штифты направьте вверх.",
+      "Befestige den kurzen schwarzen Balken vorn. Setze zwei 9er-Balken darüber. Die beiden äußeren blauen Stifte zeigen nach oben."
+    ],
+    "eye": [
+      -0.81,
+      -0.58,
+      1
+    ]
+  },
+  {
+    "page": 23,
+    "text": [
+      "Join the white rails with three grey crossbars. Keep four black pins free on top for the EV3.",
+      "Bind de hvite skinnene sammen med tre grå tverrbjelker. La fire svarte pinner stå opp til EV3.",
+      "Соедините белые направляющие тремя серыми поперечинами. Оставьте сверху четыре чёрных штифта для EV3.",
+      "Verbinde die weißen Schienen mit drei grauen Querbalken. Lass oben vier schwarze Stifte für den EV3 frei."
+    ],
+    "eye": [
+      -0.81,
+      -0.58,
+      1
+    ]
+  },
+  {
+    "page": 26,
+    "text": [
+      "Push two black sleeves onto the front axle pins. Add the short red axles and angle both elbows down.",
+      "Skyv to svarte hylser på akselpinnene foran. Sett inn de korte røde akslingene og vri begge vinkelstykkene ned.",
+      "Наденьте две чёрные муфты на передние полуоси. Вставьте короткие красные оси и направьте оба уголка вниз.",
+      "Schiebe zwei schwarze Hülsen auf die vorderen Achsstifte. Setze die kurzen roten Achsen ein und richte beide Winkel nach unten."
+    ],
+    "eye": [
+      -0.83,
+      -0.52,
+      1
+    ]
+  },
+  {
+    "page": 28,
+    "text": [
+      "Fit the infrared sensor. Make two U-shaped gear units. Slide the first onto a long black axle between two 11-hole legs.",
+      "Fest den infrarøde sensoren. Bygg to U-formede girenheter. Tre den første på en lang svart aksling mellom to bein med elleve hull.",
+      "Установите ИК-датчик. Соберите два П-образных узла с шестернями. Наденьте первый на длинную чёрную ось между ногами на 11 отверстий.",
+      "Setze den Infrarotsensor ein. Baue zwei U-förmige Getriebe. Schiebe das erste auf eine lange schwarze Achse zwischen zwei 11er-Beinen."
+    ],
+    "eye": [
+      -1,
+      -0.54,
+      0.8
+    ]
+  },
+  {
+    "page": 31,
+    "text": [
+      "Mirror the drive on the other side. Secure the ends with grey bushes and yellow half bushes. Add two ball stops and two rollers.",
+      "Speilvend driften på den andre siden. Fest endene med grå bøssinger og gule halvbøssinger. Sett på to kuleanslag og to ruller.",
+      "Повторите привод зеркально. Зафиксируйте концы серыми втулками и жёлтыми полувтулками. Добавьте два шаровых упора и два ролика.",
+      "Baue den zweiten Antrieb spiegelbildlich. Sichere die Enden mit grauen Buchsen und gelben Halbbuchsen. Setze zwei Kugelanschläge und zwei Rollen ein."
+    ],
+    "eye": [
+      1,
+      -0.45,
+      0.65
+    ]
+  },
+  {
+    "page": 37,
+    "text": [
+      "Build two matching soles from 5 × 7 frames and side beams. Set a turntable in each and secure the base with four blue pins.",
+      "Bygg to like såler av rammer på 5 × 7 og sidebjelker. Sett inn en dreieskive i hver og fest den nedre delen med fire blå pinner.",
+      "Соберите две одинаковые подошвы из рамок 5 × 7 и боковых балок. В каждую вставьте поворотный круг и закрепите его основание четырьмя синими штифтами.",
+      "Baue zwei gleiche Sohlen aus 5 × 7-Rahmen und Seitenbalken. Setze je einen Drehkranz ein und befestige das Unterteil mit vier blauen Stiften."
+    ],
+    "eye": [
+      -0.8,
+      -0.22,
+      1
+    ]
+  },
+  {
+    "page": 44,
+    "text": [
+      "Fit each upper frame, the two stop axles and the small gear inside the ring. Couple the joint to the vertical shaft and pin both ends to the legs.",
+      "Sett på den øvre rammen, de to akslingene med stopp og det lille tannhjulet inni ringen. Koble leddet til den loddrette akslingen og fest begge endene til beina.",
+      "Поставьте верхнюю рамку, две оси с упорами и маленькую шестерню внутри кольца. Соедините шарнир с вертикальной осью и прикрепите концы рамки к ногам.",
+      "Montiere den oberen Rahmen, zwei Achsen mit Anschlag und das kleine Zahnrad im Ring. Kopple das Gelenk an die senkrechte Welle und stecke beide Enden an die Beine."
+    ],
+    "eye": [
+      1,
+      -0.44,
+      0.86
+    ]
+  },
+  {
+    "page": 49,
+    "text": [
+      "Join two black straight connectors on a short axle with a pin holder between them. Fit one bar along the inside of each foot.",
+      "Koble to rette svarte skjøter på en kort aksling med en pinneholder mellom dem. Fest én stang på innsiden av hver fot.",
+      "Соедините две прямые чёрные муфты короткой осью. Между ними поставьте держатель со штифтом. Прикрепите по одной сборке изнутри каждой стопы.",
+      "Verbinde zwei gerade schwarze Verbinder auf einer kurzen Achse mit einem Stifthalter dazwischen. Befestige an jeder Fußinnenseite eine solche Stange."
+    ],
+    "eye": [
+      -0.81,
+      -0.57,
+      1
+    ]
+  },
+  {
+    "page": 51,
+    "text": [
+      "Mount four short L beams at the feet. Pin a vertical nine-hole beam to each, leaving its upper end free.",
+      "Sett fire korte L-bjelker på føttene. Fest en loddrett bjelke med ni hull til hver og la den øvre enden være fri.",
+      "Поставьте четыре коротких уголка на стопы. К каждому прикрепите вертикальную балку на девять отверстий. Верхние концы пока оставьте свободными.",
+      "Befestige vier kurze L-Träger an den Füßen. Stecke an jeden einen senkrechten 9er-Balken und lass die oberen Enden frei."
+    ],
+    "eye": [
+      0.92,
+      -0.53,
+      1
+    ]
+  },
+  {
+    "page": 54,
+    "text": [
+      "Close the upper joints with four more L beams. The blue axle ends fit the cross-shaped holes.",
+      "Lukk de øvre leddene med fire nye L-bjelker. De blå akselendene passer i krysshullene.",
+      "Закройте верхние шарниры ещё четырьмя уголками. Вставьте синие концы полуосей в крестообразные отверстия.",
+      "Schließe die oberen Gelenke mit vier weiteren L-Trägern. Die blauen Achsenden passen in die Kreuzlöcher."
+    ],
+    "eye": [
+      -0.95,
+      -0.39,
+      1
+    ]
+  },
+  {
+    "page": 58,
+    "text": [
+      "Tie the inner legs with two short black crossbars and the long rear bar. Route the motor and sensor cables between the white rails as shown on page 58.",
+      "Bind de indre beina sammen med to korte svarte tverrbjelker og den lange bakre bjelken. Før kablene fra motoren og sensoren mellom de hvite skinnene som på side 58.",
+      "Свяжите внутренние ноги двумя короткими чёрными поперечинами и длинной задней балкой. Проведите кабели мотора и датчика между белыми направляющими, как на странице 58.",
+      "Verbinde die Innenbeine mit zwei kurzen schwarzen Querbalken und dem langen hinteren Balken. Führe die Motor- und Sensorkabel wie auf Seite 58 zwischen den weißen Schienen hindurch."
+    ],
+    "eye": [
+      0.8,
+      -0.34,
+      -1
+    ]
+  },
+  {
+    "page": 59,
+    "text": [
+      "Seat the EV3 on the four pins with its display above the sensor end. Check both cable routes against the original before powering on.",
+      "Sett EV3 på de fire pinnene med skjermen mot sensoren. Sjekk begge kabelføringene mot originalen før du slår på.",
+      "Поставьте EV3 на четыре штифта экраном к датчику. Перед включением сверьте прокладку обоих кабелей с оригиналом.",
+      "Setze den EV3 mit dem Bildschirm zum Sensor hin auf die vier Stifte. Prüfe vor dem Einschalten beide Kabelwege anhand der Vorlage."
+    ],
+    "eye": [
+      -0.92,
+      -0.57,
+      1
+    ]
+  }
+]
