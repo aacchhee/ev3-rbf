@@ -12,13 +12,13 @@ This sequence goes directly to the final wrist fitting. It deliberately skips th
 
 Each foot has an end rim opposite two gears and uses one belt represented by 12 curved and 24 straight segments. Check the tireless rim, axle seating and independent hip angles against pages 4–51. These legs differ from both TRACK3R’s chassis and GRIPP3R’s triangular drive. The upright pose approximates the pivots. Use pages 55–57 to open and reseat the EV3 for the leads. Use 25 cm for B, C, 1 (touch) and 3 (colour), and 35 cm for A and 4 (infrared). Keep slack at the elbows. Batteries, stickers and cable runs are omitted.
 
-Check the support pins below the EV3 and the mirrored fairings against pages 49–63. Worm engagement, elbow spacing, the elastic band around the gripper, visor angle, magazine closure and beacon carriage all need physical checks. The band is shown relaxed. The model does not establish firing or gripping function.
+Check the support pins below the EV3 and the mirrored fairings against pages 49–63. Worm engagement, elbow spacing, the elastic band around the gripper, shoulder arch, visor angle, magazine closure and beacon carriage all need physical checks. Use pages 79 and 116 to confirm the arms. The attachment on A is centred on the output and points straight forward in this pose. The beacon uses a slope of three holes up for four forward, inferred from the angled rail. The band is shown relaxed. The model does not establish firing or gripping function.
 
 ## Independent comparison
 
 [JGW3000’s 31313EV3RSTORM-m6.lxf](https://bricksafe.com/files/JGW3000/31313/31313EV3RSTORM-m6.lxf) · [Author’s notes](https://www.eurobricks.com/forum/forums/topic/41226-key-topic-official-lego-sets-made-in-ldd/page/183/). LEGO Digital Designer 4.3, LXFML 5.0, brick set 2075. SHA-256 `f405733da225fd72babcbb64a0771991c31a6a6e3248d99c4665041dd509376b`. No redistribution grant was identified. The archive was used for comparison only. No fan placements, images or files are included.
 
-The LXF contains 470 brick records, six of them leads. The combination of 54271 and 53550, three 54821 balls, 72156 remote and 44309 tyre matches the final two missions. Both inventories have three motors and three sensors. The study uses 541 placements in 32 stages. Counting the two tracks as one piece each gives 471 items, seven more than the cable-free comparison. The pin count and types differ, including 12 more 43093 axle pins and four fewer 6558 pins. Recheck the axle lengths, towball seating and the rear blue connector before relying on the list.
+The LXF contains 470 brick records, six of them leads. The combination of 54271 and 53550, three 54821 balls, 72156 remote and 44309 tyre matches the final two missions. Both inventories have three motors and three sensors. The study uses 543 placements in 32 stages. Counting the two tracks as one piece each gives 473 items, nine more than the cable-free comparison. The pin count and types differ, including 12 more 43093 axle pins and four fewer 6558 pins. Recheck the axle lengths, towball seating and the rear blue connector before relying on the list.
 
 ## Reproduce offline
 

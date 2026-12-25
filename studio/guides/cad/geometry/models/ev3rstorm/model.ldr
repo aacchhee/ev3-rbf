@@ -3,7 +3,7 @@
 0 Author: ev3-rbf contributors
 0 // Original design by LEGO. https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf
 0 // Independent reconstruction. See AUDIT.md for scope and limitations.
-0 // Pages 4-7. Pin the five-hole spacers to the bent rails. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle.
+0 // Pages 4-7. Pin the five-hole spacers to the bent rails. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.
 1 0 140 -48 20 0 1 0 1 0 0 0 0 -1 32271.dat
 1 0 120 -48 -20 0 1 0 -1 0 0 0 0 1 32316.dat
 1 0 140 -48 60 0 1 0 -1 0 0 0 0 1 40490.dat
@@ -27,7 +27,7 @@
 1 0 180 -48 -100 0 0 1 -1 0 0 0 -1 0 56145.dat
 1 14 215 -48 -100 0 0 1 -1 0 0 0 -1 0 32123b.dat
 0 STEP
-0 // Pages 7-9. Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears.
+0 // Pages 7-9. Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears. Turn the rim by hand. The belt should stay centred.
 1 71 180 -48 140 1 0 0 0 -1 0 0 0 -1 32073.dat
 1 71 160 -48 140 0 0 1 -1 0 0 0 -1 0 32269.dat
 1 0 120 -58 40 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -72,7 +72,7 @@
 1 256 180 -48 110 0 0 -1 0 1 0 1 0 0 53992k01.dat
 1 256 180 -48 130 0 0 -1 0 1 0 1 0 0 53992k01.dat
 0 STEP
-0 // Pages 10-12. Fit the grey block and T-beam to the first large motor. Plug in a 25 cm lead and attach the bent support with a six-hole axle.
+0 // Pages 10-12. Fit the grey block and T-beam to the first large motor. Plug in a 25 cm lead and attach the bent support with a six-hole axle. The motor socket must remain accessible from above.
 1 15 60 -48 -100 -1 0 0 0 0 1 0 1 0 95658.dat
 1 0 60 -288 -100 0 0 1 0 1 0 -1 0 0 32523.dat
 1 71 60 -268 -100 0 0 1 1 0 0 0 1 0 48989.dat
@@ -85,7 +85,7 @@
 1 0 30 -228 -100 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 60 -288 -120 1 0 0 0 -1 0 0 0 -1 3706.dat
 0 STEP
-0 // Pages 13-18. Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot.
+0 // Pages 13-18. Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot. Check the estimated spacing before closing. Both axles should slide in without bending the rails.
 1 0 60 -288 -120 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 0 80 -288 -120 0 1 0 0 0 -1 -1 0 0 32316.dat
 1 0 40 -288 -120 0 1 0 0 0 -1 -1 0 0 32523.dat
@@ -104,7 +104,7 @@
 1 1 90 -228 -100 1 0 0 0 -1 0 0 0 -1 43093.dat
 1 0 60 -268 -100 1 0 0 0 1 0 0 0 1 41239.dat
 0 STEP
-0 // Pages 19-23. Pin the two bent shin rails around the grey block. Insert the upper axle and put the small wheel and tyre on the lower axle.
+0 // Pages 19-23. Pin the two bent shin rails around the grey block. Insert the upper axle and put the small wheel and tyre on the lower axle. Spin the small wheel. It should clear both rails.
 1 0 60 -128 0 0 1 0 0 0 -1 -1 0 0 40490.dat
 1 72 60 -48 0 1 0 0 0 -1 0 0 0 -1 55013.dat
 1 71 80 -48 0 0 0 1 -1 0 0 0 -1 0 42610.dat
@@ -124,7 +124,7 @@
 1 71 60 -148 0 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 0 60 -288 -80 1 0 0 0 -1 0 0 0 -1 3706.dat
 0 STEP
-0 // Pages 24-27. Clip on the white fairings. Swing the motor upright, lock the upper axle and add the paired hip beams.
+0 // Pages 24-27. Clip on the white fairings. Swing the motor upright, lock the upper axle and add the paired hip beams. Check the panel tips against the moving belt.
 1 15 20 -88 0 -1 0 0 0 0 -1 0 -1 0 64393.dat
 1 0 20 -108 0 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 20 -168 0 1 0 0 0 -1 0 0 0 -1 43093.dat
@@ -141,7 +141,7 @@
 1 0 90 -288 -80 1 0 0 0 -1 0 0 0 -1 6628.dat
 1 0 60 -278 -80 0 0 -1 1 0 0 0 -1 0 2780.dat
 0 STEP
-0 // Pages 28-31. Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor.
+0 // Pages 28-31. Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor. Stand both feet together. The axle ends should face each other.
 1 0 -220 -48 20 0 1 0 1 0 0 0 0 -1 32271.dat
 1 0 -240 -48 -20 0 1 0 -1 0 0 0 0 1 32316.dat
 1 0 -220 -48 60 0 1 0 -1 0 0 0 0 1 40490.dat
@@ -165,7 +165,7 @@
 1 0 -180 -48 -100 0 0 1 -1 0 0 0 -1 0 56145.dat
 1 14 -215 -48 -100 0 0 1 -1 0 0 0 -1 0 32123b.dat
 0 STEP
-0 // Pages 31-33. Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears.
+0 // Pages 31-33. Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears. The two rim centres must be level.
 1 71 -180 -48 140 1 0 0 0 -1 0 0 0 -1 32073.dat
 1 71 -200 -48 140 0 0 1 -1 0 0 0 -1 0 32269.dat
 1 0 -240 -58 40 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -210,7 +210,7 @@
 1 256 -180 -48 110 0 0 -1 0 1 0 1 0 0 53992k01.dat
 1 256 -180 -48 130 0 0 -1 0 1 0 1 0 0 53992k01.dat
 0 STEP
-0 // Pages 34-36. Pin the second T-beam and grey block to the other motor. Plug in its 25 cm lead and mirror the bracket.
+0 // Pages 34-36. Pin the second T-beam and grey block to the other motor. Plug in its 25 cm lead and mirror the bracket. Run both leads up the inside, clear of the hubs.
 1 15 -60 -48 -100 -1 0 0 0 0 1 0 1 0 95658.dat
 1 0 -60 -288 -100 0 0 1 0 1 0 -1 0 0 32523.dat
 1 71 -60 -268 -100 0 0 1 1 0 0 0 1 0 48989.dat
@@ -223,7 +223,7 @@
 1 0 -30 -228 -100 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -60 -288 -120 1 0 0 0 -1 0 0 0 -1 3706.dat
 0 STEP
-0 // Pages 37-40. Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot.
+0 // Pages 37-40. Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot. Check both hips from behind. The red blocks should line up.
 1 0 -60 -288 -120 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 0 -80 -288 -120 0 1 0 0 0 -1 -1 0 0 32316.dat
 1 0 -40 -288 -120 0 1 0 0 0 -1 -1 0 0 32523.dat
@@ -242,7 +242,7 @@
 1 1 -90 -228 -100 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -60 -268 -100 1 0 0 0 1 0 0 0 1 41239.dat
 0 STEP
-0 // Pages 41-45. Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the outer end of the stop axle.
+0 // Pages 41-45. Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the outer end of the stop axle. Check both small wheels turn freely.
 1 0 -60 -128 0 0 1 0 0 0 -1 -1 0 0 40490.dat
 1 72 -60 -48 0 -1 0 0 0 1 0 0 0 -1 55013.dat
 1 71 -80 -48 0 0 0 1 -1 0 0 0 -1 0 42610.dat
@@ -262,7 +262,7 @@
 1 71 -60 -148 0 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 0 -60 -288 -80 1 0 0 0 -1 0 0 0 -1 3706.dat
 0 STEP
-0 // Pages 46-49. Attach both white panels. Rotate this motor upright. Align the hips and press the blue pins into the bridge.
+0 // Pages 46-49. Attach both white panels. Rotate this motor upright. Align the hips and press the blue pins into the bridge. Set the legs upright. Both tracks should lie flat.
 1 15 -100 -88 0 -1 0 0 0 0 -1 0 -1 0 64393.dat
 1 0 -100 -108 0 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 -100 -168 0 1 0 0 0 -1 0 0 0 -1 43093.dat
@@ -276,13 +276,13 @@
 1 0 -90 -288 -80 -1 0 0 0 1 0 0 0 -1 6628.dat
 1 0 -60 -278 -80 0 0 -1 1 0 0 0 -1 0 2780.dat
 0 STEP
-0 // Pages 50-52. Join the hips with the 13-hole beam. Face the EV3 display forward and secure the red pins. Viewed from the display, connect the right motor to B and left to C.
+0 // Pages 50-52. Join the hips with the 13-hole beam. Face the EV3 display forward and secure the red pins. Viewed from the display, connect the right motor to B and left to C. Check the holes before pressing in the pins. Both sides should hold without spreading.
 1 0 0 -320 -100 0 0 1 1 0 0 0 1 0 41239.dat
 1 4 -100 -360 -100 -1 0 0 0 1 0 0 0 -1 32054.dat
 1 4 100 -360 -100 1 0 0 0 -1 0 0 0 -1 32054.dat
 1 15 0 -460 -40 -1 0 0 0 0 -1 0 -1 0 95646.dat
 0 STEP
-0 // Pages 55-62. Release the red pins to run 25 cm leads to 1 and 3 and a 35 cm lead to 4. Reseat the brick. Add the two long side panels and plug the other 35 cm lead into A.
+0 // Pages 55-62. Release the red pins to run 25 cm leads to 1 and 3 and a 35 cm lead to 4. Reseat the brick. Add the two long side panels and plug the other 35 cm lead into A. Check that the EV3 clips shut without pinching a lead.
 1 15 -100 -580 -40 1 0 0 0 0 1 0 -1 0 64393.dat
 1 0 -90 -560 -40 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -90 -520 -40 -1 0 0 0 1 0 0 0 -1 2780.dat
@@ -296,7 +296,7 @@
 1 1 100 -580 -40 0 0 -1 1 0 0 0 -1 0 43093.dat
 1 15 100 -600 -40 0 0 -1 0 1 0 1 0 0 41669.dat
 0 STEP
-0 // Pages 63-66. Fit four pins to a 15-hole beam. Stack two bushings and a bent beam at each end. Add the grey axle supports and four red end blocks.
+0 // Pages 63-66. Fit four pins to a 15-hole beam. Stack two bushings and a bent beam at each end. Add the grey axle supports and four red end blocks. Count seven holes from the middle to each end.
 1 0 0 -620 -100 0 0 1 1 0 0 0 1 0 32278.dat
 1 0 -80 -620 -90 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 -140 -620 -90 0 0 -1 0 1 0 1 0 0 2780.dat
@@ -323,7 +323,7 @@
 1 4 100 -620 -80 0 -1 0 1 0 0 0 0 1 3713.dat
 1 0 220 -620 -100 -1 0 0 0 0 -1 0 -1 0 32009.dat
 0 STEP
-0 // Pages 66-68. With the display facing you, fit the touch sensor on the left and the colour sensor on the right. Enclose the supports with bent rails.
+0 // Pages 66-68. With the display facing you, fit the touch sensor on the left and the colour sensor on the right. Enclose the supports with bent rails. The red button and colour lens must face up.
 1 0 -220 -620 -140 1 0 0 0 0 -1 0 1 0 32009.dat
 1 1 -220 -540 -120 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 -220 -500 -120 0 0 -1 0 1 0 1 0 0 6558.dat
@@ -347,7 +347,7 @@
 1 1 220 -420 -120 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 220 -440 -100 0 0 -1 0 1 0 1 0 0 43093.dat
 0 STEP
-0 // Pages 69-71. Make two worm shafts. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears.
+0 // Pages 69-71. Make two worm shafts. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears. Check the inferred gear depth. Turn each shaft slowly by hand and watch its black gear.
 1 0 -220 -420 -120 0 0 -1 1 0 0 0 -1 0 3707.dat
 1 4 -220 -500 -120 0 -1 0 0 0 1 -1 0 0 3713.dat
 1 71 -220 -460 -120 0 1 0 0 0 1 1 0 0 32068.dat
@@ -375,7 +375,7 @@
 1 71 260 -420 -120 0 0 -1 0 1 0 1 0 0 32073.dat
 1 0 260 -420 -120 0 -1 0 1 0 0 0 0 1 3648b.dat
 0 STEP
-0 // Pages 72-74. Pin the frame to the EV3 from behind. Connect touch to 1 and colour to 3. Close the rear clamps and add two bent rails on the touch side.
+0 // Pages 72-74. Pin the frame to the EV3 from behind. Connect touch to 1 and colour to 3. Close the rear clamps and add two bent rails on the touch side. Move the rails gently. Both leads should stay loose.
 1 4 -60 -610 -100 0 0 -1 1 0 0 0 -1 0 32062.dat
 1 4 -60 -600 -100 1 0 0 0 1 0 0 0 1 32138.dat
 1 4 -60 -600 -80 1 0 0 0 1 0 0 0 1 41678.dat
@@ -392,7 +392,7 @@
 1 1 260 -420 -120 0 0 -1 0 1 0 1 0 0 6558.dat
 1 4 220 -340 -80 1 0 0 0 -1 0 0 0 -1 32054.dat
 0 STEP
-0 // Pages 75-77. Start the gripper on a T-beam. Put two short white covers around it and fit the L-beams on blue pins.
+0 // Pages 75-77. Start the gripper on a T-beam. Put two short white covers around it and fit the L-beams on blue pins. Leave the two rear holes free for the elbow axle.
 1 0 220 -340 80 1 0 0 0 1 0 0 0 1 60484.dat
 1 15 180 -340 120 -1 0 0 0 1 0 0 0 -1 64683.dat
 1 0 200 -340 60 1 0 0 0 1 0 0 0 1 32140.dat
@@ -403,7 +403,7 @@
 1 1 240 -340 60 0 0 -1 1 0 0 0 -1 0 6558.dat
 1 1 240 -340 80 0 0 -1 1 0 0 0 -1 0 43093.dat
 0 STEP
-0 // Pages 77-79. Slide the two stop axles through the jaw blocks. Seat the half bushes, fit two layers of jaws and hook the red band over the pins. Insert the elbow axle.
+0 // Pages 77-79. Slide the two stop axles through the jaw blocks. Seat the half bushes, fit two layers of jaws and hook the red band over the pins. Insert the elbow axle. Check the band path on page 79. The drawing shows it relaxed.
 1 72 200 -340 140 0 0 -1 0 1 0 1 0 0 55013.dat
 1 4 200 -340 120 0 -1 0 1 0 0 0 0 1 3713.dat
 1 14 200 -340 135 0 -1 0 1 0 0 0 0 1 32123b.dat
@@ -423,21 +423,21 @@
 1 0 240 -320 160 0.8660254 0 -0.5 0 1 0 0.5 0 0.8660254 32526.dat
 1 0 240 -370 200 0 0 -1 -1 0 0 0 1 0 2780.dat
 1 4 220 -380 180 0 -1 0 0 0 1 -1 0 0 85544.dat
-1 71 220 -340 -40 1 0 0 0 -1 0 0 0 -1 32073.dat
+1 71 220 -340 40 1 0 0 0 -1 0 0 0 -1 32073.dat
 0 STEP
-0 // Pages 80-83. Attach a short L-beam under each white shoulder cover. Secure with the three-hole axles and blue axle pins.
+0 // Pages 80-83. Attach a short L-beam under each white shoulder cover. Secure with the three-hole axles and blue axle pins. Adjust the estimated angle so neither panel touches the sensors.
 1 0 -120 -620 -80 0 1 0 1 0 0 0 0 -1 32140.dat
 1 71 -120 -620 -80 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 1 -120 -620 -60 1 0 0 0 -1 0 0 0 -1 43093.dat
-1 15 -120 -640 -120 0 0 -1 0 -1 0 -1 0 0 64391.dat
-1 15 -120 -640 -40 0 0 -1 0 -1 0 -1 0 0 64683.dat
+1 15 -120 -630 -120 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 1 0 0 64391.dat
+1 15 -120 -630 -40 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 1 0 0 64683.dat
 1 0 120 -620 -80 0 1 0 1 0 0 0 0 -1 32140.dat
 1 71 120 -620 -80 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 1 120 -620 -60 1 0 0 0 -1 0 0 0 -1 43093.dat
-1 15 120 -640 -120 0 0 1 0 -1 0 1 0 0 64683.dat
-1 15 120 -640 -40 0 0 1 0 -1 0 1 0 0 64391.dat
+1 15 120 -630 -120 0 -0.2419219 0.9702957 0 0.9702957 0.2419219 -1 0 0 64683.dat
+1 15 120 -630 -40 0 -0.2419219 0.9702957 0 0.9702957 0.2419219 -1 0 0 64391.dat
 0 STEP
-0 // Pages 86-88. Fit one bent rail on the colour side. Fix the medium motor with its output forward, connect A and close the other rail. Leave the output free for the final attachment.
+0 // Pages 86-88. Fit one bent rail on the colour side. Fix the medium motor with its output forward, connect A and close the other rail. Leave the output free for the final attachment. Check the outer rails are parallel to the motor sides.
 1 0 -260 -340 -120 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 1 -260 -420 -120 0 0 -1 0 1 0 1 0 0 6558.dat
 1 0 -250 -320 20 -1 0 0 0 1 0 0 0 -1 2780.dat
@@ -449,7 +449,7 @@
 1 15 -220 -340 100 1 0 0 0 -1 0 0 0 -1 99455.dat
 1 71 -220 -320 20 1 0 0 0 -1 0 0 0 -1 32073.dat
 0 STEP
-0 // Pages 95-96. Place the red blocks on the infrared sensor. Centre the short axles and add the blue pins.
+0 // Pages 95-96. Place the red blocks on the infrared sensor. Centre the short axles and add the blue pins. Keep both dark windows clear.
 1 15 0 -660 -40 -1 0 0 0 1 0 0 0 -1 95654.dat
 1 71 0 -660 -40 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 1 0 -660 -60 1 0 0 0 -1 0 0 0 -1 6558.dat
@@ -461,20 +461,20 @@
 1 4 -40 -660 -40 1 0 0 0 1 0 0 0 1 42003.dat
 1 4 40 -660 -40 1 0 0 0 1 0 0 0 1 42003.dat
 0 STEP
-0 // Pages 97-101. Build the visor from mirrored white shells. Add the three red sockets and fan the saw blades upward. Fit the visor above the sensor.
+0 // Pages 97-101. Build the visor from mirrored white shells. Add the three red sockets and fan the saw blades upward. Fit the visor above the sensor. Look from the front. The middle blade should stand straight.
 1 71 -40 -740 -40 1 0 0 0 1 0 0 0 1 48989.dat
 1 0 -40 -720 -40 0 1 0 -1 0 0 0 0 1 32523.dat
 1 71 -40 -740 -20 0 1 0 0 0 1 1 0 0 62462.dat
 1 1 -40 -740 0 0 0 -1 0 1 0 1 0 0 43093.dat
 1 4 -40 -740 20 0 0 1 0 1 0 -1 0 0 41669.dat
-1 15 -40 -740 -20 -1 0 0 0 1 0 0 0 -1 61071.dat
+1 15 -60 -750 -20 -1 0 0 0 0.9848078 -0.1736482 0 -0.1736482 -0.9848078 61070.dat
 1 0 -50 -740 -40 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 71 40 -740 -40 1 0 0 0 1 0 0 0 1 48989.dat
 1 0 40 -720 -40 0 1 0 -1 0 0 0 0 1 32523.dat
 1 71 40 -740 -20 0 1 0 0 0 1 1 0 0 62462.dat
 1 1 40 -740 0 0 0 -1 0 1 0 1 0 0 43093.dat
 1 4 40 -740 20 0 0 -1 0 1 0 1 0 0 41669.dat
-1 15 40 -740 -20 -1 0 0 0 1 0 0 0 -1 61070.dat
+1 15 60 -750 -20 -1 0 0 0 0.9848078 -0.1736482 0 -0.1736482 -0.9848078 61071.dat
 1 0 50 -740 -40 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 0 -740 -40 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 4 -20 -740 -40 0 0.9205049 0.3907311 0 -0.3907311 0.9205049 1 0 0 32013.dat
@@ -484,14 +484,14 @@
 1 4 20 -740 -40 0 0.9205049 -0.3907311 0 0.3907311 0.9205049 1 0 0 32013.dat
 1 4 27.8146226 -758.4100971 -40 0 0.9205049 -0.3907311 0 0.3907311 0.9205049 1 0 0 98568p02.dat
 0 STEP
-0 // Pages 102-103. Join the head to the shoulder frame on a three-hole axle. Route the infrared lead down the back to input 4 with slack at the neck.
+0 // Pages 102-103. Join the head to the shoulder frame on a three-hole axle. Route the infrared lead down the back to input 4 with slack at the neck. Check that the visor clears both shoulders.
 1 71 0 -620 -60 0 0 -1 0 1 0 1 0 0 4519.dat
 1 4 -20 -620 -80 1 0 0 0 0 -1 0 1 0 32184.dat
 1 0 -20 -620 -70 0 0 -1 0 1 0 1 0 0 2780.dat
 1 4 20 -620 -80 1 0 0 0 0 -1 0 1 0 32184.dat
 1 0 20 -620 -70 0 0 -1 0 1 0 1 0 0 2780.dat
 0 STEP
-0 // Pages 106-108. Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve.
+0 // Pages 106-108. Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Check gear spacing against page 108 with the motor disconnected.
 1 0 -260 -340 180 0 1 0 -1 0 0 0 0 1 32316.dat
 1 0 -250 -340 160 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 71 -250 -340 220 1 0 0 0 -1 0 0 0 -1 3673.dat
@@ -508,7 +508,7 @@
 1 14 -220 -340 135 0 -1 0 1 0 0 0 0 1 32123b.dat
 1 71 -220 -340 140 0 0 -1 1 0 0 0 -1 0 4519.dat
 0 STEP
-0 // Pages 109-112. Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks.
+0 // Pages 109-112. Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks. The fork should point away from the large gear.
 1 72 -220 -340 260 -1 0 0 0 1 0 0 0 -1 54271.dat
 1 4 -250 -340 260 1 0 0 0 -1 0 0 0 -1 32062.dat
 1 4 -260 -340 260 1 0 0 0 1 0 0 0 1 32138.dat
@@ -529,7 +529,7 @@
 1 0 -220 -320 260 0 1 0 0 0 -1 -1 0 0 60483.dat
 1 19 -220 -340 220 1 0 0 0 -1 0 0 0 -1 32556.dat
 0 STEP
-0 // Pages 113-116. Close the rear bracket around the two seven-hole beams. Fit the magazine and cap. Attach this assembly to A. Only use the specified balls and keep away from faces.
+0 // Pages 113-116. Close the rear bracket around the two seven-hole beams. Fit the magazine and cap. Attach this assembly to A. Only use the specified balls and keep away from faces. Check alignment with the magazine empty and power off.
 1 0 -220 -360 140 0 0 1 1 0 0 0 1 0 32524.dat
 1 0 -260 -360 140 0 0 -1 0 1 0 1 0 0 2780.dat
 1 1 -280 -360 140 0 0 -1 0 1 0 1 0 0 6558.dat
@@ -546,7 +546,7 @@
 1 4 -220 -440 280 1 0 0 0 1 0 0 0 1 32014.dat
 1 71 -220 -440 280 0 0 -1 0 1 0 1 0 0 4519.dat
 0 STEP
-0 // Pages 120-122. Start the separate rover with a bent beam and two-hole spacer. Fit the rear axle and red tooth. Add the L-bracket and axle block.
+0 // Pages 120-122. Start the separate rover with a bent beam and two-hole spacer. Fit the rear axle and red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.
 1 0 -500 -54 140 0 1 0 1 0 0 0 0 -1 32271.dat
 1 0 -480 -54 20 0 1 0 0 0 1 1 0 0 60483.dat
 1 0 -490 -34 20 1 0 0 0 -1 0 0 0 -1 2780.dat
@@ -565,7 +565,7 @@
 1 4 -540 -54 60 1 0 0 0 1 0 0 0 1 42003.dat
 1 1 -540 -54 60 1 0 0 0 -1 0 0 0 -1 6558.dat
 0 STEP
-0 // Pages 123-124. Centre the large wheel inside its tyre between two pulley wheels. Add two small rims and a red bush at the rear. Fit the second rail and tooth.
+0 // Pages 123-124. Centre the large wheel inside its tyre between two pulley wheels. Add two small rims and a red bush at the rear. Fit the second rail and tooth. Spin the tyre by hand and check clearance on both sides.
 1 71 -560 -30 20 0 0 1 -1 0 0 0 -1 0 42610.dat
 1 71 -570 -54 140 0 0 1 -1 0 0 0 -1 0 4185a.dat
 1 71 -520 -30 20 0 0 1 -1 0 0 0 -1 0 42610.dat
@@ -579,31 +579,33 @@
 1 0 -590 -34 20 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 4 -600 -30 20 0 1 0 -1 0 0 0 0 1 41669.dat
 0 STEP
-0 // Pages 125-126. Pin the beacon between two angled rails. Leave the buttons accessible and face the black end away from the red teeth.
-1 15 -540 -174 140 -1 0 0 0 0.898794 0.4383711 0 0.4383711 -0.898794 72156.dat
-1 0 -600 -147.6977312 86.0723572 0 -1 0 1 0 0 0 0 1 32348.dat
-1 0 -580 -74 140 0 1 0 0 0 -1 -1 0 0 32523.dat
-1 0 -590 -94 140 -1 0 0 0 1 0 0 0 -1 2780.dat
-1 0 -590 -174 140 -1 0 0 0 1 0 0 0 -1 2780.dat
-1 0 -590 -191.5348459 175.9517619 -1 0 0 0 1 0 0 0 -1 2780.dat
-1 1 -590 -147.6977312 86.0723572 -1 0 0 0 1 0 0 0 -1 43093.dat
-1 0 -480 -147.6977312 86.0723572 0 -1 0 1 0 0 0 0 1 32348.dat
-1 0 -500 -74 140 0 1 0 0 0 -1 -1 0 0 32523.dat
-1 0 -490 -94 140 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 -490 -174 140 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 -490 -191.5348459 175.9517619 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 1 -490 -147.6977312 86.0723572 1 0 0 0 -1 0 0 0 -1 43093.dat
+0 // Pages 125-126. Pin the beacon between two angled rails. Leave the buttons accessible and face the black end away from the red teeth. Check the estimated tilt. The lower edge must clear the wheel.
+1 15 -540 -158 92 -1 0 0 0 0.8 0.6 0 0.6 -0.8 72156.dat
+1 0 -600 -74 60 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 0 -580 -74 60 0 1 0 0 0 -1 -1 0 0 32523.dat
+1 0 -590 -74 60 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -590 -158 92 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -590 -134 60 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -590 -170 108 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -480 -74 60 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 0 -500 -74 60 0 1 0 0 0 -1 -1 0 0 32523.dat
+1 0 -490 -74 60 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -490 -158 92 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -490 -134 60 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 -490 -170 108 1 0 0 0 -1 0 0 0 -1 43093.dat
 0 STEP
-0 // Pages 127-129. Build two mirrored arms with a short beam and a bent beam on each side. Clip on two pairs of white blades. Keep the rover separate from the robot.
-1 0 -620 -154 220 0 1 0 -1 0 0 0 0 1 32523.dat
-1 0 -620 -174 160 0 -1 0 1 0 0 0 0 1 32348.dat
-1 0 -620 -154 240 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 1 -620 -154 200 1 0 0 0 -1 0 0 0 -1 43093.dat
-1 15 -625 -154 240 -1 0 0 0 1 0 0 0 -1 98347.dat
-1 15 -615 -154 240 -1 0 0 0 1 0 0 0 -1 98347.dat
-1 0 -460 -154 220 0 1 0 -1 0 0 0 0 1 32523.dat
-1 0 -460 -174 160 0 -1 0 1 0 0 0 0 1 32348.dat
-1 0 -460 -154 240 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 1 -460 -154 200 1 0 0 0 -1 0 0 0 -1 43093.dat
-1 15 -465 -154 240 -1 0 0 0 1 0 0 0 -1 98347.dat
-1 15 -455 -154 240 -1 0 0 0 1 0 0 0 -1 98347.dat
+0 // Pages 127-129. Build two mirrored arms with a short beam and a bent beam on each side. Clip on two pairs of white blades. Keep the rover separate from the robot. Set the rover down. All four points must clear the table.
+1 0 -600 -194 140 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32523.dat
+1 0 -620 -194 140 0 1 0 0 0 1 1 0 0 32348.dat
+1 0 -610 -194 140 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -590 -182 124 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -620 -98 188 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 15 -635 -98 188 -1 0 0 0 0.9135455 -0.4067366 0 -0.4067366 -0.9135455 98347.dat
+1 15 -605 -98 188 -1 0 0 0 0.9135455 -0.4067366 0 -0.4067366 -0.9135455 98347.dat
+1 0 -480 -194 140 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32523.dat
+1 0 -460 -194 140 0 1 0 0 0 1 1 0 0 32348.dat
+1 0 -470 -194 140 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 -490 -182 124 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 0 -460 -98 188 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 15 -475 -98 188 -1 0 0 0 0.9135455 -0.4067366 0 -0.4067366 -0.9135455 98347.dat
+1 15 -445 -98 188 -1 0 0 0 0.9135455 -0.4067366 0 -0.4067366 -0.9135455 98347.dat
