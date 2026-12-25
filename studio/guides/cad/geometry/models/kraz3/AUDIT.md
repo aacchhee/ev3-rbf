@@ -23,4 +23,21 @@ Pages 93–97 show three 25 cm motor leads and the 50 cm infrared lead. Use A fo
 
 The static pose and captions were reconstructed from the page illustrations. No assembled CAD was imported. Compare pin and axle depths with the cited close-ups, especially around the geared frames and wrists. Gaps or overlaps may remain in the small fittings. There has been no physical test, full collision sweep or validation of motion under load.
 
-A count comparison with [John Holbrook’s 31313 list](https://www.johnholbrook.us/LEGO/sets/31313.ldr) is a secondary check. After matching beam aliases the list has three red 11-hole beams where pages 14, 22, 30 and 38 each show one. The guide follows all four pages. The two little tyres (pages 27 and 43) and segmented belts use different representations. The studded shafts and small curved panels use tan and white in these views, although the comparison list uses dark tan and very light bluish grey. Check those pieces against the original diagrams before sorting. LDraw line counts include segment references. [Part attribution and library terms](PARTS.md).
+## Red track rails · 32525
+
+[LEGO’s boxed-set inventory, page 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47) lists **four** red 11-hole straight beams, element `4562805`. In [John Holbrook’s 31313 file](https://www.johnholbrook.us/LEGO/sets/31313.ldr) there are three red `64290.dat` rows and no `32525.dat` rows. The pinned LDraw library identifies 64290 as an alias of 32525. Both represent the same 11-hole beam. The LEGO inventory and the four separate calls in the KRAZ3 booklet agree.
+
+Across PDF pages 2–124 only these four trays call for the part. Each shows a straight red beam marked 11, quantity 1. The track instructions restart at step 1 for the opposite side. In [model.ldr](model.ldr) all four rails have colour 4, Y = 0 and Z = 80. The X coordinates below are LDraw units.
+
+| PDF page | Track step | Guide stage | Added | Position | X |
+| --- | --- | --- | --- | --- | --- |
+| [14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=14) | 1 | 4 | 1 | First track, outer rail | −200 |
+| [22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=22) | 9 | 5 | 1 | First track, inner rail | −120 |
+| [30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=30) | 1 | 8 | 1 | Second track, outer rail | +200 |
+| [38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=38) | 9 | 9 | 1 | Second track, inner rail | +120 |
+
+Each track needs both rails to capture its wheel shafts. Count the two outer rails and the two closing rails once each. Later assembly images reuse the completed tracks.
+
+### Other inventory conventions
+
+The two little tyres (pages 27 and 43) and segmented belts use different representations. The studded shafts and small curved panels use tan and white in these views, although the comparison list uses dark tan and very light bluish grey. Check those pieces against the original diagrams before sorting. LDraw line counts include segment references. [Part attribution and library terms](PARTS.md).
