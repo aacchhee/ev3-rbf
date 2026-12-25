@@ -6,7 +6,8 @@ from pathlib import Path
 
 import ev3_dc as ev
 
-from logic import Block, Logic, Marker, SAMPLE_TRIES, record, tests
+from logic import Block, Logic, Marker, SAMPLE_TRIES, command, record, tests
+from motion import Drive as _Drive, motor_travel
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from rbf import Program
 from runner import run_lesson
@@ -37,13 +38,6 @@ class _Wait:
 
 
 @dataclass(frozen=True)
-class _Drive:
-    speed: int
-    ms: int
-    ports: tuple[int, int]
-
-
-@dataclass(frozen=True)
 class _SensorWait:
     sensor: Sensor
     port: int
@@ -55,26 +49,6 @@ _Action = _Beep | _Wait | _Drive | _SensorWait | Block | Marker
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
-
-
-def brick_lesson(function=None, *, motors="BC", max_iterations=MAX_ITERATIONS):
-    """Turn a Python function with one robot parameter into a lesson factory.
-
-    Read both branches from source. Each while loop defaults to 100 passes.
-    """
-    if type(max_iterations) is not int or not 1 <= max_iterations <= MAX_ITERATIONS:
-        raise ValueError(f"max_iterations must be an integer from 1 to {MAX_ITERATIONS}")
-
-    def decorate(body):
-        @wraps(body)
-        def build():
-            robot = Robot(motors)
-            record(body, robot, max_iterations)
-            _budget(robot._actions)
-            return robot
-        return build
-
-    return decorate if function is None else decorate(function)
 
 
 def _ms(seconds: float) -> int:
@@ -125,6 +99,7 @@ class Robot:
         """Reflected light percentage in an @brick_lesson comparison."""
         raise TypeError("use reflection() in an if or while inside @brick_lesson")
 
+    @command
     def beep(self, hz: int = 440, *, seconds: float = 0.15, volume: int = 20) -> None:
         """Play a tone and wait until it finishes."""
         if type(hz) is not int or not 250 <= hz <= 10000:
@@ -133,20 +108,28 @@ class Robot:
             raise ValueError("use an integer volume from 0 to 100")
         self._record(_Beep(hz, _ms(seconds), volume))
 
+    @command
     def wait(self, seconds: float) -> None:
         """Pause using the brick's clock."""
         self._record(_Wait(_ms(seconds)))
 
-    def drive(self, seconds: float, *, speed: int = 25) -> None:
-        """Drive straight at a signed speed percentage. Brake at expiry, release at exit."""
-        if type(speed) is not int or not 1 <= abs(speed) <= 100:
-            raise ValueError("speed must be a nonzero integer from -100 to 100")
-        self._record(_Drive(speed, _ms(seconds), self._ports))
+    @command
+    def drive(self, seconds: float | None = None, *, speed: int = 25, turn: int = 0,
+              degrees: float | None = None, rotations: float | None = None) -> None:
+        """Choose seconds, motor degrees or motor rotations. Positive turn bends left."""
+        if sum(x is not None for x in (seconds, degrees, rotations)) != 1:
+            raise ValueError("choose exactly one of seconds, degrees or rotations")
+        if seconds is not None:
+            self._record(_Drive(speed, _ms(seconds), self._ports, turn))
+        else:
+            self._record(motor_travel(self._ports, speed, turn, degrees, rotations))
 
+    @command
     def wait_for_touch(self, port: int = 1, *, timeout: float = 5) -> None:
         """Wait for release then press on an EV3 or NXT touch sensor. Poll every 0.1 s."""
         self._wait_for(TOUCH, port, timeout, 50)
 
+    @command
     def wait_for_reflection(self, port: int = 3, *, below: int, timeout: float = 5) -> None:
         """Wait for the EV3 color sensor's reflected light to drop below a percentage."""
         if type(below) is not int or not REFLECTION.minimum < below <= REFLECTION.maximum:
@@ -187,6 +170,25 @@ class Robot:
             # The final brake and the post-release fault check are exclusive.
             budget_ms += max(BRAKE_LIMIT_MS, RECHECK_MS * RECHECK_POLLS)
         run_lesson(brick, image, ports, len(actions), budget_ms)
+
+
+def brick_lesson(function=None, *, robot=Robot, max_iterations=MAX_ITERATIONS, **settings):
+    """Build a fresh recorder of the selected class with the supplied settings."""
+    if not isinstance(robot, type) or not issubclass(robot, Robot):
+        raise TypeError("robot must be a Robot class")
+    if type(max_iterations) is not int or not 1 <= max_iterations <= MAX_ITERATIONS:
+        raise ValueError(f"max_iterations must be an integer from 1 to {MAX_ITERATIONS}")
+
+    def decorate(body):
+        @wraps(body)
+        def build():
+            recorder = robot(**settings)
+            record(body, recorder, max_iterations)
+            _budget(recorder._actions)
+            return recorder
+        return build
+
+    return decorate if function is None else decorate(function)
 
 
 def _max_drive(actions, cost) -> int:
@@ -268,7 +270,9 @@ def _budget(actions) -> int:
 def _duration(action: _Beep | _Wait | _Drive | _SensorWait) -> int:
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
-    return action.ms + (DRIVE_GRACE_MS if isinstance(action, _Drive) else 0)
+    if isinstance(action, _Drive) and action.degrees is None:
+        return action.ms + DRIVE_GRACE_MS
+    return action.ms
 
 
 def _describe(action: _Action) -> str:
@@ -283,7 +287,24 @@ def _describe(action: _Action) -> str:
     duration = f"{action.ms / 1000:g} s"
     if isinstance(action, _Drive):
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
-        description = f"Drive {letters} at {action.speed}% for {duration}"
+        description = f"Drive {letters} at {action.speed}%"
+        details = []
+        if action.turn:
+            details.append(f"steering {action.turn:+d}")
+        if action.stationary is not None:
+            details.append(f"{'ABCD'[action.stationary.bit_length() - 1]} stationary")
+        if action.degrees is not None:
+            travel = f"{action.degrees} motor deg"
+            if action.rotations is not None:
+                description += f" for {action.rotations:g} motor rotations"
+                details.append(travel)
+            else:
+                description += f" for {travel}"
+            details.append(f"limit {duration}")
+        else:
+            description += f" for {duration}"
+        if details:
+            description += f" ({', '.join(details)})"
         if action.ms < SHORT_DRIVE_MS:
             description += ". Short drive. A stalled or disconnected motor may go undetected."
         return description
@@ -437,12 +458,19 @@ class _Lesson:
                 p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
 
         moving, done = f"moving_{step}", f"done_{step}"
+        if action.degrees is not None:
+            # Reset the command counters, leaving the sensor counts intact.
+            p.emit(ev.opOutput_Reset, 0, self.mask)
         for port, count in zip(action.ports, self.counts):
             p.emit(ev.opOutput_Get_Count, 0, port.bit_length() - 1, count)
         p.emit(ev.opTimer_Read, self.start)
         for last in self.changed:
             p.emit(ev.opMove32_32, self.start, last)
-        p.emit(ev.opOutput_Time_Sync, 0, self.mask, action.speed, 0, action.ms, 1)
+        if action.degrees is None:
+            p.emit(ev.opOutput_Time_Sync, 0, self.mask, action.speed, action.wire_turn, action.ms, 1)
+        else:
+            p.emit(ev.opOutput_Step_Sync, 0, self.mask, action.speed, action.wire_turn,
+                   action.degrees, 1)
         p.label(moving)
         p.wait(POLL_MS)
         for port in action.ports:
@@ -453,6 +481,8 @@ class _Lesson:
         # GET_TYPEMODE can remain stale throughout a disconnected drive.
         # Check each encoder independently, including the final busy poll.
         for port, count, last in zip(action.ports, self.counts, self.changed):
+            if port == action.stationary:
+                continue
             index = port.bit_length() - 1
             same, checked = f"same_{step}_{index}", f"checked_{step}_{index}"
             p.emit(ev.opOutput_Get_Count, 0, index, self.elapsed)
@@ -473,13 +503,14 @@ class _Lesson:
         p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, _duration(action))
         p.jump(ev.opJr, moving)
         p.label(done)
-        if self.loops and action.ms < SHORT_DRIVE_MS:
+        if action.degrees is not None or (self.loops and action.ms < SHORT_DRIVE_MS):
             # A short pass can finish before the stall timer expires. After
             # at least one wait, last == start means no count ever changed.
-            # Require feedback from both motors before taking another step.
+            # A measured move can also finish in a single poll.
             for port, last in zip(action.ports, self.changed):
-                p.jump(ev.opJr_Eq32, self.fault(Result.NO_ROTATION, port.bit_length()),
-                       last, self.start)
+                if port != action.stationary:
+                    p.jump(ev.opJr_Eq32, self.fault(Result.NO_ROTATION, port.bit_length()),
+                           last, self.start)
 
     def sensor(self, step: int, action: _SensorWait) -> None:
         p = self.p
@@ -526,7 +557,7 @@ class _Lesson:
         p.jump(ev.opJr_Gt8, again, self.reading, sensor.maximum)
 
     def settle(self) -> None:
-        """Retain TIME_SYNC's brake until both speeds settle or the limit expires."""
+        """Retain the synchronized drive's brake until both speeds settle or time runs out."""
         p = self.p
         left, right, tacho = self.device, self.mode, self.counts[0]
         # OUTPUT_STOP (even with brake on) can clear the reported speed.

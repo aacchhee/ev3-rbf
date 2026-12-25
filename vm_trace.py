@@ -152,11 +152,14 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             check((read(), read()) == (0, 2 if not shared else mask))
             memory[local()] = int(busy_ticks > 0)
             busy_ticks -= 1
-        elif op in (0xB1, 0xAE, 0xA3):
+        elif op == 0xA2:
+            check((read(), read()) == (0, mask))
+            events.append(("reset", 0, mask))
+        elif op in (0xB0, 0xB1, 0xAE, 0xA3):
             if op == 0xA3:
                 released_at = now
-            moving = op == 0xB1
-            name, n = {0xB1: ("sync", 6),
+            moving = op in (0xB0, 0xB1)
+            name, n = {0xB0: ("step_sync", 6), 0xB1: ("sync", 6),
                        0xAE: ("step", 7), 0xA3: ("stop", 3)}[op]
             events.append((name, *(read() for _ in range(n))))
         else:

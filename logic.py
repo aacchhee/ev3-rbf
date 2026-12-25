@@ -1,7 +1,7 @@
 """Parse the small, explicit Python subset accepted by @brick_lesson.
 
-The body is data. Never call the decorated function, eval an expression,
-or dispatch a user-provided method name outside the action allowlist.
+The lesson body is data. Never call it or evaluate expressions. Only
+explicitly marked recording methods run when expanding a lesson.
 """
 
 import ast
@@ -41,11 +41,24 @@ class Marker:
     start: int  # step number of the matching block
 
 
-ACTIONS = {"beep", "wait", "drive", "wait_for_touch", "wait_for_reflection"}
 COMPARISONS = {ast.Lt: "<", ast.LtE: "<=", ast.Eq: "==", ast.NotEq: "!=",
                ast.GtE: ">=", ast.Gt: ">"}
 SAMPLE_TRIES = 10
 MAX_LOOP_DEPTH = 4  # one DATA8 per level, even in lessons using 28 motor bytes
+
+
+def command(method):
+    """Expose a trusted recording method to @brick_lesson.
+
+    Its Python body runs once per call site at build time, even in a branch
+    the brick will skip. Use calculations and recording calls only.
+    """
+    if (not inspect.isfunction(method) or method.__name__.startswith("_")
+            or inspect.iscoroutinefunction(method) or inspect.isgeneratorfunction(method)
+            or inspect.isasyncgenfunction(method)):
+        raise TypeError("mark a public synchronous method with @command")
+    method.__brick_command__ = True
+    return method
 
 
 def tests(condition):
@@ -136,13 +149,16 @@ class _Recorder:
                          f"{self.name}.reflection(3) < 35")
 
     def action(self, node):
-        method = self.method(node)
-        if method not in ACTIONS or any(kw.arg is None for kw in node.keywords):
+        name = self.method(node)
+        # Resolve the method without running properties or __getattr__.
+        method = inspect.getattr_static(type(self.robot), name, None) if name else None
+        if (not inspect.isfunction(method) or not getattr(method, "__brick_command__", False)
+                or name.startswith("_") or any(kw.arg is None for kw in node.keywords)):
             self.error(node, "expected a supported robot action")
         args = [self.number(arg) for arg in node.args]
         kwargs = {kw.arg: self.number(kw.value) for kw in node.keywords}
         try:
-            getattr(self.robot, method)(*args, **kwargs)
+            method(self.robot, *args, **kwargs)
         except (ValueError, TypeError) as error:
             self.error(node, str(error))
 
