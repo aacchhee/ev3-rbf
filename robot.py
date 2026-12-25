@@ -125,6 +125,24 @@ class Robot(PanelCommands):
             raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
         self._actions.append(action)
 
+    def _takes_time(self, step):
+        """Does this command record an unconditional blocking action?"""
+        depth = 0
+        for action in self._actions[step-1:]:
+            if isinstance(action, Block):
+                depth += 1
+            elif isinstance(action, Marker) and action.kind == "end":
+                depth -= 1
+            elif not depth:
+                if isinstance(action, (_Wait, _Beep)):
+                    return True
+                # The deadline alone proves nothing for a guarded move or
+                # variable travel. A fixed move can still vary speed or turn.
+                if (isinstance(action, _Drive) and action.guard is None and action.seconds is None
+                        and not isinstance(action.degrees, Expr) and not isinstance(action.rotations, Expr)):
+                    return True
+        return False
+
     def _finish_loop(self, step: int) -> None:
         # Commands and methods have expanded into one stream, including both
         # arms and nested bodies. Every compiled drive waits for completion.

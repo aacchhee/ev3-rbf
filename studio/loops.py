@@ -18,6 +18,24 @@ _TIMED = {"motor", "motor_at", "move", "steer", "drive", "tank"}
 _LOOPS = {"until", "repeat", "forever"}
 
 
+def _blocking(call, positive):
+    """Use the canonical arguments emitted by render(), including Robot.drive syntax."""
+    if not isinstance(call.func, ast.Attribute):
+        return False
+    name = call.func.attr
+    if name == "sound":
+        return True  # All named sounds have fixed positive lengths.
+    if name == "drive" and len(call.args) < 2:
+        return any(positive(value) for value in call.args) or any(
+            kw.arg in ("seconds", "degrees", "rotations") and positive(kw.value)
+            for kw in call.keywords)
+    if name in _TIMED or name in ("wait", "beep", "note", "image_for"):
+        for key, value in zip(BLOCKS[name]["args"], call.args):
+            if key in ("seconds", "amount"):
+                return positive(value)
+    return False
+
+
 def _walk(blocks):
     for b in blocks:
         yield b
@@ -30,9 +48,9 @@ def polling_warnings(program, lang):
     # and stacks without asking the brick compiler to accept them.
     if any(b["op"] == "until" for b in _walk(program)):
         tree = ast.parse("\n".join(map(render, program)))
-        definitions = {n.name: n.body for n in tree.body if isinstance(n, ast.FunctionDef)}
+        definitions = {n.name: n for n in tree.body if isinstance(n, ast.FunctionDef)}
         if any(isinstance(loop, ast.While) and not isinstance(loop.test, ast.Constant)
-               and quick_poll(loop, _INPUTS, definitions) for loop in ast.walk(tree)):
+               and quick_poll(loop, _INPUTS, _blocking, definitions) for loop in ast.walk(tree)):
             return [advice(lang)]
     return []
 

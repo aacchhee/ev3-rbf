@@ -135,7 +135,11 @@ Rejected syntax and invalid arguments include the source line where available.
   stacks. Uncertain motion selects 100. The simulator also checks running
   ports on entry. Continuous starts remain simulator-only.
 - The editor, step preview and simulator warn when an input-reading
-  path can return to a loop test without a positive wait. The simulator
+  path can return to a loop test without spending time. A positive wait,
+  blocking tone or fixed move in seconds, degrees or rotations counts.
+  Starting a sound or motor in the background leaves the path open.
+  Analysis follows branches, nested loops and helper calls. A duration
+  that cannot be proven positive keeps the warning. The simulator
   schedules a 20 ms tick for an otherwise instantaneous round. The VM
   makes no such timing guarantee. [The advisory](loop_timing.py) uses the
   same four translations for Python and both apps. It inserts no delay.

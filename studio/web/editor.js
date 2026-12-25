@@ -95,13 +95,15 @@ function scheduleCheck() {
   const ticket = ++revision;
   pendingCheck = setTimeout(async () => {
     if (python) return checkSource().catch(e => status(e.message,true));
-    if (!editor.workspace.getBlocksByType('ev_until').length) return;
+    if (!editor.workspace.getBlocksByType('ev_until').length) return warning(null);
     // Incomplete stacks are normal while dragging. Report errors on an
     // explicit action, and never replace a newer lesson's advice.
     try {
       const {warnings} = await send('check',{program:editor.read()});
       if (ticket === revision && !python) warning(null,warnings);
-    } catch {}
+    } catch {
+      if (ticket === revision && !python) warning(null);
+    }
   },300);
 }
 function generate() {
@@ -200,14 +202,16 @@ async function start() {
     removeZoom = installZoom(editor);
     editor.workspace.addChangeListener(e => {
       if (e.isUiEvent) return;
-      if (!python) {
-        warning(null);
-        scheduleCheck();
-      }
+      // Leave current advice in place until the next check finishes.
+      if (!python) scheduleCheck();
       persist();
     });
   }
   create();
+  // The banner and footer can both wrap without a window resize.
+  new ResizeObserver(() => {
+    if (!python) editor.resize();
+  }).observe($('canvas'));
   $('language').onchange = action(async () => {
     const id = $('language').value;
     const snapshot = editor.snapshot(), zoom = editor.workspace.scale;
