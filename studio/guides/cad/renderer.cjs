@@ -44,7 +44,7 @@ function chunk(name,bytes=Buffer.alloc(0)){
  const buf=Buffer.concat([Buffer.from(name),bytes]);
  return Buffer.concat([int(bytes.length),buf,int(z.crc32(buf))]);
 }
-function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
+function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,seams=false){
   const f=unit(eye),r=unit(cross(up,f)),d=cross(r,f);
   // LDraw has positive Y down. Right-handed view.
   const camera=[...r,...d,...f];
@@ -67,7 +67,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
   const lamp=unit([-.45,-.82,.65]);
   // Assembly sequences keep new pieces at full contrast. Track which ones
   // survive the depth test so a hidden addition can get a different camera.
-  const owners=previous>0?new Uint16Array(W*H):null;
+  const owners=previous>0||seams?new Uint16Array(W*H):null;
   let partIndex=0;
   for(const {faces,m,t} of instances){
     partIndex++;
@@ -113,6 +113,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
         if(ink!==0xffffff) for(const e of edges) {
           const v=at+e;
           if(depth[at]-depth[v]>3.5)edge=.78;
+          else if(seams && owners[at]!==owners[v] && !edge)edge=.56;
           else if (Math.abs(depth[at]-depth[v])<4 && !edge) {
             let cosine=0;
             for(let axis=0;axis<3;axis++)cosine+=normals[3*at+axis]*normals[3*v+axis];
@@ -140,6 +141,6 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
     chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
   ]);
   fs.writeFileSync(file,png);
-  return owners ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
+  return previous>0 ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
 }
 module.exports={render,shape,rot,mul,add,diff,identity};
