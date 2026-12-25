@@ -58,21 +58,21 @@
 1 0 180 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
 1 4 190 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. The connector must swivel.
-1 72 0 -58 -240 0 -1 0 1 0 0 0 0 1 55013.dat
+0 // Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. Leave about 0.4 mm of play so it swivels.
+1 72 0 -57 -240 0 -1 0 1 0 0 0 0 1 55013.dat
 1 4 0 10 -240 0 0 1 1 0 0 0 1 0 32034.dat
 1 14 0 -5 -240 1 0 0 0 0 1 0 -1 0 32123b.dat
 1 4 -30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
 1 4 30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
 0 STEP
-0 // Centre both grey pulleys together on a 5L axle between red bushes. Bridge the axles with two 2×4 elbows. Use their cross holes on red, the lower round holes on grey. Check the pulleys roll together.
+0 // Centre both grey pulleys on a 5L axle between red bushes. Bridge with two 2×4 elbows, cross holes on red and lower round holes on grey. Leave a thin gap at each fork cheek, about 0.4 mm. Check the pulley pair spins freely.
 1 71 0 30 -300 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 -5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
 1 4 -20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
-1 0 -40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 -41 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
 1 71 5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
 1 4 20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
-1 0 40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 41 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
 0 STEP
 0 // Slide a red three-hole block onto the upright by its cross hole. Viewed from behind it extends right. Stack three red bushes and the second block extending left. The pairs of round holes face the motors.
 1 4 20 -20 -240 0 1 0 -1 0 0 0 0 1 42003.dat
@@ -122,23 +122,23 @@
 1 4 40 -20 140 1 0 0 0 1 0 0 0 1 6536.dat
 0 STEP
 0 // Build the swinging arm separately. Stack a 3L beam between two 2×4 elbows with both short legs pointing back. Join the three bottom holes with the other 5L axle. Put the blue pin two holes above it. The middle beam ends level with the axle.
-1 0 20 -47.220831 234.847659 0 1 0 0.258819 0 -0.965926 -0.965926 0 -0.258819 32140.dat
-1 71 0 -47.220831 234.847659 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
-1 1 0 -85.857864 224.494897 -1 0 0 0 0.965926 0.258819 0 0.258819 -0.965926 6558.dat
-1 0 0 -66.539348 229.671278 0 1 0 -0.258819 0 0.965926 0.965926 0 0.258819 32523.dat
-1 0 -20 -47.220831 234.847659 0 1 0 0.258819 0 -0.965926 -0.965926 0 -0.258819 32140.dat
+1 0 20 -47.837045 235.763475 0 1 0 0.275637 0 -0.961262 -0.961262 0 -0.275637 32140.dat
+1 71 0 -47.837045 235.763475 1 0 0 0 0.961262 -0.275637 0 0.275637 0.961262 32073.dat
+1 1 0 -86.287513 224.737981 -1 0 0 0 0.961262 0.275637 0 0.275637 -0.961262 6558.dat
+1 0 0 -67.062279 230.250728 0 1 0 -0.275637 0 0.961262 0.961262 0 0.275637 32523.dat
+1 0 -20 -47.837045 235.763475 0 1 0 0.275637 0 -0.961262 -0.961262 0 -0.275637 32140.dat
 0 STEP
 0 // Fit smooth grey pins in both top tips for the hinge. Put black friction pins in the side holes just above the axle. All four project outward. Check the upper pins turn freely.
-1 71 -30 -100 200 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 3673.dat
-1 0 -30 -66.539348 229.671278 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 2780.dat
-1 71 30 -100 200 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 3673.dat
-1 0 30 -66.539348 229.671278 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 2780.dat
+1 71 -30 -100 200 1 0 0 0 0.961262 -0.275637 0 0.275637 0.961262 3673.dat
+1 0 -30 -67.062279 230.250728 1 0 0 0 0.961262 -0.275637 0 0.275637 0.961262 2780.dat
+1 71 30 -100 200 1 0 0 0 0.961262 -0.275637 0 0.275637 0.961262 3673.dat
+1 0 30 -67.062279 230.250728 1 0 0 0 0.961262 -0.275637 0 0.275637 0.961262 2780.dat
 0 STEP
 0 // Slide the two white panels onto the axle ends and black pins. Use the lowest two holes of each vertical row. The smooth faces point forward and the tips spread sideways. Leave the grey hinge pins free.
-1 15 -40 -52.397212 254.166176 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 64681.dat
-1 15 40 -52.397212 254.166176 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 64393.dat
+1 15 -40 -53.349792 254.988709 0 0 -1 -0.275637 0.961262 0 0.961262 0.275637 0 64681.dat
+1 15 40 -53.349792 254.988709 0 0 1 0.275637 0.961262 0 -0.961262 0.275637 0 64393.dat
 0 STEP
-0 // Place one grey hinge pin in the top of the first upright. Close the opposite side with the remaining 3×5 elbow over the other grey pin and the two black pins below. Press the centre beam against the button and release. It should spring back.
+0 // Seat one grey hinge pin high on the first upright. Close the other side with the remaining 3×5 elbow over the grey pin and both lower black pins. The arm hangs a little forward. Press the centre beam gently. The button should click and release without the white panels catching.
 1 0 40 -100 200 0 -1 0 0 0 1 -1 0 0 32526.dat
 0 STEP
 0 // Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View. For EXPLOR3R remote, keep the same wiring and aim the hand-held beacon at IR 4.

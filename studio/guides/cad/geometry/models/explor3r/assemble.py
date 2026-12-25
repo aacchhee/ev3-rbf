@@ -101,26 +101,26 @@ for s in sides:
     put(3713, red, 190*s, 0, 0, 'Zyx')
 
 stage(page(16), [0.74, -0.5, -1],
-      "Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. The connector must swivel.",
-      "Bygg bakhjulet separat. Sett siste 8L-aksel med stoppen ned. Skyv det runde midthullet i rød kobling nr. 2 over akselen, så den gule halve bøssingen. Sett en rød 2L-aksel i hver ende. Koblingen skal svinge fritt.",
-      "Соберите заднюю опору отдельно. Поставьте последнюю ось 8L упором вниз. Наденьте красное соединение № 2 круглым средним отверстием и жёлтую полувтулку. Вставьте по красной оси 2L с концов. Соединение должно поворачиваться.",
-      "Baue die Lenkrolle separat. Stelle die letzte 8L-Achse auf ihren Anschlag. Schiebe den roten Verbinder Nr. 2 mit dem runden Mittelloch darüber, dann die gelbe Halbbuchse. Setze je eine rote 2L-Achse in die Enden. Der Verbinder muss schwenken.", first=7)
-put(55013, dark, 0, -58, -240, 'yXz')
+      "Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. Leave about 0.4 mm of play so it swivels.",
+      "Bygg bakhjulet separat. Sett siste 8L-aksel med stoppen ned. Skyv det runde midthullet i rød kobling nr. 2 over akselen, så den gule halve bøssingen. Sett en rød 2L-aksel i hver ende. La koblingen ha ca. 0,4 mm slark så den svinger fritt.",
+      "Соберите заднюю опору отдельно. Поставьте последнюю ось 8L упором вниз. Наденьте красное соединение № 2 круглым средним отверстием и жёлтую полувтулку. Вставьте по красной оси 2L с концов. Оставьте около 0,4 мм люфта для поворота.",
+      "Baue die Lenkrolle separat. Stelle die letzte 8L-Achse auf ihren Anschlag. Schiebe den roten Verbinder Nr. 2 mit dem runden Mittelloch darüber, dann die gelbe Halbbuchse. Setze je eine rote 2L-Achse in die Enden. Lasse zum Schwenken etwa 0,4 mm Spiel.", first=7)
+put(55013, dark, 0, -57, -240, 'yXz')
 put(32034, red, 0, 10, -240, 'yzx')
 put('32123b', yellow, 0, -5, -240, 'xZy')
 for s in sides:
     put(32062, red, s*30, 10, -240)
 
 stage(page(16), [0.96, -0.48, -1],
-      "Centre both grey pulleys together on a 5L axle between red bushes. Bridge the axles with two 2×4 elbows. Use their cross holes on red, the lower round holes on grey. Check the pulleys roll together.",
-      "Samle de grå remskivene midt på en 5L-aksel mellom røde bøssinger. Koble akslene med to 2×4-vinkler. Bruk krysshullene på rødt og de nederste runde hullene på grått. Begge skiver skal rulle sammen.",
-      "Поставьте два серых шкива вместе посередине оси 5L между красными втулками. Соедините оси уголками 2×4. Крестовые отверстия для красных осей, нижние круглые для серой. Оба шкива должны катиться вместе.",
-      "Setze beide grauen Riemenscheiben zusammen mittig auf eine 5L-Achse zwischen rote Buchsen. Verbinde die Achsen mit zwei 2×4-Winkeln. Kreuzlöcher auf Rot, untere Rundlöcher auf Grau. Beide Scheiben sollen zusammen rollen.", first=7)
+      "Centre both grey pulleys on a 5L axle between red bushes. Bridge with two 2×4 elbows, cross holes on red and lower round holes on grey. Leave a thin gap at each fork cheek, about 0.4 mm. Check the pulley pair spins freely.",
+      "Sentrer begge grå remskiver på en 5L-aksel mellom røde bøssinger. Sett på to 2×4-vinkler med krysshull på rødt og nederste rundhull på grått. La det være en liten glipe ved hver gaffelside, ca. 0,4 mm. Sjekk fri rotasjon.",
+      "Соберите серые шкивы на оси 5L между красными втулками. Соедините уголками 2×4, крестовые отверстия на красных осях, нижние круглые на серой. Оставьте у каждой стороны вилки зазор около 0,4 мм. Проверьте свободное вращение.",
+      "Zentriere die grauen Scheiben auf einer 5L-Achse zwischen roten Buchsen. Stecke die 2×4-Winkel mit den Kreuzlöchern auf Rot und den unteren Rundlöchern auf Grau. Lasse je etwa 0,4 mm Spiel an den Gabelseiten. Prüfe den Freilauf.", first=7)
 put(32073, grey, 0, 30, -300)
 for s in sides:
     put('4185a', grey, s*5, 30, -300, 'Zyx')
     put(3713, red, s*20, 30, -300, 'Zyx')
-    put(32140, black, s*40, 10, -240, 'yxZ')
+    put(32140, black, s*41, 10, -240, 'yxZ')
 
 stage(page(16), [-0.6, -0.43, -1],
       "Slide a red three-hole block onto the upright by its cross hole. Viewed from behind it extends right. Stack three red bushes and the second block extending left. The pairs of round holes face the motors.",
@@ -214,7 +214,7 @@ from math import cos, sin, radians
 
 
 def wing(pid, colour, x, dy, dz, orientation='xyz'):
-    angle = 15
+    angle = 16
     c, s = cos(radians(angle)), sin(radians(angle))
     put(pid, colour, x, -100 + c*dy - s*dz, 200 + s*dy + c*dz, tilt(orientation, angle))
 
@@ -243,10 +243,10 @@ wing(64681, white, -40, 60, 40, 'zyX')
 wing(64393, white, 40, 60, 40, 'Zyx')
 
 stage(page(64), [0.7, -0.52, -1],
-      "Place one grey hinge pin in the top of the first upright. Close the opposite side with the remaining 3×5 elbow over the other grey pin and the two black pins below. Press the centre beam against the button and release. It should spring back.",
-      "Sett en grå hengselpinne i toppen av første stolpe. Lukk den andre siden med siste 3×5-vinkel over den andre grå pinnen og de to svarte nede. Trykk midtbjelken mot knappen og slipp. Den skal fjære tilbake.",
-      "Вставьте серый штифт в вершину первой стойки. Наденьте последний уголок 3×5 на второй серый штифт и два чёрных внизу. Прижмите среднюю балку к кнопке и отпустите. Она должна вернуться.",
-      "Setze einen grauen Gelenkstift oben in die erste Strebe. Stecke den übrigen 3×5-Winkel über den anderen grauen Stift und die beiden schwarzen unten. Drücke den mittleren Balken gegen den Knopf und lass los. Er soll zurückfedern.", first=14)
+      "Seat one grey hinge pin high on the first upright. Close the other side with the remaining 3×5 elbow over the grey pin and both lower black pins. The arm hangs a little forward. Press the centre beam gently. The button should click and release without the white panels catching.",
+      "Sett en grå hengselpinne øverst på første stolpe. Lukk motsatt side med siste 3×5-vinkel over grå pinne og begge svarte nede. Armen heller litt frem. Trykk lett på midtbjelken. Knappen skal klikke og slippe uten at de hvite panelene hekter seg fast.",
+      "Вставьте серый штифт в верхнее отверстие первой стойки. Наденьте второй уголок 3×5 на другой серый и два нижних чёрных штифта. Рычаг слегка наклонён вперёд. Аккуратно прижмите среднюю балку. Кнопка должна щёлкнуть и вернуться, а панели — двигаться без зацепов.",
+      "Stecke einen grauen Gelenkstift oben in die erste Strebe. Schließe mit dem übrigen 3×5-Winkel über dem grauen und den beiden unteren schwarzen Stiften. Der Arm neigt sich leicht vor. Drücke sacht auf den Mittelbalken. Der Knopf soll klicken und zurückfedern und die weißen Flügel müssen frei bleiben.", first=14)
 put(32526, black, 40, -100, 200, 'ZXy')
 
 stage(page(65), [0.75, -0.3, 1],

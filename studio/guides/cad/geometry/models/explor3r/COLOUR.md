@@ -118,13 +118,13 @@ Laurens Valk · [Original](https://robotsquare.com/2015/10/06/explor3r-building-
 
 [p. 16](https://robotsquare.com/wp-content/uploads/2015/10/LEGOMINDSTORMSEV3DiscoveryBook-p16.jpg)
 
-**EN** · Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. The connector must swivel.
+**EN** · Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. Leave about 0.4 mm of play so it swivels.
 
-**NB** · Bygg bakhjulet separat. Sett siste 8L-aksel med stoppen ned. Skyv det runde midthullet i rød kobling nr. 2 over akselen, så den gule halve bøssingen. Sett en rød 2L-aksel i hver ende. Koblingen skal svinge fritt.
+**NB** · Bygg bakhjulet separat. Sett siste 8L-aksel med stoppen ned. Skyv det runde midthullet i rød kobling nr. 2 over akselen, så den gule halve bøssingen. Sett en rød 2L-aksel i hver ende. La koblingen ha ca. 0,4 mm slark så den svinger fritt.
 
-**RU** · Соберите заднюю опору отдельно. Поставьте последнюю ось 8L упором вниз. Наденьте красное соединение № 2 круглым средним отверстием и жёлтую полувтулку. Вставьте по красной оси 2L с концов. Соединение должно поворачиваться.
+**RU** · Соберите заднюю опору отдельно. Поставьте последнюю ось 8L упором вниз. Наденьте красное соединение № 2 круглым средним отверстием и жёлтую полувтулку. Вставьте по красной оси 2L с концов. Оставьте около 0,4 мм люфта для поворота.
 
-**DE** · Baue die Lenkrolle separat. Stelle die letzte 8L-Achse auf ihren Anschlag. Schiebe den roten Verbinder Nr. 2 mit dem runden Mittelloch darüber, dann die gelbe Halbbuchse. Setze je eine rote 2L-Achse in die Enden. Der Verbinder muss schwenken.
+**DE** · Baue die Lenkrolle separat. Stelle die letzte 8L-Achse auf ihren Anschlag. Schiebe den roten Verbinder Nr. 2 mit dem runden Mittelloch darüber, dann die gelbe Halbbuchse. Setze je eine rote 2L-Achse in die Enden. Lasse zum Schwenken etwa 0,4 mm Spiel.
 
 1 × `55013` (72) · 1 × `32034` (4) · 1 × `32123b` (14) · 2 × `32062` (4)
 
@@ -134,13 +134,13 @@ Laurens Valk · [Original](https://robotsquare.com/2015/10/06/explor3r-building-
 
 [p. 16](https://robotsquare.com/wp-content/uploads/2015/10/LEGOMINDSTORMSEV3DiscoveryBook-p16.jpg)
 
-**EN** · Centre both grey pulleys together on a 5L axle between red bushes. Bridge the axles with two 2×4 elbows. Use their cross holes on red, the lower round holes on grey. Check the pulleys roll together.
+**EN** · Centre both grey pulleys on a 5L axle between red bushes. Bridge with two 2×4 elbows, cross holes on red and lower round holes on grey. Leave a thin gap at each fork cheek, about 0.4 mm. Check the pulley pair spins freely.
 
-**NB** · Samle de grå remskivene midt på en 5L-aksel mellom røde bøssinger. Koble akslene med to 2×4-vinkler. Bruk krysshullene på rødt og de nederste runde hullene på grått. Begge skiver skal rulle sammen.
+**NB** · Sentrer begge grå remskiver på en 5L-aksel mellom røde bøssinger. Sett på to 2×4-vinkler med krysshull på rødt og nederste rundhull på grått. La det være en liten glipe ved hver gaffelside, ca. 0,4 mm. Sjekk fri rotasjon.
 
-**RU** · Поставьте два серых шкива вместе посередине оси 5L между красными втулками. Соедините оси уголками 2×4. Крестовые отверстия для красных осей, нижние круглые для серой. Оба шкива должны катиться вместе.
+**RU** · Соберите серые шкивы на оси 5L между красными втулками. Соедините уголками 2×4, крестовые отверстия на красных осях, нижние круглые на серой. Оставьте у каждой стороны вилки зазор около 0,4 мм. Проверьте свободное вращение.
 
-**DE** · Setze beide grauen Riemenscheiben zusammen mittig auf eine 5L-Achse zwischen rote Buchsen. Verbinde die Achsen mit zwei 2×4-Winkeln. Kreuzlöcher auf Rot, untere Rundlöcher auf Grau. Beide Scheiben sollen zusammen rollen.
+**DE** · Zentriere die grauen Scheiben auf einer 5L-Achse zwischen roten Buchsen. Stecke die 2×4-Winkel mit den Kreuzlöchern auf Rot und den unteren Rundlöchern auf Grau. Lasse je etwa 0,4 mm Spiel an den Gabelseiten. Prüfe den Freilauf.
 
 1 × `32073` (71) · 2 × `4185a` (71) · 2 × `3713` (4) · 2 × `32140` (0)
 

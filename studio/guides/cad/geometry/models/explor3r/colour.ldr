@@ -58,21 +58,21 @@
 1 0 180 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
 1 4 190 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. The connector must swivel.
-1 72 0 -58 -240 0 -1 0 1 0 0 0 0 1 55013.dat
+0 // Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. Leave about 0.4 mm of play so it swivels.
+1 72 0 -57 -240 0 -1 0 1 0 0 0 0 1 55013.dat
 1 4 0 10 -240 0 0 1 1 0 0 0 1 0 32034.dat
 1 14 0 -5 -240 1 0 0 0 0 1 0 -1 0 32123b.dat
 1 4 -30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
 1 4 30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
 0 STEP
-0 // Centre both grey pulleys together on a 5L axle between red bushes. Bridge the axles with two 2×4 elbows. Use their cross holes on red, the lower round holes on grey. Check the pulleys roll together.
+0 // Centre both grey pulleys on a 5L axle between red bushes. Bridge with two 2×4 elbows, cross holes on red and lower round holes on grey. Leave a thin gap at each fork cheek, about 0.4 mm. Check the pulley pair spins freely.
 1 71 0 30 -300 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 -5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
 1 4 -20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
-1 0 -40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 -41 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
 1 71 5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
 1 4 20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
-1 0 40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 41 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
 0 STEP
 0 // Slide a red three-hole block onto the upright by its cross hole. Viewed from behind it extends right. Stack three red bushes and the second block extending left. The pairs of round holes face the motors.
 1 4 20 -20 -240 0 1 0 -1 0 0 0 0 1 42003.dat
