@@ -19,6 +19,11 @@ rz = {"x": "Zyx", "X": "zyX", "y": "xZy", "Y": "xzY", "z": "xyz", "Z": "XyZ"}
 
 
 def place(pid, color, x, h, z, axes="xyz"):
+    if 14 <= len(notes) <= 15:
+        h += 2
+        z -= 4
+    if 16 <= len(notes) <= 20:
+        z -= 3
     # With +Z towards the viewer, LDraw +X runs left on the printed page.
     # Pick the symmetric section of each part to preserve right-handed axes.
     matrix = basis(axes) if isinstance(axes, str) else axes
@@ -49,7 +54,7 @@ def bush(x, h, z, axis="x", half=False):
 
 def wheel(x, h, z, sign):
     for pid in (56145, 44309):
-        place(pid, 0, x, h, z, rz["x" if sign > 0 else "X"])
+        place(pid, 0, x, h, z, rz["X" if sign > 0 else "x"])
 
 
 def stage(pages, text, eye=(.58,-.55,1), first=1):
@@ -95,10 +100,10 @@ for s in sides:
     place(32009, 0, 10*s, 3, 0, "yxZ")
 
 stage("1701printer 14–16", """
-Pin each 5 × 7 frame flat between the rails with its long sides pointing forward. Use blue pins in holes 2 and 4 from the back through both side walls. Feed the outer axles through post hole 2. Seat a tyre on each hub and slide both in from inside. Leave a narrow gap at the bearings.
-Fest hver 5 × 7-ramme flatt mellom skinnene med langsidene forover. Bruk blå pinner i hull 2 og 4 bakfra gjennom begge sider. Før de ytre akslene gjennom hull 2 i stolpene. Sett dekk på felgene og skyv inn fra innsiden. La det være litt klaring ved lagrene.
-Положите рамы 5 × 7 длинными сторонами вперёд. Вставьте синие штифты в отверстия 2 и 4 сзади по обоим бортам. Проведите оси через вторые отверстия стоек. Наденьте шины на диски и установите колёса изнутри. Оставьте зазор у опор.
-Lege die Rahmen 5 × 7 flach ein, lange Seiten nach vorne. Stecke blaue Stifte von beiden Seiten in Loch 2 und 4 von hinten. Führe die Außenachsen durch Pfostenloch 2. Drücke Reifen auf die Felgen und schiebe sie von innen auf. Lass etwas Spiel an den Lagern.
+Lay both 5 × 7 frames flat. Pin the long sides at the middle hole and two holes back. Pass the axles through post hole 2. Seat the half bushes outside the hubs with the spokes facing out. Check each hub turns.
+Legg begge 5 × 7-rammer flatt. Fest langsidene i midten og to hull bak. Tre akslene gjennom hull 2 i stolpen. Sett halvforingene utenfor navene med eikene ut. Sjekk at hvert nav roterer.
+Положите рамы 5 × 7 плашмя. Скрепите длинные стороны в центре и на два отверстия сзади. Вставьте оси во вторые отверстия стоек. Наденьте полувтулки снаружи ступиц, спицы наружу. Проверьте вращение.
+Lege beide 5 × 7-Rahmen flach hin. Verbinde die Längsseiten mittig und zwei Löcher dahinter. Führe die Achsen durch Loch 2 der Pfosten. Setze die Halbbuchsen außen an die Naben, Speichen nach außen. Prüfe den Lauf.
 """, (1,-.9,.45))
 for s in sides:
     place(64179, 71, s*7, 3, 7)
@@ -112,23 +117,23 @@ for s in sides:
     wheel(s*8, 1, 0, s)
 
 stage("1701printer 17–27", """
-Join each outer shaft to a 6L axle with a straight red No. 2 socket. Thread the bent bearings from the centre, hole 3 from the short tip. Slip the red sleeve between the shafts. Align the three grey blocks across the middle and squeeze the halves together. Check the wheels turn as a pair.
-Koble hver ytre aksel til en 6L-aksel med en rett rød nr. 2-kobling. Tre de bøyde lagrene på fra midten, hull 3 fra den korte enden. Sett den røde hylsen mellom akslene. Rett inn de tre grå blokkene og klem halvdelene sammen. Hjulene skal rotere sammen.
-Соедините каждую наружную ось с осью 6L прямой красной муфтой № 2. Наденьте гнутые опоры из центра, отверстие 3 от короткого конца. Между осями поставьте красную втулку. Совместите три серых блока и сожмите половины. Оба колеса должны вращаться вместе.
-Kopple jede äußere Achse mit einem geraden roten Verbinder Nr. 2 an eine 6L-Achse. Schiebe die Winkelträger von der Mitte auf, Loch 3 vom kurzen Ende. Setze die rote Hülse zwischen die Achsen. Richte die drei grauen Blöcke aus und drücke die Hälften zusammen. Beide Räder sollen zusammen laufen.
+Join the two 6L inner axles with the red sleeve. Slip two yellow half bushes onto each. Fit the bearings and red No. 2 sockets. Stack the three grey blocks with the middle block one hole forward. The four pins on each side must enter different holes of the 5L.
+Skjøt de to indre 6L-akslene med den røde hylsen. Tre på to gule halvforinger på hver. Sett på lagrene og røde nr. 2. Forskyv den midtre grå blokken ett hull frem. De fire tappene på hver side går i hvert sitt hull i 5L.
+Соедините внутренние оси 6L красной муфтой. Наденьте по две жёлтые полувтулки, опоры и красные соединители № 2. Средний серый блок сдвиньте на одно отверстие вперёд. Четыре штифта с каждой стороны должны входить в разные отверстия 5L.
+Kopple die inneren 6L-Achsen mit der roten Hülse. Stecke je zwei gelbe Halbbuchsen, Lager und rote Nr. 2 auf. Versetze den mittleren grauen Block um ein Loch nach vorn. Die vier Stifte je Seite müssen in verschiedene Löcher des 5L greifen.
 """, front)
 for s in sides:
     place(32034, 4, s*6, 1, 0, "Zyx")
     axle(6, s*3, 1, 0)
-    bush(s*4.75, 1, 0, half=True)
+    bush(s*1.75, 1, 0, half=True)
     bush(s*2.25, 1, 0, half=True)
     place(32348, 0, 4*s, -2, 0, "zXY")
     place(32009, 0, 3*s, 3, 0, "yxZ")
-    pin(3.5*s, -1, 0, "x" if s > 0 else "X", 43093)
+    pin(3.5*s, -1, 0, "X" if s > 0 else "x", 43093)
     beam(5, s, 3, 6, "Yxz")
 place(59443, 4, 0, 1, 0, "Zyx")
 for x in (-2,0,2):
-    place(48989, 71, x, 3, 6, "yzx")
+    place(48989, 71, x, 3, 5 if x else 6, "yzx")
 
 stage("1701printer 2", """
 Make a stepped foot with 3L, 9L and red 11L beams, holes vertical. Snap the lower grey block into the ends of the 3L and the upper blocks into holes 1, 3, 7 and 9 of the 9L. Pin the red ends up under the frames. Check all three beams share a centre.
@@ -154,7 +159,7 @@ for s in sides:
     for z in (12,13):
         pin(3.5*s, 3, z)
 place(32498, 0, -13, 1, 0, "Zyx")
-axle(4, -13.5, 4, 0)
+axle(4, -14, 4, 0)
 place(32270, 0, -13, 4, 0, "Zyx")
 
 stage("1701printer 29–35", """
@@ -208,18 +213,18 @@ for s in sides:
     rocker(87083, 72, 8.5*s, 0, 4, "xyz" if s>0 else "XyZ")
     rocker("4265c", 14, 9.25*s, 0, 4, "Zyx")
     for pid in (56145,44309):
-        rocker(pid, 0, 8*s, 0, 4, "Zyx" if s>0 else "zyX")
+        rocker(pid, 0, 8*s, 0, 4, "zyX" if s>0 else "Zyx")
     rocker(32034, 4, 6*s, 0, 4, "Zyx")
 
 stage("1701printer 4–10", """
-Link the wheels with two 5L axles and a middle socket. Slide the L beams over the shafts with their toes up. Tie the long ends with 6L and 7L axles, grey sleeves and end bushes. Line up both free ends of the arms at the pivots before pressing in the tan pins.
-Koble hjulene med to 5L-aksler og en midtkobling. Tre L-bjelkene på med tærne opp. Bind de lange endene med 6L- og 7L-aksler, grå hylser og endefôringer. Rett inn begge frie armender før du trykker inn de lysebrune pinnene.
-Соедините колёса двумя осями 5L и центральной муфтой. Наденьте балки Г-образными концами вверх. Стяните длинные концы осями 6L и 7L, серыми трубками и втулками. Перед установкой бежевых штифтов совместите оба рычага с опорами.
-Kopple die Räder mit zwei 5L-Achsen und einer mittleren Muffe. Stecke die L-Träger mit den Füßen nach oben auf. Verbinde die langen Enden mit 6L- und 7L-Achsen, grauen Hülsen und Buchsen. Richte beide freien Armenden an den Lagern aus und stecke die beigen Stifte ein.
+Join the wheel axles to the central red No. 2 with two grey 5L shafts. Use the short 2 × 4 L beams with the cross holes on the rear tie shaft. Retain both sleeve ends with red bushes. Check that the two outer arms share a pivot line.
+Koble hjulakslene til midtre røde nr. 2 med to grå 5L. Bruk korte 2 × 4-vinkler med krysshull på bakre tverraksel. Lås hylsene med røde foringer. Sjekk at ytre armer har felles dreieakse.
+Соедините колёса с центральной красной деталью № 2 двумя серыми осями 5L. Наденьте уголки 2 × 4 крестовыми отверстиями на задний вал. Закрепите муфты красными втулками. Сверьте соосность наружных рычагов.
+Verbinde die Radachsen über zwei graue 5L mit der roten Nr. 2 in der Mitte. Schiebe die kurzen 2 × 4-Winkel mit den Kreuzlöchern auf die hintere Querachse. Sichere die Hülsen mit roten Buchsen. Prüfe die gemeinsame Drehachse.
 """, (-.55,-1,1), 8)
 for s in sides:
     rocker(32073, 71, 3*s, 0, 4, "xyz")
-    rocker(32526, 0, 2*s, 0, 1, "YXZ")
+    rocker(32140, 0, 2*s, 0, 1, "YXZ")
     rocker(32523, 0, 3*s, 0, 2, "Yxz")
     rocker(2780, 0, 2.5*s, 0, 2)
     rocker(62462, 71, 4.5*s, 0, 1)
@@ -271,21 +276,23 @@ axle(8, -.5, 3, -3, "X")
 bush(-4, 3, -3)
 
 stage("1701printer 58–61", """
-Face the colour lens up at the centre of the sheet. Trap its two base holes between the red block and a 3 × 5 L. Point both blade guides rearwards with the smooth edge up. Slide a half sheet over the lens to check the path.
-Rett fargesensoren opp midt under arket. Fest de to hullene mellom rød blokk og en 3 × 5 L. Vend begge sverdføringene bakover med glatt kant opp. Skyv et halvt ark over linsen.
-Поверните линзу датчика цвета вверх по центру листа. Зажмите два отверстия между красным блоком и уголком 3 × 5. Установите клинки назад гладкой кромкой вверх. Проведите половиной листа над линзой.
-Richte den Farbsensor mittig unter dem Papier nach oben. Befestige die zwei Löcher zwischen rotem Block und 3 × 5-Winkel. Richte beide Klingen mit glatter Kante oben nach hinten. Schiebe ein halbes Blatt über die Linse.
+Attach the red 3L block to the upright T with two black pins. Slide the 2L axle through its cross hole and the colour sensor. Point the lens up. Close the far side with a 3 × 5 angle and two more black pins. Fit the blades and check the sheet covers the lens.
+Fest den røde 3L til stående T med to svarte tapper. Før 2L-akselen gjennom krysshullet og fargesensoren. Vend linsen opp. Lukk med 3 × 5 og to svarte tapper. Monter bladene og sjekk at arket dekker linsen.
+Прикрепите красный блок 3L к стойке Т двумя чёрными штифтами. Проведите ось 2L через крестовое отверстие и датчик цвета линзой вверх. Закройте бок уголком 3 × 5 и двумя чёрными штифтами. Установите лопасти. Лист должен закрывать линзу.
+Befestige den roten 3L am stehenden T mit zwei schwarzen Stiften. Führe die 2L-Achse durchs Kreuzloch und den Farbsensor, Linse nach oben. Schließe die Seite mit dem 3 × 5-Winkel und zwei schwarzen Stiften. Lege die Blätter an. Das Papier soll die Linse bedecken.
 """, (.65,-.65,-1), 11)
 for s in sides:
     place("98568p02", 4, s*3, 2.5, -5.5, "XYz")
     for z in (-5,-7):
         pin(s*10, 2.5, z, "Y", 43093)
-place(95650, 15, 0, 0, -7, "Xzy")
-place(42003, 4, -1, 0, -7, "Zyx")
-place(32526, 0, 1, -1, -7, "XZY")
+place(42003, 4, 0, 1, -7, "XYz")
+for h in (1,2):
+    pin(0, h, -6.5, "z")
+axle(2, .5, 0, -7)
+place(95650, 15, 1, 0, -7, "Xzy")
+place(32526, 0, 2, 2, -7, "ZXy")
 for h in (-1,1):
-    pin(0, h, -7, "x", 6558)
-axle(2, -.5, 0, -7)
+    pin(1.5, h, -7, "x")
 
 stage("1701printer 68–72", """
 Turn the bed upright. Stand both 5 × 11 frames on edge along the paper path, hole rows below the outer blocks. Pin the elbows from outside and lock the front feet to the lower rails. Check that the colour lens is level with the guide.
@@ -295,16 +302,17 @@ Drehe den Tisch um. Stelle die 5 × 11-Rahmen hochkant längs der Papierbahn unt
 """, rear)
 for s in sides:
     place(64178, 71, 10*s, 0, -7, "Yxz")
-    place(32009, 0, 11*s, 2, -10, "zxy")
+    place(32009, 0, 11*s, 2, -13, "zxy")
     beam(13, 12*s, 10, -11, "Yxz")
-    pin(s*11.5, 10, -10, "x" if s<0 else "X", 43093)
-    pin(s*10.5, 7, -10)
-    pin(s*10.5, 8, -10)
-    pin(s*11, -2, -8, "x" if s<0 else "X", 32054)
+    pin(s*11.5, 10, -13, "x" if s<0 else "X", 43093)
+    pin(s*10.5, 7, -13)
+    pin(s*10.5, 8, -13)
+    pin(s*11, -2, -6, "x" if s<0 else "X", 32054)
     pin(s*11, -2, -4, "x" if s<0 else "X", 32054)
-    place(32271, 0, 10*s, 10, -10, "zxy")
-    pin(s*10.5, 4, -10)
-    pin(s*10.5, 9, -10, "X" if s>0 else "x", 43093)
+    place(32271, 0, 10*s, 10, -13, "zxy")
+    pin(s*10.5, 4, -13)
+    if s > 0:
+        pin(s*10.5, 9, -13)
 
 stage("1701printer 62–65", """
 Build the lift with the medium motor socket facing back. Insert the 4L axle, worm and grey end bearing. Pass the 8L shaft sideways through the 24-tooth gear two pitches above the worm. Check mesh with a slow hand turn before closing the outer brace.
@@ -317,64 +325,62 @@ axle(4, -14, 2, -9.5, "z")
 place(4716, 71, -14, 2, -9)
 place(87082, 71, -14, 2, -7.5, "xZy")
 place(3648, 72, -14, 4, -9, "Zyx")
-axle(8, -13, 4, -9, "X")
+axle(8, -10.5, 4, -9, "X")
 for x in (-16,-12):
     beam(7, x, 4, -12, "Yxz")
     if x == -16:
         place(32271, 0, x, 1, -14, "yXz")
     else:
         place(32140, 0, x, 1, -11, "Yxz")
-    pin(x+.5 if x==-16 else x-.5, 1, -11)
+    if x == -12:
+        pin(-12.5, 1, -11, "x", 43093)
+    else:
+        pin(-15.5, 1, -11)
     pin(x+.5 if x==-16 else x-.5, 4, -12)
     pin(x+.5 if x==-16 else x-.5, 4, -14)
-place(60483, 0, -15, 1, -7.5, "zXY")
-axle(3, -16, 1, -7.5)
+place(60483, 0, -15, 1, -8, "zXY")
+axle(3, -16, 1, -8)
 
 stage("1701printer 65–74", """
-Mount the lift outside the left frame. Join the long transverse shafts above the blades with a red sleeve. Use a red crank on each side with both free eyes above the shaft. Check the cranks are parallel before attaching the carriage.
-Fest løftet utenpå venstre ramme. Skjøt de lange tverrakslene over sverdene med en rød hylse. Sett en rød sveiv på hver side med frie hull opp. Sjekk at sveivene er parallelle før vognen monteres.
-Прикрепите подъёмник снаружи левой рамы. Соедините длинные валы над клинками красной муфтой. На обе стороны наденьте красные кривошипы отверстиями вверх. До монтажа каретки проверьте параллельность.
-Befestige den Hub außen am linken Rahmen. Kopple die langen Querwellen über den Klingen mit der roten Hülse. Setze je eine rote Kurbel mit den freien Löchern oben auf. Prüfe die Parallelität vor Einbau des Schlittens.
+Slide both cranks onto the lift shaft before closing the couplers. Bring the 9L shaft to the left No. 2, then the right 8L to the sleeve. Check each crank is eight holes from the centre, both round holes above the shaft. Leave them free for step 21.
+Tre begge sveivene inn før skjøting. Før 9L til venstre nr. 2 og høyre 8L til hylsen. Sjekk at sveivene står åtte hull fra midten med begge runde hull over akselen. Hold dem fri til trinn 21.
+До соединения валов наденьте оба кривошипа. Соедините 9L слева с № 2, правую 8L с муфтой. От центра до каждого кривошипа восемь шагов, оба отверстия сверху. Оставьте их свободными до шага 21.
+Schiebe beide Kurbeln vor dem Koppeln auf. Führe die 9L links in Nr. 2 und die rechte 8L in die Hülse. Jede Kurbel sitzt acht Löcher von der Mitte entfernt, beide Rundlöcher oben. Halte sie für Schritt 21 frei.
 """, rear)
-place(59443, 4, 1, 4, -9, "Zyx")
-axle(9, -3.5, 4, -9)
-axle(8, 5, 4, -9)
-place(32034, 4, -7, 4, -9, "Zyx")
+place(59443, 4, 3.5, 4, -9, "Zyx")
+axle(9, -1, 4, -9)
+axle(8, 7.5, 4, -9)
+place(32034, 4, -6, 4, -9, "Zyx")
 for s in sides:
-    place(42003, 4, 9*s, 5, -9, "XYz")
+    place(42003, 4, 8*s, 5, -9, "XYz")
     if s>0:
-        bush(8*s, 4, -9)
-    for h in (5,6):
-        pin(s*10.5, h, -10)
-    if s>0:
-        pin(s*10, 9, -8, "x", 6558)
-    else:
-        pin(s*10.5, 9, -8)
-    for h in (5,6):
-        pin(s*9, h, -8.5, "z")
+        bush(7*s, 4, -9)
+    pin(s*10.5, 3, -9)
+    pin(s*11.5, 8, -4, "X" if s>0 else "x", 43093)
+    pin(s*11.5, 8, -1)
 
 stage("1701printer 39–44", """
-Start the carriage with the rear 13L beam, holes facing you. Pin the 5L and 7L extensions behind it. Use L brackets and grey four-pin blocks at both ends to support the lower 15L. Check that the bottom beam is parallel and its holes face up.
-Start vognen med bakre 13L med hullene mot deg. Fest 5L og 7L bak. Bruk L-vinkler og grå blokker med fire pinner i begge ender til nedre 15L. Sjekk at den er parallell med hullene opp.
-Начните каретку с задней балки 13L отверстиями к себе. Закрепите сзади 5L и 7L. Установите по краям уголки и серые блоки с четырьмя штифтами для нижней 15L. Проверьте параллельность и ориентацию отверстий вверх.
-Beginne den Schlitten mit dem hinteren 13L, Löcher zu dir. Stecke 5L und 7L hinten an. Befestige den unteren 15L mit Winkeln und grauen Vierstiftblöcken an beiden Enden. Er soll parallel liegen, Löcher nach oben.
+Bridge the 13L with the 7L on the left and the 5L on the right. Put the 3 × 5 elbows upright. Capture each grey four-pin block between the long elbow and the short 2 × 4. Tie the lower 15L to both 5L beams with two pins per side. Check the grey double pins face the cranks.
+Legg 7L til venstre og 5L til høyre bak 13L. Reis 3 × 5-vinklene. Sett hver grå blokk med fire tapper mellom lang vinkel og kort 2 × 4. Fest nedre 15L til 5L med to tapper på hver side. Sjekk at dobbelttappene vender mot sveivene.
+Сзади балки 13L поставьте 7L слева и 5L справа. Поставьте вертикально уголки 3 × 5. Зажмите каждый серый блок с четырьмя штифтами между длинным уголком и коротким 2 × 4. Скрепите нижнюю 15L с балками 5L двумя штифтами с каждой стороны. Двойные штифты должны смотреть на кривошипы.
+Setze hinter den 13L links den 7L und rechts den 5L. Stelle die 3 × 5-Winkel auf. Fasse die grauen Vierstiftblöcke zwischen den langen Winkeln und den kurzen 2 × 4 ein. Verbinde den unteren 15L mit beiden 5L durch je zwei Stifte. Die Doppelstifte weisen zu den Kurbeln.
 """, (.55,-.65,1),16)
 beam(13, 0, 9, -8)
 beam(7, -6, 9, -9)
-beam(5, 7, 9, -9)
+beam(5, 6, 9, -9)
 for s in sides:
-    for x in (5,6):
-        pin(x*s, 9, -8, "Z", 6558)
-    place(32140, 0, 8*s, 6, -8, "xzY" if s<0 else "XZY")
+    for x in ((4,6) if s>0 else (5,6)):
+        pin(x*s, 9, -9 if s>0 else -8, "Z", 6558)
+    place(32526, 0, 8*s, 6, -8, "xzY" if s>0 else "XZY")
     pin(8*s, 6, -7.5, "z", 43093)
     place(6536, 4, 8*s, 6, -7, "zxy" if s>0 else "zXY")
-    pin(7*s, 6.5, -7, "y")
-    beam(5, 5*s, 7, -7, "zyX")
-    for x in (3,6):
+    pin(9*s, 6.5, -7, "y")
+    beam(5, 7*s, 7, -7, "zyX")
+    for x in (5,7):
         pin(s*x, 6.5, -7, "y")
-    place(48989, 71, 9*s, 9, -8, "Yxz")
-    place(32140, 0, 11*s, 9, -7, "YzX" if s>0 else "YZx")
-    place(32138, 71, 8*s, 8.5, -10, "zyX")
+    place(48989, 71, 9*s, 10, -7, "Yxz")
+    place(32140, 0, 11*s, 10, -6, "YzX" if s>0 else "YZx")
+    place(32138, 71, 8*s, 7.5, -9, "zyX")
 beam(15, 0, 6, -7, "zyX")
 
 stage("1701printer 44–47", """
@@ -385,38 +391,39 @@ Schiebe die 5L-Achse durch die Mitte und das 36er-Rad. Setze das Ritzel auf die 
 """, (-.65,-.6,1),16)
 place(32498, 0, 0, 9, -7)
 place(32270, 0, -3, 9, -7)
-axle(5, 0, 9, -5, "z")
+axle(5, 0, 9, -6, "z")
 axle(8, -3, 9, -9.5, "Z")
 beam(13, 0, 9, -6)
-place(32140, 0, 2, 9, -5, "YZx")
-for x in (3,4):
-    pin(x,9,-5.5,"z")
-place(60483, 0, 2, 9, -4, "xZy")
-axle(2, 2, 9, -4.5, "z")
-place(60483, 0, 1, 11, -4, "xZy")
-axle(2, 1, 11, -4.5, "z")
-pin(1, 10, -4.5, "z", 43093)
-pin(2, 8, -4.5, "z", 43093)
+place(32140, 0, 3, 9, -5, "YZx")
+pin(4,9,-6,"z",6558)
+pin(5,9,-5.5,"z")
+pin(3,9,-5.5,"z",43093)
+place(60483, 0, -1, 11, -6, "xZy")
+axle(2, -1, 11, -5.5, "z")
+place(60483, 0, 1, 11, -6, "xZy")
+axle(2, 1, 11, -5.5, "z")
+pin(1, 10, -5.5, "z")
+pin(-1, 10, -5.5, "z")
 for s in sides:
-    place(32271, 0, s*1.5, 11, -5, "Xzy" if s<0 else "xZy")
+    place(32271, 0, s, 11, -5, "Xzy" if s<0 else "xZy")
 
 stage("1701printer 48–50", """
-Trap the sliding 15L rails on either side of two grey spacers, pins in the end holes. Put both large rubber rings on the pulleys and slide them onto the central shaft. Add the two small tyres on smooth pins below. Check that the rail rolls sideways without tipping.
-Lås to 15L-skinner på hver side av de grå avstandsstykkene, pinner i endehullene. Sett gummiringer på skivene og tre dem på midtakselen. Fest småhjulene på glatte pinner under. Skinnen skal gå sidelengs uten å vippe.
-Соедините скользящие рейки 15L через серые проставки крайними отверстиями. Наденьте резинки на шкивы и установите их на центральную ось. Малые колёса поставьте снизу на гладкие штифты. Рейка должна двигаться поперёк без перекоса.
-Verbinde die 15L-Schienen an den Endlöchern über graue Abstandhalter. Ziehe Gummiringe auf beide Scheiben und schiebe sie auf die Mittelachse. Setze die kleinen Räder unten auf glatte Stifte. Die Schiene soll seitlich ohne Kippen laufen.
+Join the sliding 15L beams at the end holes with two grey pin eyes. Put both rubber rings on their pulleys. Slide the pair onto the 5L above the rear rail. Fit the small tyres on smooth pins in the seventh holes from the top. Check the rail can slide four pitches each way by hand.
+Skjøt 15L-skinnene i endehullene med to grå tappeøyne. Sett gummiringene på skivene. Tre begge på 5L over bakre skinne. Sett små dekk på glatte tapper i sjuende hull ovenfra. Sjekk for hånd at skinnen glir fire hull hver vei.
+Соедините направляющие 15L за крайние отверстия серыми соединителями. Наденьте резиновые кольца на шкивы, оба шкива на 5L над задней рейкой. Малые шины установите на гладких штифтах в седьмых отверстиях сверху. Вручную проверьте ход на четыре шага в обе стороны.
+Verbinde die 15L-Schienen in den Endlöchern mit grauen Stiftösen. Setze Gummiringe auf die Rollen und schiebe beide auf die 5L über der hinteren Schiene. Stecke die kleinen Reifen mit glatten Stiften ins siebte Loch von oben. Prüfe von Hand vier Raster Weg in beide Richtungen.
 """, front,16)
 for z in (-4,-2):
     beam(15, 0, 6.5, z)
 for x in (-7,7):
     place(87082, 71, x, 6.5, -3, "zyX")
-for z in (-3.25,-2.75):
+for z in (-4.25,-3.75):
     place(4185, 71, 0, 9, z)
     place(70162, 0, 0, 9, z)
 for s in sides:
-    pin(1.5*s,5,-4.5,"z",3673)
-    place(42610, 71, 1.5*s,5,-4)
-    place(50945, 0, 1.5*s,5,-4)
+    pin(s,5,-4.5,"z",3673)
+    place(42610, 71, s,5,-4)
+    place(50945, 0, s,5,-4)
 
 stage("1701printer 37–38", """
 Pin the red jaw to the middle of the moving rail. Stack the two short L pieces with a 3L axle at the right and the grey pin eye at the left. Fit the three ball studs outside. Loop the elastic around them, leaving the opening free for a gel pen.
@@ -446,18 +453,18 @@ Raste die Klemme ein. Schiebe den großen Motor von hinten auf die Ritzelachse, 
 """, (.4,-.6,-1),16)
 place(95658, 15, -3, 9, -11, "zyX")
 for s in sides:
-    pin(s*8, 9, -8.5, "z", 43093)
-    pin(s*8, 7, -7.5, "z")
+    pin(s*8, 9, -7, "z", 6558)
+    pin(s, 9, -5.5, "z")
 
 stage("1701printer 74–76", """
-Lower the carriage between the two 13L side rails. Secure the rear pivots before fitting the remaining red retaining pins. Check the pen tip can rise above the sheet. The crank angle and pin depths here are inferred.
-Senk vognen mellom 13L-sideskinnene. Fest de bakre dreiepunktene før de røde låsepinnene monteres. Sjekk at pennespissen kan løftes over arket. Sveivvinkel og pinnedyp er antatt.
-Опустите каретку между боковыми рейками 13L. Сначала закрепите задние шарниры, затем красные фиксаторы. Проверьте подъём пера над бумагой. Угол кривошипа и глубина штифтов предположительны.
-Senke den Schlitten zwischen die 13L-Seitenschienen. Befestige zuerst die hinteren Drehpunkte, dann die roten Sicherungsstifte. Prüfe, ob sich die Spitze vom Blatt hebt. Kurbelwinkel und Einstecktiefen sind geschätzt.
+Support the carriage above the sensor. Press both pairs of grey pins into the red crank holes together. Lock the frame with the red stops. Turn the disconnected lift gently. Check the jaw clears the feed tyres throughout its stroke. Stop at resistance.
+Støtt vognen over sensoren. Press begge grå tappepar inn i de røde sveivene samtidig. Lås rammen med røde stoppere. Drei løftet forsiktig uten strøm. Sjekk at kjeven går klar av dekkene hele veien. Stopp ved motstand.
+Поддерживая каретку над датчиком, одновременно введите обе пары серых штифтов в отверстия кривошипов. Закройте раму стопорами. Без питания осторожно проверните подъёмник. Проверьте зазор до шин на всём ходе. При сопротивлении остановитесь.
+Stütze den Schlitten über dem Sensor. Drücke beide grauen Stiftpaare zugleich in die roten Kurbeln. Sichere den Rahmen mit roten Anschlägen. Drehe den Hub stromlos vorsichtig. Prüfe den Abstand der Klemme zu den Reifen über den ganzen Weg. Bei Widerstand stoppen.
 """, (.9,-.65,-1))
 for s in sides:
-    for z in (-8,-6):
-        pin(s*11, 2, z, "x" if s<0 else "X", 32054)
+    pin(s*11, 2, -10, "x" if s<0 else "X", 32054)
+    pin(s*12, 10, -6, "x" if s<0 else "X", 32054)
 
 stage("1701printer 66", """
 On the separate EV3 unit put four black pins into the outer holes of the battery cover. Fit a 7L and a 9L across the ends. Pin the upright to the left side at holes 1 and 3 by the numbered sockets. Check both feet sit flat.

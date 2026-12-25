@@ -1,6 +1,6 @@
 # Telegraph and Printer
 
-Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LDraw](model.ldr) · [× 336](INVENTORY.md) · [Notes](AUDIT.md)
+Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LDraw](model.ldr) · [× 334](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -34,13 +34,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 14–16](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=14)
 
-**EN** · Pin each 5 × 7 frame flat between the rails with its long sides pointing forward. Use blue pins in holes 2 and 4 from the back through both side walls. Feed the outer axles through post hole 2. Seat a tyre on each hub and slide both in from inside. Leave a narrow gap at the bearings.
+**EN** · Lay both 5 × 7 frames flat. Pin the long sides at the middle hole and two holes back. Pass the axles through post hole 2. Seat the half bushes outside the hubs with the spokes facing out. Check each hub turns.
 
-**NB** · Fest hver 5 × 7-ramme flatt mellom skinnene med langsidene forover. Bruk blå pinner i hull 2 og 4 bakfra gjennom begge sider. Før de ytre akslene gjennom hull 2 i stolpene. Sett dekk på felgene og skyv inn fra innsiden. La det være litt klaring ved lagrene.
+**NB** · Legg begge 5 × 7-rammer flatt. Fest langsidene i midten og to hull bak. Tre akslene gjennom hull 2 i stolpen. Sett halvforingene utenfor navene med eikene ut. Sjekk at hvert nav roterer.
 
-**RU** · Положите рамы 5 × 7 длинными сторонами вперёд. Вставьте синие штифты в отверстия 2 и 4 сзади по обоим бортам. Проведите оси через вторые отверстия стоек. Наденьте шины на диски и установите колёса изнутри. Оставьте зазор у опор.
+**RU** · Положите рамы 5 × 7 плашмя. Скрепите длинные стороны в центре и на два отверстия сзади. Вставьте оси во вторые отверстия стоек. Наденьте полувтулки снаружи ступиц, спицы наружу. Проверьте вращение.
 
-**DE** · Lege die Rahmen 5 × 7 flach ein, lange Seiten nach vorne. Stecke blaue Stifte von beiden Seiten in Loch 2 und 4 von hinten. Führe die Außenachsen durch Pfostenloch 2. Drücke Reifen auf die Felgen und schiebe sie von innen auf. Lass etwas Spiel an den Lagern.
+**DE** · Lege beide 5 × 7-Rahmen flach hin. Verbinde die Längsseiten mittig und zwei Löcher dahinter. Führe die Achsen durch Loch 2 der Pfosten. Setze die Halbbuchsen außen an die Naben, Speichen nach außen. Prüfe den Lauf.
 
 2 × `64179` (71) · 8 × `6558` (1) · 2 × `40490` (0) · 2 × `32523` (0) · 1 × `44294` (71) · 2 × `4265c` (14) · 2 × `56145` (0) · 2 × `44309` (0) · 1 × `3706` (0)
 
@@ -52,13 +52,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 17–27](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=17)
 
-**EN** · Join each outer shaft to a 6L axle with a straight red No. 2 socket. Thread the bent bearings from the centre, hole 3 from the short tip. Slip the red sleeve between the shafts. Align the three grey blocks across the middle and squeeze the halves together. Check the wheels turn as a pair.
+**EN** · Join the two 6L inner axles with the red sleeve. Slip two yellow half bushes onto each. Fit the bearings and red No. 2 sockets. Stack the three grey blocks with the middle block one hole forward. The four pins on each side must enter different holes of the 5L.
 
-**NB** · Koble hver ytre aksel til en 6L-aksel med en rett rød nr. 2-kobling. Tre de bøyde lagrene på fra midten, hull 3 fra den korte enden. Sett den røde hylsen mellom akslene. Rett inn de tre grå blokkene og klem halvdelene sammen. Hjulene skal rotere sammen.
+**NB** · Skjøt de to indre 6L-akslene med den røde hylsen. Tre på to gule halvforinger på hver. Sett på lagrene og røde nr. 2. Forskyv den midtre grå blokken ett hull frem. De fire tappene på hver side går i hvert sitt hull i 5L.
 
-**RU** · Соедините каждую наружную ось с осью 6L прямой красной муфтой № 2. Наденьте гнутые опоры из центра, отверстие 3 от короткого конца. Между осями поставьте красную втулку. Совместите три серых блока и сожмите половины. Оба колеса должны вращаться вместе.
+**RU** · Соедините внутренние оси 6L красной муфтой. Наденьте по две жёлтые полувтулки, опоры и красные соединители № 2. Средний серый блок сдвиньте на одно отверстие вперёд. Четыре штифта с каждой стороны должны входить в разные отверстия 5L.
 
-**DE** · Kopple jede äußere Achse mit einem geraden roten Verbinder Nr. 2 an eine 6L-Achse. Schiebe die Winkelträger von der Mitte auf, Loch 3 vom kurzen Ende. Setze die rote Hülse zwischen die Achsen. Richte die drei grauen Blöcke aus und drücke die Hälften zusammen. Beide Räder sollen zusammen laufen.
+**DE** · Kopple die inneren 6L-Achsen mit der roten Hülse. Stecke je zwei gelbe Halbbuchsen, Lager und rote Nr. 2 auf. Versetze den mittleren grauen Block um ein Loch nach vorn. Die vier Stifte je Seite müssen in verschiedene Löcher des 5L greifen.
 
 2 × `32034` (4) · 2 × `3706` (0) · 4 × `4265c` (14) · 2 × `32348` (0) · 2 × `32009` (0) · 2 × `43093` (1) · 2 × `32316` (0) · 1 × `59443` (4) · 3 × `48989` (71)
 
@@ -152,19 +152,17 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 4–10](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=4)
 
-**EN** · Link the wheels with two 5L axles and a middle socket. Slide the L beams over the shafts with their toes up. Tie the long ends with 6L and 7L axles, grey sleeves and end bushes. Line up both free ends of the arms at the pivots before pressing in the tan pins.
+**EN** · Join the wheel axles to the central red No. 2 with two grey 5L shafts. Use the short 2 × 4 L beams with the cross holes on the rear tie shaft. Retain both sleeve ends with red bushes. Check that the two outer arms share a pivot line.
 
-**NB** · Koble hjulene med to 5L-aksler og en midtkobling. Tre L-bjelkene på med tærne opp. Bind de lange endene med 6L- og 7L-aksler, grå hylser og endefôringer. Rett inn begge frie armender før du trykker inn de lysebrune pinnene.
+**NB** · Koble hjulakslene til midtre røde nr. 2 med to grå 5L. Bruk korte 2 × 4-vinkler med krysshull på bakre tverraksel. Lås hylsene med røde foringer. Sjekk at ytre armer har felles dreieakse.
 
-**RU** · Соедините колёса двумя осями 5L и центральной муфтой. Наденьте балки Г-образными концами вверх. Стяните длинные концы осями 6L и 7L, серыми трубками и втулками. Перед установкой бежевых штифтов совместите оба рычага с опорами.
+**RU** · Соедините колёса с центральной красной деталью № 2 двумя серыми осями 5L. Наденьте уголки 2 × 4 крестовыми отверстиями на задний вал. Закрепите муфты красными втулками. Сверьте соосность наружных рычагов.
 
-**DE** · Kopple die Räder mit zwei 5L-Achsen und einer mittleren Muffe. Stecke die L-Träger mit den Füßen nach oben auf. Verbinde die langen Enden mit 6L- und 7L-Achsen, grauen Hülsen und Buchsen. Richte beide freien Armenden an den Lagern aus und stecke die beigen Stifte ein.
+**DE** · Verbinde die Radachsen über zwei graue 5L mit der roten Nr. 2 in der Mitte. Schiebe die kurzen 2 × 4-Winkel mit den Kreuzlöchern auf die hintere Querachse. Sichere die Hülsen mit roten Buchsen. Prüfe die gemeinsame Drehachse.
 
-3 × `32073` (71) · 2 × `32526` (0) · 2 × `32523` (0) · 3 × `2780` (0) · 2 × `62462` (71) · 3 × `3713` (4) · 1 × `32034` (4) · 1 × `3706` (0) · 1 × `44294` (71) · 1 × `59443` (4) · 3 × `60483` (0) · 1 × `43093` (1)
+3 × `32073` (71) · 2 × `32140` (0) · 2 × `32523` (0) · 3 × `2780` (0) · 2 × `62462` (71) · 3 × `3713` (4) · 1 × `32034` (4) · 1 × `3706` (0) · 1 × `44294` (71) · 1 × `59443` (4) · 3 × `60483` (0) · 1 × `43093` (1)
 
 ![Telegraph and Printer · 9](steps/telegraph-reference-09.png)
-
-![Telegraph and Printer · 9 +](steps/telegraph-reference-09-detail.png)
 
 ## 10 / 24
 
@@ -202,15 +200,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 58–61](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=58)
 
-**EN** · Face the colour lens up at the centre of the sheet. Trap its two base holes between the red block and a 3 × 5 L. Point both blade guides rearwards with the smooth edge up. Slide a half sheet over the lens to check the path.
+**EN** · Attach the red 3L block to the upright T with two black pins. Slide the 2L axle through its cross hole and the colour sensor. Point the lens up. Close the far side with a 3 × 5 angle and two more black pins. Fit the blades and check the sheet covers the lens.
 
-**NB** · Rett fargesensoren opp midt under arket. Fest de to hullene mellom rød blokk og en 3 × 5 L. Vend begge sverdføringene bakover med glatt kant opp. Skyv et halvt ark over linsen.
+**NB** · Fest den røde 3L til stående T med to svarte tapper. Før 2L-akselen gjennom krysshullet og fargesensoren. Vend linsen opp. Lukk med 3 × 5 og to svarte tapper. Monter bladene og sjekk at arket dekker linsen.
 
-**RU** · Поверните линзу датчика цвета вверх по центру листа. Зажмите два отверстия между красным блоком и уголком 3 × 5. Установите клинки назад гладкой кромкой вверх. Проведите половиной листа над линзой.
+**RU** · Прикрепите красный блок 3L к стойке Т двумя чёрными штифтами. Проведите ось 2L через крестовое отверстие и датчик цвета линзой вверх. Закройте бок уголком 3 × 5 и двумя чёрными штифтами. Установите лопасти. Лист должен закрывать линзу.
 
-**DE** · Richte den Farbsensor mittig unter dem Papier nach oben. Befestige die zwei Löcher zwischen rotem Block und 3 × 5-Winkel. Richte beide Klingen mit glatter Kante oben nach hinten. Schiebe ein halbes Blatt über die Linse.
+**DE** · Befestige den roten 3L am stehenden T mit zwei schwarzen Stiften. Führe die 2L-Achse durchs Kreuzloch und den Farbsensor, Linse nach oben. Schließe die Seite mit dem 3 × 5-Winkel und zwei schwarzen Stiften. Lege die Blätter an. Das Papier soll die Linse bedecken.
 
-2 × `98568p02` (4) · 4 × `43093` (1) · 1 × `95650` (15) · 1 × `42003` (4) · 1 × `32526` (0) · 2 × `6558` (1) · 1 × `32062` (4)
+2 × `98568p02` (4) · 4 × `43093` (1) · 1 × `42003` (4) · 4 × `2780` (0) · 1 × `32062` (4) · 1 × `95650` (15) · 1 × `32526` (0)
 
 ![Telegraph and Printer · 12](steps/telegraph-reference-12.png)
 
@@ -228,7 +226,7 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 **DE** · Drehe den Tisch um. Stelle die 5 × 11-Rahmen hochkant längs der Papierbahn unter die äußeren Blöcke. Stecke die Winkel von außen an und verbinde die Füße mit den unteren Schienen. Prüfe die Höhe der Linse zur Führung.
 
-2 × `64178` (71) · 2 × `32009` (0) · 2 × `41239` (0) · 4 × `43093` (1) · 6 × `2780` (0) · 4 × `32054` (4) · 2 × `32271` (0)
+2 × `64178` (71) · 2 × `32009` (0) · 2 × `41239` (0) · 2 × `43093` (1) · 7 × `2780` (0) · 4 × `32054` (4) · 2 × `32271` (0)
 
 ![Telegraph and Printer · 13](steps/telegraph-reference-13.png)
 
@@ -246,7 +244,7 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 **DE** · Baue den Hub mit der Buchse des mittleren Motors nach hinten. Setze 4L-Achse, Schnecke und graues Endlager ein. Schiebe die 8L-Welle quer durch das 24er-Rad zwei Raster über der Schnecke. Prüfe den Eingriff von Hand, bevor du die äußere Strebe schließt.
 
-1 × `99455` (15) · 1 × `87083` (72) · 1 × `4716` (71) · 1 × `87082` (71) · 1 × `3648` (72) · 1 × `55013` (72) · 2 × `32524` (0) · 1 × `32271` (0) · 6 × `2780` (0) · 1 × `32140` (0) · 1 × `60483` (0) · 1 × `4519` (71)
+1 × `99455` (15) · 1 × `87083` (72) · 1 × `4716` (71) · 1 × `87082` (71) · 1 × `3648` (72) · 1 × `55013` (72) · 2 × `32524` (0) · 1 × `32271` (0) · 5 × `2780` (0) · 1 × `32140` (0) · 1 × `43093` (1) · 1 × `60483` (0) · 1 × `4519` (71)
 
 ![Telegraph and Printer · 14](steps/telegraph-reference-14.png)
 
@@ -254,33 +252,31 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 65–74](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=65)
 
-**EN** · Mount the lift outside the left frame. Join the long transverse shafts above the blades with a red sleeve. Use a red crank on each side with both free eyes above the shaft. Check the cranks are parallel before attaching the carriage.
+**EN** · Slide both cranks onto the lift shaft before closing the couplers. Bring the 9L shaft to the left No. 2, then the right 8L to the sleeve. Check each crank is eight holes from the centre, both round holes above the shaft. Leave them free for step 21.
 
-**NB** · Fest løftet utenpå venstre ramme. Skjøt de lange tverrakslene over sverdene med en rød hylse. Sett en rød sveiv på hver side med frie hull opp. Sjekk at sveivene er parallelle før vognen monteres.
+**NB** · Tre begge sveivene inn før skjøting. Før 9L til venstre nr. 2 og høyre 8L til hylsen. Sjekk at sveivene står åtte hull fra midten med begge runde hull over akselen. Hold dem fri til trinn 21.
 
-**RU** · Прикрепите подъёмник снаружи левой рамы. Соедините длинные валы над клинками красной муфтой. На обе стороны наденьте красные кривошипы отверстиями вверх. До монтажа каретки проверьте параллельность.
+**RU** · До соединения валов наденьте оба кривошипа. Соедините 9L слева с № 2, правую 8L с муфтой. От центра до каждого кривошипа восемь шагов, оба отверстия сверху. Оставьте их свободными до шага 21.
 
-**DE** · Befestige den Hub außen am linken Rahmen. Kopple die langen Querwellen über den Klingen mit der roten Hülse. Setze je eine rote Kurbel mit den freien Löchern oben auf. Prüfe die Parallelität vor Einbau des Schlittens.
+**DE** · Schiebe beide Kurbeln vor dem Koppeln auf. Führe die 9L links in Nr. 2 und die rechte 8L in die Hülse. Jede Kurbel sitzt acht Löcher von der Mitte entfernt, beide Rundlöcher oben. Halte sie für Schritt 21 frei.
 
-1 × `59443` (4) · 1 × `60485` (71) · 1 × `55013` (72) · 1 × `32034` (4) · 2 × `42003` (4) · 9 × `2780` (0) · 1 × `3713` (4) · 1 × `6558` (1)
+1 × `59443` (4) · 1 × `60485` (71) · 1 × `55013` (72) · 1 × `32034` (4) · 2 × `42003` (4) · 4 × `2780` (0) · 2 × `43093` (1) · 1 × `3713` (4)
 
 ![Telegraph and Printer · 15](steps/telegraph-reference-15.png)
-
-![Telegraph and Printer · 15 +](steps/telegraph-reference-15-detail.png)
 
 ## 16 / 24
 
 [1701printer 39–44](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=39)
 
-**EN** · Start the carriage with the rear 13L beam, holes facing you. Pin the 5L and 7L extensions behind it. Use L brackets and grey four-pin blocks at both ends to support the lower 15L. Check that the bottom beam is parallel and its holes face up.
+**EN** · Bridge the 13L with the 7L on the left and the 5L on the right. Put the 3 × 5 elbows upright. Capture each grey four-pin block between the long elbow and the short 2 × 4. Tie the lower 15L to both 5L beams with two pins per side. Check the grey double pins face the cranks.
 
-**NB** · Start vognen med bakre 13L med hullene mot deg. Fest 5L og 7L bak. Bruk L-vinkler og grå blokker med fire pinner i begge ender til nedre 15L. Sjekk at den er parallell med hullene opp.
+**NB** · Legg 7L til venstre og 5L til høyre bak 13L. Reis 3 × 5-vinklene. Sett hver grå blokk med fire tapper mellom lang vinkel og kort 2 × 4. Fest nedre 15L til 5L med to tapper på hver side. Sjekk at dobbelttappene vender mot sveivene.
 
-**RU** · Начните каретку с задней балки 13L отверстиями к себе. Закрепите сзади 5L и 7L. Установите по краям уголки и серые блоки с четырьмя штифтами для нижней 15L. Проверьте параллельность и ориентацию отверстий вверх.
+**RU** · Сзади балки 13L поставьте 7L слева и 5L справа. Поставьте вертикально уголки 3 × 5. Зажмите каждый серый блок с четырьмя штифтами между длинным уголком и коротким 2 × 4. Скрепите нижнюю 15L с балками 5L двумя штифтами с каждой стороны. Двойные штифты должны смотреть на кривошипы.
 
-**DE** · Beginne den Schlitten mit dem hinteren 13L, Löcher zu dir. Stecke 5L und 7L hinten an. Befestige den unteren 15L mit Winkeln und grauen Vierstiftblöcken an beiden Enden. Er soll parallel liegen, Löcher nach oben.
+**DE** · Setze hinter den 13L links den 7L und rechts den 5L. Stelle die 3 × 5-Winkel auf. Fasse die grauen Vierstiftblöcke zwischen den langen Winkeln und den kurzen 2 × 4 ein. Verbinde den unteren 15L mit beiden 5L durch je zwei Stifte. Die Doppelstifte weisen zu den Kurbeln.
 
-1 × `41239` (0) · 1 × `32524` (0) · 3 × `32316` (0) · 4 × `6558` (1) · 4 × `32140` (0) · 2 × `43093` (1) · 2 × `6536` (4) · 6 × `2780` (0) · 2 × `48989` (71) · 2 × `32138` (71) · 1 × `32278` (0)
+1 × `41239` (0) · 1 × `32524` (0) · 3 × `32316` (0) · 4 × `6558` (1) · 2 × `32526` (0) · 2 × `43093` (1) · 2 × `6536` (4) · 6 × `2780` (0) · 2 × `48989` (71) · 2 × `32140` (0) · 2 × `32138` (71) · 1 × `32278` (0)
 
 ![Telegraph and Printer · 16](steps/telegraph-reference-16.png)
 
@@ -296,7 +292,7 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 **DE** · Schiebe die 5L-Achse durch die Mitte und das 36er-Rad. Setze das Ritzel auf die lange Anschlagachse drei Löcher links. Schließe mit dem zweiten 13L und befestige die kurzen Stützen vorne. Drehe die Achse und prüfe das Spiel.
 
-1 × `32498` (0) · 1 × `32270` (0) · 1 × `32073` (71) · 1 × `55013` (72) · 1 × `41239` (0) · 1 × `32140` (0) · 2 × `2780` (0) · 2 × `60483` (0) · 2 × `32062` (4) · 2 × `43093` (1) · 2 × `32271` (0)
+1 × `32498` (0) · 1 × `32270` (0) · 1 × `32073` (71) · 1 × `55013` (72) · 1 × `41239` (0) · 1 × `32140` (0) · 1 × `6558` (1) · 3 × `2780` (0) · 1 × `43093` (1) · 2 × `60483` (0) · 2 × `32062` (4) · 2 × `32271` (0)
 
 ![Telegraph and Printer · 17](steps/telegraph-reference-17.png)
 
@@ -304,13 +300,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 48–50](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=48)
 
-**EN** · Trap the sliding 15L rails on either side of two grey spacers, pins in the end holes. Put both large rubber rings on the pulleys and slide them onto the central shaft. Add the two small tyres on smooth pins below. Check that the rail rolls sideways without tipping.
+**EN** · Join the sliding 15L beams at the end holes with two grey pin eyes. Put both rubber rings on their pulleys. Slide the pair onto the 5L above the rear rail. Fit the small tyres on smooth pins in the seventh holes from the top. Check the rail can slide four pitches each way by hand.
 
-**NB** · Lås to 15L-skinner på hver side av de grå avstandsstykkene, pinner i endehullene. Sett gummiringer på skivene og tre dem på midtakselen. Fest småhjulene på glatte pinner under. Skinnen skal gå sidelengs uten å vippe.
+**NB** · Skjøt 15L-skinnene i endehullene med to grå tappeøyne. Sett gummiringene på skivene. Tre begge på 5L over bakre skinne. Sett små dekk på glatte tapper i sjuende hull ovenfra. Sjekk for hånd at skinnen glir fire hull hver vei.
 
-**RU** · Соедините скользящие рейки 15L через серые проставки крайними отверстиями. Наденьте резинки на шкивы и установите их на центральную ось. Малые колёса поставьте снизу на гладкие штифты. Рейка должна двигаться поперёк без перекоса.
+**RU** · Соедините направляющие 15L за крайние отверстия серыми соединителями. Наденьте резиновые кольца на шкивы, оба шкива на 5L над задней рейкой. Малые шины установите на гладких штифтах в седьмых отверстиях сверху. Вручную проверьте ход на четыре шага в обе стороны.
 
-**DE** · Verbinde die 15L-Schienen an den Endlöchern über graue Abstandhalter. Ziehe Gummiringe auf beide Scheiben und schiebe sie auf die Mittelachse. Setze die kleinen Räder unten auf glatte Stifte. Die Schiene soll seitlich ohne Kippen laufen.
+**DE** · Verbinde die 15L-Schienen in den Endlöchern mit grauen Stiftösen. Setze Gummiringe auf die Rollen und schiebe beide auf die 5L über der hinteren Schiene. Stecke die kleinen Reifen mit glatten Stiften ins siebte Loch von oben. Prüfe von Hand vier Raster Weg in beide Richtungen.
 
 2 × `32278` (0) · 2 × `87082` (71) · 2 × `4185` (71) · 2 × `70162` (0) · 2 × `3673` (71) · 2 × `42610` (71) · 2 × `50945` (0)
 
@@ -344,7 +340,7 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 **DE** · Raste die Klemme ein. Schiebe den großen Motor von hinten auf die Ritzelachse, Buchse nach rechts. Drücke die blauen Stifte durch beide Motorlaschen. Prüfe den Abstand zur Linse vor dem Fixieren des Rahmens.
 
-1 × `95658` (15) · 2 × `43093` (1) · 2 × `2780` (0)
+1 × `95658` (15) · 2 × `6558` (1) · 2 × `2780` (0)
 
 ![Telegraph and Printer · 20](steps/telegraph-reference-20.png)
 
@@ -354,19 +350,17 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 74–76](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=74)
 
-**EN** · Lower the carriage between the two 13L side rails. Secure the rear pivots before fitting the remaining red retaining pins. Check the pen tip can rise above the sheet. The crank angle and pin depths here are inferred.
+**EN** · Support the carriage above the sensor. Press both pairs of grey pins into the red crank holes together. Lock the frame with the red stops. Turn the disconnected lift gently. Check the jaw clears the feed tyres throughout its stroke. Stop at resistance.
 
-**NB** · Senk vognen mellom 13L-sideskinnene. Fest de bakre dreiepunktene før de røde låsepinnene monteres. Sjekk at pennespissen kan løftes over arket. Sveivvinkel og pinnedyp er antatt.
+**NB** · Støtt vognen over sensoren. Press begge grå tappepar inn i de røde sveivene samtidig. Lås rammen med røde stoppere. Drei løftet forsiktig uten strøm. Sjekk at kjeven går klar av dekkene hele veien. Stopp ved motstand.
 
-**RU** · Опустите каретку между боковыми рейками 13L. Сначала закрепите задние шарниры, затем красные фиксаторы. Проверьте подъём пера над бумагой. Угол кривошипа и глубина штифтов предположительны.
+**RU** · Поддерживая каретку над датчиком, одновременно введите обе пары серых штифтов в отверстия кривошипов. Закройте раму стопорами. Без питания осторожно проверните подъёмник. Проверьте зазор до шин на всём ходе. При сопротивлении остановитесь.
 
-**DE** · Senke den Schlitten zwischen die 13L-Seitenschienen. Befestige zuerst die hinteren Drehpunkte, dann die roten Sicherungsstifte. Prüfe, ob sich die Spitze vom Blatt hebt. Kurbelwinkel und Einstecktiefen sind geschätzt.
+**DE** · Stütze den Schlitten über dem Sensor. Drücke beide grauen Stiftpaare zugleich in die roten Kurbeln. Sichere den Rahmen mit roten Anschlägen. Drehe den Hub stromlos vorsichtig. Prüfe den Abstand der Klemme zu den Reifen über den ganzen Weg. Bei Widerstand stoppen.
 
 4 × `32054` (4)
 
 ![Telegraph and Printer · 21](steps/telegraph-reference-21.png)
-
-![Telegraph and Printer · 21 +](steps/telegraph-reference-21-detail.png)
 
 ## 22 / 24
 

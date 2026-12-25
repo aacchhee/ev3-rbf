@@ -1,4 +1,4 @@
-# Telegraph and Printer · 336
+# Telegraph and Printer · 334
 
 LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 ---|---|---:|---
@@ -33,7 +33,7 @@ LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 `42003` | 4 | 8 | Technic Cross Block 1 x 3 (Axle/Pin/Pin)
 `42610` | 71 | 2 | Wheel Rim  8 x 11.2 with Centre Groove
 `4265c` | 14 | 8 | ~Moved to 32123
-`43093` | 1 | 24 | Technic Axle Pin with Friction
+`43093` | 1 | 22 | Technic Axle Pin with Friction
 `44294` | 71 | 2 | Technic Axle  7
 `44309` | 0 | 4 | Tyre 22/ 30 x 30 ZR
 `4519` | 71 | 2 | Technic Axle  3
