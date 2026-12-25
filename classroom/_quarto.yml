@@ -1,0 +1,32 @@
+project:
+  type: website
+  output-dir: _site
+  render: [index.qmd]
+
+website:
+  title: Brick Studio
+  search: false
+
+format:
+  html:
+    page-layout: full
+    toc: false
+    theme: default
+    css: classroom.css
+
+filters:
+  - path: _extensions/ctm-assessment/tab-ids.lua
+    at: pre-ast
+  - ctm-assessment
+
+ctm-assessment:
+  strict: true
+
+pyodide:
+  feedback: false
+  base-url: ./runtime/
+  preload-packages: false
+  packages: []
+
+ai-feedback:
+  mode: copy

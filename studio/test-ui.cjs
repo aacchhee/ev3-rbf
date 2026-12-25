@@ -31,7 +31,7 @@ let browser, page, file;
     methods.push(req.method);
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
-    assert.ok(['init','check','convert','compile','simulate'].includes(req.method));
+    assert.ok(['init','check','convert','compile','simulate','practice'].includes(req.method));
     return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
@@ -51,6 +51,7 @@ let browser, page, file;
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
+  await require('./test-guides.cjs')({page,click});
   await require('./test-review.cjs')({page, click, methods});
   const dimensions = () => page.evaluate(() => {
     const rect = s => document.querySelector(s).getBoundingClientRect();
@@ -87,7 +88,10 @@ let browser, page, file;
   await page.waitForFunction(() => $('surface').scrollWidth > $('surface').clientWidth);
   await page.screenshot({path:'largest.png'});
   await page.locator('#pan').press('End');
-  assert.ok(await page.evaluate(() => $('surface').scrollLeft > 0));
+  // Wait past Blockly's focusout and the next drawer layout.
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(()=>resolve()))));
+  assert.ok(await page.evaluate(() => !$('pan').hidden && $('surface').scrollLeft > 0 &&
+    editor.workspace.getFlyout().isVisible()));
   await page.locator('#pan').press('Home');
   await click('palette');
   await click('python');

@@ -77,6 +77,11 @@ public final class OfflineTest {
             until(app, "document.getElementById('events').textContent.includes('784 Hz')");
             eval(app, "document.getElementById('compile').click()");
             until(app, "document.querySelector('footer').textContent.includes('84 bytes')");
+            eval(app, "document.getElementById('practice').click()");
+            until(app, "document.querySelector('footer').textContent.includes('Simulated EV3') && !busy");
+            eval(app, "document.getElementById('guides').click()");
+            until(app, "document.getElementById('book').dataset.ready === 'true'");
+            eval(app, "document.getElementById('book').close()");
             String python = eval(app, "document.getElementById('code').value");
             eval(app, "document.getElementById('language').value='ru';" +
                     "document.getElementById('language').dispatchEvent(new Event('change'))");

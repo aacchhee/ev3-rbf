@@ -217,6 +217,10 @@ choices:
   log: "log"
 
 ui:
+  practice: "Simulierter EV3"
+  rehearsed: "Simulierter EV3 · {path} ({size} Bytes) offline kopiert, geprüft und simuliert"
+  guides: "Bauanleitungen"
+  noSerial: "Nutze eine sichere Seite in Chrome oder Edge mit Zugriff auf den seriellen Bluetooth-Anschluss."
   language: "Sprache"
   menu: "Menü"
   blocks: "Blöcke"

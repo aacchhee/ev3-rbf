@@ -16,7 +16,7 @@ function localize(id) {
   const q = selector => document.querySelector(selector);
   for (const [selector,key] of Object.entries({
     '#menu':'menu','#blocks':'blocks','#palette':'palette','#open':'open','#save':'save',
-    '#inspect':'inspect','#fit':'fit','#compile':'compile','#play':'play',
+    '#practice':'practice','#inspect':'inspect','#fit':'fit','#compile':'compile','#play':'play',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
     'aside small':'onlySound','#pair h2':'pair','#pair p':'addressHint',
     '#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
@@ -24,6 +24,7 @@ function localize(id) {
     q(selector).textContent = t(key);
   }
   $('language').value = language;
+  $('guides').textContent = t('guides');
   if (!connected) q('#connect span').textContent = t('connect');
   q('#simulate span').textContent = '  '+t('simulate');
   $('convert').textContent = t(python ? 'toBlocks':'toCode');

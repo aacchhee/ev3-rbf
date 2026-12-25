@@ -217,6 +217,10 @@ choices:
   log: "log"
 
 ui:
+  practice: "Виртуальный EV3"
+  rehearsed: "Виртуальный EV3 · файл {path} ({size} байт) скопирован, проверен и выполнен в симуляторе"
+  guides: "Инструкции"
+  noSerial: "Откройте защищённую страницу в Chrome или Edge с доступом к порту Bluetooth."
   language: "Язык"
   menu: "Меню"
   blocks: "Блоки"

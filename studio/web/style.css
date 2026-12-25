@@ -88,7 +88,7 @@ header svg { flex-shrink:0 }
 #screen { max-width:100%; height:auto }
 nav { flex-wrap:wrap; max-height:calc(24vh / var(--size)); padding:7px 12px; gap:7px }
 nav button,nav select { padding-inline:10px }
-.drawer aside { display:none; position:absolute; top:0; right:0; height:100%; z-index:10; box-shadow:-12px 0 40px #22305622 }
+.drawer aside { display:none; position:absolute; top:0; right:0; height:100%; z-index:120; box-shadow:-12px 0 40px #22305622 }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
 .narrow header .badge,.narrow header strong,.narrow header svg,.narrow header .spacer { display:none }
@@ -123,6 +123,9 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 dialog { max-width:calc(94vw / var(--size)) }
 footer { max-height:calc(20vh / var(--size)) }
 #language { max-width:140px }
+header #guides { background:#31415c; color:white; border-color:#516181 }
+#book { margin:0; padding:0; width:100%; height:100%; max-width:none; max-height:none; border-radius:0; zoom:1 }
+#manual { display:block; width:100%; height:100%; border:0 }
 #warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
 #warning details { margin:0; padding:3px 0; border:0 }
 #warning summary { font-size:inherit; color:inherit }

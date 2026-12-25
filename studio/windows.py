@@ -33,6 +33,13 @@ class Bridge:
 
     def _handle(self, req):
         method = req["method"]
+        if method == "guide":
+            import webbrowser
+            data = Path(__file__).resolve().parent / "dist" / "editor" / "sources.json"
+            url = json.loads(data.read_text(encoding="utf-8")).get(req.get("id"))
+            if not url or not url.startswith("https://") or not webbrowser.open(url):
+                raise ValueError("problem")
+            return {}
         if method == "open":
             import webview
             paths = self._window.create_file_dialog(webview.FileDialog.OPEN, file_types=("Python (*.py)",))
@@ -109,6 +116,13 @@ def main(*, verify=False):
             view.evaluate_js("document.getElementById('compile').click()")
             for _ in range(100):
                 if view.evaluate_js("document.querySelector('footer').textContent.includes('84 bytes')"):
+                    break
+                time.sleep(.1)
+            else:
+                return
+            view.evaluate_js("document.getElementById('guides').click()")
+            for _ in range(100):
+                if view.evaluate_js("document.getElementById('book').dataset.ready === 'true'"):
                     passed = True
                     return
                 time.sleep(.1)

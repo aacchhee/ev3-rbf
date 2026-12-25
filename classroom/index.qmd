@@ -1,0 +1,54 @@
+---
+pagetitle: "Brick Studio"
+engine: markdown
+include-in-header:
+  text: |
+    <link rel="icon" href="data:,">
+---
+
+::: {.panel-tabset}
+
+## Brick Studio {#studio}
+
+```{=html}
+<iframe title="Brick Studio · EV3" src="editor/index.html" allow="serial 'self'" id="studioFrame"></iframe>
+```
+
+## Build guides {#build}
+
+```{=html}
+<iframe title="EV3 · Build guides" src="editor/build.html" id="buildFrame"></iframe>
+```
+
+## Python {#practice}
+
+### Predict the second note
+
+Change the first number, then press **Run** or **Shift + Enter**.
+Add a cell to try another idea. Cells on this tab share a Python session.
+Only the **Brick Studio** tab can send a checked sound lesson to an EV3.
+
+```{pyodide-python}
+first = 440
+second = first * 2
+print(first, second)
+```
+
+```{.choice-exercise}
+#| label: choice-note
+If you double the frequency and leave the duration alone, what changes?
+
+1. [x] The second note sounds higher.
+2. [ ] It lasts twice as long.
+   > Frequency counts vibrations per second. Where is the duration set?
+3. [ ] It gets louder.
+   > The volume control sets how loud a note is.
+
+Try both numbers in the two-tone example in Brick Studio.
+```
+
+:::
+
+```{=html}
+<script src="boot.js"></script>
+```

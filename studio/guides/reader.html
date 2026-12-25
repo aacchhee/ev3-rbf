@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brick Studio · EV3</title>
+<style>/*CSS*/</style>
+<body>
+<header>
+  <button id="back" hidden>←</button>
+  <strong id="heading"></strong>
+  <select id="lang"></select>
+  <button id="less">−</button><button id="scale">100%</button><button id="more">+</button>
+</header>
+<main>
+<section id="library">
+  <div class="filters">
+    <input id="find" type="search">
+    <select id="kit"></select>
+    <select id="group"></select>
+    <button id="load"></button>
+    <input hidden id="pack" type="file">
+  </div>
+  <div class="bar"><label><input type="checkbox" id="local"> <span id="only"></span></label>
+    <output id="count"></output></div>
+  <details><summary id="quick"></summary><p id="steps"></p></details>
+  <p id="notice" role="status"></p>
+  <div id="cards"></div>
+</section>
+<section id="detail" hidden>
+  <div class="bar">
+    <button id="list">←</button>
+    <select id="variant"></select>
+    <select id="module"></select>
+  </div>
+  <h1 id="title" tabindex="-1"></h1>
+  <div id="credit"></div>
+  <div id="reader" hidden>
+    <div class="bar">
+      <button id="prev">←</button>
+      <input type="number" min="1" id="page">
+      <span id="pages"></span>
+      <button id="next">→</button>
+      <button id="magnify"></button>
+      <button id="overview" aria-expanded="false" aria-controls="thumbs"></button>
+      <button id="focus" aria-pressed="false">⛶</button>
+    </div>
+    <div id="thumbs" hidden></div>
+    <div id="sheet"><img id="picture" alt=""></div>
+    <input id="jump" type="range" min="1" value="1">
+    <div id="lens"><p></p><div tabindex="0"><img alt=""></div></div>
+  </div>
+  <div class="source"><p id="access"></p><a id="link" target="_blank" rel="noopener noreferrer"></a></div>
+  <article>
+    <h2 id="wiring"></h2>
+    <p id="note"></p>
+    <div id="ports"></div>
+    <p id="lesson"></p>
+  </article>
+</section>
+</main>
+<script>/*DATA*/</script>
+<script>/*JS*/</script>
+</body>
+</html>

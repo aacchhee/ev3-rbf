@@ -15,12 +15,13 @@ if (!apache.includes('Apache License') || !apache.includes('END OF TERMS AND CON
 fs.writeFileSync(dist+'/Blockly-LICENSE.txt',
   'Blockly 12.3.1, https://github.com/google/blockly\n\n'+apache);
 require('./localize.cjs')(dist);
+require('./guides/stage.cjs')(dist);
 for (const file of ['blockly_compressed.js']) {
   fs.copyFileSync(base + file, path.join(dist, path.basename(file)));
 }
 fs.cpSync(base+'media', dist+'/media', {recursive: true,
   filter: file => !/\.(mp3|ogg|wav)$/.test(file)});
-for (const name of ['robot', 'rbf', 'logic', 'loop_timing', 'methods', 'panel', 'runtime', 'recording',
+for (const name of ['robot', 'rbf', 'vm_trace', 'logic', 'loop_timing', 'methods', 'panel', 'runtime', 'recording',
                     'runner', 'sensors', 'transfer', 'outcomes', 'motion']) {
   fs.copyFileSync('../'+name+'.py', modules+'/'+name+'.py');
 }

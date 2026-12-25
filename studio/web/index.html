@@ -10,6 +10,7 @@
   <script defer src="locale.js"></script>
   <script defer src="blocks.js"></script>
   <script defer src="zoom.js"></script>
+  <script defer src="guides.js"></script>
   <script defer src="editor.js"></script>
 </head>
 <body>
@@ -20,6 +21,7 @@
     </svg>
     <strong>Brick Studio</strong><span class="badge">EV3</span>
     <span class="spacer"></span>
+    <button id="guides">Build guides</button>
     <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
     <div class="scale" role="group" aria-label="App zoom">
       <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
@@ -47,6 +49,7 @@
       <option value="empty">Start fresh</option>
     </select>
     <button id="open">Open .py</button><button id="save">Save .py</button>
+    <button id="download" hidden>↓ .rbf</button>
     <button id="inspect" aria-expanded="false">Preview</button>
     <div id="blockZoom" role="group" aria-label="Workspace zoom">
       <button id="fewer" aria-label="Zoom out blocks">−</button>
@@ -80,12 +83,14 @@
       <div id="events">Press Simulate to try your lesson.</div>
       <div class="actions">
         <button id="compile">Check .rbf</button>
+        <button id="practice">Simulated EV3</button>
         <button id="play" disabled>Play on EV3</button>
       </div>
       <small>EV3 playback accepts sound and wait blocks only.</small>
     </aside>
   </main>
   <footer role="status">Starting the offline editor…</footer>
+  <dialog id="book"><iframe title="EV3" id="manual"></iframe></dialog>
   <dialog id="pair">
     <form method="dialog">
       <h2>Choose a paired EV3</h2>

@@ -20,6 +20,15 @@ function installZoom(editor) {
   $('more').onclick = () => workspace.zoomCenter(1);
   $('fit').onclick = () => workspace.zoomToFit();
   const pan = $('pan'), surface = $('surface');
+  // Moving focus to our horizontal slider is still part of browsing the
+  // open drawer. Blockly normally closes it on the toolbox's focusout.
+  const flyout = workspace.getFlyout();
+  window.addEventListener('focusout', event => {
+    if (event.relatedTarget !== pan || !flyout.isVisible() || !flyout.autoClose) return;
+    flyout.autoClose = false;
+    // Only suppress the automatic close during this focus transition.
+    setTimeout(() => { flyout.autoClose = true; }, 0);
+  }, {capture:true, signal:listeners.signal});
   pan.oninput = () => { surface.scrollLeft = Number(pan.value); };
   surface.onscroll = () => { pan.value = String(surface.scrollLeft); };
   function sizeDrawer() {
@@ -43,7 +52,11 @@ function installZoom(editor) {
     root.classList.toggle('narrow',narrow);
     if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'));
     if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'));
-    if (!narrow) menu(false);
+    if (narrow) $('tools').prepend($('guides'));
+    else {
+      $('menu').before($('guides'));
+      menu(false);
+    }
     root.classList.toggle('tiny',innerWidth/scale < 490);
     if (!$('canvas').hidden) {
       editor.resize();

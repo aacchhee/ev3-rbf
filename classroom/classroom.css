@@ -1,0 +1,11 @@
+body { margin:0; }
+#quarto-content, #quarto-document-content { display:block; padding:0; margin:0; max-width:none; }
+#quarto-document-content .panel-tabset { margin:0; }
+#quarto-document-content .tab-content { padding:0; border:0; }
+#quarto-document-content .tab-pane:has(iframe) { line-height:0; }
+#quarto-document-content .nav-link { padding:.55rem .8rem; }
+@media (max-width:480px) { #quarto-document-content .nav-link { font-size:.94rem; padding-inline:.5rem } }
+#buildFrame, #studioFrame { width:100%; height:calc(100dvh - var(--tabs, 46px)); border:0; }
+#quarto-document-content .tab-pane:not(:has(iframe)) { max-width:58rem; padding:1rem; margin:auto; }
+#quarto-document-content .nav-tabs { padding-inline:8px; }
+#quarto-document-content .nav-tabs .nav-link { font-weight:600; }
