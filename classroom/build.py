@@ -105,6 +105,19 @@ def offline():
     marker = 'if (typeof window === "undefined") {'
     if sw.count(marker) != 1 or sw.count("fetch(request).then(resp =>") != 1:
         raise ValueError("Check the CTM worker before changing the offline build")
+    editor = SITE / "editor"
+    illustrations = editor / "illustrations"
+    legacy = illustrations / "ev3lessons"
+    guide_source = ROOT / "studio/guides"
+    rebuilt = set(json.loads((guide_source / "cad/models.json").read_text(encoding="utf-8")))
+    rebuilt.update(json.loads((guide_source / "cad/pages.json").read_text(encoding="utf-8")))
+    cards = json.loads((guide_source / "card-pages.json").read_text(encoding="utf-8"))
+    thumbnails = {legacy / model / f"{page}.webp" for model, (page, *_) in cards.items()}
+    resources = [p.relative_to(editor).as_posix() for p in sorted(illustrations.rglob("*"))
+                 if p.is_file() and (p.suffix in {".png", ".webp"})
+                 and (not p.is_relative_to(legacy) or p in thumbnails
+                      or p.relative_to(legacy).parts[0] in rebuilt)]
+    (editor / "guide-resources.json").write_text(json.dumps(resources), encoding="utf-8")
     assets = sorted(f for f in SITE.rglob("*") if f.is_file() and f != target)
     version = sha256(sw.encode())
     for asset in assets:
@@ -112,12 +125,8 @@ def offline():
         version.update(asset.read_bytes())
     worker = (SOURCE / "offline.js").read_text(encoding="utf8")
     version.update(worker.encode())
-    optional = {"ev3lessons", "sequences"}
-    # The catalogue uses one framed photo for each design without a CAD cover.
-    cards = json.loads((ROOT / "studio/guides/card-pages.json").read_text(encoding="utf-8"))
-    photos = {SITE / f"editor/illustrations/ev3lessons/{model}/{page}.webp"
-              for model, (page, *_) in cards.items()}
-    assets = [s for s in assets if s in photos or optional.isdisjoint(s.relative_to(SITE).parts)]
+    # Optional pictures cannot block the editor's installation or serial setup.
+    assets = [s for s in assets if not s.is_relative_to(illustrations)]
     config = "const files=" + json.dumps([s.relative_to(SITE).as_posix() for s in assets]) + ";\n"
     config += "const revision=" + json.dumps(version.hexdigest()[:16]) + ";\n"
     sw = sw.replace(marker, marker + "\n" + config + worker)

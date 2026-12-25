@@ -10,7 +10,8 @@ window.browserStudio = true;
     if (!call) return;
     if (!data.bytes) {
       requests.delete(data.id);
-      call.resolve(data.result);
+      if (call.interrupted) call.reject(Error('interrupted'));
+      else call.resolve(data.result);
       return;
     }
     const length=new Int32Array(call.shared,0,1);
@@ -19,19 +20,20 @@ window.browserStudio = true;
       new Uint8Array(call.shared,4).set(reply);
       Atomics.store(length,0,reply.length);
     } catch {
+      call.interrupted=true;
       Atomics.store(length,0,-1);
     }
     Atomics.notify(length,0);
   };
   worker.onerror = () => {
-    for (const call of requests.values()) call.resolve(JSON.stringify({error:'problem'}));
+    for (const call of requests.values()) call.reject(Error(t('problem')));
     requests.clear();
-    serial?.close();
+    release();
   };
   function invoke(raw,port) {
     const shared=port ? new SharedArrayBuffer(1028) : null;
-    return new Promise(resolve=>{
-      requests.set(++id,{resolve,port,shared});
+    return new Promise((resolve,reject)=>{
+      requests.set(++id,{resolve,reject,port,shared});
       worker.postMessage({id,raw,shared});
     });
   }
@@ -140,7 +142,7 @@ window.browserStudio = true;
           if (!serial) return JSON.stringify({error:'chooseFirst'});
         }
         const result=JSON.parse(await invoke(JSON.stringify(req),serial));
-        if (result.error) throw Error(result.error);
+        if (result.transportError || (req.method==='battery' && result.error)) throw Error(result.error);
         if (req.method==='battery') result.device='EV3';
         return JSON.stringify(result);
       } catch(error) {

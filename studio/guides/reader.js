@@ -10,22 +10,30 @@ const t = key => labels[key]?.[locale] || key;
 const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
 const tabbed = parent !== window && !embedded;
-const android = embedded && args.has('android');
-document.documentElement.classList.toggle('tabbed',tabbed);
+const root=document.documentElement;
+root.classList.toggle('tabbed',tabbed);
 function view(detail) {
   el('library').hidden=detail;
   el('detail').hidden=!detail;
-  // The classroom already supplies the title and language in its tab bar.
-  if (tabbed) el(detail?'guideNav':'results').append(el('guideZoom'));
   placeGuideNav();
 }
 let book, selected, section, current = 1, image, scale = 100;
 function placeGuideNav() {
-  if (!android) return;
+  if (!tabbed) return;
   const nav=el('guideNav'), language=el('lang');
   const fits=!el('detail').hidden && innerWidth*100/scale>=760;
+  const focused=document.activeElement;
   if (fits && nav.parentElement!==language.parentElement) language.before(nav);
   if (!fits && nav.parentElement!==el('detail')) el('intro').before(nav);
+  const changed=root.classList.contains('compact-guide')!==fits;
+  root.classList.toggle('compact-guide',fits);
+  el('back').hidden=language.hidden=!fits;
+  const zoom=el('guideZoom');
+  const home=fits ? language.parentElement : el(el('detail').hidden?'results':'guideNav');
+  if (zoom.parentElement!==home) home.append(zoom);
+  if (changed) parent.postMessage({guide:'compact',active:fits},'*');
+  if (focused!==document.activeElement && focused.getClientRects().length)
+    focused.focus({preventScroll:true});
 }
 window.addEventListener('resize',placeGuideNav);
 function sourceFor(key,index) {
@@ -197,12 +205,44 @@ function setDetailZoom(big) {
 }
 el('fitDetail').onclick=()=>setDetailZoom(!el('detailScroll').classList.contains('big'));
 el('closeDetail').onclick=()=>el('largeDrawing').close();
+let resourceState='downloadGuides';
+function updateResourceButton() {
+  const button=el('downloadGuides');
+  button.hidden=!tabbed || !navigator.serviceWorker?.controller;
+  button.disabled=resourceState==='downloadingGuides' || resourceState==='guidesReady';
+  button.textContent=t(resourceState);
+}
+el('downloadGuides').onclick=async()=>{
+  const controller=navigator.serviceWorker.controller;
+  resourceState='downloadingGuides';
+  updateResourceButton();
+  try {
+    const response=await fetch('guide-resources.json');
+    if (!response.ok) throw Error();
+    const files=await response.json();
+    for (let i=0;i<files.length;i+=8) {
+      if (controller!==navigator.serviceWorker.controller) return;
+      await Promise.all(files.slice(i,i+8).map(async file=>{
+        const url=new URL(file,location.href);
+        const picture=await fetch(url);
+        if (!picture.ok || !(await caches.match(url.href))) throw Error();
+        await picture.arrayBuffer();
+      }));
+    }
+    if (controller!==navigator.serviceWorker.controller) return;
+    resourceState='guidesReady';
+  } catch {
+    if (controller!==navigator.serviceWorker.controller) return;
+    resourceState='retryPictures';
+  }
+  updateResourceButton();
+};
 // On Pages the service worker stores each requested page. A teacher can
 // also prepare a whole manual before class without fetching the rest.
 const downloads=new Map();
 function downloadControl() {
   const button=el('savePictures'),info=supplements[section];
-  button.hidden=!info?.pages || !/^https?:/.test(location.protocol) || !navigator.serviceWorker?.controller;
+  button.hidden=!info?.pages || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
   if (button.hidden) return;
   const state=downloads.get(section);
   const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
@@ -212,6 +252,7 @@ function downloadControl() {
       t('savePictures')+' · '+amount+' MB';
 }
 el('savePictures').onclick=async()=>{
+  const controller=navigator.serviceWorker.controller;
   const id=section,info=supplements[id],state={count:0};
   downloads.set(id,state);
   downloadControl();
@@ -219,6 +260,7 @@ el('savePictures').onclick=async()=>{
     const files=Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
     for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
     for(const file of files) {
+      if (controller!==navigator.serviceWorker.controller) return;
       const url=new URL(file,location.href);
       const response=await fetch(url);
       if (!response.ok || !(await caches.match(url.href))) throw Error();
@@ -230,6 +272,12 @@ el('savePictures').onclick=async()=>{
   } catch { state.failed=true; }
   if(section===id) downloadControl();
 };
+if (tabbed) navigator.serviceWorker?.addEventListener('controllerchange',()=>{
+  downloads.clear();
+  resourceState='downloadGuides';
+  updateResourceButton();
+  downloadControl();
+});
 function revealChapter() {
   const strip=el('chapters'), active=strip.querySelector('[aria-current]');
   if (!active || strip.scrollWidth<=strip.clientWidth) return;
@@ -517,7 +565,7 @@ function show() {
   el('lesson').textContent = p.lesson;
   showCourse();
   el('reader').hidden = courses.has(section) || !pagesFor(section);
-  if (!el('reader').hidden) el('access').textContent=t('ready')+' · '+t('pages');
+  if (!el('reader').hidden) el('access').textContent=tabbed?t('pages'):t('ready')+' · '+t('pages');
   el('sheet').classList.remove('big');
   magnify(false);
   if (!el('reader').hidden) {
@@ -562,7 +610,7 @@ function translate() {
   for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   document.title = 'Brick Studio · '+t('heading');
   zoom(scale);
-  for (const id of ['heading','load','only','link','wiring','note','quick','steps','credits']) el(id).textContent=t(id);
+  for (const id of ['heading','only','link','wiring','note','credits']) el(id).textContent=t(id);
   for (const id of ['back','list']) el(id).textContent='← '+t(id);
   for (const id of ['prev','next','focus','overview']) {
     el(id).title=t(id);
@@ -581,7 +629,7 @@ function translate() {
   for (const id of ['find','group','kit','less','more','page','module','variant']) el(id).setAttribute('aria-label',t(id));
   el('find').placeholder=t('find');
   el('lang').setAttribute('aria-label',t('language'));
-  el('notice').textContent = book ? book.keys.size+' · '+t('ready') : t('help');
+  updateResourceButton();
   for (const filter of ['kit','group']) {
     const values = new Set(items.map(i=>filter==='group'?i.group:String(i.profiles[0].kit)));
     options(filter,[['',t(filter)],...Array.from(values,x=>[x,x])],el(filter).value);
@@ -621,15 +669,14 @@ async function readPack(file) {
   if (!sections.size || offset!==file.size) throw Error();
   return {file,sections,keys};
 }
-function storePack(file) {
+function storedPack() {
   return new Promise((resolve,reject)=>{
     const db=indexedDB.open('ev3-builds',1);
     db.onupgradeneeded=()=>db.result.createObjectStore('book');
     db.onerror=db.onblocked=reject;
     db.onsuccess=()=>{
-      const tx=db.result.transaction('book',file?'readwrite':'readonly');
-      const table=tx.objectStore('book');
-      const req=file?table.put(file,'current'):table.get('current');
+      const tx=db.result.transaction('book');
+      const req=tx.objectStore('book').get('current');
       tx.oncomplete=()=>resolve(req.result);
       tx.onabort=reject;
       db.result.close();
@@ -743,30 +790,17 @@ window.addEventListener('message',event=>{
   translate();
 });
 el('picture').onerror=()=>{el('picture').alt=t(bundled.has(section)?'unavailable':'error');};
-el('load').onclick=()=>el('pack').click();
-el('pack').onchange=async()=>{
-  const file=el('pack').files[0];
-  if (!file) return;
-  el('pack').value='';
-  try {
-    book=await readPack(file);
-    translate();
-    try { await storePack(file); } catch { el('notice').textContent=t('session'); }
-  } catch { el('notice').textContent=t('error'); }
-};
 options('lang',Object.entries(languages),Object.keys(languages)[locale]);
-el('lang').hidden=tabbed;
 view(false);
 zoom(args.get('zoom'));
 if (typeof includedPages !== 'undefined') {
   const sections=new Map(Object.entries(includedPages).map(([key,count])=>[key,Array(count)]));
   book={sections,keys:new Set([...sections.keys()].map(k=>k.split('/')[0]))};
   el('local').checked=true;
-  el('load').hidden=true;
 }
 translate();
 if (window!==parent) parent.postMessage({guide:'ready'},'*');
-storePack().then(async file=>{
+storedPack().then(async file=>{
   if (file && !book) {
     const saved=await readPack(file);
     if (!book) {book=saved;translate();}

@@ -116,13 +116,13 @@ nav button,nav select { padding-inline:10px }
 nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .narrow nav .spacer { display:none }
 .narrow nav button,.narrow nav select,.narrow header button { padding-inline:8px }
-.narrow .history { top:4px; right:4px }
+.narrow .history { top:4px; right:24px }
 .narrow footer { padding:5px 8px }
 .tiny aside { width:100%; padding:10px; min-width:0 }
 .tiny aside .title,.tiny aside label,.tiny .actions { flex-wrap:wrap }
 .tiny aside .title .badge { display:none }
 .tiny aside #close { position:sticky; top:0; margin-left:auto }
-.tiny .history { position:absolute; right:0; top:auto; bottom:0 }
+.tiny .history { top:auto; bottom:24px }
 .tiny header { gap:4px }
 .android-compact header { flex-wrap:nowrap; max-height:none }
 .android-compact header>button { white-space:nowrap }

@@ -1,10 +1,12 @@
 'use strict';
+const entry = new URL(location.href);
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
   if (tabs) tabs.after(siteLanguage);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
+  if (entry.searchParams.get('view')==='guides') tabs?.querySelector('.nav-item:nth-child(2) .nav-link')?.click();
   const credits = document.getElementById('credits');
   document.addEventListener('keydown', e => { if (e.key==='Escape') credits.open=false; });
   document.addEventListener('click', e => { if (!credits.contains(e.target)) credits.open=false; });
@@ -38,11 +40,29 @@ function setLanguage(id) {
     document.getElementById(key).textContent=links[i];
   });
 }
-try { setLanguage(localStorage.getItem('lesson-language')); } catch {}
+try {
+  const requested=entry.searchParams.get('lang');
+  setLanguage(requested || localStorage.getItem('lesson-language'));
+  if (requested && Object.hasOwn(labels,requested)) {
+    localStorage.setItem('lesson-language',current);
+    entry.searchParams.delete('lang');
+    history.replaceState(history.state,'',entry);
+  }
+} catch {}
 window.addEventListener('message',event=>{
   if (event.origin!==location.origin) return;
   const fromEditor=event.source===editorFrame.contentWindow;
   if (!fromEditor && event.source!==guideFrame.contentWindow) return;
+  if (!fromEditor && event.data?.guide==='compact') {
+    document.documentElement.classList.toggle('compact-guide',event.data.active===true);
+    return;
+  }
+  if (!fromEditor && event.data?.guide==='close') {
+    const editorTab=document.querySelector('.nav-tabs .nav-link');
+    editorTab.click();
+    editorTab.focus();
+    return;
+  }
   if (event.data?.guide!=='ready') setLanguage(event.data?.studioLanguage);
   const frame=event.data?.guide==='ready'||fromEditor ? guideFrame : editorFrame;
   frame.contentWindow.postMessage({studioLanguage:current},location.origin);

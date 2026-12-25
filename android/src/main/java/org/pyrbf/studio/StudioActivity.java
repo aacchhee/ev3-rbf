@@ -21,6 +21,7 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import androidx.browser.customtabs.CustomTabsIntent;
 import com.chaquo.python.Python;
 import com.chaquo.python.android.AndroidPlatform;
 import org.json.JSONObject;
@@ -107,9 +108,7 @@ public final class StudioActivity extends Activity {
         });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
-                // Only the bundled reader may navigate inside the local editor.
-                return r.isForMainFrame() || !r.getUrl().buildUpon().clearQuery().build().toString()
-                        .equals("file:///android_asset/build.html");
+                return true;
             }
         });
         view.addJavascriptInterface(new Bridge(), "mobile");
@@ -152,16 +151,12 @@ public final class StudioActivity extends Activity {
                             submit(id, raw, selected);
                             break;
                         case "guide":
-                            try (var input = getAssets().open("sources.json");
-                                 var reader = new java.io.InputStreamReader(input, StandardCharsets.UTF_8)) {
-                                StringBuilder data = new StringBuilder();
-                                char[] buffer = new char[4096];
-                                for (int n; (n = reader.read(buffer)) != -1;) data.append(buffer, 0, n);
-                                Uri url = Uri.parse(new JSONObject(data.toString()).getString(req.getString("id")));
-                                if (!"https".equals(url.getScheme())) throw new IOException();
-                                startActivity(new Intent(Intent.ACTION_VIEW, url));
-                                reply(id, "{}");
-                            }
+                            Uri guides = Uri.parse("https://aacchhee.github.io/ev3-rbf/").buildUpon()
+                                .appendQueryParameter("view", "guides")
+                                .appendQueryParameter("lang", req.getString("language"))
+                                .build();
+                            new CustomTabsIntent.Builder().build().launchUrl(StudioActivity.this, guides);
+                            reply(id, "{}");
                             break;
                         case "open":
                             pending = id;

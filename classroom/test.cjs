@@ -13,13 +13,13 @@ function fakeBluetooth() {
       if (size===9 && state.dropBattery) {state.pending.push(null);return;}
       if (size===9) body=[2,0,0,0,0,0,0,0,0,93];
       else if (size===0 && frame[7]===0x94 && frame[8]===1) {
-        state.tones++;
-        body=[2];
+        if (state.refuseTone) body=[4];
+        else {state.tones++;body=[2];}
       }
       else if (size===1) {
         const start=new TextDecoder().decode(Uint8Array.from(frame)).includes('Lesson.rbf');
         if (start) {state.starts++;state.poll=0;}
-        body=[2,start?16:64];
+        body=[2,start||state.busySlot?16:64];
       } else if (size===8) {
         body=state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
       } else throw Error('unexpected direct command');
@@ -46,7 +46,7 @@ function fakeBluetooth() {
     async requestPort(opts) {
       if(opts.filters[0].bluetoothServiceClassId!==0x1101)throw Error('wrong service');
       state.poll=0;
-      return {open(){if (state.refuseOpen) throw new DOMException('Offline test','NetworkError');},close(){},
+      return {open(){if (state.refuseOpen) throw new DOMException('Offline test','NetworkError');},close(){state.closes=(state.closes||0)+1;},
         writable:{getWriter(){return {write:bytes=>respond(Array.from(bytes)),abort(){},releaseLock(){}};}},
         readable:{getReader(){return {read:async()=>{
           const value=state.pending.shift();
@@ -59,13 +59,20 @@ function fakeBluetooth() {
 const site=path.resolve('build/quarto/_site');
 const types={'.webp':'image/webp','.png':'image/png','.mjs':'text/javascript','.js':'text/javascript','.html':'text/html','.wasm':'application/wasm','.css':'text/css','.json':'application/json','.svg':'image/svg+xml'};
 const prefix='/ev3-rbf/';
+const guideFiles=JSON.parse(fs.readFileSync(path.join(site,'editor/guide-resources.json'),'utf8'));
+let missingPicture=prefix+'editor/'+guideFiles[0], edition=0;
 const server=http.createServer((req,res)=>{
   const url=new URL(req.url,'http://localhost');
   if (url.pathname==='/favicon.ico') {res.writeHead(204);res.end();return;}
+  if (url.pathname===missingPicture) {res.writeHead(404);res.end();return;}
   if (!url.pathname.startsWith(prefix)) {res.writeHead(404);res.end();return;}
   const file=path.resolve(site,decodeURIComponent(url.pathname.slice(prefix.length))+(url.pathname.endsWith('/')?'index.html':''));
   if (!file.startsWith(site+path.sep) || !fs.existsSync(file)) {res.writeHead(404); res.end();console.log('missing',req.url);return;}
   res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');
+  if (edition && url.pathname===prefix+'coi-serviceworker.js') {
+    res.end(fs.readFileSync(file,'utf8').replace(/const revision="([a-f0-9]+)"/,`const revision="$1-test-${edition}"`));
+    return;
+  }
   fs.createReadStream(file).pipe(res);
 });
 
@@ -147,7 +154,8 @@ async function checkFirstMobileConnection(browser,root) {
   const browser=await chromium.launch({channel:process.platform==='win32'?'msedge':undefined,args:['--disable-background-networking','--no-proxy-server','--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']});
   try {
     const unexpected=[];
-    const page=await browser.newPage({viewport:{width:1250,height:800}});
+    const context=await browser.newContext({viewport:{width:1250,height:800}});
+    const page=await context.newPage();
     page.setDefaultTimeout(18000);
     page.on('console',msg=>{if (['error','warning'].includes(msg.type()))console.log(msg.type(),msg.text().slice(0,280),msg.location().url?.slice(0,120))});
     page.on('pageerror',e=>unexpected.push(e.message.slice(0,250)));
@@ -195,6 +203,16 @@ async function checkFirstMobileConnection(browser,root) {
     await click('connect');
     console.log('connection',await status());
     assert.match(await editor.locator('#connect').textContent(),/93%/);
+    await app.evaluate(()=>{link.busySlot=true;});
+    await click('play');
+    assert.match(await status(),/user program already active/);
+    assert.equal(await app.evaluate(()=>link.closes||0),0);
+    assert.equal(await editor.locator('#connecting').isVisible(),false);
+    await app.evaluate(()=>{link.busySlot=false;link.refuseTone=true;});
+    await click('direct');
+    assert.match(await status(),/EV3 refused a direct command/);
+    assert.equal(await app.evaluate(()=>link.closes||0),0);
+    await app.evaluate(()=>{link.refuseTone=false;});
     await click('direct');
     assert.equal(await app.evaluate(()=>link.tones),2,await status());
     assert.deepEqual(await app.evaluate(()=>link.file),[]);
@@ -222,9 +240,9 @@ async function checkFirstMobileConnection(browser,root) {
     await app.evaluate(()=>{link.corrupt=true;});
     await click('play');
     assert.equal(await app.evaluate(()=>link.starts),3);
-    assert.match(await status(),/interrupt/i);
+    assert.match(await status(),/read-back mismatch/i);
+    assert.match(await editor.locator('#connect').textContent(),/93%/);
     assert.deepEqual(dialogs,[]);
-    await editor.locator('#connectionClose').click();
     await click('convert');
     const lesson=await editor.locator('#code').inputValue();
     assert.match(lesson,/robot.beep/);
@@ -242,10 +260,19 @@ async function checkFirstMobileConnection(browser,root) {
     assert.deepEqual(fs.readFileSync(await saved.path()),file);
     await click('convert');
     const book=page.frameLocator('#buildFrame');
+    await page.setViewportSize({width:820,height:390});
+    await editor.locator('html.narrow #redo').waitFor();
+    const redoInset=await editor.locator('#redo').evaluate(button=>{
+      const rect=button.getBoundingClientRect();
+      const canvas=document.getElementById('canvas').getBoundingClientRect();
+      return canvas.right-rect.right;
+    });
+    assert.ok(redoInset>=16,`Redo leaves ${redoInset}px for the scrollbar at 820×390`);
     await page.locator('#siteLanguage').selectOption('de');
     await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
     await book.locator('#find').waitFor();
     assert.equal(await book.locator('header').isVisible(),false);
+    assert.equal(await book.locator('#quick,#pack,#load').count(),0);
     for (const [width,height] of [[1204,700],[768,1024],[390,820]]) {
       await page.setViewportSize({width,height});
       const layout=await book.locator('#results').evaluate(row=>{
@@ -253,15 +280,50 @@ async function checkFirstMobileConnection(browser,root) {
         return [document.getElementById('find').getBoundingClientRect().top,zoom.height,
           zoom.right<=document.documentElement.clientWidth,row.getBoundingClientRect().height];
       });
-      assert.ok(layout[0]<24 && layout[1]<=48 && layout[2] && layout[3]<82,JSON.stringify({width,layout}));
+      assert.ok(layout[0]<24 && layout[1]<=48 && layout[2] && layout[3]<(width<480?98:82),JSON.stringify({width,layout}));
     }
     await page.setViewportSize({width:1204,height:700});
     await book.locator('#more').click();
     assert.equal(await book.locator('#scale').textContent(),'125%');
     await book.locator('[data-id=enterprise]').click();
-    assert.equal(await book.locator('#guideNav #guideZoom').isVisible(),true);
+    assert.equal(await book.locator('header #guideZoom').isVisible(),true);
     await book.locator('#scale').click();
     assert.equal(await book.locator('#scale').textContent(),'100%');
+    for (const [width,height] of [[768,1024],[1024,768],[800,1280],[1280,800]]) {
+      await page.setViewportSize({width,height});
+      await page.locator('.nav-tabs').waitFor({state:'hidden'}).catch(async error=>{
+        const state=await page.locator('#buildFrame').evaluate(frame=>[
+          frame.parentElement.className, document.documentElement.className,
+          frame.contentDocument.documentElement.className, frame.contentWindow.innerWidth,
+          frame.contentDocument.getElementById('scale').textContent
+        ]);
+        throw new Error(`Guide toolbar ${width}×${height}: ${state.join(', ')}`,{cause:error});
+      });
+      for (const language of ['en','nb','ru','de']) {
+        await book.locator('#lang').selectOption(language);
+        await app.waitForFunction(id=>!busy && language===id,language);
+        const fits=await book.locator('header').evaluate(bar=>{
+          const controls=[...bar.querySelectorAll('button:not([hidden]),select:not([hidden])')]
+            .map(control=>control.getBoundingClientRect());
+          return controls.length>=8 && bar.scrollWidth<=bar.clientWidth && controls.every(rect=>
+            rect.width>0 && rect.right<=bar.clientWidth && rect.top<controls[0].bottom && rect.bottom>controls[0].top);
+        });
+        assert.ok(fits,`Guide toolbar ${width}×${height} (${language})`);
+      }
+    }
+    await book.locator('#back').click();
+    await page.locator('.nav-tabs').waitFor();
+    await editor.locator('#simulate').waitFor();
+    await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
+    await book.locator('header #more').waitFor();
+    await page.setViewportSize({width:768,height:1024});
+    await book.locator('#more').click();
+    await page.locator('#siteLanguage').waitFor();
+    assert.equal(await book.locator('#guideNav #scale').textContent(),'125%');
+    await book.locator('#scale').click();
+    await book.locator('header #lang').waitFor();
+    await page.setViewportSize({width:700,height:820});
+    await page.locator('#siteLanguage').waitFor();
     const picture=await book.locator('[data-id=enterprise] img').getAttribute('src');
     assert.equal(await book.locator('#portrait img').getAttribute('src'),picture);
     assert.match(await book.locator('#summary').textContent(),/Infrarot/);
@@ -286,8 +348,10 @@ async function checkFirstMobileConnection(browser,root) {
     assert.match(await book.locator('.step:visible').innerText(),/балку/);
     assert.equal(await book.locator('#stepNumber').inputValue(),'6');
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
+    await page.setViewportSize({width:1204,height:700});
     await click('python');
     assert.equal(await editor.locator('#code').inputValue(),sample);
+    await page.setViewportSize({width:700,height:820});
     await page.locator('#siteLanguage').selectOption('nb');
     await page.locator('.nav-link').filter({hasText:'Byggeveiledninger'}).click();
     assert.match(await book.locator('.step:visible').innerText(),/bjelke/);
@@ -316,23 +380,41 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await page.locator('#siteLanguage').isVisible(),true);
     assert.equal(await editor.locator('#language').isVisible(),false);
     assert.equal(await book.locator('#lang').isVisible(),false);
-    // The catalogue caches one photo for each non-CAD cover. Additional
-    // pages and LXF frames should load only when the guide calls for them.
+    // Before the optional download, only pictures actually displayed are cached.
     const cachedPictures=await page.evaluate(async()=>(await Promise.all((await caches.keys()).map(async key=>
       (await (await caches.open(key)).keys()).map(req=>req.url.split('/illustrations/')[1])
         .filter(path=>/^(ev3lessons|sequences)\//.test(path))))).flat());
-    assert.deepEqual(cachedPictures.sort(),Object.entries(require('../studio/guides/card-pages.json'))
-      .map(([id,[page]])=>'ev3lessons/'+id+'/'+page+'.webp').sort());
+    const thumbnails=new Set(Object.entries(require('../studio/guides/card-pages.json'))
+      .map(([id,[page]])=>'ev3lessons/'+id+'/'+page+'.webp'));
+    assert.ok(cachedPictures.every(file=>thumbnails.has(file)));
     await book.locator('#list').click();
+    await book.locator('#downloadGuides').click();
+    await book.locator('#downloadGuides').filter({hasText:'Could not save all pictures'}).waitFor();
+    await page.waitForFunction(async file=>!!(await caches.match(file)),root+'editor/'+guideFiles[1]);
+    missingPicture=null;
+    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('#savePictures').click();
+    await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
+    edition++;
+    await page.evaluate(async()=>{
+      const changed=new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
+      await (await navigator.serviceWorker.getRegistration()).update();
+      await changed;
+    });
+    await book.locator('#savePictures').filter({hasText:'Save pictures offline'}).waitFor();
+    await book.locator('#list').click();
+    await book.locator('#downloadGuides').click();
+    await book.locator('#downloadGuides').filter({hasText:'Guides ready offline'}).waitFor({timeout:60000});
     await book.locator('[data-id="simple-sugo"]').click();
     await book.locator('.sheetPreview img').evaluate(img=>img.decode());
     await book.locator('#savePictures').click();
     await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
     await book.locator('#list').click();
-    await book.locator('[data-id="triple-torque"]').click();
-    await book.locator('#savePictures').click();
-    await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
-    await page.context().setOffline(true);
+    await checkFirstMobileConnection(browser,root);
+    await new Promise(resolve=>{
+      server.close(resolve);
+      server.closeAllConnections();
+    });
     await page.reload();
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
     await page.setViewportSize({width:1250,height:800});
@@ -340,7 +422,7 @@ async function checkFirstMobileConnection(browser,root) {
     await editor.locator('#compile').click();
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
-    // No separate download of either robot was requested before going offline.
+    // The one offline download includes shared builds, individual frames and parts.
     for(const id of ['track3r','wytch3']) {
       await book.locator('[data-id="'+id+'"]').click();
       await book.locator('#stepNumber').selectOption('22');
@@ -354,13 +436,13 @@ async function checkFirstMobileConnection(browser,root) {
     assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);
     await book.locator('#drawings .plate').evaluate(i=>i.decode());
     await book.locator('#drawings .inventory img').evaluate(i=>i.decode());
-    await page.locator('#siteLanguage').selectOption('de');
+    await book.locator('header #lang').selectOption('de');
     await book.locator('html[lang="de"]').waitFor();
     assert.equal(await book.locator('#stepNumber').inputValue(),'27');
     assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);
     await book.locator('#stepNext').click();
     assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.png$/);
-    await page.locator('#siteLanguage').selectOption('en');
+    await book.locator('header #lang').selectOption('en');
     await book.locator('html[lang="en"]').waitFor();
     await book.locator('#list').click();
     await book.locator('[data-id="simple-sugo"]').click();
@@ -376,8 +458,11 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await image.evaluate(img=>Math.max(img.naturalWidth,img.naturalHeight)),1440);
     await book.locator('#seePage').click();
     assert.equal(await book.locator('#page').inputValue(),'8');
+    const guideEntry=await page.context().newPage();
+    await guideEntry.goto(root+'?view=guides&lang=ru');
+    await guideEntry.frameLocator('#buildFrame').locator('html[lang=ru] #downloadGuides').waitFor();
+    await guideEntry.close();
     assert.deepEqual(unexpected,[]);
-    await checkFirstMobileConnection(browser,root);
     console.log('Offline reload, code files, Studio, WebAssembly, illustrated guides and Web Serial doubles passed');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());

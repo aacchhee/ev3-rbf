@@ -1,6 +1,9 @@
 # Columns are English, Norwegian Bokmål, Russian and German.
 savePictures: [Save pictures offline, Lagre bilder uten nett, Сохранить рисунки офлайн, Bilder offline speichern]
 retryPictures: [Could not save all pictures. Try again, Fikk ikke lagret alle bildene. Prøv igjen, Не все рисунки сохранены. Повторить, Nicht alle Bilder gespeichert. Erneut versuchen]
+downloadGuides: [Download guides for offline use, Last ned veiledninger for bruk uten nett, Скачать инструкции для работы офлайн, Anleitungen zur Offline-Nutzung laden]
+downloadingGuides: [Downloading guides…, Laster ned veiledninger…, Скачивание инструкций…, Anleitungen werden geladen…]
+guidesReady: [Guides ready offline, Veiledninger klare uten nett, Инструкции доступны офлайн, Anleitungen offline verfügbar]
 compare: [Compare these views, Sammenlign bildene, Сравните эти ракурсы, Ansichten vergleichen]
 description: [Original description ↗, Original beskrivelse ↗, Описание авторов ↗, Originalbeschreibung ↗]
 original: [Original picture, Originalbilde, Исходное изображение, Originalbild]
@@ -54,10 +57,7 @@ back: [Editor, Redigering, Редактор, Editor]
 find: ["Robot, kit or lesson…", "Robot, sett eller oppgave…", "Робот, набор или урок…", "Roboter, Set oder Lektion…"]
 kit: [All kits, Alle sett, Все наборы, Alle Sets]
 group: [All collections, Alle samlinger, Все коллекции, Alle Sammlungen]
-load: [Open picture pack, Åpne bildepakke, Открыть пакет схем, Bildpaket öffnen]
 only: [With pictures, Med bilder, С рисунками, Mit Bildern]
-help: ["Open a guide to save its pictures offline. Load an .ev3book for additional manuals.", "Åpne en veiledning for å lagre bilder uten nett. Last inn en .ev3book for flere modeller.", "Откройте инструкцию, чтобы сохранить рисунки офлайн. Для других моделей откройте файл .ev3book.", "Öffne eine Anleitung, um Bilder offline zu speichern. Lade eine .ev3book für weitere Modelle."]
-error: [Could not open this file., Klarte ikke å åpne filen., Не удалось открыть файл., Datei konnte nicht geöffnet werden.]
 language: [Language, Språk, Язык, Sprache]
 list: [All builds, Alle modeller, Все модели, Alle Modelle]
 variant: [Version, Variant, Вариант, Variante]
@@ -100,10 +100,3 @@ touch: [Touch, Trykk, Касание, Berührung]
 gyro: [Gyro, Gyro, Гироскоп, Gyro]
 infrared: [Infrared, Infrarød, Инфракрасный, Infrarot]
 ultrasonic: [Ultrasonic, Ultralyd, Ультразвук, Ultraschall]
-session: [Reopen the pack next time on this device., Åpne pakken på nytt neste gang på denne enheten., В следующий раз откройте пакет заново., Öffne das Paket auf diesem Gerät beim nächsten Mal erneut.]
-quick: [Quick start, Kom i gang, С чего начать, Schnellstart]
-steps:
-  - "Start with Two tones in Examples. Switch between Blocks and Python with Convert. Simulate first. Save a .py copy before leaving. Pair your EV3 in system settings with iPhone mode off. Choose Connect EV3, check the device and choose Run on robot for a sound and wait lesson. This replaces PyRBF/Lesson.rbf. If disconnected, check the brick before retrying. Use Load to recover your saved copy."
-  - "Velg To toner i eksemplene. Bytt mellom blokker og Python med Konverter. Simuler først. Lagre en .py-kopi før du går. Par EV3 i systeminnstillingene med iPhone-modus av. Koble til EV3 og sjekk enheten. Kjør på roboten erstatter PyRBF/Lesson.rbf. Bruk bare lyd og venting. Ved brudd må du sjekke klossen før nytt forsøk. Velg Last inn for å hente kopien."
-  - "Выберите пример с двумя тонами. Преобразуйте блоки в Python и обратно. Сначала запустите симуляцию и сохраните копию .py. Выполните сопряжение в настройках устройства, выключив режим iPhone. Подключите EV3 и проверьте устройство. Запуск на роботе заменяет PyRBF/Lesson.rbf. Используйте только звуки и ожидание. При обрыве проверьте блок перед повтором. Откройте сохранённый файл .py для восстановления."
-  - "Wähle das Beispiel mit zwei Tönen. Wechsle durch Umwandeln zwischen Blöcken und Python. Simuliere zuerst. Speichere eine .py-Kopie. Kopple den EV3 in den Systemeinstellungen mit ausgeschaltetem iPhone-Modus. Verbinde den EV3 und prüfe das Gerät. Der Start auf dem Roboter ersetzt PyRBF/Lesson.rbf. Verwende nur Töne und Wartezeiten. Prüfe bei Verbindungsabbruch vor dem nächsten Versuch den Stein. Öffne die .py-Kopie zur Wiederherstellung."

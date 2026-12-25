@@ -5,11 +5,13 @@ import android.view.ViewGroup;
 import android.view.WindowInsets;
 import android.webkit.WebView;
 import android.app.Activity;
+import android.app.Instrumentation;
 import android.content.Intent;
 import android.content.pm.ActivityInfo;
 import android.net.Uri;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
+import androidx.test.platform.app.InstrumentationRegistry;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
 import java.nio.charset.StandardCharsets;
@@ -145,9 +147,6 @@ public final class OfflineTest {
             until(app, "document.querySelector('footer').textContent.includes('84 bytes')");
             eval(app, "document.getElementById('practice').click()");
             until(app, "document.querySelector('footer').textContent.includes('Simulated EV3') && !busy");
-            eval(app, "document.getElementById('guides').click()");
-            until(app, "document.getElementById('book').dataset.ready === 'true'");
-            eval(app, "document.getElementById('book').close()");
             String python = eval(app, "document.getElementById('code').value");
             eval(app, "document.getElementById('language').value='ru';" +
                     "document.getElementById('language').dispatchEvent(new Event('change'))");
@@ -160,6 +159,33 @@ public final class OfflineTest {
                     "document.querySelector('#pythonEditor .monaco-editor .view-line')?.getBoundingClientRect().height > 0 && " +
                     "document.querySelector('#pythonEditor .monaco-editor textarea') !== null");
             assertEquals(python, eval(app, "document.getElementById('code').value"));
+        }
+    }
+
+    @Test public void guidesUseTheClassroomCustomTab() throws Exception {
+        var instrumentation = InstrumentationRegistry.getInstrumentation();
+        var launched = new CompletableFuture<Intent>();
+        var monitor = new Instrumentation.ActivityMonitor() {
+            @Override public Instrumentation.ActivityResult onStartActivity(Intent intent) {
+                if (!Intent.ACTION_VIEW.equals(intent.getAction())) return null;
+                launched.complete(intent);
+                return new Instrumentation.ActivityResult(Activity.RESULT_CANCELED, null);
+            }
+        };
+        try (var app = ActivityScenario.launch(StudioActivity.class)) {
+            until(app, "document.querySelector('#simulate:enabled') !== null");
+            instrumentation.addMonitor(monitor);
+            eval(app, "document.getElementById('guides').click()");
+            Intent intent = launched.get(10, TimeUnit.SECONDS);
+            assertTrue(intent.hasExtra("android.support.customtabs.extra.SESSION"));
+            assertEquals("https", intent.getData().getScheme());
+            assertEquals("aacchhee.github.io", intent.getData().getHost());
+            assertEquals("/ev3-rbf/", intent.getData().getPath());
+            assertEquals("guides", intent.getData().getQueryParameter("view"));
+            assertEquals(eval(app, "language"), "\"" + intent.getData().getQueryParameter("lang") + "\"");
+            assertEquals("false", eval(app, "document.getElementById('book').open"));
+        } finally {
+            instrumentation.removeMonitor(monitor);
         }
     }
 }
