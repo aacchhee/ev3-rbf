@@ -17,7 +17,7 @@ MODELS = {
     "im-possible-too": ("I'm Possible Too", "impossible-too.pdf", "Stu Nicholls", [-.8,-.55,1]),
     "cor3": ("COR3", "COR3.pdf", "Michael Buss Andersen", [.85,-.57,1]),
     "homi3": ("HOMI3", "HOMI.pdf", "Markus Böge, Team SAPfinity", [-.85,-.58,1]),
-    "quadcopter": ("Quadcopter", "Quadcopter.pdf", "Sanjay Seshan & Arvind Seshan", [-.7,-.78,1]),
+    "quadcopter": ("Quadcopter", "Quadcopter.pdf", "Sanjay Seshan & Arvind Seshan", [-1,-1.25,-.55]),
     "quadcopter/controller": ("Quadcopter Controller", "Controller.pdf", "Sanjay Seshan & Arvind Seshan", [1,-.55,-.6]),
     "porter": ("Porter Robot", "Porter.pdf", "Young-jun Yi, Funers", [-.8,-.6,1]),
     "seesaw": ("Seesaw", "Seesaw.pdf", "Young-jun Yi, Funers", [-.8,-.6,1]),
@@ -46,7 +46,8 @@ def document(key):
     lines = [f"# {name}", "", f"{by} · [PDF]({BASE}{pdf}) · [LDraw](model.ldr) · [Source notes](AUDIT.md)", "",
              *captions(INTRO), f"![{name}]({stem}.png)", ""]
     if key == "quadcopter":
-        lines += ["[Controller · Kontrollenhet · Пульт · Fernsteuerung](controller/BUILD.md)", ""]
+        lines += ["**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**", "",
+                  "[Controller · Kontrollenhet · Пульт · Fernsteuerung](controller/BUILD.md)", ""]
     jobs, rows = [], []
     for n, ((_, additions), step) in enumerate(zip(groups, steps, strict=True), 1):
         eye, page, text = step["eye"], step["page"], step["text"]

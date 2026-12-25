@@ -1,0 +1,165 @@
+"""Recreate EV3 Quadcopter from the illustrated instructions. Python 3.10+, no network."""
+from math import cos, sin, radians
+from pathlib import Path
+import json
+
+
+def basis(code):
+    """Local axes expressed in world coordinates, capitals point backwards."""
+    return sum(zip(*[[(1 if k.islower() else -1) * int(k.lower() == c)
+                      for c in 'xyz'] for k in code]), ())
+
+
+def tilt(code, degrees):
+    """Rotate around the X axis."""
+    c, s = cos(radians(degrees)), sin(radians(degrees))
+    m = basis(code)
+    return (*m[:3], *(c*a - s*b for a, b in zip(m[3:6], m[6:])),
+            *(s*a + c*b for a, b in zip(m[3:6], m[6:])))
+
+
+def part(number, color, x, y, z, orientation='xyz'):
+    matrix = basis(orientation) if isinstance(orientation, str) else orientation
+    a, b, c, d, e, f, g, h, i = matrix
+    assert abs(a*(e*i-f*h) + b*(f*g-d*i) + c*(d*h-e*g) - 1) < 1e-7, (number, orientation)
+    values = ' '.join(f'{v:.6f}'.rstrip('0').rstrip('.') if abs(v) > 1e-6 else '0'
+                      for v in (x, y, z, *matrix))
+    line = f'1 {color} {values} {number}.dat'
+    assert line not in rows
+    rows.append(line)
+
+
+def stage(page, caption, eye):
+    if steps:
+        rows.append('0 STEP')
+    rows.append(f'0 // Page {page}. {caption}')
+    steps.append((page, eye))
+
+
+black, blue, green, red, yellow, white, tan, grey, dark = 0, 1, 2, 4, 14, 15, 19, 71, 72
+rows = ['0 EV3 Quadcopter - reconstructed reference assembly',
+        '0 Name: model.ldr', '0 Author: Brick Studio, after Sanjay and Arvind Seshan',
+        '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
+        '0 https://creativecommons.org/licenses/by-nc-sa/4.0/',
+        '0 https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf',
+        '0 See AUDIT.md for placement assumptions. +Y down.']
+steps = []
+
+deck = [-1, -1.25, -.55]
+front = [.76, -.45, -1]
+rotation = 'xyz'
+origin = (0, 0, 0)
+
+
+def arm_part(number, color, x, y, z, orientation='xyz'):
+    # A quarter-turn about the centre gives each of the four radial directions.
+    r = basis(rotation)
+    m = basis(orientation) if isinstance(orientation, str) else orientation
+    rot = tuple(sum(r[3*i+k]*m[3*k+j] for k in range(3)) for i in range(3) for j in range(3))
+    pos = tuple(origin[i] + sum(r[3*i+k]*p for k, p in enumerate((x, y, z))) for i in range(3))
+    part(number, color, *pos, rot)
+
+
+def rail(s):
+    for x, beam in ((160, 32525), (180, 40490), (140, 41239)):
+        part(beam, grey, s*x, 20, 0, 'yXz')
+    for t in (-1, 1):
+        part(6558, blue, s*160, 20, t*80, 'xyz' if s == 1 else 'XyZ')
+        part(6558, blue, s*140, 20, t*100, 'XyZ' if s == 1 else 'xyz')
+    part(32278, white, s*120, 20, 0, 'yXz')
+    for z in (-140, 0, 140):
+        part(2780, black, s*110, 20, z)
+    part(40490, grey, s*100, 20, 0, 'yXz')
+    for t in (-1, 1):
+        part(2780, black, s*90, 20, t*40)
+        part(6558, blue, s*100, 20, t*80, 'XyZ' if s == 1 else 'xyz')
+
+
+stage(7, 'Make the first layered rail.', [1, -.85, -.45])
+rail(-1)
+stage(9, 'Corners, EV3 and end beams.', deck)
+part(95646, white, 0, 0, 0)
+for t in (-1, 1):
+    part(32525, grey, 0, 20, t*160, 'yzx')
+    for s in (-1, 1):
+        axes = {(1, 1): 'YzX', (-1, 1): 'yzx', (1, -1): 'yZX', (-1, -1): 'YZx'}
+        part(55615, grey, s*100, 20, t*140, axes[s, t])
+stage(15, 'Make the opposite rail and close the centre.', deck)
+rail(1)
+
+
+def drive():
+    p = arm_part
+    p(95658, white, 0, 0, 0)
+    for x in (-20, 20):
+        for y in (-20, -100):
+            p(2780, black, x, y, -210, 'Zyx')
+    p(64179, grey, 0, -100, -280)
+    p(32062, red, 10, -60, -60)
+    p(2780, black, 10, -60, -40)
+    p(32140, red, 20, -60, -60, 'Yxz')
+    for y in (-60, -80):
+        p(2780, black, 30, y, 0)
+    p(3706, black, -10, 0, 0)
+    p(40490, grey, 40, -80, 0, 'zxy')
+    for y in (-140, -160):
+        p(43093, blue, 30, y, 0, 'XyZ')
+        p(32034, black, 0, y, 0, 'yzx')
+        p(43093, blue, -30, y, 0)
+
+
+def rotor():
+    p = arm_part
+    p(32073, grey, 0, -160, 0, 'yXz')
+    p(32072, black, 0, -120, 0, 'xZy')
+    p(32271, black, 0, -180, 0, 'Zyx')
+    p(32271, black, 0, -200, 0, 'zyX')
+    p(4519, grey, -40, -100, 0)
+    p(32072, black, -20, -100, 0, tilt('Zyx', 45))
+    p(40490, grey, -40, -80, 0, 'zxy')
+    p(3749, tan, -50, -80, 0, 'XyZ')
+    for y in (-80, -100):
+        p(3647, dark, -60, y, 0, 'Zyx')
+    p(3649, grey, -60, 0, 0, 'Zyx')
+
+
+origin, rotation = (0, 40, -380), 'XyZ'
+stage(23, 'Build the first motor, bracket and axle guides.', front)
+drive()
+stage(30, 'Rotor, second upright, gears and mounting.', front)
+rotor()
+for page, origin, rotation, eye in (
+        (31, (-400, 40, 0), 'zyX', [-.83, -.82, -1]),
+        (32, (0, 40, 380), 'xyz', [-.83, -.82, 1]),
+        (33, (400, 40, 0), 'Zyx', [.83, -.82, 1])):
+    stage(page, 'Repeat the entire motor and rotor unit.', eye)
+    drive()
+    rotor()
+
+stage(35, 'Lock the central opening.', deck)
+for s in (-1, 1):
+    for t in (-1, 1):
+        part(2780, black, s*60, -70, t*40, 'yXz')
+    part(48989, grey, s*40, -80, 0, 'yzx')
+    part(32523, red, s*20, -80, 0, 'yXz')
+stage(36, 'Cross brace and stop pins.', deck)
+part(64178, grey, 0, -80, 0, 'Zyx')
+for s in (-1, 1):
+    for t in (-1, 1):
+        part(32054, red, s*20, -80, t*40, 'yXz')
+
+stage(42, 'Gyro and twin brackets.', deck)
+part(99380, white, 0, -80, 80, 'XyZ')
+for s in (-1, 1):
+    part(6558, blue, 0, -80, 80+s*20)
+    part(32316, grey, s*20, -80, 80, 'yXz')
+    for z in (80, 120):
+        part(2780, black, s*30, -80, z)
+    part(48989, grey, s*40, -80, 100, 'xZy')
+    part(32523, red, s*40, -100, 100)
+
+Path(__file__).with_name('model.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
+captions = json.loads(Path(__file__).with_name('steps.json').read_text(encoding='utf-8'))
+assert len(captions) == len(steps)
+for note, (page, eye) in zip(captions, steps):
+    assert (note['page'], note['eye']) == (page, eye) and len(note['text']) == 4
