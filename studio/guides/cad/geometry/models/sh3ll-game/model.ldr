@@ -11,27 +11,26 @@
 1 71 -20 20 0 0 -1 0 0 0 1 -1 0 0 48989.dat
 1 0 80 -20 20 1 0 0 0 -1 0 0 0 -1 60483.dat
 1 0 80 20 20 1 0 0 0 -1 0 0 0 -1 60483.dat
-1 0 80 -30 0 0 1 0 -1 0 0 0 0 1 2780.dat
 1 4 80 0 40 0 0 -1 -1 0 0 0 1 0 42003.dat
 1 71 80 0 20 0 1 0 -1 0 0 0 0 1 4519.dat
 0 STEP
-0 // Place A socket back, shaft forward between the upright pins. Slide a 3L axle into A. Lock the 3×5 corner across the face with the blue long pin at lower right. Leave two black pins pointing up.
+0 // Place A socket back, shaft forward between the upright pins. Slide a 3L axle into A. Lock the 3×5 corner across the face with the blue long pin at lower right. At the top use a blue axle pin, cross up, at hole 4 and black at 6.
 1 71 40 0 10 0 -1 0 -1 0 0 0 0 -1 99455.dat
 1 71 40 0 20 0 -1 0 0 0 1 -1 0 0 4519.dat
 1 0 40 -20 20 0 0 -1 1 0 0 0 -1 0 32526.dat
 1 1 -40 20 20 0 -1 0 0 0 -1 1 0 0 6558.dat
 1 0 40 -20 10 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 0 -40 -20 10 0 -1 0 0 0 1 -1 0 0 2780.dat
-1 0 60 -30 0 0 1 0 -1 0 0 0 0 1 2780.dat
+1 1 60 -30 0 0 -1 0 -1 0 0 0 0 -1 43093.dat
 1 0 20 -30 0 0 1 0 -1 0 0 0 0 1 2780.dat
 0 STEP
 0 // Press the fork around the output using two blue axle pins. Fit the tan 12t bevel. Feed the stopped 8L axle from the left through fork, tan 20t and black 20t. Check bevel engagement by turning the axle.
 1 0 40 0 10 0 0 1 -1 0 0 0 -1 0 87408.dat
 1 1 60 0 10 0 -1 0 0 0 -1 1 0 0 43093.dat
 1 1 20 0 10 0 -1 0 0 0 -1 1 0 0 43093.dat
-1 19 40 0 35 1 0 0 0 1 0 0 0 1 6589.dat
+1 19 40 0 37 1 0 0 0 1 0 0 0 1 6589.dat
 1 72 11 0 60 1 0 0 0 -1 0 0 0 -1 55013.dat
-1 19 22 0 60 0 0 -1 0 1 0 1 0 0 32198a.dat
+1 19 23 0 60 0 0 -1 0 1 0 1 0 0 32198a.dat
 1 0 0 0 60 0 0 -1 0 1 0 1 0 0 18575.dat
 0 STEP
 0 // Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Hold the free end until braced.
@@ -44,25 +43,28 @@
 1 0 0 0 180 0 0 -1 0 1 0 1 0 0 32270.dat
 1 71 0 0 180 1 0 0 0 1 0 0 0 1 32073.dat
 0 STEP
-0 // Slide the bent cheeks onto the 5L shafts, bends down. Bridge their tips with another 5L axle. Seat the red bush, then stack three red elbows on a vertical 3L axle at right. Trial swing the fork down without forcing it.
-1 0 40 0 200 0 -1 0 -1 0 0 0 0 -1 32348.dat
-1 0 40 20 200 0 1 0 1 0 0 0 0 -1 32348.dat
-1 0 -40 0 200 0 -1 0 -1 0 0 0 0 -1 32348.dat
-1 0 -40 20 200 0 1 0 1 0 0 0 0 -1 32348.dat
-1 71 0 0 200 1 0 0 0 1 0 0 0 1 32073.dat
-1 71 0 20 200 1 0 0 0 1 0 0 0 1 32073.dat
+0 // On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
+1 0 40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
+1 0 -40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
+1 71 0 48 44 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 40 0 180 0 -1 0 1 0 0 0 0 1 32348.dat
+1 0 -40 0 180 0 -1 0 1 0 0 0 0 1 32348.dat
+1 71 0 48 276 1 0 0 0 1 0 0 0 1 32073.dat
 1 4 -40 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
 1 71 -60 0 40 0 1 0 -1 0 0 0 0 1 4519.dat
 1 4 -60 -20 40 0 0 1 -1 0 0 0 -1 0 6536.dat
 1 4 -60 20 40 0 0 1 -1 0 0 0 -1 0 6536.dat
 1 4 -60 0 40 0 0 -1 -1 0 0 0 1 0 6536.dat
 0 STEP
-0 // Turn over. Set the first large motor left of A with hub facing down. Fit the long arm of a 3×5 under the back lugs. Insert the red stop pin from below and the tan 3L axle through the centre cross. Check for a parallel hub.
+0 // Turn over. On the left large motor fit the tan axle in the middle cross and black pins in both neighbouring holes. Put the rear pin through the 3×5 and the front through the 13L. Add a 3L underneath one hole inboard, with a pin at each end. Add the red stop pin below A.
 1 15 120 0 140 0 -1 0 1 0 0 0 0 1 95658.dat
-1 0 40 40 -20 0 0 1 0 1 0 -1 0 0 32526.dat
-1 0 120 30 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 0 80 30 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 28 120 3 -40 0 1 0 1 0 0 0 0 -1 6587.dat
+1 0 40 40 -40 0 0 1 0 1 0 -1 0 0 32526.dat
+1 0 120 30 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 100 50 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 120 30 0 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 100 50 0 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 100 60 -20 1 0 0 0 1 0 0 0 1 32523.dat
+1 28 120 0 -20 0 1 0 1 0 0 0 0 -1 6587.dat
 1 4 0 20 -20 0 -1 0 -1 0 0 0 0 -1 32054.dat
 0 STEP
 0 // Stand a 5×7 frame behind the socket. Pin its rails to the motor at hole 3 from the top. Fit the 9L outside and bent foot inside on pins at 3 and 5. Check the feet touch one plane.
@@ -74,7 +76,7 @@
 1 0 220 40 -90 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 0 220 80 -90 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 0 220 60 -100 1 0 0 0 0 1 0 -1 0 40490.dat
-1 0 140 140 -100 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 140 140 -100 -1 0 0 0 0 1 0 1 0 32009.dat
 0 STEP
 0 // Join two 2×4 brackets to the end holes of the rear 13L beam. Let the long legs point down. Slide the left bracket over both blue pins and check the beam sits below A.
 1 0 0 40 -100 0 0 -1 -1 0 0 0 1 0 41239.dat
@@ -83,27 +85,28 @@
 1 0 -140 100 -120 1 0 0 0 0 -1 0 1 0 32140.dat
 1 0 -120 40 -110 0 -1 0 0 0 1 -1 0 0 2780.dat
 0 STEP
-0 // Trial mount. Stand the touch sensor button up beyond the left leg. Pin a 3×5 angle to its tab and the outer frame. Build the flower on two vertical shafts through the 36t wheel. Point the four red tips out and keep the button free.
+0 // Pin both round touch tabs to the upright 5L and tie it to the leg with the 3×5 angle. Stack both black cams flat under the 36t with the same long direction. Run the two grey shafts through both cams and wheel. Push the middle shaft into the button, add red tips outward and check rebound.
 1 71 240 20 -60 0 -1 0 0 0 1 -1 0 0 95648.dat
 1 0 300 20 -120 0 0 -1 1 0 0 0 -1 0 32526.dat
 1 0 220 20 -110 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 1 240 0 -80 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 240 40 -80 0 0 1 0 1 0 -1 0 0 6558.dat
 1 0 240 20 -100 1 0 0 0 0 1 0 -1 0 32316.dat
 1 0 240 20 -110 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 71 280 -70 -60 0 1 0 -1 0 0 0 0 1 4519.dat
 1 0 280 -100 -60 1 0 0 0 0 1 0 -1 0 32498.dat
 1 71 300 -100 -60 0 1 0 -1 0 0 0 0 1 4519.dat
-1 0 280 -85 -60 1 0 0 0 0 1 0 -1 0 6575a.dat
+1 0 280 -85 -60 0 -1 0 0 0 1 -1 0 0 6575a.dat
 1 4 280 -120 -80 0 1 0 -1 0 0 0 0 1 32062.dat
 1 4 300 -120 -60 0 0 -1 0 -1 0 -1 0 0 41669.dat
 1 4 280 -120 -80 -1 0 0 0 -1 0 0 0 1 41669.dat
 1 71 260 -100 -60 0 1 0 -1 0 0 0 0 1 4519.dat
-1 0 280 -75 -60 1 0 0 0 0 1 0 -1 0 6575a.dat
+1 0 280 -75 -60 0 -1 0 0 0 1 -1 0 0 6575a.dat
 1 4 280 -120 -40 0 1 0 -1 0 0 0 0 1 32062.dat
 1 4 260 -120 -60 0 0 1 0 -1 0 1 0 0 41669.dat
 1 4 280 -120 -40 1 0 0 0 -1 0 0 0 -1 41669.dat
 0 STEP
-0 // Repeat the frame and feet on the other side. Slide the second motor onto its socket pins with a straight 5L under the back. Insert the tan axle from below. The two hub axes should be 12 holes apart.
+0 // Mirror the frame, feet, motor tabs and lower 3L tie. Use a straight 5L in place of the 3×5 and fit the tan axle in the middle cross. Count twelve intervals between hubs.
 1 71 -180 20 -80 1 0 0 0 0 1 0 -1 0 64179.dat
 1 1 -140 0 -80 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 -140 40 -100 0 0 1 0 1 0 -1 0 0 6558.dat
@@ -112,22 +115,25 @@
 1 1 -220 40 -100 0 0 1 0 1 0 -1 0 0 6558.dat
 1 0 -220 80 -90 0 -1 0 0 0 1 -1 0 0 2780.dat
 1 0 -220 60 -100 1 0 0 0 0 1 0 -1 0 40490.dat
-1 0 -140 140 -100 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 -140 140 -100 1 0 0 0 0 1 0 -1 0 32009.dat
 1 15 -120 0 140 0 1 0 -1 0 0 0 0 1 95658.dat
-1 0 -80 40 -20 0 0 1 0 1 0 -1 0 0 32316.dat
-1 0 -120 30 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 0 -80 30 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 28 -120 3 -40 0 1 0 1 0 0 0 0 -1 6587.dat
+1 0 -80 40 -40 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 -120 30 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -100 50 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -120 30 0 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -100 50 0 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -100 60 -20 1 0 0 0 1 0 0 0 1 32523.dat
+1 28 -120 0 -20 0 1 0 1 0 0 0 0 -1 6587.dat
 0 STEP
-0 // Pin a 2×4 corner above each motor socket. Add the white guards with curved edges out. Offer the IR sensor to the right post with its window out. Check the tab and cable clearance before closing the joint.
-1 0 100 -60 -20 0 0 1 0 1 0 -1 0 0 32140.dat
-1 1 120 -40 -20 0 1 0 1 0 0 0 0 -1 6558.dat
-1 0 160 -70 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 15 160 -80 -80 1 0 0 0 1 0 0 0 1 64391.dat
-1 0 -100 -60 -20 0 0 -1 0 -1 0 -1 0 0 32140.dat
-1 1 -120 -40 -20 0 1 0 1 0 0 0 0 -1 6558.dat
-1 0 -160 -70 -20 0 1 0 -1 0 0 0 0 1 2780.dat
-1 15 -160 -80 -80 1 0 0 0 1 0 0 0 1 64683.dat
+0 // Above each motor put a 2×4 across the front tab with the short leg back. Use a blue 3L in the corner and a short pin next to it for the white guard. Press both round IR tabs into the grey block. Add the vertical 3L and 2L cap, then pin the rear 5L to the leg.
+1 0 60 -40 0 0 0 1 0 1 0 -1 0 0 32140.dat
+1 1 120 -40 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 0 120 -50 -20 0 1 0 -1 0 0 0 0 1 2780.dat
+1 15 120 -60 -60 1 0 0 0 1 0 0 0 1 64391.dat
+1 0 -60 -40 0 0 0 -1 0 -1 0 -1 0 0 32140.dat
+1 1 -120 -40 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 0 -120 -50 -20 0 1 0 -1 0 0 0 0 1 2780.dat
+1 15 -120 -60 -60 1 0 0 0 1 0 0 0 1 64683.dat
 1 71 -280 20 -100 0 0 1 -1 0 0 0 -1 0 95654.dat
 1 71 -280 40 -100 0 -1 0 0 0 1 -1 0 0 48989.dat
 1 71 -280 10 -100 0 1 0 -1 0 0 0 0 1 4519.dat
@@ -135,31 +141,35 @@
 1 0 -240 40 -120 0 0 -1 -1 0 0 0 1 0 32316.dat
 1 0 -260 40 -110 0 -1 0 0 0 1 -1 0 0 2780.dat
 0 STEP
-0 // Build mirrored towers. Join two bent beams at holes 2 and 6 of their long arms with a short and a long pin. Seat the lower four-pin blocks on the motor brackets. Fit the 13L tie across the front. Lay two 25 cm sensor leads behind the towers.
-1 71 80 -40 20 0 0 -1 -1 0 0 0 1 0 48989.dat
-1 0 100 -40 -40 0 1 0 0 0 1 1 0 0 32009.dat
-1 0 110 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 120 -180 -40 1 0 0 0 -1 0 0 0 -1 6558.dat
-1 0 120 -240 -40 0 1 0 0 0 -1 -1 0 0 32009.dat
-1 0 100 -240 -120 0 1 0 -1 0 0 0 0 1 60483.dat
-1 1 100 -240 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 0 80 -50 40 0 1 0 -1 0 0 0 0 1 2780.dat
-1 71 -80 -40 20 0 0 -1 -1 0 0 0 1 0 48989.dat
-1 0 -100 -40 -40 0 1 0 0 0 1 1 0 0 32009.dat
-1 0 -110 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -120 -180 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 0 -120 -240 -40 0 1 0 0 0 -1 -1 0 0 32009.dat
-1 0 -100 -240 -120 0 1 0 -1 0 0 0 0 1 60483.dat
-1 1 -100 -240 -100 1 0 0 0 -1 0 0 0 -1 6558.dat
-1 0 -80 -50 40 0 1 0 -1 0 0 0 0 1 2780.dat
-1 0 0 -60 40 0 0 1 0 1 0 -1 0 0 41239.dat
+0 // Stand each grey block with pegs up and down. Join its side to the lower bent beam with a black pin and blue axle pin, cross end in the beam tip. Overlap the long legs by seven holes. At each end a blue axle pin goes cross into cross. Seat the blocks on the corners and 13L tie beneath. Route two 25 cm sensor cables behind.
+1 71 80 -60 20 1 0 0 0 0 1 0 -1 0 48989.dat
+1 0 90 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 90 -60 40 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 0 100 -60 -40 0 1 0 0 0 1 1 0 0 32009.dat
+1 1 110 -100 -40 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 1 110 -220 -40 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 120 -260 -40 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 0 100 -260 -120 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 100 -260 -100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -80 -60 20 1 0 0 0 0 1 0 -1 0 48989.dat
+1 0 -90 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -90 -60 40 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -100 -60 -40 0 1 0 0 0 1 1 0 0 32009.dat
+1 1 -110 -100 -40 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -110 -220 -40 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 0 -120 -260 -40 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 0 -100 -260 -120 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 -100 -260 -100 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 0 0 -40 40 0 0 1 0 1 0 -1 0 0 41239.dat
 0 STEP
-0 // Trial fit the display tilted forward on the two top pins. Fit the side fins. Connect touch to 1, IR to 4, centre to A (35 cm), left and right to B and C (25 cm). Confirm sides before use. Keep cables off the gears.
-1 15 0 -216 -68 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 95646.dat
-1 15 140 -100 -40 0 -1 0 0 0 -1 1 0 0 64393.dat
-1 0 130 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 -140 -100 -40 0 1 0 0 0 -1 -1 0 0 64681.dat
-1 0 -130 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Set both upper pins in the third side holes from the display end. Align the side fins on two blue 3L pins through both tower layers, leaving one hole between. Connect touch 1, IR 4, centre A (35 cm), left B and right C (25 cm). Trace the leads clear of both jaws.
+1 15 0 -236 -68 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 95646.dat
+1 15 140 -120 -40 0 -1 0 0 0 -1 1 0 0 64393.dat
+1 1 120 -160 -40 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 120 -200 -40 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 15 -140 -120 -40 0 1 0 0 0 -1 -1 0 0 64681.dat
+1 1 -120 -160 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -120 -200 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
 0 STEP
 0 // Set the 15L bar front to back. Push the stopped 4L axle up through hole 8. Insert pins up in 1, 2, 7, 9, 14 and 15. Lower the 36t over both middle pins and secure it with a red bush.
 1 72 120 111 140 0 1 0 1 0 0 0 0 -1 87083.dat
@@ -211,15 +221,15 @@
 1 0 -140 130 300 0 1 0 -1 0 0 0 0 1 2780.dat
 1 0 -120 140 300 0 0 1 0 1 0 -1 0 0 40490.dat
 0 STEP
-0 // Lift both shafts through the red hubs. Fit the two 24t retainers on top. Keep both bars parallel. Before adding cups, turn each bar gently and check that ends and feet clear. Stop if they bind.
+0 // Feed the shafts through the hubs and retain with 24t wheels. Both bars start parallel. With cups off and fork open, turn one paddle slowly a half-turn with the other parked. Return to parallel before switching. Stop at resistance. Two moving paddles can collide.
 1 72 120 -40 140 1 0 0 0 0 1 0 -1 0 3648b.dat
 1 72 -120 -40 140 1 0 0 0 0 1 0 -1 0 3648b.dat
 0 STEP
-0 // Press a black rim partway into each tyre. Leave the open side down. Place the three loose cups beside the paddles and the ball between the front bars. Lift a cup over the ball by hand and check it hides completely.
-1 0 240 123 240 1 0 0 0 0 1 0 -1 0 44309.dat
-1 0 240 93 240 1 0 0 0 0 1 0 -1 0 56145.dat
-1 0 0 123 220 1 0 0 0 0 1 0 -1 0 44309.dat
-1 0 0 93 220 1 0 0 0 0 1 0 -1 0 56145.dat
-1 0 -240 123 240 1 0 0 0 0 1 0 -1 0 44309.dat
-1 0 -240 93 240 1 0 0 0 0 1 0 -1 0 56145.dat
+0 // Press the rims into the tyres leaving about 1½ studs proud. Set the three cups open side down in line with the two hubs, six studs to either side of each. The ball starts outside. Try hiding it under a cup by hand and check the rim clears it.
+1 0 240 123 140 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 240 93 140 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 0 123 140 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 0 93 140 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 -240 123 140 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 -240 93 140 1 0 0 0 0 1 0 -1 0 56145.dat
 1 4 0 130 320 1 0 0 0 1 0 0 0 1 54821.dat

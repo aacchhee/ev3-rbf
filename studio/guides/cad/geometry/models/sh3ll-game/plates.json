@@ -13,6 +13,7 @@
     "32316": "Technic Beam  5",
     "32348": "Technic Beam  4 x  4 Liftarm Bent 53.13",
     "32498": "Technic Gear 36 Tooth Double Bevel",
+    "32523": "Technic Beam  3",
     "32526": "Technic Beam  3 x  5 Bent 90",
     "3648b": "Technic Gear 24 Tooth with Single Axle Hole",
     "3706": "Technic Axle  6",
@@ -51,7 +52,11 @@
   },
   "details": [
     "steps/sh3ll-game-reference-03-detail.png",
+    "steps/sh3ll-game-reference-06-detail.png",
+    "steps/sh3ll-game-reference-09-detail.png",
+    "steps/sh3ll-game-reference-10-detail.png",
     "steps/sh3ll-game-reference-11-detail.png",
+    "steps/sh3ll-game-reference-12-detail.png",
     "steps/sh3ll-game-reference-13-detail.png"
   ]
 }

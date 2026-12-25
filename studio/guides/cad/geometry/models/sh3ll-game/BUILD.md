@@ -1,6 +1,6 @@
 # SH3LL Game
 
-Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) · [LDraw](model.ldr) · [× 183](INVENTORY.md) · [Notes](AUDIT.md)
+Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf) · [LDraw](model.ldr) · [× 193](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -26,7 +26,7 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 **DE** · Zähle am 13L von links. Stifte nach oben in 4 und 6, grauer Block in 7 und 9. Setze die rote Gabel an Loch 3 zwischen zwei 2L-Glieder. Verbinde die Kreuze mit der 3L-Achse.
 
-1 × `41239` (0) · 4 × `2780` (0) · 1 × `48989` (71) · 2 × `60483` (0) · 1 × `42003` (4) · 1 × `4519` (71)
+1 × `41239` (0) · 3 × `2780` (0) · 1 × `48989` (71) · 2 × `60483` (0) · 1 × `42003` (4) · 1 × `4519` (71)
 
 ![SH3LL Game · 1](steps/sh3ll-game-reference-01.png)
 
@@ -34,15 +34,15 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 4–5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=4)
 
-**EN** · Place A socket back, shaft forward between the upright pins. Slide a 3L axle into A. Lock the 3×5 corner across the face with the blue long pin at lower right. Leave two black pins pointing up.
+**EN** · Place A socket back, shaft forward between the upright pins. Slide a 3L axle into A. Lock the 3×5 corner across the face with the blue long pin at lower right. At the top use a blue axle pin, cross up, at hole 4 and black at 6.
 
-**NB** · Sett A med kontakten bak og akselen frem mellom pinnene. Stikk en 3L-aksel i A. Fest 3×5-vinkelen foran med lang blå pinne nederst til høyre. La to svarte pinner peke opp.
+**NB** · Sett A med kontakten bak og akselen frem mellom pinnene. Stikk en 3L-aksel i A. Fest 3×5-vinkelen foran med lang blå pinne nederst til høyre. Øverst settes blå akselpinne med krysset opp ved hull 4 og svart ved 6.
 
-**RU** · Поставьте A разъёмом назад, валом вперёд между штифтами. Вставьте ось 3L в A. Закрепите уголок 3×5 спереди длинным синим штифтом справа внизу. Два чёрных штифта смотрят вверх.
+**RU** · Поставьте A разъёмом назад, валом вперёд между штифтами. Вставьте ось 3L в A. Закрепите уголок 3×5 спереди длинным синим штифтом справа внизу. Сверху в позиции 4 поставьте синюю полуось крестом вверх, в 6 — чёрный штифт.
 
-**DE** · Setze A mit Buchse hinten und Welle vorn zwischen die Stifte. Schiebe die 3L-Achse in A. Befestige den 3×5-Winkel vorn unten rechts mit dem langen blauen Stift. Zwei schwarze Stifte stehen hoch.
+**DE** · Setze A mit Buchse hinten und Welle vorn zwischen die Stifte. Schiebe die 3L-Achse in A. Befestige den 3×5-Winkel vorn unten rechts mit dem langen blauen Stift. Oben blauen Achsstift mit Kreuz nach oben an Loch 4 und schwarzen Stift an 6 setzen.
 
-1 × `99455` (71) · 1 × `4519` (71) · 1 × `32526` (0) · 1 × `6558` (1) · 4 × `2780` (0)
+1 × `99455` (71) · 1 × `4519` (71) · 1 × `32526` (0) · 1 × `6558` (1) · 3 × `2780` (0) · 1 × `43093` (1)
 
 ![SH3LL Game · 2](steps/sh3ll-game-reference-02.png)
 
@@ -84,13 +84,13 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 10–13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10)
 
-**EN** · Slide the bent cheeks onto the 5L shafts, bends down. Bridge their tips with another 5L axle. Seat the red bush, then stack three red elbows on a vertical 3L axle at right. Trial swing the fork down without forcing it.
+**EN** · On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
 
-**NB** · Skyv de vinklede sidene på 5L-akslene med knekkene ned. Bind spissene med enda en 5L. Sett på rød bøssing og tre røde vinkler på en loddrett 3L til høyre. Prøv å vippe gaffelen ned uten kraft.
+**NB** · Sett en knekt bjelke utenfor hver skinne på begge 5L-tannhjulsakslene. La de rette delene peke fra hverandre og spissene ned. Bind hvert spisspar med 5L. Sett på rød bøssing og tre vinkler. Drei 20t forsiktig fra åpen stilling. 12t må gå motsatt vei.
 
-**RU** · Наденьте боковины изгибами вниз на оси 5L. Соедините концы ещё одной 5L. Установите красную втулку и три красных уголка на вертикальную ось 3L справа. Осторожно опустите вилку.
+**RU** · На обе оси 5L с шестернями наденьте по одной изогнутой балке снаружи каждой рейки. Прямые участки направьте врозь, концы вниз. Соедините каждую пару концов осью 5L. Поставьте красную втулку и три уголка. Из открытого положения слегка поверните 20-зубую шестерню. 12-зубая должна вращаться обратно.
 
-**DE** · Schiebe die Wangen mit Knick nach unten auf die 5L-Achsen. Verbinde die Spitzen mit einer weiteren 5L-Achse. Rote Buchse und drei rote Winkel rechts auf der senkrechten 3L-Achse einsetzen. Schwenke die Gabel vorsichtig ab.
+**DE** · Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. Jedes Spitzenpaar mit 5L verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.
 
 4 × `32348` (0) · 2 × `32073` (71) · 1 × `3713` (4) · 1 × `4519` (71) · 3 × `6536` (4)
 
@@ -100,17 +100,19 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 14–15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=14)
 
-**EN** · Turn over. Set the first large motor left of A with hub facing down. Fit the long arm of a 3×5 under the back lugs. Insert the red stop pin from below and the tan 3L axle through the centre cross. Check for a parallel hub.
+**EN** · Turn over. On the left large motor fit the tan axle in the middle cross and black pins in both neighbouring holes. Put the rear pin through the 3×5 and the front through the 13L. Add a 3L underneath one hole inboard, with a pin at each end. Add the red stop pin below A.
 
-**NB** · Snu. Sett første store motor til venstre for A med navet ned. Fest langarmen på en 3×5 under bakfestene. Sett rød stoppepinne nedenfra og beige 3L i midtkrysset. Navet skal stå parallelt.
+**NB** · Snu. Sett beige aksel i midtkrysset på venstre store motor og svarte pinner i nabohullene. Bakre pinne går i 3×5 og fremre i 13L. Sett en 3L under ett hull innenfor, med pinne i hver ende. Sett den røde stoppepinnen under A.
 
-**RU** · Переверните. Поставьте первый большой мотор слева от A ступицей вниз. Длинное плечо 3×5 поставьте под задние ушки. Вставьте снизу красный штифт с упором и бежевую 3L через средний крест. Ступица параллельна основанию.
+**RU** · Переверните. В средний крест левого большого мотора вставьте бежевую ось, в соседние отверстия — чёрные штифты. Задний штифт входит в уголок 3×5, передний в 13L. На одно отверстие ближе к центру закрепите снизу балку 3L за концы. Установите красный стопор под A.
 
-**DE** · Wenden. Ersten großen Motor links von A mit Nabe nach unten ausrichten. Langen Schenkel des 3×5 unter die hinteren Laschen legen. Roten Stoppstift von unten und beige 3L in das mittlere Kreuz stecken. Nabe parallel ausrichten.
+**DE** · Wenden. Beige Achse ins mittlere Kreuz am linken Großmotor und schwarze Stifte in beide Nachbarlöcher stecken. Hinterer Stift durch den 3×5-Winkel, vorderer durch 13L. Ein Loch nach innen darunter ein 3L an beiden Enden anstecken. Roten Stoppstift unter A einsetzen.
 
-1 × `95658` (15) · 1 × `32526` (0) · 2 × `2780` (0) · 1 × `6587` (28) · 1 × `32054` (4)
+1 × `95658` (15) · 1 × `32526` (0) · 4 × `2780` (0) · 1 × `32523` (0) · 1 × `6587` (28) · 1 × `32054` (4)
 
 ![SH3LL Game · 6](steps/sh3ll-game-reference-06.png)
+
+![SH3LL Game · 6 +](steps/sh3ll-game-reference-06-detail.png)
 
 ## 7 / 19
 
@@ -148,45 +150,49 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 18–20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=18)
 
-**EN** · Trial mount. Stand the touch sensor button up beyond the left leg. Pin a 3×5 angle to its tab and the outer frame. Build the flower on two vertical shafts through the 36t wheel. Point the four red tips out and keep the button free.
+**EN** · Pin both round touch tabs to the upright 5L and tie it to the leg with the 3×5 angle. Stack both black cams flat under the 36t with the same long direction. Run the two grey shafts through both cams and wheel. Push the middle shaft into the button, add red tips outward and check rebound.
 
-**NB** · Prøvemonter trykksensoren med knappen opp utenfor venstre bein. Fest en 3×5 til fliken og rammen. Bygg blomsten på to loddrette aksler i 36t-hjulet. La fire røde spisser vende ut og knappen være fri.
+**NB** · Fest begge runde sensorhull i loddrett 5L og stiv av mot beinet med 3×5. Legg to svarte kammer flatt samme vei under 36t. Før begge grå aksler gjennom kammer og hjul. Sett midtakselen i knappen og røde spisser utover. Sjekk returen.
 
-**RU** · Примерьте датчик касания кнопкой вверх снаружи слева. Скрепите лапку с рамой уголком 3×5. Соберите цветок на двух вертикальных осях в шестерне 36. Направьте четыре красных зубца наружу. Кнопка должна двигаться.
+**RU** · Прикрепите оба круглых отверстия датчика к вертикальной 5L, свяжите со стойкой уголком 3×5. Положите оба чёрных кулачка вдоль друг друга под шестернёй 36. Проденьте две серые оси сквозь оба кулачка и колесо. Вставьте среднюю ось в кнопку, красные зубцы направьте наружу. Проверьте возврат.
 
-**DE** · Tastsensor links außen probeweise mit Knopf nach oben stellen. Lasche und Rahmen mit einem 3×5-Winkel verbinden. Die Blume auf zwei senkrechten Achsen im 36er bauen. Vier Spitzen nach außen, Taster frei.
+**DE** · Beide runden Sensorlöcher am senkrechten 5L befestigen und mit 3×5 am Bein abstützen. Beide schwarzen Nocken gleich ausgerichtet unter das 36er legen. Zwei graue Achsen durch beide Nocken und Rad führen. Mittlere Achse in den Taster, rote Spitzen nach außen. Rücklauf prüfen.
 
-1 × `95648` (71) · 1 × `32526` (0) · 2 × `2780` (0) · 1 × `6558` (1) · 1 × `32316` (0) · 3 × `4519` (71) · 1 × `32498` (0) · 2 × `6575a` (0) · 2 × `32062` (4) · 4 × `41669` (4)
+1 × `95648` (71) · 1 × `32526` (0) · 2 × `2780` (0) · 2 × `6558` (1) · 1 × `32316` (0) · 3 × `4519` (71) · 1 × `32498` (0) · 2 × `6575a` (0) · 2 × `32062` (4) · 4 × `41669` (4)
 
 ![SH3LL Game · 9](steps/sh3ll-game-reference-09.png)
+
+![SH3LL Game · 9 +](steps/sh3ll-game-reference-09-detail.png)
 
 ## 10 / 19
 
 [pp. 21–23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=21)
 
-**EN** · Repeat the frame and feet on the other side. Slide the second motor onto its socket pins with a straight 5L under the back. Insert the tan axle from below. The two hub axes should be 12 holes apart.
+**EN** · Mirror the frame, feet, motor tabs and lower 3L tie. Use a straight 5L in place of the 3×5 and fit the tan axle in the middle cross. Count twelve intervals between hubs.
 
-**NB** · Gjenta ramme og føtter på den andre siden. Sett den andre motoren på pinnene med en rett 5L under baksiden. Sett beige aksel inn nedenfra. Mål 12 hullavstander mellom navene.
+**NB** · Speil ramme, føtter, motorfester og 3L under. Bruk rett 5L i stedet for 3×5 og sett beige aksel i midtkrysset. Tell tolv mellomrom mellom navene.
 
-**RU** · Повторите раму и опоры с другой стороны. Установите второй мотор на штифты, снизу положите прямую 5L. Вставьте бежевую ось снизу. Расстояние между осями ступиц — 12 шагов.
+**RU** · Повторите раму, ножки, крепления мотора и нижнюю 3L зеркально. Вместо 3×5 возьмите прямую 5L. Вставьте бежевую ось в средний крест. Между ступицами двенадцать шагов.
 
-**DE** · Rahmen und Füße spiegeln. Zweiten Motor mit geradem 5L unter dem Heck auf die Stifte setzen. Beige Achse von unten einstecken. Die Nabenachsen liegen 12 Raster auseinander.
+**DE** · Rahmen, Füße, Motorlaschen und unteren 3L-Verbinder spiegeln. Gerade 5L statt 3×5 nehmen und beige Achse ins mittlere Kreuz stecken. Zwölf Abstände zwischen den Naben zählen.
 
-1 × `64179` (71) · 5 × `6558` (1) · 3 × `2780` (0) · 1 × `40490` (0) · 1 × `32009` (0) · 1 × `95658` (15) · 1 × `32316` (0) · 1 × `6587` (28)
+1 × `64179` (71) · 5 × `6558` (1) · 5 × `2780` (0) · 1 × `40490` (0) · 1 × `32009` (0) · 1 × `95658` (15) · 1 × `32316` (0) · 1 × `32523` (0) · 1 × `6587` (28)
 
 ![SH3LL Game · 10](steps/sh3ll-game-reference-10.png)
+
+![SH3LL Game · 10 +](steps/sh3ll-game-reference-10-detail.png)
 
 ## 11 / 19
 
 [pp. 24–26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=24)
 
-**EN** · Pin a 2×4 corner above each motor socket. Add the white guards with curved edges out. Offer the IR sensor to the right post with its window out. Check the tab and cable clearance before closing the joint.
+**EN** · Above each motor put a 2×4 across the front tab with the short leg back. Use a blue 3L in the corner and a short pin next to it for the white guard. Press both round IR tabs into the grey block. Add the vertical 3L and 2L cap, then pin the rear 5L to the leg.
 
-**NB** · Fest en 2×4-vinkel over hver motorkontakt. Sett hvite skjermer med buen ut. Prøv IR-sensoren ved høyre stolpe med vinduet ut. Sjekk festet og plass til kabelen før låsing.
+**NB** · Legg en 2×4 på fremre motorfeste, kortarmen bakover. Bruk blå 3L i hjørnet og en kort pinne ved siden av for den hvite skjermen. Press begge runde IR-fester ned på grå blokk. Sett i loddrett 3L og 2L-lokk, fest bakre 5L til beinet.
 
-**RU** · Закрепите уголки 2×4 над разъёмами моторов. Поставьте белые щитки изгибом наружу. Примерьте ИК-датчик на правую стойку окном наружу. Проверьте лапку и зазор для провода.
+**RU** · Над передним ушком каждого мотора поставьте 2×4 коротким плечом назад. Синий штифт 3L в углу и короткий рядом держат белый щиток. Посадите круглые отверстия ИК-датчика на серый блок. Вставьте вертикальную ось 3L и звено 2L сверху. Соедините заднюю 5L с ножкой.
 
-**DE** · Über jeder Motorbuchse einen 2×4-Winkel anstecken. Weiße Blenden mit Rundung außen anbringen. IR-Sensor rechts mit Fenster nach außen anhalten. Platz für Lasche und Kabel prüfen.
+**DE** · Je einen 2×4 über die vordere Motorlasche legen, kurzer Arm nach hinten. Blauer 3L in der Ecke und kurzer Stift daneben halten die weiße Blende. Beide runden IR-Laschen auf den grauen Block drücken. Senkrechte 3L und 2L-Kappe einsetzen, hinteren 5L am Bein anstecken.
 
 2 × `32140` (0) · 2 × `6558` (1) · 3 × `2780` (0) · 1 × `64391` (15) · 1 × `64683` (15) · 1 × `95654` (71) · 1 × `48989` (71) · 1 × `4519` (71) · 1 × `60483` (0) · 1 × `32316` (0)
 
@@ -198,31 +204,33 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 27–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=27)
 
-**EN** · Build mirrored towers. Join two bent beams at holes 2 and 6 of their long arms with a short and a long pin. Seat the lower four-pin blocks on the motor brackets. Fit the 13L tie across the front. Lay two 25 cm sensor leads behind the towers.
+**EN** · Stand each grey block with pegs up and down. Join its side to the lower bent beam with a black pin and blue axle pin, cross end in the beam tip. Overlap the long legs by seven holes. At each end a blue axle pin goes cross into cross. Seat the blocks on the corners and 13L tie beneath. Route two 25 cm sensor cables behind.
 
-**NB** · Lag speilvendte tårn. Fest to knekte bjelker med kort og lang pinne i hull 2 og 6 på langarmene. Sett grå blokker på motorvinklene. Fest 13L foran. Før to sensorkabler på 25 cm bak tårnene.
+**NB** · Sett grå blokker med pinner opp og ned. Fest siden i knekkbjelken med svart pinne og blå akselpinne, kryssenden i spissen. La langarmene overlappe sju hull. Sett blå akselpinner med kryss i kryss ved endene. Trykk blokkene på vinklene og 13L under. Før to 25 cm sensorkabler bak.
 
-**RU** · Соберите зеркальные стойки. Соедините изогнутые балки коротким и длинным штифтами в отверстиях 2 и 6 длинных плеч. Посадите серые блоки на уголки моторов. Поставьте 13L спереди. Проведите два провода датчиков по 25 см сзади.
+**RU** · Серые блоки поставьте штифтами вверх и вниз. Сбоку соедините с нижней балкой чёрным штифтом и синей полуосью крестом в крайнее отверстие. Длинные плечи перекройте на семь отверстий. На концах вставьте синие полуоси крестом в крест. Посадите блоки на уголки и нижнюю 13L. Два кабеля датчиков 25 см проведите сзади.
 
-**DE** · Spiegelgleiche Türme bauen. Gebogene Balken an Loch 2 und 6 der langen Schenkel mit kurzem und langem Stift verbinden. Graue Blöcke auf die Motorwinkel setzen. 13L vorn anbringen. Zwei 25-cm-Sensorkabel hinten verlegen.
+**DE** · Graue Blöcke mit Zapfen oben und unten aufstellen. Seitlich mit schwarzem Stift und blauem Achsstift am unteren Knickbalken befestigen, Kreuzende in die Spitze. Lange Schenkel sieben Löcher überlappen. Blaue Achsstifte an beiden Enden Kreuz in Kreuz stecken. Blöcke auf Winkel und 13L darunter setzen. Zwei 25-cm-Sensorkabel hinten führen.
 
-2 × `48989` (71) · 4 × `32009` (0) · 4 × `2780` (0) · 4 × `6558` (1) · 2 × `60483` (0) · 1 × `41239` (0)
+2 × `48989` (71) · 2 × `2780` (0) · 6 × `43093` (1) · 4 × `32009` (0) · 2 × `60483` (0) · 2 × `6558` (1) · 1 × `41239` (0)
 
 ![SH3LL Game · 12](steps/sh3ll-game-reference-12.png)
+
+![SH3LL Game · 12 +](steps/sh3ll-game-reference-12-detail.png)
 
 ## 13 / 19
 
 [pp. 31–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=31)
 
-**EN** · Trial fit the display tilted forward on the two top pins. Fit the side fins. Connect touch to 1, IR to 4, centre to A (35 cm), left and right to B and C (25 cm). Confirm sides before use. Keep cables off the gears.
+**EN** · Set both upper pins in the third side holes from the display end. Align the side fins on two blue 3L pins through both tower layers, leaving one hole between. Connect touch 1, IR 4, centre A (35 cm), left B and right C (25 cm). Trace the leads clear of both jaws.
 
-**NB** · Prøv skjermen skrått frem på toppinnene. Sett på sidefinnene. Koble trykk til 1, IR til 4, midten til A (35 cm), venstre og høyre til B og C (25 cm). Kontroller sidene. Hold ledningene unna hjulene.
+**NB** · Sett toppinnene i tredje sidehull fra skjermenden. Fest finnene med to blå 3L gjennom begge tårnlag, ett hull imellom. Koble trykk til 1, IR til 4, midten til A (35 cm), venstre til B og høyre til C (25 cm). Hold ledningene unna griperen.
 
-**RU** · Примерьте экран наклонно на верхние штифты, поставьте боковые панели. Касание — 1, ИК — 4, центр — A (35 см), слева и справа — B и C (25 см). Сверьте стороны. Уведите провода от шестерён.
+**RU** · Вставьте верхние штифты в третьи боковые отверстия от края экрана. Закрепите панели парой синих 3L сквозь оба слоя стоек через одно отверстие. Подключите касание к 1, ИК к 4, центр к A (35 см), слева к B, справа к C (25 см). Уведите кабели от захвата.
 
-**DE** · Anzeige geneigt auf den oberen Stiften einpassen. Seitenflossen aufsetzen. Taster an 1, IR an 4, Mitte an A (35 cm), links und rechts an B und C (25 cm). Seiten prüfen. Kabel von den Zahnrädern fernhalten.
+**DE** · Obere Stifte in die dritten Seitenlöcher vom Displayende setzen. Seitenflossen mit je zwei blauen 3L durch beide Turmlagen befestigen, ein Loch dazwischen frei lassen. Taster an 1, IR an 4, Mitte an A (35 cm), links B und rechts C (25 cm). Leitungen von den Greifern fernhalten.
 
-1 × `95646` (15) · 1 × `64393` (15) · 2 × `2780` (0) · 1 × `64681` (15)
+1 × `95646` (15) · 1 × `64393` (15) · 4 × `6558` (1) · 1 × `64681` (15)
 
 ![SH3LL Game · 13](steps/sh3ll-game-reference-13.png)
 
@@ -296,13 +304,13 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 42–43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=42)
 
-**EN** · Lift both shafts through the red hubs. Fit the two 24t retainers on top. Keep both bars parallel. Before adding cups, turn each bar gently and check that ends and feet clear. Stop if they bind.
+**EN** · Feed the shafts through the hubs and retain with 24t wheels. Both bars start parallel. With cups off and fork open, turn one paddle slowly a half-turn with the other parked. Return to parallel before switching. Stop at resistance. Two moving paddles can collide.
 
-**NB** · Løft begge akslene gjennom de røde navene. Sett 24t-hjulene på toppen. Hold armene parallelle. Drei forsiktig uten kopper. Stopp hvis armene treffer hverandre eller føttene.
+**NB** · Før akslene gjennom navene og lås med 24t. Start med parallelle armer. Uten kopper og med åpen griper, drei én arm forsiktig en halv omdreining mens den andre står. Sett parallelt før bytte. Stopp ved motstand. To armer i bevegelse kan kollidere.
 
-**RU** · Поднимите обе оси через красные ступицы. Сверху поставьте по 24-зубому колесу. Оставьте планки параллельными. До установки стаканов осторожно поверните каждую. При касании планок или ножек остановитесь.
+**RU** · Проведите оси через ступицы и закрепите колёсами 24. Планки параллельны. Без стаканов, с открытым захватом, медленно поверните одну планку на пол-оборота, вторую удерживайте. Перед сменой восстановите параллельность. При сопротивлении остановитесь. Две движущиеся планки могут столкнуться.
 
-**DE** · Beide Achsen von unten durch die roten Naben führen. Oben die 24er aufsetzen. Balken parallel halten. Vor dem Aufstellen der Becher vorsichtig drehen. Bei Kontakt mit Füßen oder Balken anhalten.
+**DE** · Achsen durch die Naben führen und mit 24ern sichern. Balken parallel beginnen. Ohne Becher und mit offenem Greifer einen Schieber langsam eine halbe Umdrehung drehen, anderen stehen lassen. Vor dem Wechsel parallel ausrichten. Bei Widerstand stoppen. Zwei bewegte Schieber können aneinanderstoßen.
 
 2 × `3648b` (72)
 
@@ -312,13 +320,13 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [p. 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=43)
 
-**EN** · Press a black rim partway into each tyre. Leave the open side down. Place the three loose cups beside the paddles and the ball between the front bars. Lift a cup over the ball by hand and check it hides completely.
+**EN** · Press the rims into the tyres leaving about 1½ studs proud. Set the three cups open side down in line with the two hubs, six studs to either side of each. The ball starts outside. Try hiding it under a cup by hand and check the rim clears it.
 
-**NB** · Trykk en svart felg delvis inn i hvert dekk. La åpningen vende ned. Sett de tre løse koppene ved armene og ballen mellom tverrbjelkene foran. Prøv at en kopp skjuler ballen helt.
+**NB** · Press felgene i dekkene med ca. 1½ tapp synlig. Sett koppene med åpningen ned på linje med navene, seks tapper til hver side av hvert nav. Ballen starter utenfor. Skjul den for hånd og sjekk at felgen går klar.
 
-**RU** · Частично вставьте чёрный обод в каждую шину отверстием вниз. Поставьте три съёмных стакана у рычагов и шарик между передними планками. Проверьте, что стакан скрывает шарик целиком.
+**RU** · Вдавите ободы в шины, оставив выступ около 1½ модуля. Поставьте три стакана отверстием вниз в один ряд со ступицами, по шесть шагов с каждой стороны ступицы. Шарик сначала снаружи. Накройте вручную и проверьте зазор под ободом.
 
-**DE** · Je eine schwarze Felge teilweise in den Reifen drücken, Öffnung unten lassen. Drei lose Becher neben die Schieber stellen, Ball zwischen die vorderen Querbalken legen. Prüfe von Hand, ob ein Becher den Ball verdeckt.
+**DE** · Felgen etwa 1½ Raster über den Reifen stehen lassen. Drei Becher mit Öffnung unten in einer Reihe mit den Naben aufstellen, je sechs Raster zu beiden Seiten jeder Nabe. Ball zunächst außen lassen. Von Hand verdecken und Abstand zur Felge prüfen.
 
 3 × `44309` (0) · 3 × `56145` (0) · 1 × `54821` (4)
 
