@@ -81,6 +81,29 @@ module.exports = async function review({page, click, methods}) {
     for (const row of [{step:1,limit:500},{step:4,limit:100}]) {
       assert.ok(preview.includes(await page.evaluate(r => t('untilNotice',r),row)));
     }
+    const keyword = {en:'Add a wait', nb:'vent', de:'Warte', ru:'ожид'}[language];
+    const fast = 'while not robot.pressed(1):\n    level = robot.reflection(3)\nrobot.beep(523,.1)';
+    await page.fill('#code',fast);
+    await page.waitForFunction(word => !$('warning').hidden &&
+      $('warning').textContent.toLowerCase().includes(word.toLowerCase()),keyword);
+    const advice = await page.textContent('#warning');
+    // A warning must allow conversion, simulation and compilation in either view.
+    await click('blocks');
+    await click('compile');
+    assert.ok((await page.textContent('footer')).includes(advice));
+    await page.evaluate(() => { $('limit').value = 1; });
+    await click('simulate');
+    assert.ok((await page.textContent('#events')).includes(advice));
+    await page.evaluate(() => { $('limit').value = 60; });
+    await click('simulate');
+    assert.ok(await page.isVisible('footer.error'));
+    assert.ok(await page.isVisible('#warning'));
+    assert.ok((await page.textContent('#warning')).includes(advice));
+    await click('python');
+    await page.fill('#code','n = 0\nwhile not robot.pressed(1):\n    n += 1\n    robot.led("red")\n    robot.beep(440,.05)\n    robot.wait(.1)');
+    await click('compile');
+    assert.match(await page.textContent('footer'),/500/);
+    assert.equal(await page.isVisible('#warning'),false);
   }
   await page.evaluate(data => {
     localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
