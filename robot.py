@@ -1,6 +1,6 @@
 """Record a short sequence once, then run it live or save it on an EV3."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from functools import wraps
 from pathlib import Path
 
@@ -10,7 +10,8 @@ from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIE
                    command, condition_sensors, record)
 from methods import brick_method
 from motion import Drive as _Drive, Guard, motor_travel
-from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
+from outcomes import (FAULT_MS, GLOBAL_BYTES, MAGIC, MOTION_LIMIT, SENSOR_LIMIT, SUCCESS_MS,
+                      Result, loop_message)
 from panel import Panel, PanelCommands
 from rbf import Program
 from recording import MAX_ROWS, Recording
@@ -20,7 +21,7 @@ from sensors import BEACON, REFLECTION, SOURCES, TOUCH, Sensor
 
 
 MAX_STEPS = 100
-MAX_ITERATIONS = 100
+MAX_ITERATIONS = SENSOR_LIMIT
 SHORT_DRIVE_MS = 300  # Allow a margin for encoder polling.
 DRIVE_GRACE_MS = 500
 BRAKE_LIMIT_MS = 300
@@ -65,8 +66,9 @@ class _SensorWait:
     threshold: int
 
 
-_Action = (_Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
-           | SampleGroup | Panel | _BrakeAll | _RequireTarget | _Zero)
+_Stationary = (_Beep | _Wait | _SensorWait | Block | Marker | Assign | Log
+               | SampleGroup | Panel | _BrakeAll | _RequireTarget | _Zero)
+_Action = _Stationary | _Drive
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _ALL_OUTPUTS = sum(_PORTS.values())
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
@@ -121,6 +123,15 @@ class Robot(PanelCommands):
         if len(self._actions) >= MAX_STEPS:
             raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
         self._actions.append(action)
+
+    def _finish_loop(self, step: int) -> None:
+        # Commands and methods have expanded into one stream, including both
+        # arms and nested bodies. Every compiled drive waits for completion.
+        # Treat an unrecognized action as possible motion.
+        block = self._actions[step - 1]
+        if any(not isinstance(a, _Stationary) for a in self._actions[step:]):
+            self._actions[step - 1] = replace(block, driving=True, limit=min(block.limit, MOTION_LIMIT))
+        self._record(Marker("end", step))
 
     def _require_target(self):
         self._record(_RequireTarget())
@@ -390,10 +401,14 @@ class Robot(PanelCommands):
         if ports:
             # The final brake and the post-release fault check are exclusive.
             budget_ms += max(BRAKE_LIMIT_MS, RECHECK_MS * RECHECK_POLLS)
-        run_lesson(brick, image, ports, len(actions), budget_ms)
+        run_lesson(brick, image, ports, len(actions), budget_ms, loop_limits=self._loop_limits())
+
+    def _loop_limits(self):
+        return {i: a.limit for i, a in enumerate(self._actions, 1)
+                if isinstance(a, Block) and a.kind == "while"}
 
 
-def brick_lesson(function=None, *, robot=Robot, max_iterations=MAX_ITERATIONS, **settings):
+def brick_lesson(function=None, *, robot=Robot, max_iterations=MOTION_LIMIT, **settings):
     """Build a fresh recorder of the selected class with the supplied settings."""
     if not isinstance(robot, type) or not issubclass(robot, Robot):
         raise TypeError("robot must be a Robot class")
@@ -470,7 +485,7 @@ def _reads(action):
 def _budget(actions) -> int:
     """Count both arms and all possible iterations, including the final while test."""
     total = calls = drives = 0
-    repeats = fixed_repeats = 1
+    repeats = fixed_repeats = fixed_or_driving = 1
     columns = None
     rows = 0
     for action in actions:
@@ -478,8 +493,14 @@ def _budget(actions) -> int:
         if isinstance(action, Block):
             if action.limit:
                 repeats *= action.limit
-                if repeats > MAX_ITERATIONS:
-                    raise ValueError(f"nested loops exceed {MAX_ITERATIONS} iterations")
+                # A sensor wait inside a drive loop gets its own budget on
+                # each entry. Charge every visit to the live deadline below.
+                if action.driving or action.kind == "for":
+                    fixed_or_driving *= action.limit
+                    if fixed_or_driving > MOTION_LIMIT:
+                        raise ValueError(f"nested fixed or driving loops exceed {MOTION_LIMIT} iterations")
+                if repeats // fixed_or_driving > SENSOR_LIMIT:
+                    raise ValueError(f"nested non-driving while loops exceed {SENSOR_LIMIT} iterations")
             if action.kind == "for":
                 fixed_repeats *= action.limit
             if action.kind == "while":
@@ -488,6 +509,8 @@ def _budget(actions) -> int:
             if action.kind == "end":
                 block = actions[action.start - 1]
                 repeats //= block.limit or 1
+                if block.driving or block.kind == "for":
+                    fixed_or_driving //= block.limit
                 if block.kind == "for":
                     fixed_repeats //= block.limit
         else:
@@ -525,6 +548,8 @@ def _duration(action: _Action) -> int:
 
 
 def _describe(action: _Action) -> str:
+    if isinstance(action, Block) and action.kind == "while":
+        return f"{action.text} (limit {action.limit}). If still true, {loop_message(action.limit)}"
     if isinstance(action, _Zero):
         return f"Zero encoder on {'ABCD'[action.port.bit_length() - 1]} in this lesson"
     if isinstance(action, (Assign, Block, SampleGroup, Panel, _BrakeAll, _RequireTarget)):
@@ -597,14 +622,31 @@ def _compile(actions: tuple[_Action, ...]) -> bytes:
     return program.finish()
 
 
+def _counter_widths(actions):
+    """Reserve one aligned slot per nesting depth, sized for the widest sibling."""
+    widths = []
+    depth = 0
+    for action in actions:
+        if isinstance(action, Block) and action.limit:
+            if depth == len(widths):
+                widths.append(1)
+            if action.limit > 127:
+                widths[depth] = 4
+            depth += 1
+        elif isinstance(action, Marker) and action.kind == "end" and actions[action.start - 1].limit:
+            depth -= 1
+    return widths
+
+
 class _Lesson:
     """One thread with shared scratch space and one exit per distinct fault."""
 
     def __init__(self, actions: tuple[_Action, ...]):
         p = self.p = Program()
-        self.faults: dict[tuple[Result, int], str] = {}
+        self.faults: dict[tuple[Result, int, int | None], str] = {}
         self.loops = []
         self.counters = []
+        self.widths = _counter_widths(actions)
         sensors = any(isinstance(a, _SensorWait) or any(_reads(a)) for a in actions)
         if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
@@ -646,10 +688,10 @@ class _Lesson:
         log = next((a for a in actions if isinstance(a, Log)), None)
         self.recording = Recording(p, log.columns) if log else None
 
-    def fault(self, code: Result, port: int = 0) -> str:
+    def fault(self, code: Result, port: int = 0, *, limit: int | None = None) -> str:
         if not code.valid_port(port):
             raise ValueError(f"invalid port {port} for {code.name}")
-        return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
+        return self.faults.setdefault((code, port, limit), f"fault_{code.name}_{port}_{limit}")
 
     def emit_step(self, step: int, action: _Action) -> None:
         if isinstance(action, Marker):
@@ -691,11 +733,12 @@ class _Lesson:
     def block(self, step: int, action: Block) -> None:
         p = self.p
         if action.limit:
+            width = self.widths[len(self.loops)]
             if len(self.loops) == len(self.counters):
-                self.counters.append(p.local())
+                self.counters.append(p.local(width))
             counter = self.counters[len(self.loops)]
             self.loops.append((step, action.kind, counter))
-            p.emit(ev.opMove8_8, action.limit, counter)
+            p.emit(ev.opMove32_32 if width == 4 else ev.opMove8_8, action.limit, counter)
             p.label(f"check_{step}")
         p.emit(ev.opMove8_8, step, ev.GVX(1))
         if action.condition is not None:
@@ -704,7 +747,11 @@ class _Lesson:
             p.label(f"body_{step}")
             if action.kind == "while":
                 # At the limit, allow a final false test to exit normally.
-                p.jump(ev.opJr_False, self.fault(Result.LOOP_LIMIT), counter)
+                exhausted = self.fault(Result.LOOP_LIMIT, limit=action.limit)
+                if width == 4:
+                    p.jump(ev.opJr_Eq32, exhausted, counter, 0)
+                else:
+                    p.jump(ev.opJr_False, exhausted, counter)
 
     def marker(self, step: int, action: Marker) -> None:
         p, start = self.p, action.start
@@ -714,12 +761,13 @@ class _Lesson:
         elif action.kind == "end":
             if self.loops and self.loops[-1][0] == start:
                 _, kind, counter = self.loops.pop()
+                wide = self.widths[len(self.loops)] == 4
                 p.label(f"next_{start}")
-                p.emit(ev.opSub8, counter, 1, counter)
+                p.emit(ev.opSub32 if wide else ev.opSub8, counter, 1, counter)
                 if kind == "while":
                     p.jump(ev.opJr, f"check_{start}")
                 else:
-                    p.jump(ev.opJr_Gt8, f"check_{start}", counter, 0)
+                    p.jump(ev.opJr_Gt32 if wide else ev.opJr_Gt8, f"check_{start}", counter, 0)
             # Both arms reach a numbered join, even at the end of the lesson.
             p.label(f"end_{start}")
         p.emit(ev.opMove8_8, step, ev.GVX(1))
@@ -1056,7 +1104,7 @@ class _Lesson:
         for port in self.rechecks[1 << (number - 1)]:
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
                    self.device, self.mode)
-            lost = self.faults[Result.LOST_MOTOR, port.bit_length()]
+            lost = self.faults[Result.LOST_MOTOR, port.bit_length(), None]
             p.jump(ev.opJr_Neq8, lost + "_released", self.device, self.kinds.get(port, self.kind))
         p.emit(ev.opSub8, self.busy, 1, self.busy)
         p.jump(ev.opJr_Gt8, retry, self.busy, 0)
@@ -1072,7 +1120,7 @@ class _Lesson:
         p.wait(SUCCESS_MS)
         if self.faults:
             p.jump(ev.opJr, "end")
-            for (code, port), label in self.faults.items():
+            for (code, port, limit), label in self.faults.items():
                 p.label(label)
                 self.release()
                 if code == Result.LOST_MOTOR:
@@ -1081,7 +1129,7 @@ class _Lesson:
                     self.recheck_ports(label, port)
                 p.emit(ev.opMove8_8, port, ev.GVX(2))
                 p.emit(ev.opMove8_8, code, ev.GVX(3))
-                message = code.message(port).encode("ascii")
+                message = code.message(port, limit=limit).encode("ascii")
                 p.emit(ev.opUI_Draw, ev.CLEAN)
                 p.emit(ev.opUI_Draw, ev.TEXT, 1, 2, 40, b"\x80" + message + b"\0")
                 p.emit(ev.opUI_Draw, ev.UPDATE)

@@ -153,7 +153,7 @@ class _Deadline(TimeoutError):
 
 
 def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
-             cancelled: Callable[[], bool]) -> None:
+             cancelled: Callable[[], bool], *, loop_limits=None) -> None:
     terminal = None
     while True:
         if cancelled():
@@ -168,7 +168,8 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
                 raise RuntimeError("completion unconfirmed (Back or missed result)")
             step, port, outcome = terminal
             if outcome != Result.DONE:
-                raise RuntimeError(f"step {step}: {outcome.message(port)}")
+                limit = loop_limits.get(step) if loop_limits else None
+                raise RuntimeError(f"step {step}: {outcome.message(port, limit=limit)}")
             if ports:
                 wait_idle(brick, ports)
             return
@@ -188,15 +189,15 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
 
 
 def run_lesson(brick: ev.FileSystem, image: bytes, ports: tuple[int, ...],
-               steps: int, budget_ms: int) -> None:
+               steps: int, budget_ms: int, *, loop_limits=None) -> None:
     _check_timeout(brick)
     wait_idle(brick, ())
     path = transfer(brick, "Lesson", image)
-    run_verified(brick, path, len(image), ports, steps, budget_ms)
+    run_verified(brick, path, len(image), ports, steps, budget_ms, loop_limits=loop_limits)
 
 
 def run_verified(brick: ev.FileSystem, path: str, size: int, ports: tuple[int, ...],
-                 steps: int, budget_ms: int) -> None:
+                 steps: int, budget_ms: int, *, loop_limits=None) -> None:
     """Start a file the caller has just verified, with its motion checks applied."""
     _check_timeout(brick)
     timeout = (budget_ms + 100 * steps) / 1000 * 1.2 + 5
@@ -206,7 +207,7 @@ def run_verified(brick: ev.FileSystem, path: str, size: int, ports: tuple[int, .
         # deliberate interruption or a monitor decision on a healthy link.
         try:
             start_once(brick, path, size, cancelled=cancelled)
-            _monitor(brick, ports, steps, time.monotonic() + timeout, cancelled)
+            _monitor(brick, ports, steps, time.monotonic() + timeout, cancelled, loop_limits=loop_limits)
         except (KeyboardInterrupt, _Deadline, _InvalidResult) as cause:
             reason = "cancelled" if isinstance(cause, KeyboardInterrupt) else str(cause)
             error_type = TimeoutError if isinstance(cause, _Deadline) else RuntimeError

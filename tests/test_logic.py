@@ -305,9 +305,9 @@ class Conditions(unittest.TestCase):
         inputs = {1: (16, [100] * 101)}
         events = trace(robot.compile(), inputs=inputs)
         self.assertEqual(sum(e[0] == "sync" for e in events), 100)
-        self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Loop limit reached"),
+        self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Loop limit hit (100)"),
                                        ("tone", 20, 262, 400), ("wait", 2000)])
-        with self.assertRaisesRegex(RuntimeError, "step 1: Loop limit reached"):
+        with self.assertRaisesRegex(RuntimeError, r"step 1: Loop limit hit \(100\)"):
             run_both(robot, mask=6, inputs=inputs)
         robot.drive(0.3)
         with self.assertRaisesRegex(ValueError, "100 drive calls"):
@@ -331,9 +331,9 @@ class Conditions(unittest.TestCase):
         events = trace(robot.compile(), reply=result, samples=[0, 0, 0])
         self.assertEqual(list(result), [73, 1, 0, 11])
         self.assertEqual(sum(e[0] == "sync" for e in events), 2)
-        self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Loop limit reached"),
+        self.assertEqual(events[-4:], [("stop", 0, 6, 0), ("text", "Loop limit hit (2)"),
                                        ("tone", 20, 262, 400), ("wait", 2000)])
-        with self.assertRaisesRegex(RuntimeError, "step 1: Loop limit reached"):
+        with self.assertRaisesRegex(RuntimeError, r"step 1: Loop limit hit \(2\)"):
             run_both(robot, mask=6)
         with self.assertRaisesRegex(RuntimeError, "step 1: No touch on port 1"):
             run_both(robot, mask=6, sensor=[16, 126], samples=[0])
@@ -388,7 +388,7 @@ class Conditions(unittest.TestCase):
                 continue
             r.beep()
 
-        with self.assertRaisesRegex(RuntimeError, "Loop limit reached"):
+        with self.assertRaisesRegex(RuntimeError, r"Loop limit hit \(2\)"):
             run_both(check(), samples=[100] * 3)
 
     def test_nested_loop_limits_and_late_edits(self, _sleep):
@@ -416,7 +416,7 @@ class Conditions(unittest.TestCase):
             deep()
         with self.assertRaisesRegex(ValueError, "100 iterations"):
             product()
-        for limit in [True, 0, 101, 1.5]:
+        for limit in [True, 0, 501, 1.5]:
             with self.assertRaisesRegex(ValueError, "max_iterations"):
                 brick_lesson(max_iterations=limit)
         robot = full()

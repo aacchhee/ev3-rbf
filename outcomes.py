@@ -8,6 +8,13 @@ MAGIC = 73
 GLOBAL_BYTES = 4
 SUCCESS_MS = 800
 FAULT_MS = 2000
+MOTION_LIMIT = 100
+SENSOR_LIMIT = 500
+
+
+def loop_message(limit: int) -> str:
+    """Keep the number and English wording identical on the LCD and hosts."""
+    return f"Loop limit hit ({limit})"
 
 
 class Result(IntEnum):
@@ -38,7 +45,7 @@ class Result(IntEnum):
             return 1 <= port <= 4
         return port == 0
 
-    def message(self, port: int) -> str:
+    def message(self, port: int, *, limit: int | None = None) -> str:
         """ASCII text that fits one line of the brick display."""
         if self in (Result.NO_MOTOR, Result.LOST_MOTOR, Result.NO_ROTATION):
             motor = "ABCD"[port - 1]
@@ -48,7 +55,7 @@ class Result(IntEnum):
         return {
             Result.MIXED: "Motor types differ",
             Result.DEADLINE: "Drive deadline",
-            Result.LOOP_LIMIT: "Loop limit reached",
+            Result.LOOP_LIMIT: loop_message(limit) if limit is not None else "Loop limit reached",
             Result.TARGET: "Target not reached",
             Result.SCREEN: "Outside screen",
             Result.MATH: "Arithmetic error",

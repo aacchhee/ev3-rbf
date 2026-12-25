@@ -57,14 +57,30 @@ module.exports = async function review({page, click, methods}) {
 
   await click('python');
   await page.fill('#code','while not robot.pressed(1):\n    robot.wait(0.1)\nrobot.beep(523, 0.1)');
-  await page.evaluate(() => { $('limit').value = 20; });
-  await click('compile');
-  const compiled = await page.textContent('footer');
-  if (!/100/.test(compiled)) failures.push('No repeat-until warning: '+compiled);
-  await click('simulate');
-  const result = await page.textContent('footer');
-  if (!await page.isVisible('footer.error') || !/100/.test(result)) {
-    failures.push('No repeat-until fault: '+result);
+  await page.evaluate(() => { $('limit').value = 60; });
+  for (const language of ['nb','de','ru','en']) {
+    await page.selectOption('#language',language);
+    await page.waitForFunction(() => !busy);
+    for (const [body,limit] of [['robot.wait(0.1)',500],['robot.move("forward",0.02,"seconds")',100]]) {
+      await page.fill('#code','while not robot.pressed(1):\n    '+body+'\nrobot.beep(523, 0.1)');
+      await click('compile');
+      const compiled = await page.textContent('footer');
+      assert.ok(compiled.includes(await page.evaluate(limit => t('untilNotice',{step:1,limit}),limit)),compiled);
+      assert.ok(compiled.includes(String(limit)));
+      await click('simulate');
+      assert.ok(await page.isVisible('footer.error'));
+      const result = await page.textContent('footer');
+      assert.equal(result,await page.evaluate(limit => t('untilFault',{limit}),limit));
+      assert.ok(result.includes(String(limit)));
+      if (language === 'en') assert.equal(result,'Loop limit hit ('+limit+')');
+    }
+    await page.fill('#code','while not robot.pressed(1):\n    robot.wait(.01)\n'+
+      'while not robot.pressed(2):\n    robot.move("forward",.05,"seconds")');
+    await click('compile');
+    const preview = await page.textContent('footer');
+    for (const row of [{step:1,limit:500},{step:4,limit:100}]) {
+      assert.ok(preview.includes(await page.evaluate(r => t('untilNotice',r),row)));
+    }
   }
   await page.evaluate(data => {
     localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));

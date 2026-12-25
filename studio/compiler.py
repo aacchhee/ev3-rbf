@@ -3,9 +3,11 @@
 import ast
 
 from logic import _Recorder
+from outcomes import SENSOR_LIMIT
 from robot import Robot
 
-from .language import UNTIL_LIMIT, render, validate
+from .language import render, validate
+from .loops import until_limits
 from .machine import SOUNDS, COLORS
 
 # opUI_Button IDs differ from Classroom's numeric button reporter.
@@ -23,6 +25,8 @@ def build(program):
     wheels, speed, volume = "BC", 50, 100
     motor = dict.fromkeys("ABCD", 75)
     used = False
+    limits = until_limits(program)
+    ordered = []
 
     def lower(blocks, depth=0):
         nonlocal wheels, speed, volume, used
@@ -32,6 +36,7 @@ def build(program):
             if op in ("repeat", "if", "if_else", "until"):
                 header = render(block).splitlines()[0]
                 if op == "until":
+                    ordered.append(limits[id(block)])
                     header = f"while not ({render(a[0])}):"
                 lines.append(header)
                 lines.extend("    " + x for x in lower(block["body"], depth + 1))
@@ -101,9 +106,13 @@ def build(program):
     source = "\n".join(lower(program[0]["body"]))
     # Only generated statements go to the existing validator. Never eval student code.
     tree = ast.parse(source)
+    # lower() emits headers in source order, including both arms of each if.
+    loops = sorted((n for n in ast.walk(tree) if isinstance(n, ast.While)), key=lambda n: n.lineno)
+    for loop, limit in zip(loops, ordered, strict=True):
+        loop.brick_limit = limit
     tree = ast.fix_missing_locations(Reports().visit(tree))
     out = Robot(wheels)
-    _Recorder(out, "robot", UNTIL_LIMIT, 1).statements(tree.body)
+    _Recorder(out, "robot", SENSOR_LIMIT, 1).statements(tree.body)
     out.compile()
     return out
 

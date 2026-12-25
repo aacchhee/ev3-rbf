@@ -327,5 +327,5 @@ ui:
   langChanged: "Språket er endret. Python-koden er uendret."
   disabledBlock: "Arbeidsområdet inneholder en deaktivert kloss. Ingenting ble kjørt eller eksportert. Sjekk de grå klossene før du fjerner dem."
   blockComment: "Kommentarer på klosser kan ikke eksporteres. Kopier notatene før du fjerner dem. Arbeidsområdet er uendret."
-  untilNotice: "Gjenta til stopper leksjonen hvis vilkåret fortsatt er usant etter {limit} runder."
-  untilFault: "Leksjonen stoppet. Vilkåret i «gjenta til» var fortsatt usant etter {limit} runder."
+  untilNotice: "Trinn {step} · «Gjenta til» stopper leksjonen hvis vilkåret fortsatt er usant etter {limit} runder."
+  untilFault: "Løkkegrensen er nådd ({limit})"

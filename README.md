@@ -159,10 +159,17 @@ reading that stays invalid stops the lesson with a diagnostic.
 - Use `if`, `elif`, `else`, `and`, `or`, `not`, `break` and `continue`.
   Compare `robot.reflection(3)` with an integer percentage using
   `<`, `<=`, `==`, `!=`, `>=` or `>`.
-- `for _ in range(3)` repeats a block three times. `while` checks before
-  each pass. The default is **100 passes**. If the condition is still true
-  after the last pass, the lesson stops with “Loop limit reached”.
-  Use `@brick_lesson(max_iterations=20)` for a shorter limit.
+- `for _ in range(3)` repeats a block three times. Fixed counts stay at 1–100.
+  A Python `while` checks before each pass and defaults to **100 passes**.
+  Use `@brick_lesson(max_iterations=500)` to allow more time to wait for
+  input. With a 0.1 s wait per round, 500 rounds give a student about
+  50 seconds to press a button. See [Brick Studio](STUDIO.md) for blocks.
+- Choose an integer from 1 to 500. A smaller lesson or `@brick_method`
+  limit wins. A loop that could move a motor always gets at most 100
+  rounds, even if the move is in a method or a branch. This preserves
+  the existing motion budget. After the final allowed round, the condition
+  gets one last check. If it is still true, the lesson stops and displays
+  the actual limit, for example “Loop limit hit (500)”.
 - Keep decorated lessons in readable `.py` files. Use integer variables
   and calculations for decisions and `drive()` parameters. Use
   `show("Heading", angle)` to display a named value, or

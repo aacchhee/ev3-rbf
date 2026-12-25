@@ -265,7 +265,8 @@ async function start() {
   $('compile').onclick = action(async () => {
     const result = await send('compile',active());
     const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
-    status(result.untilLimit ? summary+' · '+t('untilNotice',{limit:result.untilLimit}) : summary);
+    const notices = result.untilLimits.map(row => t('untilNotice',row));
+    status([summary,...notices].join(' · '));
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile) {

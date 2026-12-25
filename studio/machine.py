@@ -4,7 +4,10 @@ import math
 import operator
 import random
 
-from .language import UNTIL_LIMIT, parameters, validate
+from outcomes import MOTION_LIMIT, loop_message
+
+from .language import parameters, validate
+from .loops import until_limits
 
 BUTTONS = ("none", "left", "center", "right", "up", "down")
 COLORS = ("none", "black", "blue", "green", "yellow", "red", "white", "brown")
@@ -137,10 +140,15 @@ class Simulator:
 class UntilLimitError(ValueError):
     """The repeat-until condition was still false after the final allowed round."""
 
+    def __init__(self, limit):
+        self.limit = limit
+        super().__init__(loop_message(limit))
+
 
 class Machine:
     def __init__(self, program, device, seed=None):
         self.program = validate(program)
+        self.limits = until_limits(self.program)
         self.device, self.rng = device, random.Random(seed)
         self.variables, self.lists, self.zeros, self.levels = {}, {}, {}, {}
         self.motor_speed = dict.fromkeys("ABCD", 75)
@@ -376,14 +384,16 @@ class Machine:
                 yield from self.execute(b["body"] if a[0] else b.get("otherwise", []), env, depth + 1)
             elif op in ("repeat", "forever", "until"):
                 count = integer(a[0], 0, 100000) if op == "repeat" else None
-                remaining = UNTIL_LIMIT
+                if op == "until":
+                    limit = MOTION_LIMIT if self.device.running else self.limits[id(b)]
+                    remaining = limit
                 while count is None or count > 0:
                     if op == "until":
                         # The VM still tests the condition after the last permitted iteration.
                         if self.condition(b, env):
                             break
                         if remaining == 0:
-                            raise UntilLimitError(f"Repeat until reached its limit of {UNTIL_LIMIT} iterations")
+                            raise UntilLimitError(limit)
                         remaining -= 1
                     started = self.device.now
                     yield from self.execute(b["body"], env, depth + 1)
