@@ -82,13 +82,13 @@ Damien Kee · [Original](https://damienkee.com/blog/domabot-classroom-robot-desi
 
 [7](https://damienkee.com/img/storage/domabot/web_domabot7.jpg) · [8](https://damienkee.com/img/storage/domabot/web_domabot8.jpg)
 
-**EN** · Press the black block across both blue ends. With the base upright, slide a 5L axle down through a bush, the centre hole, yellow half-bush, bush and grey elbow. The free round bore trails behind. Check swivel play.
+**EN** · Push the black block onto both blue crosses. Upright, feed a 5L axle down through the top bush, round centre, lower bush, yellow half bush and grey elbow. Point the round elbow hole back. Ease the top bush up a hair so the spindle turns freely.
 
-**NB** · Trykk den svarte blokken over begge blå ender. Snu tilbake. Før en 5L-aksel ned gjennom bøssing, midthull, gul halvbøssing, bøssing og grå vinkel. Det runde hullet peker bakover. Sjekk at vinkelen svinger.
+**NB** · Skyv den svarte blokken på de to blå kryssene. Snu rett vei og før en 5L-aksel ned gjennom øvre bøssing, rundt midthull, nedre bøssing, gul halvbøssing og grå vinkel. La rundhullet peke bakover. Løft øvre bøssing litt så akselen svinger fritt.
 
-**RU** · Наденьте чёрный блок на синие концы. Поставьте основание прямо. Проведите ось 5L вниз через втулку, середину блока, жёлтую полувтулку, втулку и серый уголок. Свободное отверстие сзади. Проверьте поворот.
+**RU** · Наденьте чёрный блок на синие крестовины. Поставьте модель прямо. Проведите ось 5L вниз через верхнюю втулку, круглое отверстие в центре, вторую втулку, жёлтую полувтулку и серый уголок. Круглое отверстие уголка направьте назад. Чуть поднимите верхнюю втулку для свободного вращения.
 
-**DE** · Drücke den schwarzen Block über beide blauen Enden. Stelle das Modell aufrecht. Führe eine 5L-Achse nach unten durch Buchse, Mittelloch, gelbe Halbbuchse, Buchse und grauen Winkel. Das freie Rundloch sitzt hinten. Prüfe das Schwenkspiel.
+**DE** · Drücke den schwarzen Block auf beide blauen Kreuze. Stelle das Modell aufrecht. Führe die 5L-Achse durch obere Buchse, rundes Mittelloch, untere Buchse, gelbe Halbbuchse und grauen Winkel. Rundloch nach hinten. Hebe die obere Buchse leicht an, bis die Achse frei dreht.
 
 1 × `32184` (0) · 1 × `32073` (71) · 2 × `3713` (71) · 1 × `32123b` (14) · 1 × `6536` (71)
 
@@ -98,13 +98,13 @@ Damien Kee · [Original](https://damienkee.com/blog/domabot-classroom-robot-desi
 
 [9](https://damienkee.com/img/storage/domabot/web_domabot9.jpg)
 
-**EN** · Centre a 5L axle across the elbow and slide a pulley on each side. Leave a hairline gap. Turn the pair together and check the axle ends clear the beam through a full swivel.
+**EN** · Centre a second 5L axle across the elbow. Slide a pulley on each side, leaving about a paper thickness of play at each face. Both turn on the same axle. Turn the fork through 360° and check the rims miss the beam and bushes.
 
-**NB** · Sentrer en 5L-aksel gjennom vinkelen og skyv på et trinsehjul fra hver side. La det være litt slark. Drei paret og sjekk at akselen går klar av bjelken hele veien rundt.
+**NB** · Sett en ny 5L-aksel midt gjennom vinkelen. Skyv på en remskive fra hver side med omtrent en papirtykkelse klaring. Begge går på samme aksel. Sving gaffelen 360° og sjekk at skivene går klar av bjelken og bøssingene.
 
-**RU** · Отцентрируйте ось 5L поперёк уголка. Наденьте по шкиву с каждой стороны с малым зазором. Прокрутите пару и проверьте, что при развороте концы оси не задевают балку.
+**RU** · По центру уголка вставьте поперечную ось 5L. С обеих сторон наденьте шкивы, оставив зазор примерно с лист бумаги. Оба вращаются на общей оси. Поверните вилку на 360° и проверьте зазор до балки и втулок.
 
-**DE** · Zentriere eine 5L-Achse quer durch den Winkel. Schiebe von beiden Seiten je eine Riemenscheibe mit etwas Spiel auf. Drehe das Paar und prüfe beim Schwenken den Abstand der Achsenden zum Balken.
+**DE** · Zentriere eine zweite 5L-Achse quer durch den Winkel. Schiebe auf jeder Seite eine Riemenscheibe mit etwa einer Papierstärke Spiel auf. Beide drehen auf derselben Achse. Schwenke die Gabel um 360° und prüfe den Abstand zu Balken und Buchsen.
 
 1 × `32073` (71) · 2 × `4185a` (71)
 
@@ -114,13 +114,13 @@ Damien Kee · [Original](https://damienkee.com/blog/domabot-classroom-robot-desi
 
 [10](https://damienkee.com/img/storage/domabot/web_domabot10.jpg) · [11](https://damienkee.com/img/storage/domabot/web_domabot11.jpg) · [12](https://damienkee.com/img/storage/domabot/web_domabot12.jpg)
 
-**EN** · Push a 6L axle into each orange hub from outside, flush inside. Follow with one bush per side. Seat both knobby tyres on their rims and slide on until the inner hubs touch the bushes. Check equal gaps.
+**EN** · Insert a 6L axle from outside each orange hub, flush inside. Add a grey bush. Press the knobby tyres onto their rims. Push the recessed rims on, deep face out, up to the bushes. Check 1L of axle remains past the central sleeve. Hand-turn both wheels.
 
-**NB** · Før en 6L-aksel utenfra inn i hvert oransje nav til enden flukter på innsiden. Sett på én bøssing per side. Press knastedekkene på felgene og skyv dem inn mot bøssingene. Sjekk like avstander.
+**NB** · Skyv en 6L-aksel utenfra gjennom hvert oransje nav, i flukt på innsiden. Sett på en grå bøssing. Press knastedekkene på felgene. Skyv felgene inn mot bøssingene med den dype siden ut. Sjekk at 1L aksel står utenfor navhylsen. Drei begge hjul for hånd.
 
-**RU** · Вставьте оси 6L снаружи в оранжевые ступицы заподлицо с внутренней стороной. Добавьте по втулке. Натяните шины с протектором на диски и сдвиньте до втулок. Сравните зазоры.
+**RU** · Вставьте по оси 6L снаружи в оранжевые ступицы заподлицо изнутри. Добавьте по серой втулке. Натяните шины с протектором. Надвиньте обода глубокой стороной наружу до втулок. За центральной гильзой должен остаться конец оси 1L. Прокрутите оба колеса.
 
-**DE** · Schiebe je eine 6L-Achse von außen innen bündig in die orange Nabe. Setze je eine Buchse auf. Ziehe die Stollenreifen auf die Felgen und schiebe die Räder bis an die Buchsen. Prüfe gleiche Abstände.
+**DE** · Schiebe je eine 6L-Achse von außen innen bündig in die orange Nabe. Setze graue Buchsen auf. Ziehe die Stollenreifen auf. Schiebe die Felgen mit der tiefen Seite nach außen an die Buchsen. Hinter der mittleren Hülse soll 1L Achse frei bleiben. Drehe beide Räder von Hand.
 
 2 × `3706` (0) · 2 × `3713` (71) · 2 × `56145` (71) · 2 × `55976` (0)
 
@@ -164,13 +164,13 @@ Damien Kee · [Original](https://damienkee.com/blog/domabot-classroom-robot-desi
 
 [17](https://damienkee.com/img/storage/domabot/web_domabot17.jpg) · [18](https://damienkee.com/img/storage/domabot/web_domabot18.jpg)
 
-**EN** · Lower a bush then the twin-hole block over the shaft, holes forward in a vertical pair. Put both black pins in from the centre side. Trial-fit the height so the sensor will clear the floor.
+**EN** · Lower the bush and then the twin-hole block all the way down the post. Both round holes sit forward in a vertical pair. From the centre side press one black pin into each. Check the post projects 1L below the angle and ends flush at the top.
 
-**NB** · Senk en bøssing og så blokken med doble hull på akselen. Hullene sitter loddrett foran. Sett begge svarte pinner inn fra midtsiden. Prøv høyden så sensoren går klar av gulvet.
+**NB** · Senk bøssingen og deretter blokken med to hull helt ned på stangen. Rundhullene sitter loddrett foran. Trykk inn en svart pinne i hvert fra midtsiden. Sjekk at stangen stikker 1L under vinkelen og ender i flukt oppe.
 
-**RU** · Опустите втулку и блок на ось. Пара отверстий впереди, одно над другим. Вставьте оба чёрных штифта со стороны центра. Проверьте высоту для зазора под датчиком.
+**RU** · Опустите втулку и затем двойной блок по стойке до упора. Круглые отверстия расположены вертикально спереди. Вставьте по чёрному штифту со стороны центра. Стойка должна выступать на 1L под уголком и быть заподлицо сверху.
 
-**DE** · Schiebe Buchse und Doppelblock von oben auf. Beide Löcher liegen vorne übereinander. Stecke beide schwarzen Stifte von der Mitte aus ein. Prüfe die Höhe für Bodenfreiheit am Sensor.
+**DE** · Schiebe Buchse und Doppelblock ganz unten auf den Pfosten. Beide Rundlöcher liegen übereinander vorn. Stecke je einen schwarzen Stift von der Mitte aus ein. Der Pfosten ragt 1L unten aus dem Winkel und schließt oben bündig ab.
 
 1 × `3713` (71) · 1 × `32291` (72) · 2 × `2780` (0)
 
@@ -180,13 +180,13 @@ Damien Kee · [Original](https://damienkee.com/blog/domabot-classroom-robot-desi
 
 [19](https://damienkee.com/img/storage/domabot/web_domabot19.jpg)
 
-**EN** · Clip the NXT light sensor sideways onto the pins, lens down. Check that it clears the table. Suggested NXT leads from behind, left B and right C. Loop light to 3, sound to 2 and ultrasound to 4 above the wheels. The software touch option on 1 is separate.
+**EN** · Clip the NXT light sensor onto the pins using its socket-side and middle holes. Leave the hole nearest the downward lens open. Check for a floor gap while turning the caster around. Suggested NXT leads from behind, left B and right C. Loop light to 3, sound to 2 and ultrasound to 4 above the wheels. The software touch option on 1 is separate.
 
-**NB** · Klikk NXT-lyssensoren sidelengs på pinnene med linsen ned. Sjekk klaring til bordet. Foreslåtte NXT-kabler sett bakfra, venstre B og høyre C. Før lys til 3, lyd til 2 og ultralyd til 4 over hjulene. Berøring på 1 i programmet er et eget valg.
+**NB** · Fest NXT-lyssensoren til pinnene i hullet ved kontakten og midthullet. La hullet nærmest linsen stå åpent. Sjekk gulvklaring med linsen ned mens du svinger bakhjulet. Foreslåtte NXT-kabler sett bakfra, venstre B og høyre C. Før lys til 3, lyd til 2 og ultralyd til 4 over hjulene. Berøring på 1 i programmet er et eget valg.
 
-**RU** · Защёлкните сбоку датчик освещённости NXT линзой вниз. Проверьте зазор над столом. Предлагаемое подключение сзади — левый B, правый C. Над колёсами проложите кабели света к 3, звука к 2, ультразвука к 4. Касание на 1 относится к отдельному варианту программы.
+**RU** · Наденьте датчик освещённости NXT на штифты отверстиями у разъёма и в центре. Оставьте открытым отверстие у линзы. Линза направлена вниз. Проверьте зазор до пола при развороте задней опоры. Предлагаемое подключение сзади — левый B, правый C. Над колёсами проложите кабели света к 3, звука к 2, ультразвука к 4. Касание на 1 относится к отдельному варианту программы.
 
-**DE** · Klicke den NXT-Lichtsensor seitlich auf, Linse nach unten. Prüfe den Abstand zum Tisch. Vorgeschlagene Kabel von hinten gesehen, links B und rechts C. Führe Licht zu 3, Schall zu 2 und Ultraschall zu 4 über den Rädern. Der Taster an 1 gehört zur separaten Softwarevariante.
+**DE** · Stecke den NXT-Lichtsensor mit dem Loch am Anschluss und dem mittleren Loch auf die Stifte. Das Loch an der nach unten gerichteten Linse bleibt frei. Prüfe beim Schwenken der Rolle den Bodenabstand. Vorgeschlagene Kabel von hinten gesehen, links B und rechts C. Führe Licht zu 3, Schall zu 2 und Ultraschall zu 4 über den Rädern. Der Taster an 1 gehört zur separaten Softwarevariante.
 
 1 × `55969` (15)
 

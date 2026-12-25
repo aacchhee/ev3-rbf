@@ -29,28 +29,28 @@
 1 1 -20 -10 -170 0 0 1 0 1 0 -1 0 0 43093.dat
 1 1 20 -10 -170 0 0 1 0 1 0 -1 0 0 43093.dat
 0 STEP
-0 // Press the black block across both blue ends. With the base upright, slide a 5L axle down through a bush, the centre hole, yellow half-bush, bush and grey elbow. The free round bore trails behind. Check swivel play.
+0 // Push the black block onto both blue crosses. Upright, feed a 5L axle down through the top bush, round centre, lower bush, yellow half bush and grey elbow. Point the round elbow hole back. Ease the top bush up a hair so the spindle turns freely.
 1 0 0 -10 -180 0 1 0 0 0 1 1 0 0 32184.dat
 1 71 0 0 -180 0 -1 0 1 0 0 0 0 1 32073.dat
-1 71 0 -30 -180 1 0 0 0 0 1 0 -1 0 3713.dat
-1 71 0 20 -180 1 0 0 0 0 1 0 -1 0 3713.dat
-1 14 0 5 -180 1 0 0 0 0 1 0 -1 0 32123b.dat
+1 71 0 -31 -180 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 0 10 -180 1 0 0 0 0 1 0 -1 0 3713.dat
+1 14 0 25 -180 1 0 0 0 0 1 0 -1 0 32123b.dat
 1 71 0 40 -180 0 0 1 -1 0 0 0 -1 0 6536.dat
 0 STEP
-0 // Centre a 5L axle across the elbow and slide a pulley on each side. Leave a hairline gap. Turn the pair together and check the axle ends clear the beam through a full swivel.
+0 // Centre a second 5L axle across the elbow. Slide a pulley on each side, leaving about a paper thickness of play at each face. Both turn on the same axle. Turn the fork through 360° and check the rims miss the beam and bushes.
 1 71 0 40 -200 1 0 0 0 1 0 0 0 1 32073.dat
 1 71 -16 40 -200 0 0 1 0 1 0 -1 0 0 4185a.dat
 1 71 16 40 -200 0 0 1 0 1 0 -1 0 0 4185a.dat
 0 STEP
-0 // Push a 6L axle into each orange hub from outside, flush inside. Follow with one bush per side. Seat both knobby tyres on their rims and slide on until the inner hubs touch the bushes. Check equal gaps.
+0 // Insert a 6L axle from outside each orange hub, flush inside. Add a grey bush. Press the knobby tyres onto their rims. Push the recessed rims on, deep face out, up to the bushes. Check 1L of axle remains past the central sleeve. Hand-turn both wheels.
 1 0 -170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
 1 71 -180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 -211 -10 60 0 0 -1 0 1 0 1 0 0 56145.dat
-1 0 -211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
+1 71 -210 -10 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -210 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
 1 0 170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
 1 71 180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
-1 71 211 -10 60 0 0 1 0 1 0 -1 0 0 56145.dat
-1 0 211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
+1 71 210 -10 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 210 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
 0 STEP
 0 // Push a double pin into the front two top holes per side. Facing the four sockets, put ultrasound on your left and sound on your right, both facing you. Check that both orange rings clear the case.
 1 0 -100 -90 70 1 0 0 0 0 -1 0 1 0 32138.dat
@@ -64,11 +64,11 @@
 1 72 20 10 180 1 0 0 0 -1 0 0 0 -1 32140.dat
 1 71 20 -10 180 0 -1 0 1 0 0 0 0 1 32073.dat
 0 STEP
-0 // Lower a bush then the twin-hole block over the shaft, holes forward in a vertical pair. Put both black pins in from the centre side. Trial-fit the height so the sensor will clear the floor.
+0 // Lower the bush and then the twin-hole block all the way down the post. Both round holes sit forward in a vertical pair. From the centre side press one black pin into each. Check the post projects 1L below the angle and ends flush at the top.
 1 71 20 -10 180 1 0 0 0 0 1 0 -1 0 3713.dat
 1 72 20 -40 180 0 0 1 1 0 0 0 1 0 32291.dat
 1 0 10 -30 200 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 10 -50 200 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Clip the NXT light sensor sideways onto the pins, lens down. Check that it clears the table. Suggested NXT leads from behind, left B and right C. Loop light to 3, sound to 2 and ultrasound to 4 above the wheels. The software touch option on 1 is separate.
+0 // Clip the NXT light sensor onto the pins using its socket-side and middle holes. Leave the hole nearest the downward lens open. Check for a floor gap while turning the caster around. Suggested NXT leads from behind, left B and right C. Loop light to 3, sound to 2 and ultrasound to 4 above the wheels. The software touch option on 1 is separate.
 1 15 0 -30 200 -1 0 0 0 0 -1 0 -1 0 55969.dat
