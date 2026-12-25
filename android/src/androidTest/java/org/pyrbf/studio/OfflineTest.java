@@ -89,7 +89,10 @@ public final class OfflineTest {
             eval(app, "document.getElementById('blocks').click()");
             until(app, "document.getElementById('canvas').textContent.includes('запущена') && !busy");
             eval(app, "document.getElementById('python').click()");
-            until(app, "!document.getElementById('code').hidden && !busy");
+            // Monaco displays the lesson. The hidden textarea mirrors the exact file contents.
+            until(app, "!busy && document.getElementById('python').getAttribute('aria-pressed') === 'true' && " +
+                    "document.querySelector('#pythonEditor .monaco-editor .view-line')?.getBoundingClientRect().height > 0 && " +
+                    "document.querySelector('#pythonEditor .monaco-editor textarea') !== null");
             assertEquals(python, eval(app, "document.getElementById('code').value"));
         }
     }
