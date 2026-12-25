@@ -567,4 +567,4 @@ _BEHAVIORS = {name: cls for cls, names in _GROUPS.items() for name in names.spli
 
 
 def behavior_for(lesson):
-    return _BEHAVIORS[lesson]
+    return _BEHAVIORS.get(lesson)

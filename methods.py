@@ -14,14 +14,19 @@ def source_only(function):
     return placeholder
 
 
-def brick_method(function):
+def brick_method(function=None, *, max_iterations=None):
     """A reusable, source-backed lesson fragment with an optional final return."""
+    if max_iterations is not None and (type(max_iterations) is not int or not 1 <= max_iterations <= 100):
+        raise ValueError("use a method loop bound from 1 to 100")
+    if function is None:
+        return lambda fn: brick_method(fn, max_iterations=max_iterations)
     if (not inspect.isfunction(function) or function.__name__.startswith("_")
             or inspect.isgeneratorfunction(function) or inspect.iscoroutinefunction(function)
             or inspect.isasyncgenfunction(function)):
         raise TypeError("mark a public synchronous method with @brick_method")
     placeholder = source_only(function)
     placeholder.__brick_method__ = True
+    placeholder.__brick_iterations__ = max_iterations
     return placeholder
 
 

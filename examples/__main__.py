@@ -8,14 +8,14 @@ import sys
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
 from models import (BONUS_MODELS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
-                    PROFILES, STANDARD_MODELS)
+                    PROFILES, STANDARD_MODELS, WORKSHOP)
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
 from vm_trace import trace
 
 
-COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES,
+COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES, "workshop": WORKSHOP,
                "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
                "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
 SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}

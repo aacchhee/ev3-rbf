@@ -11,6 +11,7 @@ For every existing robot, see the [catalog Python API](ROBOT_API.md).
 Try `python -m examples fll-554 --api` for one build's methods and wiring.
 See [motor encoders, positioning, homing and independent outputs](AXES.md)
 and the [future bench plan](BENCH_PLAN.md).
+The [workshop projects](WORKSHOP.md) include a Morse printer and LuuMa.
 
 ```python
 from robot import Robot, brick_lesson
