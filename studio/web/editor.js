@@ -7,7 +7,7 @@ const samples = {
   message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)",
   empty:"pass"
 };
-let editor, python = false, busy = false, ticket = 0, connected = false;
+let editor, python = false, busy = false, ticket = 0, connected = null;
 const requests = new Map();
 window.complete = (id, result) => {
   requests.get(id)?.(result);
@@ -29,6 +29,22 @@ async function send(method, args={}) {
     throw Error(language === 'en' ? message : t(kind)+' · '+message);
   }
   return data;
+}
+function renderConnection() {
+  const button = $('connect');
+  button.classList.toggle('connected',Boolean(connected));
+  $('brickName').textContent = connected?.device || t('connect');
+  $('brickPercent').textContent = connected ? ' · '+connected.battery+'%' : '';
+  if (connected) {
+    const level = t('batteryLevel',{level:connected.battery});
+    $('brickGauge').style.setProperty('--charge',connected.battery+'%');
+    button.title = connected.device+' · '+level;
+    button.setAttribute('aria-label',t('connect')+' · '+button.title);
+  } else {
+    button.title = t(window.browserStudio || window.mobile ? 'connect' : 'pair');
+    button.removeAttribute('aria-label');
+  }
+  for (const control of document.querySelectorAll('[data-robot]')) control.disabled = !connected;
 }
 function status(message, error=false) {
   const bar = document.querySelector('footer');
@@ -352,11 +368,8 @@ async function start() {
       $('pair').showModal();
       if (await answer !== 'ok') return;
     }
-    const result = await send('connect',{address:$('address').value});
-    $('connect').querySelector('span').textContent = result.device+' · '+result.battery+'%';
-    $('connect').classList.add('connected');
-    connected = true;
-    for (const button of document.querySelectorAll('[data-robot]')) button.disabled=false;
+    connected = await send('connect',{address:$('address').value});
+    renderConnection();
     status(t('battery'));
   });
   for (const [method,done] of Object.entries({play:'played',upload:'uploaded',direct:'streamed'})) $(method).onclick = action(async () => {

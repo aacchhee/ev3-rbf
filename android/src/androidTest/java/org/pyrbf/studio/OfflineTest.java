@@ -6,6 +6,7 @@ import android.view.WindowInsets;
 import android.webkit.WebView;
 import android.app.Activity;
 import android.content.Intent;
+import android.content.pm.ActivityInfo;
 import android.net.Uri;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
@@ -71,28 +72,47 @@ public final class OfflineTest {
         }
     }
 
+    private void assertSafeBounds(ActivityScenario<StudioActivity> app) {
+        if (Build.VERSION.SDK_INT < 35) return;
+        app.onActivity(activity -> {
+            WebView web = webView(activity);
+            var insets = web.getRootWindowInsets();
+            assertNotNull(insets);
+            var bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
+            var bounds = activity.getWindowManager().getCurrentWindowMetrics().getBounds();
+            int[] position = new int[2];
+            web.getLocationOnScreen(position);
+            assertTrue("WebView is underneath the Android status bar", position[1] >= bounds.top + bars.top);
+            assertTrue("WebView is underneath the Android navigation bar",
+                    position[1] + web.getHeight() <= bounds.bottom - bars.bottom);
+            assertTrue("WebView is underneath a left inset", position[0] >= bounds.left + bars.left);
+            assertTrue("WebView is underneath a right inset",
+                    position[0] + web.getWidth() <= bounds.right - bars.right);
+        });
+    }
+
     @Test public void compactToolbarFitsBelowAndroidSystemBars() throws Exception {
         try (var app = ActivityScenario.launch(StudioActivity.class)) {
             until(app, "document.querySelector('#simulate:enabled') !== null");
+            app.onActivity(activity -> activity.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE));
+            until(app, "innerWidth > innerHeight");
+            assertSafeBounds(app);
+            app.onActivity(activity -> activity.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT));
+            until(app, "innerHeight > innerWidth");
+            assertSafeBounds(app);
             app.onActivity(activity -> {
                 WebView web = webView(activity);
-                if (Build.VERSION.SDK_INT >= 35) {
-                    var insets = web.getRootWindowInsets();
-                    assertNotNull(insets);
-                    var bars = insets.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());
-                    var bounds = activity.getWindowManager().getCurrentWindowMetrics().getBounds();
-                    int[] position = new int[2];
-                    web.getLocationOnScreen(position);
-                    assertTrue("WebView top covers the Android status bar", position[1] >= bounds.top + bars.top);
-                    assertTrue("WebView bottom covers the Android navigation bar",
-                            position[1] + web.getHeight() <= bounds.bottom - bars.bottom);
-                }
                 var layout = web.getLayoutParams();
                 layout.width = Math.min(web.getWidth(),
                         Math.round(350 * activity.getResources().getDisplayMetrics().density));
                 web.setLayoutParams(layout);
             });
             until(app, "document.documentElement.classList.contains('android-compact')");
+            eval(app, "connected={device:'LEGO1',battery:37};renderConnection()");
+            assertEquals("true", eval(app, "document.getElementById('brickGauge').offsetWidth > 0 && " +
+                    "document.getElementById('brickPercent').offsetWidth === 0 && " +
+                    "document.getElementById('connect').getAttribute('aria-label').includes('37%') && " +
+                    "document.getElementById('brickGauge').style.getPropertyValue('--charge') === '37%'"));
             assertEquals("true", eval(app, """
                     (() => {
                         const bar = document.querySelector('header');

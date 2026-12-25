@@ -303,6 +303,7 @@ ui:
   compiled: "Файл .rbf готов · {size} байт · {motors} · проверка без EV3"
   motors: "с моторами"
   noMotors: "без моторов"
+  batteryLevel: "Заряд {level} %"
   battery: "Подключено. Отправка и запуск на роботе заменяют PyRBF/Lesson.rbf. Только звук и ожидание."
   played: "Урок проверен и запущен на EV3."
   ready: "Всё готово"

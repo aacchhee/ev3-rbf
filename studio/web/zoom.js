@@ -5,6 +5,8 @@ function installZoom(editor) {
   const workspace = editor.workspace, toolbox = workspace.getToolbox();
   let scale = 1, visible = true;
   const root = document.documentElement;
+  const android = Boolean(window.mobile);
+  root.classList.toggle('android-app',android);
   const tools = $('tools'), language = $('language'), appZoom = $('scale').parentElement;
   const listeners = new AbortController();
   function menu(open) {
@@ -49,8 +51,8 @@ function installZoom(editor) {
     const drawer = innerWidth/scale <= 1120;
     if (drawer && !root.classList.contains('drawer')) showPanel(false);
     root.classList.toggle('drawer',drawer);
-    const narrow = innerWidth/scale < 1000 || innerHeight/scale < 450;
-    const androidCompact = narrow && Boolean(window.mobile);
+    const narrow = innerWidth/scale < (android ? 1100 : 1000) || innerHeight/scale < 450;
+    const androidCompact = android && narrow;
     root.classList.toggle('narrow',narrow);
     root.classList.toggle('android-compact',androidCompact);
     if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));

@@ -303,6 +303,7 @@ ui:
   compiled: ".rbf klar · {size} byte · {motors} · bare lokal sjekk"
   motors: "bruker motorer"
   noMotors: "uten motorer"
+  batteryLevel: "Batteri {level} %"
   battery: "Tilkoblet. Send og Kjør på roboten erstatter PyRBF/Lesson.rbf. Kun lyd og venting."
   played: "Leksjonen er bekreftet og spilt av på EV3."
   ready: "Klar til simulering"

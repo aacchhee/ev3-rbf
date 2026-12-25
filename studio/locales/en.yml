@@ -303,6 +303,7 @@ ui:
   compiled: "Standalone .rbf ready · {size} bytes · {motors} · offline check only"
   motors: "uses motors"
   noMotors: "no motors"
+  batteryLevel: "Battery {level}%"
   battery: "Connected. Send and Run on robot replace PyRBF/Lesson.rbf. Sound and waits only."
   played: "Lesson verified and played on the EV3."
   ready: "Ready to simulate"

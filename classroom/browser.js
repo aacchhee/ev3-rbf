@@ -65,10 +65,8 @@ window.browserStudio = true;
     const old=serial;
     serial=null;
     if (typeof connected!=='undefined') {
-      connected=false;
-      for (const button of document.querySelectorAll('[data-robot]')) button.disabled=true;
-      $('connect').classList.remove('connected');
-      $('connect').querySelector('span').textContent=t('connect');
+      connected=null;
+      renderConnection();
     }
     return old?.close();
   }
