@@ -25,6 +25,14 @@ Open `views.json` and select a key such as `cad-covers/enterprise.png`, `cad-ste
 
 ## Source and verification
 
+Run `python studio/guides/cad/geometry/check.py build/ldraw-library.zip` with
+NumPy and the official LDraw library. The checker examines every `model.ldr`,
+including module variants. It reports pins that miss a hole, crooked joints,
+socket surrounds that share space, and part surfaces that enter a pin's core.
+The overlap check covers material around the holes. Use the source instructions
+to review other contacts and assembly order. An exception belongs in
+`joint-exceptions.json` with the model path, finding, placement numbers and reason.
+
 [geometry.json.xz](geometry.json.xz) uses lossless XZ compression. [manifest.json](manifest.json) gives SHA-256 digests for the compressed and uncompressed JSON, recovered files, licence texts and source models. Verification also checks references, pose dimensions and attribution. The checked-in [author index](AUTHORS.md) corresponds to the complete per-file attribution records in the extracted `notices.json`.
 
 To rebuild on a production checkout, first prepare the original inputs per the [CAD guide](../README.md), [drive guide](../drive/README.md), [NXT guide](../../lessons/cad-nxt/README.md), [sumo guide](../sumo/README.md), [base details](../../lessons/cad-bases/AUDIT.md) and [animal details](../../lessons/cad-animals/AUDIT.md). Include the DroidBot preparation and the cover renders. Then run the following from the repository root.
