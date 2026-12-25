@@ -14,7 +14,7 @@ python -m examples all
 
 The first command lists every name. A single example prints the simulated
 display, motor requests and any timestamped CSV rows. The last command
-rehearses all 90 scenarios. Every example uses fixed synthetic inputs
+rehearses all 135 scenarios. Every example uses fixed synthetic inputs
 from [catalog.py](catalog.py). The trace checks the emitted instructions.
 It does not predict the real position, stopping distance, balance, timing
 or tracking accuracy of a robot.
@@ -52,6 +52,12 @@ for two reflected-light readings and a steering decision per row.
 The [12 Home bonus builds](../ROBOTSQUARE.md) add nine new scenarios.
 DINOR3X, EV3D4 and EL3CTRIC GUITAR reuse the dinosaur, droid and guitar
 programs below. List them with `python -m examples robotsquare`.
+
+The [FLLCasts material index](../FLLCASTS.md) maps 138 complete-build
+entries to 45 new shared exercises and the existing dinosaur program.
+Try `python -m examples fllcasts --find Dominator` or
+`python -m examples fll-1059 --steps`. These profiles use suggested
+classroom wiring. The catalog counts each shared exercise once.
 
 Use `--csv name.csv` for **simulated** readings and `--build name.rbf`
 for a local image. Both require a new filename. The image reads real

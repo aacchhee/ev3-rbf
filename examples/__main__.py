@@ -7,15 +7,15 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from models import BONUS_MODELS, COMMUNITY_PROFILES, KINDS, PROFILES, STANDARD_MODELS
+from models import BONUS_MODELS, COMMUNITY_PROFILES, FLL_MODELS, KINDS, PROFILES, STANDARD_MODELS
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
 from vm_trace import trace
 
 
-COLLECTIONS = {"sets": STANDARD_MODELS, "community": {**COMMUNITY_PROFILES, **BONUS_MODELS},
-               "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS}
+COLLECTIONS = {"sets": STANDARD_MODELS, "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
+               "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
 SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
 
 
@@ -88,8 +88,10 @@ def solution(state):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("name", nargs="?", default="list",
+    parser.add_argument("name", nargs="?", default="list", metavar="NAME",
+                        help="list, all, " + ", ".join(COLLECTIONS) + " or one example name",
                         choices=["list", "all", *COLLECTIONS, *dict.fromkeys([*DEMOS, *PROFILES])])
+    parser.add_argument("--find", help="filter a collection by name, material number or device")
     parser.add_argument("--steps", action="store_true", help="print the student preview")
     parser.add_argument("--build", type=Path, help="save a new local .rbf")
     parser.add_argument("--csv", type=Path, help="new file for simulated sensor readings")
@@ -100,9 +102,13 @@ def main():
     parser.add_argument("--scan", type=Path, help="cube sticker CSV")
     parser.add_argument("--white", type=Path, help="cube calibration CSV")
     args = parser.parse_args()
+    if args.find and args.name not in COLLECTIONS:
+        parser.error("use --find with a collection such as fllcasts")
     if args.name in PROFILES:
         model = PROFILES[args.name]
-        print(model.name, model.kit, model.ports(), "  (* optional)")
+        print(model.name, model.kit, model.ports() or "Brick buttons only", "  (* optional)")
+        if args.name in FLL_MODELS:
+            print("FLLCasts exercise defaults. Physical wiring is unverified.")
         args.name = model.lesson
     if args.name in ("all", "list", *COLLECTIONS) and (args.build or args.csv or args.keys):
         parser.error("choose one example for file output or remote input")
@@ -127,10 +133,20 @@ def main():
             return
         if args.name in COLLECTIONS:
             print("Choose a model with python -m examples NAME. * means optional.")
+            if args.name in ("fllcasts", "community"):
+                print("FLLCasts ports are exercise defaults. Check the build guide before wiring.")
+            found = False
             for name, model in COLLECTIONS[args.name].items():
-                print(f"{str(model.kit):7}  {name:17} {model.name:23} {model.ports()}")
+                row = f"{str(model.kit):7}  {name:17} {model.name:23} {model.ports() or 'Brick buttons only'}"
+                if name in FLL_MODELS:
+                    row += "  " + model.lesson
+                if not args.find or args.find.casefold() in row.casefold():
+                    print(row)
+                    found = True
+            if not found:
+                print("No matching models.")
             if args.name == "sets":
-                print("Other collections include ev3lessons and robotsquare.")
+                print("Other collections include ev3lessons, robotsquare and fllcasts.")
             elif args.name in ("community", "ev3lessons"):
                 print("NXT+EV3 means an EV3 conversion. These files require an EV3 brick.")
             return

@@ -17,6 +17,7 @@ brick pending review and supervised testing.
 python -m examples sets
 python -m examples ev3lessons
 python -m examples robotsquare
+python -m examples fllcasts --find gyro
 python -m examples puppy --steps
 python -m examples gripp3r --steps
 python -m examples color-sorter --csv simulated-sort.csv
@@ -172,7 +173,8 @@ preview, feedback checks and release mask.
 ## Future read-only wiring check
 
 The inspector accepts the ten standard names, all 31 EV3Lessons
-lesson names and the [12 Home bonus builds](ROBOTSQUARE.md).
+lesson names, the [12 Home bonus builds](ROBOTSQUARE.md) and
+[FLLCasts exercise identifiers](FLLCASTS.md) such as `fll-554`.
 For example, `discovery` requires only B and C, while
 `discovery-dual` also requires color sensors on 1 and 3. After the
 offline phase, with the project environment active and the brick ID in
@@ -190,7 +192,7 @@ automatic model selection, upload or physical validation takes place.
 
 ## More designs
 
-For a specific mechanism, [FLLCasts](https://www.fllcasts.com/materials?tag=ev3)
-filters EV3 builds by action, attachment type and competition. Check each
-parts list for expansion pieces. The [Robotsquare guide](ROBOTSQUARE.md)
+The [FLLCasts guide](FLLCASTS.md) lists selected complete robots by
+material number and explains which mechanisms share a lesson. Check
+each parts list for expansion pieces. The [Robotsquare guide](ROBOTSQUARE.md)
 covers all twelve Home bonus models and their offline exercises.
