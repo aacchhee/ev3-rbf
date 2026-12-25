@@ -88,7 +88,10 @@ let browser, page, file;
   await page.waitForFunction(() => $('surface').scrollWidth > $('surface').clientWidth);
   await page.screenshot({path:'largest.png'});
   await page.locator('#pan').press('End');
-  assert.ok(await page.evaluate(() => $('surface').scrollLeft > 0));
+  // Wait past Blockly's focusout and the next drawer layout.
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(()=>resolve()))));
+  assert.ok(await page.evaluate(() => !$('pan').hidden && $('surface').scrollLeft > 0 &&
+    editor.workspace.getFlyout().isVisible()));
   await page.locator('#pan').press('Home');
   await click('palette');
   await click('python');

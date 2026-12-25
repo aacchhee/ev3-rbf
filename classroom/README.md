@@ -58,7 +58,7 @@ From the repository root with dependencies installed, prepare local PDFs as
 `build/manuals/<id>.pdf` or numbered JPEG, PNG or WebP files in
 `build/manuals/<id>/`. Pad numbers with zeros. Optionally give individual IDs.
 Omit the IDs to process all matching local sources. Only the explicit
-`--download` option requests missing PDFs from the fixed catalogue.
+`--download` option requests the 50 public PDFs and three public picture sequences when missing.
 Check skipped sources and use a new output filename for each edition.
 
 ```sh

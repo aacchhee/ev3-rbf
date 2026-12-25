@@ -22,6 +22,61 @@ def publications():
             yield key + "/" + name, url
 
 
+def sequences():
+    # Numbered image links from the three designers' public walkthroughs.
+    robotsquare = "https://robotsquare.com/wp-content/uploads/"
+    return {
+        "domabot": [f"https://damienkee.com/img/storage/domabot/web_domabot{n}.jpg"
+                    for n in range(1, 20)],
+        "balanc3r": [robotsquare + f"2014/06/BALANC3R_{n:02d}{'b' if n in (19, 21) else ''}.jpg"
+                     for n in range(1, 22)],
+        "explor3r": [robotsquare + f"2015/10/LEGOMINDSTORMSEV3DiscoveryBook-{part}.jpg"
+                     for part in ["EXPLOR3R-BOM", *(f"p{n}" for n in (*range(11, 20), 63, 64, 65, 76))]],
+    }
+
+
+def fetch(url, path, signature, accept):
+    request = Request(url, headers={"User-Agent": "BrickStudio/1.0 (offline guide reader)",
+                                    "Accept": accept})
+    with urlopen(request, timeout=60) as response, tempfile.TemporaryFile() as tmp:
+        copyfileobj(response, tmp)
+        tmp.seek(0)
+        if tmp.read(len(signature)) != signature:
+            raise ValueError(f"Unexpected format at {url}")
+        tmp.seek(0)
+        with path.open("xb") as dest:
+            copyfileobj(tmp, dest)
+
+
+def input_path(source, key, url, download):
+    if source.is_dir() and any(p.suffix.lower() in {".jpg", ".jpeg", ".webp", ".png"}
+                               for p in source.iterdir()):
+        return source
+    pdf = source.with_suffix(".pdf")
+    if pdf.exists():
+        return pdf
+    if not download:
+        return None
+    try:
+        if url:
+            pdf.parent.mkdir(exist_ok=True, parents=True)
+            fetch(url, pdf, b"%PDF-", "application/pdf")
+            return pdf
+        if key in sequences() and not source.exists():
+            source.parent.mkdir(exist_ok=True, parents=True)
+            # A partial sequence must never appear to be complete.
+            with tempfile.TemporaryDirectory(dir=source.parent) as tmp:
+                stage = Path(tmp) / "pages"
+                stage.mkdir()
+                for index, image in enumerate(sequences()[key], 1):
+                    fetch(image, stage / f"{index:03d}.jpg", b"\xff\xd8", "image/jpeg,image/*;q=0.9")
+                stage.rename(source)
+            return source
+    except (URLError, ValueError, TimeoutError) as exc:
+        print(f"Skipped {key} ({exc})", flush=True)
+    return None
+
+
 def pictures(source):
     from PIL import Image
     if source.is_dir():
@@ -50,30 +105,9 @@ def collect(out, folder, download, keys):
         for key, url in sources.items():
             if keys and key.split("/")[0] not in keys and key not in keys:
                 continue
-            source = folder / key
-            pdf = source.with_suffix(".pdf")
-            if not source.is_dir() or not any(p.suffix.lower() in {".jpg", ".jpeg", ".webp", ".png"}
-                                              for p in source.iterdir()):
-                if not pdf.exists() and download and url:
-                    pdf.parent.mkdir(exist_ok=True, parents=True)
-                    request = Request(url, headers={"User-Agent": "BrickStudio/1.0 (offline guide reader)"})
-                    try:
-                        response = urlopen(request, timeout=60)
-                    except URLError as exc:
-                        print(f"Skipped {key} ({exc})", flush=True)
-                        continue
-                    with response, tempfile.TemporaryFile() as tmp:
-                        copyfileobj(response, tmp)
-                        tmp.seek(0)
-                        if tmp.read(5) != b"%PDF-":
-                            print(f"Skipped {key} (expected PDF)", flush=True)
-                            continue
-                        tmp.seek(0)
-                        with pdf.open("xb") as dest:
-                            copyfileobj(tmp, dest)
-                if not pdf.exists():
-                    continue
-                source = pdf
+            source = input_path(folder / key, key, url, download)
+            if source is None:
+                continue
             lengths = []
             for image in pictures(source):
                 image.thumbnail((1600, 1600))
@@ -101,6 +135,6 @@ if __name__ == "__main__":
     parser.add_argument("ids", nargs="*", help="Guide IDs, default all. Modules follow their base.")
     parser.add_argument("--folder", type=Path, default=Path("build/manuals"))
     parser.add_argument("--download", action="store_true",
-                        help="Also collect public PDFs you have permission to use")
+                        help="Also collect public PDFs and pictures you have permission to use")
     args = parser.parse_args()
     collect(args.output, args.folder, args.download, args.ids)
