@@ -1,0 +1,307 @@
+[
+  {
+    "eye": [
+      0.63,
+      -0.75,
+      1
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "Put the display up and the A–D sockets towards you. This edge is the front.",
+      "Legg skjermen opp med A–D mot deg. Denne kanten er foran.",
+      "Положите блок экраном вверх и гнёздами A–D к себе. Это передний край.",
+      "Lege den Stein mit Display nach oben und A–D zu dir. Diese Kante ist vorn."
+    ],
+    "first": 1,
+    "last": 1
+  },
+  {
+    "eye": [
+      1,
+      -0.48,
+      0.6
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "On each side use the front group of five holes. Push short ends of blue pins into the top and bottom of the front column. Put black in the back hole of the top row.",
+      "Bruk de fem fremste hullene på hver side. Sett kortenden av de blå pinnene øverst og nederst i fremste kolonne. Sett svart pinne bakerst i øverste rad.",
+      "С обеих сторон найдите переднюю группу из пяти отверстий. Вставьте короткие концы синих штифтов в верх и низ переднего столбца, чёрный штифт в заднее отверстие верхнего ряда.",
+      "Nutze auf beiden Seiten die vordere Gruppe mit fünf Löchern. Stecke die kurzen blauen Enden oben und unten in die vordere Spalte. Schwarz kommt oben nach hinten."
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      5
+    ],
+    "detail_eye": [
+      -1,
+      -0.3,
+      0.5
+    ],
+    "first": 2,
+    "last": 7
+  },
+  {
+    "eye": [
+      -1,
+      0.2,
+      0.64
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "Hang each long white arm on the black pin through hole 3 from the top. Point the short foot back. Leave both cross holes open.",
+      "Heng hver lange hvite arm på en svart pinne gjennom hull 3 ovenfra. Vend den korte foten bakover. La begge krysshull stå åpne.",
+      "Наденьте длинные белые плечи на чёрные штифты третьим отверстием сверху. Короткие концы направьте назад. Оставьте крестовые отверстия свободными.",
+      "Hänge jeden langen weißen Arm mit Loch 3 von oben auf den schwarzen Stift. Der kurze Fuß zeigt nach hinten. Halte beide Kreuzlöcher frei."
+    ],
+    "first": 8,
+    "last": 9
+  },
+  {
+    "eye": [
+      0.87,
+      -0.3,
+      1
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "Slide each 5L beam on the blue tips using holes 3 and 5 from the top. Leave one length of each pin showing.",
+      "Skyv 5L-bjelkene på de blå pinnene med hull 3 og 5 ovenfra. La én enhet av hver pinne stikke ut.",
+      "Наденьте балки 5L на синие штифты отверстиями 3 и 5 сверху. Оставьте снаружи по одному модулю.",
+      "Schiebe die 5L-Balken mit Loch 3 und 5 von oben auf die blauen Spitzen. Eine Länge bleibt jeweils frei."
+    ],
+    "first": 10,
+    "last": 11
+  },
+  {
+    "eye": [
+      1,
+      -0.25,
+      0.32
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "Set each grey L one hole lower, short leg pointing back. Press holes 2 and 4 of the long leg onto the blue pins.",
+      "Sett hver grå L én rad lavere med kort arm bakover. Trykk hull 2 og 4 på langarmen inn på de blå pinnene.",
+      "Поставьте серые уголки на одно отверстие ниже, коротким плечом назад. Наденьте отверстия 2 и 4 длинного плеча на синие штифты.",
+      "Setze jeden grauen Winkel ein Loch tiefer, kurzer Schenkel nach hinten. Drücke Loch 2 und 4 des langen Schenkels auf die blauen Stifte."
+    ],
+    "focus": [
+      3,
+      4,
+      8,
+      10,
+      12
+    ],
+    "detail_eye": [
+      1,
+      -0.2,
+      0.55
+    ],
+    "first": 12,
+    "last": 13
+  },
+  {
+    "eye": [
+      -1,
+      -0.23,
+      0.66
+    ],
+    "source": "#265 · cover, screen end and side brackets. Inner joints inferred.",
+    "text": [
+      "Black goes into each grey elbow. Push the long blue end through the rear tip into the white arm. Leave equal stubs for the motors.",
+      "Sett svart pinne i hver grå vinkel. Trykk den lange blå enden gjennom bakerste hull og inn i den hvite armen. La like lange ender stå ut til motorene.",
+      "Вставьте чёрные штифты в сгибы серых уголков. Проведите длинные синие концы через задние отверстия в белые плечи. Выступы для моторов должны быть равны.",
+      "Schwarz kommt in jede graue Ecke. Schiebe das lange blaue Ende durch die hintere Spitze in den weißen Arm. Lass gleich lange Stifte für die Motoren frei."
+    ],
+    "focus": [
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "detail_eye": [
+      1,
+      0.25,
+      0.45
+    ],
+    "first": 14,
+    "last": 17
+  },
+  {
+    "eye": [
+      0.7,
+      0.58,
+      1
+    ],
+    "source": "#265 · steel ball in the public transcript of tutorial 386. Cradle and hidden holes inferred.",
+    "text": [
+      "Build separately. Mouth down, blue pins through both side ears with equal lengths front and rear. Set the two grey double pins parallel with their centre holes facing sideways.",
+      "Bygg separat. Hold åpningen ned. Sett blå pinner gjennom ørene med like mye foran og bak. Legg de grå dobbeltpinnene parallelt med midthullene vendt til siden.",
+      "Собирайте отдельно. Поверните гнездо вниз. Синие штифты должны одинаково выступать из ушек спереди и сзади. Положите рядом серые двойные штифты центральными отверстиями в стороны.",
+      "Baue separat. Öffnung nach unten, blaue Stifte gleich weit durch beide Laschen. Lege die grauen Doppelstifte parallel dazu, mittlere Löcher zur Seite."
+    ],
+    "focus": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "detail_eye": [
+      0.7,
+      0.58,
+      1
+    ],
+    "first": 18,
+    "last": 22
+  },
+  {
+    "eye": [
+      0.45,
+      0.9,
+      -0.65
+    ],
+    "source": "#265 · steel ball in the public transcript of tutorial 386. Cradle and hidden holes inferred.",
+    "text": [
+      "Sandwich the socket between two 9L beams. Use holes 4 and 6 for blue, 1 and 9 for grey. Lift this unit from below between the white feet.",
+      "Klem holderen mellom to 9L-bjelker. Bruk hull 4 og 6 for blått, 1 og 9 for grått. Løft enheten opp mellom de hvite føttene nedenfra.",
+      "Зажмите гнездо между балками 9L. Синие штифты входят в отверстия 4 и 6, серые в 1 и 9. Поднимите узел снизу между белыми опорами.",
+      "Klemme die Fassung zwischen zwei 9L-Balken. Blau in Loch 4 und 6, Grau in 1 und 9. Hebe die Einheit von unten zwischen die weißen Füße."
+    ],
+    "focus": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "detail_eye": [
+      0.45,
+      -0.8,
+      1
+    ],
+    "first": 23,
+    "last": 24
+  },
+  {
+    "eye": [
+      0.7,
+      1,
+      0.28
+    ],
+    "source": "#265 · steel ball in the public transcript of tutorial 386. Cradle and hidden holes inferred.",
+    "text": [
+      "From each side push the long blue end through the middle foot hole into the grey eye. Press the ball up into the cup. Check that the lip retains it.",
+      "Trykk de lange blå endene fra siden gjennom midthullet i hver fot inn i det grå øyet. Press kula opp i holderen. Sjekk at kanten holder den fast.",
+      "С боков введите длинные синие концы через середину белых опор в серые проушины. Вдавите шар снизу. Проверьте, удерживает ли его край гнезда.",
+      "Schiebe die langen blauen Enden seitlich durch die mittleren Fußlöcher in die grauen Ösen. Drücke die Kugel von unten ein. Prüfe den Halt am Rand."
+    ],
+    "focus": [
+      8,
+      17,
+      19,
+      21,
+      23,
+      25,
+      26
+    ],
+    "detail_eye": [
+      1,
+      0.8,
+      -0.4
+    ],
+    "first": 25,
+    "last": 27
+  },
+  {
+    "eye": [
+      0.9,
+      -0.5,
+      1
+    ],
+    "source": "#265 · cover, matching drives. Check the lower sockets before pressing.",
+    "text": [
+      "Face both red hubs forward. Slide each motor straight in from its side, matching the two upper pins and the lower support. Keep B and C clear.",
+      "Vend begge røde nav fremover. Skyv motorene rett inn fra hver side mot de to øvre pinnene og nedre støtte. Hold B og C fri.",
+      "Направьте красные ступицы вперёд. Сдвиньте моторы с боков на два верхних штифта и нижнюю опору. Не закрывайте B и C.",
+      "Beide roten Naben nach vorn. Schiebe die Motoren von der Seite auf die zwei oberen Stifte und die untere Stütze. Halte B und C frei."
+    ],
+    "focus": [
+      8,
+      12,
+      14,
+      16,
+      25,
+      28
+    ],
+    "detail_eye": [
+      1,
+      0.38,
+      0.65
+    ],
+    "first": 28,
+    "last": 29
+  },
+  {
+    "eye": [
+      0.82,
+      0.8,
+      -0.62
+    ],
+    "source": "#265 · steel ball in the public transcript of tutorial 386. Cradle and hidden holes inferred.",
+    "text": [
+      "Pass each black 4L axle through the lower motor cross and white foot. Stop flush with the outer lug. Detail omits the motor to show the shaft.",
+      "Før hver svarte 4L-aksel gjennom nedre motorkryss og hvit fot. Stopp i flukt med ytre feste. Motoren er skjult i detaljbildet så du ser akselen.",
+      "Проведите чёрные оси 4L через нижние крестовые отверстия моторов и белых опор до уровня наружных краёв. На крупном плане мотор скрыт, чтобы показать ось.",
+      "Führe beide schwarzen 4L-Achsen durch die unteren Motorkreuze und die weißen Füße. Außen bündig abschließen. Die Detailansicht blendet den Motor aus und zeigt die Achse."
+    ],
+    "focus": [
+      8,
+      30
+    ],
+    "detail_eye": [
+      0.46,
+      0.47,
+      -1
+    ],
+    "first": 30,
+    "last": 31
+  },
+  {
+    "eye": [
+      -0.72,
+      0.18,
+      1
+    ],
+    "source": "#265 · cover, front hubs. Shaft length inferred.",
+    "text": [
+      "Push each grey 5L axle into a red hub from outside. Stop when the inside tip is flush. Two lengths remain outside.",
+      "Skyv hver grå 5L-aksel inn i et rødt nav fra utsiden. Stopp når spissen er i flukt på innsiden. To lengder står igjen ute.",
+      "Вставьте серые оси 5L в красные ступицы снаружи до уровня внутренней плоскости. Снаружи останется по два модуля.",
+      "Schiebe die grauen 5L-Achsen von außen in die roten Naben. Innen bündig stoppen. Außen bleiben zwei Längen frei."
+    ],
+    "first": 32,
+    "last": 33
+  },
+  {
+    "eye": [
+      -0.68,
+      -0.42,
+      1
+    ],
+    "source": "#265 · cover, wheel pair and B/C. See the source notes for the separate caster option.",
+    "text": [
+      "Seat each tyre on a rim first. Push the wheels on with the projecting tube out. Leave a thin gap to the motor. Check both tyres and the ball touch a flat board. Route B/C away from the hubs.",
+      "Sett dekkene på felgene først. Skyv hjulene på med røret ut. La det være litt luft til motoren. Kontroller at begge dekk og kula treffer et flatt underlag. Før B/C unna navene.",
+      "Сначала наденьте шины на диски. Установите колёса выступом наружу с малым зазором до мотора. Проверьте касание плоскости обеими шинами и шаром. Уберите провода B/C от ступиц.",
+      "Ziehe die Reifen zuerst auf die Felgen. Schiebe die Räder mit dem Rohr nach außen auf. Lass etwas Luft zum Motor. Beide Reifen und die Kugel sollen die Ebene berühren. Halte B/C von den Naben fern."
+    ],
+    "first": 34,
+    "last": 37
+  }
+]
