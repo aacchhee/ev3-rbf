@@ -3,6 +3,7 @@ document.getElementById('guides').onclick = () => {
   const params = new URLSearchParams({lang:language, app:1,
     zoom:Math.round(100*Number(getComputedStyle(document.documentElement).getPropertyValue('--size')))});
   if (!window.browserStudio) params.set('native',1);
+  if (window.mobile) params.set('android',1);
   $('manual').title = t('guides');
   delete $('book').dataset.ready;
   $('manual').src = 'build.html?'+params;

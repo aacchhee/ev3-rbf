@@ -10,14 +10,24 @@ const t = key => labels[key]?.[locale] || key;
 const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
 const tabbed = parent !== window && !embedded;
+const android = embedded && args.has('android');
 document.documentElement.classList.toggle('tabbed',tabbed);
 function view(detail) {
   el('library').hidden=detail;
   el('detail').hidden=!detail;
   // The classroom already supplies the title and language in its tab bar.
   if (tabbed) el(detail?'guideNav':'results').append(el('guideZoom'));
+  placeGuideNav();
 }
 let book, selected, section, current = 1, image, scale = 100;
+function placeGuideNav() {
+  if (!android) return;
+  const nav=el('guideNav'), language=el('lang');
+  const fits=!el('detail').hidden && innerWidth*100/scale>=760;
+  if (fits && nav.parentElement!==language.parentElement) language.before(nav);
+  if (!fits && nav.parentElement!==el('detail')) el('intro').before(nav);
+}
+window.addEventListener('resize',placeGuideNav);
 function sourceFor(key,index) {
   if (sheets.has(key)) return sheets.get(key)[index].src;
   if (supplements[key]?.pages) return 'illustrations/ev3lessons/'+key+'/'+(index+1)+'.webp';
@@ -36,6 +46,7 @@ function zoom(value) {
   el('scale').setAttribute('aria-label',t('resetZoom')+' · '+scale+'%');
   el('less').disabled = scale === 100;
   el('more').disabled = scale === 300;
+  placeGuideNav();
 }
 function node(tag,text) {
   const child = document.createElement(tag);

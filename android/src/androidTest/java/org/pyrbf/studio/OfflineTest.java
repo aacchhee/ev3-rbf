@@ -95,10 +95,10 @@ public final class OfflineTest {
         try (var app = ActivityScenario.launch(StudioActivity.class)) {
             until(app, "document.querySelector('#simulate:enabled') !== null");
             app.onActivity(activity -> activity.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE));
-            until(app, "innerWidth > innerHeight");
+            until(app, "innerWidth > innerHeight && getComputedStyle(document.querySelector('#tools')).display==='none'");
             assertSafeBounds(app);
             app.onActivity(activity -> activity.setRequestedOrientation(ActivityInfo.SCREEN_ORIENTATION_PORTRAIT));
-            until(app, "innerHeight > innerWidth");
+            until(app, "innerHeight > innerWidth && getComputedStyle(document.querySelector('#tools')).display==='none'");
             assertSafeBounds(app);
             app.onActivity(activity -> {
                 WebView web = webView(activity);
@@ -107,7 +107,7 @@ public final class OfflineTest {
                         Math.round(350 * activity.getResources().getDisplayMetrics().density));
                 web.setLayoutParams(layout);
             });
-            until(app, "document.documentElement.classList.contains('android-compact')");
+            until(app, "document.documentElement.classList.contains('android-app')");
             eval(app, "connected={device:'LEGO1',battery:37};renderConnection()");
             assertEquals("true", eval(app, "document.getElementById('brickGauge').offsetWidth > 0 && " +
                     "document.getElementById('brickPercent').offsetWidth === 0 && " +

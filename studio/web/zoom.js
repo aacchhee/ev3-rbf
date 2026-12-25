@@ -8,6 +8,7 @@ function installZoom(editor) {
   const android = Boolean(window.mobile);
   root.classList.toggle('android-app',android);
   const tools = $('tools'), language = $('language'), appZoom = $('scale').parentElement;
+  const modes = $('blocks').parentElement, convert = $('convert');
   const listeners = new AbortController();
   function menu(open) {
     root.classList.toggle('expanded',open);
@@ -51,10 +52,9 @@ function installZoom(editor) {
     const drawer = innerWidth/scale <= 1120;
     if (drawer && !root.classList.contains('drawer')) showPanel(false);
     root.classList.toggle('drawer',drawer);
-    const narrow = innerWidth/scale < (android ? 1100 : 1000) || innerHeight/scale < 450;
-    const androidCompact = android && narrow;
+    const width = innerWidth/scale;
+    const narrow = android || width < 1000 || innerHeight/scale < 450;
     root.classList.toggle('narrow',narrow);
-    root.classList.toggle('android-compact',androidCompact);
     if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));
     if (!narrow && $('robotCommands').parentNode === tools) $('simulate').before($('robotCommands'));
     const guides = $('guides');
@@ -63,13 +63,14 @@ function installZoom(editor) {
       if (guides.parentNode === tools) $('menu').before(guides);
       menu(false);
     }
-    if (androidCompact && language.parentNode !== tools) {
-      guides.after(language,appZoom);
-    } else if (!androidCompact && language.parentNode === tools) {
-      $('guides').before(language);
-      $('connect').before(appZoom);
+    if (android) {
+      if (language.parentNode !== tools) guides.after(language,appZoom);
+      if (width >= 720 && modes.parentNode === tools) $('menu').after(modes);
+      if (width < 720 && modes.parentNode !== tools) appZoom.after(modes);
+      if (width >= 1100 && convert.parentNode === tools) modes.after(convert);
+      if (width < 1100 && convert.parentNode !== tools) $('palette').before(convert);
     }
-    root.classList.toggle('tiny',innerWidth/scale < 490);
+    root.classList.toggle('tiny',width < 490);
     if (!$('canvas').hidden) {
       editor.resize();
       sizeDrawer();
