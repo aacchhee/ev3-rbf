@@ -92,6 +92,8 @@ sensor modes before motion, then checks each motor poll (nominally 20 ms).
 An invalid or busy sample in motion faults immediately. A very early hit
 can fault conservatively if an encoder has yet to move. The motor timeout
 bounds commanded motion. Mode setup, polling, braking and VM scheduling add time.
+The target must be observed before the timeout while the motor is still
+busy. The runner's grace period never extends the detection window.
 
 Line following uses 100–200 ms braked pulses with steering limited to ±60.
 Use a negative gain for the other edge. Alignment uses up to 100 short pulses,

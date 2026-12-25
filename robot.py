@@ -114,12 +114,16 @@ class Robot(PanelCommands):
     def _encoder_port(self, port):
         return self._output(port)
 
+    def _motor_angle(self, port):
+        return Expr("encoder", self._encoder_port(port))
+
     @command
     def motor_angle(self, port):
         """Signed motor degrees from the firmware count or last software zero."""
-        return Expr("encoder", self._encoder_port(port))
+        raise TypeError("use motor_angle() inside @brick_lesson")
 
     motor_angle.__brick_value__ = True
+    motor_angle.__brick_builder__ = _motor_angle
 
     @command
     def reset_motor_angle(self, port):
@@ -132,7 +136,7 @@ class Robot(PanelCommands):
         if (type(angle) is not int or abs(angle) > 32767 or type(speed) is not int
                 or not 1 <= speed <= 100 or type(tolerance) is not int or not 0 <= tolerance <= 30):
             raise ValueError("choose ±32767 degrees, speed 1 to 100 and tolerance 0 to 30")
-        reading = self.motor_angle(port)
+        reading = self._motor_angle(port)
         delta = Expr("-", args=(Expr("int", angle), reading))
         diff, velocity = Expr("var", "axis.delta"), Expr("var", "axis.speed")
         distance = Expr("abs", args=(diff,))
@@ -159,6 +163,8 @@ class Robot(PanelCommands):
     def motors(self, first, second, *, seconds, first_speed, second_speed):
         """Start two finite TIME_SPEED commands before waiting for either output."""
         ports = self._output(first), self._output(second)
+        if type(first_speed) is not int or type(second_speed) is not int:
+            raise ValueError("choose two nonzero integer speeds")
         self._record(_Drive(first_speed, _ms(seconds), ports, second_speed=second_speed))
 
     @command
@@ -772,7 +778,7 @@ class _Lesson:
             if moving:
                 product = p.local(4)
                 p.emit(ev.opMul32, error, self.values.variables["goal.turn"], product)
-                p.jump(ev.opJr_Lt32, f"overshoot_{step}", product, 0)
+                p.jump(ev.opJr_Lt32, f"done_{step}", product, 0)
             else:
                 self.values.store("goal.turn", 200)
                 p.jump(ev.opJr_Gt32, miss, error, 0)
@@ -780,7 +786,8 @@ class _Lesson:
         else:
             for i, reading in enumerate(readings):
                 if guard.sources[i][0] == "distance_mm":
-                    p.jump(ev.opJr_Eq32, f"brake_{step}", reading, 2550)
+                    p.jump(ev.opJr_Eq32, f"done_{step}" if moving else f"brake_{step}",
+                           reading, 2550)
                 passed = f"{label}_{i}_ok"
                 p.jump(COMPARE32[guard.op], passed, reading, threshold)
                 p.jump(ev.opJr, miss)
@@ -861,17 +868,29 @@ class _Lesson:
             p.jump(ev.opJr_Gteq32, self.fault(Result.NO_ROTATION, index + 1),
                    self.elapsed, NO_ROTATION_MS)
             p.label(checked)
-        if action.guard:
-            self.guard(step, action.guard, moving=True)
         p.emit(ev.opOutput_Test, 0, mask, self.busy)
-        p.jump(ev.opJr_False, done, self.busy)
-        p.emit(ev.opTimer_Read, self.elapsed)
-        p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
-        p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, deadline)
-        p.jump(ev.opJr, moving)
+
+        def check_time():
+            p.emit(ev.opTimer_Read, self.elapsed)
+            p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
+            p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, deadline)
+            if action.guard:
+                p.jump(ev.opJr_Gteq32, done, self.elapsed, amount)
+
         if action.guard:
+            # The grace interval protects the runner. Never accept a target
+            # after commanded motion ends, even if a sensor read took time.
+            check_time()
+            p.jump(ev.opJr_False, done, self.busy)
+            self.guard(step, action.guard, moving=True)
+            p.jump(ev.opJr, moving)
             p.label(f"moving_target_{step}")
+            check_time()
             self.values.store("goal.result", 1)
+        else:
+            p.jump(ev.opJr_False, done, self.busy)
+            check_time()
+            p.jump(ev.opJr, moving)
         p.label(done)
         if (len(action.ports) == 1 or action.calculated or action.measured or action.guard
                 or action.second_speed is not None
@@ -891,7 +910,6 @@ class _Lesson:
             p.jump(ev.opJr, f"brake_{step}")
             p.label(f"target_{step}")
             self.values.store("goal.result", 1)
-            p.label(f"overshoot_{step}")
             p.label(f"brake_{step}")
             p.emit(ev.opOutput_Stop, 0, mask, 1)
 

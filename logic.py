@@ -65,10 +65,11 @@ class Assign:
 @dataclass(frozen=True)
 class Log:
     names: tuple[str, ...]
+    labels: tuple[str, ...] = ()
 
     @property
     def columns(self):
-        return tuple(n.split('.')[-1] for n in self.names)
+        return self.labels or tuple(n.split('.')[-1] for n in self.names)
 
 
 @dataclass(frozen=True)
@@ -276,7 +277,22 @@ class _Recorder:
             self.error(node, "choose a different variable name")
         if isinstance(node, ast.Assign) and self.marked(node.value, "__brick_goal__"):
             expr = self.action(node.value, capture=True)
-        elif isinstance(node, ast.Assign) and (isinstance(node.value, (ast.Compare, ast.BoolOp))
+        elif isinstance(node, ast.Assign) and isinstance(node.value, ast.BoolOp):
+            # Python returns the selected operand, including its sign. Keep
+            # the destination untouched until the entire RHS is evaluated.
+            key = f"logical.{len(self.robot._actions)}"
+            op = "!=" if isinstance(node.value.op, ast.And) else "=="
+            expr = Expr("var", key)
+            for index, operand in enumerate(node.value.values):
+                if index:
+                    start = len(self.robot._actions) + 1
+                    self.robot._record(Block("if", f"if {key} {op} 0",
+                                             Compare(expr, op, Expr("int", 0))))
+                assignment = ast.Assign([ast.Name(key, ast.Store())], operand)
+                self.assign(ast.fix_missing_locations(ast.copy_location(assignment, operand)))
+                if index:
+                    self.robot._record(Marker("end", start))
+        elif isinstance(node, ast.Assign) and (isinstance(node.value, ast.Compare)
                 or isinstance(node.value, ast.UnaryOp) and isinstance(node.value.op, ast.Not)
                 or self.marked(node.value, "__brick_predicate__")):
             condition = self.condition(node.value)
@@ -345,15 +361,18 @@ class _Recorder:
         if name == "log":
             if node.keywords or not 1 <= len(node.args) <= 6:
                 self.error(node, "log one to six named values")
-            names = []
+            names, labels = [], []
             for arg in node.args:
-                column = arg.id.split(".")[-1] if isinstance(arg, ast.Name) else ""
-                if (not column or not column.isascii() or len(column) > 32
-                        or column in Log(tuple(names)).columns or column == "elapsed_ms"):
+                if not isinstance(arg, ast.Name):
+                    self.error(arg, "log distinct variable names of up to 32 ASCII characters")
+                column = getattr(arg, "brick_column", arg.id.split(".")[-1])
+                if (not column.isidentifier() or not column.isascii() or len(column) > 32
+                        or column in labels or column == "elapsed_ms"):
                     self.error(arg, "log distinct variable names of up to 32 ASCII characters")
                 self.expr(arg)
                 names.append(arg.id)
-            self.robot._record(Log(tuple(names)))
+                labels.append(column)
+            self.robot._record(Log(tuple(names), tuple(labels)))
             return
         # Resolve the method without running properties or __getattr__.
         method = inspect.getattr_static(type(self.robot), name, None) if name else None
@@ -441,6 +460,9 @@ class _Recorder:
         for node in body:
             step = len(self.robot._actions) + 1
             if isinstance(node, ast.Expr):
+                if (self.marked(node.value, "__brick_value__")
+                        or self.marked(node.value, "__brick_predicate__")):
+                    self.error(node, "use the sensor result in an assignment or condition")
                 self.action(node.value)
             elif isinstance(node, (ast.Assign, ast.AugAssign)):
                 self.assign(node)

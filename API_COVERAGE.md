@@ -5,7 +5,9 @@ the project. The inventory has 208 selectable profiles, including variants
 and shared designs, and 142 example programs. `robot_for(name).api()`
 lists the supported calls. `python -m examples NAME --api` shows signatures.
 The [profile matrix](tests/test_profiles.py) builds and simulates 5,112
-profile/method combinations across 199 distinct method names. It also
+profile/method combinations across 199 distinct method names. The matrix
+supplies synthetic wheel dimensions for geometry methods. Set measured
+dimensions on real builds before using those calls. The matrix also
 replays every mission after swapping input and motor ports. It checks
 one basic scenario per method, with targeted failure tests elsewhere.
 This evidence cannot prove every combination or physical behavior.
