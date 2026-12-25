@@ -7,6 +7,7 @@ import runpy
 from tempfile import TemporaryDirectory
 
 from bonus import HERE, PAGES, generate
+from kit_31313 import CALLOUTS, STOCK, inventory
 from render import stages
 
 # Sample the nominal occupied stud centres of common fasteners. For ball ends
@@ -73,15 +74,21 @@ def chapter(robot, last_page):
         for url in re.findall(r'\]\((?!https?://)([^)]+)\)', page.read_text(encoding='utf8')):
             if not (folder / url.split('#')[0]).exists():
                 raise ValueError((page, 'broken file link', url))
+    checks = inventory(robot, groups, steps)
     try:
-        sockets = inspect_fasteners(groups, include_7l=robot in ('robodoz3r', 'wack3m'))
+        sockets = inspect_fasteners(groups, include_7l=robot in CALLOUTS)
     except ValueError as issue:
         raise ValueError(robot, issue) from issue
-    print(f'  {len(pictures)} illustrations, {sockets} shared axle/bush centres')
+    print(f'  {len(pictures)} illustrations, {sockets} shared axle/bush centres, '
+          f'{checks} booklet part counts')
     return len(groups), len(pictures), sum(len(refs) for _, refs in groups)
 
 
 if __name__ == '__main__':
+    if not CALLOUTS.keys() <= PAGES.keys():
+        raise ValueError(('unknown booklet', CALLOUTS.keys() - PAGES.keys()))
     totals = [chapter(robot, end) for robot, end in PAGES.items()]
     steps, views, parts = map(sum, zip(*totals))
     print(f'{len(totals)} models, {steps} steps, {views} drawings, {parts} references')
+    print(f'{len(STOCK)} stock limits per model, {sum(map(len, CALLOUTS.values()))} '
+          f'part counts by stage across {len(CALLOUTS)} booklets')

@@ -37,22 +37,32 @@ Each `assemble.py` supplies the PDF digest, front camera and numbered groups of 
 
 Run `python -B verify_bonus.py` from this directory to check the ten local chapters together. This verifies the drawing links, coverage of every assembly page, the language arrays and the counts from each LDraw file. To compare all pixels with fresh renders, run the final command above for each model using the same environment.
 
-The additional fastener test samples stud centres along the axes of common pins and axles. It allows a 3L axle tip to enter the hollow bush of a 32054 on the same axis. The ten shared centres in these layouts correspond to four insertions in BOBB3E, two in DINOR3X, two in MR. B3AM and two in WACK3M. The check does not test solid intersections, insertion depths or motion. It can miss an offset pin, an unsupported panel or a linkage that binds.
+The fastener test samples stud centres along the axes of common pins and axles. The six models in the table below also have a 7L axle check. A 32054 has a hollow bush at one end. The test accepts a coaxial axle tip only when it enters that end in the correct direction. The observed seats are six in ROBODOZ3R, four each in BOBB3E and WACK3M, and two each in DINOR3X and MR. B3AM. These samples cannot establish interference, insertion depth or motion.
+
+A separate test with 7L sampling enabled on BOBB3E flags its page 41 shaft and the blue pins from pages 22 and 28. Check the bed pivot against page 60 before relying on that pose. The booklet calls for all those parts.
 
 ## Sorting parts
 
-The per-stage bills describe the drawings. A secondary count check uses [John Holbrook’s 31313 inventory](https://www.johnholbrook.us/LEGO/sets/31313.ldr), SHA-256 `b629218867058385c66eca9790324486e55ffaf0fb471e4f7ef7d8b93b9a7ea9`. That file describes loose parts. No geometry or placements were copied from it. Check the booklet and physical kit when sorting. Counts below compare shape IDs across colours. They group 64871 with 32278, 64290 with 32525, and variants of 32123, 32198, 32556, 4185 and 6575. Belt links represent sections of a continuous rubber belt. See KRAZ3 for its small tyre substitution.
+Use [LEGO booklet 6124045, page 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47) for the set contents (SHA-256 `a5477efbebbaf75bf9932358b3e6b1d9122100932dfc0b2bcf41a85fc5a1b6d8`). For each design count each blue parts box once, apply its multipliers and use yellow insets to check placement. A new view of a completed assembly adds no pieces. Page numbers start at the PDF cover. The models are alternatives built one at a time from set 31313.
 
-| Model | Higher counts in the drawing than in the comparison inventory, shown as drawing / list |
-| --- | --- |
-| RAC3R | 6628 × 6 / 4 |
-| ROBODOZ3R | 32140 × 10 / 8 |
-| EV3D4 | 6558 × 42 / 38, 48989 × 14 / 12, 6536 × 10 / 8 |
-| KRAZ3 | 32525 × 4 / 3 |
-| PLOTT3R | 40490 × 9 / 8, 6628 × 6 / 4, 32525 × 4 / 3 |
-| WACK3M | 32009 × 12 / 9, 32034 × 7 / 6, 32525 × 4 / 3, 32138 × 4 / 3 |
+Each pair below is **booklet and CAD quantity / LEGO kit quantity**. Click a model for the source pages and the parts that distinguish similar connectors. Every listed CAD count agrees with the original build steps.
 
-These differences may reflect a different inventory revision or a misread connector. Do not treat them as a shopping list. Check the part in the corresponding PDF callout first.
+| Model | LDraw design and quantity | What to check |
+| --- | --- | --- |
+| [RAC3R](rac3r/AUDIT.md) | 6628 · 6/6 | The parts key and pages 12, 19 and 23 agree on three pairs of black ball pins. The two grey axle balls are separate. |
+| [ROBODOZ3R](robodoz3r/AUDIT.md) | 32140 · 8/8 | The two infrared arches on pages 21–22 use 3×5 elbows. Eight shorter 2×4 elbows go on later. |
+| [EV3D4](ev3d4/AUDIT.md) | 6558 · 38/38, 48989 · 12/12, 6536 · 7/8 | Separate short axle pins from long pins, the page 28 double pins from four-pin blocks, and 1×2 from 1×3 cross blocks. Include the handset. |
+| [KRAZ3](kraz3/AUDIT.md) | 32525 · 4/4 | Each track uses two red 11L rails. |
+| [PLOTT3R](plott3r/AUDIT.md) | 40490 · 8/8, 6628 · 6/6, 32525 · 4/4 | Page 43 adds one 9L reinforcement. Pages 44–45 show the assembly turned. |
+| [WACK3M](wack3m/AUDIT.md) | 32009 · 12/12, 32034 · 6/6, 32525 · 4/4, 32138 · 4/4 | The page 47 centre socket serves both sides. Page 54 uses a stop-bush pin and a perpendicular block. |
+
+[John Holbrook’s 31313 list](https://www.johnholbrook.us/LEGO/sets/31313.ldr) (SHA-256 `b629218867058385c66eca9790324486e55ffaf0fb471e4f7ef7d8b93b9a7ea9`) is a secondary comparison. Even after grouping aliases it lists four black ball pins, three red 11L beams, nine double-bent beams and three grey double pins. LEGO lists six, four, twelve and four respectively.
+
+### Recheck the counts offline
+
+Run `python -B verify_bonus.py` in this directory. [kit_31313.py](kit_31313.py) contains 14 selected element numbers, colours and stock limits plus the page lists for 19 model/part combinations. Each occurrence of a page number represents one added piece. The check groups equivalent LDraw files, including 64290 and 32525. It applies the limits to each of the ten models separately, then compares each transcribed part with its actual additions in every LDraw step. EV3D4 explicitly sets aside the page 93 pin and block until docking at stage 23.
+
+These checks cover the listed families. The complete per-stage bills describe the drawings. Belt segments, alternative tyre representations and the omitted flexible leads make reference totals unsuitable as a physical piece count. See the individual source notes before sorting the rest of the kit.
 
 ## Credits
 
