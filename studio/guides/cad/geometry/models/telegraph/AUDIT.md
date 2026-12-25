@@ -6,6 +6,12 @@ Jason Allemann designed this [EV3 Home 31313 plotter](https://jkbrickworks.com/t
 
 These original engineering sketches, captions and proposed assembly order are an independent study. Copyright in the design, instructions and video remains with Jason Allemann. The source guide specifies personal use and restricts redistribution and modification. Use the links to consult it. No source page, video, project or third-party CAD asset is included. [LDraw parts terms](https://library.ldraw.org/documentation/licenses-and-legal/legal-information) apply separately.
 
+## Original video checkpoints
+
+* **Steps 22–24** — [00:07](https://www.youtube.com/watch?v=dIgSKPzLC9g&t=7s) shows a disc key on a black arm with a separate EV3 and a brown base. The [01:43 wide view](https://www.youtube.com/watch?v=dIgSKPzLC9g&t=103s) shows the second unit to the left of the receiver. These steps build the receiver and its own key per 1701. The remote sender, brown plinth and alphabet card are separate demonstration equipment.
+* **Steps 1–10, 12, 19 and 22–24** — [00:51](https://www.youtube.com/watch?v=dIgSKPzLC9g&t=51s) shows the left-hand controller screen up, leads in 1 and 4, disc key, red rail, paired black feed wheels, sheet under the wheels and a vertical pen. A red spot falls on the paper.
+* **Steps 14–21 and 24** — [02:17](https://www.youtube.com/watch?v=dIgSKPzLC9g&t=137s) shows the pen nearer the grey pulley on the right with marks on the page. Use this view to check lateral travel. Motor letters come from the written instructions.
+
 ## Fit and evidence
 
 * **Observed** — separate cabled key, colour sensor below the paper, two pairs of feed tyres, two 12/36 drives, pulley carriage, a worm lift and an elastic pen clip. The two drive pairs each have 60 LDU between centres. The 24-tooth gear is 40 LDU above the worm. Leave room to slide it out of mesh. A sideways gear adjustment frees the carriage for the initial height check.

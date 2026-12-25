@@ -9,6 +9,13 @@ Jason Allemann designed the [original machine](https://jkbrickworks.com/luuma-ev
 
 The original manuals and design are © 2013 Jason Allemann. Follow the links to consult them and their use terms. These drawings, proposed assembly order and captions are an independent study. No source page, video, program or third-party CAD asset is bundled. [LDraw part terms](https://library.ldraw.org/documentation/licenses-and-legal/legal-information) apply separately.
 
+## Original video checkpoints
+
+* **Steps 13–15, 19–25 and 30** — [00:00](https://www.youtube.com/watch?v=6xCd55oSgO4&t=0s) shows the red lever in a slot through the black top and a separate opening near one end. At [00:42](https://www.youtube.com/watch?v=6xCd55oSgO4&t=42s) the hand is above the lever with the cover closed.
+* **Steps 1–5, 16–18 and 30** — [01:25](https://www.youtube.com/watch?v=6xCd55oSgO4&t=85s) and [01:39](https://www.youtube.com/watch?v=6xCd55oSgO4&t=99s) show the underside. Compare the four tyres, red parallel rails, grey cross supports and light-coloured motors.
+* **Steps 3–5, 8–11 and 17–18** — [01:54](https://www.youtube.com/watch?v=6xCd55oSgO4&t=114s) shows the exposed chassis with a grey sensor head at one end, cable loops, a yellow wheel bush and the rails. The cover stands separately. The frame does not establish every axle depth or hinge offset.
+* **Steps 25–30** — [02:03](https://www.youtube.com/watch?v=6xCd55oSgO4&t=123s) and [02:08](https://www.youtube.com/watch?v=6xCd55oSgO4&t=128s) show the closed case again. Compare the final outline and check that the lever remains accessible.
+
 ## Fit and evidence
 
 * **Observed** — four tyres on separate axles. Two large motors drive the arm and switch mechanism. A medium motor drives the wheels. The enclosure sits over a separately assembled core. Its hatch and switch move independently.
