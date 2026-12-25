@@ -116,6 +116,13 @@ def main(*, verify=False):
             view.evaluate_js("document.getElementById('compile').click()")
             for _ in range(100):
                 if view.evaluate_js("document.querySelector('footer').textContent.includes('84 bytes')"):
+                    break
+                time.sleep(.1)
+            else:
+                return
+            view.evaluate_js("document.getElementById('guides').click()")
+            for _ in range(100):
+                if view.evaluate_js("document.getElementById('book').dataset.ready === 'true'"):
                     passed = True
                     return
                 time.sleep(.1)

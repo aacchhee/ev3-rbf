@@ -87,7 +87,9 @@ public final class StudioActivity extends Activity {
         });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
-                return true;
+                // Only the bundled reader may navigate inside the local editor.
+                return r.isForMainFrame() || !r.getUrl().buildUpon().clearQuery().build().toString()
+                        .equals("file:///android_asset/build.html");
             }
         });
         view.addJavascriptInterface(new Bridge(), "mobile");

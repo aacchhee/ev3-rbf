@@ -294,6 +294,7 @@ if (typeof includedPages !== 'undefined') {
   el('load').hidden=true;
 }
 translate();
+if (embedded) parent.postMessage({guide:'ready'},'*');
 storePack().then(async file=>{
   if (file && !book) {
     const saved=await readPack(file);
