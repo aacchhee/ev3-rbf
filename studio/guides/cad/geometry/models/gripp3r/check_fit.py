@@ -66,6 +66,21 @@ def check_fit(path=HERE / 'model.ldr'):
         match(min(dist(hole, c+y*2.55) for c, x, _, _ in shafts
                   for y in (x, -x)), 0, 'thin top beam')
 
+    # Each 8L shaft goes through the connector, the full sleeve and
+    # the upper hole of the outer block. Check both handed assemblies.
+    for step in (16, 18):
+        centre, axis, _, _ = parts(step, 55013, 1)[0]
+        sleeve, bore, _, _ = parts(step, 62462, 1)[0]
+        connector, hole, _, _ = parts(step, 32039, 1)[0]
+        block, socket, down, _ = parts(step, 42003, 1)[0]
+        for vector in (bore, hole, socket):
+            match(hypot(*axis.cross(vector)), 0, 'shoulder shaft alignment')
+        for end in (sleeve+bore, sleeve-bore):
+            shaft(end, centre, axis, 4, 'sleeve')
+        match(dist(connector+1.5*axis, sleeve), 0, 'inner connector')
+        match(dist(block-down, sleeve+1.5*axis), 0, 'upper socket')
+        match(dist(block-down, centre+3.5*axis), 0, 'stop seating')
+
     # Cam end sockets are at local Y = +/-1. They share a pair of 2L
     # axles through the last and third-last holes in the long centre beam.
     origin, _, _, z = parts(21, 32009, 1)[0]
@@ -113,7 +128,7 @@ def check_fit(path=HERE / 'model.ldr'):
                 match(min(dist(p, mid) for p, *_ in parts(step, '53992k01', 24)),
                       0, 'track spacing')
     print(f'GRIPP3R roller gap {gap:.3f} studs, load 5.400, margin {gap-5.4:.3f}. '
-          'Tower, cams, crest and track stations passed.')
+          'Tower, shoulders, cams, crest and track stations passed.')
 
 
 if __name__ == '__main__':

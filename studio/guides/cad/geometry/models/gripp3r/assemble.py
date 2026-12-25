@@ -253,11 +253,11 @@ def bracket(s):
     pin(q+5*Y, X, 32054)
     # The stopped shaft passes through the top socket of the 1 x 3
     # shoulder block, two holes above the short arm pivot.
-    pin(shoulder+4*s*X+2*U, s*X, 55013, DARK)
+    pin(shoulder+4.5*s*X+2*U, s*X, 55013, DARK)
     part(42003, R, q+3*s*X+U, X, Y)
-    wheel(62462, G, q+1.5*s*X+2*U)
-    part(32039, G, q+2*U, Z, Y)
-    axle(2, q+2*U+Z, Z)
+    part(62462, G, q+1.5*s*X+2*U)
+    part(32039, G, q+2*U, X, U)
+    axle(2, q+2*U+1.5*Z, Z)
 
 
 step("60-63", "Join two bent rails with grey and red crosspieces. Pin the first shoulder to the brick and pass the 8L stop axle through the upper socket and grey sleeve. Check the axle passes through both supports without spreading them.|Koble to bøyde bjelker med grå og røde tverrstykker. Fest første skulder til klossen og før stoppakslingen på 8 gjennom øvre feste og den grå hylsen. Sjekk at akslingen går gjennom begge støttene uten å presse dem fra hverandre.|Соедините две изогнутые балки серой и красной поперечинами. Установите первое плечо на блок и проденьте ось длиной 8 с упором через верхнее гнездо и серую втулку. Ось должна проходить через обе опоры, не раздвигая их.|Verbinde zwei Winkelbalken mit grauen und roten Querstücken. Befestige die erste Schulter am Stein und führe die 8er-Achse mit Anschlag durch die obere Aufnahme und die graue Hülse. Die Achse muss durch beide Stützen passen, ohne sie auseinanderzudrücken.", eye=side, start=13)
