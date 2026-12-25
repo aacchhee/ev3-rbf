@@ -119,7 +119,7 @@ step("29-31", "Build a side rail with its bends facing in. Hold the centre betwe
 
 def brick_side(s):
     for d in sides:
-        corner(V(s*5, -1.5, 8.5*d), -d*Z, -s*X)
+        corner(V(s*5, -1.5, 9*d), -d*Z, -s*X)
         axle(3, V(s*5, -1.5, d), Y)
         for z in (4, 6):
             pin(V(s*5, -2, d*z), Y)
@@ -146,10 +146,10 @@ part(95646, W, V(0, -5, 0), -X, Y)
 step("35-40", "Mirror the second side. Bridge the ends with the short black beams, insert the rear pivot and connect the drive to B.|Speil den andre siden. Fest korte svarte bjelker på tvers, sett inn bakre leddaksling og koble drivmotoren til B.|Соберите вторую сторону зеркально. Соедините концы короткими чёрными балками, вставьте заднюю ось шарнира и подключите привод к B.|Baue die zweite Seite spiegelbildlich. Überbrücke die Enden mit kurzen schwarzen Balken, setze die hintere Gelenkachse ein und schließe den Antrieb an B an.", eye=rear)
 brick_side(-1)
 for d in sides:
-    beam(7, V(0, -.5, d*8.5), X, Y)
+    beam(7, V(0, -.5, d*9), X, Y)
     for s in sides:
-        part(41678, G, (s*2, -1.5, d*8.5), X, Z)
-        pin(V(s*3, -1, d*8.5), Y, 6558 if d < 0 else 2780)
+        part(41678, G, (s*2, -1.5, d*9), X, Z)
+        pin(V(s*3, -1, d*9), Y, 6558 if d < 0 else 2780)
 beam(5, V(0, -1.5, -9.5), X, Y)
 pin(V(0, -2.5, -10.5), Y, 87083, DARK)
 
@@ -158,18 +158,24 @@ step("41-44", "Make the first steering frame with two bent beams. Trap the small
 
 
 def skid(s):
-    for d in sides:
-        corner(V(s*2, -2.5, 16+4*d), -d*Z, U)
-    beam(5, V(s*3, -2.5, 16), Z)
-    beam(3, V(s*3, -2.5, 18), Z)
-    for z in (14, 16, 17):
+    # The two bent rails meet face to face at opposite ends of the opening.
+    corner(V(s*2, -2.5, 12), Z, U)
+    corner(V(s*3, -6.5, 20), -Z, Y)
+    beam(32526, V(s*3, -2.5, 16), -Z, -X)
+    beam(5, V(s*4, -2.5, 16), Z)
+    beam(3, V(s*5, -2.5, 17), Z)
+    for z in (16, 18):
+        pin(V(4.5*s, -2.5, z), s*X)
+    for z in (12, 14):
         pin(V(2.5*s, -2.5, z), s*X)
-    pin(V(2.5*s, -2.5, 18), s*X, 32556)
-    pin(V(2.5*s, -4.5, 12), s*X, 6558)
-    pin(V(2.5*s, -2.5, 13), s*X, 87083, DARK)
-    for z, x in ((13, 3.8), (18, 3.7)):
-        wheel(42610, G, V(x*s, -2.5, z))
-    wheel(50951, 256, V(3.7*s, -2.5, 18))
+    pin(V(3.5*s, -2.5, 15), s*X, 6558)
+    pin(V(3*s, -2.5, 17), s*X, 32556)
+    pin(V(2*s, -4.5, 12), -s*X, 6558)
+    pin(V(2.5*s, -5.5, 12), s*X)
+    pin(V(3*s, -2.5, 13), s*X, 6587)
+    for z in (13, 17):
+        wheel(42610, G, V(3*s, -2.5, z))
+    wheel(50951, 256, V(3*s, -2.5, 17))
 
 
 skid(1)
@@ -189,7 +195,7 @@ for s in sides:
     pin(V(s, -4.5, 13), X, 6558)
 beam(32140, V(0, -5.5, 12), Z)
 axle(3, V(0, -5.5, 12))
-axle(9, V(0, -4.5, 13))
+axle(5, V(0, -4.5, 13))
 step("52-57", "Build two white covers. Put four pins and a central blade on each crossbar. Fit one over steering and the other over the rear drive. Connect steering to A.|Bygg to hvite deksler med fire pinner og et blad midt på hver tverrbjelke. Fest ett over styringen og ett over bakmotoren. Koble styringen til A.|Соберите два белых кожуха. На каждой поперечине закрепите четыре штифта и лезвие в центре. Накройте рулевой узел и задний привод. Подключите рулевой мотор к A.|Baue zwei weiße Abdeckungen. Stecke je vier Stifte und eine mittlere Klinge auf die Querbalken. Decke Lenkung und Heckantrieb ab und verbinde die Lenkung mit A.", eye=[.7, -1, .2])
 for q in (V(0, -7, 16), V(0, -6.5, -12)):
     beam(5, q, X, Z)
@@ -212,15 +218,15 @@ for s in sides:
     pin(motor-7*rise+1.5*s*X, s*X)
     pin(motor-9*rise+2*s*X, s*X, 6558)
 axle(7, motor-8*rise)
-step("66-69", "Attach a blade and a white tooth to the paired 15-hole beams. Brace both sides of the red hub with seven-hole beams.|Fest et blad og en hvit tann til de to 15-hullsbjelkene. Støtt det røde navet med en sjuhullsbjelke på hver side.|Закрепите лезвие и белый зуб на паре балок длиной 15. Усильте обе стороны красной ступицы балками длиной 7.|Befestige eine Klinge und einen weißen Zahn an den beiden 15er-Balken. Stütze die rote Nabe beidseitig mit 7er-Balken.", eye=rear, start=14)
+step("66-69", "Attach a blade and a white tooth to the paired 15-hole beams. Fit the temporary red peg three holes from the free end as on page 67. Brace both sides of the red hub with seven-hole beams.|Fest et blad og en hvit tann til de to 15-hullsbjelkene. Sett den røde hjelpepinnen i det tredje hullet fra den frie enden som på side 67. Støtt det røde navet med en sjuhullsbjelke på hver side.|Закрепите лезвие и белый зуб на паре балок длиной 15. Вставьте временный красный штифт в третье отверстие от свободного конца, как на странице 67. Усильте обе стороны красной ступицы балками длиной 7.|Befestige eine Klinge und einen weißen Zahn an den beiden 15er-Balken. Stecke den roten Hilfsstift wie auf Seite 67 ins dritte Loch vom freien Ende. Stütze die rote Nabe beidseitig mit 7er-Balken.", eye=rear, start=14)
 up = turn(U, Z, 14)
 ahead = up.cross(X)
 for s in sides:
     beam(15, motor+8*up+s*X, up)
     beam(7, motor+2*up+2*s*X, up)
-    for i in (0, 3, 5):
+    for i in (0, 1, 3, 5):
         pin(motor+i*up+1.5*s*X, s*X)
-for i in (14, 15):
+for i in (13, 15):
     pin(motor+i*up, X, 6558)
 part(32184, R, motor+14*up, X, ahead)
 blade(motor+14*up+ahead, -up)
@@ -228,32 +234,36 @@ beam(41669, motor+14*up+2*ahead, up, X, W)
 step("70-76", "Make the two short white cheeks on five-hole beams. Keep the tan pin on the first side. Add the bent link and the nine-hole spine between the cheeks.|Bygg de hvite kinnene på femhullsbjelker. La den beige pinnen være på første side. Legg den bøyde koblingen og nihullsbjelken mellom kinnene.|Соберите белые щёки на балках длиной 5. Оставьте бежевый штифт на первой стороне. Вставьте изогнутое звено и балку длиной 9 между щёками.|Baue die weißen Wangen auf 5er-Balken. Lass den beigen Stift auf der ersten Seite. Setze das Winkelstück und den 9er-Balken zwischen die Wangen.", eye=side, start=14)
 for s in sides:
     beam(5, motor-2*rise+2*s*X, rise)
-    part(64683 if s > 0 else 64391, W, motor+s*3*X, -X, -rise.cross(X))
+    part(64391 if s > 0 else 64683, W, motor+s*3*X, -X, rise.cross(X))
     pin(motor+2.5*s*X, s*X, 43093)
     part(32013, R, motor+s*3*X+ahead, X, Y)
-    pin(motor-2*rise+1.5*s*X, s*X)
-    pin(motor-3*rise+1.5*s*X, s*X, 6558)
+    for i in (2, 4):
+        pin(motor-i*rise+2.5*s*X, s*X)
+    for i in (1, 3):
+        pin(motor-i*rise+1.5*s*X, s*X, 6558)
 pin(motor-rise, X, 32556)
-beam(9, motor+8*up-2*ahead, up)
-beam(5, motor+6*up-2*ahead+X, up)
+# Rear spine. The bent links turn back at the top, opposite the front rails.
+spine = motor-3*ahead
+beam(9, spine+9*up, up)
+beam(5, spine+3*up, up)
 for s in sides:
-    part(32271, K, motor+11*up-2*ahead+s*X, -ahead, -X)
-for i in (6, 7, 9):
-    pin(motor+i*up-2*ahead, X, 6558)
-axle(3, motor+11*up-2*ahead)
+    part(32271, K, spine+6*up+s*X, -ahead, X)
+for i in (7, 9, 11):
+    pin(spine+i*up, X, 6558)
+axle(3, spine+6*up)
 step("77-80", "Slip the long rails over the temporary red peg. Join the tops with an L-beam. Sandwich both linkages between red blocks on two five-hole axles.|Tre de lange bjelkene over den midlertidige røde pinnen. Koble toppene med en L-bjelke. Lås leddene mellom røde klosser med to femhullsakslinger.|Наденьте продольные балки на временный красный штифт. Соедините верхушки уголком. Зажмите тяги между красными блоками на двух осях длиной 5.|Schiebe die langen Balken auf den roten Hilfsstift. Verbinde sie oben mit einem L-Balken. Fasse beide Gelenke mit roten Blöcken auf zwei 5er-Achsen ein.", eye=rear, start=14)
 joint = motor+26*up
 beam(15, joint-7*up, up)
 for s in sides:
-    beam(13, joint-6*up-3*ahead+s*X, up)
-    pin(joint-(2+s)*up-3*ahead, s*X, 6558)
-    part(32184, R, motor+15*up-1.5*ahead+2*s*X, X, ahead)
-beam(32140, joint, -ahead, X)
-for q in (.5, 2.5):
-    axle(5, motor+15*up-q*ahead)
+    beam(13, joint-7*up-3*ahead+s*X, up)
+    pin(joint-(3+s)*up-3*ahead, X, 6558)
+    part(32184, R, motor+14*up-1.5*ahead+2*s*X, X, ahead)
+beam(32140, joint, -ahead, -X)
+for q in (0, 3):
+    axle(5, motor+14*up-q*ahead)
 
 b.chapter("Head and jaw|Hode og kjeve|Голова и челюсть|Kopf und Kiefer")
-step("81-84", "Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs.|Bygg underkjeven mellom to sjuhullsbjelker. Bruk den beige pinnen som hengsel og fest fire hvite tenner.|Соберите нижнюю челюсть между двумя балками длиной 7. Вставьте бежевый шарнирный штифт и закрепите четыре белых клыка.|Baue den Unterkiefer zwischen zwei 7er-Balken. Verwende den beigen Stift als Gelenk und stecke vier weiße Fangzähne auf.", eye=side, start=16)
+step("81-84", "Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs.|Bygg underkjeven mellom to sjuhullsbjelker. Bruk den beige pinnen som hengsel og fest fire hvite tenner.|Соберите нижнюю челюсть между двумя балками длиной 7. Вставьте бежевый шарнирный штифт и закрепите четыре белых клыка.|Baue den Unterkiefer zwischen zwei 7er-Balken. Verwende den beigen Stift als Gelenk und stecke vier weiße Fangzähne auf.", eye=side, start=14)
 jaw = joint-4*up
 down = turn(Y, Z, 42)
 for s in sides:
@@ -272,37 +282,41 @@ part(41678, G, joint-3*up)
 step("85-88", "Set the infrared sensor between two nine-hole rails. Slide the red teeth onto the long front axle. Use two red bushes on the head hinge.|Fest den infrarøde sensoren mellom to nihullsbjelker. Tre de røde tennene på den lange frontakslingen. Lås hodeleddet med to røde bøssinger.|Зажмите ИК-датчик между двумя балками длиной 9. Наденьте красные зубья на длинную переднюю ось. Закрепите шарнир головы двумя красными втулками.|Setze den Infrarotsensor zwischen zwei 9er-Balken. Schiebe die roten Zähne auf die lange vordere Achse. Sichere das Kopfgelenk mit zwei roten Buchsen.", eye=side, start=17)
 nose = turn(Z, U, 17)
 h = nose.cross(X)
-part(95654, W, joint+3*nose, -X, h)
+part(95654, W, joint+2*nose, -X, h)
 for s in sides:
     beam(9, joint+3*nose+s*X, nose)
     beam(41669, joint+7*nose+2*s*X, -h, X, R)
     wheel(3713, R, joint+2*s*X)
-    pin(joint+(-2+s)*nose+1.5*s*X, s*X)
-for i in (2, 4):
+    pin(joint+2.5*nose-2*h+2*s*X, nose)
+for i in (1, 3):
     pin(joint+i*nose, X, 6558)
 part(32184, R, joint+6*nose, X, nose)
 for i, length in ((0, 5), (5, 3), (7, 5)):
     axle(length, joint+i*nose)
-step("89-93", "Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them.|Støtt begge sider av kjeven. Fest to blader langs nakken og sett de lange hvite panelene utenpå.|Укрепите челюсть с двух сторон. Закрепите два лезвия вдоль задней части шеи, снаружи установите длинные белые панели.|Verstrebe beide Kieferseiten. Stecke zwei Klingen am Nacken ein und setze die langen weißen Verkleidungen außen an.", eye=rear, start=16)
+step("89-93", "Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them.|Støtt begge sider av kjeven. Fest to blader langs nakken og sett de lange hvite panelene utenpå.|Укрепите челюсть с двух сторон. Закрепите два лезвия вдоль задней части шеи, снаружи установите длинные белые панели.|Verstrebe beide Kieferseiten. Stecke zwei Klingen am Nacken ein und setze die langen weißen Verkleidungen außen an.", eye=rear, start=14)
 for s in sides:
-    part(32348, K, joint-3*ahead+s*2*X, ahead, X)
-    pin(joint-4*up+s*1.5*X, s*X)
-    pin(joint-5*up+s*1.5*X, s*X)
+    part(32348, K, joint-ahead+s*2*X, ahead, X)
+    for i in (4, 6):
+        pin(joint-i*up-3*ahead+s*1.5*X, s*X)
     q = joint-3*up-4*ahead+s*X
     part(32013, R, q, X, up.cross(X))
     blade(q-up, -up)
     pin(q+s*1.5*X, s*X, 43093)
     beam(41669, q+2*s*X, -ahead, X, R)
-axle(3, joint-3*ahead)
-flank(joint-4*up-3*ahead, -up, -ahead)
-step("94-98", "Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg.|Før 50 cm kabelen til port 4 med slakk i begge ledd. Fest de røde brakettene og de hvite hodedekslene. Fjern den midlertidige røde pinnen.|Проложите кабель 50 см до порта 4 с запасом у обоих шарниров. Закрепите красные кронштейны и белые крышки головы. Снимите временный красный штифт.|Führe das 50-cm-Kabel mit Spiel an beiden Gelenken zu Anschluss 4. Befestige die roten Halter und weißen Kopfverkleidungen. Ziehe den roten Hilfsstift heraus.", eye=side, start=16)
-axle(3, motor+8*up-2*ahead)
+axle(5, joint-ahead)
+pin(joint-up-3*ahead, X, 6558)
+flank(joint-2*up-3*ahead, -up, -ahead)
+step("94-98", "Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg.|Før 50 cm kabelen til port 4 med slakk i begge ledd. Fest de røde brakettene og de hvite hodedekslene. Fjern den midlertidige røde pinnen.|Проложите кабель 50 см до порта 4 с запасом у обоих шарниров. Закрепите красные кронштейны и белые крышки головы. Снимите временный красный штифт.|Führe das 50-cm-Kabel mit Spiel an beiden Gelenken zu Anschluss 4. Befestige die roten Halter und weißen Kopfverkleidungen. Ziehe den roten Hilfsstift heraus.", eye=side, start=14)
+axle(3, spine+5*up)
 for s in sides:
-    p = joint+2*nose+3*s*X
-    part(42003, R, p, X, h)
-    pin(p-.5*s*X, s*X, 43093)
-    axle(2, p-h+s*.5*X)
-    part(61071 if s == 1 else 61070, W, p-2.6*h+nose, -X, h)
+    # Each brow carries two adjacent axle/pin/axle blocks. The upper
+    # axle-pin seats in the middle hole of the white three-hole fairing.
+    p = joint+2*nose+2*s*X-2*h
+    for d in (0, 1):
+        part(32184, R, p+d*s*X, X, h)
+    pin(p-h+1.5*s*X, -s*X, 43093)
+    axle(2, p+h+s*.5*X)
+    part(61071 if s == 1 else 61070, W, p-h+2*s*X, -X, h)
 step("98-101", "Place the beacon beside the robot for Mission 4. Keep both pivots and the jaw free of cables.|Legg fjernkontrollen ved siden av roboten til oppdrag 4. Hold ledninger unna begge leddene og kjeven.|В задании 4 положите пульт рядом с роботом. Освободите оба шарнира и челюсть от проводов.|Lege die Fernbedienung für Mission 4 neben den Roboter. Halte beide Gelenke und den Kiefer frei von Kabeln.", eye=[1, -.7, .55])
 part(72156, W, (13, -2.5, 6))
 b.finish()
