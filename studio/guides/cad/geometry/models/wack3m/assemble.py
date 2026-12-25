@@ -66,28 +66,33 @@ EYE = [-.89, -.63, 1.49]
 SHA256 = 'f7baab9462c43536a6f5495a2de3931c8111ac29f31a6989b12892c88a8d19b3'
 
 
-def target(x):
-    axle('8s', x, -1.25, 5, 'Y')
-    put('4185b', grey, x, -4.9, 5, 'zxy', 0)
-    put(2815, black, x, -4.9, 5, 'zxy', 0)
-    put(32498, black, x, -4.15, 5, 'zxy', 0)
-    bush(x, -3.4, 5, 'y', True)
-    bush(x, 2.2, 5, 'y')
+def target(x, z=5):
+    axle('8s', x, -1.25, z, 'Y')
+    put('4185b', grey, x, -4.9, z, 'zxy', 0)
+    put(2815, black, x, -4.9, z, 'zxy', 0)
+    put(32498, black, x, -4.15, z, 'zxy', 0)
+    bush(x, -3.4, z, 'y', True)
+    bush(x, 2.2, z, 'y')
 
 
 def rocker(x, middle=False):
+    z = 8 if middle else 9
     for s in (-1, 1):
-        put(42003, red, x+s, -2, 8, 'ZYX')
+        put(42003, red, x+s, -2, z, 'ZYX')
     for s in (-1, 1) if middle else (-1,):
-        beam(3, x+2*s, -1, 8, 'y')
+        beam(3, x+2*s, -1, z, 'y')
         for y in (-1, 0):
-            pin(x+2.5*s, y, 8)
-        pin(x+1.5*s, -2, 8)
-    pin(x, -1, 8, 'x', 6558)
+            if hand < 0 and not middle and y == 0:
+                # The second outer bay uses a long blue pin here (p. 78).
+                pin(x+3*s, y, z, 'X', 6558)
+            else:
+                pin(x+2.5*s, y, z)
+        pin(x+1.5*s, -2, z)
+    pin(x, -1, z, 'x', 6558)
     for s in (-1, 1):
-        pin(x+s*1.5, -3, 8, 'x' if s>0 else 'X', 43093)
+        pin(x+s*1.5, -3, z, 'X' if s>0 else 'x', 43093)
     # 3:4:5 slope. The short arm finishes horizontally below the disc.
-    put(32271, black, x, -1.8, 8.6, (0,-1,0,-.6,0,.8,-.8,0,-.6))
+    put(32271, black, x, -1.8, z+.6, (0,-1,0,-.6,0,.8,-.8,0,-.6))
 
 
 def side(sign):
@@ -108,43 +113,50 @@ def side(sign):
     beam(3,-3,-2,0,'y')
     put(32348,black,-3,0,0,'zxy')
     beam(9,-2,1,0,'y')
-    for y in (-3,3):
+    for y in (-2,3):
         pin(-1.5,y,0)
     beam(2,-1,-3,0,'y')
     pin(-2,5,0,'x',32054)
-    pin(-3.5,4.8,2.4,'X',43093)
+    pin(-3.5,5,0,'x',43093)
 
-    next_step(7, 10, 'Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pivot the grey H-frame on a 7L axle.|Sett to lange pinner gjennom L-bjelken og det nedre motorfestet. Lås med den korte L-en. Heng H-rammen på en 7L-aksel.|Двумя длинными штифтами соедините уголок и нижнюю проушину мотора. Замкните коротким уголком. Установите Н-раму на ось 7L.|Verbinde den L-Träger und die untere Motorlasche mit zwei langen Stiften. Schließe mit dem kurzen L. Lagere den H-Rahmen auf einer 7L-Achse.')
+    next_step(7, 10, 'Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pin the 3L beam along the sloping crank. Pivot the grey H-frame on a 7L axle.|Sett to lange pinner gjennom L-bjelken og det nedre motorfestet. Lås med den korte L-en. Fest 3L-bjelken langs den skrå sveiven. Heng H-rammen på en 7L-aksel.|Двумя длинными штифтами соедините уголок и нижнюю проушину мотора. Замкните коротким уголком. Закрепите балку 3L вдоль наклонной части кривошипа. Установите Н-раму на ось 7L.|Verbinde den L-Träger und die untere Motorlasche mit zwei langen Stiften. Schließe mit dem kurzen L. Befestige den 3L-Träger am schrägen Kurbelarm. Lagere den H-Rahmen auf einer 7L-Achse.')
     put(32526,black,-1,3,-4,'yXz')
     for z in (-2,-4):
         pin(0,3,z,'x',6558)
     put(95658,white,0,0,0,'XYz',0)
     put(32140,black,1,3,-5,'yXz')
-    beam(3,0,-2,0,'y')
-    for y in (-2,-1):
-        pin(-.5,y,0)
-    put(64178,grey,-1,-3,4,'xyz',0)
-    pin(1.5,-3,7)
-    axle(7,0,-3,0)
+    # The 3L reinforcement follows the sloping arm on pages 9 and 73.
+    put(32523,black,-2,4.2,1.6,(0,1,0,-.8,0,.6,.6,0,.8))
+    pin(-2.5,3.6,.8)
+    pin(-2.5,4.2,1.6)
+    put(64178,grey,-2,-3,4,'xyz',0)
+    pin(.5,-3,8)
+    axle(7,1,-3,0)
     pin(-4,-3,0,'X',6558)
 
-    next_step(11, 14, 'Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front.|Lukk øvre skinne med en 9L-bjelke. Fest den hvite tannen på akselen. Bygg den skrå armen mellom de røde festene foran.|Замкните верхнюю рейку балкой 9L. Поставьте белый зуб на ось. Соберите наклонный рычаг между красными блоками спереди.|Schließe die obere Schiene mit einem 9L-Träger. Stecke den weißen Zahn auf die Welle. Baue den schrägen Hebel zwischen die roten Blöcke vorn.')
-    beam(9,2,-3,5)
-    put(32009,black,2,-3,-4,'zXY')
-    pin(1.5,-3,0,'x',43093)
-    pin(2,5,-4,'X',32054)
-    put(41669,white,3,0,0,'yXz')
-    rocker(-1)
+    linkage = (
+        'Use a black pin in the bottom hole of the 3L beam.|Bruk en svart pinne i det nederste hullet på 3L-bjelken.|В нижнее отверстие балки 3L вставьте чёрный штифт.|Setze einen schwarzen Stift ins unterste Loch des 3L-Trägers.'
+        if sign > 0 else
+        'Use the second long blue pin in the bottom hole of the 3L beam.|Bruk den andre lange blå pinnen i det nederste hullet på 3L-bjelken.|В нижнее отверстие балки 3L вставьте второй длинный синий штифт.|Setze den zweiten langen blauen Stift ins unterste Loch des 3L-Trägers.'
+    )
+    base = 'Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front.|Lukk øvre skinne med en 9L-bjelke. Fest den hvite tannen på akselen. Bygg den skrå armen mellom de røde festene foran.|Замкните верхнюю рейку балкой 9L. Поставьте белый зуб на ось. Соберите наклонный рычаг между красными блоками спереди.|Schließe die obere Schiene mit einem 9L-Träger. Stecke den weißen Zahn auf die Welle. Baue den schrägen Hebel zwischen die roten Blöcke vorn.'
+    next_step(11, 14, '|'.join(a+' '+b for a,b in zip(base.split('|'),linkage.split('|'))))
+    beam(9,1,-3,4)
+    put(32009,black,2,-3,-2,'zXY')
+    pin(1.5,-3,2,'x',43093)
+    pin(2,4,-2,'X',32054)
+    put(41669,white,3,-3,0,'yXz')
+    rocker(-2)
 
     next_step(15, 17, 'Thread the 6L axle through the front foot. Stack the rubber ring, pulley, gear and yellow spacer on a stop axle. Insert it from above and retain it underneath.|Tre 6L-akselen gjennom foten. Sett gummiring, remskive, tannhjul og gul avstandshylse på en stoppaksel. Sett den inn ovenfra og lås under.|Проденьте ось 6L через опору. Соберите кольцо, шкив, шестерню и жёлтую втулку на оси с упором. Вставьте сверху и закрепите снизу.|Fädle die 6L-Achse durch den Fuß. Setze Gummiring, Riemenscheibe, Zahnrad und gelbe Buchse auf die Anschlagachse. Führe sie von oben ein und sichere sie unten.', rear)
     put(32009,black,3,-3,9,'ZxY')
     put(32184,red,4,4,9,'xyz')
     pin(3.5,3,9,'x',43093)
     axle(6,2.5,5,9)
-    axle('4c',1.5,-3,5)
+    axle('4c',1.5,-3,4)
     pin(2,-3,6,'X',6558)
-    put(32034,red,-1,-3,5,'yzx',1)
-    target(-1)
+    put(32034,red,-2,-3,4,'yzx',1)
+    target(-2, 4)
 
     next_step(18, 20, 'Add the opposite front post and the red 11L runner. Point the stop heads outward. Pin the second arch over the crank without trapping it.|Monter motsatt stolpe og den røde 11L-skinnen. La stopperne vende ut. Fest buen over sveiven så den kan bevege seg.|Поставьте противоположную стойку и красную рейку 11L. Упоры направьте наружу. Закрепите арку над кривошипом, оставив ему ход.|Montiere die gegenüberliegende Stütze und die rote 11L-Schiene. Die Anschläge zeigen nach außen. Befestige den Bogen über der Kurbel und lasse ihr Spiel.', rear)
     put(32184,red,-6,4,9,'xyz')
@@ -153,20 +165,20 @@ def side(sign):
     put(32009,black,-5,-3,9,'ZxY')
     beam(11,-4,5,4,color=red)
     put(32034,red,-1.5,5,9,'yzx',1)
-    put(6536,red,-6,-3,5,'xyz')
+    put(6536,red,-6,-3,4,'xyz')
     put(6536,red,-6,-3,7,'xyz')
-    axle('4s',-4.5,-3,5,'X')
+    axle('4s',-4.5,-3,4,'X')
     pin(-5,-3,7,'x',6558)
-    put(32009,black,-5,-3,0,'zXY')
-    for y,z in ((5,0),(-3,3)):
+    put(32009,black,-5,-3,-1,'zXY')
+    for y,z in ((5,-1),(-3,3)):
         pin(-4.5,y,z,'X',43093)
 
-    next_step(21, 22 if sign>0 else 26, 'Fit the cross pin to the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.|Sett krysspinnen i 13L-bjelken. Fest bjelken bak føttene. Koble modulen til midten på de frie akslene når begge rammene er klare.|Вставьте поперечный штифт в балку 13L. Закрепите её за передними опорами. Готовые рамы соедините выступающими осями.|Setze den Querstift in den 13L-Träger. Raste ihn hinter den Füßen ein. Verbinde das Feld über die freien Achsen mit der Mitte, sobald beide Rahmen fertig sind.')
+    next_step(21, 22 if sign>0 else 26, 'Fit the cross pin at the end and a ball pin in the middle of the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.|Sett krysspinnen i enden og en kulepinne midt på 13L-bjelken. Fest bjelken bak føttene. Koble modulen til midten på de frie akslene når begge rammene er klare.|Вставьте поперечный штифт у края балки 13L, а шаровой в её середину. Закрепите её за передними опорами. Готовые рамы соедините выступающими осями.|Stecke den Querstift ans Ende und den Kugelstift in die Mitte des 13L-Trägers. Raste ihn hinter den Füßen ein. Verbinde das Feld über die freien Achsen mit der Mitte, sobald beide Rahmen fertig sind.')
     beam(13,0,5,7,'x','z')
     for x in (-5,3):
         pin(x,5,8,'z')
-    put(87082,grey,7,5,7,'xyz',1)
-    pin(6,5,7,'z',6628)
+    put(87082,grey,6,5,6,'zyX',1)
+    pin(0,5,6.5,'z',6628)
     if sign<0:
         pin(5,-3,4,'X',6587,28)
         pin(2,4,-4,'Z',6558)
@@ -227,7 +239,7 @@ put(32526,black,-3,0,.5,'YXZ')
 for z in (-1.5,.5):
     pin(-4,0,z,'X',6558)
 beam(7,-4,2,-3.5,'y')
-pin(-3,0,-3.5,'x',6558)
+pin(-1.5,0,-1.5,'x',43093)
 for y in (4,5):
     pin(-3.5,y,-3.5)
 
@@ -262,36 +274,36 @@ put(32013,red,0,-3,3,'XYz')
 pin(-1.5,-3,2)
 bush(1,-3,3)
 
-stage(45, 49, 'Sandwich the centre rocker between the red blocks. Build the first double guard rail. Lower the second disc through the frame and secure it below with a bush.|Legg den midtre vippen mellom de røde festene. Bygg den første doble sideskinnen. Før den andre skiven ned gjennom rammen og lås med en hylse.|Зажмите центральный рычаг между красными блоками. Соберите первую двойную ограду. Вставьте вторую мишень сверху и закрепите снизу втулкой.|Fasse die mittlere Wippe zwischen den roten Blöcken ein. Baue die erste Doppelschiene. Senke die zweite Scheibe durch den Rahmen und sichere sie unten mit einer Buchse.')
+stage(45, 49, 'Sandwich the centre rocker between the red blocks. Seat one straight red No. 2 connector beneath the disc. Slide the first guard’s 6L axle into it. Lower the second disc through the frame and secure it below with a bush.|Legg den midtre vippen mellom de røde festene. Sett én rett rød kobling nr. 2 under skiven. Skyv 6L-akselen fra den første doble sideskinnen inn i koblingen. Før den andre skiven ned gjennom rammen og lås med en hylse.|Зажмите центральный рычаг между красными блоками. Под диском установите один прямой красный соединитель № 2. Вставьте в него ось 6L первой двойной ограды. Вставьте вторую мишень сверху и закрепите снизу втулкой.|Fasse die mittlere Wippe zwischen den roten Blöcken ein. Setze einen geraden roten Verbinder Nr. 2 unter die Scheibe. Schiebe die 6L-Achse der ersten Doppelschiene hinein. Senke die zweite Scheibe durch den Rahmen und sichere sie unten mit einer Buchse.')
 rocker(0,True)
-pin(-2.5,-3,6)
-pin(2.5,-3,6)
 put(32009,black,-3,-3,9,'ZxY')
 
 
 def guard(s):
     for x in (4,6):
         beam(9,x*s,-3,5)
-    for z in (4,6):
+    for z in (3,7):
         put(48989,grey,5*s,-3,z,'yzx',0)
-    pin(5*s,-3,8,'X' if s>0 else 'x',32054)
-    put(6536,red,s*5,-3,2,'xyz')
-    put(32034,red,s*5,-3,0,'xyz')
-    axle(6,s*3.5,-3,1)
+    pin(5*s,-3,9,'X' if s>0 else 'x',32054)
+    put(6536,red,s*5,-3,5,'xZy')
+    axle(6,s*3.5,-3,5)
 
 
+# The single straight socket on p. 47 spans the centre of the grey frame.
+# Both 6L axles enter it. The red pin in the p. 54 tray is a 32054.
+put(32034,red,0,-3,5,'yzx')
 guard(-1)
 target(0)
-stage(50, 54, 'Space the two red blocks on a 9L axle using three bushes. Add the second 13L runner and both arches. Lock the front axle ends with red sleeves. Fit the other guard.|Sett to røde fester og tre hylser på en 9L-aksel. Monter den andre 13L-skinnen og buene. Lås endene med røde skjøter og sett på den andre sideskinnen.|Разместите два красных блока и три втулки на оси 9L. Добавьте вторую рейку 13L и арки. Наденьте красные муфты на концы оси и поставьте вторую ограду.|Setze zwei rote Blöcke und drei Buchsen auf eine 9L-Achse. Montiere die zweite 13L-Schiene und die Bögen. Sichere beide Achsenden mit roten Muffen. Setze die zweite Schutzschiene ein.')
+stage(50, 54, 'Space the two red blocks on a 9L axle using three bushes. Add the second 13L runner and both arches. Lock the front axle ends with red sleeves. Press the ball pin into the short beam. Insert the other guard’s axle into the same red connector.|Sett to røde fester og tre hylser på en 9L-aksel. Monter den andre 13L-skinnen og buene. Lås endene med røde skjøter. Trykk kulepinnen inn i den korte bjelken. Før akselen fra den andre sideskinnen inn i samme røde kobling.|Разместите два красных блока и три втулки на оси 9L. Добавьте вторую рейку 13L и арки. Наденьте красные муфты на концы оси и вставьте шаровой штифт в короткую балку. Введите ось второй ограды в тот же красный соединитель.|Setze zwei rote Blöcke und drei Buchsen auf eine 9L-Achse. Montiere die zweite 13L-Schiene und die Bögen. Sichere beide Achsenden mit roten Muffen. Drücke den Kugelstift in den kurzen Träger. Schiebe die Achse der zweiten Schutzschiene in denselben roten Verbinder.')
 axle(9,0,5,9)
 for s in (-1,1):
     put(42003,red,s,4,9,'XYz')
     pin(s,4,8.5,'z')
-    pin(s,3,8.5,'z')
     put(59443,red,s*4.5,5,9,'yzx')
 for x in (-2,0,2):
     bush(x,5,9)
 beam(3,0,4,8,'x','z')
+pin(0,4,7.5,'z',6628)
 beam(13,3,4,2.5)
 beam(7,4,2,-3.5,'y')
 for z in (-3.5,8.5):
@@ -303,18 +315,20 @@ pin(3.5,5,-2.5,'x',43093)
 axle(3,6,4,-2.5)
 guard(1)
 
-stage(55, 59, 'Place both ball pins upward at the rear, then snap the long link onto them. Turn the frame over and bridge the underside with two 15L beams and the short splice.|Vend kulepinnene opp bak. Trykk den lange stangen på kulene. Snu rammen og bind sammen undersiden med to 15L-bjelker og en kort skjøt.|Направьте шаровые пальцы вверх и защёлкните на них длинную тягу. Переверните раму и соедините снизу две балки 15L короткой накладкой.|Richte beide Kugelzapfen hinten nach oben. Drücke die lange Stange darauf. Drehe den Rahmen um und verbinde die beiden 15L-Träger unten mit der kurzen Lasche.',[-.9,1.2,-1])
+stage(55, 59, 'Place both ball pins upward at the rear, then snap the long link onto them. Turn the frame over and bridge the underside with two 15L beams. Use two double pins at the 5L splice and one for each red block.|Vend kulepinnene opp bak. Trykk den lange stangen på kulene. Snu rammen og bind sammen undersiden med to 15L-bjelker. Bruk to dobbeltpinner ved 5L-skjøten og én ved hvert røde feste.|Направьте шаровые пальцы вверх и защёлкните на них длинную тягу. Переверните раму и соедините снизу две балки 15L. Закрепите накладку 5L двумя двойными штифтами и каждый красный блок ещё одним.|Richte beide Kugelzapfen hinten nach oben. Drücke die lange Stange darauf. Drehe den Rahmen um und verbinde die beiden 15L-Träger unten mit der kurzen Lasche. Verwende zwei Doppelstifte für die 5L-Lasche und je einen für die roten Blöcke.',[-.9,1.2,-1])
 for s in (-1,1):
     put(48989,grey,s*4,0,-4.5,'XZY')
     pin(4*s,-.5,-4.5,'y',6628)
-    beam(15,8*s,1,-2.5,'x','y')
-    for x in (2,4):
-        put(32138,grey,s*(x-.5),1,-2.5,'zyX')
-    put(42003,red,s*3,1,-1.5,'yzx')
-    pin(3*s,1,-1,'z',43093)
-    pin(s*3,1,-3,'Z',32054)
+    beam(15,8*s,-2,6,'x','z')
+    # Each 32138 spans two adjacent holes. The inner two join the 5L
+    # bridge, and the outer two carry the red blocks, as on p. 58.
+    for x in (1.5,3.5):
+        put(32138,grey,s*x,-2,5,'zxy')
+    put(42003,red,s*4,-2,4,'yXz' if s > 0 else 'Yxz')
+    pin(5*s,-2.5,4,'y',43093)
+    pin(s*5,-2,7,'Z',32054)
 put(32293,black,-4,-1,-4.5,'yzx')
-beam(5,0,1,-3.5,'x','y')
+beam(5,0,-2,4,'x','z')
 
 stage(60, 65, 'Build the rear bridge around the medium motor socket. Bring in the first drive bay. Join the lower red sleeves and insert the studded axle through the top block. Secure underneath.|Bygg broen rundt kontakten på den mellomstore motoren. Fest første modul. Koble de røde skjøtene nede og før akselen med knott gjennom øvre blokk. Lås under.|Соберите перемычку вокруг разъёма среднего мотора. Приставьте первый модуль, соедините нижние муфты и вставьте ось с выступом в верхний блок. Закрепите снизу.|Baue die Brücke um die Buchse des mittleren Motors. Setze das erste Feld an. Verbinde die unteren Muffen und stecke die Noppenachse durch den oberen Block. Sichere von unten.',[-.86,-.68,-1.2])
 beam(7,0,3,-11,'x','z')

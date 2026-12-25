@@ -12,57 +12,57 @@
 1 0 -260 -40 0 0 1 0 0 0 1 1 0 0 32523.dat
 1 0 -260 0 0 0 1 0 0 0 1 1 0 0 32348.dat
 1 0 -240 20 0 0 1 0 0 0 1 1 0 0 40490.dat
-1 0 -230 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -230 60 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -220 -60 0 0 1 0 0 0 1 1 0 0 60483.dat
 1 4 -240 100 0 1 0 0 0 1 0 0 0 1 32054.dat
-1 1 -270 96 48 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 1 -270 100 0 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 2 | PDF 7-10 | Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pivot the grey H-frame on a 7L axle.
+0 // 2 | PDF 7-10 | Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pin the 3L beam along the sloping crank. Pivot the grey H-frame on a 7L axle.
 1 0 -220 60 -80 0 -1 0 1 0 0 0 0 1 32526.dat
 1 1 -200 60 -40 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -200 60 -80 1 0 0 0 1 0 0 0 1 6558.dat
 1 15 -200 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
 1 0 -180 60 -100 0 -1 0 1 0 0 0 0 1 32140.dat
-1 0 -200 -40 0 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 -210 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -210 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 -220 -60 80 1 0 0 0 1 0 0 0 1 64178.dat
-1 0 -170 -60 140 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 -200 -60 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 0 -240 84 32 0 1 0 -0.8 0 0.6 0.6 0 0.8 32523.dat
+1 0 -250 72 16 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -250 84 32 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -240 -60 80 1 0 0 0 1 0 0 0 1 64178.dat
+1 0 -190 -60 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -180 -60 0 1 0 0 0 1 0 0 0 1 44294.dat
 1 1 -280 -60 0 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // 3 | PDF 11-14 | Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front.
-1 0 -160 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
-1 0 -160 -60 -80 0 -1 0 0 0 -1 1 0 0 32009.dat
-1 1 -170 -60 0 1 0 0 0 1 0 0 0 1 43093.dat
-1 4 -160 100 -80 -1 0 0 0 -1 0 0 0 1 32054.dat
-1 15 -140 0 0 0 -1 0 1 0 0 0 0 1 41669.dat
-1 4 -240 -40 160 0 0 -1 0 -1 0 -1 0 0 42003.dat
-1 4 -200 -40 160 0 0 -1 0 -1 0 -1 0 0 42003.dat
-1 0 -260 -20 160 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 -270 -20 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -270 0 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -250 -40 160 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -220 -20 160 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 -250 -60 160 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -190 -60 160 1 0 0 0 1 0 0 0 1 43093.dat
-1 0 -220 -36 172 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
+0 // 3 | PDF 11-14 | Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front. Use a black pin in the bottom hole of the 3L beam.
+1 0 -180 -60 80 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -160 -60 -40 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 -170 -60 40 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 -160 80 -40 -1 0 0 0 -1 0 0 0 1 32054.dat
+1 15 -140 -60 0 0 -1 0 1 0 0 0 0 1 41669.dat
+1 4 -260 -40 180 0 0 -1 0 -1 0 -1 0 0 42003.dat
+1 4 -220 -40 180 0 0 -1 0 -1 0 -1 0 0 42003.dat
+1 0 -280 -20 180 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 -290 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -290 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -270 -40 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -240 -20 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -270 -60 180 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -210 -60 180 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 0 -240 -36 192 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
 0 STEP
 0 // 4 | PDF 15-17 | Thread the 6L axle through the front foot. Stack the rubber ring, pulley, gear and yellow spacer on a stop axle. Insert it from above and retain it underneath.
 1 0 -140 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 4 -120 80 180 1 0 0 0 1 0 0 0 1 32184.dat
 1 1 -130 60 180 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 -150 100 180 1 0 0 0 1 0 0 0 1 3706.dat
-1 19 -170 -60 100 1 0 0 0 1 0 0 0 1 99008.dat
+1 19 -170 -60 80 1 0 0 0 1 0 0 0 1 99008.dat
 1 1 -160 -60 120 -1 0 0 0 -1 0 0 0 1 6558.dat
-1 4 -220 -60 100 0 0 1 1 0 0 0 1 0 32034.dat
-1 72 -220 -25 100 0 0 1 -1 0 0 0 -1 0 55013.dat
-1 71 -220 -98 100 0 1 0 0 0 1 1 0 0 4185b.dat
-1 0 -220 -98 100 0 1 0 0 0 1 1 0 0 2815.dat
-1 0 -220 -83 100 0 1 0 0 0 1 1 0 0 32498.dat
-1 14 -220 -68 100 0 1 0 0 0 1 1 0 0 32123a.dat
-1 4 -220 44 100 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 -240 -60 80 0 0 1 1 0 0 0 1 0 32034.dat
+1 72 -240 -25 80 0 0 1 -1 0 0 0 -1 0 55013.dat
+1 71 -240 -98 80 0 1 0 0 0 1 1 0 0 4185b.dat
+1 0 -240 -98 80 0 1 0 0 0 1 1 0 0 2815.dat
+1 0 -240 -83 80 0 1 0 0 0 1 1 0 0 32498.dat
+1 14 -240 -68 80 0 1 0 0 0 1 1 0 0 32123a.dat
+1 4 -240 44 80 0 1 0 0 0 1 1 0 0 3713.dat
 0 STEP
 0 // 5 | PDF 18-20 | Add the opposite front post and the red 11L runner. Point the stop heads outward. Pin the second arch over the crank without trapping it.
 1 4 -320 80 180 1 0 0 0 1 0 0 0 1 32184.dat
@@ -71,20 +71,20 @@
 1 0 -300 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 4 -280 100 80 0 1 0 -1 0 0 0 0 1 32525.dat
 1 4 -230 100 180 0 0 1 1 0 0 0 1 0 32034.dat
-1 4 -320 -60 100 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 -320 -60 80 1 0 0 0 1 0 0 0 1 6536.dat
 1 4 -320 -60 140 1 0 0 0 1 0 0 0 1 6536.dat
-1 72 -290 -60 100 -1 0 0 0 -1 0 0 0 1 87083.dat
+1 72 -290 -60 80 -1 0 0 0 -1 0 0 0 1 87083.dat
 1 1 -300 -60 140 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 -300 -60 0 0 -1 0 0 0 -1 1 0 0 32009.dat
-1 1 -290 100 0 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 0 -300 -60 -20 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 -290 100 -20 -1 0 0 0 -1 0 0 0 1 43093.dat
 1 1 -290 -60 60 -1 0 0 0 -1 0 0 0 1 43093.dat
 0 STEP
-0 // 6 | PDF 21-22 | Fit the cross pin to the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.
+0 // 6 | PDF 21-22 | Fit the cross pin at the end and a ball pin in the middle of the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.
 1 0 -200 100 140 0 0 1 1 0 0 0 1 0 41239.dat
 1 0 -300 100 160 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 -140 100 160 0 1 0 0 0 1 1 0 0 2780.dat
-1 71 -60 100 140 1 0 0 0 1 0 0 0 1 87082.dat
-1 0 -80 100 140 0 1 0 0 0 1 1 0 0 6628.dat
+1 71 -80 100 120 0 0 -1 0 1 0 1 0 0 87082.dat
+1 0 -200 100 130 0 1 0 0 0 1 1 0 0 6628.dat
 0 STEP
 0 // 7 | PDF 23-26 | Build the mallet separately. Fill alternating holes in a red beam with three cross pins. Add the grey blocks and lock the upper grip with a 3L axle.
 1 4 -118.874072 70.769231 380 -0.076923 0 0.997037 0.997037 0 0.076923 0 1 0 32525.dat
@@ -146,7 +146,7 @@
 1 1 -80 0 -30 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 1 -80 0 10 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 0 -80 40 -70 0 1 0 0 0 1 1 0 0 32524.dat
-1 1 -60 0 -70 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -30 0 -30 1 0 0 0 1 0 0 0 1 43093.dat
 1 0 -70 80 -70 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -70 100 -70 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
@@ -181,7 +181,7 @@
 1 0 -30 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
 1 4 20 -60 60 0 0 1 1 0 0 0 1 0 3713.dat
 0 STEP
-0 // 13 | PDF 45-49 | Sandwich the centre rocker between the red blocks. Build the first double guard rail. Lower the second disc through the frame and secure it below with a bush.
+0 // 13 | PDF 45-49 | Sandwich the centre rocker between the red blocks. Seat one straight red No. 2 connector beneath the disc. Slide the first guard’s 6L axle into it. Lower the second disc through the frame and secure it below with a bush.
 1 4 -20 -40 160 0 0 -1 0 -1 0 -1 0 0 42003.dat
 1 4 20 -40 160 0 0 -1 0 -1 0 -1 0 0 42003.dat
 1 0 -40 -20 160 0 1 0 0 0 1 1 0 0 32523.dat
@@ -193,20 +193,18 @@
 1 0 50 0 160 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -40 160 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 0 -20 160 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 -30 -60 160 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 30 -60 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -30 -60 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 30 -60 160 -1 0 0 0 -1 0 0 0 1 43093.dat
 1 0 0 -36 172 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
-1 0 -50 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 50 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -60 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 4 0 -60 100 0 0 1 1 0 0 0 1 0 32034.dat
 1 0 -80 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 1 0 -120 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
-1 71 -100 -60 80 0 0 1 1 0 0 0 1 0 48989.dat
-1 71 -100 -60 120 0 0 1 1 0 0 0 1 0 48989.dat
-1 4 -100 -60 160 1 0 0 0 1 0 0 0 1 32054.dat
-1 4 -100 -60 40 1 0 0 0 1 0 0 0 1 6536.dat
-1 4 -100 -60 0 1 0 0 0 1 0 0 0 1 32034.dat
-1 0 -70 -60 20 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 -100 -60 60 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 -100 -60 140 0 0 1 1 0 0 0 1 0 48989.dat
+1 4 -100 -60 180 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 -60 100 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 -70 -60 100 1 0 0 0 1 0 0 0 1 3706.dat
 1 72 0 -25 100 0 0 1 -1 0 0 0 -1 0 55013.dat
 1 71 0 -98 100 0 1 0 0 0 1 1 0 0 4185b.dat
 1 0 0 -98 100 0 1 0 0 0 1 1 0 0 2815.dat
@@ -214,20 +212,19 @@
 1 14 0 -68 100 0 1 0 0 0 1 1 0 0 32123a.dat
 1 4 0 44 100 0 1 0 0 0 1 1 0 0 3713.dat
 0 STEP
-0 // 14 | PDF 50-54 | Space the two red blocks on a 9L axle using three bushes. Add the second 13L runner and both arches. Lock the front axle ends with red sleeves. Fit the other guard.
+0 // 14 | PDF 50-54 | Space the two red blocks on a 9L axle using three bushes. Add the second 13L runner and both arches. Lock the front axle ends with red sleeves. Press the ball pin into the short beam. Insert the other guard’s axle into the same red connector.
 1 71 0 100 180 1 0 0 0 1 0 0 0 1 60485.dat
 1 4 -20 80 180 -1 0 0 0 -1 0 0 0 1 42003.dat
 1 0 -20 80 170 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 -20 60 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 4 -90 100 180 0 0 1 1 0 0 0 1 0 59443.dat
 1 4 20 80 180 -1 0 0 0 -1 0 0 0 1 42003.dat
 1 0 20 80 170 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 20 60 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 4 90 100 180 0 0 1 1 0 0 0 1 0 59443.dat
 1 4 -40 100 180 0 0 1 1 0 0 0 1 0 3713.dat
 1 4 0 100 180 0 0 1 1 0 0 0 1 0 3713.dat
 1 4 40 100 180 0 0 1 1 0 0 0 1 0 3713.dat
 1 0 0 80 160 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 0 80 150 0 1 0 0 0 1 1 0 0 6628.dat
 1 0 60 80 50 0 1 0 -1 0 0 0 0 1 41239.dat
 1 0 80 40 -70 0 1 0 0 0 1 1 0 0 32524.dat
 1 0 70 100 -70 1 0 0 0 1 0 0 0 1 2780.dat
@@ -239,32 +236,31 @@
 1 71 120 80 -50 1 0 0 0 1 0 0 0 1 4519.dat
 1 0 80 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
 1 0 120 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
-1 71 100 -60 80 0 0 1 1 0 0 0 1 0 48989.dat
-1 71 100 -60 120 0 0 1 1 0 0 0 1 0 48989.dat
-1 4 100 -60 160 -1 0 0 0 -1 0 0 0 1 32054.dat
-1 4 100 -60 40 1 0 0 0 1 0 0 0 1 6536.dat
-1 4 100 -60 0 1 0 0 0 1 0 0 0 1 32034.dat
-1 0 70 -60 20 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 100 -60 60 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 100 -60 140 0 0 1 1 0 0 0 1 0 48989.dat
+1 4 100 -60 180 -1 0 0 0 -1 0 0 0 1 32054.dat
+1 4 100 -60 100 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 70 -60 100 1 0 0 0 1 0 0 0 1 3706.dat
 0 STEP
-0 // 15 | PDF 55-59 | Place both ball pins upward at the rear, then snap the long link onto them. Turn the frame over and bridge the underside with two 15L beams and the short splice.
+0 // 15 | PDF 55-59 | Place both ball pins upward at the rear, then snap the long link onto them. Turn the frame over and bridge the underside with two 15L beams. Use two double pins at the 5L splice and one for each red block.
 1 71 -80 0 -90 -1 0 0 0 0 -1 0 -1 0 48989.dat
 1 0 -80 -10 -90 0 0 1 1 0 0 0 1 0 6628.dat
-1 0 -160 20 -50 0 0 1 0 1 0 -1 0 0 32278.dat
-1 71 -30 20 -50 0 0 -1 0 1 0 1 0 0 32138.dat
-1 71 -70 20 -50 0 0 -1 0 1 0 1 0 0 32138.dat
-1 4 -60 20 -30 0 0 1 1 0 0 0 1 0 42003.dat
-1 1 -60 20 -20 0 1 0 0 0 1 1 0 0 43093.dat
-1 4 -60 20 -60 0 -1 0 0 0 1 -1 0 0 32054.dat
+1 0 -160 -40 120 0 0 1 1 0 0 0 1 0 32278.dat
+1 71 -30 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+1 71 -70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+1 4 -80 -40 80 0 1 0 -1 0 0 0 0 1 42003.dat
+1 1 -100 -50 80 0 0 1 1 0 0 0 1 0 43093.dat
+1 4 -100 -40 140 0 -1 0 0 0 1 -1 0 0 32054.dat
 1 71 80 0 -90 -1 0 0 0 0 -1 0 -1 0 48989.dat
 1 0 80 -10 -90 0 0 1 1 0 0 0 1 0 6628.dat
-1 0 160 20 -50 0 0 1 0 1 0 -1 0 0 32278.dat
-1 71 30 20 -50 0 0 -1 0 1 0 1 0 0 32138.dat
-1 71 70 20 -50 0 0 -1 0 1 0 1 0 0 32138.dat
-1 4 60 20 -30 0 0 1 1 0 0 0 1 0 42003.dat
-1 1 60 20 -20 0 1 0 0 0 1 1 0 0 43093.dat
-1 4 60 20 -60 0 -1 0 0 0 1 -1 0 0 32054.dat
+1 0 160 -40 120 0 0 1 1 0 0 0 1 0 32278.dat
+1 71 30 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+1 71 70 -40 100 0 1 0 0 0 1 1 0 0 32138.dat
+1 4 80 -40 80 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 100 -50 80 0 0 1 1 0 0 0 1 0 43093.dat
+1 4 100 -40 140 0 -1 0 0 0 1 -1 0 0 32054.dat
 1 0 -80 -20 -90 0 0 1 1 0 0 0 1 0 32293.dat
-1 0 0 20 -70 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 0 -40 80 0 0 1 1 0 0 0 1 0 32316.dat
 0 STEP
 0 // 16 | PDF 60-65 | Build the rear bridge around the medium motor socket. Bring in the first drive bay. Join the lower red sleeves and insert the studded axle through the top block. Secure underneath.
 1 0 0 60 -220 0 0 1 1 0 0 0 1 0 32524.dat
@@ -309,57 +305,57 @@
 1 0 260 -40 0 0 1 0 0 0 1 1 0 0 32523.dat
 1 0 260 0 0 0 1 0 0 0 1 1 0 0 32348.dat
 1 0 240 20 0 0 1 0 0 0 1 1 0 0 40490.dat
-1 0 230 -60 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 -40 0 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 230 60 0 -1 0 0 0 -1 0 0 0 1 2780.dat
 1 0 220 -60 0 0 1 0 0 0 1 1 0 0 60483.dat
 1 4 240 100 0 -1 0 0 0 -1 0 0 0 1 32054.dat
-1 1 270 96 48 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 270 100 0 -1 0 0 0 -1 0 0 0 1 43093.dat
 0 STEP
-0 // 18 | PDF 71-74 | Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pivot the grey H-frame on a 7L axle.
+0 // 18 | PDF 71-74 | Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pin the 3L beam along the sloping crank. Pivot the grey H-frame on a 7L axle.
 1 0 220 60 -80 0 -1 0 1 0 0 0 0 1 32526.dat
 1 1 200 60 -40 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 1 200 60 -80 -1 0 0 0 -1 0 0 0 1 6558.dat
 1 15 200 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
 1 0 180 60 -100 0 -1 0 1 0 0 0 0 1 32140.dat
-1 0 200 -40 0 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 210 -40 0 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 210 -20 0 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 71 220 -60 80 1 0 0 0 1 0 0 0 1 64178.dat
-1 0 170 -60 140 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 71 200 -60 0 -1 0 0 0 -1 0 0 0 1 44294.dat
+1 0 240 84 32 0 1 0 -0.8 0 0.6 0.6 0 0.8 32523.dat
+1 0 250 72 16 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 250 84 32 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 71 240 -60 80 1 0 0 0 1 0 0 0 1 64178.dat
+1 0 190 -60 160 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 71 180 -60 0 -1 0 0 0 -1 0 0 0 1 44294.dat
 1 1 280 -60 0 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // 19 | PDF 75-78 | Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front.
-1 0 160 -60 100 0 1 0 -1 0 0 0 0 1 40490.dat
-1 0 160 -60 -80 0 -1 0 0 0 -1 1 0 0 32009.dat
-1 1 170 -60 0 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 4 160 100 -80 1 0 0 0 1 0 0 0 1 32054.dat
-1 15 140 0 0 0 -1 0 1 0 0 0 0 1 41669.dat
-1 4 240 -40 160 0 0 1 0 1 0 -1 0 0 42003.dat
-1 4 200 -40 160 0 0 1 0 1 0 -1 0 0 42003.dat
-1 0 260 -20 160 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 270 -20 160 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 270 0 160 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 0 250 -40 160 -1 0 0 0 -1 0 0 0 1 2780.dat
-1 1 220 -20 160 -1 0 0 0 -1 0 0 0 1 6558.dat
-1 1 250 -60 160 1 0 0 0 1 0 0 0 1 43093.dat
-1 1 190 -60 160 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 0 220 -36 172 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
+0 // 19 | PDF 75-78 | Close the upper rail with a 9L beam. Fit the white tooth to the bare shaft. Build the diagonal lever between the red blocks at the front. Use the second long blue pin in the bottom hole of the 3L beam.
+1 0 180 -60 80 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 160 -60 -40 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 170 -60 40 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 4 160 80 -40 1 0 0 0 1 0 0 0 1 32054.dat
+1 15 140 -60 0 0 -1 0 1 0 0 0 0 1 41669.dat
+1 4 260 -40 180 0 0 1 0 1 0 -1 0 0 42003.dat
+1 4 220 -40 180 0 0 1 0 1 0 -1 0 0 42003.dat
+1 0 280 -20 180 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 290 -20 180 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 300 0 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 270 -40 180 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 240 -20 180 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 1 270 -60 180 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 1 210 -60 180 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 240 -36 192 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
 0 STEP
 0 // 20 | PDF 79-81 | Thread the 6L axle through the front foot. Stack the rubber ring, pulley, gear and yellow spacer on a stop axle. Insert it from above and retain it underneath.
 1 0 140 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 4 120 80 180 -1 0 0 0 -1 0 0 0 1 32184.dat
 1 1 130 60 180 -1 0 0 0 -1 0 0 0 1 43093.dat
 1 0 150 100 180 -1 0 0 0 -1 0 0 0 1 3706.dat
-1 19 170 -60 100 -1 0 0 0 -1 0 0 0 1 99008.dat
+1 19 170 -60 80 -1 0 0 0 -1 0 0 0 1 99008.dat
 1 1 160 -60 120 1 0 0 0 1 0 0 0 1 6558.dat
-1 4 220 -60 100 0 0 -1 1 0 0 0 -1 0 32034.dat
-1 72 220 -25 100 0 0 -1 -1 0 0 0 1 0 55013.dat
-1 71 220 -98 100 0 -1 0 0 0 1 -1 0 0 4185b.dat
-1 0 220 -98 100 0 -1 0 0 0 1 -1 0 0 2815.dat
-1 0 220 -83 100 0 -1 0 0 0 1 -1 0 0 32498.dat
-1 14 220 -68 100 0 -1 0 0 0 1 -1 0 0 32123a.dat
-1 4 220 44 100 0 -1 0 0 0 1 -1 0 0 3713.dat
+1 4 240 -60 80 0 0 -1 1 0 0 0 -1 0 32034.dat
+1 72 240 -25 80 0 0 -1 -1 0 0 0 1 0 55013.dat
+1 71 240 -98 80 0 -1 0 0 0 1 -1 0 0 4185b.dat
+1 0 240 -98 80 0 -1 0 0 0 1 -1 0 0 2815.dat
+1 0 240 -83 80 0 -1 0 0 0 1 -1 0 0 32498.dat
+1 14 240 -68 80 0 -1 0 0 0 1 -1 0 0 32123a.dat
+1 4 240 44 80 0 -1 0 0 0 1 -1 0 0 3713.dat
 0 STEP
 0 // 21 | PDF 82-84 | Add the opposite front post and the red 11L runner. Point the stop heads outward. Pin the second arch over the crank without trapping it.
 1 4 320 80 180 -1 0 0 0 -1 0 0 0 1 32184.dat
@@ -368,20 +364,20 @@
 1 0 300 -60 180 0 1 0 0 0 -1 -1 0 0 32009.dat
 1 4 280 100 80 0 1 0 -1 0 0 0 0 1 32525.dat
 1 4 230 100 180 0 0 -1 1 0 0 0 -1 0 32034.dat
-1 4 320 -60 100 -1 0 0 0 -1 0 0 0 1 6536.dat
+1 4 320 -60 80 -1 0 0 0 -1 0 0 0 1 6536.dat
 1 4 320 -60 140 -1 0 0 0 -1 0 0 0 1 6536.dat
-1 72 290 -60 100 1 0 0 0 1 0 0 0 1 87083.dat
+1 72 290 -60 80 1 0 0 0 1 0 0 0 1 87083.dat
 1 1 300 -60 140 -1 0 0 0 -1 0 0 0 1 6558.dat
-1 0 300 -60 0 0 -1 0 0 0 -1 1 0 0 32009.dat
-1 1 290 100 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 300 -60 -20 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 290 100 -20 1 0 0 0 1 0 0 0 1 43093.dat
 1 1 290 -60 60 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 22 | PDF 85-90 | Fit the cross pin to the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.
+0 // 22 | PDF 85-90 | Fit the cross pin at the end and a ball pin in the middle of the 13L base beam. Clip the beam behind the front feet. Join the bay to the centre on the exposed shafts after both frames are ready.
 1 0 200 100 140 0 0 -1 1 0 0 0 -1 0 41239.dat
 1 0 300 100 160 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 140 100 160 0 1 0 0 0 1 1 0 0 2780.dat
-1 71 60 100 140 -1 0 0 0 -1 0 0 0 1 87082.dat
-1 0 80 100 140 0 1 0 0 0 1 1 0 0 6628.dat
+1 71 80 100 120 0 0 1 0 -1 0 1 0 0 87082.dat
+1 0 200 100 130 0 1 0 0 0 1 1 0 0 6628.dat
 1 28 100 -60 80 1 0 0 0 1 0 0 0 1 6587.dat
 1 1 160 80 -80 0 -1 0 0 0 1 -1 0 0 6558.dat
 0 STEP

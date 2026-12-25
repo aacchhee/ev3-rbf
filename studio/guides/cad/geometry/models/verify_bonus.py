@@ -19,14 +19,15 @@ LENGTH = {
 }
 
 
-def inspect_fasteners(groups):
+def inspect_fasteners(groups, *, include_7l=False):
+    lengths = {**LENGTH, '44294': 7} if include_7l else LENGTH
     holders = defaultdict(list)
     for step, (_, refs) in enumerate(groups, 1):
         for pid, _, position, rotation in refs:
-            if pid not in LENGTH:
+            if pid not in lengths:
                 continue
             axis = rotation[::3]
-            count = LENGTH[pid]
+            count = lengths[pid]
             for i in range(count):
                 offset = 10 if pid in ('2736', '6628') else 20*i - 10*(count-1)
                 centre = tuple(round((p + offset*d)/20, 3) for p, d in zip(position, axis))
@@ -35,12 +36,14 @@ def inspect_fasteners(groups):
     for centre, uses in holders.items():
         if len(uses) == 1:
             continue
-        # Only the tip of a coaxial 3L or 5L axle can use the hollow
-        # bush at local -X. ROBODOZ3R pages 19–22 show the longer type.
+        # The 32054 bush is hollow at local -X. Only a coaxial axle tip
+        # can seat there. The axle end of 43093 is at +X (WACK3M p. 6).
         if len(uses) == 2:
             (a, i, u, _), (b, j, v, _) = sorted(uses)
-            if a == '32054' and i == 0 and b in ('4519', '32073') and j in (0, LENGTH[b]-1):
-                if abs(sum(x*y for x, y in zip(u, v))) > .99999:
+            if a == '32054' and i == 0 and b in ('4519', '32073', '44294', '43093'):
+                dot = sum(x*y for x, y in zip(u, v))
+                if ((j == lengths[b]-1 and dot > .99999)
+                        or (b != '43093' and j == 0 and dot < -.99999)):
                     sockets += 1
                     continue
         raise ValueError(('review shared fastener centre', centre, uses))
@@ -71,7 +74,7 @@ def chapter(robot, last_page):
             if not (folder / url.split('#')[0]).exists():
                 raise ValueError((page, 'broken file link', url))
     try:
-        sockets = inspect_fasteners(groups)
+        sockets = inspect_fasteners(groups, include_7l=robot in ('robodoz3r', 'wack3m'))
     except ValueError as issue:
         raise ValueError(robot, issue) from issue
     print(f'  {len(pictures)} illustrations, {sockets} shared axle/bush centres')
