@@ -1,0 +1,21 @@
+# Keep generated classroom files byte-stable on Windows checkouts.
+sh3ll-game/**/*.ldr text eol=lf
+sh3ll-game/**/*.yml text eol=lf
+el3ctric-guitar/**/*.ldr text eol=lf
+el3ctric-guitar/**/*.yml text eol=lf
+explor3r/**/*.ldr text eol=lf
+explor3r/**/*.yml text eol=lf
+balanc3r/**/*.ldr text eol=lf
+balanc3r/**/*.yml text eol=lf
+mindcub3r/**/*.ldr text eol=lf
+mindcub3r/**/*.yml text eol=lf
+domabot/**/*.ldr text eol=lf
+domabot/**/*.yml text eol=lf
+telegraph/**/*.ldr text eol=lf
+telegraph/**/*.yml text eol=lf
+luuma/**/*.ldr text eol=lf
+luuma/**/*.yml text eol=lf
+egg-decorator/**/*.ldr text eol=lf
+egg-decorator/**/*.yml text eol=lf
+fll-3/**/*.ldr text eol=lf
+fll-3/**/*.yml text eol=lf

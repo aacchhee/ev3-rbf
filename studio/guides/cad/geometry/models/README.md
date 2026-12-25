@@ -1,6 +1,6 @@
 # Robot model library
 
-Open the originals before the redraws. This branch holds **17 complete static poses** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
+Open the originals before the redraws. The tables below cover the original **17 static poses**. The [classroom model index](CLASSROOM.md) adds ten designs, with separate manuals for both MINDCUB3R editions. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
 
 ## New reconstructions
 
