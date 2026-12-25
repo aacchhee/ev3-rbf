@@ -71,7 +71,7 @@ for s in sides:
     beam(13,x,-100,0)
     for z in (-100,-60):
         pin(x,-120,z,'yx',6558)
-    for z in (-20,20):
+    for z in (-40,0):
         pin(x,-110,z,'yx')
     beam(5,x,-120,-60)
     beam(3,x,-140,-80)
@@ -156,7 +156,7 @@ stage(25,30,"Join five double-bent beams to form the hood. Mount the red lamp ca
 for x in range(-40,41,20):
     p(32009,0,x,-220,-180,'yx')
 for s in sides:
-    for z in (-60,-100):
+    for z in ((-60,-100) if s>0 else (-120,-160)):
         pin(20*s,-220,z,'xy',6558)
     for z in (-40,-80):
         pin(50*s,-220,z)
@@ -198,7 +198,7 @@ for s in sides:
 p(32034,4,0,-160,140,'zy')
 p(42003,4,0,-200,140)
 beam(3,0,-160,160,'yz')
-pin(0,-160,140,'xy',6558)
+pin(0,-180,140,'xy',6558)
 p(4519,71,0,-220,140)
 
 stage(36,39,"Stand the 5×7 frame on end and pin a large motor to each side, red hubs down. Add two 5L beams and the white rear skirts. Bridge the upper tabs with two 9L beams, leaving the sockets clear.|Sett 5×7-rammen på høykant og fest en stor motor på hver side med røde nav nederst. Monter to 5L-bjelker og hvite bakpaneler. Koble de øvre festene med to 9L-bjelker uten å dekke kontaktene.|Поставьте раму 5×7 вертикально. Прикрепите большие моторы красными ступицами вниз. Добавьте две балки 5L и белые панели. Сверху поставьте две балки 9L, оставив разъёмы открытыми.|Stelle den 5×7-Rahmen hochkant und stecke die großen Motoren mit den roten Naben unten an die Seiten. Ergänze zwei 5L-Träger und weiße Heckteile. Verbinde die oberen Laschen mit zwei 9L-Trägern neben den Buchsen.",back)
@@ -208,7 +208,7 @@ for s in sides:
     for y in (-40,-80):
         pin(60*s,y,240,'xy' if s>0 else 'Xy',6558)
     beam(5,80*s,-60,240,'zx')
-    for y in (-40,-80):
+    for y in (-20,-100):
         pin(90*s,y,240)
     p(64683 if s>0 else 64391,15,110*s,-100,240,'xZ')
     for z in (200,280):
@@ -228,7 +228,7 @@ for s in sides:
     for y in (-140,-180):
         pin(80*s,y,180,'xy',6558)
     pin(60*s,-180,160,'xy' if s>0 else 'Xy',32054)
-    p(4519,71,100*s,-180,160)
+    p(4519,71,100*s,-200,160)
 
 
 def strut(s):
@@ -248,7 +248,7 @@ def rail(s):
         beam(3,120*s,0,z,'yx')
     for x in (120,140,160):
         beam(2,x*s,0,20,'yx')
-    pin(110*s,0,20)
+    pin(110*s,0,0)
     pin(160*s,0,40,'xy',6558)
     p(32073,71,140*s,0,20)
     p(32209,72,150*s,0,-20,'xy' if s>0 else 'Xy')

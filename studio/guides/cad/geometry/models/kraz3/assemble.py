@@ -98,7 +98,7 @@ def belt(s):
     """One flexible belt, represented by tangent sections and curved corner segments."""
     # Coordinates of the path in the (z, y) plane, measured at the inside of the rubber.
     from math import sin, cos, radians
-    path = [(0, 0, 1.9, 90, 210), (4, -6, 1.45, 210, 330), (9, 0, 1.9, 330, 450)]
+    path = [(0, 0, 1.9, 90, 210), (4, -5.6, 1.45, 210, 330), (9, 0, 1.9, 330, 450)]
     for i, (z, y, radius, a, b) in enumerate(path):
         for angle in range(a, b, 30):
             # Local -Y is the normal. The curved section spans the preceding 30 degrees.
@@ -146,14 +146,14 @@ def pod(s, start):
          'Beginne das Laufwerk mit dem roten 11er-Träger. Befestige die Endstücke und setze die senkrechte 7er-Strebe zwischen die Winkel.')
     pin(6.5*s, 0, 0, outer, 55013, D)
     pin(7.5*s, 0, 9, outer, 3706, B)
-    pin(8.5*s, -6, 4, outer, 87083, D)
+    pin(6.5*s, -5, 4, outer, 87083, D)
     for z in (0, 9):
         place(56145, B, 8.25*s, 0, z, 'zY' if s>0 else 'zy')
         place('32123a', Y, 6.75*s, 0, z, 'yz')
-    place('4185a', G, 7.9*s, -6, 4, 'yz')
-    place(2815, B, 7.9*s, -6, 4, 'yz')
+    place('4185a', G, 7.25*s, -5, 4, 'yz')
+    place(2815, B, 7.25*s, -5, 4, 'yz')
     pin(8.5*s, -6, 4, outer, 3673)
-    place('32123a', Y, 7.25*s, -6, 4, 'yz')
+    place('32123a', Y, 6.75*s, -5, 4, 'yz')
     beam(11, 6*s, 0, 4, colour=R)
     for z in (-1, 1):
         pin(5.5*s, 0, z)
@@ -165,15 +165,15 @@ def pod(s, start):
     place(32009, B, 5*s, 0, -3, 'YX')
     place(32009, B, 5*s, 0, 11, 'ZX')
     pin(5.5*s, 0, 7, outer, 43093)
-    for y in (-6, -5):
+    for y in (-5, -4):
         pin(5.5*s, y, 11)
-    beam(13, 6*s, -6, 5)
-    place(32526, B, 5*s, -10, 0, 'zx')
+    beam(13, 6*s, -5, 5)
+    place(32526, B, 5*s, -9, 0, 'zx')
     for z in (0, 2):
-        pin(5.5*s, -6, z)
+        pin(5.5*s, -5, z)
     for y in (-9, -7):
         pin(4.5*s, y, 0)
-    place(3713, R, 5*s, -6, 4, 'yz')
+    place(3713, R, 5*s, -5, 4, 'yz')
     step(9, 11,
          'Pin the double bends inside, tall end towards the front. Join their tops with the 13-hole rail and L-bracket. Leave two pins facing the motor.',
          'Fest de dobbeltbøyde bjelkene innenfor med høy ende foran. Bind toppene sammen med 13-hullsbjelken og L-festet. La to pinner peke mot motoren.',
@@ -195,10 +195,10 @@ pod(1, 30)
 
 beam(15, 0, -1, 8, 'x', 'z')
 for s in sides:
-    place(92907, G, 7*s, 0, 9, 'zY' if s>0 else 'ZY')
+    place(92907, G, 7*s, 0, 8, 'zY' if s>0 else 'ZY')
     for x in (6, 7):
-        pin(x*s, -1, 8.5, 'z', 32062, R)
-    pin(6*s, 0, 9, outward(-s), 32054)
+        pin(x*s, -1, 8, 'z', 32062, R)
+    pin(6*s, 0, 8, outward(-s), 32054)
 stage(46, 49,
       'Build the low cross tie with the two grey elbows. Seat all four short red axles and press the red locking pins out into the sides.',
       'Bygg den nedre tverrbjelken med to grå vinkler. Sett i fire korte røde aksler og skyv låsepinnene ut i sidene.',
@@ -224,8 +224,8 @@ for s in sides:
     place(63869, G, 2*s, -17, 0, 'zx' if s<0 else 'zX')
     pin(2*s, -17, -.5, 'Z', 43093)
     place(60484, B, 2*s, -17, -1, 'xZ')
-    place(32184, R, 0, -18, 0 if s<0 else -2, 'yx')
-    for z in (0, -2):
+    place(32184, R, 0, -18, s, 'yx')
+    for z in (1, -1):
         pin(s, -17.5, z, 'Y', 43093)
 stage(53, 58,
       'Fit the grey triple blocks, black T pieces and red bridges. Lower the frame behind the medium motor and rotate the catches onto it.',
@@ -276,12 +276,12 @@ stage(66, 68,
       'Поставьте чёрную вилку над вертикальной передачей. Проведите ось 5L через вилку и бежевую шестерню. Выставьте короткие кривошипы параллельно до установки красной оси.',
       'Setze die schwarze Gabel über das senkrechte Zahnrad. Schiebe 5L durch Gabel und beiges Kegelrad. Richte beide Kurbeln parallel aus und setze die rote Achse ein.')
 for s in sides:
-    beam(5, 4*s, -10, 2, 'z', 'y')
-    place(64683 if s>0 else 64391, W, 5*s, -8, 1, 'xy')
-    for z in (1, 2):
-        pin(4*s, -9.5, z, 'y')
-    for x in (3, 4):
-        pin(x*s, -10, 1.5, 'z')
+    beam(5, 3*s, -11, 3, 'x', 'z')
+    place(64683 if s>0 else 64391, W, 4*s, -11, 4, 'XY')
+    for x in (1, 3):
+        pin(x*s, -11, 2.5, 'z')
+    for x in (4, 5):
+        pin(x*s, -11, 3.5, 'z')
     pin(4*s, -13, -.5, outward(s), 6587, T)
 stage(69, 72,
       'Pin the white side panels to five-hole beams. Seat the geared frame on the motor, panels forward. Capture both side angles with the tan studded axles.',
@@ -310,14 +310,14 @@ pin(0, -23, 5, 'x', 4519, G)
 pin(0, -23, 4, 'x', 6558)
 place(48989, G, 0, -23, 0, 'yz')
 for s in sides:
-    beam(7, s, -23, 2)
+    beam(7, s, -23, 1)
 pin(0, -23, 2, 'y', 6558)
 pin(0, -23, 1, 'y')
 pin(0, -23, 0, 'x', 32073, G)
 place(32034, R, 0, -24, 2, 'yx')
 for s in sides:
-    place(32013, R, s, -24, 0, 'yx')
-    pin(s, -23.5, 0, 'y')
+    place(32013, R, 3*s, -23, 0, 'yz' if s>0 else 'yZ')
+    pin(3*s, -23.5, 0, 'y')
 stage(78, 82,
       'Face the infrared window forward. Sandwich its tab and the grey four-pin block between seven-hole beams. Leave the rear shaft centred.',
       'La IR-vinduet vende frem. Klem sensorfestet og den grå blokken med fire pinner mellom sjuhullsbjelkene. Sentrer bakakselen.',
@@ -551,3 +551,6 @@ check([85, 98, 107, 121, 123, 124],
       'Vinkelen er anslått. Sjekk klaringen før du låser aksen.',
       'Угол приблизительный. Проверьте зазор до фиксации оси.',
       'Winkel geschätzt. Prüfe den Freiraum vor dem Sichern der Achse.')
+
+# The beacon cradle is a separate accessory. Keep the robot out of its detail plates.
+FOCUS = {31: 31, 32: 31, 33: 31}

@@ -490,8 +490,6 @@ LEGO MINDSTORMS EV3 · 31313 · Marc-André Bazergui · [PDF](https://www.lego.c
 
 ![KRAZ3 · 31](steps/kraz3-31.png)
 
-![+ 31](steps/kraz3-31-detail.png)
-
 ## 32 / 33
 
 [PDF 123](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_KRAZ3.pdf#page=123) · 4 × `2736:71` · 2 × `32009:0` · 2 × `32293:0` · 2 × `42610:71` · 2 × `6575a:0` · 2 × `6587:19`

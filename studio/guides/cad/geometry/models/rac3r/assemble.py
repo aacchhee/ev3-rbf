@@ -92,8 +92,8 @@ p('32198a',19,40,15,-90,'xz')
 p('32123b',14,40,-15,-90,'xz')
 p(60485,71,40,-30,-90,'yx')
 for s in sides:
-    pin(s*100,10,-70,'yx')
-    pin(s*80,20,-70,'Yx',6558)
+    pin(s*100,10,-90,'yx')
+    pin(s*80,20,-50,'Yx',6558)
 
 stage(7,8,"Fit the grey end blocks and point both blue bumper pins forward. Lock the red arms to the short axles. Secure the double pin on the upright steering shaft with a red bush.|Monter de grå endestykkene og rett begge blå støtfangerpinnene frem. Lås de røde armene til de korte akslene. Sikre dobbeltpinnen på styreakselen med en rød bøssing.|Поставьте серые концевые блоки и направьте синие штифты бампера вперёд. Закрепите красные рычаги на коротких осях. Зафиксируйте двойной штифт на рулевом валу красной втулкой.|Setze die grauen Endblöcke ein und richte die blauen Stoßfängerstifte nach vorn. Sichere die roten Arme mit den kurzen Achsen. Befestige den Doppelstift an der Lenkwelle mit einer roten Buchse.",below)
 for s in sides:
@@ -131,7 +131,7 @@ for s in sides:
     p(32009,0,s*80,-60,-70,'yx')
     pin(70*s,-60,70)
     pin(70*s,-60,90,'xy' if s>0 else 'Xy',43093)
-    for z in (10,30):
+    for z in (30,50):
         pin(60*s,-60,z,'xy' if s>0 else 'Xy',32054)
     p(32062,4,90*s,20,-70)
 for x in (-40,0,40):
@@ -160,7 +160,7 @@ def sill(s, first, text):
     pin(90*s,0,30)
     p(42003,4,80*s,0,70,'yz')
     p(6536,4,80*s,0,30,'yz')
-    pin(100*s,10,130,'yx',43093)
+    pin(90*s,0,110,axis,43093)
     beam(15,100*s,40,190,'yx')
     pin(110*s,40,190)
     pin(100*s,40,130,'yx',6558)
@@ -255,9 +255,9 @@ for s in sides:
     p(32184,4,s*80,-272,-86,'xy')
     p(2736,71,s*78,-252,-86,'Xy' if s>0 else 'xy')
     p(6587,28,s*100,-270,-50,'xy' if s>0 else 'Xy')
-    p(64391 if s>0 else 64683,15,20*s,-290,-86,'zY' if s>0 else 'ZY')
-    pin(80*s,-270,-80,'zx')
-p(48989,71,0,-270,-70,'Zy')
+    p(64391 if s>0 else 64683,15,20*s,-312,-66,'yz' if s>0 else 'Yz')
+    pin(80*s,-292,-76,'zx')
+p(48989,71,0,-292,-86,'yz')
 
 stage(28,29,"Pin the roof to the battery side. Fit the L feet and mount the EV3 upright, screen facing back and input ports to the side. Snap both 6L links onto the upper and lower ball pins.|Fest taket på batterisiden. Monter L-føttene og sett EV3 på høykant med skjermen bakover og inngangene til siden. Knepp begge 6L-stagene på de øvre og nedre kulene.|Прикрепите крышу со стороны батарей. Поставьте угловые опоры и закрепите EV3 вертикально экраном назад и входами вбок. Защёлкните тяги 6L на верхних и нижних шарах.|Befestige das Dach an der Batterieseite. Montiere die Winkelfüße und stelle den EV3 mit Display nach hinten und Eingängen zur Seite auf. Raste beide 6L-Stangen oben und unten auf die Kugeln.",rear)
 p(95646,15,0,-180,120,'yZ')
