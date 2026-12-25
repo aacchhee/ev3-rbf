@@ -1,0 +1,184 @@
+[
+  {
+    "page": 7,
+    "eye": [
+      1,
+      -0.58,
+      1
+    ],
+    "text": [
+      "Join the two drive motors with the first rectangular frame. Leave the long blue pins projecting.",
+      "Koble sammen drivmotorene med den første rektangulære rammen. La de lange blå pinnene stikke ut.",
+      "Соедините два мотора первой прямоугольной рамой. Оставьте концы длинных синих штифтов снаружи.",
+      "Verbinde die beiden Fahrmotoren mit dem ersten rechteckigen Rahmen. Lass die langen blauen Stifte herausragen."
+    ]
+  },
+  {
+    "page": 13,
+    "eye": [
+      -0.6,
+      -0.6,
+      1
+    ],
+    "text": [
+      "Build both pairs of side rails. Trap the short bent beams between them at the rear.",
+      "Bygg begge parene med sidebjelker. Fest de korte vinkelbjelkene mellom dem bak.",
+      "Соберите две пары боковых балок. Сзади закрепите короткие угловые балки между ними.",
+      "Baue beide Paare von Seitenträgern. Setze hinten die kurzen Winkelträger dazwischen."
+    ]
+  },
+  {
+    "page": 16,
+    "eye": [
+      -0.65,
+      0.75,
+      1
+    ],
+    "text": [
+      "Add the four outer connectors and their small rollers. Check the direction of each pin.",
+      "Fest de fire ytre koblingene og de små hjulene. Sjekk retningen på hver pinne.",
+      "Поставьте четыре наружных соединителя с маленькими роликами. Проверьте направление каждого штифта.",
+      "Montiere die vier äußeren Verbinder und ihre kleinen Rollen. Prüfe die Richtung der Stifte."
+    ]
+  },
+  {
+    "page": 21,
+    "eye": [
+      1,
+      -0.65,
+      0.75
+    ],
+    "text": [
+      "Turn the base over. Pin the second frame above the drive hubs and mount the medium motor.",
+      "Snu understellet. Fest den andre rammen over drivnavene og monter den mellomstore motoren.",
+      "Переверните основание. Закрепите вторую раму над ступицами и установите средний мотор.",
+      "Drehe das Fahrgestell um. Befestige den zweiten Rahmen über den Naben und setze den mittleren Motor auf."
+    ]
+  },
+  {
+    "page": 28,
+    "eye": [
+      0.9,
+      -0.64,
+      -1
+    ],
+    "text": [
+      "Fit the touch sensor beside the medium motor. Secure it with the side beams, button facing forward.",
+      "Sett trykksensoren ved siden av den mellomstore motoren. Fest sidebjelkene med knappen vendt fremover.",
+      "Установите датчик касания рядом со средним мотором. Закрепите его боковыми балками, кнопкой вперёд.",
+      "Setze den Berührungssensor neben den mittleren Motor. Sichere ihn mit den Seitenträgern. Der Taster zeigt nach vorn."
+    ]
+  },
+  {
+    "page": 36,
+    "eye": [
+      -1,
+      0.42,
+      0.65
+    ],
+    "text": [
+      "Assemble the colour sensor bracket and fit it between the rear rails with the lens facing the floor.",
+      "Bygg festet til fargesensoren og sett det mellom de bakre bjelkene med linsen mot gulvet.",
+      "Соберите крепление датчика цвета и вставьте его между задними балками линзой к полу.",
+      "Baue die Halterung des Farbsensors. Setze sie hinten zwischen die Träger. Die Linse zeigt zum Boden."
+    ]
+  },
+  {
+    "page": 42,
+    "eye": [
+      -1,
+      0.48,
+      1
+    ],
+    "text": [
+      "Slide the two bare rims onto the rear axles. Join them with the axle connectors and fit the bushes.",
+      "Tre de to felgene uten dekk på bakakslene. Koble dem sammen med akselkoblingene og sett på bøssingene.",
+      "Наденьте два обода без шин на задние оси. Соедините оси муфтами и поставьте втулки.",
+      "Schiebe die beiden Felgen ohne Reifen auf die hinteren Achsen. Verbinde sie mit den Achsverbindern und setze die Buchsen auf."
+    ]
+  },
+  {
+    "page": 47,
+    "eye": [
+      1,
+      0.42,
+      0.82
+    ],
+    "text": [
+      "Prepare the side pins on the base and the two angled supports under the brick. Keep the supports clear of the ports.",
+      "Sett pinnene i sidene på understellet og fest to vinkelstøtter under EV3-klossen. Hold portene frie.",
+      "Вставьте боковые штифты в основание и поставьте две угловые опоры под блок EV3. Оставьте разъёмы свободными.",
+      "Setze die seitlichen Stifte ins Fahrgestell und die zwei Winkelstützen unter den EV3-Stein. Lass die Anschlüsse frei."
+    ]
+  },
+  {
+    "page": 52,
+    "eye": [
+      -1,
+      -0.49,
+      0.8
+    ],
+    "text": [
+      "Build the handle above the screen. Lock both top corners and add the two parallel crossbars.",
+      "Bygg håndtaket over skjermen. Lås begge hjørnene øverst og sett på to parallelle tverrbjelker.",
+      "Соберите ручку над экраном. Зафиксируйте верхние углы и добавьте две параллельные перекладины.",
+      "Baue den Griff über dem Display. Sichere beide oberen Ecken und setze die zwei parallelen Querträger ein."
+    ]
+  },
+  {
+    "page": 56,
+    "eye": [
+      0.88,
+      -0.5,
+      1
+    ],
+    "text": [
+      "Extend both uprights to the chassis and seat the side pins on both sides.",
+      "Forleng begge stolpene ned til understellet og trykk inn pinnene på begge sider.",
+      "Продлите обе стойки до основания и вдавите боковые штифты с обеих сторон.",
+      "Verlängere beide Stützen bis zum Fahrgestell und drücke die Stifte auf beiden Seiten hinein."
+    ]
+  },
+  {
+    "page": 58,
+    "eye": [
+      1,
+      -0.56,
+      0.72
+    ],
+    "text": [
+      "Brace the front of the brick on both sides with the long bent beams.",
+      "Støtt opp fronten av EV3-klossen på begge sider med de lange vinkelbjelkene.",
+      "Укрепите переднюю часть блока длинными изогнутыми балками с обеих сторон.",
+      "Stütze den EV3-Stein vorn auf beiden Seiten mit den langen geknickten Trägern ab."
+    ]
+  },
+  {
+    "page": 62,
+    "eye": [
+      1,
+      -0.5,
+      0.8
+    ],
+    "text": [
+      "Fit both tyres, axles and half bushes. Slide each wheel into a drive hub. The printed build ends here.",
+      "Monter begge dekkene, akslene og halvbøssingene. Skyv hvert hjul inn i et drivnav. Den trykte veiledningen slutter her.",
+      "Установите шины, оси и полувтулки. Вставьте колёса в ступицы моторов. Здесь заканчивается печатная инструкция.",
+      "Montiere beide Reifen, Achsen und Halbbuchsen. Schiebe die Räder in die Antriebsnaben. Hier endet die gedruckte Anleitung."
+    ]
+  },
+  {
+    "page": null,
+    "eye": [
+      -1,
+      -0.23,
+      0.75
+    ],
+    "text": [
+      "Optional digital variant only. Attach the rear infrared sensor and its two supports below the brick.",
+      "Bare for den valgfrie digitale varianten. Monter den bakre infrarøde sensoren med de to støttene under EV3-klossen.",
+      "Только для варианта из цифровой модели. Закрепите задний инфракрасный датчик и две опоры под блоком.",
+      "Nur für die optionale digitale Variante. Montiere den hinteren Infrarotsensor und seine zwei Stützen unter dem EV3-Stein."
+    ]
+  }
+]
