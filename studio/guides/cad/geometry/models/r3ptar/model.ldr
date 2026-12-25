@@ -3,7 +3,7 @@
 0 Author: ev3-rbf contributors
 0 // Original design by LEGO. https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf
 0 // Independent reconstruction. See AUDIT.md for scope and limitations.
-0 // Pages 4-7. Bridge two bent beams with the grey block. Fit the white tooth and angle the red blade up.
+0 // Pages 4-7. Bridge two bent beams with the grey block. Fit the white tooth and angle the red blade up. Look along the beams. The blade should sit midway between them.
 1 0 -20 -72 -1144 0 -1 0 -1 0 0 0 0 -1 32271.dat
 1 0 20 -72 -1144 0 -1 0 -1 0 0 0 0 -1 32271.dat
 1 71 0 -72 -1144 1 0 0 0 -1 0 0 0 -1 4519.dat
@@ -16,7 +16,7 @@
 1 71 0 -104 -1288 1 0 0 0 -0.7999989 0.6000014 0 -0.6000014 -0.7999989 6536.dat
 1 4 0 -124 -1288 1 0 0 0 0.6000014 0.7999989 0 -0.7999989 0.6000014 98568p02.dat
 0 STEP
-0 // Pages 8-11. Offset the second pair with two blue pins. Trap the two red axles in the joint and attach the tip.
+0 // Pages 8-11. Offset the second pair with two blue pins. Trap the two red axles in the joint and attach the tip. Check the inferred pin depth. The tip must pivot without spreading the beams.
 1 0 -20 -40 -920 0 -1 0 -1 0 0 0 0 -1 32271.dat
 1 0 20 -40 -920 0 -1 0 -1 0 0 0 0 -1 32271.dat
 1 71 0 -40 -920 1 0 0 0 -1 0 0 0 -1 4519.dat
@@ -27,13 +27,13 @@
 1 4 0 -20 -910 0 0 -1 0 1 0 1 0 0 32062.dat
 1 1 0 -40 -1020 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 1 0 -40 -1040 1 0 0 0 -1 0 0 0 -1 6558.dat
-1 0 -40 -40 -1000 0 -1 0 -1 0 0 0 0 -1 32271.dat
-1 4 -30 -72 -1144 1 0 0 0 -1 0 0 0 -1 32062.dat
-1 0 40 -40 -1000 0 -1 0 -1 0 0 0 0 -1 32271.dat
-1 4 30 -72 -1144 1 0 0 0 -1 0 0 0 -1 32062.dat
-1 71 0 -72 -1144 1 0 0 0 1 0 0 0 1 92907.dat
+1 0 -40 -40 -980 0 -1 0 -1 0 0 0 0 -1 32271.dat
+1 4 0 -72 -1124 1 0 0 0 -1 0 0 0 -1 32062.dat
+1 0 40 -40 -980 0 -1 0 -1 0 0 0 0 -1 32271.dat
+1 4 0 -92 -1124 1 0 0 0 -1 0 0 0 -1 32062.dat
+1 71 0 -72 -1104 1 0 0 0 0 1 0 -1 0 92907.dat
 0 STEP
-0 // Pages 12-17. Join two 15-hole rails with L-beams. Add the white covers and hinge the narrow end to the tail.
+0 // Pages 12-17. Join two 15-hole rails with L-beams. Add the white covers and hinge the narrow end to the tail. Check that the tapered covers clear the hinge.
 1 0 -20 -40 -760 0 1 0 -1 0 0 0 0 1 32278.dat
 1 0 -40 -20 -620 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 -30 -40 -620 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -53,7 +53,7 @@
 1 15 40 -54 -640 -1 0 0 0 1 0 0 0 -1 64683.dat
 1 15 -40 -54 -640 -1 0 0 0 1 0 0 0 -1 64391.dat
 0 STEP
-0 // Pages 18-19. Pin a nine-hole rail to the bent frame. Put the red sockets across the tall end.
+0 // Pages 18-19. Pin a nine-hole rail to the bent frame. Put the red sockets across the tall end. Keep both socket openings accessible from the inside.
 1 0 -60 -40 -580 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 0 -60 -40 -340 0 1 0 -1 0 0 0 0 1 40490.dat
 1 0 -50 -40 -400 -1 0 0 0 1 0 0 0 -1 2780.dat
@@ -64,7 +64,7 @@
 1 4 0 -100 -580 0 0 -1 0 1 0 1 0 0 32034.dat
 1 4 0 -120 -580 0 0 -1 0 1 0 1 0 0 32034.dat
 0 STEP
-0 // Pages 20-23. Run a seven-hole axle through the large motor hub. Fit both pulleys, tyres and yellow half bushes. Plug in a 25 cm lead.
+0 // Pages 20-23. Run a seven-hole axle through the large motor hub. Fit both pulleys, tyres and yellow half bushes. Plug in a 25 cm lead. Turn the axle by hand. Both pulleys should follow.
 1 15 0 -40 -300 1 0 0 0 1 0 0 0 1 95658.dat
 1 71 0 -40 -300 1 0 0 0 -1 0 0 0 -1 44294.dat
 1 71 -55 -40 -300 0 0 1 -1 0 0 0 -1 0 4185a.dat
@@ -81,14 +81,14 @@
 1 1 40 -100 -580 1 0 0 0 -1 0 0 0 -1 43093.dat
 1 4 50 -120 -580 1 0 0 0 -1 0 0 0 -1 32062.dat
 0 STEP
-0 // Pages 24-28. Enclose the motor with the upper rails. Fit the crosspieces at the hub end. Use a four-hole stop axle at the tail pivot.
+0 // Pages 24-28. Enclose the motor with the upper rails. Fit the crosspieces at the hub end. Use a four-hole stop axle at the tail pivot. Check the pivot against page 28. Neither rail should rub the tyres.
 1 0 -40 -100 -220 0 -1 0 1 0 0 0 0 1 32009.dat
 1 1 -30 -100 -300 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -30 -100 -320 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -100 -360 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -100 -380 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 4 -20 -40 -220 1 0 0 0 0 -1 0 1 0 42003.dat
-1 1 -30 -60 -220 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 -30 -40 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 0 -40 -100 -280 0 1 0 -1 0 0 0 0 1 32316.dat
 1 0 40 -100 -220 0 -1 0 1 0 0 0 0 1 32009.dat
 1 1 30 -100 -300 1 0 0 0 -1 0 0 0 -1 43093.dat
@@ -96,17 +96,17 @@
 1 0 30 -100 -360 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 30 -100 -380 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 4 20 -40 -220 1 0 0 0 0 -1 0 1 0 42003.dat
-1 1 30 -60 -220 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 30 -40 -220 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 0 40 -100 -280 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 0 -20 -220 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 71 0 -60 -220 1 0 0 0 -1 0 0 0 -1 4519.dat
-1 71 0 -100 -220 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 0 0 -100 -220 0 1 0 0 0 1 1 0 0 60483.dat
 1 4 0 -80 -220 0 0 1 -1 0 0 0 -1 0 3713.dat
 1 4 0 -100 -260 0 0 1 1 0 0 0 1 0 32034.dat
 1 4 0 -80 -260 0 0 -1 1 0 0 0 -1 0 32054.dat
 1 72 0 -70 -580 0 0 -1 1 0 0 0 -1 0 87083.dat
 0 STEP
-0 // Pages 29-31. Build a side rail with its bends facing in. Hold the centre between red blocks and leave the blue pins pointing inward.
+0 // Pages 29-31. Build a side rail with its bends facing in. Hold the centre between red blocks and leave the blue pins pointing inward. Check the estimated spacing. Both blue pins must line up with the brick before pressing.
 1 0 100 -30 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
 1 71 100 -30 -20 0 0 -1 1 0 0 0 -1 0 4519.dat
 1 0 100 -40 -80 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -122,23 +122,23 @@
 1 1 90 -50 100 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 4 100 -10 0 0 0 1 1 0 0 0 1 0 32184.dat
 0 STEP
-0 // Pages 31-34. Seat the small bevel gear across the fork and the larger gear on the upright axle. Pin this side to the EV3 with the screen up.
+0 // Pages 31-34. Seat the small bevel gear across the fork and the larger gear on the upright axle. Pin this side to the EV3 with the screen up. Check gear depth by turning the upper axle gently. The side axle should follow without binding.
 1 0 0 -36 180 1 0 0 0 1 0 0 0 1 87408.dat
-1 71 0 -70 200 0 0 -1 0 1 0 1 0 0 4519.dat
-1 19 0 -70 199 0 -1 0 -1 0 0 0 0 -1 6589.dat
+1 71 0 -70 220 0 0 -1 0 1 0 1 0 0 4519.dat
+1 19 0 -70 200 0 -1 0 -1 0 0 0 0 -1 6589.dat
 1 0 0 -40 180 0 0 -1 1 0 0 0 -1 0 3706.dat
 1 19 0 -58 180 0 -1 0 0 0 1 -1 0 0 32198a.dat
-1 4 0 -100 180 1 0 0 0 0 -1 0 1 0 32184.dat
-1 71 0 -115 180 1 0 0 0 1 0 0 0 1 6632.dat
-1 4 0 -100 160 0 0 -1 1 0 0 0 -1 0 32062.dat
+1 4 0 -100 180 0 1 0 1 0 0 0 0 -1 32184.dat
+1 71 0 -115 180 0 0 1 0 1 0 -1 0 0 6632.dat
+1 4 -20 -100 180 0 0 -1 1 0 0 0 -1 0 32062.dat
 1 71 -20 -100 180 0 0 1 -1 0 0 0 -1 0 62462.dat
 1 1 0 -90 210 0 0 -1 0 1 0 1 0 0 43093.dat
-1 4 0 -100 200 0 0 -1 1 0 0 0 -1 0 32062.dat
+1 4 20 -100 180 0 0 -1 1 0 0 0 -1 0 32062.dat
 1 71 20 -100 180 0 0 1 -1 0 0 0 -1 0 62462.dat
 1 1 0 -50 210 0 0 -1 0 1 0 1 0 0 43093.dat
 1 15 0 -100 0 -1 0 0 0 1 0 0 0 -1 95646.dat
 0 STEP
-0 // Pages 35-40. Mirror the second side. Bridge the ends with the short black beams, insert the rear pivot and connect the drive to B.
+0 // Pages 35-40. Mirror the second side. Bridge the ends with the short black beams, insert the rear pivot and connect the drive to B. Swing the tail slightly. The B lead must stay loose.
 1 0 -100 -30 -180 1 0 0 0 -1 0 0 0 -1 32009.dat
 1 71 -100 -30 -20 0 0 -1 1 0 0 0 -1 0 4519.dat
 1 0 -100 -40 -80 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -164,9 +164,9 @@
 1 71 40 -30 180 1 0 0 0 0 -1 0 1 0 41678.dat
 1 0 60 -20 180 0 0 -1 1 0 0 0 -1 0 2780.dat
 1 0 0 -30 -190 0 0 1 0 1 0 -1 0 0 32316.dat
-1 72 0 -50 -210 0 0 -1 1 0 0 0 -1 0 87083.dat
+1 72 0 -50 -190 0 0 -1 1 0 0 0 -1 0 87083.dat
 0 STEP
-0 // Pages 41-44. Make the first steering frame with two bent beams. Trap the small wheel and tyre on the tan pin and put a bare rim on the stop axle.
+0 // Pages 41-44. Make the first steering frame with two bent beams. Trap the small wheel and tyre on the tan pin and put a bare rim on the stop axle. Check the wheel spacing on page 43. Turn the tyre and rim separately.
 1 0 40 -50 240 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 0 60 -130 400 0 -1 0 1 0 0 0 0 1 32009.dat
 1 0 60 -50 320 0 -1 0 -1 0 0 0 0 -1 32526.dat
@@ -184,12 +184,12 @@
 1 71 60 -50 260 0 0 1 -1 0 0 0 -1 0 42610.dat
 1 71 60 -50 340 0 0 1 -1 0 0 0 -1 0 42610.dat
 1 256 60 -50 340 0 0 1 -1 0 0 0 -1 0 50951.dat
-1 4 0 -90 240 0 0 1 1 0 0 0 1 0 32034.dat
-1 1 -30 -90 240 -1 0 0 0 1 0 0 0 -1 43093.dat
-1 1 30 -90 240 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 4 0 -50 400 0 0 1 1 0 0 0 1 0 32034.dat
+1 1 -30 -50 400 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 30 -50 400 1 0 0 0 -1 0 0 0 -1 43093.dat
 1 15 0 -70 220 1 0 0 0 1 0 0 0 1 99455.dat
 0 STEP
-0 // Pages 45-49. Close the opposite frame around the medium motor. Slide the output onto the geared shaft without forcing it.
+0 // Pages 45-49. Close the opposite frame around the medium motor. Slide the output onto the geared shaft without forcing it. Check both frames are parallel and the motor plug is reachable.
 1 0 -40 -50 240 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 0 -60 -130 400 0 -1 0 1 0 0 0 0 1 32009.dat
 1 0 -60 -50 320 0 -1 0 -1 0 0 0 0 -1 32526.dat
@@ -208,24 +208,23 @@
 1 71 -60 -50 340 0 0 1 -1 0 0 0 -1 0 42610.dat
 1 256 -60 -50 340 0 0 1 -1 0 0 0 -1 0 50951.dat
 0 STEP
-0 // Pages 50-51. Bridge the steering frame with L-beams and grey connectors. Lock the span with the long axle and fit both red sockets.
+0 // Pages 50-51. Bridge the steering frame with L-beams and grey connectors. Lock the span with the long axle and fit both red sockets. Check the axle holes against page 50. Both sockets should face up.
 1 0 -40 -110 240 0 1 0 -1 0 0 0 0 1 32140.dat
 1 71 -20 -110 240 1 0 0 0 1 0 0 0 1 87082.dat
 1 4 -40 -110 300 0 0 1 1 0 0 0 1 0 42003.dat
-1 1 -40 -120 300 0 0 -1 -1 0 0 0 1 0 43093.dat
-1 0 -40 -100 280 0 0 -1 1 0 0 0 -1 0 2780.dat
-1 1 -20 -90 260 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 -40 -120 280 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 0 -50 -110 320 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 40 -110 240 0 -1 0 1 0 0 0 0 1 32140.dat
 1 71 20 -110 240 1 0 0 0 1 0 0 0 1 87082.dat
 1 4 40 -110 300 0 0 1 1 0 0 0 1 0 42003.dat
-1 1 40 -120 300 0 0 -1 -1 0 0 0 1 0 43093.dat
-1 0 40 -100 280 0 0 -1 1 0 0 0 -1 0 2780.dat
-1 1 20 -90 260 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 40 -120 280 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 0 50 -110 320 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 0 -110 260 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 0 0 -110 240 0 1 0 -1 0 0 0 0 1 32140.dat
 1 71 0 -110 240 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 71 0 -90 260 1 0 0 0 -1 0 0 0 -1 32073.dat
 0 STEP
-0 // Pages 52-57. Build two white covers. Put four pins and a central blade on each crossbar. Fit one over steering and the other over the rear drive. Connect steering to A.
+0 // Pages 52-57. Build two white covers. Put four pins and a central blade on each crossbar. Fit one over steering and the other over the rear drive. Connect steering to A. The two blades must run along the centre of the body.
 1 0 0 -140 320 0 0 1 1 0 0 0 1 0 32316.dat
 1 0 -40 -140 310 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 -20 -140 310 0 0 -1 0 1 0 1 0 0 2780.dat
@@ -245,7 +244,7 @@
 1 15 40 -130 -260 -1 0 0 0 1 0 0 0 -1 64681.dat
 1 15 -40 -130 -260 -1 0 0 0 1 0 0 0 -1 64393.dat
 0 STEP
-0 // Pages 60-65. Unclip the rear cover. Pin two angled braces around the second large motor. Pass the seven-hole axle through both spacers and connect the motor to D. Refit the cover.
+0 // Pages 60-65. Unclip the rear cover. Pin two angled braces around the second large motor. Pass the seven-hole axle through both spacers and connect the motor to D. Refit the cover. Check the inferred brace angle. The axle should slide through both sides without bending the frame.
 1 15 0 -250 520 1 0 0 0 0.6293204 -0.777146 0 0.777146 0.6293204 95658.dat
 1 1 -30 -130 400 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -40 -130 320 0 1 0 -1 0 0 0 0 1 32348.dat
@@ -261,17 +260,17 @@
 1 1 40 -110.1137269 406.7223296 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 71 0 -125.6566462 419.3087374 1 0 0 0 -1 0 0 0 -1 44294.dat
 0 STEP
-0 // Pages 66-69. Attach a blade and a white tooth to the paired 15-hole beams. Fit the temporary red peg three holes from the free end as on page 67. Brace both sides of the red hub with seven-hole beams.
+0 // Pages 66-69. Attach a blade and a white tooth to the paired 15-hole beams. Fit the temporary red peg three holes from the free end as on page 67. Brace both sides of the red hub with seven-hole beams. Keep the peg head accessible.
 1 0 -20 -405.2473162 558.7075033 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32278.dat
 1 0 -40 -288.8118291 529.6768758 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32524.dat
-1 0 -30 -250 520 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -269.4059145 524.8384379 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -30 -288.8118291 529.6768758 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -308.2177436 534.5153137 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -347.0295726 544.1921896 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 20 -405.2473162 558.7075033 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32278.dat
 1 0 40 -288.8118291 529.6768758 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32524.dat
-1 0 30 -250 520 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 30 -269.4059145 524.8384379 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -288.8118291 529.6768758 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 30 -308.2177436 534.5153137 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 30 -347.0295726 544.1921896 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 0 -502.2768888 582.8996929 1 0 0 0 -1 0 0 0 -1 6558.dat
@@ -280,7 +279,7 @@
 1 4 0 -516.8443654 607.1440453 1 0 0 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 98568p02.dat
 1 15 0 -512.0059275 626.5499598 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 41669.dat
 0 STEP
-0 // Pages 70-76. Make the two short white cheeks on five-hole beams. Keep the tan pin on the first side. Add the bent link and the nine-hole spine between the cheeks.
+0 // Pages 70-76. Make the two short white cheeks on five-hole beams. Keep the tan pin on the first side. Add the bent link and the nine-hole spine between the cheeks. Look along the spine. The two bent ends should point the same way.
 1 0 -40 -218.9141615 494.8271844 0 1 0 -0.6293204 0 -0.777146 -0.777146 0 0.6293204 32316.dat
 1 15 -60 -250 520 -1 0 0 0 0.6293204 0.777146 0 0.777146 -0.6293204 64683.dat
 1 1 -50 -250 520 -1 0 0 0 1 0 0 0 -1 43093.dat
@@ -297,7 +296,7 @@
 1 0 50 -187.8283231 469.6543687 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 30 -234.4570808 507.4135922 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 1 30 -203.3712423 482.2407765 1 0 0 0 -1 0 0 0 -1 6558.dat
-1 19 0 -234.4570808 507.4135922 1 0 0 0 -1 0 0 0 -1 32556.dat
+1 19 0 -283.9212283 466.6206943 1 0 0 0 -1 0 0 0 -1 32556.dat
 1 0 0 -439.1685445 505.3281976 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 40490.dat
 1 0 0 -322.7330573 476.2975702 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32316.dat
 1 0 -20 -380.9508009 490.8128839 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32271.dat
@@ -307,7 +306,7 @@
 1 1 0 -477.9803735 515.0050735 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 71 0 -380.9508009 490.8128839 1 0 0 0 -1 0 0 0 -1 4519.dat
 0 STEP
-0 // Pages 77-80. Slip the long rails over the temporary red peg. Join the tops with an L-beam. Sandwich both linkages between red blocks on two five-hole axles.
+0 // Pages 77-80. Slip the long rails over the temporary red peg. Join the tops with an L-beam. Sandwich both linkages between red blocks on two five-hole axles. Check the inferred hole spacing against page 79. The two axles must be parallel.
 1 0 0 -618.712376 611.9303203 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 32278.dat
 1 0 -20 -633.2276897 553.7125768 0 1 0 -0.2419219 0 -0.9702957 -0.9702957 0 0.2419219 41239.dat
 1 1 0 -730.2572623 577.9047663 1 0 0 0 -1 0 0 0 -1 6558.dat
@@ -319,7 +318,7 @@
 1 71 0 -521.6828034 587.7381308 1 0 0 0 -1 0 0 0 -1 32073.dat
 1 71 0 -536.1981171 529.5203872 1 0 0 0 -1 0 0 0 -1 32073.dat
 0 STEP
-0 // Pages 81-84. Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs.
+0 // Pages 81-84. Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs. Lift the jaw gently. The fangs must clear both rails.
 1 0 -20 -632.34143 666.5934704 0 1 0 -0.6691306 0 0.7431448 0.7431448 0 0.6691306 32524.dat
 1 15 -15 -715.7419486 636.1225099 -1 0 0 0 1 0 0 0 -1 98347.dat
 1 15 -25 -715.7419486 636.1225099 -1 0 0 0 1 0 0 0 -1 98347.dat
@@ -336,7 +335,7 @@
 1 1 0 -715.7419486 636.1225099 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 71 0 -696.3360341 631.284072 1 0 0 0 1 0 0 0 1 41678.dat
 0 STEP
-0 // Pages 85-88. Set the infrared sensor between two nine-hole rails. Slide the red teeth onto the long front axle. Use two red bushes on the head hinge.
+0 // Pages 85-88. Set the infrared sensor between two nine-hole rails. Slide the red teeth onto the long front axle. Use two red bushes on the head hinge. Compare the hinge holes with the inset on page 88 before seating the bushes.
 1 15 0 -766.2486459 684.051576 -1 0 0 0 0.9563048 0.2923717 0 0.2923717 -0.9563048 95654.dat
 1 0 -20 -772.0960799 703.1776711 0 1 0 -0.9563048 0 -0.2923717 -0.2923717 0 0.9563048 40490.dat
 1 4 -40 -795.4858163 779.6820515 0 1 0 0.2923717 0 -0.9563048 -0.9563048 0 -0.2923717 41669.dat
@@ -353,16 +352,16 @@
 1 71 0 -783.7909481 741.4298613 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 71 0 -795.4858163 779.6820515 1 0 0 0 -1 0 0 0 -1 32073.dat
 0 STEP
-0 // Pages 89-93. Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them.
+0 // Pages 89-93. Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them. Check the inferred panel positions. Neither tip should cover the temporary peg.
 1 0 -40 -759.3922156 626.3934712 0 1 0 0.2419219 0 0.9702957 0.9702957 0 -0.2419219 32348.dat
-1 0 -30 -691.4454333 568.2278905 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -30 -672.0395188 563.3894526 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 0 -30 -652.6336042 558.5510147 -1 0 0 0 1 0 0 0 -1 2780.dat
 1 4 -20 -715.6897857 553.6604139 1 0 0 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 32013.dat
 1 4 -20 -696.2838712 548.821976 1 0 0 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 98568p02.dat
 1 1 -50 -715.6897857 553.6604139 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 4 -60 -715.6897857 553.6604139 0 1 0 0.9702957 0 -0.2419219 -0.2419219 0 -0.9702957 41669.dat
 1 0 40 -759.3922156 626.3934712 0 1 0 0.2419219 0 0.9702957 0.9702957 0 -0.2419219 32348.dat
-1 0 30 -691.4454333 568.2278905 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -672.0395188 563.3894526 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 30 -652.6336042 558.5510147 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 4 20 -715.6897857 553.6604139 1 0 0 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 32013.dat
 1 4 20 -696.2838712 548.821976 1 0 0 0 0.2419219 -0.9702957 0 0.9702957 0.2419219 98568p02.dat
@@ -373,7 +372,7 @@
 1 15 40 -730.2572623 577.9047663 -1 0 0 0 0.2419219 0.9702957 0 0.9702957 -0.2419219 64681.dat
 1 15 -40 -730.2572623 577.9047663 -1 0 0 0 0.2419219 0.9702957 0 0.9702957 -0.2419219 64393.dat
 0 STEP
-0 // Pages 94-98. Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg.
+0 // Pages 94-98. Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg. Check that each blue pin reaches the middle hole of its cover.
 1 71 0 -361.5448864 485.974446 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 4 -40 -804.5008361 672.3567078 1 0 0 0 0.9563048 -0.2923717 0 0.2923717 0.9563048 32184.dat
 1 4 -60 -804.5008361 672.3567078 1 0 0 0 0.9563048 -0.2923717 0 0.2923717 0.9563048 32184.dat
@@ -386,5 +385,5 @@
 1 4 50 -785.374741 678.2041419 1 0 0 0 -1 0 0 0 -1 32062.dat
 1 15 80 -823.6269312 666.5092737 -1 0 0 0 0.9563048 0.2923717 0 0.2923717 -0.9563048 61071.dat
 0 STEP
-0 // Pages 98-101. Place the beacon beside the robot for Mission 4. Keep both pivots and the jaw free of cables.
+0 // Pages 98-101. Place the beacon beside the robot for Mission 4. Keep both pivots and the jaw free of cables. Check from the front that the dark sensor windows are unobstructed.
 1 15 260 -50 120 1 0 0 0 1 0 0 0 1 72156.dat
