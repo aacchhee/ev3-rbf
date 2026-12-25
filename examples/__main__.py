@@ -7,6 +7,7 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
+from models import KINDS, MODELS
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
@@ -22,6 +23,7 @@ class Replay:
 
 
 def replay(name, *, keys=None, jog=None):
+    name = MODELS[name].lesson if name in MODELS else name
     demo = DEMOS[name]
     lesson = classroom.jog(*jog) if jog else demo.lesson()
     image, status, files = lesson.compile(), bytearray(4), {}
@@ -30,13 +32,17 @@ def replay(name, *, keys=None, jog=None):
         if not 1 <= len(keys) <= 10 or any(type(k) is not int or k not in range(12) for k in keys):
             raise ValueError("expected one to ten remote codes from 0 through 11")
         padded = tuple(keys) + (0,) * (10 - len(keys))
-        if name in ("web", "droid", "ball", "spinner", "claw", "tracker"):
+        if name in ("web", "droid", "ball", "spinner", "claw", "tracker", "hammer"):
             inputs = ir(padded)
         elif name == "balance-remote":
             inputs = {**inputs, **ir(tuple(key for key in padded for _ in range(6)))}
         else:
             raise ValueError("use --keys with a track or balance-remote example")
-    events = trace(image, inputs=inputs, buttons=demo.buttons, mask=lesson.motor_mask,
+    model = next((m for m in MODELS.values() if m.lesson == name), None)
+    types = {} if not model else {
+        "ABCD".index(p): KINDS[role][0] for p, role in model.wiring.items() if p in "ABCD"
+    }
+    events = trace(image, inputs=inputs, buttons=demo.buttons, mask=lesson.motor_mask, motor_types=types,
                    reply=status, files=files, busy_ticks=None)
     if status[3] != Result.DONE:
         raise ValueError(f"{name} step {status[1]} failed with code {status[3]}")
@@ -44,11 +50,13 @@ def replay(name, *, keys=None, jog=None):
     return Replay(image, events, data, lesson.steps())
 
 
-def companions(name, keys):
-    if name.startswith("balance-"):
+def companions(name, keys, data):
+    if name.startswith("balance-") or name == "gyro-boy":
+        if name == "gyro-boy":
+            keys = [row[-1] for row in data.rows]
         pattern = name == "balance-drive"
         rows = control.balance(keys or ([1] if pattern else REMOTE), pattern)
-        print("PC model   ms   IR   tilt(deg)   position(m)   yaw(deg)")
+        print("PC model   ms   command   tilt(deg)   position(m)   yaw(deg)")
         for row in rows:
             print(*row, sep="  ")
     elif name == "tune":
@@ -71,7 +79,8 @@ def solution(state):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("name", nargs="?", default="list", choices=["list", "all", *DEMOS])
+    parser.add_argument("name", nargs="?", default="list",
+                        choices=["list", "sets", "all", *dict.fromkeys([*DEMOS, *MODELS])])
     parser.add_argument("--steps", action="store_true", help="print the student preview")
     parser.add_argument("--build", type=Path, help="save a new local .rbf")
     parser.add_argument("--csv", type=Path, help="new file for simulated sensor readings")
@@ -82,7 +91,11 @@ def main():
     parser.add_argument("--scan", type=Path, help="cube sticker CSV")
     parser.add_argument("--white", type=Path, help="cube calibration CSV")
     args = parser.parse_args()
-    if args.name in ("all", "list") and (args.build or args.csv or args.keys):
+    if args.name in MODELS:
+        model = MODELS[args.name]
+        print(model.name, model.kit, model.ports(), "  (* optional)")
+        args.name = model.lesson
+    if args.name in ("all", "list", "sets") and (args.build or args.csv or args.keys):
         parser.error("choose one example for file output or remote input")
     if args.build and args.build.suffix.lower() != ".rbf":
         parser.error("choose a new .rbf file")
@@ -103,6 +116,11 @@ def main():
             print("Reading the two supplied CSVs for PC analysis only.")
             solution(cube.classify(args.scan, args.white))
             return
+        if args.name == "sets":
+            print("Choose a model with python -m examples NAME. * means optional.")
+            for name, model in MODELS.items():
+                print(f"{model.kit}  {name:14} {model.name:17} {model.ports()}")
+            return
         if args.name == "list":
             for name, demo in DEMOS.items():
                 print(f"{name:18} {demo.description}")
@@ -120,7 +138,7 @@ def main():
                         print("  ", *event)
                 if run.data:
                     run.data.write_csv(sys.stdout)
-            companions(name, args.keys)
+            companions(name, args.keys, run.data)
             if args.csv:
                 if not run.data:
                     parser.error("choose an example that records readings")

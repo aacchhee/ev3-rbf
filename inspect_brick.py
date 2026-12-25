@@ -10,6 +10,7 @@ import ev3_dc as ev
 from ev3_dc.exceptions import DirCmdError, NoEV3
 from usb.core import NoBackendError
 
+from models import MODELS
 from rbf import Program
 from upload import brick_id
 
@@ -74,11 +75,13 @@ def _reading(kind, mode, busy, value, symbol):
     return f"{value:.5g} {unit}".strip()
 
 
-def snapshot(brick):
+def snapshot(brick, model=None):
     """Read current types on every poll, including freshly attached devices."""
     lines = [f"{brick.name}  |  firmware {brick.system.fw_version}  |  "
              f"battery {brick.battery.percentage}%", "Motors"]
+    connected = {}
     for port, (kind, mode, speed, count) in zip("ABCD", _request(brick, True)):
+        connected[port] = kind
         name = DEVICES.get(kind, f"Type {kind}")
         reading = ""
         if kind in (ev.EV3_LARGE_MOTOR, ev.EV3_MEDIUM_MOTOR):
@@ -86,11 +89,16 @@ def snapshot(brick):
         lines.append(f"  {port}  {name:<17} {reading}".rstrip())
     lines.append("Sensors (current mode, first value)")
     for port, (kind, mode, busy, value, label, symbol) in enumerate(_request(brick, False), 1):
+        connected[str(port)] = kind
         name = DEVICES.get(kind, f"Type {kind}")
         reading = ""
         if kind < 125:
             reading = f"{_reading(kind, mode, busy, value, symbol):<18} mode {mode} {_text(label)}"
         lines.append(f"  {port}  {name:<17} {reading}".rstrip())
+    if model is not None:
+        issues = model.mismatches(connected)
+        lines.append(f"{model.name} device types")
+        lines.extend(issues or ["Expected types present. Check orientation and calibration separately."])
     return "\n".join(lines)
 
 
@@ -99,13 +107,14 @@ def main():
     parser.add_argument("brick", type=brick_id, nargs="?", help="brick ID (prompt if omitted)")
     parser.add_argument("--usb", action="store_true", help="use USB instead of Bluetooth")
     parser.add_argument("--watch", action="store_true", help="refresh every second until Ctrl+C")
+    parser.add_argument("--model", choices=MODELS, help="compare device types with a set model")
     args = parser.parse_args()
     try:
         host = args.brick or brick_id(input("Brick Info ID: ").strip())
         socket.setdefaulttimeout(5)
         with ev.EV3(protocol=ev.USB if args.usb else ev.BLUETOOTH, host=host) as brick:
             while True:
-                print(snapshot(brick), flush=True)
+                print(snapshot(brick, MODELS.get(args.model)), flush=True)
                 if not args.watch:
                     return
                 time.sleep(1)
