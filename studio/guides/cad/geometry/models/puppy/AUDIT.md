@@ -14,12 +14,14 @@ The comparison inventory has 298 top-level bricks including four short leads and
 
 ## What to check during assembly
 
-- **Steps 2–5, head drive.** The drawing puts the worm two studs below the transverse 24-tooth gear shaft. The two 12-tooth and 36-tooth pairs use three-stud centre spacing, (12 + 36) / 16. Check the worm can clear both grey supports, both large gears have matching phase, the small gears engage and the touch sensor faces the moving switch. Check space for the lead before closing the rails.
-- **Steps 6–17, body.** The angle of the raised tail, the rubber links at the floor, the motor brackets and the switch panel pivots are inferred. Check the socket and lower hinge against pages 27–37 and 43–47. Fit the floor before closing the second hip. The paddle links are shown in a resting position. Check end clearances and red button travel against pages 57–63.
-- **Steps 18–28, legs.** The sloping front uprights use the bend angle of the two shoulder pieces. Check the stagger of the inner and outer beams on pages 65–69 and the contact points of the transverse brace on page 71. Each rear hub takes two pins before the central axle and gear. Check both feet face forward, all pulleys clear nearby pins and the legs reach a common floor. The static pulley centres differ in height by 0.68 stud between front and rear. The pose may need adjustment.
-- **Steps 29–38, head and ears.** The white elbow reaches the neck pivot by offsets of 1.8 and 2.4 studs along and perpendicular to the rail. Check each black strap sits flush before fitting the EV3. Four red stop pins are shown at estimated insertion depth. Check the battery underside and the white ear supports for interference. The ear angle and cable loops are unconstrained. Use page 134 to check how much space the cables need around the gears.
+- **Steps 2–5, head drive.** The worm is two studs below the 24T shaft. The 12T and 36T axes are three studs apart. The large spokes are upright relative to the body as on page 14. The shared 7L axle, its 24T gear and both 12T gears turn together by 15° to present a gap to each large tooth. Worm thread contact, drag and backlash still need a physical check.
+- **Steps 6–17, body.** The two tail elbows meet both socket fasteners. The ball shares the socket centre. The touch sensor folds onto the 9L axle after the 5L hinge on pages 18–24. The two transverse holes of each paddle now share its pivot shaft and link pin. Check the flexible floor links, upper motor brackets, tail swing and paddle travel to the red button before closing the body.
+- **Steps 18–28, legs.** The 0.68-stud height change over 12.24 studs between axles calls for a 3.18° nose-up pitch. Turning the complete body leaves the leg joints unchanged. In the exported mesh all four tyres and the nine beams of the separate bone touch one plane. The next lowest robot part clears it by 7.93 LDU. Check the crossbar brackets on page 71, grip and balance under load.
+- **Steps 29–38, head and ears.** Both bent beams meet the pivot. The four stop shoulders seat against the EV3 at local Y = 90 LDU. Their tips reach 50 LDU. On each side the white support pin and the grey ear pivot use the upper row two holes apart as on pages 123–125. The EV3 with battery and the colour sensor have at least 13 and 20 LDU respectively between their bounding boxes and the 36T gear tip cylinder throughout rotation about that axle. This bound excludes the rails, ear panels, idler and leads. Check the clips, ear swing and wiring loops by hand.
 
 Use four 25 cm cables for the two large motors (A and D), the touch sensor (1) and the colour sensor (4). The 35 cm lead runs from the medium motor to C. Their installation order follows pages 26, 97–98, 108, 117 and 119–128. No physical build, collision simulation, powered motion or cable test has been performed. Some fasteners are hidden in the assembled stage pictures.
+
+[The fit check](check_fit.py) reads the exported placements and the pinned library. It samples 41 head angles at 1° intervals from −20° to +20° relative to the drawing. This is a sensitivity test. Page 134 gives no numerical travel limits. The largest straight distances between socket mouths in millimetres were A 103.6, D 106.3, C 177.8, 1 149.5 and 4 67.4. These distances are lower bounds on the cable lengths needed. They omit plug insertion, bend radii, routing around the gears and slack for movement.
 
 ## Rebuild offline
 
@@ -27,6 +29,7 @@ Use Python 3.11+, Node 22.15+ and the [official parts library](https://library.l
 
 ```sh
 python -B assemble.py
+python -B check_fit.py
 python -B assemble.py --render
 ```
 

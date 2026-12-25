@@ -32,7 +32,7 @@ Slide a 12-tooth gear onto the 7L axle, then the 24-tooth gear over the worm. Cl
 
 ### 4 · [LEGO pp. 13-16](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=13)
 
-Centre the two 36-tooth gears on the 10L shaft around the yellow support. Align both sets of spokes vertically. Insert two black pins and slide the medium motor onto the worm axle. Gear phase is estimated. Check both 12-tooth gears mesh evenly with the large pair.
+Centre the two 36-tooth gears on the 10L shaft around the yellow support. Align both sets of spokes vertically. Insert two black pins and slide the medium motor onto the worm axle. With the large spokes upright, aim a gap between two small teeth at each large gear. Both small gears share one axle.
 
 1 × black `3737` · 2 × black `32498` · 2 × black `2780` · 1 × white `99455`
 
@@ -40,7 +40,7 @@ Centre the two 36-tooth gears on the 10L shaft around the yellow support. Align 
 
 ### 5 · [LEGO pp. 17-18](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=17)
 
-Place a bush on the 5L axle, pass it through the raised mount and the touch sensor and add the second bush. Point the button back toward the tail.
+Place a bush on the 5L axle, pass it through the raised mount and the touch sensor and add the second bush. Point the button back toward the tail. Use the round hole by the cable socket. Fold the sensor level to line up its centre hole with the 9L axle in the next step.
 
 1 × light grey `32073` · 2 × light grey `6590` · 1 × light grey `95648`
 
@@ -232,7 +232,7 @@ Insert the hub pins inward and the last pulley with its tyre and tan axle pin. C
 
 ### 28 · [LEGO pp. 95-98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=95)
 
-Mount and lock the other hip with its axle and gear. Plug a 25 cm lead into the first large motor. Bring the cable up beside the neck gears.
+Mount and lock the other hip with its axle and gear. Plug a 25 cm lead into the first large motor. Bring the cable up beside the neck gears. Set all four tyres on one flat surface with the toes clear. The body tips up slightly at the front.
 
 1 × black `3705` · 1 × light grey `94925`
 
@@ -284,7 +284,7 @@ Join the second rail to the neck and the free red elbow. Add the thin black beam
 
 ### 34 · [LEGO pp. 118-120](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=118)
 
-Seat the rechargeable battery in the EV3. Fit the brick to the four red pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4. Pin depth is estimated. Check the battery clears both rails and all four stops sit evenly.
+Seat the rechargeable battery in the EV3. Fit the brick to the four red pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4. Seat all four bush shoulders against the rear mounting lugs. Check the battery clears the side rails.
 
 1 × white `95646c01`
 
@@ -300,7 +300,7 @@ Plug the second large motor into D. Add two black split blocks, a short black pi
 
 ### 36 · [LEGO pp. 124-125](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=124)
 
-Fit the grey pin with a centre hole inside panel 17. Slide on the round sleeve, insert the short grey pin through the centre hole and hang the first ear at the screen corner.
+Fit the grey pin with a centre hole inside panel 17. Slide on the round sleeve, insert the short grey pin through the centre hole and hang the first ear at the screen corner. Use the highest side hole by the display, two holes forward of the black support pin.
 
 1 × black `64392` · 1 × light grey `87082` · 1 × light grey `62462` · 1 × light grey `3673`
 
