@@ -60,13 +60,16 @@ VALUES = set("""
 def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
     args = ARGS.get(name, "")
-    if name == "motor":
-        port = next(p for p in cls.connections if p in "ABCD")
-        args = f'"{port}", degrees=30'
+    ports = [p for p in cls.connections if p in "ABCD"]
+    if name in ("motor", "motor_angle", "reset_motor_angle", "home_motor", "motor_to"):
+        args = f'"{ports[0]}"' + {"motor": ", degrees=30", "home_motor": ", speed=10",
+                                 "motor_to": ", 0"}.get(name, "")
+    if name == "motors":
+        args = f'"{ports[0]}", "{ports[1]}", seconds=0.2, first_speed=15, second_speed=-10'
     if name == "log":
         return ["sample = 1", "r.log(sample)"]
     target = {"rgb": "red, green, blue = ", "remote_channels": "a, b, c, d = "}.get(name, "")
-    if name in VALUES:
+    if name in VALUES or name == "motor_angle":
         target = "value = "
     lines.append(f"{target}r.{name}({args})")
     return lines
@@ -138,6 +141,8 @@ class Catalog(TestCase):
             cls = model.configure()
             if cls.passive:
                 for code in ('r.motor("A", degrees=10)', "r.stop_all()", "r.drive(1)",
+                             'r.home_motor("A", speed=-10)', 'r.reset_motor_angle("B")',
+                             'r.motors("B", "C", seconds=0.3, first_speed=10, second_speed=20)',
                              "r.drive_until_obstacle()", "r.turn_to(90)"):
                     with self.subTest(alias=alias, code=code), self.assertRaises(ValueError):
                         snippet(cls, [code])

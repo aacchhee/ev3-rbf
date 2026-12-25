@@ -44,8 +44,14 @@ class Drive:
     seconds: Expr | None = None  # when computed, ms is its maximum
 
     guard: Guard | None = None
+    second_speed: int | None = None  # two independent timed outputs
 
     def __post_init__(self):
+        if self.second_speed is not None:
+            if (type(self.second_speed) is not int or not 1 <= abs(self.second_speed) <= 100
+                    or len(set(self.ports)) != 2 or self.measured or self.calculated
+                    or self.turn or self.guard):
+                raise ValueError("choose two distinct timed motors and nonzero speeds from -100 to 100")
         if not isinstance(self.speed, Expr) and (
                 type(self.speed) is not int or not 1 <= abs(self.speed) <= 100):
             raise ValueError("speed must be a nonzero integer from -100 to 100")
