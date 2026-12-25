@@ -278,6 +278,7 @@ def brick_lesson(function=None, *, robot=Robot, max_iterations=MAX_ITERATIONS, *
             record(body, recorder, max_iterations)
             _budget(recorder._actions)
             return recorder
+        build.max_iterations = max_iterations
         return build
 
     return decorate if function is None else decorate(function)

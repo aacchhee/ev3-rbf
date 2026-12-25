@@ -402,8 +402,9 @@ class _Recorder:
         if len(self.loops) >= MAX_LOOP_DEPTH:
             self.error(node, f"limit of {MAX_LOOP_DEPTH} nested loops")
         if isinstance(node, ast.While):
-            block = Block("while", f"while {ast.unparse(node.test)} (limit {self.limit})",
-                          self.condition(node.test), self.limit)
+            limit = min(self.limit, getattr(node, "brick_limit", self.limit))
+            block = Block("while", f"while {ast.unparse(node.test)} (limit {limit})",
+                          self.condition(node.test), limit)
         else:
             call = node.iter
             if not (isinstance(node.target, ast.Name) and node.target.id not in (self.name, "range")

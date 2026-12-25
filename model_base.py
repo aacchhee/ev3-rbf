@@ -48,6 +48,11 @@ class Model:
     wiring: dict[str, str]
     optional: str = ""
 
+    def configure(self, **settings):
+        """Make a lesson class bound to this build and its logical wiring."""
+        from profiles import configure
+        return configure(self, **settings)
+
     def ports(self):
         return "  ".join(f"{p} {role}" + ("*" if p in self.optional else "")
                          for p, role in self.wiring.items())

@@ -178,5 +178,88 @@ STANDARD_MODELS = {
 }
 
 
-MODELS = {**STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS}
-PROFILES = {**STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS}
+class Hammer(Track3r):
+    @command
+    def engage(self):
+        self.hammer()
+
+
+class _OtherAttachment(Track3r):
+    def hammer(self):
+        raise ValueError("fit the hammer attachment for this command")
+
+
+class BallArm(_OtherAttachment):
+    @command
+    def engage(self):
+        self.motor("A", rotations=3, speed=25)
+
+
+class Claw(_OtherAttachment):
+    @command
+    def engage(self):
+        self.motor("A", degrees=75, speed=-20)
+
+    @command
+    def release(self):
+        self.motor("A", degrees=75, speed=20)
+
+
+class Spinner(_OtherAttachment):
+    @command
+    def engage(self):
+        self.held()
+
+    @command
+    def held(self):
+        self.motor("A", seconds=0.2, speed=15)
+
+
+class Explor3r(Robot):
+    """Bumper and infrared exploration on the stock drive pair."""
+
+
+class _Sampler(Mechanism):
+    def motor(self, *args, **kwargs):
+        raise ValueError("this experiment records inputs only")
+
+    @command
+    def stop_all(self):
+        raise ValueError("this experiment leaves all outputs idle")
+
+
+class Balanc3r(_Sampler):
+    """Collect gyro and remote samples for the PC balance simulation."""
+
+
+class MindCub3r(_Sampler):
+    """Manually present stickers for the PC solver."""
+
+
+# These examples predate the wiring catalog. Preserve their individual lesson names.
+EXAMPLE_MODELS = {
+    "explor3r": Model("EV3", "EXPLOR3R", Explor3r, "explore", {**BASE, "1": "touch", "4": "infrared"}),
+    "balanc3r": Model("EV3", "BALANC3R", Balanc3r, "balance-drive", {"2": "gyro", "4": "infrared"}),
+    "mindcub3r": Model("EV3", "MINDCUB3R", MindCub3r, "cube", {"3": "color"}),
+}
+EXAMPLE_PROFILES = {
+    **EXAMPLE_MODELS,
+    "explor3r-remote": Model("EV3", "EXPLOR3R remote", Explor3r, "explorer-remote",
+                              EXAMPLE_MODELS["explor3r"].wiring),
+    "balanc3r-remote": Model("EV3", "BALANC3R remote", Balanc3r, "balance-remote",
+                              EXAMPLE_MODELS["balanc3r"].wiring),
+    "mindcub3r-white": Model("EV3", "MINDCUB3R white", MindCub3r, "white", {"3": "color"}),
+    **{f"track3r-{key}": Model(31313, f"TRACK3R {key}", cls, key, TRACKS)
+       for key, cls in (("ball", BallArm), ("claw", Claw), ("hammer", Hammer), ("spinner", Spinner))},
+}
+
+
+MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS}
+PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS}
+
+
+def robot_for(name, **settings):
+    """Choose an existing catalog profile for @brick_lesson or a student subclass."""
+    if name not in PROFILES:
+        raise ValueError(f"unknown robot profile {name!r}")
+    return PROFILES[name].configure(**settings)

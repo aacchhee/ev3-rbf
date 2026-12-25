@@ -7,14 +7,16 @@ import sys
 
 from examples import classroom, control, cube
 from examples.catalog import DEMOS, REMOTE, STICKERS, ir
-from models import BONUS_MODELS, COMMUNITY_PROFILES, FLL_MODELS, KINDS, PROFILES, STANDARD_MODELS
+from models import (BONUS_MODELS, COMMUNITY_PROFILES, EXAMPLE_PROFILES, FLL_MODELS, KINDS,
+                    PROFILES, STANDARD_MODELS)
 from outcomes import Result
 from readings import Readings, decode
 from recording import LOG_PATH
 from vm_trace import trace
 
 
-COLLECTIONS = {"sets": STANDARD_MODELS, "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
+COLLECTIONS = {"sets": STANDARD_MODELS, "ev3dev2": EXAMPLE_PROFILES,
+               "community": {**COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS},
                "ev3lessons": COMMUNITY_PROFILES, "robotsquare": BONUS_MODELS, "fllcasts": FLL_MODELS}
 SINGLE_KEY = {"wytch3", "porter", "flipper-sumo", "rac3r", "robodoz3r", "bobb3e", "kraz3"}
 
@@ -93,6 +95,7 @@ def main():
                         choices=["list", "all", *COLLECTIONS, *dict.fromkeys([*DEMOS, *PROFILES])])
     parser.add_argument("--find", help="filter a collection by name, material number or device")
     parser.add_argument("--steps", action="store_true", help="print the student preview")
+    parser.add_argument("--api", action="store_true", help="list methods for a catalog profile")
     parser.add_argument("--build", type=Path, help="save a new local .rbf")
     parser.add_argument("--csv", type=Path, help="new file for simulated sensor readings")
     parser.add_argument("--keys", type=int, nargs="+", help="replay one to ten IR codes")
@@ -104,11 +107,20 @@ def main():
     args = parser.parse_args()
     if args.find and args.name not in COLLECTIONS:
         parser.error("use --find with a collection such as fllcasts")
+    if args.api and (args.name not in PROFILES or any(v is not None and v is not False
+                    for k, v in vars(args).items() if k not in ("name", "api"))):
+        parser.error("use --api alone with a robot profile")
     if args.name in PROFILES:
         model = PROFILES[args.name]
         print(model.name, model.kit, model.ports() or "Brick buttons only", "  (* optional)")
         if args.name in FLL_MODELS:
             print("FLLCasts exercise defaults. Physical wiring is unverified.")
+        if args.api:
+            cls = model.configure()
+            print(f'OFFLINE    {cls.chassis}    robot_for("{args.name}")')
+            for name in cls.api():
+                print(f"  robot.{name}{cls.signature(name)}")
+            return
         args.name = model.lesson
     if args.name in ("all", "list", *COLLECTIONS) and (args.build or args.csv or args.keys):
         parser.error("choose one example for file output or remote input")

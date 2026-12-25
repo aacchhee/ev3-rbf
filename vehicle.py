@@ -50,13 +50,16 @@ class TwoWheelVehicle(Robot):
         super().__init__(motors)
         self.geometry = Geometry(wheel_diameter, track_width)
 
+    def _path(self, *, degrees, speed, turn=0):
+        self.drive(degrees=degrees, speed=speed, turn=turn)
+
     @command
     def drive_straight(self, distance: float, *, speed: int = 25) -> None:
         """Drive a distance in metres. A negative distance reverses."""
         if type(speed) is not int or not 1 <= speed <= 100:
             raise ValueError("use speed 1 to 100 and a negative distance to reverse")
         left, _ = self.geometry.straight(distance)
-        self.drive(degrees=abs(left), speed=-speed if left < 0 else speed)
+        self._path(degrees=abs(left), speed=-speed if left < 0 else speed)
 
     @command
     def drive_turn(self, angle: float, radius: float = 0, *, speed: int = 25) -> None:
@@ -71,4 +74,4 @@ class TwoWheelVehicle(Robot):
         if not turn:
             raise ValueError("radius is too large for the EV3 turn resolution")
         degrees = (right - left) * 100 / turn
-        self.drive(degrees=degrees, speed=speed, turn=turn)
+        self._path(degrees=degrees, speed=speed, turn=turn)

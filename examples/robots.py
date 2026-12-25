@@ -1,40 +1,8 @@
 """Bounded robot adaptations. One command finishes before the next sensor poll."""
 
-from models import Ev3rstorm, Gripp3r, R3ptar, Spik3r, Track3r
+from models import BallArm, Claw, Ev3rstorm, Explor3r, Gripp3r, Hammer, R3ptar, Spik3r, Spinner, Track3r
 from robot import brick_lesson, command
 from robotsquare import Dinor3x, Ev3d4
-
-
-class Hammer(Track3r):
-    @command
-    def engage(self):
-        self.hammer()
-
-
-class BallArm(Track3r):
-    @command
-    def engage(self):
-        self.motor("A", rotations=3, speed=25)
-
-
-class Claw(Track3r):
-    @command
-    def engage(self):
-        self.motor("A", degrees=75, speed=-20)
-
-    @command
-    def release(self):
-        self.motor("A", degrees=75, speed=20)
-
-
-class Spinner(Track3r):
-    @command
-    def engage(self):
-        self.held()
-
-    @command
-    def held(self):
-        self.motor("A", seconds=0.2, speed=15)
 
 
 def tracks(robot):
@@ -71,7 +39,7 @@ ball = brick_lesson(tracks, robot=BallArm, max_iterations=10)
 droid = brick_lesson(tracks, robot=Ev3d4, max_iterations=10)
 
 
-@brick_lesson(max_iterations=12)
+@brick_lesson(robot=Explor3r, max_iterations=12)
 def explore(robot):
     """Slow down near an object. Alternate turn direction on successive impacts."""
     ticks = 0
@@ -97,7 +65,7 @@ def explore(robot):
     robot.led("off")
 
 
-@brick_lesson(max_iterations=10)
+@brick_lesson(robot=Explor3r, max_iterations=10)
 def explorer_remote(robot):
     ticks = 0
     while ticks < 10:
