@@ -9,6 +9,8 @@ import android.bluetooth.BluetoothManager;
 import android.bluetooth.BluetoothSocket;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.net.Uri;
+import android.webkit.ValueCallback;
 import android.os.Build;
 import android.os.Bundle;
 import android.webkit.JavascriptInterface;
@@ -36,6 +38,8 @@ public final class StudioActivity extends Activity {
     private BluetoothDevice selected;
     private volatile BluetoothSocket active;
     private volatile boolean closed;
+    private static final int BOOK = 4;
+    private ValueCallback<Uri[]> chooser;
     private int pending;
     private String exportText;
     private JSONObject languages, labels;
@@ -66,7 +70,21 @@ public final class StudioActivity extends Activity {
         settings.setAllowContentAccess(false);
         settings.setAllowFileAccess(false);
         settings.setBlockNetworkLoads(true);
-        view.setWebChromeClient(new WebChromeClient());
+        view.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> callback,
+                                                       FileChooserParams params) {
+                if (chooser != null) return false;
+                chooser = callback;
+                try {
+                    startActivityForResult(new Intent(Intent.ACTION_OPEN_DOCUMENT)
+                        .addCategory(Intent.CATEGORY_OPENABLE).setType("*/*"), BOOK);
+                } catch (RuntimeException error) {
+                    chooser = null;
+                    return false;
+                }
+                return true;
+            }
+        });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
                 return true;
@@ -114,6 +132,18 @@ public final class StudioActivity extends Activity {
                                 .setNegativeButton(labels.getString("cancel"), (d, button) -> fail(id, "cancelled"))
                                 .setOnCancelListener(d -> fail(id, "cancelled"))
                                 .setPositiveButton(labels.getString("play"), (d, button) -> submit(id, raw, device)).show();
+                            break;
+                        case "guide":
+                            try (var input = getAssets().open("sources.json");
+                                 var reader = new java.io.InputStreamReader(input, StandardCharsets.UTF_8)) {
+                                StringBuilder data = new StringBuilder();
+                                char[] buffer = new char[4096];
+                                for (int n; (n = reader.read(buffer)) != -1;) data.append(buffer, 0, n);
+                                Uri url = Uri.parse(new JSONObject(data.toString()).getString(req.getString("id")));
+                                if (!"https".equals(url.getScheme())) throw new IOException();
+                                startActivity(new Intent(Intent.ACTION_VIEW, url));
+                                reply(id, "{}");
+                            }
                             break;
                         case "open":
                             pending = id;
@@ -169,6 +199,12 @@ public final class StudioActivity extends Activity {
 
     @Override protected void onActivityResult(int code, int result, Intent data) {
         super.onActivityResult(code, result, data);
+        if (code == BOOK && chooser != null) {
+            Uri uri = result == RESULT_OK && data != null ? data.getData() : null;
+            chooser.onReceiveValue(uri != null && "content".equals(uri.getScheme()) ? new Uri[]{uri} : null);
+            chooser = null;
+            return;
+        }
         if (code == OPEN) {
             if (result != RESULT_OK || data == null || data.getData() == null) {
                 fail(pending, "cancelled");

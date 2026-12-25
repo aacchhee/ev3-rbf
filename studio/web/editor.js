@@ -295,8 +295,17 @@ async function start() {
     const notices = result.untilLimits.map(row => t('untilNotice',row));
     status([summary,...result.warnings,...notices].join(' · '));
   });
+  $('practice').onclick = action(async () => {
+    const result = await send('practice',active());
+    display(result);
+    status(t('rehearsed',result));
+  });
+  $('download').onclick = action(async () => {
+    const result = await send('download',active());
+    status(t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')}));
+  });
   $('connect').onclick = action(async () => {
-    if (!window.mobile) {
+    if (!window.mobile && !window.browserStudio) {
       $('pair').returnValue = 'cancel';
       const answer = new Promise(resolve => $('pair').onclose = () => resolve($('pair').returnValue));
       $('pair').showModal();

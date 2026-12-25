@@ -217,6 +217,10 @@ choices:
   log: "log"
 
 ui:
+  practice: "Simulert EV3"
+  rehearsed: "Simulert EV3 · kopiert, kontrollert og simulert {path} ({size} byte) uten nett"
+  guides: "Byggeveiledninger"
+  noSerial: "Bruk en sikker side i Chrome eller Edge med tilgang til Bluetooth-serieporten."
   language: "Språk"
   menu: "Meny"
   blocks: "Klosser"

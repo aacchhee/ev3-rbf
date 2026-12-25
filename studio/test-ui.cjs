@@ -31,7 +31,7 @@ let browser, page, file;
     methods.push(req.method);
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
-    assert.ok(['init','check','convert','compile','simulate'].includes(req.method));
+    assert.ok(['init','check','convert','compile','simulate','practice'].includes(req.method));
     return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
@@ -51,6 +51,7 @@ let browser, page, file;
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
+  await require('./test-guides.cjs')({page,click});
   await require('./test-review.cjs')({page, click, methods});
   const dimensions = () => page.evaluate(() => {
     const rect = s => document.querySelector(s).getBoundingClientRect();

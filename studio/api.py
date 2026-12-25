@@ -61,15 +61,21 @@ def respond(request, brick=None):
         except UntilLimitError as error:
             return {"error": "untilFault", "limit": error.limit,
                     **({"warnings": error.warnings} if error.warnings else {})}
-    if method in ("compile", "play"):
+    if method in ("compile", "play", "download", "practice"):
         robot = project.robot()
         image = robot.compile()
+        if method == "download":
+            from base64 import b64encode
+            return dict(image=b64encode(image).decode("ascii"), size=len(image), mask=robot.motor_mask)
         playable = (not robot.motor_mask and len(project.program) == 1 and
                     all(b["op"] in ("volume", "beep", "wait", "note", "sound")
                         for b in project.program[0]["body"]))
-        if method == "play":
+        if method in ("practice", "play"):
             if not playable:
                 raise ValueError("Only a sound and wait stack can be sent in this preview")
+            if method == "practice":
+                from .practice import SimulatedBrick
+                return SimulatedBrick().rehearse(image)
             robot.run_live(brick)
         limits = robot._loop_limits()
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),

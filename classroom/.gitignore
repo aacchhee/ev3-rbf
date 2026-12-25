@@ -1,0 +1,6 @@
+node_modules/
+_site/
+.quarto/
+_extensions/
+ctm-assessment.zip
+coi-serviceworker.js

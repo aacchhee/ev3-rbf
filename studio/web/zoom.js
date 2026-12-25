@@ -43,7 +43,11 @@ function installZoom(editor) {
     root.classList.toggle('narrow',narrow);
     if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'));
     if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'));
-    if (!narrow) menu(false);
+    if (narrow) $('tools').prepend($('guides'));
+    else {
+      $('menu').before($('guides'));
+      menu(false);
+    }
     root.classList.toggle('tiny',innerWidth/scale < 490);
     if (!$('canvas').hidden) {
       editor.resize();

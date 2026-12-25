@@ -33,6 +33,13 @@ class Bridge:
 
     def _handle(self, req):
         method = req["method"]
+        if method == "guide":
+            import webbrowser
+            data = Path(__file__).resolve().parent / "dist" / "editor" / "sources.json"
+            url = json.loads(data.read_text(encoding="utf-8")).get(req.get("id"))
+            if not url or not url.startswith("https://") or not webbrowser.open(url):
+                raise ValueError("problem")
+            return {}
         if method == "open":
             import webview
             paths = self._window.create_file_dialog(webview.FileDialog.OPEN, file_types=("Python (*.py)",))
