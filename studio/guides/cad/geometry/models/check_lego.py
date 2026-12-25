@@ -3,13 +3,17 @@
 From this directory run python -B check_lego.py with the pinned archive in build/.
 No robot, source manual, external model, network or website checkout is needed.
 The fastener test is a coarse screen of selected straight parts in a single pose.
-It cannot check insertion order, solid clearance, support or moving mechanisms.
+It cannot check insertion order, support or moving mechanisms. The model checks
+cover selected joints, mesh projections and sampled poses separately.
 """
 from collections import Counter
 import json
 from math import ceil, dist
 from pathlib import Path
 import re
+from runpy import run_path
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 
 from plates import prepare
@@ -59,6 +63,37 @@ def check_samples(rows):
                 hits.add((j, other, n, part))
             samples.append((n, part, i, point, axis))
     return len(samples), seats, sorted(hits)
+
+
+def check_sleeves(rows):
+    """Find an aligned pin or shaft entering each sleeve, joiner or bush."""
+    # Half lengths in LDU. Only the slotted sleeve uses its local X axis.
+    half = {"62462": 20, "59443": 20, "3713": 10, "6590": 10,
+            "32123a": 5, "32123b": 5}
+    # 87082 carries a pin at each end and a transverse hole at its centre.
+    spans = {**LENGTHS, "87082": 3}
+    counts = Counter()
+    for number, (pid, _, p, matrix) in enumerate(rows, 1):
+        if pid not in half:
+            continue
+        slotted = pid == "62462"
+        counts["sleeves" if slotted else "bushes_and_joiners"] += 1
+        axis = matrix[::3] if slotted else matrix[2::3]
+        for other, _, q, rot in rows:
+            if other not in spans:
+                continue
+            if abs(sum(x*y for x, y in zip(axis, rot[::3]))) < .99999:
+                continue
+            along = sum((x-y)*a for x, y, a in zip(q, p, axis))
+            if dist(q, [x+along*a for x, a in zip(p, axis)]) > .01:
+                continue
+            # Half a pitch of nominal axial overlap. This checks alignment
+            # only, leaving bore profiles and insertion depth for inspection.
+            if abs(along) <= half[pid]+10*spans[other]-10+.01:
+                break
+        else:
+            raise ValueError(("Missing aligned shaft", number, pid, p))
+    return counts
 
 
 def check_manual(folder, count, images):
@@ -116,6 +151,18 @@ def check_carrier(front, down):
             raise ValueError(("Carrier quarter turn", pid))
 
 
+def check_fit(folder):
+    """Use each model's tests, including the seven Educator configurations."""
+    print(f"Checking {folder.name}", flush=True)
+    if folder.name in ("gyro-boy", "spik3r", "ev3rstorm"):
+        checks = run_path(str(folder / "checks.py"))
+        checks["verify"](folder / "model.ldr")
+    else:
+        # Keep local imports of assemble and guide isolated across model folders.
+        script = "fit.py" if folder.name == BASE else "check_fit.py"
+        subprocess.run([sys.executable, "-B", script], cwd=folder, check=True)
+
+
 def main():
     folders = [HERE / key for key in ROBOTS] + [HERE / BASE / key for key in OPTIONS]
     images = {}
@@ -159,6 +206,10 @@ def main():
             failures[key] = hits
         counts["options" if key in OPTIONS else "robots"] += len(rows)
         counts["actions"] += count
+        counts["samples"] += ns
+        counts["stop_contacts"] += seats
+        # Count the chassis sleeves once, irrespective of the installed option.
+        counts.update(check_sleeves(rows))
         print(f"{key:15s} {len(rows):3d} refs  {count:2d} actions  "
               f"{ns:3d} samples  {seats} bush contacts  {len(hits)} pairs to inspect")
     if captions["color-front"][:2] != captions["color-down"][:2]:
@@ -171,6 +222,9 @@ def main():
     print(dict(counts), len(images), "step images,", len(resolved), "library files")
     if failures:
         raise ValueError(("Inspect these reference numbers and part IDs", failures))
+    for key in ROBOTS:
+        check_fit(HERE / key)
+    print(f"Passed all {len(ROBOTS)} model checks and {len(OPTIONS)} Educator configurations")
 
 
 if __name__ == "__main__":
