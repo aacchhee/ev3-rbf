@@ -14,6 +14,7 @@ Original page images · [1](discovery/page-1.webp) · [2](discovery/page-2.webp)
 
 For the other models start with the original links at the top of each inventory.
 
+- [TRACK3R and Wytch3 chassis, TRACK3R side panels and spinner](cad-tracked/AUDIT.md)
 - [Catalogue covers, full model views and photo windows](COVERS.md)
 - [Triple Torque and Flipper step drawings and part trays](cad-steps/AUDIT.md)
 - [DroidBot 2.0 photo sequence](cad-drive/DROIDBOT-STEPS.md)

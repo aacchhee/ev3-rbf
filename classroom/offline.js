@@ -20,10 +20,8 @@ async function localAsset(request) {
   if (hit) return hit;
   const response=await fetch(request);
   const pictures=new URL('editor/illustrations/',self.registration.scope);
-  const folder=url.href.startsWith(pictures.href) && url.href.slice(pictures.href.length);
-  const format=folder && (folder.startsWith('ev3lessons/') ? 'webp' : folder.startsWith('sequences/') ? 'png' : null);
-  if (response.ok && format && url.pathname.endsWith('.'+format) &&
-      response.headers.get('Content-Type')?.startsWith('image/'+format)) {
+  const format=url.href.startsWith(pictures.href) && url.pathname.match(/\.(png|webp)$/)?.[1];
+  if (response.ok && format && response.headers.get('Content-Type')?.startsWith('image/'+format)) {
     try {await cache.put(url.href,response.clone());} catch {} // Storage pressure must not block reading.
   }
   return response;
