@@ -200,7 +200,7 @@ Pin the 11-hole spine between two short rails. Insert the three cross axles. Ext
 
 ### 24 · [LEGO pp. 97-98](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=97)
 
-Build the left guide on a 13-hole beam. Count black pins from the outlet at holes 1, 5 and 10. Add the red angle, grey connector and red elbow, then lower onto the cross axles.
+Build the left guide on a 13-hole beam. Count black pins from the outlet at holes 1, 5 and 10. Add the red angle, grey connector and red elbow, then lower onto the cross axles. The drawing uses an alternative mount. The elbow sits on the outer face with the blue axle pin in hole 3 to clear the 5L cross axle.
 
 1 × light grey `41239` · 3 × black `2780` · 1 × red `44809` · 1 × light grey `6536` · 1 × red `32140` · 1 × blue `43093`
 
@@ -208,7 +208,7 @@ Build the left guide on a 13-hole beam. Count black pins from the outlet at hole
 
 ### 25 · [LEGO pp. 99-100](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=99)
 
-Build the matching right guide with the narrow red return pointing inward. Check that the gap stays straight.
+Build the matching right guide with the narrow red return pointing inward. Check that the gap stays straight. Use the same outer mounting as on the left.
 
 1 × light grey `41239` · 3 × black `2780` · 1 × red `44809` · 1 × light grey `6536` · 1 × red `32140` · 1 × blue `43093`
 
@@ -216,7 +216,7 @@ Build the matching right guide with the narrow red return pointing inward. Check
 
 ### 26 · [LEGO pp. 101-102](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=101)
 
-Sandwich the black and grey blocks between two red elbows on four 3L axles. Add the bush and blue pin and mount the retainer across the outlet.
+Sandwich the black and grey blocks between two red elbows on four 3L axles. Add the bush and blue pin and mount the retainer across the outlet. The retainer depth is estimated. Compare pin alignment with LEGO page 102 before pressing it in.
 
 2 × red `32140` · 4 × light grey `4519` · 1 × light grey `6590` · 1 × black `32184` · 1 × light grey `63869` · 1 × blue `6558`
 
