@@ -1,0 +1,241 @@
+[
+  {
+    "en": "Hold the black 15L edge on. From the far side put long pins in holes 1, 5, 6, 8, 10 and 12 from the tip. Add the short pin in 3. Press the 13L and the short angle behind it. Leave a three-hole slot for the sensor.",
+    "nb": "Sett svart 15L på kant. Sett lange pinner bakfra i hull 1, 5, 6, 8, 10 og 12 fra spissen. Sett kort pinne i 3. Fest 13L og vinkelen bak. La tre hull stå åpne for sensoren.",
+    "ru": "Поставьте чёрную 15L на ребро. Сзади вставьте длинные штифты в 1, 5, 6, 8, 10 и 12 от конца. В 3 поставьте короткий. Добавьте сзади 13L и уголок. Оставьте три отверстия для датчика.",
+    "de": "Stelle den schwarzen 15L hochkant. Von hinten lange Stifte ab der Spitze in 1, 5, 6, 8, 10 und 12, kurzen in 3 stecken. 13L und Winkel dahinter setzen. Drei Löcher für den Sensor freilassen.",
+    "source": "pp. 2–3",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Aim the infrared window along the neck. Seat the two round tab holes over the pins, then close the near side with the other 15L. Keep the lens above the rail and its central cross empty.",
+    "nb": "Sikt IR-vinduet langs halsen. Sett de to runde hullene på pinnene. Lukk nærmeste side med den andre 15L. Hold linsen over skinnen og midtkrysset tomt.",
+    "ru": "Направьте ИК-окно вдоль грифа. Посадите два круглых отверстия на штифты и закройте ближнюю сторону второй 15L. Линза выше рейки, средний крест свободен.",
+    "de": "Richte das IR-Fenster den Hals entlang. Beide runden Löcher aufstecken und die nahe Seite mit dem zweiten 15L schließen. Linse über der Schiene und mittleres Kreuz frei halten.",
+    "source": "pp. 4–5",
+    "eye": [
+      -0.66,
+      -0.48,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Run the 9L spine right from the base of the angle. Pin the bent braces on both sides. Pass the 7L and 9L axles across the joint. Put a red connector on each end and bend the 25 cm lead away from the lens. Check both crosses.",
+    "nb": "La 9L gå til høyre fra vinkelen. Fest knekte avstivere på begge sider. Før akslene 7L og 9L på tvers. Fest røde blokker ytterst og bøy kabelen på 25 cm bort fra linsen. Sjekk begge kryss.",
+    "ru": "От низа уголка направьте 9L вправо. По бокам прикрепите изогнутые распорки. Пропустите поперёк оси 7L и 9L. Наденьте красные блоки на концы. Отведите кабель 25 см от линзы. Проверьте кресты.",
+    "de": "Führe den 9L vom Winkel nach rechts. Knickstreben beidseitig anstecken. 7L und 9L quer durchstecken. Rote Verbinder auf die Enden setzen. Die 25-cm-Leitung von der Linse wegführen. Beide Kreuze prüfen.",
+    "source": "pp. 6–8",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Turn EV3 face down. Plug pins in the two outer holes of each socket row on the underside. Lay the bent beams along the underside with a grey collar on each blue pin. Slide the controller onto the four red mounts from the right.",
+    "nb": "Snu EV3 med skjermen ned. Sett pinner i ytterhullene ved hver kontaktrekke under. Legg de knekte bjelkene under og fest en grå hylse på hver blå pinne. Skyv klossen inn på de fire røde festene fra høyre.",
+    "ru": "Переверните EV3 экраном вниз. Под рядами разъёмов вставьте штифты в крайние отверстия. Положите изогнутые балки снизу, на синие штифты наденьте серые муфты. Надвиньте блок справа на четыре красных крепления.",
+    "de": "Lege EV3 mit Anzeige nach unten. Stecke Stifte in die äußeren Löcher unter beiden Buchsenreihen. Knickbalken darunter legen und graue Hülsen auf die blauen Stifte stecken. Baustein von rechts auf die vier roten Halter schieben.",
+    "source": "pp. 9–10",
+    "eye": [
+      0.35,
+      0.95,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 1 and 3, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.",
+    "nb": "Reis fem 5L på kant. Forbind parene med grå blokker i hull 1 og 3, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.",
+    "ru": "Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 1 и 3, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.",
+    "de": "Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 1 und 3, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.",
+    "source": "pp. 11–12",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 5
+  },
+  {
+    "en": "Pass the stopped axle through the pulley and link. Fit a ball pin at the outer hole and a return anchor below. Loop the red band between them. Clip the bank onto EV3 at the two outer side rows. Check the wheel releases the button.",
+    "nb": "Før stoppakselen gjennom trinsen og lenken. Fest en kulepinne ytterst og et anker under. Legg rød strikk mellom dem. Fest blokken på EV3 i de ytre sideradene. Sjekk at hjulet slipper knappen.",
+    "ru": "Проденьте ось с упором через шкив и рычаг. Поставьте шаровой штифт с краю и нижний упор. Соедините их красной резинкой. Закрепите узел на крайних боковых рядах EV3. Проверьте возврат кнопки.",
+    "de": "Stoppachse durch Riemenscheibe und Hebel führen. Kugelstift außen und Anker unten einsetzen. Rotes Gummiband einhängen. Einheit auf den beiden äußeren Seitenreihen am EV3 befestigen. Prüfen, ob der Knopf zurückkommt.",
+    "source": "pp. 13–14",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.",
+    "nb": "Hold en 5×7-ramme oppreist med langsiden vannrett. Fest fire pinner ytterst. Fest motoren i den nedre fliken med utgangen ut. Sett røde blokker i hjørnene og en svart 2×4 under fronten. Hold utgangen fri.",
+    "ru": "Поставьте раму 5×7 длинной стороной горизонтально. Вставьте четыре крайних штифта. Прикрепите мотор нижней лапкой валом наружу. Поставьте красные уголки и чёрную 2×4 снизу. Оставьте вал свободным.",
+    "de": "5×7-Rahmen senkrecht mit langer Kante waagerecht halten. Vier Stifte an den Enden einstecken. Motor mit Lasche unten und Abtrieb nach außen befestigen. Rote Eckblöcke und schwarzen 2×4 unten ansetzen. Abtrieb freilassen.",
+    "source": "pp. 15–16",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 7
+  },
+  {
+    "en": "Trial lever. Press a 3L axle into D. Join the short and long bent arms with two red blocks at the knees. Add the two white covers and a T stop. Slide this yoke onto the right bank. Check that the raised handle clears EV3.",
+    "nb": "Prøv spaken. Sett 3L i D. Forbind kort og lang knekkbjelke med to røde blokker i knekken. Sett på hvite deksler og T-stopp. Skyv holderen på høyre side. Sjekk at spaken går klar av EV3.",
+    "ru": "Примерьте рычаг. Вставьте 3L в D. Соедините короткую и длинную изогнутые балки двумя красными блоками. Добавьте белые накладки и Т-упор. Надвиньте узел справа. Проверьте зазор между рычагом и EV3.",
+    "de": "Hebelprobe. 3L in D stecken. Kurzen und langen Knickarm mit zwei roten Blöcken am Knick verbinden. Weiße Abdeckungen und T-Anschlag aufsetzen. Einheit rechts aufschieben. Prüfen, ob der Hebel am EV3 vorbeikommt.",
+    "source": "pp. 17–19",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Build a double bow on two 5L posts. Stack a red connector, opposed bends, middle connector, second pair and cap. Fit the two short ties below. Pin the bow around the back of D, open ends toward the neck. Check the clearance of the plug.",
+    "nb": "Bygg dobbel bue på to 5L. Stable rød blokk, motstående vinkler, midtblokk, neste par og topp. Fest to korte bånd under. Sett buen rundt D med endene mot halsen. Sjekk plass til pluggen.",
+    "ru": "Соберите двойную дугу на двух осях 5L. Снизу вверх установите красный блок, встречные уголки, средний блок, вторую пару и верхний блок. Добавьте две нижние связи. Прикрепите дугу вокруг D концами к грифу. Проверьте доступ к штекеру.",
+    "de": "Doppelbogen auf zwei 5L-Achsen aufbauen. Roten Block, gegenläufige Winkel, Mittelblock, zweites Paar und Deckblock stapeln. Zwei kurze Streben unten befestigen. Bogen um D mit Enden zum Hals anstecken. Steckerzugang prüfen.",
+    "source": "pp. 20–24",
+    "eye": [
+      0.35,
+      0.95,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "On both sides pin two bent ribs to a grey block. Put a white tooth on a red 2L axle at each free end. Slide the paired ribs over the bow ends and lock each pair from the top with a stopped 4L. Do not trap the return band.",
+    "nb": "Fest to knekte ribber til en grå blokk på hver side. Sett hvit tann på rød 2L ytterst. Tre ribbene på buen og lås ovenfra med 4L med stopp. Ikke klem strikken.",
+    "ru": "С каждой стороны присоедините к серому блоку две изогнутые балки. На концах поставьте белые зубцы на красные оси 2L. Наденьте пары на дугу и закрепите сверху осями 4L с упором. Не зажмите резинку.",
+    "de": "Je zwei Knickbalken an einen grauen Block stecken. Außen einen weißen Zahn auf eine rote 2L-Achse setzen. Seiten über die Bogenenden schieben und mit je einer 4L-Stoppachse von oben sichern. Gummiband freihalten.",
+    "source": "pp. 25–28",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Assemble the two horns separately. Join the short white panel pair above the neck, the long pair below. Fit two red connectors behind each broad end. Pin its bent brace to the shoulder. Keep the lens corridor clear.",
+    "nb": "Bygg hornene hver for seg. Fest korte hvite paneler over halsen og lange under. Sett to røde blokker bak hver brede ende. Fest avstiveren til skulderen. Hold veien fra linsen fri.",
+    "ru": "Соберите рога отдельно. Сверху поставьте короткую пару белых панелей, снизу длинную. Добавьте два красных блока за широкими концами. Прикрепите распорки к плечам. Не закрывайте поле зрения датчика.",
+    "de": "Beide Hörner einzeln bauen. Kurzes weißes Paar oberhalb, langes unterhalb des Halses verbinden. Je zwei rote Blöcke hinter die breiten Enden setzen. Knickstreben an die Schultern stecken. Sichtweg frei halten.",
+    "source": "pp. 29–32",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Start the extension separately. Lay a 13L beside the red 11L so three holes overlap. Insert long pins across this lap and at the far end. Keep their shoulders on the same face.",
+    "nb": "Bygg forlengelsen separat. Legg 13L ved rød 11L med tre felles hull. Sett lange pinner gjennom skjøten og ytterst. La kragene sitte på samme side.",
+    "ru": "Отдельно соберите удлинитель. Положите 13L рядом с красной 11L с перекрытием в три отверстия. Вставьте длинные штифты в стык и конец. Буртики смотрят в одну сторону.",
+    "de": "Verlängerung einzeln bauen. 13L und roten 11L drei Löcher überlappen lassen. Lange Stifte in die Überlappung und ans Ende stecken. Bünde auf derselben Seite halten.",
+    "source": "pp. 33–34",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 12
+  },
+  {
+    "en": "Continue the centre with 5L and 13L end to end. Close the outside with 5L, 9L and 13L. Insert a 3L through the red bush at the centre joint. Press on the short spacers. Check for a straight, burr-free edge.",
+    "nb": "Fortsett midten med 5L og 13L ende mot ende. Lukk utsiden med 5L, 9L og 13L. Sett en 3L gjennom rød bøssing i skjøten. Fest avstandsstykkene. Kanten skal være rett og glatt.",
+    "ru": "Продолжите сердцевину балками 5L и 13L встык. Закройте снаружи 5L, 9L и 13L. Вставьте 3L сквозь красную втулку в стыке. Добавьте короткие проставки. Проверьте гладкость кромки.",
+    "de": "Mitte mit 5L und 13L auf Stoß fortsetzen. Außen mit 5L, 9L und 13L schließen. 3L durch die rote Buchse am Stoß schieben. Kurze Distanzstücke aufsetzen. Die Kante muss glatt und gerade sein.",
+    "source": "pp. 35–38",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 12
+  },
+  {
+    "en": "Make the slider separately. Pin two 2×4 ends to a 5L floor. Stack two 7L and a 5L across them, leaving a 3×1 passage. Press on both white panels. Check for a square tunnel before inserting the neck.",
+    "nb": "Bygg sleiden separat. Fest to 2×4 til en 5L-bunn. Legg to 7L og en 5L på tvers med en 3×1-åpning. Fest de hvite panelene. Kontroller at åpningen er rett.",
+    "ru": "Соберите ползунок отдельно. Прикрепите два уголка 2×4 к нижней 5L. Поставьте поперёк две 7L и 5L, оставив канал 3×1. Наденьте две белые панели. Проверьте прямоугольность канала.",
+    "de": "Schieber einzeln bauen. Zwei 2×4-Winkel am 5L-Boden anstecken. Zwei 7L und einen 5L quer stapeln. Kanal 3×1 offen lassen. Weiße Blenden aufsetzen und den Durchgang prüfen.",
+    "source": "p. 39",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 14
+  },
+  {
+    "en": "Slip the carriage onto the rail before closing the head. Attach the long white panels along the red tip. Slide the projecting 13L tongue into the neck and press the last 15L over the exposed blue pins. Push the slider toward the IR window by hand.",
+    "nb": "Tre sleiden på skinnen før hodet lukkes. Fest de lange hvite panelene ved den røde enden. Skyv 13L-tungen inn i halsen og press siste 15L på de blå pinnene. Skyv sleiden mot IR-vinduet for hånd.",
+    "ru": "Наденьте ползунок до установки головки. Закрепите длинные белые панели у красного конца. Введите выступ 13L в гриф и наденьте последнюю 15L на синие штифты. Подвиньте ползунок к ИК-окну вручную.",
+    "de": "Schieber vor dem Schließen aufschieben. Lange weiße Blenden an der roten Spitze befestigen. 13L-Zunge in den Hals schieben und letzten 15L auf die blauen Stifte drücken. Schieber von Hand zum IR-Fenster führen.",
+    "source": "pp. 40–41",
+    "eye": [
+      0.32,
+      -1.0,
+      -1
+    ],
+    "first": 1
+  },
+  {
+    "en": "Turn the guitar over. Route 25 cm leads from IR to 4 and touch to 1, and a 25 cm lead to optional D. Keep slack below the ribs. Start the separate stand with a flat 5×11 frame. Push three black pins out on each long edge.",
+    "nb": "Snu gitaren. Bruk 25 cm fra IR til 4 og trykk til 1, 25 cm til valgfri D. Hold slakken under ribbene. Start stativet med en flat 5×11-ramme. Sett tre svarte pinner utover på hver langside.",
+    "ru": "Переверните гитару. Подключите ИК к 4 и касание к 1 кабелями 25 см, дополнительный D кабелем 50 см. Запас уложите под рёбра. Для подставки положите раму 5×11. Вставьте наружу по три чёрных штифта вдоль боковин.",
+    "de": "Gitarre wenden. IR an 4 und Taster an 1 mit 25 cm, optionales D mit 25 cm anschließen. Schlaufen unter den Rippen führen. Separaten Ständer mit flachem 5×11-Rahmen beginnen. Je drei schwarze Stifte an beiden Längsseiten nach außen setzen.",
+    "source": "pp. 42–44",
+    "eye": [
+      0.35,
+      0.95,
+      -1
+    ],
+    "first": 16
+  },
+  {
+    "en": "Fit two black 3×7 bends along the base and a second pair upright at the front. Join at the front corners with grey 3L axles. Tip both cradles inward equally. Test the footprint on a flat surface.",
+    "nb": "Fest to svarte 3×7 langs bunnen og to stående foran. Bruk grå 3L-aksler i fremre hjørner. Vipp begge holdere like mye innover. Prøv på et flatt bord.",
+    "ru": "Поставьте две чёрные 3×7 вдоль основания и две вертикально спереди. Передние углы соедините серыми осями 3L. Наклоните обе опоры одинаково внутрь. Проверьте устойчивость основания.",
+    "de": "Zwei schwarze 3×7 am Boden und zwei aufrecht vorn ansetzen. Vordere Ecken mit grauen 3L-Achsen verbinden. Beide Auflagen gleich weit nach innen neigen. Standfläche prüfen.",
+    "source": "pp. 44–45",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 16
+  },
+  {
+    "en": "Pin the two red 11L posts at the back. Lock the second frame between them using holes 2 and 6 from the top. Add both 7L braces to the base. Trial fit the guitar upright with the display visible. Support its weight until both sides seat.",
+    "nb": "Fest røde 11L-stolper bak. Fest neste ramme mellom dem i hull 2 og 6 ovenfra. Legg begge 7L-stag til bunnen. Prøv gitaren oppreist med synlig skjerm. Hold vekten til begge sider sitter.",
+    "ru": "Прикрепите красные стойки 11L сзади. Вторую раму поставьте между ними в отверстия 2 и 6 сверху. Добавьте две распорки 7L. Примерьте гитару вертикально экраном наружу. Не отпускайте её до опоры с обеих сторон.",
+    "de": "Rote 11L-Pfosten hinten anstecken. Zweiten Rahmen zwischen ihnen in Loch 2 und 6 von oben befestigen. Zwei 7L-Streben bis zur Basis einsetzen. Gitarre aufrecht mit sichtbarer Anzeige einpassen. Gewicht bis zum sicheren Sitz abstützen.",
+    "source": "pp. 46–50",
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 16,
+    "front": [
+      0.27,
+      -1,
+      -0.7
+    ]
+  }
+]

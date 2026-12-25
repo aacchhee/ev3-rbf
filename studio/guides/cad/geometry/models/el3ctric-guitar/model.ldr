@@ -1,0 +1,264 @@
+0 EL3CTRIC GUITAR | static reconstruction
+0 Name: model.ldr
+0 Author: ev3-rbf contributors, after Daniele Benedettelli
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf
+0 // See AUDIT.md for proposed joints and limitations.
+0 // Hold the black 15L edge on. From the far side put long pins in holes 1, 5, 6, 8, 10 and 12 from the tip. Add the short pin in 3. Press the 13L and the short angle behind it. Leave a three-hole slot for the sensor.
+1 0 -320 20 20 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -420 20 0 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -460 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -380 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -360 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -320 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -280 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -240 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 -420 20 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -180 100 0 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 0 -220 20 10 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Aim the infrared window along the neck. Seat the two round tab holes over the pins, then close the near side with the other 15L. Keep the lens above the rail and its central cross empty.
+1 71 -260 20 0 0 0 1 0 1 0 -1 0 0 95654.dat
+1 0 -320 20 -20 0 0 1 1 0 0 0 1 0 32278.dat
+1 1 -340 20 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -200 20 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 -400 20 -10 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Run the 9L spine right from the base of the angle. Pin the bent braces on both sides. Pass the 7L and 9L axles across the joint. Put a red connector on each end and bend the 25 cm lead away from the lens. Check both crosses.
+1 0 -80 120 0 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 -180 120 -20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 4 -120 40 -60 0 1 0 0 0 1 1 0 0 42003.dat
+1 4 -120 40 -80 0 1 0 0 0 1 1 0 0 42003.dat
+1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -180 120 20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 4 -120 40 60 0 1 0 0 0 1 1 0 0 42003.dat
+1 4 -120 40 80 0 1 0 0 0 1 1 0 0 42003.dat
+1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -80 120 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -20 120 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 71 -180 40 0 0 1 0 0 0 1 1 0 0 44294.dat
+1 4 -160 40 -40 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 -160 40 40 0 1 0 0 0 1 1 0 0 32184.dat
+1 71 -140 40 0 0 1 0 0 0 1 1 0 0 60485.dat
+0 STEP
+0 // Turn EV3 face down. Plug pins in the two outer holes of each socket row on the underside. Lay the bent beams along the underside with a grey collar on each blue pin. Slide the controller onto the four red mounts from the right.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
+1 0 -60 100 -120 0 0 1 0 -1 0 1 0 0 32271.dat
+1 0 -60 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -40 120 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+1 71 -40 130 -120 0 -1 0 1 0 0 0 0 1 62462.dat
+1 0 -60 100 120 0 0 1 0 1 0 -1 0 0 32271.dat
+1 0 -60 90 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 90 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -40 120 120 0 -1 0 1 0 0 0 0 1 6558.dat
+1 71 -40 130 120 0 -1 0 1 0 0 0 0 1 62462.dat
+0 STEP
+0 // Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 1 and 3, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
+1 0 100 40 -80 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 -40 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 0 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 40 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 80 1 0 0 0 0 1 0 -1 0 32316.dat
+1 71 100 20 -60 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 100 40 -20 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 100 20 20 1 0 0 0 1 0 0 0 1 48989.dat
+1 1 100 40 60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 100 80 60 0 1 0 0 0 1 1 0 0 6558.dat
+1 71 100 60 60 0 -1 0 0 0 1 -1 0 0 95648.dat
+1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pass the stopped axle through the pulley and link. Fit a ball pin at the outer hole and a return anchor below. Loop the red band between them. Clip the bank onto EV3 at the two outer side rows. Check the wheel releases the button.
+1 0 140 -20 20 1 0 0 0 1 0 0 0 1 4185a.dat
+1 72 140 -20 20 0 1 0 0 0 1 1 0 0 87083.dat
+1 4 120 -30 0 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 120 -30 40 0 1 0 0 0 1 1 0 0 32184.dat
+1 71 100 -30 40 0 1 0 0 0 1 1 0 0 32073.dat
+1 0 120 -30 50 0 1 0 0 0 1 1 0 0 6628.dat
+1 0 110 80 80 1 0 0 0 1 0 0 0 1 6628.dat
+0 STEP
+0 // Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.
+1 71 180 40 0 0 1 0 1 0 0 0 0 -1 64179.dat
+1 71 120 40 -80 0 0 -1 0 1 0 1 0 0 48989.dat
+1 0 140 40 -80 0 1 0 0 0 1 1 0 0 32524.dat
+1 71 160 20 -80 0 0 -1 0 1 0 1 0 0 48989.dat
+1 71 120 40 0 0 0 -1 0 1 0 1 0 0 48989.dat
+1 0 140 40 0 0 1 0 0 0 1 1 0 0 32524.dat
+1 71 160 20 0 0 0 -1 0 1 0 1 0 0 48989.dat
+1 71 220 0 -90 1 0 0 0 1 0 0 0 1 99455.dat
+1 0 170 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 40 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 40 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 180 -20 -60 0 0 1 1 0 0 0 1 0 42003.dat
+1 4 180 100 -60 0 0 1 1 0 0 0 1 0 42003.dat
+1 0 220 60 -80 0 1 0 -1 0 0 0 0 1 32140.dat
+1 71 200 80 0 0 0 1 1 0 0 0 1 0 48989.dat
+1 0 220 80 0 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Trial lever. Press a 3L axle into D. Join the short and long bent arms with two red blocks at the knees. Add the two white covers and a T stop. Slide this yoke onto the right bank. Check that the raised handle clears EV3.
+1 71 220 0 -100 0 1 0 0 0 1 1 0 0 4519.dat
+1 0 220 0 -120 0 0 1 -1 0 0 0 -1 0 32348.dat
+1 0 220 -60 -140 1 0 0 0 0 -1 0 1 0 32271.dat
+1 4 220 -40 -120 0 0 -1 0 1 0 1 0 0 32184.dat
+1 4 220 -40 -160 0 0 -1 0 1 0 1 0 0 32184.dat
+1 71 220 -20 -140 0 1 0 0 0 1 1 0 0 4519.dat
+1 71 220 -60 -140 0 1 0 0 0 1 1 0 0 4519.dat
+1 0 220 80 -100 1 0 0 0 1 0 0 0 1 60484.dat
+1 15 240 -40 60 -1 0 0 0 1 0 0 0 -1 64683.dat
+1 15 200 -40 60 -1 0 0 0 1 0 0 0 -1 64391.dat
+0 STEP
+0 // Build a double bow on two 5L posts. Stack a red connector, opposed bends, middle connector, second pair and cap. Fit the two short ties below. Pin the bow around the back of D, open ends toward the neck. Check the clearance of the plug.
+1 71 280 40 -20 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 280 40 20 0 -1 0 1 0 0 0 0 1 32073.dat
+1 4 280 0 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 4 280 40 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 4 280 80 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 280 20 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
+1 0 280 20 180 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 0 280 60 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
+1 0 280 60 180 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 0 280 80 -80 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 280 70 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 280 70 -100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 280 80 80 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 280 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 280 70 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 140 100 -100 0 0 1 0 1 0 -1 0 0 32348.dat
+1 0 140 100 100 0 0 1 0 -1 0 1 0 0 32271.dat
+0 STEP
+0 // On both sides pin two bent ribs to a grey block. Put a white tooth on a red 2L axle at each free end. Slide the paired ribs over the bow ends and lock each pair from the top with a stopped 4L. Do not trap the return band.
+1 0 180 20 -180 0 0 -1 0 1 0 1 0 0 32271.dat
+1 0 180 60 -180 0 0 -1 0 1 0 1 0 0 32271.dat
+1 71 100 40 -180 0 1 0 0 0 1 1 0 0 48989.dat
+1 0 140 40 -180 0 0 1 0 1 0 -1 0 0 60483.dat
+1 0 200 40 -180 0 0 -1 0 1 0 1 0 0 32523.dat
+1 19 160 40 -180 0 -1 0 1 0 0 0 0 1 32556.dat
+1 1 220 40 -180 0 -1 0 1 0 0 0 0 1 6558.dat
+1 72 200 30 -180 0 1 0 -1 0 0 0 0 1 87083.dat
+1 4 180 10 -180 0 -1 0 1 0 0 0 0 1 32062.dat
+1 15 180 0 -180 0 0 1 0 1 0 -1 0 0 41669.dat
+1 0 180 20 180 0 0 -1 0 -1 0 -1 0 0 32271.dat
+1 0 180 60 180 0 0 -1 0 -1 0 -1 0 0 32271.dat
+1 71 100 40 180 0 1 0 0 0 1 1 0 0 48989.dat
+1 0 140 40 180 0 0 1 0 1 0 -1 0 0 60483.dat
+1 0 200 40 180 0 0 -1 0 1 0 1 0 0 32523.dat
+1 19 160 40 180 0 -1 0 1 0 0 0 0 1 32556.dat
+1 1 220 40 180 0 -1 0 1 0 0 0 0 1 6558.dat
+1 72 200 30 180 0 1 0 -1 0 0 0 0 1 87083.dat
+1 4 180 10 180 0 -1 0 1 0 0 0 0 1 32062.dat
+1 15 180 0 180 0 0 1 0 1 0 -1 0 0 41669.dat
+0 STEP
+0 // Assemble the two horns separately. Join the short white panel pair above the neck, the long pair below. Fit two red connectors behind each broad end. Pin its bent brace to the shoulder. Keep the lens corridor clear.
+1 15 -160 20 -100 -1 0 0 0 1 0 0 0 -1 64393.dat
+1 4 -160 40 -120 -1 0 0 0 0 1 0 1 0 42003.dat
+1 0 -160 30 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -120 20 -100 -1 0 0 0 1 0 0 0 -1 64681.dat
+1 4 -120 40 -120 -1 0 0 0 0 1 0 1 0 42003.dat
+1 0 -120 30 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -140 60 -100 0 0 -1 0 1 0 1 0 0 32348.dat
+1 4 -140 50 -100 0 -1 0 1 0 0 0 0 1 32062.dat
+1 15 -160 20 100 1 0 0 0 1 0 0 0 1 64683.dat
+1 4 -160 40 120 -1 0 0 0 0 1 0 1 0 42003.dat
+1 0 -160 30 140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -120 20 100 1 0 0 0 1 0 0 0 1 64391.dat
+1 4 -120 40 120 -1 0 0 0 0 1 0 1 0 42003.dat
+1 0 -120 30 140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -140 60 100 0 0 -1 0 -1 0 -1 0 0 32348.dat
+1 4 -140 50 100 0 -1 0 1 0 0 0 0 1 32062.dat
+0 STEP
+0 // Start the extension separately. Lay a 13L beside the red 11L so three holes overlap. Insert long pins across this lap and at the far end. Keep their shoulders on the same face.
+1 0 -860 20 20 0 0 1 1 0 0 0 1 0 41239.dat
+1 4 -1040 20 0 0 0 1 1 0 0 0 1 0 32525.dat
+1 1 -980 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -940 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -920 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -900 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -860 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -780 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -760 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -740 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Continue the centre with 5L and 13L end to end. Close the outside with 5L, 9L and 13L. Insert a 3L through the red bush at the centre joint. Press on the short spacers. Check for a straight, burr-free edge.
+1 0 -880 20 0 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -680 20 0 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -860 20 -20 0 0 1 1 0 0 0 1 0 40490.dat
+1 0 -1000 20 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -600 20 20 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -720 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -680 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -580 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -560 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -520 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -480 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 71 -820 20 0 0 1 0 0 0 1 1 0 0 4519.dat
+1 4 -820 20 0 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -1080 20 -20 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -1060 20 20 0 0 1 1 0 0 0 1 0 32523.dat
+1 71 -1080 20 0 0 1 0 0 0 1 1 0 0 4519.dat
+1 71 -1060 20 0 0 1 0 0 0 1 1 0 0 4519.dat
+0 STEP
+0 // Make the slider separately. Pin two 2×4 ends to a 5L floor. Stack two 7L and a 5L across them, leaving a 3×1 passage. Press on both white panels. Check for a square tunnel before inserting the neck.
+1 0 -700 40 0 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -740 20 -40 0 0 1 0 1 0 -1 0 0 32140.dat
+1 0 -720 0 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 1 -700 20 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -680 10 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 0 -720 10 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -640 -20 -20 0 0 -1 0 1 0 1 0 0 64683.dat
+1 0 -680 20 40 0 0 -1 0 1 0 1 0 0 32140.dat
+1 0 -680 0 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 1 -700 20 40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -680 10 40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 -720 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -640 -20 20 0 0 -1 0 1 0 1 0 0 64391.dat
+1 0 -700 0 0 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -680 -10 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -700 -10 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -720 -10 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -680 -10 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -700 -10 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -720 -10 20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Slip the carriage onto the rail before closing the head. Attach the long white panels along the red tip. Slide the projecting 13L tongue into the neck and press the last 15L over the exposed blue pins. Push the slider toward the IR window by hand.
+1 15 -920 20 -40 0 0 -1 0 1 0 1 0 0 64681.dat
+1 15 -920 20 40 0 0 -1 0 1 0 1 0 0 64393.dat
+1 0 -620 20 -20 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Turn the guitar over. Route 25 cm leads from IR to 4 and touch to 1, and a 25 cm lead to optional D. Keep slack below the ribs. Start the separate stand with a flat 5×11 frame. Push three black pins out on each long edge.
+1 71 480 120 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 0 430 120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 430 120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 430 120 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 530 120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 530 120 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 530 120 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit two black 3×7 bends along the base and a second pair upright at the front. Join at the front corners with grey 3L axles. Tip both cradles inward equally. Test the footprint on a flat surface.
+1 0 420 120 -100 0 1 0 -1 0 0 0 0 1 32271.dat
+1 0 400 0 -100 0 1 0 0 0 1 1 0 0 32271.dat
+1 71 420 120 -100 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 540 120 -100 0 1 0 -1 0 0 0 0 1 32271.dat
+1 0 560 0 -100 0 1 0 0 0 1 1 0 0 32271.dat
+1 71 540 120 -100 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Pin the two red 11L posts at the back. Lock the second frame between them using holes 2 and 6 from the top. Add both 7L braces to the base. Trial fit the guitar upright with the display visible. Support its weight until both sides seat.
+1 71 480 -60 100 1 0 0 0 0 1 0 -1 0 64178.dat
+1 4 420 20 100 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 430 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 430 20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 400 72 76 0 1 0 0.6 0 0.8 0.8 0 -0.6 32524.dat
+1 0 410 40 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 410 120 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 540 20 100 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 530 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 530 20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 560 72 76 0 1 0 0.6 0 0.8 0.8 0 -0.6 32524.dat
+1 0 550 40 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 550 120 40 1 0 0 0 1 0 0 0 1 2780.dat
