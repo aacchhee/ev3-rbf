@@ -446,7 +446,12 @@ function introduction(id) {
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab')+' ('+projects.length+')';
   el('ideas').replaceChildren(...projects.map(key=>{
-    const li=node('li',activities[key][locale]);
+    const li=node('li','');
+    const brief=node('dl','');
+    for (const [field,label] of [['setup','projectSetup'],['task','projectTask'],['check','projectCheck']]) {
+      brief.append(node('dt',t(label)),node('dd',activities[key][field][locale]));
+    }
+    li.append(brief);
     if (sources[key]) {
       const [author,url]=sources[key];
       const link=node('a',t('inspired')+' '+author+' ↗');

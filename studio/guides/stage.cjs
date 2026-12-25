@@ -64,16 +64,21 @@ module.exports = function stage(dist) {
   const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
   const introductions={};
   const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
+  const projectFields=['setup','task','check'];
+  for (const [id,project] of Object.entries(activities)) {
+    assert.deepEqual(Object.keys(project).sort(),['check','setup','task'],id);
+    for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
+  }
   const used=new Set();
   for (const {models,summary,projects} of robots) {
     assert.ok(translated(summary),String(models));
     assert.ok(projects.length>=3 && projects.length<=5 && new Set(projects).size===projects.length,String(models));
     for (const key of projects) {
-      assert.ok(translated(activities[key]),key);
+      assert.ok(Object.hasOwn(activities,key),key);
       used.add(key);
     }
     for (let lang=0;lang<4;lang++)
-      assert.equal(new Set(projects.map(k=>activities[k][lang])).size,projects.length,String(models));
+      assert.equal(new Set(projects.map(k=>projectFields.map(field=>activities[k][field][lang]).join('\n'))).size,projects.length,String(models));
     for (const id of models) {
       assert.ok(!introductions[id],id);
       introductions[id]={summary,projects};

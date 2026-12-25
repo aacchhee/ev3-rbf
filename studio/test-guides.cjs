@@ -47,9 +47,14 @@ module.exports=async ({page,click})=>{
     for (const id of ids) {
       for (locale=0;locale<4;locale++) {
         introduction(id);
-        const texts=[...el('ideas').children].map(li=>li.firstChild.textContent);
+        const projects=[...el('ideas').children];
+        const texts=projects.map(li=>{
+          const sections=[...li.querySelectorAll('dd')].map(dd=>dd.textContent.trim());
+          if (sections.length!==3 || sections.some(text=>!text)) throw Error(id+' '+locale);
+          return sections.join(' ');
+        });
         if (texts.length<3 || texts.length>5 || new Set(texts).size!==texts.length ||
-            !el('summary').textContent.trim() || texts.some(t=>!t.trim())) throw Error(id+' '+locale);
+            !el('summary').textContent.trim()) throw Error(id+' '+locale);
       }
     }
     locale=saved;
