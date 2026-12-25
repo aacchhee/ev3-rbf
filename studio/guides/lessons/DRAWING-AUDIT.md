@@ -14,6 +14,10 @@ Original page images · [1](discovery/page-1.webp) · [2](discovery/page-2.webp)
 
 For the other models start with the original links at the top of each inventory.
 
+- [Triple Torque and Flipper step drawings and part trays](cad-steps/AUDIT.md)
+- [DroidBot 2.0 photo sequence](cad-drive/DROIDBOT-STEPS.md)
+- [Driving Bas3 and NXT Rov3r details](cad-bases/AUDIT.md)
+- [Wytch3, Roost3r and East3r Bunny details](cad-animals/AUDIT.md)
 - [Endeavour, Compact Bot, Triple Torque and DroidBot 2](cad-drive/AUDIT.md)
 - [NXT Camp Bot, NXTBot and Cyberbot](cad-nxt/README.md)
 - [Four-wheel and Flipper Sumo](../cad/sumo/README.md)

@@ -17,6 +17,10 @@ for(const [id,anchor] of [['enterprise',4],['discovery',7]]){
     'Original page images · '+Array.from({length:8},(_,i)=>link(i+1,id+'/page-'+(i+1)+(i<2?'.webp':'.png'))).join(' · '),'');
 }
 out.push('For the other models start with the original links at the top of each inventory.','',
+  '- [Triple Torque and Flipper step drawings and part trays](cad-steps/AUDIT.md)',
+  '- [DroidBot 2.0 photo sequence](cad-drive/DROIDBOT-STEPS.md)',
+  '- [Driving Bas3 and NXT Rov3r details](cad-bases/AUDIT.md)',
+  '- [Wytch3, Roost3r and East3r Bunny details](cad-animals/AUDIT.md)',
   '- [Endeavour, Compact Bot, Triple Torque and DroidBot 2](cad-drive/AUDIT.md)',
   '- [NXT Camp Bot, NXTBot and Cyberbot](cad-nxt/README.md)',
   '- [Four-wheel and Flipper Sumo](../cad/sumo/README.md)','',
@@ -68,3 +72,4 @@ const target=path.join(root,'DRAWING-AUDIT.md'),body=out.join('\n').trimEnd()+'\
 if(process.argv.includes('--check')) assert.equal(fs.readFileSync(target,'utf8').replaceAll('\r\n','\n'),body);
 else fs.writeFileSync(target,body);
 console.log(expected.size+' CAD drawings matched to their source steps');
+require('./sequence-audit.cjs');
