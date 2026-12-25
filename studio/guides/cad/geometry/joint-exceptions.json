@@ -58,5 +58,17 @@
     "finding": "solid-plastic",
     "placements": [29, 30],
     "reason": "The original LXF steps 24 and 25 seat refs 29 and 28 on the same axis. The blue pin enters the hollow stop end of the red pin."
+  },
+  {
+    "model": "im-possible-too/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [173, 172],
+    "reason": "PDF page 46 seats a 3L axle in the perpendicular eye of 15100. The checker extends the pin axis across its eye, so it intersects the correctly seated axle."
+  },
+  {
+    "model": "im-possible-too/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [181, 180],
+    "reason": "PDF page 48 calls for a second copy of the foot bar shown on page 46. Its 3L axle runs through the perpendicular eye of 15100. The checker extends the pin axis across the eye."
   }
 ]

@@ -190,13 +190,13 @@ Stu Nicholls · [PDF](https://ev3lessons.com/RobotDesigns/instructions/impossibl
 
 ## 12 / 16
 
-**EN** · Join two black straight connectors on a short axle with a pin holder between them. Fit one bar along the inside of each foot.
+**EN** · Slide the black pin connector onto the grey 3L axle through its side hole, between the two black angle connectors. Assemble both links as shown on pages 45–48 and fit one along the inside of each foot.
 
-**NB** · Koble to rette svarte skjøter på en kort aksling med en pinneholder mellom dem. Fest én stang på innsiden av hver fot.
+**NB** · Skyv den svarte pinnekoblingen inn på den grå 3L-akselen gjennom sidehullet, mellom de to svarte vinkelkoblingene. Bygg begge stagene som vist på side 45–48, og fest ett på innsiden av hver fot.
 
-**RU** · Соедините две прямые чёрные муфты короткой осью. Между ними поставьте держатель со штифтом. Прикрепите по одной сборке изнутри каждой стопы.
+**RU** · Наденьте чёрный соединитель со штифтом боковым отверстием на серую ось 3L между двумя чёрными угловыми соединителями. Соберите обе тяги по страницам 45–48 и закрепите по одной изнутри каждой стопы.
 
-**DE** · Verbinde zwei gerade schwarze Verbinder auf einer kurzen Achse mit einem Stifthalter dazwischen. Befestige an jeder Fußinnenseite eine solche Stange.
+**DE** · Schiebe den schwarzen Stiftverbinder durch sein Seitenloch auf die graue 3L-Achse zwischen den beiden schwarzen Winkelverbindern. Baue beide Stangen wie auf Seiten 45–48 und montiere je eine an der Innenseite jedes Fußes.
 
 2 × `4519` · 2 × `15100` · 4 × `32034` · 4 × `2780` · 4 × `3749`
 
