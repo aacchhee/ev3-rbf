@@ -68,6 +68,7 @@ class _SensorWait:
 _Action = (_Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
            | SampleGroup | Panel | _BrakeAll | _RequireTarget | _Zero)
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
+_ALL_OUTPUTS = sum(_PORTS.values())
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
 
@@ -81,6 +82,29 @@ def _ms(seconds: float) -> int:
 
 def _outputs(actions):
     return tuple(dict.fromkeys(port for a in actions if isinstance(a, _Drive) for port in a.ports))
+
+
+def _has_zero(actions: list[_Action], port: int) -> bool:
+    """Check all paths to this call, including commands recorded outside the parser."""
+    zeroed = False
+    # For each open block, track paths that skip the remaining statements.
+    exits = {}
+    for step, action in enumerate(actions, 1):
+        if isinstance(action, _Zero) and action.port == port:
+            zeroed = True
+        elif isinstance(action, Block):
+            # Only a fixed, positive repeat is guaranteed to enter its body.
+            exits[step] = True if action.kind == "for" else zeroed
+        elif isinstance(action, Marker):
+            start = action.start
+            if action.kind == "else":
+                zeroed, exits[start] = exits[start], zeroed
+            elif action.kind == "end":
+                zeroed = exits.pop(start) and zeroed
+            elif action.kind in ("break", "continue"):
+                exits[start] = exits[start] and zeroed
+                zeroed = True  # This path cannot reach the next statement.
+    return zeroed
 
 
 class Robot(PanelCommands):
@@ -137,6 +161,9 @@ class Robot(PanelCommands):
                 or not 1 <= speed <= 100 or type(tolerance) is not int or not 0 <= tolerance <= 30):
             raise ValueError("choose ±32767 degrees, speed 1 to 100 and tolerance 0 to 30")
         reading = self._motor_angle(port)
+        if not _has_zero(self._actions, reading.value):
+            raise ValueError(f"call reset_motor_angle() or home_motor() for motor {port} "
+                             "on every path before motor_to()")
         delta = Expr("-", args=(Expr("int", angle), reading))
         diff, velocity = Expr("var", "axis.delta"), Expr("var", "axis.speed")
         distance = Expr("abs", args=(diff,))
@@ -565,17 +592,16 @@ class _Lesson:
     def __init__(self, actions: tuple[_Action, ...]):
         p = self.p = Program()
         self.faults: dict[tuple[Result, int], str] = {}
-        self.mask = 0
         self.loops = []
         self.counters = []
         sensors = any(isinstance(a, _SensorWait) or any(_reads(a)) for a in actions)
         if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
         self.ports = _outputs(actions)
+        self.release_mask = (_ALL_OUTPUTS if any(isinstance(a, _BrakeAll) for a in actions)
+                             else sum(self.ports))
         self.kinds = {}
-        drive = bool(self.ports)
-        if drive:
-            self.mask = sum(self.ports)
+        if self.ports:
             self.rechecks = {}
             for action in actions:
                 if isinstance(action, _Drive):
@@ -591,7 +617,7 @@ class _Lesson:
             self.counts = p.local(4), p.local(4)
             self.changed = p.local(4), p.local(4)
         if sensors:
-            if drive and not any(isinstance(a, _Drive) and a.guard for a in actions):
+            if self.ports and not any(isinstance(a, _Drive) and a.guard for a in actions):
                 # Sensor waits and drives never overlap. The next drive rewrites
                 # all three values, including the full DATA32 start time.
                 self.ticks, self.reading, self.armed = self.kind, self.busy, self.start
@@ -610,6 +636,8 @@ class _Lesson:
         self.recording = Recording(p, log.columns) if log else None
 
     def fault(self, code: Result, port: int = 0) -> str:
+        if not code.valid_port(port):
+            raise ValueError(f"invalid port {port} for {code.name}")
         return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
 
     def emit_step(self, step: int, action: _Action) -> None:
@@ -631,7 +659,7 @@ class _Lesson:
         elif isinstance(action, Panel):
             action.emit(self.p, self.values)
         elif isinstance(action, _BrakeAll):
-            self.p.emit(ev.opOutput_Stop, 0, 15, 1)
+            self.p.emit(ev.opOutput_Stop, 0, _ALL_OUTPUTS, 1)
         elif isinstance(action, Log):
             self.recording.append({c: self.values.variables[n]
                                    for c, n in zip(action.columns, action.names)})
@@ -1004,8 +1032,8 @@ class _Lesson:
         p.label("release")
 
     def release(self) -> None:
-        if self.mask:
-            self.p.emit(ev.opOutput_Stop, 0, self.mask, 0)
+        if self.release_mask:
+            self.p.emit(ev.opOutput_Stop, 0, self.release_mask, 0)
 
     def recheck_ports(self, label: str, number: int) -> None:
         """After releasing the pair, allow the firmware to identify a lost cable."""
@@ -1024,7 +1052,7 @@ class _Lesson:
 
     def finish(self) -> bytes:
         p = self.p
-        if self.mask:
+        if self.ports:
             self.settle()
         self.release()
         if self.recording:

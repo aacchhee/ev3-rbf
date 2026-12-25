@@ -30,7 +30,9 @@ def switch(robot):
   count. `reset_motor_angle` stores a 32-bit reference local to this lesson.
   Readings and arithmetic results outside ±32767 fault. Reset before a
   long-running measurement. Neither operation changes the firmware count.
-- `motor_to` makes a single finite move toward the requested coordinate,
+- Before `motor_to`, call `reset_motor_angle` or `home_motor` on the same
+  port on every path to the target. The lesson builder checks this before
+  generating a program. `motor_to` makes one finite move toward the target,
   waits 100 ms and verifies the final reading. Within the tolerance (default
   3°, configurable 0–30°) it skips motion. A missed position faults. Choose a
   speed magnitude from 1 to 100. Commands use motor degrees before gearing.

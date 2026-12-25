@@ -30,6 +30,14 @@ class Result(IntEnum):
     TARGET = 16
     SCREEN = 17
 
+    def valid_port(self, port: int) -> bool:
+        """Device faults name a port. All other results carry zero."""
+        if self in (Result.NO_MOTOR, Result.LOST_MOTOR, Result.NO_ROTATION,
+                    Result.NO_TOUCH, Result.TOUCH_TIMEOUT, Result.NO_COLOR,
+                    Result.LIGHT_TIMEOUT, Result.WRONG_SENSOR, Result.INVALID_SAMPLE):
+            return 1 <= port <= 4
+        return port == 0
+
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
         if self in (Result.NO_MOTOR, Result.LOST_MOTOR, Result.NO_ROTATION):
