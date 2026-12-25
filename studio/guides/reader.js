@@ -181,8 +181,9 @@ function showFrame(index,n,step,overview,last){
   el('drawings').append(assembly);
 }
 function sourceLink(page) {
-  const url=guides.get(section);
-  el('link').href=url+(!args.has('native') && page && /\.pdf$/i.test(url)?'#page='+page:'');
+  const url=new URL(guides.get(section));
+  if (!args.has('native') && page && /\.pdf$/i.test(url.pathname)) url.hash='page='+page;
+  el('link').href=url.href;
 }
 function companionPage(page,open) {
   const available=page>0 && page<=pagesFor(section)?.length;
@@ -299,12 +300,11 @@ function showCourse() {
   for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
   const redrawn=models[section]||pageViews[section];
-  const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
-  el('credits').textContent=redrawn ? credit+' · '+t('redraw')+' ·' : credit;
-  el('licence').hidden=!!info && !info.license;
   const hasPlates=!!course.querySelector('[data-plate]');
-  el('plateSource').hidden=!hasPlates;
-  el('plateCredit').textContent=hasPlates&&!redrawn?t('redraw')+' · ':'';
+  const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
+  el('licence').hidden=!!info && !info.license;
+  el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
     el('description').href='https://ev3lessons.com/en/RobotDesigns.html#panel'+models[section][0];

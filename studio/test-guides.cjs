@@ -13,7 +13,7 @@ module.exports=async book=>{
   assert.equal(await book.locator('#back').isVisible(),false);
   assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
-  assert.equal(await portraits.count(),27);
+  assert.equal(await portraits.count(),28);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
   assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
   const pages=require('./guides/card-pages.json');
@@ -29,6 +29,9 @@ module.exports=async book=>{
     } else if (id==='droidbot-jr') {
       assert.equal(file,'illustrations/assemblies/droidbot-jr-reference.png');
       assert.equal(Math.max(w,h),1100);
+    } else if (id==='robot-arm') {
+      assert.equal(file,'illustrations/assemblies/robot-arm-reference.png');
+      assert.equal(Math.max(w,h),1000);
     } else if(pages[id]){
       const [n,width,height]=pages[id];
       assert.deepEqual([file,w,h],['illustrations/ev3lessons/'+id+'/'+n+'.webp',width,height]);
@@ -138,13 +141,22 @@ module.exports=async book=>{
   for (const id of ['driving-bas3','nxt-rov3r','roost3r','east3r-bunny'])
     assert.match(await book.locator('[data-id="'+id+'"] .chip').innerText(),/Finished pose/);
   await book.locator('[data-id=droidbot-jr]').click();
-  assert.match(await book.locator('#plateCredit').textContent(),/Brick Studio.*LDraw\.org/);
+  await checkCredit();
+  assert.equal(await book.locator('#plateSource').isVisible(),false);
   assert.equal(await book.locator('#stepNumber option').count(),12);
   await book.locator('#stepNumber').selectOption('4');
   assert.match(await book.locator('.step:visible').innerText(),/hollow ends/);
   const droidbotPlate=book.locator('#drawings .plate');
   assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-reference-05\.png$/);
   await droidbotPlate.evaluate(img=>img.decode());
+  await book.locator('#list').click();
+  await book.locator('[data-id=robot-arm]').click();
+  assert.equal(await book.locator('#stepNumber option').count(),29);
+  await book.locator('#stepNumber').selectOption('19');
+  assert.match(await book.locator('.step:visible').innerText(),/Seat their flat faces together/);
+  assert.match(await book.locator('#link').getAttribute('href'),/#page=67$/);
+  await book.locator('#drawings .plate').evaluate(img=>img.decode());
+  assert.equal(await book.locator('#plateSource').isVisible(),false);
   await book.locator('#list').click();
   const shared=[];
   for (const id of ['wytch3','track3r']) {

@@ -1,13 +1,14 @@
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const yaml = require('yaml');
+const escapeText = text=>text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 
 function translations(values) {
   assert.ok(Array.isArray(values) && values.length===4);
   return ['en','nb','ru','de'].map((lang,i)=>{
     const text=values[i];
     assert.ok(typeof text==='string' && text.trim());
-    return '<span lang="'+lang+'">'+text.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')+'</span>';
+    return '<span lang="'+lang+'">'+escapeText(text)+'</span>';
   }).join('');
 }
 
@@ -63,12 +64,13 @@ module.exports=function catalogue(get,urls,dir,dist) {
       for (const {title,steps} of expanded) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
-        for (const {page,text,plate} of steps) {
+        for (const {page,text,plate,parts} of steps) {
           const sourcePage=page ?? lesson.pageForPlate?.[plate];
           if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
           const ref=sourcePage || (pages===1?1:0);
           const figure=plate?' data-plate="'+plateName(plate)+'"':'';
-          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+'</span></p>');
+          const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';
+          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+inventory+'</span></p>');
         }
         html.push('</div>');
       }

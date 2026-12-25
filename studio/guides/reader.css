@@ -49,6 +49,7 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #guideContent{max-width:53rem;margin:auto;line-height:1.5}
 #guideContent h2{font-size:1.35rem;line-height:1.23;letter-spacing:-.025em}
 #guideContent p{margin:.45rem 0 0}
+.stepParts{display:block;margin-top:.4rem;color:#435b79;font-variant-numeric:tabular-nums}
 .sheets{display:none}
 #workshop .bar,.stepBar{margin:.9rem auto 0;max-width:53rem}
 .stepBar{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:stretch;gap:.5rem;

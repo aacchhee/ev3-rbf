@@ -83,45 +83,57 @@ droidbot-jr:
       steps:
         - page: 7
           plate: droidbot-jr-reference-01
+          parts: "2 × 99617c01 · 2 × 99550c01 · 4 × 6558 · 1 × 64179"
           text: ["Join the two drive motors with the first rectangular frame. Leave the long blue pins projecting.", "Koble sammen drivmotorene med den første rektangulære rammen. La de lange blå pinnene stikke ut.", "Соедините два мотора первой прямоугольной рамой. Оставьте концы длинных синих штифтов снаружи.", "Verbinde die beiden Fahrmotoren mit dem ersten rechteckigen Rahmen. Lass die langen blauen Stifte herausragen."]
         - page: 13
           plate: droidbot-jr-reference-02
+          parts: "4 × 41239 · 4 × 6558 · 2 × 32316 · 2 × 43093 · 2 × 2780 · 2 × 32140 · 2 × 87083"
           text: ["Build both pairs of side rails. Trap the short bent beams between them at the rear.", "Bygg begge parene med sidebjelker. Fest de korte vinkelbjelkene mellom dem bak.", "Соберите две пары боковых балок. Сзади закрепите короткие угловые балки между ними.", "Baue beide Paare von Seitenträgern. Setze hinten die kurzen Winkelträger dazwischen."]
         - page: 16
           plate: droidbot-jr-reference-03
+          parts: "4 × 32184 · 4 × 43093 · 4 × 3673 · 4 × 42610"
           text: ["Add the four outer connectors and their small rollers. Check the direction of each pin.", "Fest de fire ytre koblingene og de små hjulene. Sjekk retningen på hver pinne.", "Поставьте четыре наружных соединителя с маленькими роликами. Проверьте направление каждого штифта.", "Montiere die vier äußeren Verbinder und ihre kleinen Rollen. Prüfe die Richtung der Stifte."]
     - title: ["Motors and sensors", "Motorer og sensorer", "Моторы и датчики", "Motoren und Sensoren"]
       steps:
         - page: 21
           plate: droidbot-jr-reference-04
+          parts: "4 × 6558 · 1 × 64179 · 1 × 99535c01 · 1 × 99543"
           text: ["Turn the base over. Pin the second frame above the drive hubs and mount the medium motor.", "Snu understellet. Fest den andre rammen over drivnavene og monter den mellomstore motoren.", "Переверните основание. Закрепите вторую раму над ступицами и установите средний мотор.", "Drehe das Fahrgestell um. Befestige den zweiten Rahmen über den Naben und setze den mittleren Motor auf."]
         - page: 28
           plate: droidbot-jr-reference-05
+          parts: "2 × 32054 · 3 × 43093 · 2 × 6558 · 1 × 99385c01 · 1 × 99386 · 2 × 40490"
           text: ["Fit the two blue axle pins into the hollow ends of the red pins as shown on PDF page 24. Add the touch sensor beside the medium motor and secure the side beams, with the button facing forward.", "Sett de to blå akselpinnene inn i de hule endene på de røde pinnene som vist på PDF-side 24. Sett trykksensoren ved den mellomstore motoren, fest sidebjelkene og la knappen vende fremover.", "Вставьте два синих штифта с осью в полые концы красных штифтов, как показано на странице 24 PDF. Поставьте датчик касания рядом со средним мотором и закрепите боковые балки, направив кнопку вперёд.", "Stecke die beiden blauen Achsstifte in die hohlen Enden der roten Stifte wie auf PDF-Seite 24. Setze den Berührungssensor neben den mittleren Motor und befestige die Seitenträger mit dem Taster nach vorn."]
         - page: 36
           plate: droidbot-jr-reference-06
+          parts: "2 × 43093 · 2 × 42003 · 4 × 2780 · 2 × 32316 · 2 × 6558 · 1 × 95650"
           text: ["Assemble the colour sensor bracket and fit it between the rear rails with the lens facing the floor.", "Bygg festet til fargesensoren og sett det mellom de bakre bjelkene med linsen mot gulvet.", "Соберите крепление датчика цвета и вставьте его между задними балками линзой к полу.", "Baue die Halterung des Farbsensors. Setze sie hinten zwischen die Träger. Die Linse zeigt zum Boden."]
     - title: ["Rollers and brick mounts", "Ruller og fester til EV3", "Ролики и крепления EV3", "Rollen und EV3-Halter"]
       steps:
         - page: 42
           plate: droidbot-jr-reference-07
+          parts: "2 × 59426 · 2 × 32123a · 2 × 6590 · 2 × 56145 · 3 × 59443 · 2 × 32062"
           text: ["Slide the two bare rims onto the rear axles. Join them with the axle connectors and fit the bushes.", "Tre de to felgene uten dekk på bakakslene. Koble dem sammen med akselkoblingene og sett på bøssingene.", "Наденьте два обода без шин на задние оси. Соедините оси муфтами и поставьте втулки.", "Schiebe die beiden Felgen ohne Reifen auf die hinteren Achsen. Verbinde sie mit den Achsverbindern und setze die Buchsen auf."]
         - page: 47
           plate: droidbot-jr-reference-08
+          parts: "8 × 2780 · 2 × 32054 · 1 × 95646 · 2 × 32140 · 2 × 4519 · 2 × 6558"
           text: ["Prepare the side pins on the base and the two angled supports under the brick. Keep the supports clear of the ports.", "Sett pinnene i sidene på understellet og fest to vinkelstøtter under EV3-klossen. Hold portene frie.", "Вставьте боковые штифты в основание и поставьте две угловые опоры под блок EV3. Оставьте разъёмы свободными.", "Setze die seitlichen Stifte ins Fahrgestell und die zwei Winkelstützen unter den EV3-Stein. Lass die Anschlüsse frei."]
         - page: 52
           plate: droidbot-jr-reference-09
+          parts: "2 × 32525 · 2 × 48989 · 2 × 32523 · 2 × 6558 · 2 × 40490"
           text: ["Build the handle above the screen. Lock both top corners and add the two parallel crossbars.", "Bygg håndtaket over skjermen. Lås begge hjørnene øverst og sett på to parallelle tverrbjelker.", "Соберите ручку над экраном. Зафиксируйте верхние углы и добавьте две параллельные перекладины.", "Baue den Griff über dem Display. Sichere beide oberen Ecken und setze die zwei parallelen Querträger ein."]
     - title: ["Brace the brick and add wheels", "Avstiv EV3 og sett på hjulene", "Укрепите блок и поставьте колёса", "EV3 abstützen und Räder montieren"]
       steps:
         - page: 56
           plate: droidbot-jr-reference-10
+          parts: "2 × 32525"
           text: ["Extend both uprights to the chassis and seat the side pins on both sides.", "Forleng begge stolpene ned til understellet og trykk inn pinnene på begge sider.", "Продлите обе стойки до основания и вдавите боковые штифты с обеих сторон.", "Verlängere beide Stützen bis zum Fahrgestell und drücke die Stifte auf beiden Seiten hinein."]
         - page: 58
           plate: droidbot-jr-reference-11
+          parts: "2 × 32009 · 2 × 43093 · 2 × 2780"
           text: ["Brace the front of the brick on both sides with the long bent beams.", "Støtt opp fronten av EV3-klossen på begge sider med de lange vinkelbjelkene.", "Укрепите переднюю часть блока длинными изогнутыми балками с обеих сторон.", "Stütze den EV3-Stein vorn auf beiden Seiten mit den langen geknickten Trägern ab."]
         - page: 62
           plate: droidbot-jr-reference-12
+          parts: "2 × 87083 · 2 × 56145 · 2 × 44309 · 2 × 32123a"
           text: ["Fit both tyres, axles and half bushes. Slide each wheel into a drive hub. The printed build ends here.", "Monter begge dekkene, akslene og halvbøssingene. Skyv hvert hjul inn i et drivnav. Den trykte veiledningen slutter her.", "Установите шины, оси и полувтулки. Вставьте колёса в ступицы моторов. Здесь заканчивается печатная инструкция.", "Montiere beide Reifen, Achsen und Halbbuchsen. Schiebe die Räder in die Antriebsnaben. Hier endet die gedruckte Anleitung."]
 homi3:
   credit: ["Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
