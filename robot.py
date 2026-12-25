@@ -320,6 +320,17 @@ class Robot(PanelCommands):
         """Pause using the brick's clock."""
         self._record(_Wait(_ms(seconds)))
 
+    def _shaft_speed(self, speed):
+        """Invert wheel direction once, including speeds computed on the brick."""
+        if getattr(self, "ratio", 1) > 0:
+            return speed
+        if isinstance(speed, Expr):
+            return Expr("-", args=(Expr("int", 0), speed))
+        return -speed
+
+    def _drive_wheels(self, *args, speed=25, **kwargs):
+        self.drive(*args, speed=self._shaft_speed(speed), **kwargs)
+
     @command
     def drive(self, seconds: float | None = None, *, speed: int = 25, turn: int = 0,
               degrees: float | None = None, rotations: float | None = None) -> None:

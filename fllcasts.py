@@ -14,11 +14,11 @@ from robotsquare import BONUS_MODELS
 class Base(Robot):
     @command
     def roll(self):
-        self.drive(degrees=60, speed=15)
+        self._drive_wheels(degrees=60, speed=15)
 
     @command
     def retreat(self):
-        self.drive(degrees=60, speed=-15)
+        self._drive_wheels(degrees=60, speed=-15)
 
 
 class Opposed(Robot):
@@ -26,7 +26,7 @@ class Opposed(Robot):
 
     @command
     def roll(self):
-        self.drive(degrees=60, speed=15, turn=200)
+        self._drive_wheels(degrees=60, speed=15, turn=200)
 
 
 class Tool(Base):
