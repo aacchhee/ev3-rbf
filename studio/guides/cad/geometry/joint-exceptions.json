@@ -22,5 +22,17 @@
     "finding": "solid-plastic",
     "placements": [56, 57],
     "reason": "PDF page 3, printed build step 1, shows the round end of a blue axle pin inside the hollow stop end of the red pin. The red pin bounding axis spans this opening."
+  },
+  {
+    "model": "discovery/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [103, 104],
+    "reason": "PDF page 3, printed build step 1, shows the round end of a blue axle pin inside the hollow stop end of the red pin. The red pin bounding axis spans this opening."
+  },
+  {
+    "model": "discovery/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [120, 121],
+    "reason": "PDF page 3, printed build step 1, shows the round end of a blue axle pin inside the hollow stop end of the red pin. The red pin bounding axis spans this opening."
   }
 ]
