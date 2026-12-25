@@ -1,0 +1,20 @@
+0 Ultrasonic rangefinder - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blte04fb7bf4f716f3d/5f8801e3bf5ab07ee90076c9/ev3-ultrasonic-sensor-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2. On a seven-hole beam put black pins at the ends and long blue pins either side of the centre. Leave the middle open.
+1 71 0 -40 80 0 0 1 1 0 0 0 1 0 32524.dat
+1 0 -60 -40 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -20 -40 60 0 0 -1 0 -1 0 -1 0 0 6558.dat
+1 0 60 -40 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 20 -40 60 0 0 -1 0 -1 0 -1 0 0 6558.dat
+0 STEP
+0 // Pages 3-4. Press on two black T-beams with stems down. Put a black pin through each low hole towards the front.
+1 0 -40 0 60 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 -40 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 0 60 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 40 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Pages 5. Press the sensor onto both pins with its two transducers facing forward.
+1 15 0 40 60 -1 0 0 0 1 0 0 0 -1 95652.dat

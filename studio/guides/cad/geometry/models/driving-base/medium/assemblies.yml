@@ -1,0 +1,22 @@
+# Captions in English, Norwegian Bokmål, Russian and German.
+medium:
+  - title: ["Right-angle drive", "Vinkeldrev", "Угловая передача", "Winkeltrieb"]
+    steps:
+      - plate: medium-01
+        text: ["Insert four side pins. Fit a red 2L axle and a knob wheel to the motor output. Add the two upper pins and the 7L cross axle.", "Sett inn fire sidepinner. Sett en rød 2L-aksel og et knasthjul på motoren. Monter to øvre pinner og 7L-tverrakselen.", "Вставьте четыре боковых штифта. Закрепите кулачковое колесо на красной оси 2L на выходе мотора. Добавьте два верхних штифта и поперечную ось 7L.", "Setze vier Seitenstifte ein. Befestige ein Knopfrad mit der roten 2L-Achse am Motor. Ergänze die zwei oberen Stifte und die 7L-Querachse."]
+      - plate: medium-02
+        text: ["Put both grey cross blocks on the 7L axle with the pin holes over the motor pins.", "Sett begge grå koblingene på 7L-akselen med hullene over motorpinnene.", "Наденьте серые соединители на ось 7L отверстиями на штифты мотора.", "Schiebe beide grauen Verbinder auf die 7L-Achse und über die Motorstifte."]
+      - plate: medium-03
+        text: ["Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.", "Samle delt og hel kobling på en loddrett 3L-aksel. Legg til to pinner. Fest en T-bjelke og en hvit L på denne siden.", "Соедините раздельный и цельный блоки вертикальной осью 3L. Вставьте два штифта. Закрепите Т-балку и белый уголок.", "Verbinde geteilten und festen Block mit einer senkrechten 3L-Achse. Füge zwei Stifte hinzu. Befestige T-Balken und weißen Winkel auf dieser Seite."]
+      - plate: medium-04
+        text: ["Fit a red sleeve and 5L axle through the white L. Add the yellow half bush. Insert a 6L axle from the other side through the second knob wheel into the sleeve.", "Sett rød hylse og 5L-aksel gjennom vinkelen. Fest gul halvbøssing. Skyv en 6L-aksel fra motsatt side gjennom det andre knasthjulet inn i hylsen.", "Вставьте красную муфту и ось 5L в уголок. Добавьте жёлтую полувтулку. С другой стороны проденьте ось 6L через второе кулачковое колесо в муфту.", "Setze rote Hülse und 5L-Achse in den Winkel. Füge die gelbe Halbbuchse hinzu. Schiebe die 6L-Achse von der Gegenseite durch das zweite Knopfrad in die Hülse."]
+      - plate: medium-05
+        text: ["Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.", "Speilvend det loddrette festet, T-bjelken og den hvite vinkelen. Sett på den andre halvbøssingen. Kontroller at knasthjulene møtes i rett vinkel.", "Зеркально соберите крепление, Т-балку и белый уголок. Добавьте вторую полувтулку. Проверьте, что колёса стоят под прямым углом.", "Spiegle Halter, T-Balken und weißen Winkel. Füge die zweite Halbbuchse hinzu. Prüfe die rechtwinklige Stellung der Knopfräder."]
+  - title: ["Moving fork", "Bevegelig gaffel", "Подвижная вилка", "Bewegliche Gabel"]
+    steps:
+      - plate: medium-06
+        text: ["Slide one bent white arm onto the shaft. Join the two red sleeves and short axles to a black 6L crossbar. Close with the second arm.", "Skyv en hvit vinkelarm på akselen. Sett to røde hylser og korte aksler på en svart 6L-aksel. Lukk med den andre armen.", "Наденьте белый рычаг на вал. Соедините две красные муфты и короткие оси с чёрной осью 6L. Замкните вторым рычагом.", "Schiebe einen weißen Winkelarm auf die Welle. Stecke zwei rote Hülsen und kurze Achsen auf eine schwarze 6L-Achse. Schließe mit dem zweiten Arm."]
+      - plate: medium-07
+        text: ["Plug in the motor before sliding it through the bridge. Insert four red pins, two from each side, to lock the brackets.", "Koble til motoren før du skyver den gjennom broen. Lås festene med fire røde pinner, to på hver side.", "Подключите мотор перед установкой в раму. Закрепите кронштейны четырьмя красными штифтами, по два с каждой стороны.", "Schließe das Motorkabel vor dem Einschieben in die Brücke an. Sichere die Halter mit je zwei roten Stiften pro Seite."]
+      - plate: medium-08
+        text: ["Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.", "Koble 25 cm kabel til A. Hold den over drevene og unna gaffelen.", "Подключите кабель 25 см к A. Проложите его над передачей вне хода вилки.", "Verbinde das 25-cm-Kabel mit A. Halte es über den Rädern des Getriebes und außerhalb des Gabelwegs."]

@@ -169,7 +169,8 @@ class Build:
                 counts = Counter((part, colour) for part, colour, *_ in rows)
                 curve = counts.pop(("53992k02", 256), 0)
                 straight = counts.pop(("53992k01", 256), 0)
-                names = {0: "black", 1: "blue", 4: "red", 14: "yellow", 15: "white",
+                names = {0: "black", 1: "blue", 2: "green", 4: "red", 14: "yellow", 15: "white",
+                         80: "metallic silver",
                          71: "grey", 72: "dark grey", 19: "tan", 28: "dark tan",
                          256: "rubber black", 47: "clear"}
                 pieces = [f"{k} × {names.get(colour, colour)} `{part}`" for (part, colour), k in counts.items()]

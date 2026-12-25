@@ -1,0 +1,61 @@
+0 Medium motor and lifting fork - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2-4. Insert four side pins. Fit a red 2L axle and a knob wheel to the motor output. Add the two upper pins and the 7L cross axle.
+1 15 0 -80 130 1 0 0 0 -1 0 0 0 -1 99455.dat
+1 0 -30 -60 120 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -30 -100 120 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -30 -120 100 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -60 120 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -100 120 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -120 100 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 4 0 -80 130 0 0 -1 0 1 0 1 0 0 32062.dat
+1 0 0 -80 140 1 0 0 0 1 0 0 0 1 32072.dat
+1 71 0 -120 80 1 0 0 0 -1 0 0 0 -1 44294.dat
+0 STEP
+0 // Pages 5. Put both grey cross blocks on the 7L axle with the pin holes over the motor pins.
+1 72 -40 -120 80 0 0 -1 -1 0 0 0 1 0 42003.dat
+1 72 40 -120 80 0 0 -1 -1 0 0 0 1 0 42003.dat
+0 STEP
+0 // Pages 6-8. Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.
+1 0 40 -90 60 0 -1 0 -1 0 0 0 0 -1 41678.dat
+1 71 40 -100 60 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 0 40 -90 60 0 0 -1 -1 0 0 0 1 0 32291.dat
+1 0 50 -100 80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 50 -80 80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 40 -80 160 0 -1 0 -1 0 0 0 0 -1 60484.dat
+1 15 60 -80 160 0 -1 0 -1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // Pages 9-10. Fit a red sleeve and 5L axle through the white L. Add the yellow half bush. Insert a 6L axle from the other side through the second knob wheel into the sleeve.
+1 71 60 -80 160 1 0 0 0 -1 0 0 0 -1 32073.dat
+1 4 10 -80 160 0 0 1 -1 0 0 0 -1 0 59443.dat
+1 14 75 -80 160 0 0 1 -1 0 0 0 -1 0 32123a.dat
+1 0 -50 -80 160 1 0 0 0 -1 0 0 0 -1 3706.dat
+1 0 -20 -80 160 0 0 1 0.7071068 0.7071068 0 -0.7071068 0.7071068 0 32072.dat
+0 STEP
+0 // Pages 11-13. Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.
+1 0 -40 -90 60 0 -1 0 -1 0 0 0 0 -1 41678.dat
+1 71 -40 -100 60 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 0 -40 -90 60 0 0 -1 -1 0 0 0 1 0 32291.dat
+1 0 -50 -100 80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -50 -80 80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -40 -80 160 0 -1 0 -1 0 0 0 0 -1 60484.dat
+1 15 -60 -80 160 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 14 -75 -80 160 0 0 1 -1 0 0 0 -1 0 32123a.dat
+0 STEP
+0 // Pages 14-16. Slide one bent white arm onto the shaft. Join the two red sleeves and short axles to a black 6L crossbar. Close with the second arm.
+1 15 -90 0 160 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 4 -60 0 320 0 0 1 -1 0 0 0 -1 0 59443.dat
+1 4 -80 0 320 1 0 0 0 -1 0 0 0 -1 32062.dat
+1 15 90 0 160 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 4 60 0 320 0 0 1 -1 0 0 0 -1 0 59443.dat
+1 4 80 0 320 1 0 0 0 -1 0 0 0 -1 32062.dat
+1 0 0 0 320 1 0 0 0 -1 0 0 0 -1 3706.dat
+0 STEP
+0 // Pages 17-19. Plug in the motor before sliding it through the bridge. Insert four red pins, two from each side, to lock the brackets.
+1 4 -60 -100 40 1 0 0 0 -1 0 0 0 -1 32054.dat
+1 4 -60 -80 40 1 0 0 0 -1 0 0 0 -1 32054.dat
+1 4 60 -100 40 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 60 -80 40 -1 0 0 0 1 0 0 0 -1 32054.dat

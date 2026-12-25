@@ -1,0 +1,12 @@
+# Captions in English, Norwegian Bokmål, Russian and German.
+ultrasonic:
+  - title: ["Front crossbar", "Fremre tverrbjelke", "Передняя перекладина", "Vordere Querstrebe"]
+    steps:
+      - plate: ultrasonic-01
+        text: ["On a seven-hole beam put black pins at the ends and long blue pins either side of the centre. Leave the middle open.", "Sett svarte pinner i endene av en sjuhullsbjelke og lange blå pinner på hver side av midten. La midten stå åpen.", "На концах балки с семью отверстиями поставьте чёрные штифты. По бокам от центра вставьте длинные синие. Оставьте центр свободным.", "Stecke schwarze Stifte in die Enden des Siebenerbalkens und lange blaue neben die Mitte. Lasse die Mitte frei."]
+      - plate: ultrasonic-02
+        text: ["Press on two black T-beams with stems down. Put a black pin through each low hole towards the front.", "Trykk på to svarte T-bjelker med stammen ned. Sett en svart pinne fremover i hvert nedre hull.", "Насадите две чёрные Т-балки ножками вниз. Вставьте в нижние отверстия чёрные штифты вперёд.", "Drücke zwei schwarze T-Balken mit dem Steg nach unten auf. Stecke unten je einen schwarzen Stift nach vorn."]
+      - plate: ultrasonic-03
+        text: ["Press the sensor onto both pins with its two transducers facing forward.", "Trykk sensoren inn på begge pinnene med de to lydhodene fremover.", "Установите датчик на оба штифта излучателями вперёд.", "Drücke den Sensor mit beiden Schallwandlern nach vorn auf die Stifte."]
+      - plate: ultrasonic-04
+        text: ["Press the two blue pins into the lower front rail. Route 25 cm underneath between the motors and up to input 4, clear of the ball.", "Trykk de blå pinnene inn i nedre frontbjelke. Før 25 cm kabel under mellom motorene og opp til inngang 4 utenom kulen.", "Вставьте синие штифты в нижнюю переднюю балку. Проведите кабель 25 см снизу между моторами ко входу 4 в обход шара.", "Drücke die blauen Stifte in den unteren Frontbalken. Führe 25 cm Kabel unten zwischen den Motoren an der Kugel vorbei zu Eingang 4."]

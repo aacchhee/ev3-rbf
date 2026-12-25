@@ -120,3 +120,8 @@ def base():
 
 if __name__ == "__main__":
     base()
+    from modules import options
+    render = "--render" in sys.argv
+    if render:
+        sys.argv.remove("--render")
+    options(render)

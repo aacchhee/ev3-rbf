@@ -1,0 +1,12 @@
+0 Colour sensor facing forward - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2. Push the grey 3L axle into the black two-hole beam.
+1 71 -140 4 128 1 0 0 0 -1 0 0 0 -1 4519.dat
+1 0 -120 4 128 0 1 0 1 0 0 0 0 -1 60483.dat
+0 STEP
+0 // Pages 3-4. Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.
+1 15 -140 4 128 -1 0 0 0 1 0 0 0 -1 95650.dat
+1 0 -160 4 148 0 1 0 -1 0 0 0 0 1 33299a.dat

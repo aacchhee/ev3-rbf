@@ -1,0 +1,10 @@
+# Captions in English, Norwegian Bokmål, Russian and German.
+color-front:
+  - title: ["Sensor carrier", "Sensorfeste", "Держатель датчика", "Sensorhalter"]
+    steps:
+      - plate: color-front-01
+        text: ["Push the grey 3L axle into the black two-hole beam.", "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken.", "Вставьте серую ось 3L в чёрную балку с двумя отверстиями.", "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."]
+      - plate: color-front-02
+        text: ["Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.", "Skyv fargesensoren inn på akselen. Fest den tynne armen på motsatt side med pinnen i sensorfoten.", "Наденьте датчик цвета на ось. С другой стороны поставьте тонкий рычаг штифтом в основание датчика.", "Schiebe den Farbsensor auf die Achse. Stecke den dünnen Hebel auf die Gegenseite und seinen Stift in den Sensorfuß."]
+      - plate: color-front-03
+        text: ["Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.", "Bruk gaffelen på A-siden med linsen fremover. Før 25 cm kabel over hjulet til inngang 3.", "Установите на вилку со стороны A линзой вперёд. Проведите кабель 25 см над колесом ко входу 3.", "Nutze die Gabel auf Seite A mit der Linse nach vorn. Führe 25 cm Kabel über das Rad zu Eingang 3."]
