@@ -1,9 +1,12 @@
 """Regression cases for the sensor-loop follow-up to PR #23. Offline only."""
 
+from hashlib import sha256
+from textwrap import indent
 from unittest import TestCase
 
+from examples.catalog import DEMOS
 from outcomes import Result
-from robot import brick_lesson
+from robot import Robot, brick_lesson, brick_method, command
 from studio import Lesson, from_python
 from studio.api import respond
 from tests.test_devices import simulate
@@ -74,6 +77,105 @@ class WaitAdvice(TestCase):
         steps = alert().steps()
         self.assertIn("Add a wait", steps[0])
         self.assertEqual(sum("Add a wait" in s for s in steps), 1)
+
+
+class TimedRobot(Robot):
+    @command
+    def flick(self):
+        self.motor("A", degrees=45)
+
+    @brick_method
+    def respond(self):
+        if self.pressed(2):
+            self.flick()
+        else:
+            self.beep()
+
+
+class RoundTiming(TestCase):
+    def test_catalogue_advice_and_images(self):
+        digest = sha256()
+        warned = []
+        for name, demo in sorted(DEMOS.items()):
+            lesson = demo.lesson()
+            digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
+            warned.extend(name for step in lesson.steps() if "Add a wait" in step)
+        # All 142 images at the reviewed commit 39e9aea, including motor loops.
+        self.assertEqual(digest.hexdigest(), "0102834df9bdedb88ecd3762cc32c7a095c04c7edc98563460c9dbc727105f28")
+        # key 4 in dinosaur can just display a prompt. A new key 9 in
+        # the remaining three can just change the LED. These really can poll.
+        self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])
+
+    def test_blocking_actions_and_fast_paths_agree_across_studio(self):
+        for body, limit, warn in (
+            ("robot.move('forward', .5, 'seconds')", 100, False),
+            ("robot.motor('A', 'clockwise', .1, 'rotations')", 100, False),
+            ("robot.motor_at('A', 45, 'degrees', 15)", 100, False),
+            ("robot.drive(.25, speed=20)", 100, False),
+            ("robot.drive(degrees=90, speed=20)", 100, False),
+            ("robot.steer(50, 1, 'rotations')", 100, False),
+            ("robot.tank(.25, 'seconds', 10, 20)", 100, False),
+            ("robot.beep(440, .5)", 500, False),
+            ("robot.note(69, .1)", 500, False),
+            ("robot.sound('click')", 500, False),
+            ("if robot.pressed(2):\n    robot.beep(440, .5)\nelse:\n    robot.wait(.1)", 500, False),
+            ("if robot.pressed(2):\n    robot.beep(440, .5)", 500, True),
+            ("for _ in range(1):\n    robot.move('forward', .5, 'seconds')", 100, False),
+            ("if robot.pressed(3):\n    robot.move('forward', .5, 'seconds')\n"
+             "while not robot.pressed(2):\n    robot.beep(440, .1)", 100, True),
+            ("level = robot.reflection(3)", 500, True),
+        ):
+            with self.subTest(body=body):
+                source = "while not robot.pressed(1):\n" + indent(body, "    ")
+                program = from_python(source)
+                preview = respond(dict(method="compile", program=program))
+                self.assertEqual(preview["untilLimits"][0]["limit"], limit)
+                for method in ("check", "simulate"):
+                    result = respond(dict(method=method, source=source, seconds=1))
+                    self.assertEqual(result.get("warnings", []), preview["warnings"])
+                self.assertEqual("Add a wait" in preview["steps"][0], warn)
+                self.assertEqual(bool(preview["warnings"]), warn)
+
+    def test_classroom_actions_and_nested_calls(self):
+        for body, warn in (
+            ("robot.image_for('smile', .2)", False),
+            ("robot.start_beep(440)", True),
+            ("robot.start_sound('click')", True),
+            ("robot.start_tank(10, 10)", True),
+            ("robot.wait(0)", True),
+            ("robot.wait(robot.reflection(3))", True),
+            ("robot.move('forward', robot.reflection(3), 'seconds')", True),
+            ("robot.beep(440, duration)", False),
+            ("duration = 0\nrobot.wait(duration)", True),
+            ("if robot.pressed(2):\n    robot.beep(440, .1)", True),
+            ("if robot.pressed(2):\n    robot.sound('click')\nelse:\n    robot.wait(.2)", False),
+        ):
+            with self.subTest(body=body):
+                source = """with robot.start():
+    while not robot.pressed(1):
+        robot.call('outer', .1)
+def outer(t):
+    robot.call('inner', t)
+def inner(duration):
+""" + indent(body, "    ")
+                for method in ("check", "simulate"):
+                    result = respond(dict(method=method, source=source, seconds=1, inputs={"reflection3": 1}))
+                    self.assertIsNone(result.get("issue"))
+                    self.assertEqual(bool(result.get("warnings")), warn)
+
+    def test_recorded_commands_and_continue(self):
+        @brick_lesson(robot=TimedRobot, max_iterations=500)
+        def lesson(r):
+            while not r.pressed():
+                r.respond()
+            while not r.pressed():
+                if r.pressed(2):
+                    continue
+                r.beep(440)
+        robot = lesson()
+        self.assertEqual(list(robot._loop_limits().values()), [100, 500])
+        self.assertEqual(["Add a wait" in robot.steps()[step-1]
+                          for step in robot._loop_limits()], [False, True])
 
 
 class NonMotorLoops(TestCase):

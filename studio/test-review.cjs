@@ -105,6 +105,41 @@ module.exports = async function review({page, click, methods}) {
     assert.match(await page.textContent('footer'),/500/);
     assert.equal(await page.isVisible('#warning'),false);
   }
+  await click('blocks');
+  // Let Blockly lay out the workspace, then change only the banner height.
+  const checkFit = async name => {
+    const [clipped, bin] = await page.evaluate(async () => {
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      const rect = s => document.querySelector(s).getBoundingClientRect();
+      return [rect('.blocklySvg').bottom - rect('#canvas').bottom,
+              rect('.blocklyTrash').bottom - rect('footer').top];
+    });
+    if (Math.abs(clipped) > 1 || bin > 1) failures.push({name,clipped,bin});
+  };
+  for (const [width,height] of [[1250,800],[800,1100],[390,780]]) {
+    await page.setViewportSize({width,height});
+    await page.evaluate(async () => {
+      const source = 'while not robot.pressed(1):\n    level = robot.reflection(3)';
+      editor.load((await send('convert',{source})).program);
+    });
+    await page.waitForSelector('#warning:visible');
+    await checkFit(width+' with advice');
+    const jumped = await page.evaluate(async () => {
+      const banner = $('warning');
+      let hidden = false;
+      const observer = new MutationObserver(() => { hidden ||= banner.hidden; });
+      observer.observe(banner,{attributes:true,attributeFilter:['hidden']});
+      editor.workspace.getTopBlocks()[0].moveBy(5,0);
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      observer.disconnect();
+      return hidden;
+    });
+    if (jumped) failures.push(width+' lost advice while moving a block');
+    await page.evaluate(async () => editor.load((await send('init')).program));
+    await page.waitForSelector('#warning',{state:'hidden'});
+    await checkFit(width+' after clearing advice');
+  }
+  await page.setViewportSize({width:1250,height:800});
   await page.evaluate(data => {
     localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
   },original);
