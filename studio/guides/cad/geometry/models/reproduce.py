@@ -10,7 +10,7 @@ from guides import HERE, MODELS, stages
 
 COUNTS = {
     "droidbot-jr": (13, 150),
-    "nxt-driving-base": (9, 71),
+    "nxt-driving-base": (9, 73),
     "simple-sugo": (10, 97),
     "sambot": (13, 140),
     "im-possible-too": (16, 231),

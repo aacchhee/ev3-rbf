@@ -4,12 +4,12 @@ Open the originals before the redraws. This branch holds **27 catalogue robots a
 
 ## Illustrated EV3Lessons builds
 
-Each manual starts from loose parts. The captions run in English, Norwegian Bokmål, Russian and German. The 128 stages link to original drawings or the digital source. Each drawing highlights the group being installed. Use the linked original for pin insertion, hidden connections and cable routing. The 139 drawings and 1,671 placements are static reconstructions for comparison. No physical build or motion test has been run.
+Each manual starts from loose parts. The captions run in English, Norwegian Bokmål, Russian and German. The 128 stages link to original drawings or the digital source. Each drawing highlights the group being installed. Use the linked original for pin insertion, hidden connections and cable routing. The 139 drawings and 1,673 placements are static reconstructions for comparison. No physical build or motion test has been run.
 
 | Manual | Stages | Placements | Evidence | Full view | Model | Source |
 |---|---:|---:|---|---|---|---|
 | [DroidBot Jr](droidbot-jr/BUILD.md) | 13 | 150 | [Originals and build notes](droidbot-jr/AUDIT.md) | [Picture](droidbot-jr/droidbot-jr-reference.png) | [LDraw](droidbot-jr/model.ldr) | [Generator](droidbot-jr/assemble.py) |
-| [NXT Driving Base](nxt-driving-base/BUILD.md) | 9 | 71 | [Originals and build notes](nxt-driving-base/AUDIT.md) | [Picture](nxt-driving-base/nxt-driving-base-reference.png) | [LDraw](nxt-driving-base/model.ldr) | [Generator](nxt-driving-base/assemble.py) |
+| [NXT Driving Base](nxt-driving-base/BUILD.md) | 9 | 73 | [Originals and build notes](nxt-driving-base/AUDIT.md) | [Picture](nxt-driving-base/nxt-driving-base-reference.png) | [LDraw](nxt-driving-base/model.ldr) | [Generator](nxt-driving-base/assemble.py) |
 | [Simple SuGo Bot](simple-sugo/BUILD.md) | 10 | 97 | [Originals and build notes](simple-sugo/AUDIT.md) | [Picture](simple-sugo/simple-sugo-reference.png) | [LDraw](simple-sugo/model.ldr) | [Generator](simple-sugo/assemble.py) |
 | [SamBot](sambot/BUILD.md) | 13 | 140 | [Originals and build notes](sambot/AUDIT.md) | [Picture](sambot/sambot-reference.png) | [LDraw](sambot/model.ldr) | [Generator](sambot/assemble.py) |
 | [I'm Possible Too](im-possible-too/BUILD.md) | 16 | 231 | [Originals and build notes](im-possible-too/AUDIT.md) | [Picture](im-possible-too/im-possible-too-reference.png) | [LDraw](im-possible-too/model.ldr) | [Generator](im-possible-too/assemble.py) |
