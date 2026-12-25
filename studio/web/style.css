@@ -22,11 +22,11 @@ nav { padding:10px 18px; border-bottom:1px solid var(--line); overflow:auto; fle
 #convert { color:var(--accent); border-color:#dad5fa; background:#f6f4ff }
 main { position:relative; display:flex; flex:1; min-height:0 }
 #workbench { flex:1; min-width:0; position:relative; background:#f6f8fc }
-#canvas,#code { position:absolute; inset:0; height:100%; width:100% }
+#canvas,#code,#pythonEditor { position:absolute; inset:0; height:100%; width:100% }
 #code { padding:26px; font:16px/1.7 Consolas,monospace; color:#daf6f2; border:none; background:#192540; tab-size:4; resize:none; outline:none }
 .history { position:absolute; right:16px; top:14px; display:flex; gap:5px }
 .history button,#close { width:40px; font-size:22px; padding:0 }
-#inspect,#close,#code:not([hidden]) + .history { display:none }
+#inspect,#close,#pythonEditor:not([hidden]) ~ .history,#code:not([hidden]) + .history { display:none }
 aside { flex-shrink:0; width:286px; border-left:1px solid var(--line); padding:18px; overflow:auto; background:white }
 .title { justify-content:space-between; margin-bottom:12px }
 aside .badge { font-size:10px; color:#45645d; background:#e0f6ef }
@@ -122,7 +122,8 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .tiny footer { max-height:calc(16vh / var(--size)) }
 dialog { max-width:calc(94vw / var(--size)) }
 footer { max-height:calc(20vh / var(--size)) }
-#language { max-width:140px }
+#language { max-width:140px; min-width:78px; color:white; background:#31415c; border:1px solid #52627b }
+.narrow #language { width:6rem; padding-inline:4px }
 #runtime { flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
 #runtime.ready { background:#8be6cf }
 #robotCommands { display:flex; gap:6px }

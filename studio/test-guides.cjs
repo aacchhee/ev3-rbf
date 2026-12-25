@@ -35,10 +35,9 @@ module.exports=async ({page,click})=>{
       assert.ok(await book.locator('.drawing img').evaluateAll(async images=>{
         await Promise.all(images.map(img=>img.decode()));
         return images.every(img=>{
-          const region=img.parentElement.getBoundingClientRect(),page=img.getBoundingClientRect();
-          return img.src.startsWith('data:image/png;') && img.naturalWidth===1701 && img.naturalHeight===2201 &&
-            region.width>0 && region.height>0 && page.left<=region.left+1 && page.top<=region.top+1 &&
-            page.right>=region.right-1 && page.bottom>=region.bottom-1;
+          const size=img.closest('.inventory')?640:img.closest('.insets')?900:1440;
+          return img.src.includes('illustrations/cad/') && Math.max(img.naturalWidth,img.naturalHeight)>=size &&
+            img.getBoundingClientRect().width>0 && img.getBoundingClientRect().height>0;
         });
       }),id+' step '+(i+1));
       assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
@@ -76,7 +75,9 @@ module.exports=async ({page,click})=>{
   await page.setViewportSize(oldSize);
   await book.locator('#find').fill('554');
   await book.locator('[data-id=fll-554]').click();
-  assert.equal(await book.locator('#workshop').isVisible(),false);
+  assert.equal(await book.locator('#workshop').isVisible(),true);
+  assert.equal(await book.locator('.chapter:visible .step:visible').count(),1);
+  assert.equal(await book.locator('#drawings img').count(),0);
   assert.match(await book.locator('#link').getAttribute('href'),/materials\/554-/);
   await book.locator('#list').click();
   await book.locator('#find').fill('enterprise');

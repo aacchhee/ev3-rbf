@@ -45,5 +45,6 @@ def render(project, source, files):
 if __name__ == "__main__":
     lessons = ROOT / "studio/guides/lessons"
     files = [p.relative_to(lessons) for p in lessons.rglob("*")
-             if p.suffix in {".yml", ".qmd", ".webp", ".png"}]
+             if p.suffix == ".qmd" or p.name == "_quarto.yml" or
+             (p.parent.name in {"enterprise", "discovery"} and p.name.startswith("page-"))]
     render(BUILD / "quarto-guides", lessons, files)

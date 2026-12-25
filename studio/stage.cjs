@@ -7,6 +7,14 @@ for (const dir of [dist, modules]) {
   fs.mkdirSync(dir, {recursive: true});
 }
 fs.cpSync('web', dist, {recursive: true});
+// One local script also works from file URLs inside the native apps.
+require('esbuild').buildSync({
+  entryPoints:['python-editor.js'], bundle:true, minify:true, format:'iife',
+  globalName:'PythonEditor', outfile:dist+'/python-editor.js',
+  loader:{'.ttf':'dataurl'},legalComments:'eof'
+});
+for(const file of ['LICENSE','ThirdPartyNotices.txt'])
+  fs.copyFileSync('node_modules/monaco-editor/'+file,dist+'/Monaco-'+file);
 const base = 'node_modules/blockly/';
 // Keep the licence with the vendored runtime in both build outputs.
 const apache = fs.readFileSync('node_modules/xml-name-validator/LICENSE.txt','utf8');

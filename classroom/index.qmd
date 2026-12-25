@@ -23,6 +23,10 @@ include-in-header:
 :::
 
 ```{=html}
+<select id="siteLanguage" aria-label="Language">
+<option value="en">English</option><option value="nb">Norsk bokmål</option>
+<option value="ru">Русский</option><option value="de">Deutsch</option>
+</select>
 <details id="credits"><summary aria-label="About Brick Studio">ⓘ</summary>
 <div><a href="https://github.com/aacchhee/ev3-rbf" id="sourceLabel">Brick Studio source</a> · <a href="./GPL-3.0.txt">GPL v3 or later</a><br>
 <a href="https://github.com/ChristophGaukel/ev3-python3">ev3_dc</a> 0.9.10.2 · Christoph Gaukel (<a href="./ev3-dc-notice.txt" id="changesLabel">changes</a>)<br>

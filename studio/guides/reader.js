@@ -12,6 +12,7 @@ const embedded = parent !== window && args.has('app');
 let book, selected, section, current = 1, image, scale = 100;
 function sourceFor(key,index) {
   if (sheets.has(key)) return sheets.get(key)[index].src;
+  if (supplements[key]?.pages) return 'illustrations/ev3lessons/'+key+'/'+(index+1)+'.webp';
   if (!book.file) return 'pictures/'+key+'/'+(index+1)+'.webp';
   return URL.createObjectURL(book.file.slice(...book.sections.get(key)[index],'image/webp'));
 }
@@ -41,30 +42,26 @@ function options(id,pairs,initial) {
 // of the same drawings. Only the authored guide can define captions or views.
 const courses = new Map(Array.from(document.querySelectorAll('#guideContent .course'),
   course=>[course.id.slice('guide-'.length),course]));
-const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]));
-const pagesFor = key=>sheets.get(key) || book?.sections.get(key);
-const hasPictures = key=>book?.keys.has(key) || sheets.has(key);
-const catalogue = items.slice().sort((a,b)=>Number(courses.has(b.id))-Number(courses.has(a.id)));
+const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]).filter(([,images])=>images.length));
+const bundled=new Map(Object.entries(supplements).filter(([,v])=>v.pages).map(([id,v])=>[id,Array(v.pages)]));
+const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(key);
+const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key);
+const catalogue = items.slice().sort((a,b)=>Number(sheets.has(b.id))-Number(sheets.has(a.id)) || Number(bundled.has(b.id))-Number(bundled.has(a.id)));
 const progress = new Map();
-function drawing(sheet,region,label,step) {
-  // Corners on an 850 x 1100 reference grid. Keep the printed proportions.
-  const [x,y,right,bottom] = region.split(' ').map(Number);
-  const w=right-x, h=bottom-y;
-  const area=node('span','');
-  area.className='cutout';
-  area.style.aspectRatio=w+' / '+h;
-  area.style.setProperty('--ratio',w/h);
-  const img=sheet.cloneNode();
-  img.alt='';
-  img.style.width=85000/w+'%';
-  img.style.left=-100*x/w+'%';
-  img.style.top=-100*y/h+'%';
-  area.append(img);
+// Captions and quantity labels stay as text even when a drawing is enlarged.
+function art(src,alt='') {
+  const img=node('img','');
+  img.alt=alt;
+  img.decoding='async';
+  img.src=src;
+  return img;
+}
+function drawing(area,label,step) {
   const button=node('button','');
   button.className='drawing';
   button.dataset.kind=label;
   const name=t(label)+' · '+t('step')+' '+step;
-  button.setAttribute('aria-label',t('magnify')+' · '+name);
+  button.setAttribute('aria-label',t('magnify')+' · '+name+' '+area.textContent);
   button.setAttribute('aria-haspopup','dialog');
   button.append(node('b',t(label)),area);
   button.onclick=()=>{
@@ -74,6 +71,62 @@ function drawing(sheet,region,label,step) {
     el('largeDrawing').showModal();
   };
   return button;
+}
+function assembly(step) {
+  const n=step.dataset.step, key=section+'-'+n;
+  const views=[];
+  const path='illustrations/cad/';
+  const inventory=pieces[section][n-1];
+  if (inventory) {
+    const list=node('span','');
+    list.className='inventory';
+    for (const entry of inventory.split(' ')) {
+      const [id,count='1']=entry.split(':');
+      const item=node('span',''), part=id.replace(/[gwrd]$/,'');
+      item.append(art(path+id+'.png'),node('strong',count+'× '),node('small',part));
+      list.append(item);
+    }
+    views.push(drawing(list,'parts',n));
+  }
+  const count=details[key] || 0;
+  if (count) {
+    const strip=node('span','');
+    strip.className='insets';
+    for(let i=1;i<=count;i++){
+      const pane=node('span','');
+      if (count>1) pane.append(node('strong',String(i)));
+      pane.append(art(path+key+'-d'+i+'.png',t('detail')+' '+i));
+      strip.append(pane);
+    }
+    views.push(drawing(strip,'detail',n));
+  }
+  const view=art(path+key+'.png',t('build')+' '+n);
+  view.className='plate';
+  views.push(drawing(view,'build',n));
+  return views;
+}
+function sourceLink(page) {
+  const url=guides.get(section);
+  el('link').href=url+(!args.has('native') && page && /\.pdf$/i.test(url)?'#page='+page:'');
+}
+function companionPage(page,open) {
+  const available=page>0 && page<=pagesFor(section)?.length;
+  const button=el('seePage');
+  button.textContent=available ? t('fullPage')+' '+page : el('link').textContent+(page?' · '+t('page')+' '+page:'');
+  button.onclick=available ? open : ()=>el('link').click();
+  if (!available) return [];
+  const thumb=node('button','');
+  thumb.className='sheetPreview';
+  const picture=art(sourceFor(section,page-1),t('page')+' '+page);
+  picture.onerror=()=>{picture.alt=t('unavailable');};
+  thumb.append(picture);
+  thumb.onclick=open;
+  return [thumb];
+}
+function clearPreview(){
+  const pic=el('drawings').querySelector('.sheetPreview img');
+  if (pic?.src.startsWith('blob:')) URL.revokeObjectURL(pic.src);
+  el('drawings').replaceChildren();
 }
 function setDetailZoom(big) {
   el('detailScroll').classList.toggle('big',big);
@@ -88,10 +141,21 @@ function showCourse() {
   el('toSteps').hidden = el('attribution').hidden = !course;
   if (!course) return;
   for (const item of courses.values()) item.hidden = item!==course;
+  const info=supplements[section];
+  el('credits').textContent=info ? info.credit[locale] : t('credits');
+  el('licence').hidden=!!info && !info.license;
+  el('cadSources').hidden=!models[section];
+  if (models[section]) {
+    el('description').href='https://ev3lessons.com/en/RobotDesigns.html#panel'+models[section][0];
+    el('originalPicture').href='https://ev3lessons.com/RobotDesigns/images/'+models[section][1];
+  }
+  el('description').textContent=t('description');
+  el('originalPicture').textContent=t('originalPicture');
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   const buttons = chapters.map((chapter,i)=>{
-    const button=node('button',(i+1)+' · '+t(chapter.dataset.tab));
+    const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
+    const button=node('button',(i+1)+' · '+title);
     button.onclick=()=>choose(steps.indexOf(chapter.querySelector('.step')),true);
     return button;
   });
@@ -116,11 +180,9 @@ function showCourse() {
     el('stepPrev').disabled=index===0;
     el('stepNext').disabled=index===steps.length-1;
     const page=Number(step.dataset.page);
-    const sheet=sheets.get(section)[page-1];
-    el('drawings').replaceChildren(...['parts','detail','build'].filter(key=>step.dataset[key])
-      .map(key=>drawing(sheet,step.dataset[key],key,step.dataset.step)));
-    el('seePage').textContent=t('fullPage')+' '+page;
-    el('seePage').onclick=()=>{
+    sourceLink(page);
+    clearPreview();
+    const openPage=()=>{
       el('workshop').hidden=true;
       el('reader').hidden=false;
       magnify(false);
@@ -128,14 +190,29 @@ function showCourse() {
       el('reader').scrollIntoView();
       el('toSteps').focus({preventScroll:true});
     };
+    if (pieces[section]) {
+      el('seePage').textContent=t('fullPage')+' '+page;
+      el('seePage').onclick=openPage;
+      el('drawings').append(...assembly(step));
+    } else if (models[section]) {
+      const suffix=models[section][3]?.[index]||'';
+      const view=art('illustrations/cad/'+section+suffix+'.png',el('title').textContent);
+      view.className='plate';
+      el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
+      el('seePage').textContent=t('original');
+      el('seePage').onclick=openPage;
+    } else el('drawings').append(...companionPage(page,openPage));
     el('toSteps').onclick=()=>{
       closeOverview();
       el('reader').hidden=true;
       el('workshop').hidden=false;
-      const start=steps.findIndex(s=>Number(s.dataset.page)===current);
+      let start=steps.findIndex(s=>Number(s.dataset.page)===current);
+      if (start<0) {
+        const prior=Math.max(0,...steps.map(s=>Number(s.dataset.page)).filter(n=>n<=current));
+        start=steps.findIndex(s=>Number(s.dataset.page)===prior);
+      }
       choose(page===current ? index : Math.max(start,0),true);
     };
-    if (!args.has('native')) el('link').href=guides.get(section)+'#page='+page;
     const next=steps[index+1];
     el('continue').textContent=(next ? t('nextStep') : t('wiring'))+' →';
     el('continue').onclick=()=>next ? choose(index+1,true) : el('wiring').focus();
@@ -161,13 +238,13 @@ function drawCards() {
     if (!term.every(w=>words.includes(w))) continue;
     const button = document.createElement('button');
     const ready = hasPictures(item.id);
-    const course = courses.has(item.id);
-    const chip = node('span',[course && t('guided'), ready && t('ready'),
+    const course = sheets.has(item.id);
+    const chip = node('span',[course ? t('guided') : t('companion'), ready && t(bundled.has(item.id) && /^https?:/.test(location.protocol) ? 'pages' : 'ready'),
       !ready && !course && t(item.kind)].filter(Boolean).join(' · '));
     if (course) button.classList.add('guided');
     if (ready) chip.className = 'ready';
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
-    if (pagesFor(item.id)) {
+    if (!bundled.has(item.id) && pagesFor(item.id)) {
       const cover=document.createElement('img');
       cover.loading='lazy';
       cover.alt='';
@@ -198,7 +275,7 @@ function show() {
   const p = selected.profiles.find(p=>p.id===el('variant').value);
   section = el('module').value;
   el('title').textContent = profileName(p);
-  el('credit').textContent = [...new Set([selected.group,courses.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,p.id])].join(' · ');
+  el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,p.id])].join(' · ');
   el('link').href = guides.get(section);
   el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');
   el('access').textContent = t(selected.kind);
@@ -226,7 +303,7 @@ function turn(n) {
   const pages = pagesFor(section);
   current = Math.min(pages.length,Math.max(1,Math.round(n)||1));
   closeOverview();
-  if (courses.has(section) && !args.has('native')) el('link').href=guides.get(section)+'#page='+current;
+  sourceLink(current);
   if (image) URL.revokeObjectURL(image);
   image = sourceFor(section,current-1);
   el('lens').classList.remove('wide');
@@ -367,6 +444,7 @@ if (args.has('native')) el('link').onclick=e=>{
 el('list').onclick=()=>{
   closeOverview();
   const key=selected.id;
+  clearPreview();
   selected=null;
   el('library').hidden=false;
   el('detail').hidden=true;
@@ -433,6 +511,7 @@ el('pack').onchange=async()=>{
   } catch { el('notice').textContent=t('error'); }
 };
 options('lang',Object.entries(languages),Object.keys(languages)[locale]);
+el('lang').hidden=parent!==window && !embedded;
 zoom(args.get('zoom'));
 if (typeof includedPages !== 'undefined') {
   const sections=new Map(Object.entries(includedPages).map(([key,count])=>[key,Array(count)]));

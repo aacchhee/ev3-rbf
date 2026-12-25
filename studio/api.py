@@ -23,6 +23,18 @@ def lesson(request):
     return Lesson(request["program"])
 
 
+def indentation_hint(tree, text):
+    """Check statement starts only. Continuations and multiline strings are data."""
+    lines = text.split("\n")
+    for statement in sorted((s for s in ast.walk(tree) if isinstance(s, ast.stmt)),
+                            key=lambda s: s.lineno):
+        line = lines[statement.lineno - 1]
+        prefix = line[:statement.col_offset]
+        if prefix.isspace() and ("\t" in prefix or len(prefix) % 4):
+            return statement.lineno
+    return None
+
+
 def respond(request, brick=None):
     method = request["method"]
     lang = request.get("lang", "en")
@@ -35,15 +47,18 @@ def respond(request, brick=None):
             text = request["source"]
             if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("The editor accepts up to 40,000 characters")
-            ast.parse(text)
+            tree = ast.parse(text)
             program = from_python(text)
-            return {"issue": None, "warnings": polling_warnings(program, lang)}
+            hint = indentation_hint(tree, text)
+            return {"issue": None, "warnings": polling_warnings(program, lang),
+                    **({"indent": hint} if hint else {})}
         except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
             syntax = isinstance(exc, SyntaxError)
             line = re.match(r"Line (\d+)", str(exc))
             return {"issue": dict(kind="syntax" if syntax else "unsupported",
                                   line=exc.lineno if syntax else int(line[1]) if line else None,
-                                  message=str(exc))}
+                                  message=str(exc)),
+                    **({"indent": exc.lineno} if isinstance(exc, IndentationError) else {})}
     if method == "battery":
         level = brick.battery.percentage
         if not 0 <= level <= 100:

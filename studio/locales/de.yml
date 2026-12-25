@@ -217,6 +217,7 @@ choices:
   log: "log"
 
 ui:
+  indent: "Rücke jede Ebene um vier Leerzeichen ein. Mische keine Tabulatoren und Leerzeichen."
   practice: "Übertragung testen"
   rehearsed: "Simulierter EV3 · {path} ({size} Bytes) offline kopiert, geprüft und simuliert"
   guides: "Bauanleitungen"

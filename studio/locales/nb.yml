@@ -217,6 +217,7 @@ choices:
   log: "log"
 
 ui:
+  indent: "Bruk fire mellomrom per innrykksnivå. Unngå å blande tabulatorer og mellomrom."
   practice: "Test overføring"
   rehearsed: "Simulert EV3 · kopiert, kontrollert og simulert {path} ({size} byte) uten nett"
   guides: "Byggeveiledninger"

@@ -67,6 +67,7 @@ function installZoom(editor) {
     if (!levels.includes(next)) return;
     const factor = next/scale;
     scale = next;
+    window.PythonEditor?.size(scale);
     document.documentElement.style.setProperty('--size',String(scale));
     $('smaller').disabled = scale === levels[0];
     $('larger').disabled = scale === levels.at(-1);

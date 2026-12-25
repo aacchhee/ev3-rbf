@@ -56,13 +56,13 @@ module.exports = async function review({page, click, methods}) {
   }
 
   await click('python');
-  await page.fill('#code','while not robot.pressed(1):\n    robot.wait(0.1)\nrobot.beep(523, 0.1)');
+  await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    robot.wait(0.1)\nrobot.beep(523, 0.1)');
   await page.evaluate(() => { $('limit').value = 60; });
   for (const language of ['nb','de','ru','en']) {
     await page.selectOption('#language',language);
     await page.waitForFunction(() => !busy);
     for (const [body,limit] of [['robot.wait(0.1)',500],['robot.move("forward",0.02,"seconds")',100]]) {
-      await page.fill('#code','while not robot.pressed(1):\n    '+body+'\nrobot.beep(523, 0.1)');
+      await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    '+body+'\nrobot.beep(523, 0.1)');
       await click('compile');
       const compiled = await page.textContent('footer');
       assert.ok(compiled.includes(await page.evaluate(limit => t('untilNotice',{step:1,limit}),limit)),compiled);
@@ -74,7 +74,7 @@ module.exports = async function review({page, click, methods}) {
       assert.ok(result.includes(String(limit)));
       if (language === 'en') assert.equal(result,'Loop limit hit ('+limit+')');
     }
-    await page.fill('#code','while not robot.pressed(1):\n    robot.wait(.01)\n'+
+    await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    robot.wait(.01)\n'+
       'while not robot.pressed(2):\n    robot.move("forward",.05,"seconds")');
     await click('compile');
     const preview = await page.textContent('footer');
@@ -83,7 +83,7 @@ module.exports = async function review({page, click, methods}) {
     }
     const keyword = {en:'Add a wait', nb:'vent', de:'Warte', ru:'ожид'}[language];
     const fast = 'while not robot.pressed(1):\n    level = robot.reflection(3)\nrobot.beep(523,.1)';
-    await page.fill('#code',fast);
+    await require('./type-python.cjs')(page,fast);
     await page.waitForFunction(word => !$('warning').hidden &&
       $('warning').textContent.toLowerCase().includes(word.toLowerCase()),keyword);
     const advice = await page.textContent('#warning');
@@ -101,7 +101,7 @@ module.exports = async function review({page, click, methods}) {
     assert.ok(await page.isVisible('#warning'));
     assert.ok((await page.textContent('#warning')).includes(advice));
     await click('python');
-    await page.fill('#code','n = 0\nwhile not robot.pressed(1):\n    n += 1\n    robot.led("red")\n    robot.beep(440,.05)\n    robot.wait(.1)');
+    await require('./type-python.cjs')(page,'n = 0\nwhile not robot.pressed(1):\n    n += 1\n    robot.led("red")\n    robot.beep(440,.05)\n    robot.wait(.1)');
     await click('compile');
     assert.match(await page.textContent('footer'),/500/);
     assert.equal(await page.isVisible('#warning'),false);

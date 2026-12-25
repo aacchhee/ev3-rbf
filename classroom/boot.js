@@ -1,6 +1,7 @@
 'use strict';
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
+  if (tabs) tabs.after(siteLanguage);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
@@ -17,10 +18,18 @@ const labels={
   ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Авторы инструкций с рисунками'],
   de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Illustrierte Anleitungen von']
 };
+const siteLanguage=document.getElementById('siteLanguage');
+siteLanguage.onchange=()=>{
+  setLanguage(siteLanguage.value);
+  try { localStorage.setItem('lesson-language',current); } catch {}
+  for (const frame of [editorFrame,guideFrame])
+    frame.contentWindow.postMessage({studioLanguage:current},location.origin);
+};
 let current='en';
 function setLanguage(id) {
   if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
-  current=document.documentElement.lang=id;
+  siteLanguage.value=current=document.documentElement.lang=id;
+  siteLanguage.setAttribute('aria-label',{en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id]);
   const [guides,about,...links]=labels[id];
   document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
   document.querySelector('#credits summary').setAttribute('aria-label',about);

@@ -114,7 +114,10 @@ window.browserStudio = true;
     return invoke(raw);
   }
   // The Quarto page already has the same guide as a top-level tab.
-  if (parent!==window) document.getElementById('guides').hidden=true;
+  if (parent!==window) {
+    document.getElementById('guides').hidden=true;
+    document.getElementById('language').hidden=true;
+  }
   window.pywebview={api:{request}};
   window.addEventListener('pagehide',release);
   navigator.serial?.addEventListener('disconnect',event=>{if (event.target===serial?.port) release();});

@@ -1,7 +1,7 @@
 // Orthographic software renderer for static LDraw teaching plates.
 const fs=require('node:fs'),path=require('node:path'),z=require('node:zlib');
-const source=require('../../../build/cad.json');
-const palette={0:'303c49',1:'1662c8',2:'00a06c',4:'d32222',7:'a2a6af',14:'ffc929',15:'edf1f4',16:'adb5bd',19:'cab680',25:'fc9637',28:'92ad55',47:'dee8ee',71:'abb3bd',72:'69737e',80:'999fa5',135:'a5acb6',179:'adb4bc',256:'252c34',32:'19272d',324:'d95930',494:'c4c5c6',334:'cba254'};
+const source=require(process.env.EV3_CAD_SOURCE || '../../../build/cad.json');
+const palette={0:'303c49',1:'1662c8',2:'00a06c',4:'d32222',7:'a2a6af',14:'ffc929',15:'edf1f4',16:'adb5bd',19:'cab680',25:'fc9637',28:'92ad55',47:'dee8ee',71:'abb3bd',72:'69737e',80:'999fa5',135:'a5acb6',179:'adb4bc',256:'252c34',32:'19272d',324:'d95930',494:'c4c5c6',334:'cba254',10:'99c9b7',8:'535866',151:'d8dce2'};
 const identity=[1,0,0,0,1,0,0,0,1];
 function dot(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2]}
 const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];

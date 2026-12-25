@@ -164,12 +164,12 @@ const server=http.createServer((req,res)=>{
     assert.deepEqual(fs.readFileSync(await saved.path()),file);
     await click('convert');
     const book=page.frameLocator('#buildFrame');
-    await editor.locator('#language').selectOption('de');
+    await page.locator('#siteLanguage').selectOption('de');
     await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
     await book.locator('[data-id=enterprise]').click();
     await book.locator('#chapters button').nth(1).click();
     assert.match(await book.locator('.step:visible').innerText(),/Motorbuchse/);
-    await book.locator('#lang').selectOption('ru');
+    await page.locator('#siteLanguage').selectOption('ru');
     await page.locator('.nav-link').filter({hasText:'Инструкции'}).waitFor();
     await app.waitForFunction(()=>!busy && language==='ru');
     assert.match(await book.locator('.step:visible').innerText(),/балку/);
@@ -177,10 +177,10 @@ const server=http.createServer((req,res)=>{
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
     await click('python');
     assert.equal(await editor.locator('#code').inputValue(),sample);
-    await editor.locator('#language').selectOption('nb');
+    await page.locator('#siteLanguage').selectOption('nb');
     await page.locator('.nav-link').filter({hasText:'Byggeveiledninger'}).click();
     assert.match(await book.locator('.step:visible').innerText(),/bjelke/);
-    await book.locator('#lang').selectOption('en');
+    await page.locator('#siteLanguage').selectOption('en');
     await app.waitForFunction(()=>!busy && language==='en');
     await book.locator('#chapters button').first().click();
     await book.locator('#list').click();
@@ -204,7 +204,7 @@ const server=http.createServer((req,res)=>{
     await book.locator('#chapters button').last().click();
     const image=book.locator('.drawing[data-kind=build] img');
     await image.evaluate(img=>img.decode());
-    assert.equal(await image.evaluate(img=>img.naturalWidth),1701);
+    assert.equal(await image.evaluate(img=>Math.max(img.naturalWidth,img.naturalHeight)),1440);
     await book.locator('#seePage').click();
     assert.equal(await book.locator('#page').inputValue(),'8');
     assert.deepEqual(unexpected,[]);

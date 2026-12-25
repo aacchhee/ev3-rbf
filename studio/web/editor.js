@@ -59,6 +59,7 @@ function switchTo(py) {
   }
   $('palette').hidden = py;
   $('code').hidden = !py;
+  window.PythonEditor?.display(py,t('code'));
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
   $('convert').textContent = t(py ? 'toBlocks' : 'toCode');
@@ -88,8 +89,13 @@ let pendingCheck, revision = 0;
 async function checkSource() {
   const ticket = ++revision;
   const source = $('code').value;
-  const {issue,warnings} = await send('check',{source});
-  if (ticket === revision && python && source === $('code').value) warning(issue,warnings);
+  const {issue,warnings=[],indent} = await send('check',{source});
+  if (ticket === revision && python && source === $('code').value) {
+    const help=t('indent');
+    window.PythonEditor?.annotate(issue,indent,help);
+    if (indent) warnings.unshift(t('line',{number:indent})+' · '+help);
+    warning(issue,warnings);
+  }
   return issue;
 }
 function scheduleCheck() {

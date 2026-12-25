@@ -143,7 +143,7 @@ endeavour:
         - page: 1
           text: ["Align the two large motors under the brick. Fit the wheels on the outside and the ball caster at the rear.", "Rett inn begge store motorer under klossen. Monter hjulene utvendig og kulehjulet bak.", "Выровняйте большие моторы под блоком. Поставьте колёса снаружи, шаровую опору сзади.", "Richte die großen Motoren unter dem Stein aus. Setze die Räder außen und die Kugelrolle hinten ein."]
         - page: 1
-          text: ["Set the EV3 above the frames with its numbered sockets facing the sensors.", "Sett EV3-klossen over rammene med de nummererte portene mot sensorene.", "Установите EV3 над рамами пронумерованными портами к датчикам.", "Setze den EV3 über die Rahmen. Die nummerierten Anschlüsse zeigen zu den Sensoren."]
+          text: ["Set the EV3 above the frames with its motor sockets facing the sensors.", "Sett EV3-klossen over rammene med motorportene mot sensorene.", "Установите EV3 над рамами моторными портами к датчикам.", "Setze den EV3 über die Rahmen. Die Motoranschlüsse zeigen zu den Sensoren."]
     - title: ["Front modules", "Frontmoduler", "Передние модули", "Frontmodule"]
       steps:
         - page: 1
@@ -375,7 +375,7 @@ triple-torque:
     - title: ["Geared drive", "Drift med gir", "Привод с редуктором", "Getriebeantrieb"]
       steps:
         - page: 1
-          text: ["The picture shows the finished robot. In LXF steps 1–5 join the first colour sensor and its bracket to a large motor.", "Bildet viser den ferdige roboten. I LXF-trinn 1–5 festes den første fargesensoren med brakett til en stor motor.", "На рисунке готовый робот. В шагах LXF 1–5 прикрепите первый датчик цвета с кронштейном к большому мотору.", "Das Bild zeigt den fertigen Roboter. Montiere in den LXF-Schritten 1–5 den ersten Farbsensor mit Halter an einem großen Motor."]
+          text: ["In LXF steps 1–5 join the first colour sensor and its bracket to a large motor.", "I LXF-trinn 1–5 festes den første fargesensoren med brakett til en stor motor.", "В шагах LXF 1–5 прикрепите первый датчик цвета с кронштейном к большому мотору.", "Montiere in den LXF-Schritten 1–5 den ersten Farbsensor mit Halter an einem großen Motor."]
         - page: 1
           text: ["In steps 6–11 assemble the wheel and 36-tooth gear. Mesh it with the 12-tooth pinion on the motor.", "I trinn 6–11 monterer du hjulet og tannhjulet med 36 tenner. La det gripe inn i motorens 12-tannshjul.", "В шагах 6–11 соберите колесо и шестерню на 36 зубьев. Введите её в зацепление с 12-зубой шестернёй мотора.", "Montiere in den Schritten 6–11 das Rad und das Zahnrad mit 36 Zähnen. Lass es in das Motorritzel mit 12 Zähnen greifen."]
         - page: 1
@@ -463,7 +463,7 @@ flipper-sumo:
         - page: 1
           text: ["Fit the last two tyres in substeps 34–35. Each side has two tyres side by side.", "Monter de siste to dekkene i deltrinn 34–35. På hver side sitter to dekk ved siden av hverandre.", "Установите последние два колеса в подшагах 34–35. На каждой стороне стоят две шины рядом.", "Montiere die letzten beiden Reifen in den Teilschritten 34–35. Auf jeder Seite sitzen zwei Reifen nebeneinander."]
         - page: 1
-          text: ["Fit the infrared sensor on top in substep 42. The red axles in 43–44 are optional mounts for SumoEyes.", "Monter IR-sensoren øverst i deltrinn 42. De røde akslene i 43–44 er valgfrie fester til SumoEyes.", "Установите ИК-датчик сверху в подшаге 42. Красные оси в 43–44 служат дополнительными креплениями для SumoEyes.", "Montiere in Teilschritt 42 den Infrarotsensor oben. Die roten Achsen in 43–44 sind optionale Halter für SumoEyes."]
+          text: ["Fit the infrared sensor on top in substep 42. The red axles in 43–44 are optional mounts for SumoEyes. This lesson uses inputs 3 and 4. The original model shows 2 and 4.", "Monter IR-sensoren øverst i deltrinn 42. De røde akslene i 43–44 er valgfrie fester til SumoEyes. Denne leksjonen bruker inngang 3 og 4. Originalmodellen viser 2 og 4.", "Установите ИК-датчик сверху в подшаге 42. Красные оси в 43–44 служат дополнительными креплениями для SumoEyes. В этом уроке используйте входы 3 и 4. На исходной модели показаны 2 и 4.", "Montiere in Teilschritt 42 den Infrarotsensor oben. Die roten Achsen in 43–44 sind optionale Halter für SumoEyes. Diese Lektion nutzt die Eingänge 3 und 4. Das Originalmodell zeigt 2 und 4."]
 
 quadcopter:
   credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]

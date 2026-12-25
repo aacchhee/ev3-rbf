@@ -3,6 +3,7 @@
 from argparse import ArgumentParser
 import json
 from pathlib import Path
+import shutil
 import struct
 
 from .collect import MAGIC, HERE, publications
@@ -34,6 +35,9 @@ def publish(book, target, reader):
             counts[key] = len(sizes)
         if stream.read(1) or not counts:
             raise ValueError("Unexpected data")
+    art = reader.with_name("illustrations")
+    if art.is_dir():
+        shutil.copytree(art, target / "illustrations", dirs_exist_ok=True)
     html = reader.read_text(encoding="utf-8")
     data = "const includedPages=" + json.dumps(counts) + ";"
     html = html.replace("<script>", "<script>" + data, 1)

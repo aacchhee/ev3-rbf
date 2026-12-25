@@ -130,3 +130,34 @@ h2{font-size:1.2rem;margin:0}
 #lesson{margin-bottom:0;font-family:monospace}
 @media(max-width:580px){header,main{padding:.7rem}header strong{order:-1;width:100%}#reader .bar{position:static}}
 @media(max-height:520px){#reader .bar{position:static}}
+
+/* The count is text, and each part occupies its own fixed-aspect cell. */
+#drawings button{min-width:0;width:100%}
+.inventory,.insets{display:grid;align-self:center;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,6rem),1fr))}
+.inventory img,.insets img,.plate,.sheetPreview img{display:block;width:100%;object-fit:contain;margin:auto}
+.inventory img{height:5.6rem;margin-bottom:.25rem}
+.inventory small{font-variant-numeric:tabular-nums;color:#435b79}
+.inventory>span,.insets>span{min-width:0}
+.insets>span{position:relative}
+.insets strong{position:absolute;left:0;top:0;background:#eef2fb;padding:.1rem .35rem;border-radius:.4rem}
+.insets img{height:8rem}
+.insets:has(>:only-child) img{height:auto;max-height:17rem}
+.plate{max-height:29rem;align-self:center}
+.sheetPreview{grid-column:1/-1;cursor:zoom-in}
+.sheetPreview img{max-height:70vh}
+#detailScroll .plate{max-height:70dvh}
+#detailScroll :is(.inventory,.insets){grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));text-align:center}
+#detailScroll :is(.inventory,.insets) img{height:14rem}
+#detailScroll.big .plate{max-height:none;width:190%}
+#detailScroll.big :is(.inventory,.insets){grid-template-columns:1fr;font-size:1.3rem}
+#detailScroll.big :is(.inventory,.insets) img{height:auto;max-height:none}
+@media(min-height:34rem) and (min-width:44rem){
+  header{position:sticky;top:0;z-index:4}
+  html{scroll-padding-top:5.4rem}
+}
+@media(max-width:650px){
+  #drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr)}
+  #drawings .drawing{grid-column:1/-1}
+  .inventory{grid-template-columns:repeat(auto-fit,minmax(min(100%,5rem),1fr))}
+  .inventory img{height:4.4rem}
+}

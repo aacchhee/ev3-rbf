@@ -217,6 +217,7 @@ choices:
   log: "log"
 
 ui:
+  indent: "Indent each new level by four spaces. Avoid mixing tabs and spaces."
   practice: "Test transfer"
   rehearsed: "Simulated EV3 · copied, verified and traced {path} ({size} bytes) offline"
   guides: "Build guides"

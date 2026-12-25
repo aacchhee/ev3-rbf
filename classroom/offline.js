@@ -15,6 +15,14 @@ async function localAsset(request) {
     return fetch(request);
   const url=new URL(request.url);
   if (url.pathname.endsWith('/')) url.pathname+='index.html';
-  const hit=await (await caches.open(key)).match(url.href,{ignoreSearch:true});
-  return hit || fetch(request);
+  const cache=await caches.open(key);
+  const hit=await cache.match(url.href,{ignoreSearch:true});
+  if (hit) return hit;
+  const response=await fetch(request);
+  const directory=new URL('editor/illustrations/ev3lessons/',self.registration.scope);
+  if (response.ok && url.href.startsWith(directory.href) && url.pathname.endsWith('.webp') &&
+      response.headers.get('Content-Type')?.startsWith('image/webp')) {
+    try {await cache.put(url.href,response.clone());} catch {} // Storage pressure must not block reading.
+  }
+  return response;
 }

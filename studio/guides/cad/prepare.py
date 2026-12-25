@@ -35,7 +35,7 @@ def read_robot(name):
     return rows
 
 
-def geometry(ids):
+def geometry(ids, *, prefix=""):
     sources = {}
     authors = defaultdict(set)
     with ZipFile(source("ldraw-library.zip")) as archive:
@@ -56,8 +56,8 @@ def geometry(ids):
 
         for part in sorted(ids):
             visit(part + ".dat")
-    (BUILD / "cad.json").write_text(json.dumps(sources), encoding="utf8")
-    (BUILD / "cad-credits.json").write_text(json.dumps({k: sorted(v) for k, v in authors.items()}), encoding="utf8")
+    (BUILD / f"{prefix}cad.json").write_text(json.dumps(sources), encoding="utf8")
+    (BUILD / f"{prefix}cad-credits.json").write_text(json.dumps({k: sorted(v) for k, v in authors.items()}), encoding="utf8")
 
 
 if __name__ == "__main__":

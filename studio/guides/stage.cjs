@@ -15,18 +15,34 @@ module.exports = function stage(dist) {
   // Render the guide content once. Quarto embeds each sheet once for offline use.
   const python = ['../.venv/Scripts/python.exe','../.venv/bin/python'].find(s=>fs.existsSync(s))
     || (process.platform==='win32' ? 'python' : 'python3');
-  execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const dir = '../build/quarto-guides/';
+  const supplements = require('./catalogue.cjs')(get,urls,dir,dist);
+  execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const html = fs.readFileSync(dir+'guides.html','utf8');
   const parts = html.match(/^([\s\S]*?)<\/head>\s*<body>([\s\S]*?)<\/body>\s*<\/html>\s*$/);
   assert.ok(parts, 'Unexpected Quarto layout');
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
-  const courses = [...parts[2].matchAll(/<div id="guide-([\w-]+)" class="course"/g)].map(m=>m[1]);
+  const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  for (const id of courses) assert.ok(items.some(item=>item.id===id),id);
-  const data = JSON.stringify({items,labels}).replaceAll('<','\\u003c');
+  assert.deepEqual(courses.sort(),Object.keys(urls).sort());
+  const pieces=require('./cad/step-parts.json'), details={};
+  for (const id of Object.keys(pieces)) {
+    for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
+      details[id+'-'+n]=Math.max(1,views.length-1);
+  }
+  execFileSync(process.execPath,['guides/cad/inventory.cjs','--check'],{stdio:'inherit'});
+  const models=require('./cad/models.json');
+  for (const [id,[,,folder,sequence=['']]] of Object.entries(models)) {
+    if (!folder) continue;
+    for (const suffix of sequence) {
+      const src='guides/lessons/cad-'+folder+'/'+id+suffix+'.png';
+      assert.ok(fs.statSync(src).size>0);
+      fs.copyFileSync(src,dist+'/illustrations/cad/'+id+suffix+'.png');
+    }
+  }
+  const data = JSON.stringify({items,labels,supplements,pieces,details,models}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

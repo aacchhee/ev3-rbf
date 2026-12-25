@@ -65,6 +65,7 @@ function warning(issue, advice=[]) {
   }
   const heading = issue.line ? t('line',{number:issue.line})+' · ' : '';
   el.append(heading+t(issue.kind === 'syntax' ? 'syntax' : 'unsupported'));
+  if (advice.length) el.append(' · '+advice.join(' '));
   const detail = document.createElement('details'), summary = document.createElement('summary');
   summary.textContent = t('details');
   detail.append(summary,issue.message);
