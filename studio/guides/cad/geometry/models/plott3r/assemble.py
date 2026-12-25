@@ -145,7 +145,7 @@ bar(5, 60, 60, 140, 'zyX')
 bar(9, 120, 80, 140, 'zyX')
 for x in (40, 100):
     pin(x, 60, 140, 'yxZ', 6558)
-pin(160, 100, 140, 'Yxz', 32054)
+pin(160, 80, 140, 'Yxz', 32054)
 for s in sides:
     bar(5, 60*s, -40, 160, 'yzx')
     for x in (20, 60):
@@ -181,26 +181,26 @@ stage(18, 21,
 
 def bridge(z):
     bar(11, 0, -100, z, 'zyX', red)
+    d = 1 if z > 0 else -1
     for s in sides:
-        put(48989, grey, 100*s, -80, z+20, 'xyz')
-    for offset in (0, 40):
-        bar(3, 120, -80, z+offset, 'zxy')
-        pin(110, -80, z+offset)
-    if z<0:
-        pin(-100, -90, z, 'Yxz')
+        put(48989, grey, 100*s, -80, z+20*d, 'xZy')
+    for offset in (0, 40*d):
+        bar(3, -120, -80, z+offset, 'zxy')
+        pin(-110, -80, z+offset)
+    if z>0:
+        pin(100, -90, 60, 'Yxz')
     else:
-        bar(2, -120, -70, z, 'zxy')
-        bar(2, -120, -70, z+40, 'zxy')
-        for offset in (0, 40):
-            pin(-110, -80, z+offset, 'XyZ', 43093)
+        for offset in (0, -40):
+            bar(2, 120, -70, z+offset, 'zxy')
+            pin(110, -80, z+offset, 'xyz', 43093)
 
 
-bridge(-40)
+bridge(40)
 stage(22, 23,
-      "Seat the first red crossbeam on two grey four-pin blocks. Keep the two 3-hole vertical stops on the geared side.",
-      "Sett den første røde tverrbjelken på to grå firepinners blokker. Begge loddrette 3-hulls stoppere skal være på tannhjulsiden.",
-      "Поставьте первую красную поперечину на два серых блока с четырьмя штифтами. Обе вертикальные балки на 3 отверстия оставьте со стороны шестерён.",
-      "Setze den ersten roten Querträger auf zwei graue Vierstift-Verbinder. Lasse beide senkrechten 3er-Anschläge auf der Zahnradseite.", drive)
+      "Seat the first red crossbeam on two grey four-pin blocks. Keep the two 3-hole vertical stops opposite the medium motor.",
+      "Sett den første røde tverrbjelken på to grå firepinners blokker. Begge loddrette 3-hulls stoppere skal være på motsatt side av den mellomstore motoren.",
+      "Поставьте первую красную поперечину на два серых блока с четырьмя штифтами. Обе вертикальные балки на 3 отверстия оставьте на стороне напротив среднего мотора.",
+      "Setze den ersten roten Querträger auf zwei graue Vierstift-Verbinder. Lasse beide senkrechten 3er-Anschläge gegenüber dem mittleren Motor.", drive)
 bar(9, 0, -80, 0, 'yzx')
 for s in sides:
     for x in (60, 80):
@@ -208,7 +208,7 @@ for s in sides:
     for z in (-20, 20):
         put(42003, red, 80*s, -80, z, 'Yxz' if s<0 else 'yxZ')
         pin(100*s, -70, z, 'Yxz', 43093)
-bridge(40)
+bridge(-40)
 stage(24, 27,
       "Centre the black tie with four red end fittings. Add the second red crossbeam parallel to the first, with the short black guides outside.",
       "Sentrer den svarte bjelken med fire røde endestykker. Sett neste røde tverrbjelke parallelt med den første med korte svarte føringer utvendig.",
@@ -272,48 +272,50 @@ stage(37, 37,
       "Skjøt de to 9-hullsbjelkene med en kort bjelke på midten. Fest broen over begge motorene like over kontaktene.",
       "Соедините две балки на 9 отверстий короткой накладкой в центре. Закрепите перемычку над разъёмами обоих моторов.",
       "Verbinde beide 9er-Träger mittig mit dem kurzen Überlappungsstück. Stecke die Brücke über den Buchsen auf beide Motoren.", back)
-put(99455, white, 180, -20, 60, 'XYz')
-put(32062, red, 180, -20, 60, 'zyX')
-put(6589, tan, 180, -20, 52, 'XyZ')
+# pp. 38–40. The 9L rails flank the motor and the 5L rails flank the grey block.
+put(99455, white, 200, -40, 70, 'XYz')
+put(32062, red, 200, -40, 70, 'zyX')
+put(6589, tan, 200, -40, 60, 'XyZ')
 for s in sides:
-    for y in (-40, 0):
-        pin(210 if s>0 else 150, y, 70)
-    bar(9, 180+s*40, -60, 30)
-    bar(5, 180+s*20, -60, 0)
-    for z in (-40, 0):
-        pin(180+s*30, -60, z)
-    pin(180+s*30, -60, 130)
-put(48989, grey, 180, -60, 0, 'yzx')
-pin(180, -70, 20, 'yxZ')
+    for y in (-60, -20):
+        pin(200+s*30, y, 80)
+    bar(9, 200+s*40, -80, 80)
+    bar(5, 200+s*20, -80, 40)
+    for z in (0, 80):
+        pin(200+s*30, -80, z)
+# Only one rear upper pin. The other side takes the stopped axle on p. 39.
+pin(230, -80, 140)
+put(48989, grey, 200, -80, 40, 'yzx')
+pin(200, -90, 60, 'yxZ')
 stage(38, 38,
-      "Insert the red axle and tan bevel into the medium motor. Sandwich the grey spacer between the pairs of short and long black rails.",
-      "Sett den røde akselen og det beige vinkelhjulet i den mellomstore motoren. Legg den grå klossen mellom parene av korte og lange svarte skinner.",
-      "Вставьте красную ось и бежевую коническую шестерню в средний мотор. Установите серую распорку между парами коротких и длинных чёрных балок.",
-      "Setze die rote Achse mit dem beigen Kegelrad in den mittleren Motor. Lege das graue Zwischenstück zwischen die kurzen und langen schwarzen Schienen.", drive)
-put(87083, dark, 200, -60, 110)
-put(48989, grey, 240, -60, 40, 'yzx')
-pin(240, -70, 40, 'yxZ')
-bar(5, 260, -60, 40)
-for z in (0, 80):
-    pin(270, -60, z)
-put(87083, dark, 180, -70, 0, 'Yxz')
-put(32498, black, 180, -40, 0, 'xZy')
-put(32269, black, 180, -80, 0, 'xZy')
-put(32140, black, 180, -120, 0, 'zyX')
-put(6628, black, 120, -130, 20, 'yxZ')
-put(64179, grey, 180, 10, 130, 'xZy')
+      "Set aside ten black friction pins. Insert the red axle and tan bevel into the medium motor. Sandwich the grey spacer between the pairs of short and long black rails.",
+      "Legg klar ti svarte friksjonspinner. Sett den røde akselen og det beige vinkelhjulet i den mellomstore motoren. Legg den grå klossen mellom parene av korte og lange svarte skinner.",
+      "Подготовьте десять чёрных штифтов с трением. Вставьте красную ось и бежевую коническую шестерню в средний мотор. Установите серую распорку между парами коротких и длинных чёрных балок.",
+      "Lege zehn schwarze Reibungsstifte bereit. Setze die rote Achse mit dem beigen Kegelrad in den mittleren Motor. Lege das graue Zwischenstück zwischen die kurzen und langen schwarzen Schienen.", drive)
+put(87083, dark, 180, -80, 100, 'XyZ')
+put(48989, grey, 140, -80, 40, 'yzx')
+pin(140, -90, 60, 'yxZ')
+bar(5, 120, -80, 40)
+for z in (40, 80):
+    pin(110, -80, z)
+put(87083, dark, 200, -110, 20, 'Yxz')
+put(32498, black, 200, -60, 20, 'xZy')
+put(32269, black, 200, -110, 20, 'xZy')
+put(32140, black, 200, -140, 20, 'zyX')
+put(6628, black, 140, -150, 40, 'yxZ')
+put(64179, grey, 160, 0, 120, 'zxy')
 stage(39, 42,
-      "Stack the large and small gears on the upright stop axle with the crank on top. Fit the small frame below the motor and seat this unit between the red locking pins.",
-      "Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene.",
-      "Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами.",
-      "Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte.", drive)
-for s in sides:
-    bar(9, 0, -100, s*80, 'zyX')
+      "Stack the large and small gears on the upright stop axle with the crank on top. Fit a black ball pin in the short arm of the crank. Fit the small frame below the motor and seat this unit between the red locking pins.",
+      "Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Sett en svart kulepinne i den korte sveivarmen. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene.",
+      "Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Вставьте чёрный шаровой штифт в короткое плечо кривошипа. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами.",
+      "Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Setze einen schwarzen Kugelstift in den kurzen Kurbelarm. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte.", drive)
+# The three upward pins are at x=100, 140 and 200. The opposite view adds no beam.
+bar(9, 120, -100, 60, 'zyX')
 stage(43, 45,
-      "Add a horizontal 9-hole beam ahead of and behind the red guides. Check from above that neither crosses the paper opening.",
-      "Monter en vannrett 9-hullsbjelke foran og bak de røde føringene. Se ovenfra at åpningen til papiret er fri.",
-      "Установите по горизонтальной балке на 9 отверстий спереди и сзади красных направляющих. Сверху проверьте, что проход для бумаги свободен.",
-      "Setze vor und hinter die roten Führungen je einen waagerechten 9er-Träger. Prüfe von oben, ob der Papierweg frei bleibt.", above)
+      "Press one black 9-hole beam onto the three upright pins beside the medium motor. Turn the printer around and press in the two red locking pins.",
+      "Trykk én svart 9-hullsbjelke på de tre loddrette pinnene ved den mellomstore motoren. Snu skriveren og trykk inn de to røde låsepinnene.",
+      "Наденьте одну чёрную балку на 9 отверстий на три вертикальных штифта у среднего мотора. Разверните принтер и вдавите два красных фиксатора.",
+      "Drücke einen schwarzen 9er-Träger auf die drei senkrechten Stifte am mittleren Motor. Drehe den Drucker um und drücke die zwei roten Sicherungsstifte hinein.", above)
 for y,z in ((-100, 80), (-180, 240)):
     put(32034, red, 0, y, z, 'zyX')
     for s in sides:
@@ -343,20 +345,20 @@ stage(49, 49,
       "Для каретки зажмите две Т-балки между параллельными балками на 13 отверстий. Поставьте четыре красных блока отверстиями под оси вниз, чёрными штифтами вверх.",
       "Setze für den Schlitten zwei T-Träger zwischen parallele 13er-Träger. Montiere vier rote Blöcke mit Achslöchern nach unten. Die schwarzen Stifte zeigen nach oben.", back)
 for s in sides:
-    put(55013, dark, 20, -140, s*40)
+    put(55013, dark, 20, -140, s*20)
     for x in (-40, 40):
-        put(41678, red, x, -140, s*40, 'xyz' if s>0 else 'XyZ')
+        put(41678, red, x-10, -140, s*20, 'xYZ' if s>0 else 'xyz')
     put(92907, grey, s*40, -200, 0, 'Zyx' if s>0 else 'zyX')
     put(32073, grey, 20*s, -220, 0, 'zyX')
-    put(32184, red, 80, -140, 20*s, 'xyz')
+    put(32184, red, 80+10*s, -140, 0, 'xZy')
     put(32184, red, 0, -220, 40*s, 'zxy')
-put(6628, black, 40, -150, -40, 'Yxz')
-put(32005, black, 40, -140, -40, (.6,0,.8,0,1,0,-.8,0,.6))
+put(6628, black, 40, -150, 40, 'yxZ')
+put(32005, black, 40, -160, 40, 'Zyx')
 stage(50, 52,
-      "Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Insert a marker point down, place the carriage on the guides and clip its link to the crank.",
-      "Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven.",
-      "Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе.",
-      "Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel.", drive)
+      "Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Seat the last black ball pin in the carriage. Insert a marker point down, place the carriage on the guides and clip its link to the crank.",
+      "Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett den siste svarte kulepinnen i vognen. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven.",
+      "Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Установите последний чёрный шаровой штифт на каретку. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе.",
+      "Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Stecke den letzten schwarzen Kugelstift in den Schlitten. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel.", drive)
 put(95646, white, -360, 70, -160)
 for s in sides:
     z = -160 + 80*s

@@ -14,7 +14,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [Rear · Bakfra · Сзади · Rückseite](plott3r-rear.png) · [Underside · Underside · Снизу · Unterseite](plott3r-underside.png)
 
-**275** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
+**273** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
 ## 1 / 21
 
@@ -128,13 +128,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 22–23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=22) · 3 × `2780:0` · 2 × `32523:0` · 1 × `32525:4` · 2 × `48989:71`
 
-**EN** · Seat the first red crossbeam on two grey four-pin blocks. Keep the two 3-hole vertical stops on the geared side.
+**EN** · Seat the first red crossbeam on two grey four-pin blocks. Keep the two 3-hole vertical stops opposite the medium motor.
 
-**NB** · Sett den første røde tverrbjelken på to grå firepinners blokker. Begge loddrette 3-hulls stoppere skal være på tannhjulsiden.
+**NB** · Sett den første røde tverrbjelken på to grå firepinners blokker. Begge loddrette 3-hulls stoppere skal være på motsatt side av den mellomstore motoren.
 
-**RU** · Поставьте первую красную поперечину на два серых блока с четырьмя штифтами. Обе вертикальные балки на 3 отверстия оставьте со стороны шестерён.
+**RU** · Поставьте первую красную поперечину на два серых блока с четырьмя штифтами. Обе вертикальные балки на 3 отверстия оставьте на стороне напротив среднего мотора.
 
-**DE** · Setze den ersten roten Querträger auf zwei graue Vierstift-Verbinder. Lasse beide senkrechten 3er-Anschläge auf der Zahnradseite.
+**DE** · Setze den ersten roten Querträger auf zwei graue Vierstift-Verbinder. Lasse beide senkrechten 3er-Anschläge gegenüber dem mittleren Motor.
 
 ![PLOTT3R · 8](steps/plott3r-08.png)
 
@@ -230,15 +230,15 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ## 15 / 21
 
-[PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 11 × `2780:0` · 1 × `32062:4` · 2 × `32316:0` · 2 × `40490:0` · 1 × `48989:71` · 1 × `6589:19` · 1 × `99455:15`
+[PDF 38](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=38) · 10 × `2780:0` · 1 × `32062:4` · 2 × `32316:0` · 2 × `40490:0` · 1 × `48989:71` · 1 × `6589:19` · 1 × `99455:15`
 
-**EN** · Insert the red axle and tan bevel into the medium motor. Sandwich the grey spacer between the pairs of short and long black rails.
+**EN** · Set aside ten black friction pins. Insert the red axle and tan bevel into the medium motor. Sandwich the grey spacer between the pairs of short and long black rails.
 
-**NB** · Sett den røde akselen og det beige vinkelhjulet i den mellomstore motoren. Legg den grå klossen mellom parene av korte og lange svarte skinner.
+**NB** · Legg klar ti svarte friksjonspinner. Sett den røde akselen og det beige vinkelhjulet i den mellomstore motoren. Legg den grå klossen mellom parene av korte og lange svarte skinner.
 
-**RU** · Вставьте красную ось и бежевую коническую шестерню в средний мотор. Установите серую распорку между парами коротких и длинных чёрных балок.
+**RU** · Подготовьте десять чёрных штифтов с трением. Вставьте красную ось и бежевую коническую шестерню в средний мотор. Установите серую распорку между парами коротких и длинных чёрных балок.
 
-**DE** · Setze die rote Achse mit dem beigen Kegelrad in den mittleren Motor. Lege das graue Zwischenstück zwischen die kurzen und langen schwarzen Schienen.
+**DE** · Lege zehn schwarze Reibungsstifte bereit. Setze die rote Achse mit dem beigen Kegelrad in den mittleren Motor. Lege das graue Zwischenstück zwischen die kurzen und langen schwarzen Schienen.
 
 ![PLOTT3R · 15](steps/plott3r-15.png)
 
@@ -248,27 +248,29 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 39–42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 3 × `2780:0` · 1 × `32140:0` · 1 × `32269:0` · 1 × `32316:0` · 1 × `32498:0` · 1 × `48989:71` · 1 × `64179:71` · 1 × `6628:0` · 2 × `87083:72`
 
-**EN** · Stack the large and small gears on the upright stop axle with the crank on top. Fit the small frame below the motor and seat this unit between the red locking pins. The crank angle is inferred. Before attaching the link, check that the crank can turn clear of the motor housing.
+**EN** · Stack the large and small gears on the upright stop axle with the crank on top. Fit a black ball pin in the short arm of the crank. Fit the small frame below the motor and seat this unit between the red locking pins. The crank angle is inferred. Before attaching the link, check that the crank can turn clear of the motor housing.
 
-**NB** · Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene. Vinkelen på sveiven er anslått. Før du fester staget, sjekk at sveiven kan rotere uten å berøre motorhuset.
+**NB** · Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Sett en svart kulepinne i den korte sveivarmen. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene. Vinkelen på sveiven er anslått. Før du fester staget, sjekk at sveiven kan rotere uten å berøre motorhuset.
 
-**RU** · Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами. Угол кривошипа примерный. Перед креплением тяги проверьте, что кривошип вращается, не касаясь корпуса мотора.
+**RU** · Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Вставьте чёрный шаровой штифт в короткое плечо кривошипа. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами. Угол кривошипа примерный. Перед креплением тяги проверьте, что кривошип вращается, не касаясь корпуса мотора.
 
-**DE** · Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte. Die Kurbelstellung ist geschätzt. Prüfe vor dem Anbringen der Stange, ob die Kurbel am Motorgehäuse vorbeiläuft.
+**DE** · Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Setze einen schwarzen Kugelstift in den kurzen Kurbelarm. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte. Die Kurbelstellung ist geschätzt. Prüfe vor dem Anbringen der Stange, ob die Kurbel am Motorgehäuse vorbeiläuft.
 
 ![PLOTT3R · 16](steps/plott3r-16.png)
 
+![+ 16](steps/plott3r-16-detail.png)
+
 ## 17 / 21
 
-[PDF 43–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=43) · 2 × `40490:0`
+[PDF 43–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=43) · 1 × `40490:0`
 
-**EN** · Add a horizontal 9-hole beam ahead of and behind the red guides. Check from above that neither crosses the paper opening.
+**EN** · Press one black 9-hole beam onto the three upright pins beside the medium motor. Turn the printer around and press in the two red locking pins.
 
-**NB** · Monter en vannrett 9-hullsbjelke foran og bak de røde føringene. Se ovenfra at åpningen til papiret er fri.
+**NB** · Trykk én svart 9-hullsbjelke på de tre loddrette pinnene ved den mellomstore motoren. Snu skriveren og trykk inn de to røde låsepinnene.
 
-**RU** · Установите по горизонтальной балке на 9 отверстий спереди и сзади красных направляющих. Сверху проверьте, что проход для бумаги свободен.
+**RU** · Наденьте одну чёрную балку на 9 отверстий на три вертикальных штифта у среднего мотора. Разверните принтер и вдавите два красных фиксатора.
 
-**DE** · Setze vor und hinter die roten Führungen je einen waagerechten 9er-Träger. Prüfe von oben, ob der Papierweg frei bleibt.
+**DE** · Drücke einen schwarzen 9er-Träger auf die drei senkrechten Stifte am mittleren Motor. Drehe den Drucker um und drücke die zwei roten Sicherungsstifte hinein.
 
 ![PLOTT3R · 17](steps/plott3r-17.png)
 
@@ -285,8 +287,6 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 **DE** · Verbinde zwei Paare von 5L-Achsen mit geraden roten Verbindern. Richte die Winkelarme parallel aus und sichere die untere Achse zwischen roten Buchsen und Endstücken. Der Gelenkabstand ist geschätzt. Bewege beide Arme zusammen und prüfe, ob die Führung quer zur Papierrichtung bleibt.
 
 ![PLOTT3R · 18](steps/plott3r-18.png)
-
-![+ 18](steps/plott3r-18-detail.png)
 
 ## 19 / 21
 
@@ -306,13 +306,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 50–52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 1 × `32005:0` · 2 × `32073:71` · 4 × `32184:4` · 4 × `41678:4` · 2 × `55013:72` · 1 × `6628:0` · 2 × `92907:71`
 
-**EN** · Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Insert a marker point down, place the carriage on the guides and clip its link to the crank. The pen height is adjustable. With power off, pass a sheet over both rollers. Set the tip just against the paper. Check that the clamp clears the rails at both ends of travel.
+**EN** · Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Seat the last black ball pin in the carriage. Insert a marker point down, place the carriage on the guides and clip its link to the crank. The pen height is adjustable. With power off, pass a sheet over both rollers. Set the tip just against the paper. Check that the clamp clears the rails at both ends of travel.
 
-**NB** · Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven. Pennens høyde kan justeres. Slå av strømmen og før et ark over begge rullene. La spissen så vidt berøre papiret. Sjekk at klemmen går fri av skinnene i begge ender.
+**NB** · Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett den siste svarte kulepinnen i vognen. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven. Pennens høyde kan justeres. Slå av strømmen og før et ark over begge rullene. La spissen så vidt berøre papiret. Sjekk at klemmen går fri av skinnene i begge ender.
 
-**RU** · Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе. Высота маркера регулируется. При отключённом питании проведите лист поверх обоих валиков. Наконечник должен едва касаться бумаги. Проверьте зазоры зажима у обоих концов направляющих.
+**RU** · Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Установите последний чёрный шаровой штифт на каретку. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе. Высота маркера регулируется. При отключённом питании проведите лист поверх обоих валиков. Наконечник должен едва касаться бумаги. Проверьте зазоры зажима у обоих концов направляющих.
 
-**DE** · Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel. Die Stifthöhe ist einstellbar. Schiebe bei ausgeschaltetem Gerät Papier über beide Walzen. Die Spitze soll es gerade berühren. Prüfe an beiden Enden des Wegs den Abstand der Klemme zu den Schienen.
+**DE** · Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Stecke den letzten schwarzen Kugelstift in den Schlitten. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel. Die Stifthöhe ist einstellbar. Schiebe bei ausgeschaltetem Gerät Papier über beide Walzen. Die Spitze soll es gerade berühren. Prüfe an beiden Enden des Wegs den Abstand der Klemme zu den Schienen.
 
 ![PLOTT3R · 20](steps/plott3r-20.png)
 
@@ -336,7 +336,7 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 ## Inventory · Deleliste · Детали · Teileliste
 
-76 × `2780:0` · 1 × `32005:0` · 6 × `32009:0` · 3 × `32034:4` · 4 × `32054:4` · 1 × `32062:4` · 8 × `32073:71` · 5 × `32140:0` · 10 × `32184:4` · 3 × `32269:0` · 1 × `32270:0` · 4 × `32271:0` · 4 × `32278:0` · 2 × `32293:0` · 9 × `32316:0` · 3 × `32498:0` · 4 × `32523:0` · 1 × `32524:0` · 4 × `32525:4` · 1 × `3673:71` · 8 × `3713:4` · 9 × `40490:0` · 3 × `41239:0` · 4 × `41678:4` · 8 × `42003:4` · 22 × `43093:1` · 2 × `44294:71` · 4 × `44309:0` · 1 × `4519:71` · 9 × `48989:71` · 2 × `55013:72` · 4 × `56145:0` · 2 × `59443:4` · 2 × `60483:0` · 2 × `60484:0` · 2 × `64178:71` · 1 × `64179:71` · 3 × `6536:4` · 14 × `6558:1` · 1 × `6587:28` · 1 × `6589:19` · 6 × `6628:0` · 1 × `75535:71` · 4 × `87082:71` · 4 × `87083:72` · 2 × `92907:71` · 1 × `95646:15` · 2 × `95658:15` · 1 × `99455:15`
+75 × `2780:0` · 1 × `32005:0` · 6 × `32009:0` · 3 × `32034:4` · 4 × `32054:4` · 1 × `32062:4` · 8 × `32073:71` · 5 × `32140:0` · 10 × `32184:4` · 3 × `32269:0` · 1 × `32270:0` · 4 × `32271:0` · 4 × `32278:0` · 2 × `32293:0` · 9 × `32316:0` · 3 × `32498:0` · 4 × `32523:0` · 1 × `32524:0` · 4 × `32525:4` · 1 × `3673:71` · 8 × `3713:4` · 8 × `40490:0` · 3 × `41239:0` · 4 × `41678:4` · 8 × `42003:4` · 22 × `43093:1` · 2 × `44294:71` · 4 × `44309:0` · 1 × `4519:71` · 9 × `48989:71` · 2 × `55013:72` · 4 × `56145:0` · 2 × `59443:4` · 2 × `60483:0` · 2 × `60484:0` · 2 × `64178:71` · 1 × `64179:71` · 3 × `6536:4` · 14 × `6558:1` · 1 × `6587:28` · 1 × `6589:19` · 6 × `6628:0` · 1 × `75535:71` · 4 × `87082:71` · 4 × `87083:72` · 2 × `92907:71` · 1 × `95646:15` · 2 × `95658:15` · 1 × `99455:15`
 
 [Design](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) © Ralph Hempel · [Instructions](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf) © The LEGO Group · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 
