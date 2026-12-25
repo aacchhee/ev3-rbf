@@ -1,6 +1,6 @@
 # EL3CTRIC GUITAR
 
-Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [LDraw](model.ldr) · [× 223](INVENTORY.md) · [Notes](AUDIT.md)
+Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [LDraw](model.ldr) · [× 237](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -58,7 +58,7 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 **DE** · Führe den 9L vom Winkel nach rechts. Knickstreben beidseitig anstecken. 7L und 9L quer durchstecken. Rote Verbinder auf die Enden setzen. Die 25-cm-Leitung von der Linse wegführen. Beide Kreuze prüfen.
 
-1 × `40490` (0) · 2 × `32009` (0) · 4 × `42003` (4) · 4 × `2780` (0) · 2 × `6558` (1) · 1 × `44294` (71) · 2 × `32184` (4) · 1 × `60485` (71)
+1 × `40490` (0) · 2 × `32009` (0) · 4 × `42003` (4) · 4 × `2780` (0) · 1 × `6558` (1) · 1 × `4519` (71) · 1 × `44294` (71) · 2 × `32184` (4) · 1 × `60485` (71)
 
 ![EL3CTRIC GUITAR · 3](steps/el3ctric-guitar-reference-03.png)
 
@@ -66,15 +66,15 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 9–10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=9)
 
-**EN** · Turn EV3 face down. Plug pins in the two outer holes of each socket row on the underside. Lay the bent beams along the underside with a grey collar on each blue pin. Slide the controller onto the four red mounts from the right.
+**EN** · Fit the bent rails under the EV3. Use a blue axle pin at the cross end of each rail and a black pin in hole 6. Fit the grey collars on the long blue pins and join EV3 to the four red mounts.
 
-**NB** · Snu EV3 med skjermen ned. Sett pinner i ytterhullene ved hver kontaktrekke under. Legg de knekte bjelkene under og fest en grå hylse på hver blå pinne. Skyv klossen inn på de fire røde festene fra høyre.
+**NB** · Fest knekkbjelkene under EV3. Bruk blå akselpinne i kryssenden og svart pinne i hull 6. Sett grå hylser på lange blå pinner og fest EV3 til de fire røde festene.
 
-**RU** · Переверните EV3 экраном вниз. Под рядами разъёмов вставьте штифты в крайние отверстия. Положите изогнутые балки снизу, на синие штифты наденьте серые муфты. Надвиньте блок справа на четыре красных крепления.
+**RU** · Закрепите изогнутые балки снизу EV3. В крайний крест вставьте синюю полуось, в отверстие 6 чёрный штифт. Наденьте серые муфты на длинные синие штифты и соедините EV3 с четырьмя красными опорами.
 
-**DE** · Lege EV3 mit Anzeige nach unten. Stecke Stifte in die äußeren Löcher unter beiden Buchsenreihen. Knickbalken darunter legen und graue Hülsen auf die blauen Stifte stecken. Baustein von rechts auf die vier roten Halter schieben.
+**DE** · Knickbalken unter EV3 anbringen. Blauen Achsstift ins Kreuzende und schwarzen Stift in Loch 6 stecken. Graue Hülsen auf die langen blauen Stifte schieben und EV3 mit den vier roten Haltern verbinden.
 
-1 × `95646` (15) · 2 × `32271` (0) · 4 × `2780` (0) · 2 × `6558` (1) · 2 × `62462` (71)
+1 × `95646` (15) · 2 × `32271` (0) · 2 × `43093` (1) · 2 × `2780` (0) · 2 × `6558` (1) · 2 × `62462` (71)
 
 ![EL3CTRIC GUITAR · 4](steps/el3ctric-guitar-reference-04.png)
 
@@ -82,15 +82,15 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 11–12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=11)
 
-**EN** · Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 3 and 5, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
+**EN** · Align the feet of 5L, 5L, 7L, 7L and 5L uprights. From the bottom join the first three gaps with grey blocks in holes 2+4, 3+5 and 4+6. In the last gap pin the touch tab at holes 1 and 3 with two blue pins. Point the button up.
 
-**NB** · Reis fem 5L på kant. Forbind parene med grå blokker i hull 3 og 5, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.
+**NB** · Still 5L, 5L, 7L, 7L og 5L med føttene på linje. Sett grå blokker i de tre første gapene i hull 2+4, 3+5 og 4+6 nedenfra. Fest sensorfliken i siste gap i hull 1 og 3 med blå pinner. Knappen peker opp.
 
-**RU** · Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 3 и 5, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.
+**RU** · Выровняйте низ стоек 5L, 5L, 7L, 7L и 5L. В первых трёх промежутках поставьте серые блоки в отверстия 2+4, 3+5 и 4+6 снизу. В последний вставьте датчик кнопкой вверх и закрепите синими штифтами в отверстиях 1 и 3.
 
-**DE** · Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 3 und 5, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.
+**DE** · 5L, 5L, 7L, 7L und 5L unten bündig stellen. Graue Blöcke in die ersten drei Lücken bei Loch 2+4, 3+5 und 4+6 von unten setzen. In der letzten Lücke die Sensorlasche bei 1 und 3 mit blauen Stiften befestigen. Taster nach oben.
 
-5 × `32316` (0) · 3 × `48989` (71) · 2 × `6558` (1) · 1 × `95648` (71) · 3 × `2780` (0)
+3 × `32316` (0) · 2 × `32524` (0) · 3 × `48989` (71) · 2 × `6558` (1) · 1 × `95648` (71) · 3 × `2780` (0)
 
 ![EL3CTRIC GUITAR · 5](steps/el3ctric-guitar-reference-05.png)
 
@@ -98,33 +98,31 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 13–14](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=13)
 
-**EN** · Pass the stopped axle through the pulley and link. Fit a ball pin at the outer hole and a return anchor below. Loop the red band between them. Clip the bank onto EV3 at the two outer side rows. Check the wheel releases the button.
+**EN** · Alternate three red links and both tall rails on a 5L pivot. Put the stopped 4L through the wheel and two links above the button. Fit one ball under the third link and one in the grey block below. Loop the elastic between them. Lift and release the wheel gently.
 
-**NB** · Før stoppakselen gjennom trinsen og lenken. Fest en kulepinne ytterst og et anker under. Legg rød strikk mellom dem. Fest blokken på EV3 i de ytre sideradene. Sjekk at hjulet slipper knappen.
+**NB** · Tre tre røde ledd vekselvis med de høye skinnene på 5L. Før 4L med stopp gjennom hjul og begge ledd over knappen. Sett én kule under tredje ledd og én i grå blokk under. Legg strikken rundt kulene. Løft og slipp hjulet forsiktig.
 
-**RU** · Проденьте ось с упором через шкив и рычаг. Поставьте шаровой штифт с краю и нижний упор. Соедините их красной резинкой. Закрепите узел на крайних боковых рядах EV3. Проверьте возврат кнопки.
+**RU** · Чередуйте три красных звена и две высокие стойки на оси 5L. Проденьте 4L с упором сквозь шкив и два звена над кнопкой. Поставьте шарики под третьим звеном и в сером блоке ниже. Соедините резинкой. Осторожно поднимите и отпустите шкив.
 
-**DE** · Stoppachse durch Riemenscheibe und Hebel führen. Kugelstift außen und Anker unten einsetzen. Rotes Gummiband einhängen. Einheit auf den beiden äußeren Seitenreihen am EV3 befestigen. Prüfen, ob der Knopf zurückkommt.
+**DE** · Drei rote Glieder und beide hohen Schienen abwechselnd auf 5L auffädeln. 4L mit Stopp durch Rad und zwei Glieder über dem Taster stecken. Je einen Kugelstift unter dem dritten Glied und im grauen Block darunter einsetzen. Gummi darumlegen. Rad vorsichtig anheben und loslassen.
 
-1 × `4185a` (0) · 1 × `87083` (72) · 2 × `32184` (4) · 1 × `32073` (71) · 2 × `6628` (0)
+1 × `32073` (71) · 3 × `32184` (4) · 1 × `87083` (72) · 1 × `4185a` (0) · 2 × `6628` (0)
 
 ![EL3CTRIC GUITAR · 6](steps/el3ctric-guitar-reference-06.png)
-
-![EL3CTRIC GUITAR · 6 +](steps/el3ctric-guitar-reference-06-detail.png)
 
 ## 7 / 18
 
 [pp. 15–16](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=15)
 
-**EN** · Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.
+**EN** · Clip the switch bank onto the outer EV3 rows. Bridge to the upright 5×7 frame with two rows of beams, leaving the band free. Pin the two round motor tabs through the lower frame row, three holes apart counting both ends. Leave the output cross open.
 
-**NB** · Hold en 5×7-ramme oppreist med langsiden vannrett. Fest fire pinner ytterst. Fest motoren i den nedre fliken med utgangen ut. Sett røde blokker i hjørnene og en svart 2×4 under fronten. Hold utgangen fri.
+**NB** · Fest bryterrekken i de ytre radene på EV3. Bygg bro til stående 5×7 med to bjelkerekker. Hold strikken fri. Fest begge runde motorhull til nedre rammerad med ett hull imellom. La drivkrysset være fritt.
 
-**RU** · Поставьте раму 5×7 длинной стороной горизонтально. Вставьте четыре крайних штифта. Прикрепите мотор нижней лапкой валом наружу. Поставьте красные уголки и чёрную 2×4 снизу. Оставьте вал свободным.
+**RU** · Закрепите блок кнопки в крайних рядах EV3. Соедините с вертикальной рамой 5×7 двумя рядами балок, оставив место резинке. Прикрепите круглые отверстия мотора к нижнему ряду рамы через одно отверстие. Оставьте выходной крест свободным.
 
-**DE** · 5×7-Rahmen senkrecht mit langer Kante waagerecht halten. Vier Stifte an den Enden einstecken. Motor mit Lasche unten und Abtrieb nach außen befestigen. Rote Eckblöcke und schwarzen 2×4 unten ansetzen. Abtrieb freilassen.
+**DE** · Schalterblock an den äußeren EV3-Reihen befestigen. Mit zwei Balkenreihen zum stehenden 5×7-Rahmen verbinden. Gummi frei lassen. Runde Motorlaschen mit einem freien Loch dazwischen an der unteren Rahmenreihe anstecken. Abtriebskreuz frei lassen.
 
-1 × `64179` (71) · 5 × `48989` (71) · 2 × `32524` (0) · 1 × `99455` (71) · 6 × `2780` (0) · 2 × `42003` (4) · 1 × `32140` (0) · 1 × `32316` (0)
+1 × `64179` (71) · 1 × `48989` (71) · 2 × `32524` (0) · 11 × `2780` (0) · 3 × `32316` (0) · 1 × `6558` (1) · 1 × `99455` (71)
 
 ![EL3CTRIC GUITAR · 7](steps/el3ctric-guitar-reference-07.png)
 
@@ -132,17 +130,19 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 17–19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=17)
 
-**EN** · Trial lever. Press a 3L axle into D. Join the short and long bent arms with two red blocks at the knees. Add the two white covers and a T stop. Slide this yoke onto the right bank. Check that the raised handle clears EV3.
+**EN** · Key the short bent arm to D with a 3L. Continue the sloping end with two red links, one each side. Join the long arm using two more 3L axles turned to match the sloping crosses. Pin two 5L supports above the motor for the white panels. Check travel by hand.
 
-**NB** · Prøv spaken. Sett 3L i D. Forbind kort og lang knekkbjelke med to røde blokker i knekken. Sett på hvite deksler og T-stopp. Skyv holderen på høyre side. Sjekk at spaken går klar av EV3.
+**NB** · Fest kort knekkarm til D med 3L. Forleng den skrå enden med røde ledd på hver side. Fest langarmen med to 3L dreid etter skråkryssene. Sett to 5L over motoren til de hvite panelene. Prøv bevegelsen for hånd.
 
-**RU** · Примерьте рычаг. Вставьте 3L в D. Соедините короткую и длинную изогнутые балки двумя красными блоками. Добавьте белые накладки и Т-упор. Надвиньте узел справа. Проверьте зазор между рычагом и EV3.
+**RU** · Закрепите короткий рычаг на D осью 3L. Продолжите наклон двумя красными звеньями по бокам. Соедините длинный рычаг двумя осями 3L по направлению наклонных крестов. Над мотором закрепите две 5L под белые панели. Проверьте ход вручную.
 
-**DE** · Hebelprobe. 3L in D stecken. Kurzen und langen Knickarm mit zwei roten Blöcken am Knick verbinden. Weiße Abdeckungen und T-Anschlag aufsetzen. Einheit rechts aufschieben. Prüfen, ob der Hebel am EV3 vorbeikommt.
+**DE** · Kurzen Knickarm mit 3L an D befestigen. Schräge mit je einem roten Glied pro Seite verlängern. Den langen Arm mit zwei an den schrägen Kreuzen ausgerichteten 3L verbinden. Über dem Motor zwei 5L für die weißen Blenden anstecken. Freigang von Hand prüfen.
 
-3 × `4519` (71) · 1 × `32348` (0) · 1 × `32271` (0) · 2 × `32184` (4) · 1 × `60484` (0) · 1 × `64683` (15) · 1 × `64391` (15)
+3 × `4519` (71) · 1 × `32348` (0) · 1 × `32271` (0) · 2 × `32184` (4) · 2 × `32316` (0) · 6 × `2780` (0) · 1 × `64683` (15) · 1 × `64391` (15)
 
 ![EL3CTRIC GUITAR · 8](steps/el3ctric-guitar-reference-08.png)
+
+![EL3CTRIC GUITAR · 8 +](steps/el3ctric-guitar-reference-08-detail.png)
 
 ## 9 / 18
 
@@ -208,7 +208,7 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 **DE** · Verlängerung einzeln bauen. 13L und roten 11L drei Löcher überlappen lassen. Lange Stifte in die Überlappung und ans Ende stecken. Bünde auf derselben Seite halten.
 
-1 × `41239` (0) · 1 × `32525` (4) · 8 × `6558` (1)
+1 × `41239` (0) · 1 × `32525` (4) · 7 × `6558` (1)
 
 ![EL3CTRIC GUITAR · 12](steps/el3ctric-guitar-reference-12.png)
 
@@ -232,15 +232,15 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [p. 39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=39)
 
-**EN** · Make the slider separately. Pin two 2×4 ends to a 5L floor. Stack two 7L and a 5L across them, leaving a 3×1 passage. Press on both white panels. Check for a square tunnel before inserting the neck.
+**EN** · Join both 2×4 ends to a 5L floor with long pins. Add 7L, 5L and 7L across the top. On both blue axle pins the cross goes down into the bend. Pin each white panel twice with one hole between. Keep a clear 3×1 opening.
 
-**NB** · Bygg sleiden separat. Fest to 2×4 til en 5L-bunn. Legg to 7L og en 5L på tvers med en 3×1-åpning. Fest de hvite panelene. Kontroller at åpningen er rett.
+**NB** · Fest to 2×4 til 5L-bunnen med lange pinner. Sett 7L, 5L og 7L på tvers over. På begge blå akselpinner går krysset ned i vinkelen. Fest hvert hvitt panel med to pinner og ett hull imellom. Hold 3×1 fri.
 
-**RU** · Соберите ползунок отдельно. Прикрепите два уголка 2×4 к нижней 5L. Поставьте поперёк две 7L и 5L, оставив канал 3×1. Наденьте две белые панели. Проверьте прямоугольность канала.
+**RU** · Закрепите оба уголка 2×4 на основании 5L длинными штифтами. Поперёк сверху поставьте 7L, 5L и 7L. Синие полуоси направьте крестом вниз в уголки. Закрепите каждую белую панель двумя штифтами через одно отверстие. Оставьте просвет 3×1.
 
-**DE** · Schieber einzeln bauen. Zwei 2×4-Winkel am 5L-Boden anstecken. Zwei 7L und einen 5L quer stapeln. Kanal 3×1 offen lassen. Weiße Blenden aufsetzen und den Durchgang prüfen.
+**DE** · Beide 2×4-Winkel mit langen Stiften am 5L-Boden befestigen. Oben 7L, 5L und 7L quer legen. Beide blauen Achsstifte mit Kreuz nach unten in die Winkel stecken. Jede weiße Blende mit zwei Stiften und einem freien Loch dazwischen sichern. Öffnung 3×1 frei halten.
 
-2 × `32316` (0) · 2 × `32140` (0) · 2 × `32524` (0) · 2 × `6558` (1) · 9 × `2780` (0) · 1 × `64683` (15) · 1 × `43093` (1) · 1 × `64391` (15)
+2 × `32316` (0) · 2 × `32140` (0) · 2 × `32524` (0) · 2 × `6558` (1) · 2 × `43093` (1) · 8 × `2780` (0) · 1 × `64683` (15) · 1 × `64391` (15)
 
 ![EL3CTRIC GUITAR · 14](steps/el3ctric-guitar-reference-14.png)
 
@@ -248,17 +248,19 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 40–41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=40)
 
-**EN** · Slip the carriage onto the rail before closing the head. Attach the long white panels along the red tip. Slide the projecting 13L tongue into the neck and press the last 15L over the exposed blue pins. Push the slider toward the IR window by hand.
+**EN** · Slip the slider on first. Fit the head panels in two adjacent rows. Alternate a 3L pin and a 2L pin across the five layers, reversing sides in the next row. Join the projecting 13L tongue and close the neck with 15L. Slide gently along the straight section toward the lens.
 
-**NB** · Tre sleiden på skinnen før hodet lukkes. Fest de lange hvite panelene ved den røde enden. Skyv 13L-tungen inn i halsen og press siste 15L på de blå pinnene. Skyv sleiden mot IR-vinduet for hånd.
+**NB** · Tre på glideren først. Monter hodeplatene i to naborader. Bruk 3L og 2L pinne over fem lag. Bytt side i neste rad. Koble 13L-tungen og lukk halsen med 15L. Skyv forsiktig langs den rette delen mot linsen.
 
-**RU** · Наденьте ползунок до установки головки. Закрепите длинные белые панели у красного конца. Введите выступ 13L в гриф и наденьте последнюю 15L на синие штифты. Подвиньте ползунок к ИК-окну вручную.
+**RU** · Сначала наденьте ползунок. Соедините панели головки в двух соседних рядах. На пять слоёв ставьте штифты 3L и 2L, во втором ряду поменяйте стороны. Соедините выступ 13L и закройте гриф балкой 15L. Ведите ползунок по прямой части к объективу.
 
-**DE** · Schieber vor dem Schließen aufschieben. Lange weiße Blenden an der roten Spitze befestigen. 13L-Zunge in den Hals schieben und letzten 15L auf die blauen Stifte drücken. Schieber von Hand zum IR-Fenster führen.
+**DE** · Zuerst Schieber aufschieben. Kopfblenden in zwei benachbarten Reihen verbinden. 3L- und 2L-Stift über fünf Lagen verteilen, in der nächsten Reihe die Seiten tauschen. 13L-Zunge verbinden und Hals mit 15L schließen. Auf der Geraden vorsichtig zur Linse schieben.
 
-1 × `64681` (15) · 1 × `64393` (15) · 1 × `32278` (0)
+1 × `64393` (15) · 2 × `6558` (1) · 2 × `2780` (0) · 1 × `64681` (15) · 1 × `32278` (0)
 
 ![EL3CTRIC GUITAR · 15](steps/el3ctric-guitar-reference-15.png)
+
+![EL3CTRIC GUITAR · 15 +](steps/el3ctric-guitar-reference-15-detail.png)
 
 ## 16 / 18
 
@@ -280,31 +282,33 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 44–45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=44)
 
-**EN** · Fit two black 3×7 bends along the base and a second pair upright at the front. Join at the front corners with grey 3L axles. Tip both cradles inward equally. Test the footprint on a flat surface.
+**EN** · Fit one bent beam along each base edge, short ends up at the front. Overlap the entire short arms with the upright bends. At each end of the slope a blue axle pin goes cross into cross. Push grey 3L axles through the rear ends, leaving one stud outside.
 
-**NB** · Fest to svarte 3×7 langs bunnen og to stående foran. Bruk grå 3L-aksler i fremre hjørner. Vipp begge holdere like mye innover. Prøv på et flatt bord.
+**NB** · Legg knekkbjelkene langs sidekantene med korte ender opp foran. Legg kortarmene på stående bjelker helt over de skrå endene. Bruk blå akselpinner med kryss i kryss i begge ender. La grå 3L stikke én tapp ut bak.
 
-**RU** · Поставьте две чёрные 3×7 вдоль основания и две вертикально спереди. Передние углы соедините серыми осями 3L. Наклоните обе опоры одинаково внутрь. Проверьте устойчивость основания.
+**RU** · Установите вдоль краёв основания изогнутые балки короткими концами вверх спереди. Полностью совместите наклонные участки со стойками. На обоих концах наклона вставьте синие полуоси крестом в крест. Сзади оставьте по модулю серых осей 3L снаружи.
 
-**DE** · Zwei schwarze 3×7 am Boden und zwei aufrecht vorn ansetzen. Vordere Ecken mit grauen 3L-Achsen verbinden. Beide Auflagen gleich weit nach innen neigen. Standfläche prüfen.
+**DE** · Knickbalken an beiden Grundkanten mit kurzen Enden vorne nach oben anbringen. Schräge Abschnitte der stehenden Balken ganz überlappen lassen. Beide Enden mit blauen Achsstiften Kreuz in Kreuz verbinden. Graue 3L hinten jeweils ein Raster außen vorstehen lassen.
 
-4 × `32271` (0) · 2 × `4519` (71)
+4 × `32271` (0) · 4 × `43093` (1) · 2 × `4519` (71)
 
 ![EL3CTRIC GUITAR · 17](steps/el3ctric-guitar-reference-17.png)
+
+![EL3CTRIC GUITAR · 17 +](steps/el3ctric-guitar-reference-17-detail.png)
 
 ## 18 / 18
 
 [pp. 46–50](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=46)
 
-**EN** · Pin the two red 11L posts at the back. Lock the second frame between them using holes 2 and 6 from the top. Add both 7L braces to the base. Trial fit the guitar upright with the display visible. Support its weight until both sides seat.
+**EN** · Pin red 11L posts at the back. Fix the second frame in holes 2 and 6 from the top. On each 7L diagonal put hole 1 on the projecting axle and hole 6 on the post, three studs back and four up. Support the guitar until both cradles seat.
 
-**NB** · Fest røde 11L-stolper bak. Fest neste ramme mellom dem i hull 2 og 6 ovenfra. Legg begge 7L-stag til bunnen. Prøv gitaren oppreist med synlig skjerm. Hold vekten til begge sider sitter.
+**NB** · Fest røde 11L bak. Fest neste ramme i hull 2 og 6 ovenfra. På hver 7L-diagonal går hull 1 på utstikkende aksel og hull 6 på stolpen, tre tapper bak og fire opp. Støtt gitaren til begge sidene hviler.
 
-**RU** · Прикрепите красные стойки 11L сзади. Вторую раму поставьте между ними в отверстия 2 и 6 сверху. Добавьте две распорки 7L. Примерьте гитару вертикально экраном наружу. Не отпускайте её до опоры с обеих сторон.
+**RU** · Поставьте красные 11L сзади. Закрепите вторую раму во 2-м и 6-м отверстиях сверху. На каждом раскосе 7L наденьте отверстие 1 на выступающую ось, а 6 на стойку, три шага назад и четыре вверх. Поддерживайте гитару до посадки на обе опоры.
 
-**DE** · Rote 11L-Pfosten hinten anstecken. Zweiten Rahmen zwischen ihnen in Loch 2 und 6 von oben befestigen. Zwei 7L-Streben bis zur Basis einsetzen. Gitarre aufrecht mit sichtbarer Anzeige einpassen. Gewicht bis zum sicheren Sitz abstützen.
+**DE** · Rote 11L hinten anstecken. Zweiten Rahmen bei Loch 2 und 6 von oben sichern. An jeder 7L-Strebe Loch 1 auf die vorstehende Achse, Loch 6 am Pfosten drei Raster nach hinten und vier nach oben befestigen. Gitarre bis zur beidseitigen Auflage stützen.
 
-1 × `64178` (71) · 2 × `32525` (4) · 8 × `2780` (0) · 2 × `32524` (0)
+1 × `64178` (71) · 2 × `32525` (4) · 6 × `2780` (0) · 2 × `32524` (0)
 
 ![EL3CTRIC GUITAR · 18](steps/el3ctric-guitar-reference-18.png)
 

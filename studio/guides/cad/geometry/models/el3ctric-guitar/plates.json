@@ -26,7 +26,6 @@
     "4519": "Technic Axle  3",
     "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
     "60483": "Technic Beam  2 Liftarm",
-    "60484": "Technic Beam  3 x  3 T-shaped",
     "60485": "Technic Axle  9",
     "62462": "Technic Pin Joiner Round with Slot",
     "64178": "Technic Beam 11 x  5 with Open Center  5 x  3",
@@ -44,9 +43,11 @@
     "99455": "Electric Mindstorms EV3 Medium Motor"
   },
   "details": [
-    "steps/el3ctric-guitar-reference-06-detail.png",
+    "steps/el3ctric-guitar-reference-08-detail.png",
     "steps/el3ctric-guitar-reference-10-detail.png",
     "steps/el3ctric-guitar-reference-11-detail.png",
+    "steps/el3ctric-guitar-reference-15-detail.png",
+    "steps/el3ctric-guitar-reference-17-detail.png",
     "steps/el3ctric-guitar-reference-18-detail.png"
   ]
 }

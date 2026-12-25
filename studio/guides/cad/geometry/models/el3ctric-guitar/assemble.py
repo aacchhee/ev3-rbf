@@ -1,4 +1,5 @@
 """Independent placement script. Stud coordinates. Positive Y is down."""
+from math import cos, sin, radians, asin, degrees, hypot, dist
 import json
 import sys
 from pathlib import Path
@@ -79,35 +80,36 @@ for s in both:
         p(42003, 4, -6, 2, s*z, 'zxy')
     for y in (1,2):
         pin(-4.5, y, s*4)
-for x in (-4,-1):
-    p(6558, 1, x, 6, 0, W)
+p(6558, 1, -4, 6, 0, W)
+p(4519, 71, -1, 6, 0, W)
 p(44294, 71, -9, 2, 0, W)
 for s in both:
     p(32184, 4, -8, 2, 2*s, 'zxy')
 p(60485, 71, -7, 2, 0, W)
 
 step('pp. 9–10',
-     'Turn EV3 face down. Plug pins in the two outer holes of each socket row on the underside. Lay the bent beams along the underside with a grey collar on each blue pin. Slide the controller onto the four red mounts from the right.',
-     'Snu EV3 med skjermen ned. Sett pinner i ytterhullene ved hver kontaktrekke under. Legg de knekte bjelkene under og fest en grå hylse på hver blå pinne. Skyv klossen inn på de fire røde festene fra høyre.',
-     'Переверните EV3 экраном вниз. Под рядами разъёмов вставьте штифты в крайние отверстия. Положите изогнутые балки снизу, на синие штифты наденьте серые муфты. Надвиньте блок справа на четыре красных крепления.',
-     'Lege EV3 mit Anzeige nach unten. Stecke Stifte in die äußeren Löcher unter beiden Buchsenreihen. Knickbalken darunter legen und graue Hülsen auf die blauen Stifte stecken. Baustein von rechts auf die vier roten Halter schieben.',back)
+     'Fit the bent rails under the EV3. Use a blue axle pin at the cross end of each rail and a black pin in hole 6. Fit the grey collars on the long blue pins and join EV3 to the four red mounts.',
+     'Fest knekkbjelkene under EV3. Bruk blå akselpinne i kryssenden og svart pinne i hull 6. Sett grå hylser på lange blå pinner og fest EV3 til de fire røde festene.',
+     'Закрепите изогнутые балки снизу EV3. В крайний крест вставьте синюю полуось, в отверстие 6 чёрный штифт. Наденьте серые муфты на длинные синие штифты и соедините EV3 с четырьмя красными опорами.',
+     'Knickbalken unter EV3 anbringen. Blauen Achsstift ins Kreuzende und schwarzen Stift in Loch 6 stecken. Graue Hülsen auf die langen blauen Stifte schieben und EV3 mit den vier roten Haltern verbinden.',back)
 p(95646, 15, 0, 0, 0)
 for s in both:
     p(32271, 0, -3, 5, s*6, 'Zyx' if s>0 else 'zYx')
-    for x in (-3, 2):
-        pin(x, 4.5, s*6, V)
+    p(43093, 1, -3, 4.5, s*6, V)
+    pin(2, 4.5, s*6, V)
     p(6558, 1, -2, 6, s*6, V)
     p(62462, 71, -2, 6.5, s*6, V)
 
 step('pp. 11–12',
-     'Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 3 and 5, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.',
-     'Reis fem 5L på kant. Forbind parene med grå blokker i hull 3 og 5, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.',
-     'Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 3 и 5, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.',
-     'Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 3 und 5, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.', side, 5)
+     'Align the feet of 5L, 5L, 7L, 7L and 5L uprights. From the bottom join the first three gaps with grey blocks in holes 2+4, 3+5 and 4+6. In the last gap pin the touch tab at holes 1 and 3 with two blue pins. Point the button up.',
+     'Still 5L, 5L, 7L, 7L og 5L med føttene på linje. Sett grå blokker i de tre første gapene i hull 2+4, 3+5 og 4+6 nedenfra. Fest sensorfliken i siste gap i hull 1 og 3 med blå pinner. Knappen peker opp.',
+     'Выровняйте низ стоек 5L, 5L, 7L, 7L и 5L. В первых трёх промежутках поставьте серые блоки в отверстия 2+4, 3+5 и 4+6 снизу. В последний вставьте датчик кнопкой вверх и закрепите синими штифтами в отверстиях 1 и 3.',
+     '5L, 5L, 7L, 7L und 5L unten bündig stellen. Graue Blöcke in die ersten drei Lücken bei Loch 2+4, 3+5 und 4+6 von unten setzen. In der letzten Lücke die Sensorlasche bei 1 und 3 mit blauen Stiften befestigen. Taster nach oben.', side, 5)
 for z in (-4,-2,0,2,4):
-    p(32316, 0, 5, 2, z, 'xZy')
+    tall = z in (0,2)
+    p(32524 if tall else 32316, 0, 5, 1 if tall else 2, z, 'xZy')
 for z in (-3,-1,1):
-    p(48989, 71, 5, {-3:3, -1:2, 1:1}[z], z)
+    p(48989, 71, 5, {-3:2, -1:1, 1:0}[z], z)
 for y in (2,4):
     p(6558, 1, 5, y, 3, W)
 p(95648, 71, 5, 3, 3, 'ZXy')
@@ -116,55 +118,81 @@ for z in (-4,4):
         pin(4.5,y,z)
 
 step('pp. 13–14',
-     'Pass the stopped axle through the pulley and link. Fit a ball pin at the outer hole and a return anchor below. Loop the red band between them. Clip the bank onto EV3 at the two outer side rows. Check the wheel releases the button.',
-     'Før stoppakselen gjennom trinsen og lenken. Fest en kulepinne ytterst og et anker under. Legg rød strikk mellom dem. Fest blokken på EV3 i de ytre sideradene. Sjekk at hjulet slipper knappen.',
-     'Проденьте ось с упором через шкив и рычаг. Поставьте шаровой штифт с краю и нижний упор. Соедините их красной резинкой. Закрепите узел на крайних боковых рядах EV3. Проверьте возврат кнопки.',
-     'Stoppachse durch Riemenscheibe und Hebel führen. Kugelstift außen und Anker unten einsetzen. Rotes Gummiband einhängen. Einheit auf den beiden äußeren Seitenreihen am EV3 befestigen. Prüfen, ob der Knopf zurückkommt.',side)
-p('4185a', 0, 7, -1, 1)
-p(87083, 72, 7, -1, 1, W)
-for z in (0,2):
-    p(32184, 4, 6, -1.5, z, 'zxy')
-p(32073, 71, 5, -1.5, 2, W)
-p(6628, 0, 6, -1.5, 2.5, W)
-p(6628, 0, 5.5, 3, 4)
+     'Alternate three red links and both tall rails on a 5L pivot. Put the stopped 4L through the wheel and two links above the button. Fit one ball under the third link and one in the grey block below. Loop the elastic between them. Lift and release the wheel gently.',
+     'Tre tre røde ledd vekselvis med de høye skinnene på 5L. Før 4L med stopp gjennom hjul og begge ledd over knappen. Sett én kule under tredje ledd og én i grå blokk under. Legg strikken rundt kulene. Løft og slipp hjulet forsiktig.',
+     'Чередуйте три красных звена и две высокие стойки на оси 5L. Проденьте 4L с упором сквозь шкив и два звена над кнопкой. Поставьте шарики под третьим звеном и в сером блоке ниже. Соедините резинкой. Осторожно поднимите и отпустите шкив.',
+     'Drei rote Glieder und beide hohen Schienen abwechselnd auf 5L auffädeln. 4L mit Stopp durch Rad und zwei Glieder über dem Taster stecken. Je einen Kugelstift unter dem dritten Glied und im grauen Block darunter einsetzen. Gummi darumlegen. Rad vorsichtig anheben und loslassen.',side)
+def spin(axis, a):
+    # Right-handed rotation around the string of cross holes (world Z).
+    from assembly import basis
+    r=basis(axis) if isinstance(axis,str) else axis
+    c,s=cos(a),sin(a)
+    return tuple(c*u-s*v for u,v in zip(r[:3],r[3:6]))+tuple(s*u+c*v for u,v in zip(r[:3],r[3:6]))+tuple(r[6:])
+
+angle=asin(.15)
+c,s=cos(angle),sin(angle)
+p(32073, 71, 5, -2, 1, spin(W,angle))
+for z in (-1,1,3):
+    p(32184, 4, 5+c, -2+s, z, spin('zxy',angle))
+p(87083, 72, 5+2*c, -2+2*s, 2.95, spin(W,angle))
+p('4185a', 0, 5+2*c, -2+2*s, 4.5, spin('xyz',angle))
+p(6628, 0, 5+c-.5*s, -2+s+.5*c, -1, spin('Yxz',angle))
+p(6628, 0, 5.5, 2, -1, 'XYz')
 
 step('pp. 15–16',
-     'Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.',
-     'Hold en 5×7-ramme oppreist med langsiden vannrett. Fest fire pinner ytterst. Fest motoren i den nedre fliken med utgangen ut. Sett røde blokker i hjørnene og en svart 2×4 under fronten. Hold utgangen fri.',
-     'Поставьте раму 5×7 длинной стороной горизонтально. Вставьте четыре крайних штифта. Прикрепите мотор нижней лапкой валом наружу. Поставьте красные уголки и чёрную 2×4 снизу. Оставьте вал свободным.',
-     '5×7-Rahmen senkrecht mit langer Kante waagerecht halten. Vier Stifte an den Enden einstecken. Motor mit Lasche unten und Abtrieb nach außen befestigen. Rote Eckblöcke und schwarzen 2×4 unten ansetzen. Abtrieb freilassen.', side,7)
+     'Clip the switch bank onto the outer EV3 rows. Bridge to the upright 5×7 frame with two rows of beams, leaving the band free. Pin the two round motor tabs through the lower frame row, three holes apart counting both ends. Leave the output cross open.',
+     'Fest bryterrekken i de ytre radene på EV3. Bygg bro til stående 5×7 med to bjelkerekker. Hold strikken fri. Fest begge runde motorhull til nedre rammerad med ett hull imellom. La drivkrysset være fritt.',
+     'Закрепите блок кнопки в крайних рядах EV3. Соедините с вертикальной рамой 5×7 двумя рядами балок, оставив место резинке. Прикрепите круглые отверстия мотора к нижнему ряду рамы через одно отверстие. Оставьте выходной крест свободным.',
+     'Schalterblock an den äußeren EV3-Reihen befestigen. Mit zwei Balkenreihen zum stehenden 5×7-Rahmen verbinden. Gummi frei lassen. Runde Motorlaschen mit einem freien Loch dazwischen an der unteren Rahmenreihe anstecken. Abtriebskreuz frei lassen.', side,7)
 p(64179, 71, 9, 2, 0, 'yxZ')
-for z in (-4,0):
-    p(48989, 71, 6, 2, z, 'zyX')
-    p(32524, 0, 7, 2, z, BY)
-    p(48989, 71, 8, 1, z, 'zyX')
-p(99455, 71, 11, 0, -4.5, 'xyz')
-for z in (-3, 3):
-    for y in (0,4):
-        pin(8.5, y, z)
-for z in (-3,-1):
-    pin(9.5, 2, z)
+p(48989, 71, 6, 2, -3, 'zyX')
+p(32524, 0, 7, 2, -3, BY)
+p(32524, 0, 8, 2, -3, BY)
 for y in (-1,5):
-    p(42003, 4, 9, y, -3, 'yzx')
-p(32140, 0, 11, 3, -4, 'Yxz')
-p(48989, 71, 10, 4, 0, 'yzx')
-p(32316, 0, 11, 4, 0, BZ)
+    pin(7.5,y,-3)
+for x in (6,7,8):
+    p(32316, 0, x, 2, 1, BY)
+for x,y in [(5.5,1),(6.5,0),(6.5,3),(7.5,1),(7.5,2)]:
+    pin(x,y,1)
+for z in (-3,1):
+    for y in (0,4):
+        if (y,z)==(4,-3):
+            p(6558, 1, 9, y, z)
+        else:
+            pin(8.5, y, z)
+p(99455, 71, 11, 2, -4.5, 'xyz')
+pin(9.5, 4, -1)
 
 step('pp. 17–19',
-     'Trial lever. Press a 3L axle into D. Join the short and long bent arms with two red blocks at the knees. Add the two white covers and a T stop. Slide this yoke onto the right bank. Check that the raised handle clears EV3.',
-     'Prøv spaken. Sett 3L i D. Forbind kort og lang knekkbjelke med to røde blokker i knekken. Sett på hvite deksler og T-stopp. Skyv holderen på høyre side. Sjekk at spaken går klar av EV3.',
-     'Примерьте рычаг. Вставьте 3L в D. Соедините короткую и длинную изогнутые балки двумя красными блоками. Добавьте белые накладки и Т-упор. Надвиньте узел справа. Проверьте зазор между рычагом и EV3.',
-     'Hebelprobe. 3L in D stecken. Kurzen und langen Knickarm mit zwei roten Blöcken am Knick verbinden. Weiße Abdeckungen und T-Anschlag aufsetzen. Einheit rechts aufschieben. Prüfen, ob der Hebel am EV3 vorbeikommt.',eye)
-p(4519, 71, 11, 0, -5, W)
-p(32348, 0, 11, 0, -6, 'YZx')
-p(32271, 0, 11, -3, -7, 'xzY')
-for z in (-6,-8):
-    p(32184, 4, 11, -2, z, 'zyX')
-for y in (-1,-3):
-    p(4519, 71, 11, y, -7, W)
-p(60484, 0, 11, 4, -5)
-p(64683, 15, 12, -2, 3, 'XyZ')
-p(64391, 15, 10, -2, 3, 'XyZ')
+     'Key the short bent arm to D with a 3L. Continue the sloping end with two red links, one each side. Join the long arm using two more 3L axles turned to match the sloping crosses. Pin two 5L supports above the motor for the white panels. Check travel by hand.',
+     'Fest kort knekkarm til D med 3L. Forleng den skrå enden med røde ledd på hver side. Fest langarmen med to 3L dreid etter skråkryssene. Sett to 5L over motoren til de hvite panelene. Prøv bevegelsen for hånd.',
+     'Закрепите короткий рычаг на D осью 3L. Продолжите наклон двумя красными звеньями по бокам. Соедините длинный рычаг двумя осями 3L по направлению наклонных крестов. Над мотором закрепите две 5L под белые панели. Проверьте ход вручную.',
+     'Kurzen Knickarm mit 3L an D befestigen. Schräge mit je einem roten Glied pro Seite verlängern. Den langen Arm mit zwei an den schrägen Kreuzen ausgerichteten 3L verbinden. Über dem Motor zwei 5L für die weißen Blenden anstecken. Freigang von Hand prüfen.',eye)
+# Raise the unloaded D handle away from the upper bow.
+handle_angle=-radians(45)
+def raised(q):
+    x,y,z=q
+    u,v=cos(handle_angle),sin(handle_angle)
+    return 11+(x-11)*u-(y-2)*v, 2+(y-2)*u+(x-11)*v, z
+
+def lever(pid,colour,x,y,z,orientation):
+    p(pid,colour,*raised((x,y,z)),spin(orientation,handle_angle))
+
+lever(4519, 71, 11, 2, -5, W)
+lever(32348, 0, 11, 2, -6, 'YZx')
+lever(32271, 0, 24.2, -3.6, -6, 'yZX')
+bend=asin(.8)
+for z in (-5,-7):
+    lever(32184, 4, 16.4, -1.2, z, spin('zxy',-bend))
+for x,y in ((15.8,-.4),(17,-2)):
+    lever(4519, 71, x, y, -6, spin(W,-bend))
+for z in (-2,0):
+    p(32316, 0, 11, -1, z, BX)
+    pin(9,-.5,z,V)
+    for x in (10,12):
+        pin(x,-1.5,z,V)
+p(64683, 15, 12, -2, 2, 'XyZ')
+p(64391, 15, 10, -2, 2, 'XyZ')
 
 step('pp. 20–24',
      'Build a double bow on two 5L posts. Stack a red connector, opposed bends, middle connector, second pair and cap. Fit the two short ties below. Pin the bow around the back of D, open ends toward the neck. Check the clearance of the plug.',
@@ -224,7 +252,7 @@ step('pp. 33–34',
      'Verlängerung einzeln bauen. 13L und roten 11L drei Löcher überlappen lassen. Lange Stifte in die Überlappung und ans Ende stecken. Bünde auf derselben Seite halten.',eye,12)
 p(41239, 0, -43, 1, 1, 'yzx')
 p(32525, 4, -52, 1, 0, 'yzx')
-for x in (-49,-47,-46,-45,-43,-39,-38,-37):
+for x in (-47,-46,-45,-43,-39,-38,-37):
     p(6558, 1, x, 1, 0, 'Zyx')
 
 step('pp. 35–38',
@@ -247,30 +275,34 @@ for x in (-54,-53):
     p(4519, 71, x, 1, 0, W)
 
 step('p. 39',
-     'Make the slider separately. Pin two 2×4 ends to a 5L floor. Stack two 7L and a 5L across them, leaving a 3×1 passage. Press on both white panels. Check for a square tunnel before inserting the neck.',
-     'Bygg sleiden separat. Fest to 2×4 til en 5L-bunn. Legg to 7L og en 5L på tvers med en 3×1-åpning. Fest de hvite panelene. Kontroller at åpningen er rett.',
-     'Соберите ползунок отдельно. Прикрепите два уголка 2×4 к нижней 5L. Поставьте поперёк две 7L и 5L, оставив канал 3×1. Наденьте две белые панели. Проверьте прямоугольность канала.',
-     'Schieber einzeln bauen. Zwei 2×4-Winkel am 5L-Boden anstecken. Zwei 7L und einen 5L quer stapeln. Kanal 3×1 offen lassen. Weiße Blenden aufsetzen und den Durchgang prüfen.',side,14)
+     'Join both 2×4 ends to a 5L floor with long pins. Add 7L, 5L and 7L across the top. On both blue axle pins the cross goes down into the bend. Pin each white panel twice with one hole between. Keep a clear 3×1 opening.',
+     'Fest to 2×4 til 5L-bunnen med lange pinner. Sett 7L, 5L og 7L på tvers over. På begge blå akselpinner går krysset ned i vinkelen. Fest hvert hvitt panel med to pinner og ett hull imellom. Hold 3×1 fri.',
+     'Закрепите оба уголка 2×4 на основании 5L длинными штифтами. Поперёк сверху поставьте 7L, 5L и 7L. Синие полуоси направьте крестом вниз в уголки. Закрепите каждую белую панель двумя штифтами через одно отверстие. Оставьте просвет 3×1.',
+     'Beide 2×4-Winkel mit langen Stiften am 5L-Boden befestigen. Oben 7L, 5L und 7L quer legen. Beide blauen Achsstifte mit Kreuz nach unten in die Winkel stecken. Jede weiße Blende mit zwei Stiften und einem freien Loch dazwischen sichern. Öffnung 3×1 frei halten.',side,14)
 p(32316, 0, -35, 2, 0)
 for s in both:
-    p(32140, 0, -34 if s>0 else -37, 1, s*2, 'Zyx' if s<0 else 'zyX')
-    p(32524, 0, -35+s, 0, 0)
+    p(32140, 0, -36, 1, s*2, 'Zyx' if s<0 else 'zYx')
+    p(32524, 0, -36 if s>0 else -33, 0, 0)
     p(6558, 1, -35, 1, 2*s, V)
-    p(43093 if s>0 else 2780, 1 if s>0 else 0, -34, .5, 2*s, 'Yxz')
-    pin(-36, .5, 2*s, V)
-    p(64683 if s<0 else 64391, 15, -32, -1, s, 'zyX')
+    p(43093, 1, -36, .5, 2*s, V)
+    for z in (2,3):
+        pin(-33, .5, z*s, V)
+    p(64683 if s<0 else 64391, 15, -31, -1, s, 'zyX')
 p(32316, 0, -35, 0, 0)
 for z in (-1,1):
-    for x in (-34,-35,-36):
+    for x in (-33,-35):
         pin(x,-.5,z,V)
 
 step('pp. 40–41',
-     'Slip the carriage onto the rail before closing the head. Attach the long white panels along the red tip. Slide the projecting 13L tongue into the neck and press the last 15L over the exposed blue pins. Push the slider toward the IR window by hand.',
-     'Tre sleiden på skinnen før hodet lukkes. Fest de lange hvite panelene ved den røde enden. Skyv 13L-tungen inn i halsen og press siste 15L på de blå pinnene. Skyv sleiden mot IR-vinduet for hånd.',
-     'Наденьте ползунок до установки головки. Закрепите длинные белые панели у красного конца. Введите выступ 13L в гриф и наденьте последнюю 15L на синие штифты. Подвиньте ползунок к ИК-окну вручную.',
-     'Schieber vor dem Schließen aufschieben. Lange weiße Blenden an der roten Spitze befestigen. 13L-Zunge in den Hals schieben und letzten 15L auf die blauen Stifte drücken. Schieber von Hand zum IR-Fenster führen.',eye)
+     'Slip the slider on first. Fit the head panels in two adjacent rows. Alternate a 3L pin and a 2L pin across the five layers, reversing sides in the next row. Join the projecting 13L tongue and close the neck with 15L. Slide gently along the straight section toward the lens.',
+     'Tre på glideren først. Monter hodeplatene i to naborader. Bruk 3L og 2L pinne over fem lag. Bytt side i neste rad. Koble 13L-tungen og lukk halsen med 15L. Skyv forsiktig langs den rette delen mot linsen.',
+     'Сначала наденьте ползунок. Соедините панели головки в двух соседних рядах. На пять слоёв ставьте штифты 3L и 2L, во втором ряду поменяйте стороны. Соедините выступ 13L и закройте гриф балкой 15L. Ведите ползунок по прямой части к объективу.',
+     'Zuerst Schieber aufschieben. Kopfblenden in zwei benachbarten Reihen verbinden. 3L- und 2L-Stift über fünf Lagen verteilen, in der nächsten Reihe die Seiten tauschen. 13L-Zunge verbinden und Hals mit 15L schließen. Auf der Geraden vorsichtig zur Linse schieben.',eye)
 for s in both:
-    p(64393 if s>0 else 64681, 15, -46, 1, 2*s, 'zyX')
+    p(64681 if s>0 else 64393, 15, -46, 1, 2*s, 'yZX' if s>0 else 'YzX')
+    x=-49 if s>0 else -48
+    p(6558, 1, x, 1, s, W if s>0 else 'Zyx')
+    pin(x,1,-1.5*s,W)
 p(32278, 0, -31, 1, -1, 'yzx')
 
 step('pp. 42–44',
@@ -278,33 +310,142 @@ step('pp. 42–44',
      'Snu gitaren. Bruk 25 cm fra IR til 4 og trykk til 1, 25 cm til valgfri D. Hold slakken under ribbene. Start stativet med en flat 5×11-ramme. Sett tre svarte pinner utover på hver langside.',
      'Переверните гитару. Подключите ИК к 4 и касание к 1 кабелями 25 см, дополнительный D кабелем 50 см. Запас уложите под рёбра. Для подставки положите раму 5×11. Вставьте наружу по три чёрных штифта вдоль боковин.',
      'Gitarre wenden. IR an 4 und Taster an 1 mit 25 cm, optionales D mit 25 cm anschließen. Schlaufen unter den Rippen führen. Separaten Ständer mit flachem 5×11-Rahmen beginnen. Je drei schwarze Stifte an beiden Längsseiten nach außen setzen.',back,16)
-p(64178, 71, 24, 6, 0)
+p(64178, 71, 32, 6, 0)
 for s in both:
     for z in (-2,0,5):
-        pin(24+s*2.5, 6, z)
+        pin(32+s*2.5, 6, z)
 
 step('pp. 44–45',
-     'Fit two black 3×7 bends along the base and a second pair upright at the front. Join at the front corners with grey 3L axles. Tip both cradles inward equally. Test the footprint on a flat surface.',
-     'Fest to svarte 3×7 langs bunnen og to stående foran. Bruk grå 3L-aksler i fremre hjørner. Vipp begge holdere like mye innover. Prøv på et flatt bord.',
-     'Поставьте две чёрные 3×7 вдоль основания и две вертикально спереди. Передние углы соедините серыми осями 3L. Наклоните обе опоры одинаково внутрь. Проверьте устойчивость основания.',
-     'Zwei schwarze 3×7 am Boden und zwei aufrecht vorn ansetzen. Vordere Ecken mit grauen 3L-Achsen verbinden. Beide Auflagen gleich weit nach innen neigen. Standfläche prüfen.',side,16)
+     'Fit one bent beam along each base edge, short ends up at the front. Overlap the entire short arms with the upright bends. At each end of the slope a blue axle pin goes cross into cross. Push grey 3L axles through the rear ends, leaving one stud outside.',
+     'Legg knekkbjelkene langs sidekantene med korte ender opp foran. Legg kortarmene på stående bjelker helt over de skrå endene. Bruk blå akselpinner med kryss i kryss i begge ender. La grå 3L stikke én tapp ut bak.',
+     'Установите вдоль краёв основания изогнутые балки короткими концами вверх спереди. Полностью совместите наклонные участки со стойками. На обоих концах наклона вставьте синие полуоси крестом в крест. Сзади оставьте по модулю серых осей 3L снаружи.',
+     'Knickbalken an beiden Grundkanten mit kurzen Enden vorne nach oben anbringen. Schräge Abschnitte der stehenden Balken ganz überlappen lassen. Beide Enden mit blauen Achsstiften Kreuz in Kreuz verbinden. Graue 3L hinten jeweils ein Raster außen vorstehen lassen.',side,16)
 for s in both:
-    x=24+s*3
-    p(32271, 0, x, 6, -5, 'Yxz')
-    p(32271, 0, x+s, 0, -5, 'zxy')
-    p(4519, 71, x, 6, -5)
+    x=32+s*3
+    # Both 3x7 ends share the 2-stud inclined leg. 0.96^2 + 0.28^2 = 1.
+    p(32271, 0, x, 6, 2, 'YXZ')
+    p(32271, 0, x+s, -1.36, -3.52, tilt('zxy',-degrees(asin(.28))))
+    p(43093, 1, x+.5*s, 6, -4, tilt('xyz' if s>0 else 'XYz',-degrees(bend)))
+    p(43093, 1, x+.5*s, 4.4, -5.2, tilt('XYz' if s>0 else 'xyz',-degrees(bend)))
+    p(4519, 71, x, 6, 2)
 
 step('pp. 46–50',
-     'Pin the two red 11L posts at the back. Lock the second frame between them using holes 2 and 6 from the top. Add both 7L braces to the base. Trial fit the guitar upright with the display visible. Support its weight until both sides seat.',
-     'Fest røde 11L-stolper bak. Fest neste ramme mellom dem i hull 2 og 6 ovenfra. Legg begge 7L-stag til bunnen. Prøv gitaren oppreist med synlig skjerm. Hold vekten til begge sider sitter.',
-     'Прикрепите красные стойки 11L сзади. Вторую раму поставьте между ними в отверстия 2 и 6 сверху. Добавьте две распорки 7L. Примерьте гитару вертикально экраном наружу. Не отпускайте её до опоры с обеих сторон.',
-     'Rote 11L-Pfosten hinten anstecken. Zweiten Rahmen zwischen ihnen in Loch 2 und 6 von oben befestigen. Zwei 7L-Streben bis zur Basis einsetzen. Gitarre aufrecht mit sichtbarer Anzeige einpassen. Gewicht bis zum sicheren Sitz abstützen.',side,16)
-p(64178, 71, 24, -3, 5, D)
+     'Pin red 11L posts at the back. Fix the second frame in holes 2 and 6 from the top. On each 7L diagonal put hole 1 on the projecting axle and hole 6 on the post, three studs back and four up. Support the guitar until both cradles seat.',
+     'Fest røde 11L bak. Fest neste ramme i hull 2 og 6 ovenfra. På hver 7L-diagonal går hull 1 på utstikkende aksel og hull 6 på stolpen, tre tapper bak og fire opp. Støtt gitaren til begge sidene hviler.',
+     'Поставьте красные 11L сзади. Закрепите вторую раму во 2-м и 6-м отверстиях сверху. На каждом раскосе 7L наденьте отверстие 1 на выступающую ось, а 6 на стойку, три шага назад и четыре вверх. Поддерживайте гитару до посадки на обе опоры.',
+     'Rote 11L hinten anstecken. Zweiten Rahmen bei Loch 2 und 6 von oben sichern. An jeder 7L-Strebe Loch 1 auf die vorstehende Achse, Loch 6 am Pfosten drei Raster nach hinten und vier nach oben befestigen. Gitarre bis zur beidseitigen Auflage stützen.',side,16)
+p(64178, 71, 32, -3, 5, D)
 for s in both:
-    p(32525, 4, 24+s*3, 1, 5, BY)
+    p(32525, 4, 32+s*3, 1, 5, BY)
     for y in (-3,1):
-        pin(24+s*2.5, y, 5)
-    p(32524, 0, 24+s*4, 3.6, 3.8, tilt(BY, -36.86989765))
-    pin(24+s*3.5, 2, 5)
-    pin(24+s*3.5, 6, 2)
+        pin(32+s*2.5, y, 5)
+    p(32524, 0, 32+s*4, 3.6, 3.8, tilt(BY, -36.86989765))
+    pin(32+s*3.5, 2, 5)
+
+# Check actual transforms written to LDraw. All local offsets below are stud units.
+from math import cos, sin, radians, dist, hypot
+
+def at(pid, center, offset=(0, 0, 0), through=None):
+    """Locate a local bearing, pin or gear. through is (local axis, world axis)."""
+    def transform(m, v):
+        return tuple(sum(a*b for a,b in zip(row,v)) for row in (m[:3], m[3:6], m[6:]))
+    for line in rows:
+        f = line.split()
+        if f[0] != '1' or f[14] != str(pid)+'.dat':
+            continue
+        q = tuple(float(t)/20 for t in f[2:5])
+        if dist(q,center) > 1e-5:
+            continue
+        m = tuple(map(float, f[5:14]))
+        if through:
+            i,j = through
+            assert abs(abs(m[j*3+i])-1) < 1e-6, (pid,q,through)
+        return tuple(a+b for a,b in zip(q,transform(m,offset)))
+    raise AssertionError((pid, center))
+
+def axis(k, *points):
+    """A common line along axis k. Compare both perpendicular coordinates."""
+    q = points[0]
+    for p0 in points[1:]:
+        assert all(abs(p0[j]-q[j]) < 1e-5 for j in range(3) if j != k), (k,q,p0)
+X,Y,Z = range(3)
+
+# Plucking lever. The pivot goes through both tall rails and all three
+# red cross sockets. The outer moving socket above the button is at Z=3.
+pivot=at(32073,(5,-2,1),through=(X,Z))
+wheel=at('4185a',(5+2*c,-2+2*sin(angle),4.5),through=(Z,Z))
+axis(Z,wheel,at(87083,(5+2*c,-2+2*sin(angle),2.95),through=(X,Z)))
+for z in (0,2):
+    axis(Z,pivot,at(32524,(5,1,z),(0,0,-3),(Y,Z)))
+for z in (-1,1,3):
+    red=(5+c,-2+sin(angle),z)
+    axis(Z,pivot,at(32184,red,(0,-1,0),(X,Z)))
+    if z>0:
+        axis(Z,wheel,at(32184,red,(0,1,0),(X,Z)))
+button=at(95648,(5,3,3),(0,-2,-4),(Z,Y))
+assert button==(7,-1,3)
+for i in range(26):
+    # 0.25 stud vertical sweep to first nominal contact. No sensor compression.
+    y=-1.7+i*.01
+    dx=(4-(y+2)**2)**.5
+    assert abs(hypot(dx,y+2)-2)<1e-6 and 0<=2-dx<.08
+    assert y+.45<=button[Y]+1e-6
+assert abs(y+.45-button[Y])<1e-6
+for z in (-3,-1):
+    axis(X,at(99455,(11,2,-4.5),(0,2,z+4.5),(X,X)),
+         at(64179,(9,2,0),(2,0,-z),(Y,X)),
+         at(6558 if z==-3 else 2780,(9 if z==-3 else 9.5,4,z),through=(X,X)))
+axis(Z,at(99455,(11,2,-4.5),through=(Z,Z)),at(4519,(11,2,-5),through=(X,Z)),
+     at(32348,(11,2,-6),through=(Y,Z)))
+for sign,pid,q in [(-1,32348,(11,2,-6)),(1,32271,(24.2,-3.6,-6))]:
+    key=at(pid,raised(q),(2.4,0,4.8) if sign<0 else (1.6,0,7.2),(Y,Z))
+    axis(Z,key,at(4519,key,through=(X,Z)))
+    for z in (-5,-7):
+        axis(Z,key,at(32184,raised((16.4,-1.2,z)),(0,sign,0),(X,Z)))
+
+# Neck. Check end stops, slider attachment and the actual three rail layers.
+for t in both:
+    axis(Y,at(32140,(-36,1,2*t),through=(Y,Y)),at(43093,(-36,.5,2*t),through=(X,Y)),
+         at(32524,(-36,0,0),(0,0,2*t),(Y,Y)))
+    for z in (2,4):
+        axis(Y,at(64391 if t>0 else 64683,(-31,-1,t),(0,0,z),(Y,Y)),
+             at(2780,(-31-z,-.5,t),through=(X,Y)))
+    for x in (-48,-49):
+        axis(Z,at(64681 if t>0 else 64393,(-46,1,2*t),(0,0,-46-x),(Y,Z)),
+             at(6558,(x,1,1 if x==-49 else -1),through=(X,Z)))
+rails={z:set() for z in both+(0,)}
+for line in rows:
+    f=line.split()
+    if f[0]!='1' or f[14][:-4] not in ('32278','41239','40490','32316','32525'):
+        continue
+    x,y,z=(float(a)/20 for a in f[2:5])
+    if x>-15 or y!=1 or z not in rails:
+        continue
+    half={'32278':7,'41239':6,'40490':4,'32316':2,'32525':5}[f[14][:-4]]
+    assert abs(float(f[7]))==1
+    rails[z].update(range(int(x)-half,int(x)+half+1))
+assert all(set(range(-40,-21))<=row for row in rails.values())
+for i in range(53):
+    centre=-38+i*.25
+    assert centre-2.3>-45.5 and centre+4.5<-17.5
+    assert centre-1.45>-40.5 and centre+2.45<-21.5
+
+# Two keyed 3x7 bends per cradle. The straight 7L diagonal uses a
+# 3:4:5 hole pattern, with one hole projecting above its upper pin.
+for t in both:
+    x=32+3*t
+    foot=(x,6,2)
+    rail=(x+t,-1.36,-3.52)
+    for q,r,y,z in [((0,0,6),(1.6,0,7.2),6,-4),((1.6,0,7.2),(0,0,6),4.4,-5.2)]:
+        axis(X,at(32271,foot,q,(Y,X)),at(32271,rail,r,(Y,X)),
+             at(43093,(x+.5*t,y,z),through=(X,X)))
+    upper=at(32524,(x+t,3.6,3.8),(0,0,-2),(Y,X))
+    lower=at(32524,(x+t,3.6,3.8),(0,0,3),(Y,X))
+    axis(X,upper,at(32525,(x,1,5),(0,0,1),(Y,X)),at(2780,(x+.5*t,2,5),through=(X,X)))
+    axis(X,lower,at(32271,foot),at(4519,foot,through=(X,X)),at(64178,(32,6,0),(2*t,0,2),(X,X)))
+    assert abs(dist(upper,lower)-5)<1e-6
+    for y in (-3,1):
+        axis(X,at(64178,(32,-3,5),(2*t,0,y+3),(X,X)),
+             at(2780,(32+2.5*t,y,5),through=(X,X)),at(32525,(x,1,5),(0,0,y-1),(Y,X)))
+
 save([.27,-1,-.7])
