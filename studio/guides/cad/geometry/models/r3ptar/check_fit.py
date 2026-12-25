@@ -70,9 +70,15 @@ def check_fit(path=HERE / 'model.ldr'):
     block, upright, offset, bore = parts(8, 6536, 1)[0]
     seat(block, upright, vertical, 6)
     seat(block+offset, bore, bar, 3)
-    for tube, line, _, _ in parts(8, 62462, 2):
-        same(line.cross(bar[1]), Vec(0, 0, 0), 'sleeve axis')
-        seat(min((tube+line, tube-line), key=lambda p: dist(p, bar[0])), line, bar, 3)
+    # The two 2L sleeves butt against opposite faces of the 1L block.
+    # Coaxiality alone would miss a sleeve sliding through the block.
+    sleeves = parts(8, 62462, 2)
+    for side in (-1, 1):
+        out = side*bar[1]
+        target = bar[0]+1.5*out
+        tube, line, _, _ = nearest(target, sleeves)
+        same(tube, target, 'sleeve centre')
+        seat(tube-.5*out, line, bar, 3)
     tie, _, axis, along = parts(8, 6632, 1)[0]
     for hole in (tie, tie+2*along):
         axle = nearest(hole, parts(8, 32062, 2))
