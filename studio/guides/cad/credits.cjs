@@ -27,6 +27,7 @@ const designs={
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
   'nxt-camp-bot':['Sam Last','campbotNXT.lxf'],
+  'nxt-driving-base':['Muhannad Al-Khodari, roboticarena.net','NXTBase.pdf'],
   'four-wheel-sumo':['Sam Last','4WheelDriveSumoBot.lxf'],
   'flipper-sumo':['David Luders','Flipper.lxf'],
   wytch3:[sahar,'wytch3.pdf#page=80'],

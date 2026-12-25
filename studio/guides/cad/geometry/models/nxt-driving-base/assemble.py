@@ -72,11 +72,12 @@ part(53788, white, 0, -110, -40, 'XyZ')
 
 stage('Pages 21-24 - rear rollers')
 for s in (-1,1):
-    part(32140, dark, s*120, 0, -140, 'yxZ')
+    # Pages 21–24 show two pins in the low, outer row of motor tail holes.
+    part(32140, dark, s*100, 20, -140, 'yxZ')
     for z in (-160,-180):
-        part(2780, black, s*110, 0, z)
-    part(3749, 19, s*130, 20, -200, 'xyz' if s == 1 else 'XyZ')
-    part('4185a', dark, s*135, 20, -200, 'Zyx')
+        part(2780, black, s*90, 20, z)
+    part(3749, 19, s*110, 40, -200, 'xyz' if s == 1 else 'XyZ')
+    part('4185a', dark, s*115, 40, -200, 'Zyx')
 
 # The two hubs are part of the motor shortcuts. Four plug ends are omitted.
 # Page 25, by part family. The 4L upright axles and 8L wheel axles are distinct.
