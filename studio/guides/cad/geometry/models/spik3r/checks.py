@@ -48,16 +48,32 @@ def verify(path):
     match("tail covers", [p.p for p in model.parts(2780, 4)],
           [p.at(0,.5,z) for p in covers for z in (2,3)])
 
-    # Axles enter three parallel slots. Only the axial slide is unconstrained.
+    # Each ear fits between two prongs of the split block. Locate the two
+    # hidden pin holes from the block itself and check against the 5L arm.
     fork = model.one(54271)
-    for part in model.parts(32062, 5, 6) + model.parts(32073, 7):
-        side = 0 if part.pid == "32073" else (1 if part.stage == 5 else -1)
-        parallel("launcher axle", part.x, fork.z)
-        delta = part.p - fork.at(x=2*side)
-        slide = sum(v*w for v,w in zip(delta, fork.z))
-        if abs(slide) > .5:
-            raise ValueError("launcher axle outside socket")
-        close("launcher bores", part.p, fork.at(x=2*side, z=slide), .02)
+    for stage, side in ((5, 1), (6, -1)):
+        block = model.one(41678, stage)
+        axle = model.one(32062, stage)
+        for part in (block, axle):
+            parallel("launcher bore", part.x, fork.z)
+            close("ear centre", part.p, fork.at(x=2*side), .00001)
+        holes = [block.at(x, -.5, -1) for x in (-.5, .5)]
+        arm = model.one(32316, stage)
+        match("launcher arm pins", [p.p for p in model.parts(2780, stage)],
+              holes + [arm.at(y=-.5, z=z) for z in (-2, 0)])
+        match("split block", holes, [arm.at(y=-.5, z=z) for z in (1, 2)])
+
+    shaft, connector = model.one(32073, 7), model.one(32039, 7)
+    parallel("launcher shaft", shaft.x, fork.z)
+    parallel("central bore", shaft.p-fork.p, fork.z)
+    close("shaft insertion", shaft.at(x=-2.5), connector.at(z=-.5))
+    cross = model.one(4519, 7)
+    close("cross pin centre", cross.p, connector.at(z=-1))
+    parallel("cross pin", cross.x, connector.x)
+    links = model.parts(74695, 7)
+    match("short link ends", [r.at(z=1) for r in links],
+          [r.at(x=-.5) for r in model.parts(43093, 7)])
+    match("short link pivots", [r.p for r in links], [cross.at(x=i) for i in (-1, 1)])
     mag = model.one(53550)
     close("magazine clip", mag.p, fork.at(0, -3, -1))
     angle = radians(22.5)

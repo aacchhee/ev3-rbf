@@ -3,7 +3,7 @@
 Original LDraw assembly by Philippe Hurbain [Philo]. Changes in AUDIT.md.
 https://library.ldraw.org/omr/sets/1018 · https://creativecommons.org/licenses/by/2.0/
 """
-from math import hypot, sqrt
+from math import cos, hypot, radians, sin, sqrt
 from pathlib import Path
 import sys
 
@@ -24,12 +24,52 @@ def read():
     # The first ball bears on the jaws. Preserve the guide path in this pose
     # and give successive 16.5 mm balls their nominal centre spacing.
     tail = records["tail"]
+    seat_fork(tail)
     prev = tail[62][2]
     for i in (68, 69):
         pid, col, point, *basis = tail[i]
         prev += (point-prev).unit()*41.25
         tail[i] = pid, col, prev, *basis
     return records
+
+
+def seat_fork(tail):
+    """Fit the launcher between both split blocks on pp. 12–19, in LDU."""
+    def place(i, point, x, y):
+        tail[i] = *tail[i][:2], point, x, y, x.cross(y)
+
+    def dot(a, b):
+        return sum(x*y for x, y in zip(a, b))
+
+    # Two pins in each arm define the long axis. The axle passes one pitch
+    # above these pins and the 20 LDU ear fits between the two prongs.
+    axis = (tail[38][2]-tail[39][2]).unit()
+    down = Z.cross(axis)
+    centre = (tail[38][2]+tail[39][2])*.5 - 20*down + 50*Z
+    for side, first in ((-1, 40), (1, 48)):
+        for i in (first, first+1):
+            place(i, centre+side*40*Z, -side*axis, -side*Z)
+
+    # Intersect the centre line with a one-pitch circle about the fixed
+    # elbow pin. Use the solution nearest the launcher for the 3L axle.
+    anchor = (tail[51][2]+tail[58][2])*.5
+    shift = dot(anchor-centre, axis) - sqrt(400-dot(anchor-centre, down)**2)
+    joint = centre+shift*axis
+    toward = (anchor-joint).unit()
+    for side, i in ((1, 52), (-1, 54)):
+        place(i, joint+side*20*Z, toward.cross(Z), -Z)
+    place(53, joint, -Z, toward)
+    place(55, joint-20*axis, -Z, -down)
+    # The inner 5L shaft stops at the back wall of the connector.
+    place(56, joint-60*axis, -axis, down)
+    old = tail[61][2]
+    place(61, centre, -Z, down)
+    feed = cos(radians(22.5))*axis + sin(radians(22.5))*down
+    clip = centre-60*down-20*axis
+    place(63, clip-40*feed-100*Z.cross(feed), Z, feed)
+    for i in (62, 68, 69):
+        _, _, p, x, y, _ = tail[i]
+        place(i, p+centre-old, x, y)
 
 
 def close_links(body):
