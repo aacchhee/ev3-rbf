@@ -6,10 +6,11 @@ from pathlib import Path
 
 import ev3_dc as ev
 
-from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES,
+from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES, SampleGroup,
                    command, condition_sensors, record)
 from motion import Drive as _Drive, motor_travel
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
+from panel import Panel, PanelCommands
 from rbf import Program
 from recording import MAX_ROWS, Recording
 from runner import run_lesson
@@ -41,6 +42,11 @@ class _Wait:
 
 
 @dataclass(frozen=True)
+class _BrakeAll:
+    text: str = "Brake outputs A through D"
+
+
+@dataclass(frozen=True)
 class _SensorWait:
     sensor: Sensor
     port: int
@@ -48,7 +54,8 @@ class _SensorWait:
     threshold: int
 
 
-_Action = _Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
+_Action = (_Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
+           | SampleGroup | Panel | _BrakeAll)
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
@@ -61,7 +68,11 @@ def _ms(seconds: float) -> int:
     return round(seconds * 1000)
 
 
-class Robot:
+def _outputs(actions):
+    return tuple(dict.fromkeys(port for a in actions if isinstance(a, _Drive) for port in a.ports))
+
+
+class Robot(PanelCommands):
     """Calls record actions. Only run_live() sends anything to a connected brick."""
 
     def __init__(self, motors: str = "BC"):
@@ -75,6 +86,11 @@ class Robot:
         if len(self._actions) >= MAX_STEPS:
             raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
         self._actions.append(action)
+
+    @property
+    def motor_mask(self) -> int:
+        """All outputs that the lesson may drive, including conditional attachments."""
+        return sum(_outputs(self._actions))
 
     def steps(self) -> list[str]:
         """Preview numbered brick steps, then summarize any commanded motion."""
@@ -101,6 +117,60 @@ class Robot:
     def reflection(self, port: int = 3) -> int:
         """Reflected light percentage in a lesson."""
         raise TypeError("use reflection() inside @brick_lesson")
+
+    def color(self, port: int = 3) -> int:
+        """EV3 color ID, 0 through 7."""
+        raise TypeError("use color() inside @brick_lesson")
+
+    def rgb(self, port: int = 3) -> tuple[int, int, int]:
+        """One raw EV3 color sample, unpacked into red, green and blue."""
+        raise TypeError("use rgb() inside @brick_lesson")
+
+    def distance_mm(self, port: int = 4) -> int:
+        """EV3 ultrasonic distance in mm. Treat 2550 as no echo."""
+        raise TypeError("use distance_mm() inside @brick_lesson")
+
+    def angle(self, port: int = 2) -> int:
+        """Gyro heading in degrees, relative to sensor initialization."""
+        raise TypeError("use angle() inside @brick_lesson")
+
+    def gyro_rate(self, port: int = 2) -> int:
+        """Gyro rate in degrees per second."""
+        raise TypeError("use gyro_rate() inside @brick_lesson")
+
+    def proximity(self, port: int = 4) -> int:
+        """EV3 infrared relative proximity, 0 through 100."""
+        raise TypeError("use proximity() inside @brick_lesson")
+
+    def remote(self, port: int = 4) -> int:
+        """Infrared button code on channel one."""
+        raise TypeError("use remote() inside @brick_lesson")
+
+    def remote_channels(self, port: int = 4) -> tuple[int, int, int, int]:
+        """One infrared sample for all four channels."""
+        raise TypeError("use remote_channels() inside @brick_lesson")
+
+    def button(self, key: int) -> bool:
+        """Test Up, Enter, Down, Right or Left (1 to 5). Back remains reserved."""
+        raise TypeError("use button() inside @brick_lesson")
+
+    @command
+    def stop_all(self):
+        """Explicitly brake all four outputs, including ones outside the drive pair."""
+        self._record(_BrakeAll())
+
+    @command
+    def motor(self, port: str, *, speed: int = 25, seconds=None, degrees=None, rotations=None):
+        """Move one EV3 motor for a fixed time or travel. Speed determines direction."""
+        if not isinstance(port, str) or port not in _PORTS:
+            raise ValueError("choose motor A, B, C or D")
+        if sum(x is not None for x in (seconds, degrees, rotations)) != 1:
+            raise ValueError("choose exactly one of seconds, degrees or rotations")
+        ports = (_PORTS[port],)
+        if seconds is not None:
+            self._record(_Drive(speed, _ms(seconds), ports))
+        else:
+            self._record(motor_travel(ports, speed, 0, degrees, rotations))
 
     def log(self, *values: int) -> None:
         """Save a timestamp and up to six named lesson variables for PC retrieval."""
@@ -168,8 +238,9 @@ class Robot:
         Supply a fresh connection in a with block. Discard it after any link error.
         """
         actions = tuple(self._actions)
-        ports = self._ports if any(isinstance(a, _Drive) for a in actions) else ()
-        if ports and allow_motion is not True:
+        ports = _outputs(actions)
+        brakes = any(isinstance(a, _BrakeAll) for a in actions)
+        if (ports or brakes) and allow_motion is not True:
             raise PermissionError("the whole lesson can run offline. Clear the path and "
                                   "set allow_motion=True to drive")
         image = _compile(actions)
@@ -239,7 +310,9 @@ def _max_drive(actions, cost) -> int:
 
 
 def _reads(action):
-    if isinstance(action, Assign):
+    if isinstance(action, SampleGroup):
+        yield action.sensor
+    elif isinstance(action, Assign):
         yield from action.expr.sensors()
     elif isinstance(action, Block):
         yield from condition_sensors(action.condition)
@@ -292,8 +365,8 @@ def _budget(actions) -> int:
     return total
 
 
-def _duration(action: _Beep | _Wait | _Drive | _SensorWait | Assign | Log) -> int:
-    if isinstance(action, (Assign, Log)):
+def _duration(action: _Action) -> int:
+    if isinstance(action, (Assign, Log, SampleGroup, Panel, _BrakeAll)):
         return 0
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
@@ -303,7 +376,7 @@ def _duration(action: _Beep | _Wait | _Drive | _SensorWait | Assign | Log) -> in
 
 
 def _describe(action: _Action) -> str:
-    if isinstance(action, (Assign, Block)):
+    if isinstance(action, (Assign, Block, SampleGroup, Panel, _BrakeAll)):
         return action.text
     if isinstance(action, Log):
         return f"Log elapsed_ms, {', '.join(action.names)} to Samples.bin"
@@ -318,6 +391,8 @@ def _describe(action: _Action) -> str:
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
         description = (f"Drive {letters} with speed={action.speed}" if isinstance(action.speed, Expr)
                        else f"Drive {letters} at {action.speed}%")
+        if len(action.ports) == 1:
+            description = f"Motor {letters} at {action.speed}%"
         details = []
         if isinstance(action.turn, Expr):
             details.append(f"turn={action.turn}")
@@ -375,10 +450,18 @@ class _Lesson:
         sensors = any(isinstance(a, _SensorWait) or any(_reads(a)) for a in actions)
         if sensors or any(isinstance(a, _Drive) for a in actions):
             self.device, self.mode = p.local(), p.local()
-        drive = next((a for a in actions if isinstance(a, _Drive)), None)
+        self.ports = _outputs(actions)
+        drive = bool(self.ports)
         if drive:
-            self.ports = drive.ports
-            self.mask = drive.ports[0] | drive.ports[1]
+            self.mask = sum(self.ports)
+            self.rechecks = {}
+            for action in actions:
+                if isinstance(action, _Drive):
+                    for port in action.ports:
+                        # Only compare types with motors in the same command.
+                        previous = self.rechecks.setdefault(port, action.ports)
+                        if previous != action.ports:
+                            self.rechecks[port] = (port,)
             self.kind, self.busy = p.local(), p.local()
             self.start, self.elapsed = p.local(4), p.timer_local()
             self.counts = p.local(4), p.local(4)
@@ -410,6 +493,14 @@ class _Lesson:
         self.p.emit(ev.opMove8_8, step, ev.GVX(1))
         if isinstance(action, Assign):
             self.values.assign(action)
+        elif isinstance(action, SampleGroup):
+            readings = self.sample(action.sensor, action.port, f"group_{step}")
+            for name, reading in zip(action.names, readings):
+                self.values.store(name, reading)
+        elif isinstance(action, Panel):
+            action.emit(self.p, self.values)
+        elif isinstance(action, _BrakeAll):
+            self.p.emit(ev.opOutput_Stop, 0, 15, 1)
         elif isinstance(action, Log):
             self.recording.append(self.values.variables)
         elif isinstance(action, _Beep):
@@ -491,7 +582,7 @@ class _Lesson:
         again, ready = label + "_again", label + "_ready"
         p.emit(ev.opMove8_8, SAMPLE_TRIES, self.ticks)
         p.label(label)
-        self.read_sensor(sensor, port, label + "_sample", again)
+        result = self.read_sensor(sensor, port, label + "_sample", again)
         if branch is None:
             p.jump(ev.opJr, ready)
         else:
@@ -504,7 +595,7 @@ class _Lesson:
         p.wait(sensor.poll_ms)
         p.jump(ev.opJr, label)
         p.label(ready)
-        return self.reading
+        return result
 
     def drive(self, step: int, action: _Drive) -> None:
         p = self.p
@@ -529,16 +620,21 @@ class _Lesson:
                 p.jump(ev.opJr_Neq8, self.fault(Result.MIXED), self.device, self.kind)
 
         moving, done = f"moving_{step}", f"done_{step}"
+        mask = sum(action.ports)
         if action.measured:
             # Reset the command counters, leaving the sensor counts intact.
-            p.emit(ev.opOutput_Reset, 0, self.mask)
+            p.emit(ev.opOutput_Reset, 0, mask)
         for port, count in zip(action.ports, self.counts):
             p.emit(ev.opOutput_Get_Count, 0, port.bit_length() - 1, count)
         p.emit(ev.opTimer_Read, self.start)
         for last in self.changed:
             p.emit(ev.opMove32_32, self.start, last)
-        opcode = ev.opOutput_Step_Sync if action.measured else ev.opOutput_Time_Sync
-        p.emit(opcode, 0, self.mask, speed, wire_turn, amount, 1)
+        if len(action.ports) == 1:
+            opcode = ev.opOutput_Step_Speed if action.measured else ev.opOutput_Time_Speed
+            p.emit(opcode, 0, mask, speed, 0, amount, 0, 1)
+        else:
+            opcode = ev.opOutput_Step_Sync if action.measured else ev.opOutput_Time_Sync
+            p.emit(opcode, 0, mask, speed, wire_turn, amount, 1)
         p.label(moving)
         p.wait(POLL_MS)
         for port in action.ports:
@@ -566,14 +662,15 @@ class _Lesson:
             p.jump(ev.opJr_Gteq32, self.fault(Result.NO_ROTATION, index + 1),
                    self.elapsed, NO_ROTATION_MS)
             p.label(checked)
-        p.emit(ev.opOutput_Test, 0, self.mask, self.busy)
+        p.emit(ev.opOutput_Test, 0, mask, self.busy)
         p.jump(ev.opJr_False, done, self.busy)
         p.emit(ev.opTimer_Read, self.elapsed)
         p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
         p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, deadline)
         p.jump(ev.opJr, moving)
         p.label(done)
-        if action.calculated or action.measured or (self.loops and action.ms < SHORT_DRIVE_MS):
+        if (len(action.ports) == 1 or action.calculated or action.measured
+                or (self.loops and action.ms < SHORT_DRIVE_MS)):
             # A short pass can finish before the stall timer expires. After
             # at least one wait, last == start means no count ever changed.
             # A measured move can also finish in a single poll.
@@ -614,7 +711,7 @@ class _Lesson:
         p.jump(ev.opJr, self.fault(sensor.timeout, port + 1))
         p.label(done)
 
-    def read_sensor(self, sensor: Sensor, port: int, sample: str, again: str) -> None:
+    def read_sensor(self, sensor: Sensor, port: int, sample: str, again: str):
         p = self.p
         p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, port, self.device, self.mode)
         for kind in sensor.type_ids[:-1]:
@@ -623,12 +720,22 @@ class _Lesson:
         p.label(sample)
         # Request the mode without changing type. Discard a mode switch, busy
         # status or invalid reading. All of them consume one poll of the budget.
-        p.emit(ev.opInput_Read, 0, port, 0, sensor.mode, self.reading)
+        if sensor.raw_count:
+            readings = tuple(p.local(4) for _ in range(sensor.raw_count))
+            p.emit(ev.opInput_ReadExt, 0, port, 0, sensor.mode, ev.DATA_RAW, len(readings), *readings)
+        else:
+            p.emit(ev.opInput_Read, 0, port, 0, sensor.mode, self.reading)
         p.jump(ev.opJr_Neq8, again, self.mode, sensor.mode)
         p.emit(ev.opInput_Test, 0, port, self.device)
         p.jump(ev.opJr_True, again, self.device)
+        if sensor.raw_count:
+            for value in readings:
+                p.jump(ev.opJr_Lt32, again, value, sensor.minimum)
+                p.jump(ev.opJr_Gt32, again, value, sensor.maximum)
+            return readings
         p.jump(ev.opJr_Lt8, again, self.reading, sensor.minimum)
         p.jump(ev.opJr_Gt8, again, self.reading, sensor.maximum)
+        return self.reading
 
     def settle(self) -> None:
         """Retain the synchronized drive's brake until both speeds settle or time runs out."""
@@ -638,10 +745,12 @@ class _Lesson:
         # Sample before issuing a stop, and only at normal lesson completion.
         p.emit(ev.opTimer_Read, self.start)
         p.label("settle")
-        for port, speed in zip(self.ports, (left, right)):
+        speeds = [left, right][:len(self.ports)] + [p.local() for _ in self.ports[2:]]
+        for port, speed in zip(self.ports, speeds):
             p.emit(ev.opOutput_Read, 0, port.bit_length() - 1, speed, tacho)
-        p.jump(ev.opJr_Neq8, "check_time", left, 0)
-        p.jump(ev.opJr_Eq8, "release", right, 0)
+        for speed in speeds[:-1]:
+            p.jump(ev.opJr_Neq8, "check_time", speed, 0)
+        p.jump(ev.opJr_Eq8, "release", speeds[-1], 0)
         p.label("check_time")
         p.emit(ev.opTimer_Read, self.elapsed)
         p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
@@ -654,14 +763,14 @@ class _Lesson:
         if self.mask:
             self.p.emit(ev.opOutput_Stop, 0, self.mask, 0)
 
-    def recheck_ports(self, label: str) -> None:
+    def recheck_ports(self, label: str, number: int) -> None:
         """After releasing the pair, allow the firmware to identify a lost cable."""
         p = self.p
         retry = label + "_recheck"
         p.emit(ev.opMove8_8, RECHECK_POLLS, self.busy)
         p.label(retry)
         p.wait(RECHECK_MS)
-        for port in self.ports:
+        for port in self.rechecks[1 << (number - 1)]:
             p.emit(ev.opInput_Device, ev.GET_TYPEMODE, 0, ev.port_motor_input(port),
                    self.device, self.mode)
             lost = self.faults[Result.LOST_MOTOR, port.bit_length()]
@@ -686,7 +795,7 @@ class _Lesson:
                 if code == Result.LOST_MOTOR:
                     p.label(label + "_released")
                 if code == Result.NO_ROTATION:
-                    self.recheck_ports(label)
+                    self.recheck_ports(label, port)
                 p.emit(ev.opMove8_8, port, ev.GVX(2))
                 p.emit(ev.opMove8_8, code, ev.GVX(3))
                 message = code.message(port).encode("ascii")

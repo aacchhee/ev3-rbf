@@ -10,7 +10,8 @@ import struct
 
 def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0,
           reply=None, mask=6, lost=None, modes=(), settling=(), clock_step=0, speeds=(),
-          counts=lambda index, ms: ms, lost_after_stop=None, inputs=None, files=None):
+          counts=lambda index, ms: ms, lost_after_stop=None, inputs=None, files=None,
+          buttons=(), motor_types=None):
     """Trace only the opcodes used here. Supply sensor and motor status in software."""
     magic, size, version, count, shared, pc, owner, triggers, local_size = (
         struct.unpack_from("<4sIHHIIHHI", image)
@@ -37,10 +38,13 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
     motion_until = now
     moving = False
     released_at = None
-    mode = chain(modes, repeat(0))
+    mode = chain(modes, repeat(None))
+    keys = chain(buttons, repeat(0))
+    motor_types = motor_types or {}
+    active_mask = mask
     busy = chain(settling, repeat(0))
-    speed_samples = chain(speeds, repeat((0, 0)))
     indexes = [i for i in range(4) if mask & (1 << i)]
+    speed_samples = chain(speeds, repeat((0,) * len(indexes)))
     sampled = set()
     types = chain(sensor if isinstance(sensor, list) else (), repeat(sensor))
 
@@ -96,8 +100,35 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
         if op == 0x0A:
             check(pc == len(image) and not sampled and opened is None)
             return events
+        elif op == 0x82:
+            check(read() == 27)
+            events.append(("led", read()))
+        elif op == 0x83:
+            check(read() == 9)
+            key = read()
+            check(1 <= key <= 5)
+            put(local(), int(next(keys) == key), 1)
         elif op == 0x84:
-            check(read() == 1 and byte() == 0x84 and read() == 5)
+            check(read() == 1 and byte() == 0x84)
+            sub = read()
+            if sub == 17:
+                font = read()
+                check(0 <= font <= 3 and byte() == 0x84 and read() == 5)
+                check((read(), read(), read()) == (1, 2, 8))
+                caption, numbers = string().decode("ascii"), []
+                while image[pc] == 0x3B:
+                    byte()
+                    number, place = read(4), local(width=4)
+                    struct.pack_into("<f", memory, place, number)
+                    check(byte() == 0x84 and read() == 8)
+                    check((read(), read(), read()) == (1, 2, 38 + 28 * len(numbers)))
+                    check(local(width=4) == place and read() == 6 and read() == 0)
+                    numbers.append(number)
+                check(byte() == 0x84 and read() == 0)
+                check(byte() == 0x84 and read() == 17 and read() == 0)
+                events.append(("show", caption, font, *numbers))
+                continue
+            check(sub == 5)
             check((read(), read(), read()) == (1, 2, 40))
             check(byte() == 0x80)
             end = image.index(b"\0", pc)
@@ -122,12 +153,26 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
                 kind, current_mode = next(types), next(mode)
             else:
                 check(16 <= port <= 19 and (mask & (1 << (port - 16))))
-                kind, current_mode = {16: 7, 17: b, 18: c, 19: 7}[port], 0
-                if (moving and port == lost) or (
+                kind = motor_types.get(port - 16, {16: 7, 17: b, 18: c, 19: 7}[port])
+                current_mode = 0
+                if (moving and port == lost and active_mask & (1 << (port - 16))) or (
                         port == lost_after_stop and released_at is not None and now - released_at >= 100):
                     kind = 126
             put(local(), kind, 1)
-            put(local(), current_mode, 1)
+            mode_slot = local()
+            put(mode_slot, current_mode or 0, 1)
+        elif op == 0x9E:
+            check((read(), read(), read()) == (0, port, 0))
+            requested = read()
+            if current_mode is None:
+                put(mode_slot, requested, 1)
+            check(read() == 0x12)
+            length = read()
+            sample = next(supplied[port][1] if port in supplied else touch)
+            fields = (sample,) if isinstance(sample, int) else sample
+            check(1 <= length <= 4 and len(fields) == length)
+            for value in fields:
+                put(local(width=4), value, 4)
         elif op == 0x9A:
             check((read(), read(), read(), read()) == (0, port, 0, 0))
             put(local(), next(supplied[port][1] if port in supplied else touch), 1)
@@ -208,29 +253,36 @@ def trace(image, *, b=7, c=7, sensor=16, sensor_port=1, samples=(), busy_ticks=0
             put(local(), pair[indexes.index(index)], 1)
             tacho = local()
             check(tacho % 4 == 0 and tacho + 4 <= local_size)
-            if len(sampled) == 2:
+            if len(sampled) == len(indexes):
                 events.append(("speeds", *pair))
                 sampled.clear()
         elif op == 0xA9:
-            check((read(), read()) == (0, 2 if not shared else mask))
+            check((read(), read()) == (0, 2 if not shared else active_mask))
             if busy_ticks is None:
                 memory[local()] = int(now < motion_until)
             else:
                 memory[local()] = int(busy_ticks > 0)
                 busy_ticks -= 1
         elif op == 0xA2:
-            check((read(), read()) == (0, mask))
-            events.append(("reset", 0, mask))
-        elif op in (0xB0, 0xB1, 0xAE, 0xA3):
+            layer, selected = read(), read()
+            check(layer == 0 and selected and selected & mask == selected)
+            events.append(("reset", 0, selected))
+        elif op in (0xB0, 0xB1, 0xAE, 0xAF, 0xA3):
             if op == 0xA3:
                 released_at = now
-            moving = op in (0xB0, 0xB1)
-            name = {0xB0: "step_sync", 0xB1: "sync", 0xAE: "step", 0xA3: "stop"}[op]
+            moving = op != 0xA3
+            name = {0xB0: "step_sync", 0xB1: "sync", 0xAE: "step", 0xAF: "time", 0xA3: "stop"}[op]
             widths = {0xB0: (1, 1, 1, 2, 4, 1), 0xB1: (1, 1, 1, 2, 4, 1),
-                      0xAE: (1, 1, 1, 4, 4, 4, 1), 0xA3: (1, 1, 1)}[op]
+                      0xAE: (1, 1, 1, 4, 4, 4, 1), 0xAF: (1, 1, 1, 4, 4, 4, 1),
+                      0xA3: (1, 1, 1)}[op]
             events.append((name, *(read(width) for width in widths)))
-            if op == 0xB1:
+            if moving:
+                active_mask = events[-1][2]
+                check(active_mask > 0 and active_mask & mask == active_mask)
+            if op in (0xB1, 0xAF):
                 motion_until = now + events[-1][5]
+            else:
+                motion_until = now
         else:
             raise AssertionError(f"unknown opcode {op:#x} at {pc - 1}")
     raise AssertionError("program did not terminate")

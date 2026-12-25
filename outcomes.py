@@ -25,6 +25,8 @@ class Result(IntEnum):
     LOOP_LIMIT = 11
     MATH = 12
     PARAMETERS = 13
+    WRONG_SENSOR = 14
+    INVALID_SAMPLE = 15
 
     def message(self, port: int) -> str:
         """ASCII text that fits one line of the brick display."""
@@ -39,6 +41,8 @@ class Result(IntEnum):
             Result.LOOP_LIMIT: "Loop limit reached",
             Result.MATH: "Arithmetic error",
             Result.PARAMETERS: "Invalid drive",
+            Result.WRONG_SENSOR: f"Check sensor on {port}",
+            Result.INVALID_SAMPLE: f"Bad sample on {port}",
             Result.NO_TOUCH: f"No touch on port {port}",
             Result.TOUCH_TIMEOUT: f"Touch timeout on {port}",
             Result.NO_COLOR: f"No color on port {port}",

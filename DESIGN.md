@@ -192,6 +192,36 @@ exact length, and transposes the columns for CSV. A previous log remains
 until another logging lesson opens the file. There is no automatic history
 or recovery after power loss. Simulations use an in-memory file dictionary.
 
+## Devices used in the example catalog
+
+The [catalog](examples/README.md) pins the upstream sources, input
+assumptions and the behavior of each adaptation. The catalog CLI invokes
+the compiler and the trace. The PC experiments have no connection code.
+
+- [Raw inputs](sensors.py) use a fixed type, mode, width and domain.
+  INPUT_READEXT writes each component to a separate aligned DATA32
+  local. A mode change, busy state or invalid field consumes one attempt
+  for the entire group. Store the target variables only after all fields
+  pass. Faults 14 and 15 include the physical input number.
+- The [reader](logic.py) recognizes literal tuples of one to sixteen
+  bounded integers. A runtime index compiles to comparisons and a fault
+  path. A negative or oversized index fails before the selected result
+  can reach a motor command.
+- A single motor uses OUTPUT_TIME_SPEED or OUTPUT_STEP_SPEED with
+  zero ramp distances. Each motor action resets its own feedback window.
+  Single motors must show encoder movement even on the last poll. Only
+  motors on the current command must have matching types. The live
+  preflight, final speed checks and fault release cover the union of
+  all driven ports. A separate explicit stop_all action brakes A through
+  D and requires the live motion opt-in.
+- [Panel actions](panel.py) accept printable ASCII, literal LED patterns,
+  four font IDs and up to three named values. No string interpolation or
+  arbitrary bytes enter the VM. Each number uses a DATAF display scratch
+  variable. Only buttons 1 through 5 are read. Back remains reserved.
+- [Devices.lms](tests/reference/Devices.lms) is an encoding fixture
+  without a control loop. Never transfer it. The tests compare the
+  independently assembled bytes with the emitted instruction forms.
+
 ## Compilation and transfer
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via

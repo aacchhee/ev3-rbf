@@ -1,0 +1,138 @@
+"""Build and trace examples in memory. This command has no brick connection."""
+
+import argparse
+from dataclasses import dataclass
+from pathlib import Path
+import sys
+
+from examples import classroom, control, cube
+from examples.catalog import DEMOS, REMOTE, STICKERS, ir
+from outcomes import Result
+from readings import Readings, decode
+from recording import LOG_PATH
+from vm_trace import trace
+
+
+@dataclass
+class Replay:
+    image: bytes
+    events: list
+    data: Readings | None
+    steps: list[str]
+
+
+def replay(name, *, keys=None, jog=None):
+    demo = DEMOS[name]
+    lesson = classroom.jog(*jog) if jog else demo.lesson()
+    image, status, files = lesson.compile(), bytearray(4), {}
+    inputs = demo.inputs
+    if keys is not None:
+        if not 1 <= len(keys) <= 10 or any(type(k) is not int or k not in range(12) for k in keys):
+            raise ValueError("expected one to ten remote codes from 0 through 11")
+        padded = tuple(keys) + (0,) * (10 - len(keys))
+        if name in ("web", "droid", "ball", "spinner", "claw", "tracker"):
+            inputs = ir(padded)
+        elif name == "balance-remote":
+            inputs = {**inputs, **ir(tuple(key for key in padded for _ in range(6)))}
+        else:
+            raise ValueError("use --keys with a track or balance-remote example")
+    events = trace(image, inputs=inputs, buttons=demo.buttons, mask=lesson.motor_mask,
+                   reply=status, files=files, busy_ticks=None)
+    if status[3] != Result.DONE:
+        raise ValueError(f"{name} step {status[1]} failed with code {status[3]}")
+    data = decode(files[LOG_PATH]) if files else None
+    return Replay(image, events, data, lesson.steps())
+
+
+def companions(name, keys):
+    if name.startswith("balance-"):
+        pattern = name == "balance-drive"
+        rows = control.balance(keys or ([1] if pattern else REMOTE), pattern)
+        print("PC model   ms   IR   tilt(deg)   position(m)   yaw(deg)")
+        for row in rows:
+            print(*row, sep="  ")
+    elif name == "tune":
+        scores = control.tune()
+        cost, p, i, d = scores[0]
+        print(f"PC model   {len(scores)} combinations   cost {cost}   "
+              f"Kp {p/10:g}   Ki {i/10:g}   Kd {d/10:g}")
+    elif name == "cube":
+        solution(STICKERS)
+    elif name == "web":
+        print("Open examples/remote.html locally to make your own --keys command.")
+
+
+def solution(state):
+    turns = cube.solve(state)
+    print("PC solution", " ".join(turns) or "already solved")
+    for turn, actions, degrees in cube.plan(turns):
+        print(turn, *actions, "clamp", degrees, "motor degrees", "release")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("name", nargs="?", default="list", choices=["list", "all", *DEMOS])
+    parser.add_argument("--steps", action="store_true", help="print the student preview")
+    parser.add_argument("--build", type=Path, help="save a new local .rbf")
+    parser.add_argument("--csv", type=Path, help="new file for simulated sensor readings")
+    parser.add_argument("--keys", type=int, nargs="+", help="replay one to ten IR codes")
+    parser.add_argument("--port", choices=tuple("ABCD"), help="jog motor letter")
+    parser.add_argument("--degrees", type=int, help="jog signed travel")
+    parser.add_argument("--speed", type=int, help="jog percent")
+    parser.add_argument("--scan", type=Path, help="cube sticker CSV")
+    parser.add_argument("--white", type=Path, help="cube calibration CSV")
+    args = parser.parse_args()
+    if args.name in ("all", "list") and (args.build or args.csv or args.keys):
+        parser.error("choose one example for file output or remote input")
+    if args.build and args.build.suffix.lower() != ".rbf":
+        parser.error("choose a new .rbf file")
+    if args.csv and args.csv.suffix.lower() != ".csv":
+        parser.error("choose a new .csv file")
+    jog = None
+    if any(arg is not None for arg in (args.port, args.degrees, args.speed)):
+        if args.name != "jog":
+            parser.error("use --port, --degrees or --speed with jog")
+        jog = (args.port or "A", 90 if args.degrees is None else args.degrees,
+               20 if args.speed is None else args.speed)
+    print("OFFLINE    No EV3 connection.")
+    try:
+        if args.scan or args.white:
+            if (args.name != "cube" or not (args.scan and args.white)
+                    or args.csv or args.build or args.keys or args.steps):
+                parser.error("use cube --scan stickers.csv --white white.csv on its own")
+            print("Reading the two supplied CSVs for PC analysis only.")
+            solution(cube.classify(args.scan, args.white))
+            return
+        if args.name == "list":
+            for name, demo in DEMOS.items():
+                print(f"{name:18} {demo.description}")
+            return
+        print("Inputs and timing are simulated.")
+        for name in DEMOS if args.name == "all" else (args.name,):
+            run = replay(name, keys=args.keys, jog=jog)
+            count = len(run.data.rows) if run.data else 0
+            print(f"{name:18} {len(run.image):5} bytes  {count:3} rows  {DEMOS[name].description}")
+            if args.steps:
+                print(*run.steps, sep="\n")
+            if args.name != "all":
+                for event in run.events:
+                    if event[0] in ("show", "led", "time", "step", "sync", "step_sync", "stop"):
+                        print("  ", *event)
+                if run.data:
+                    run.data.write_csv(sys.stdout)
+            companions(name, args.keys)
+            if args.csv:
+                if not run.data:
+                    parser.error("choose an example that records readings")
+                with args.csv.open("x", encoding="utf-8", newline="") as output:
+                    run.data.write_csv(output)
+            if args.build:
+                with args.build.open("xb") as output:
+                    output.write(run.image)
+                print("Local image only. Simulated inputs are never embedded.")
+    except (ValueError, OSError) as error:
+        parser.exit(1, f"Example error: {error}\n")
+
+
+if __name__ == "__main__":
+    main()
