@@ -342,13 +342,13 @@ Laurens Valk · [Original](https://robotsquare.com/2015/10/06/explor3r-building-
 
 [p. 65](https://robotsquare.com/wp-content/uploads/2015/10/LEGOMINDSTORMSEV3DiscoveryBook-p65.jpg)
 
-**EN** · Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View.
+**EN** · Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View. For EXPLOR3R remote, keep the same wiring and aim the hand-held beacon at IR 4.
 
-**NB** · Sett en svart pinne i hver rød kobling. Skyv begge inn i de ytterste fremovervendte rammehullene. La midten stå åpen. Koble trykksensoren til inngang 1 med 25 cm kabel, unna hengslet. Test begge støtfangerspissene og sjekk trykk og slipp i Port View.
+**NB** · Sett en svart pinne i hver rød kobling. Skyv begge inn i de ytterste fremovervendte rammehullene. La midten stå åpen. Koble trykksensoren til inngang 1 med 25 cm kabel, unna hengslet. Test begge støtfangerspissene og sjekk trykk og slipp i Port View. For EXPLOR3R remote beholder du samme kabling og retter fjernkontrollen mot IR 4.
 
-**RU** · Вставьте чёрный штифт в каждый красный соединитель. Введите оба в крайние передние отверстия рамы. Среднее оставьте пустым. Подключите датчик касания ко входу 1 кабелем 25 см вдали от шарнира. Нажмите на каждый край бампера и проверьте нажатие и отпускание в Port View.
+**RU** · Вставьте чёрный штифт в каждый красный соединитель. Введите оба в крайние передние отверстия рамы. Среднее оставьте пустым. Подключите датчик касания ко входу 1 кабелем 25 см вдали от шарнира. Нажмите на каждый край бампера и проверьте нажатие и отпускание в Port View. Для EXPLOR3R remote оставьте те же подключения и направьте ИК-пульт на датчик 4.
 
-**DE** · Stecke je einen schwarzen Stift in die roten Verbinder. Drücke beide in die äußeren nach vorn gerichteten Rahmenlöcher. Mitte frei lassen. Verbinde den Tastsensor über 25 cm mit Eingang 1, Kabel vom Gelenk fernhalten. Prüfe Druck und Rückstellung an beiden Enden in Port View.
+**DE** · Stecke je einen schwarzen Stift in die roten Verbinder. Drücke beide in die äußeren nach vorn gerichteten Rahmenlöcher. Mitte frei lassen. Verbinde den Tastsensor über 25 cm mit Eingang 1, Kabel vom Gelenk fernhalten. Prüfe Druck und Rückstellung an beiden Enden in Port View. Für EXPLOR3R remote bleibt die Verkabelung gleich. Richte die Fernbedienung auf IR 4.
 
 2 × `2780` (0)
 

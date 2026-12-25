@@ -141,6 +141,6 @@
 0 // Place one grey hinge pin in the top of the first upright. Close the opposite side with the remaining 3×5 elbow over the other grey pin and the two black pins below. Press the centre beam against the button and release. It should spring back.
 1 0 40 -100 200 0 -1 0 0 0 1 -1 0 0 32526.dat
 0 STEP
-0 // Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View.
+0 // Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View. For EXPLOR3R remote, keep the same wiring and aim the hand-held beacon at IR 4.
 1 0 -40 0 130 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 40 0 130 0 1 0 0 0 1 1 0 0 2780.dat
