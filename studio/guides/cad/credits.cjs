@@ -13,6 +13,8 @@ const designs={
   'droidbot-2':[brothers+' (instructions by XCode Monks)','droidbot2instructions.pdf#page=138'],
   'droidbot-jr':[brothers+' (instructions by Anderson Harayashiki Moreira)','DroidJR.pdf'],
   sambot:['Anderson Harayashiki Moreira','SamBot.pdf'],
+  seesaw:['Young-jun Yi, Funers','Seesaw.pdf'],
+  'quadcopter-controller':[brothers,'Controller.pdf'],
   'im-possible-too':['Stu Nicholls','impossible-too.pdf'],
   cyberbot:[brothers,'cyberbot.lxf'],
   nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
@@ -26,8 +28,21 @@ const designs={
   'east3r-bunny':[sahar,'EAST3RBUNNY.pdf'],
   roost3r:[sahar,'ROOST3R.pdf']
 };
+const fllCasts = {
+  'fll-3': 'https://www.fllcasts.com/materials/3-easybot-build-with-lego-mindstorms-ev3',
+  'fll-265': 'https://www.fllcasts.com/materials/265-five-minute-bot',
+  'fll-337': 'https://www.fllcasts.com/materials/337-ev3-easy-bot-v2',
+  'fll-414': 'https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot'
+};
 function fields(file){
   const name=path.basename(file,'.png');
+  const fllId=Object.keys(fllCasts).find(key=>name.startsWith(key+'-'));
+  if(fllId) return {
+    Copyright:'Original design by FLLCasts. Independent illustration by ev3-rbf contributors.',
+    Source:fllCasts[fllId],
+    Description:'Proposed assembly based on the public preview. Hidden connections are inferred.',
+    'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
+  };
   if(name.startsWith('robot-arm-')) return {
     Copyright:'Original design by LEGO. Independent illustration by ev3-rbf contributors.',
     Source:'https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us',
