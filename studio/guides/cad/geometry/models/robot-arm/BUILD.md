@@ -96,11 +96,11 @@ Build the opposite white bow. Add four red feet, four axle pins and the short cr
 
 ### 11
 
-Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.
+Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Keep the centre pin’s transverse hole vertical for the axle shown on PDF page 43. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.
 
 [LEGO pp. 33-37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33) · 2 × grey `32525` · 2 × grey `48989` · 2 × blue `6558` · 4 × black `2780` · 1 × grey `87082` · 1 × grey `99009` · 1 × black `99010`
 
-![Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.](steps/robot-arm-11.png)
+![Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Keep the centre pin’s transverse hole vertical for the axle shown on PDF page 43. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.](steps/robot-arm-11.png)
 
 ### 12
 
@@ -172,11 +172,11 @@ Overlap two 13-hole beams by four holes. Fit two black pins and the white brace.
 
 ### 20
 
-Bridge the thin black links with a 10L and a 5L axle. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.
+Slide both thin black liftarms onto the 10L and 5L axles. Seat their flat faces together as on PDF page 67. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.
 
 [LEGO pp. 67-69](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=67) · 1 × black `3737` · 1 × grey `32073` · 2 × black `32449` · 2 × red `32140` · 2 × blue `6558` · 2 × black `2780` · 1 × grey `3649`
 
-![Bridge the thin black links with a 10L and a 5L axle. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.](steps/robot-arm-20.png)
+![Slide both thin black liftarms onto the 10L and 5L axles. Seat their flat faces together as on PDF page 67. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.](steps/robot-arm-20.png)
 
 ### 21
 
