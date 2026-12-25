@@ -15,7 +15,7 @@ from sensors import REFLECTION, TOUCH, Sensor
 
 MAX_STEPS = 100
 MAX_ITERATIONS = 100
-SHORT_DRIVE_WARNING_MS = 300  # Preview only. Allow a margin for encoder polling.
+SHORT_DRIVE_MS = 300  # Allow a margin for encoder polling.
 DRIVE_GRACE_MS = 500
 BRAKE_LIMIT_MS = 300
 POLL_MS = 20
@@ -100,7 +100,7 @@ class Robot:
         self._actions.append(action)
 
     def steps(self) -> list[str]:
-        """Preview both branches. Numbers match the step reported by the brick."""
+        """Preview numbered brick steps, then summarize any commanded motion."""
         lines = []
         depth = 0
         for i, action in enumerate(self._actions, 1):
@@ -110,6 +110,11 @@ class Robot:
             lines.append(f"{i}. {'  ' * depth}{_describe(action)}")
             if isinstance(action, Block) or (boundary and action.kind == "else"):
                 depth += 1
+        if any(isinstance(a, _Drive) for a in self._actions):
+            count = _max_drive(self._actions, lambda drive: 1)
+            ms = _max_drive(self._actions, lambda drive: drive.ms)
+            noun = "drive" if count == 1 else "drives"
+            lines.append(f"Maximum driving time: {ms / 1000:g} s (up to {count} {noun})")
         return lines
 
     def pressed(self, port: int = 1) -> bool:
@@ -184,6 +189,44 @@ class Robot:
         run_lesson(brick, image, ports, len(actions), budget_ms)
 
 
+def _max_drive(actions, cost) -> int:
+    """Maximize count and time separately. Their longest paths can differ."""
+    alternates = {a.start: i for i, a in enumerate(actions, 1)
+                  if isinstance(a, Marker) and a.kind == "else"}
+
+    def region(first, end, after, on_break=0, on_continue=0):
+        # Work backwards over [first, end) in brick step numbers. At each
+        # jump, replace the remaining cost with the cost at its destination.
+        i = end - 1
+        while i >= first:
+            action = actions[i - 1]
+            if isinstance(action, _Drive):
+                after += cost(action)
+            elif isinstance(action, Marker):
+                if action.kind == "break":
+                    after = on_break
+                elif action.kind == "continue":
+                    after = on_continue
+                elif action.kind == "end":
+                    start = action.start
+                    block = actions[start - 1]
+                    if block.kind == "if":
+                        split = alternates.get(start, i)
+                        after = max(region(start + 1, split, after, on_break, on_continue),
+                                    region(split + 1, i, after, on_break, on_continue))
+                    else:
+                        # Both loop kinds can use every pass. A while can
+                        # then exit on its final test. All costs are nonnegative.
+                        exit_cost = after
+                        for _ in range(block.limit):
+                            after = region(start + 1, i, after, exit_cost, after)
+                    i = start
+            i -= 1
+        return after
+
+    return region(1, len(actions) + 1, 0)
+
+
 def _budget(actions) -> int:
     """Count both arms and all possible iterations, including the final while test."""
     total = calls = drives = 0
@@ -241,7 +284,7 @@ def _describe(action: _Action) -> str:
     if isinstance(action, _Drive):
         letters = "".join("ABCD"[p.bit_length() - 1] for p in action.ports)
         description = f"Drive {letters} at {action.speed}% for {duration}"
-        if action.ms < SHORT_DRIVE_WARNING_MS:
+        if action.ms < SHORT_DRIVE_MS:
             description += ". Short drive. A stalled or disconnected motor may go undetected."
         return description
     if isinstance(action, _Beep):
@@ -430,6 +473,13 @@ class _Lesson:
         p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, _duration(action))
         p.jump(ev.opJr, moving)
         p.label(done)
+        if self.loops and action.ms < SHORT_DRIVE_MS:
+            # A short pass can finish before the stall timer expires. After
+            # at least one wait, last == start means no count ever changed.
+            # Require feedback from both motors before taking another step.
+            for port, last in zip(action.ports, self.changed):
+                p.jump(ev.opJr_Eq32, self.fault(Result.NO_ROTATION, port.bit_length()),
+                       last, self.start)
 
     def sensor(self, step: int, action: _SensorWait) -> None:
         p = self.p

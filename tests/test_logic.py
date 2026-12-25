@@ -174,6 +174,106 @@ class Conditions(unittest.TestCase):
         # Three tests, two timed drives with grace, beep, release and repeated steps.
         self.assertGreaterEqual(run.call_args.args[-1], 3 * 1000 + 2 * 1000 + 150 + 500)
 
+    def test_dead_motor_in_short_while_drive_stops_pair_before_next_pass(self, _sleep):
+        @brick_lesson
+        def check(r):
+            while not r.pressed(1):
+                r.drive(0.2)
+            r.beep(1000)
+
+        robot = check()
+        for index, port in [(1, "B"), (2, "C")]:
+            for samples in ([0] * 30 + [100], [0] * 101):
+                with self.subTest(port=port, press=samples[-1]):
+                    # Both types still look healthy for all ten 20 ms polls.
+                    hardware = dict(samples=samples, busy_ticks=9, lost_after_stop=16 + index,
+                                    counts=lambda i, ms: 137 if i == index else 137 + ms)
+                    result = bytearray(4)
+                    events = trace(robot.compile(), reply=result, **hardware)
+                    message = f"Lost motor on {port}"
+                    self.assertEqual(list(result), [73, 2, index + 1, 4])
+                    self.assertEqual(events, [
+                        ("sync", 0, 6, 25, 0, 200, 1), *[("wait", 20)] * 10,
+                        ("stop", 0, 6, 0), *[("wait", 50)] * 2, ("text", message),
+                        ("tone", 20, 262, 400), ("wait", 2000),
+                    ])
+                    with self.assertRaisesRegex(RuntimeError, f"step 2: {message}"):
+                        run_both(robot, mask=6, **hardware)
+
+    def test_short_drive_accepts_feedback_on_final_poll_in_nested_loops(self, _sleep):
+        @brick_lesson(max_iterations=2)
+        def check(r):
+            while not r.pressed():
+                for _ in range(2):
+                    for _ in range(2):
+                        for _ in range(2):
+                            r.drive(0.2)
+            r.beep(880)
+
+        # B first changes on the final poll of the first drive. C moves
+        # early and then stays still through that same poll.
+        def counts(i, ms):
+            if ms <= 200:
+                return int(ms >= (200 if i == 1 else 20))
+            return ms
+
+        robot = check()
+        events, _ = run_both(robot, mask=6, samples=[0, 100], busy_ticks=9, counts=counts)
+        self.assertEqual(struct.unpack_from("<I", robot.compile(), 24)[0], 32)
+        self.assertEqual(events.count(("sync", 0, 6, 25, 0, 200, 1)), 8)
+        self.assertEqual(tones(events), [880])
+        self.assertEqual(robot.steps()[-1], "Maximum driving time: 3.2 s (up to 16 drives)")
+
+    def test_each_short_repeat_needs_fresh_feedback_even_on_last_pass(self, _sleep):
+        @brick_lesson(motors="DA")
+        def check(r):
+            for _ in range(2):
+                if r.pressed():
+                    r.drive(0.02, speed=-15)
+            r.beep(880)
+
+        robot = check()
+        hardware = dict(mask=9, samples=[100, 100])
+        events, _ = run_both(robot, counts=lambda i, ms: -ms, **hardware)
+        self.assertEqual(tones(events), [880])
+        # Only A stops on the last pass. Its type never changes.
+        hardware["counts"] = lambda i, ms: -min(ms, 20) if i == 0 else -ms
+        events = trace(robot.compile(), **hardware)
+        self.assertEqual(events.count(("sync", 0, 9, -15, 0, 20, 1)), 2)
+        self.assertEqual(events.count(("stop", 0, 9, 0)), 1)
+        self.assertEqual(tones(events), [262])
+        self.assertIn(("text", "No rotation on A"), events)
+        with self.assertRaisesRegex(RuntimeError, "step 3: No rotation on A"):
+            run_both(robot, **hardware)
+
+    def test_preview_includes_all_default_while_drives(self, _sleep):
+        @brick_lesson
+        def check(r):
+            while not r.pressed(1):
+                r.drive(10, speed=100)
+
+        self.assertEqual(check().steps()[-1], "Maximum driving time: 1000 s (up to 100 drives)")
+
+    def test_preview_uses_longest_reachable_path_and_separate_drive_count(self, _sleep):
+        @brick_lesson(max_iterations=3)
+        def check(r):
+            r.drive(0.125)
+            for _ in range(2):
+                while not r.pressed(1):
+                    if r.pressed(2):
+                        r.drive(2)
+                        break
+                    elif r.pressed(3):
+                        r.drive(0.2)
+                        r.drive(0.3)
+                        continue
+                    r.drive(1)
+                r.wait(5)
+            r.drive(0.25)
+
+        # Longest inner path is 1 + 1 + 2. Most calls is 2 + 2 + 2.
+        self.assertEqual(check().steps()[-1], "Maximum driving time: 8.375 s (up to 14 drives)")
+
     def test_default_while_allows_100_passes_and_a_final_step(self, _sleep):
         @brick_lesson
         def check(r):
