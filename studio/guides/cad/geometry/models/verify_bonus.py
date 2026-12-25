@@ -35,10 +35,11 @@ def inspect_fasteners(groups):
     for centre, uses in holders.items():
         if len(uses) == 1:
             continue
-        # 32054 has a hollow bush at local -X. A 3L axle can end there.
+        # Only the tip of a coaxial 3L or 5L axle can use the hollow
+        # bush at local -X. ROBODOZ3R pages 19–22 show the longer type.
         if len(uses) == 2:
             (a, i, u, _), (b, j, v, _) = sorted(uses)
-            if (a, i, b) == ('32054', 0, '4519') and j in (0, 2):
+            if a == '32054' and i == 0 and b in ('4519', '32073') and j in (0, LENGTH[b]-1):
                 if abs(sum(x*y for x, y in zip(u, v))) > .99999:
                     sockets += 1
                     continue

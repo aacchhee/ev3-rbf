@@ -127,79 +127,85 @@ for s in sides:
 
 
 def post(s):
-    p(32526,0,60*s,-200,-20,'zx')
-    beam(7,80*s,-180,-20,'zx')
-    beam(3,80*s,-120,20,'yx')
-    for y,z in [(-120,0),(-120,20),(-140,-20),(-200,-20)]:
+    p(32526,0,60*s,-200,0,'zx')
+    beam(7,80*s,-180,0,'zx')
+    beam(3,80*s,-120,40,'yx')
+    for y,z in [(-120,20),(-120,40),(-140,0),(-200,0)]:
         pin(70*s,y,z)
 
-stage(18,18,"Pin the 3L foot to the L beam. Stand a 7L beam against the long leg and attach this post outside the lift motor.|Fest 3L-foten til L-bjelken. Sett en 7L-bjelke langs langsiden og fest stolpen utenpå løftemotoren.|Прикрепите основание 3L к угольнику. Вдоль него поставьте балку 7L и закрепите стойку снаружи подъёмного мотора.|Stecke den 3L-Fuß an den Winkelträger. Setze einen 7L-Träger an den langen Schenkel und befestige die Stütze außen am Hubmotor.",right)
+stage(18,18,"Pin the 3L foot to the black 3×5 L beam. Stand a 7L beam against the long leg and attach this post outside the lift motor.|Fest 3L-foten til den svarte 3×5-vinkelbjelken. Sett en 7L-bjelke langs langsiden og fest stolpen utenpå løftemotoren.|Прикрепите основание 3L к чёрному уголку 3×5. Вдоль него поставьте балку 7L и закрепите стойку снаружи подъёмного мотора.|Stecke den 3L-Fuß an den schwarzen 3×5-Winkelträger. Setze einen 7L-Träger an den langen Schenkel und befestige die Stütze außen am Hubmotor.",right)
 post(1)
 
-stage(19,24,"Slide the 5L and 7L axles through the IR sensor cradle. Fit the red bushes and both side arches. Connect input 4 before fitting the second post. Keep the lens facing the blade.|Før akslene på 5L og 7L gjennom holderen for IR-sensoren. Monter røde bøssinger og begge buene. Koble til inngang 4 før den andre stolpen monteres. Vend linsen mot bladet.|Проденьте оси 5L и 7L через опору ИК-датчика. Поставьте красные втулки и обе дуги. Подключите вход 4 до установки второй стойки. Линза смотрит на отвал.|Führe die 5L- und 7L-Achsen durch den IR-Halter. Montiere die roten Buchsen und beide Bögen. Schließe Eingang 4 vor dem zweiten Pfosten an. Die Linse zeigt zum Schild.")
-p(95654,15,0,-280,70)
-p(32073,71,0,-280,70)
-p(44294,71,0,-280,110)
+stage(19,24,"Slide the 5L and 7L axles through the IR sensor cradle. Fit the red bushes. On each arch insert two black pins, a black 3×5 L beam with its short leg down, a blue axle pin and a long blue pin. Connect input 4 before fitting the second post. Keep the lens facing the blade.|Før akslene på 5L og 7L gjennom holderen for IR-sensoren. Sett på røde bøssinger. På hver bue monterer du to svarte pinner, en svart 3×5-vinkel med kort ende ned, en blå akselpinne og en lang blå pinne. Koble til inngang 4 før den andre stolpen monteres. Vend linsen mot bladet.|Проденьте оси 5L и 7L через опору ИК-датчика. Поставьте красные втулки. На каждую арку установите два чёрных штифта, чёрный уголок 3×5 коротким концом вниз, синий штифт с полуосью и длинный синий штифт. Подключите вход 4 до установки второй стойки. Линза смотрит на отвал.|Führe die 5L- und 7L-Achsen durch den IR-Halter. Setze die roten Buchsen auf. Montiere an jedem Bogen zwei schwarze Stifte, einen schwarzen 3×5-Winkel mit kurzem Schenkel nach unten, einen blauen Achsstift und einen langen blauen Stift. Schließe Eingang 4 vor dem zweiten Pfosten an. Die Linse zeigt zum Schild.")
+# PDF 19–22. The two 3 × 5 angles have seven round holes apiece.
+# Their last two bores line up with the long blue pin and the rear rail.
+p(95654,15,0,-300,160)
+p(32073,71,0,-300,140)
+p(44294,71,0,-300,180)
 for s in sides:
-    p(32184,4,20*s,-280,90,'xz')
-    p(3713,4,40*s,-280,110,'zy')
-    for z in (70,110):
-        pin(80*s,-280,z,'xy' if s>0 else 'Xy',32054)
-    p(32009,0,60*s,-280,-20,'yx')
-    p(32140,0,60*s,-280,100,'ZX')
-    pin(70*s,-240,-20,'xy' if s>0 else 'Xy',43093)
-    pin(70*s,-260,120,'xy',6558)
-    pin(70*s,-220,120,'xy',6558)
-post(-1)
+    out = 'xy' if s>0 else 'Xy'
+    p(32184,4,20*s,-300,160,'xz')
+    p(3713,4,40*s,-300,180,'zy')
+    # Each axle end seats in a red stop bush. Stagger them by a stud.
+    pin(60*s,-300,140,out,32054)
+    pin(80*s,-300,180,out,32054)
+    p(32009,0,60*s,-300,0,'yx')
+    pin(70*s,-240,0)
+    pin(70*s,-300,100)
+    p(32526,0,80*s,-300,100,'yX')
+    pin(90*s,-300,160,out,43093)
+    pin(100*s,-260,180,out,6558)
 
-stage(25,30,"Join five double-bent beams to form the hood. Mount the red lamp carriers and two grey rims. Add the white cheek panels. Stack the two grey sleeves for the exhaust and pin the hood between the posts.|Bygg panseret av fem dobbeltbøyde bjelker. Monter de røde lysfestene og to grå felger. Fest hvite sidepaneler. Stable to grå hylser som eksosrør og fest panseret mellom stolpene.|Соберите капот из пяти балок с двойным изгибом. Установите красные опоры фар и два серых обода. Добавьте белые панели. Соберите выхлопную трубу из двух серых втулок и закрепите капот между стойками.|Baue die Haube aus fünf doppelt gebogenen Trägern. Montiere rote Lampenhalter und zwei graue Felgen. Setze die weißen Seitenverkleidungen an. Stapele zwei graue Hülsen als Auspuff und befestige die Haube zwischen den Pfosten.",left)
+stage(25,30,"Fit the second post with a 3×5 L beam. Join five double-bent beams to form the hood. Mount the red lamp carriers and two grey rims. Add the white cheek panels. Stack the two grey sleeves for the exhaust and lock the hood between the posts with two studded 3L axles.|Fest den andre stolpen med en 3×5-vinkel. Bygg panseret av fem dobbeltbøyde bjelker. Monter de røde lysfestene og to grå felger. Fest hvite sidepaneler. Stable to grå hylser som eksosrør og fest panseret mellom stolpene med to 3L-aksler med knott.|Установите вторую стойку с уголком 3×5. Соберите капот из пяти балок с двойным изгибом. Установите красные опоры фар и два серых обода. Добавьте белые панели. Соберите выхлопную трубу из двух серых втулок и закрепите капот между стойками двумя осями 3L с выступом на конце.|Befestige den zweiten Pfosten mit einem 3×5-Winkel. Baue die Haube aus fünf doppelt gebogenen Trägern. Montiere rote Lampenhalter und zwei graue Felgen. Setze die weißen Seitenverkleidungen an. Stapele zwei graue Hülsen als Auspuff und befestige die Haube mit zwei 3L-Achsen mit Noppe zwischen den Pfosten.",left)
+post(-1)
 for x in range(-40,41,20):
-    p(32009,0,x,-220,-180,'yx')
+    p(32009,0,x,-220,-160,'yx')
 for s in sides:
-    for z in ((-60,-100) if s>0 else (-120,-160)):
+    for z in ((-20,-80) if s>0 else (-40,-100)):
         pin(20*s,-220,z,'xy',6558)
-    for z in (-40,-80):
+    for z in ((-40,-60) if s>0 else (-60,-80)):
         pin(50*s,-220,z)
-    p(32184,4,s*60,-160,-180,'xy')
-    pin(50*s,-180,-180,'xy' if s>0 else 'Xy',43093)
-    p(32062,4,50*s,-140,-180)
-    pin(60*s,-160,-190,'zx')
-    p(42610,71,s*60,-160,-200)
-    p(64391 if s>0 else 64683,15,60*s,-220,-40,'YX' if s>0 else 'yx')
-    p(4519,71,60*s,-220,-20)
-for y in (-240,-280):
-    p(75535,71,-100,y,-60,'yx')
-for y in (-220,-260,-300):
-    pin(-100,y,-60,'yx')
-p(42610,71,-100,-310,-60,'xz')
+    p(32184,4,s*60,-160,-160)
+    pin(50*s,-180,-160,'xy' if s>0 else 'Xy',43093)
+    p(32062,4,50*s,-140,-160)
+    pin(60*s,-160,-170,'zx')
+    p(42610,71,s*60,-160,-180)
+    p(64391 if s>0 else 64683,15,60*s,-220,0,'YX' if s>0 else 'yx')
+    p(6587,28,60*s,-220,0,'xy' if s>0 else 'Xy')
+for y in (-270,-310):
+    p(75535,71,-100,y,-20,'yx')
+for y in (-250,-290,-330):
+    pin(-100,y,-20,'yx')
+p(42610,71,-100,-340,-20,'xz')
 
 def roller(s):
     # Upper roller under the belt, separate from the rear output.
-    p(32009,0,100*s,-160,80,'zX')
-    pin(90*s,0,80,'xy' if s>0 else 'Xy',43093)
-    pin(90*s,-20,80)
-    p(87083,72,130*s,-60,80,'Xy' if s>0 else 'xy')
+    p(32009,0,100*s,-180,80,'zX')
+    pin(90*s,-20,80,'xy' if s>0 else 'Xy',43093)
+    pin(90*s,-40,80)
+    p(87083,72,130*s,-80,80,'Xy' if s>0 else 'xy')
     for x in (120,160):
-        p(32498,0,s*x,-60,80,'zy')
-    p(3713,4,140*s,-60,80,'zy')
+        p(32498,0,s*x,-80,80,'zy')
+    p(3713,4,140*s,-80,80,'zy')
 
 
 stage(31,32,"Fit a stopped 4L axle through the double bend. Sandwich the red bush between two 36T gears. Attach the upright with the roller outside the EV3.|Før en 4L-stoppaksel gjennom dobbeltbøyen. Sett en rød bøssing mellom to 36T-hjul. Fest stolpen med rullen utenpå EV3.|Проденьте ось 4L с упором через гнутую балку. Между шестернями 36T поставьте красную втулку. Закрепите стойку роликом наружу.|Schiebe eine 4L-Anschlagachse durch den doppelt gebogenen Träger. Lege die rote Buchse zwischen zwei 36er-Räder. Montiere die Stütze mit der Rolle außen.",right)
 roller(1)
-stage(33,35,"Fit two red blocks to an 11L crossbar. Build the central bracket from two L beams and a 3L crosspiece. Seat it behind the lift motor and bring the leads up beside it.|Sett to røde koblinger på en 11L-tverrbjelke. Bygg midtfestet av to L-bjelker og en 3L-bjelke. Fest det bak løftemotoren og før kablene opp langs siden.|Поставьте два красных блока на балку 11L. Соберите центральную скобу из двух уголков и перекладины 3L. Закрепите за мотором подъёма и выведите провода сбоку.|Setze zwei rote Verbinder auf den 11L-Querträger. Baue die mittlere Halterung aus zwei Winkeln und einem 3L-Querstück. Setze sie hinter den Hubmotor und führe die Kabel seitlich hoch.",back)
+stage(33,35,"Fit two red blocks to an 11L crossbar. Build the central bracket from two black 2×4 L beams and a 3L crosspiece. Seat it behind the lift motor and bring the leads up beside it.|Sett to røde koblinger på en 11L-tverrbjelke. Bygg midtfestet av to svarte 2×4-vinkler og en 3L-bjelke. Fest det bak løftemotoren og før kablene opp langs siden.|Поставьте два красных блока на балку 11L. Соберите центральную скобу из двух чёрных уголков 2×4 и перекладины 3L. Закрепите за мотором подъёма и выведите провода сбоку.|Setze zwei rote Verbinder auf den 11L-Querträger. Baue die mittlere Halterung aus zwei schwarzen 2×4-Winkeln und einem 3L-Querstück. Setze sie hinter den Hubmotor und führe die Kabel seitlich hoch.",back)
 beam(11,0,-160,120,'yz',4)
 for s in sides:
     pin(80*s,-160,130,'zx',43093)
     p(41678,4,80*s,-160,140,'xz')
     for x in (70,90):
         pin(x*s,-140,150,'zx')
-    p(32140,0,20*s,-220,140,'zx')
-    pin(20*s,-160,150,'zx',43093)
-p(32034,4,0,-160,140,'zy')
-p(42003,4,0,-200,140)
-beam(3,0,-160,160,'yz')
-pin(0,-180,140,'xy',6558)
-p(4519,71,0,-220,140)
+    p(32140,0,20*s,-220,160,'zx')
+p(32034,4,0,-160,160)
+for z, axis in ((130,'zx'), (190,'Zx')):
+    pin(0,-160,z,axis,43093)
+p(42003,4,0,-200,160)
+beam(3,0,-160,200,'yz')
+pin(0,-160,160,'xy',6558)
+p(4519,71,0,-220,160)
 
 stage(36,39,"Stand the 5×7 frame on end and pin a large motor to each side, red hubs down. Add two 5L beams and the white rear skirts. Bridge the upper tabs with two 9L beams, leaving the sockets clear.|Sett 5×7-rammen på høykant og fest en stor motor på hver side med røde nav nederst. Monter to 5L-bjelker og hvite bakpaneler. Koble de øvre festene med to 9L-bjelker uten å dekke kontaktene.|Поставьте раму 5×7 вертикально. Прикрепите большие моторы красными ступицами вниз. Добавьте две балки 5L и белые панели. Сверху поставьте две балки 9L, оставив разъёмы открытыми.|Stelle den 5×7-Rahmen hochkant und stecke die großen Motoren mit den roten Naben unten an die Seiten. Ergänze zwei 5L-Träger und weiße Heckteile. Verbinde die oberen Laschen mit zwei 9L-Trägern neben den Buchsen.",back)
 p(64179,71,0,-60,240,'xz')
@@ -217,24 +223,24 @@ for s in sides:
 for z in (200,280):
     beam(9,0,-220,z,'Zy')
 
-stage(40,42,"Mount the touch sensor on the two red blocks with the button to the rear. Add the two side brackets. Join the drive unit to the cab, routing touch to 1, left drive to C and right drive to B.|Fest trykksensoren på de røde blokkene med knappen bakover. Sett på sidefestene. Koble drivenheten til førerhuset, trykksensor til 1, venstre motor til C og høyre til B.|Поставьте датчик касания на красные блоки кнопкой назад. Добавьте боковые опоры. Пристыкуйте привод к кабине. Подключите датчик к 1, левый мотор к C и правый к B.|Setze den Tastsensor mit dem Knopf nach hinten auf die roten Blöcke. Ergänze die Seitenwinkel. Verbinde Antrieb und Kabine. Schließe den Tastsensor an 1, links an C und rechts an B an.",back)
+stage(40,42,"Mount the touch sensor on the two red blocks with the button to the rear. Add a black 2×4 L beam to each motor, axle hole down. Join the drive unit to the cab, routing touch to 1, left drive to C and right drive to B.|Fest trykksensoren på de røde blokkene med knappen bakover. Sett en svart 2×4-vinkel på hver motor med akselhullet ned. Koble drivenheten til førerhuset, trykksensor til 1, venstre motor til C og høyre til B.|Поставьте датчик касания на красные блоки кнопкой назад. Добавьте по чёрному уголку 2×4 на каждый мотор, крестообразным отверстием вниз. Пристыкуйте привод к кабине. Подключите датчик к 1, левый мотор к C и правый к B.|Setze den Tastsensor mit dem Knopf nach hinten auf die roten Blöcke. Setze an jeden Motor einen schwarzen 2×4-Winkel mit dem Achsloch nach unten. Verbinde Antrieb und Kabine. Schließe den Tastsensor an 1, links an C und rechts an B an.",back)
 p(95648,15,0,-260,220,'Xy')
 pin(0,-260,200,'xy',6558)
 p(4519,71,0,-260,220)
 for s in sides:
     p(42003,4,s*20,-260,220,'Yz')
     pin(20*s,-240,200,'yx',43093)
-    p(32140,0,60*s,-140,160,'Zx')
+    p(32140,0,60*s,-120,180,'Zx')
     for y in (-140,-180):
         pin(80*s,y,180,'xy',6558)
-    pin(60*s,-180,160,'xy' if s>0 else 'Xy',32054)
-    p(4519,71,100*s,-200,160)
+    pin(60*s,-180,160,'Xy' if s>0 else 'xy',32054)
+    p(4519,71,100*s,-180,160)
 
 
 def strut(s):
-    beam(9,100*s,-200,160,'zx')
-    for y in (-240,-260):
-        pin(90*s,y,160)
+    beam(9,100*s,-220,180,'zx')
+    for y in (-240,-280):
+        pin(110*s,y,180)
 
 
 def rail(s):
@@ -266,7 +272,7 @@ def belt(s):
     for k in range(720):
         a = pi*k/360
         c,d = cos(a),sin(a)
-        z,y,r = max([(-20,0,40),(180,0,40),(80,-60,51)], key=lambda t:t[0]*c+t[1]*d+t[2])
+        z,y,r = max([(-20,0,40),(180,0,40),(80,-80,51)], key=lambda t:t[0]*c+t[1]*d+t[2])
         support.append((z+c*r,y+d*r))
     support.append(support[0])
     edges = [(a,b,hypot(b[0]-a[0],b[1]-a[1])) for a,b in zip(support,support[1:])]
@@ -287,7 +293,7 @@ def belt(s):
 
 
 def rear_corner(s):
-    p(32140,0,100*s,-200,180,'zx')
+    p(32140,0,120*s,-180,160,'zX')
 
 
 stage(43,44,"Close the right rear post with a 9L beam. Start the track frame with a 15L inner rail. Pin a 3L spacer at each end, leaving room for the axles.|Lukk høyre bakstolpe med en 9L-bjelke. Begynn belterammen med en 15L-innerskinne. Fest et 3L-avstandsstykke i hver ende med plass til akslene.|Закройте заднюю правую стойку балкой 9L. Начните раму гусеницы с внутренней балки 15L. Поставьте проставки 3L по концам, оставив отверстия для осей.|Ergänze den rechten hinteren Pfosten mit einem 9L-Träger. Beginne den Kettenrahmen mit einer 15L-Innenschiene. Stecke an beide Enden 3L-Abstandhalter und lass die Achslöcher frei.",right)
@@ -312,12 +318,13 @@ stage(57,58,"Stretch the second belt over the rims and upper roller. Check that 
 belt(-1)
 rear_corner(-1)
 
-stage(59,61,"Mirror the curved white covers over the motor sockets. Pin their L brackets to the cab and add both red tips.|Speil de hvite dekslene over motorkontaktene. Fest vinklene til førerhuset og sett på de to røde spissene.|Зеркально установите белые кожухи над разъёмами моторов. Прикрепите уголки к кабине и добавьте два красных наконечника.|Setze die weißen Hauben spiegelbildlich über die Motorbuchsen. Stecke die Winkel an die Kabine und ergänze die roten Spitzen.",back)
+stage(59,61,"Mirror the curved white covers over the motor sockets. Fix each cover to a 2×4 L beam with one black pin and one blue axle pin. Mount both brackets on the cab and add the red tips.|Speil de hvite dekslene over motorkontaktene. Fest hvert deksel til en 2×4-vinkel med en svart pinne og en blå akselpinne. Monter vinklene på førerhuset og sett på de røde spissene.|Зеркально установите белые кожухи над разъёмами моторов. Прикрепите каждый кожух к уголку 2×4 чёрным штифтом и синим штифтом с полуосью. Установите уголки на кабину и добавьте красные наконечники.|Setze die weißen Hauben spiegelbildlich über die Motorbuchsen. Befestige jede Haube mit je einem schwarzen Stift und einem blauen Achsstift am 2×4-Winkel. Stecke die Winkel an die Kabine und ergänze die roten Spitzen.",back)
 for s in sides:
-    p(32140,0,80*s,-280,200,'yx')
-    p(61070 if s>0 else 61071,15,s*100,-280,200,'Xy')
-    pin(90*s,-280,180)
-    p(41669,4,100*s,-280,120,'yx')
+    p(32140,0,120*s,-280,240,'yx')
+    p(61071 if s>0 else 61070,15,s*100,-280,240,'Xy')
+    pin(110*s,-280,220)
+    pin(110*s,-280,240,'xy' if s>0 else 'Xy',43093)
+    p(41669,4,100*s,-300,160,'Yx' if s>0 else 'yX')
 
 stage(62,63,"Keep the beacon separate. Check the routing diagram with the blade forward. Lead A between the rails, C to the left track, B to the right, 1 to touch and 4 to IR. Leave the lift links clear.|Hold fjernkontrollen løs. Sjekk kabelskissen med bladet frem. Før A mellom skinnene, C til venstre belte, B til høyre, 1 til trykk og 4 til IR. Hold stagene frie.|Пульт оставьте отдельно. Поверните отвал вперёд и сверьте схему. Проведите A между балками, C к левой гусенице, B к правой, 1 к датчику касания и 4 к ИК. Не задевайте тяги.|Lass die Fernbedienung lose. Prüfe den Kabelplan mit dem Schild nach vorn. Führe A zwischen den Schienen, C zur linken und B zur rechten Kette, 1 zum Taster und 4 zu IR. Lass die Hubstangen frei.",left)
 p(72156,15,-320,-5,-100,'zy')

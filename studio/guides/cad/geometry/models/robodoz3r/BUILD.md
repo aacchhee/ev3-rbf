@@ -14,7 +14,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [Rear · Bakfra · Сзади · Rückseite](robodoz3r-rear.png) · [Underside · Underside · Снизу · Unterseite](robodoz3r-underside.png)
 
-**356** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
+**360** × LDraw · ID : [Colour / Farge / Цвет / Farbe](https://library.ldraw.org/colours)
 
 ## 1 / 20
 
@@ -94,27 +94,27 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=18) · 4 × `2780:0` · 1 × `32523:0` · 1 × `32524:0` · 1 × `32526:0`
 
-**EN** · Pin the 3L foot to the L beam. Stand a 7L beam against the long leg and attach this post outside the lift motor.
+**EN** · Pin the 3L foot to the black 3×5 L beam. Stand a 7L beam against the long leg and attach this post outside the lift motor.
 
-**NB** · Fest 3L-foten til L-bjelken. Sett en 7L-bjelke langs langsiden og fest stolpen utenpå løftemotoren.
+**NB** · Fest 3L-foten til den svarte 3×5-vinkelbjelken. Sett en 7L-bjelke langs langsiden og fest stolpen utenpå løftemotoren.
 
-**RU** · Прикрепите основание 3L к угольнику. Вдоль него поставьте балку 7L и закрепите стойку снаружи подъёмного мотора.
+**RU** · Прикрепите основание 3L к чёрному уголку 3×5. Вдоль него поставьте балку 7L и закрепите стойку снаружи подъёмного мотора.
 
-**DE** · Stecke den 3L-Fuß an den Winkelträger. Setze einen 7L-Träger an den langen Schenkel und befestige die Stütze außen am Hubmotor.
+**DE** · Stecke den 3L-Fuß an den schwarzen 3×5-Winkelträger. Setze einen 7L-Träger an den langen Schenkel und befestige die Stütze außen am Hubmotor.
 
 ![ROBODOZ3R · 6](steps/robodoz3r-06.png)
 
 ## 7 / 20
 
-[PDF 19–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=19) · 4 × `2780:0` · 2 × `32009:0` · 4 × `32054:4` · 1 × `32073:71` · 2 × `32140:0` · 2 × `32184:4` · 1 × `32523:0` · 1 × `32524:0` · 1 × `32526:0` · 2 × `3713:4` · 2 × `43093:1` · 1 × `44294:71` · 4 × `6558:1` · 1 × `95654:15`
+[PDF 19–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=19) · 4 × `2780:0` · 2 × `32009:0` · 4 × `32054:4` · 1 × `32073:71` · 2 × `32184:4` · 2 × `32526:0` · 2 × `3713:4` · 2 × `43093:1` · 1 × `44294:71` · 2 × `6558:1` · 1 × `95654:15`
 
-**EN** · Slide the 5L and 7L axles through the IR sensor cradle. Fit the red bushes and both side arches. Connect input 4 before fitting the second post. Keep the lens facing the blade.
+**EN** · Slide the 5L and 7L axles through the IR sensor cradle. Fit the red bushes. On each arch insert two black pins, a black 3×5 L beam with its short leg down, a blue axle pin and a long blue pin. Connect input 4 before fitting the second post. Keep the lens facing the blade.
 
-**NB** · Før akslene på 5L og 7L gjennom holderen for IR-sensoren. Monter røde bøssinger og begge buene. Koble til inngang 4 før den andre stolpen monteres. Vend linsen mot bladet.
+**NB** · Før akslene på 5L og 7L gjennom holderen for IR-sensoren. Sett på røde bøssinger. På hver bue monterer du to svarte pinner, en svart 3×5-vinkel med kort ende ned, en blå akselpinne og en lang blå pinne. Koble til inngang 4 før den andre stolpen monteres. Vend linsen mot bladet.
 
-**RU** · Проденьте оси 5L и 7L через опору ИК-датчика. Поставьте красные втулки и обе дуги. Подключите вход 4 до установки второй стойки. Линза смотрит на отвал.
+**RU** · Проденьте оси 5L и 7L через опору ИК-датчика. Поставьте красные втулки. На каждую арку установите два чёрных штифта, чёрный уголок 3×5 коротким концом вниз, синий штифт с полуосью и длинный синий штифт. Подключите вход 4 до установки второй стойки. Линза смотрит на отвал.
 
-**DE** · Führe die 5L- und 7L-Achsen durch den IR-Halter. Montiere die roten Buchsen und beide Bögen. Schließe Eingang 4 vor dem zweiten Pfosten an. Die Linse zeigt zum Schild.
+**DE** · Führe die 5L- und 7L-Achsen durch den IR-Halter. Setze die roten Buchsen auf. Montiere an jedem Bogen zwei schwarze Stifte, einen schwarzen 3×5-Winkel mit kurzem Schenkel nach unten, einen blauen Achsstift und einen langen blauen Stift. Schließe Eingang 4 vor dem zweiten Pfosten an. Die Linse zeigt zum Schild.
 
 ![ROBODOZ3R · 7](steps/robodoz3r-07.png)
 
@@ -122,15 +122,15 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ## 8 / 20
 
-[PDF 25–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=25) · 9 × `2780:0` · 5 × `32009:0` · 2 × `32062:4` · 2 × `32184:4` · 3 × `42610:71` · 2 × `43093:1` · 2 × `4519:71` · 1 × `64391:15` · 1 × `64683:15` · 4 × `6558:1` · 2 × `75535:71`
+[PDF 25–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=25) · 13 × `2780:0` · 5 × `32009:0` · 2 × `32062:4` · 2 × `32184:4` · 1 × `32523:0` · 1 × `32524:0` · 1 × `32526:0` · 3 × `42610:71` · 2 × `43093:1` · 1 × `64391:15` · 1 × `64683:15` · 4 × `6558:1` · 2 × `6587:28` · 2 × `75535:71`
 
-**EN** · Join five double-bent beams to form the hood. Mount the red lamp carriers and two grey rims. Add the white cheek panels. Stack the two grey sleeves for the exhaust and pin the hood between the posts.
+**EN** · Fit the second post with a 3×5 L beam. Join five double-bent beams to form the hood. Mount the red lamp carriers and two grey rims. Add the white cheek panels. Stack the two grey sleeves for the exhaust and lock the hood between the posts with two studded 3L axles.
 
-**NB** · Bygg panseret av fem dobbeltbøyde bjelker. Monter de røde lysfestene og to grå felger. Fest hvite sidepaneler. Stable to grå hylser som eksosrør og fest panseret mellom stolpene.
+**NB** · Fest den andre stolpen med en 3×5-vinkel. Bygg panseret av fem dobbeltbøyde bjelker. Monter de røde lysfestene og to grå felger. Fest hvite sidepaneler. Stable to grå hylser som eksosrør og fest panseret mellom stolpene med to 3L-aksler med knott.
 
-**RU** · Соберите капот из пяти балок с двойным изгибом. Установите красные опоры фар и два серых обода. Добавьте белые панели. Соберите выхлопную трубу из двух серых втулок и закрепите капот между стойками.
+**RU** · Установите вторую стойку с уголком 3×5. Соберите капот из пяти балок с двойным изгибом. Установите красные опоры фар и два серых обода. Добавьте белые панели. Соберите выхлопную трубу из двух серых втулок и закрепите капот между стойками двумя осями 3L с выступом на конце.
 
-**DE** · Baue die Haube aus fünf doppelt gebogenen Trägern. Montiere rote Lampenhalter und zwei graue Felgen. Setze die weißen Seitenverkleidungen an. Stapele zwei graue Hülsen als Auspuff und befestige die Haube zwischen den Pfosten.
+**DE** · Befestige den zweiten Pfosten mit einem 3×5-Winkel. Baue die Haube aus fünf doppelt gebogenen Trägern. Montiere rote Lampenhalter und zwei graue Felgen. Setze die weißen Seitenverkleidungen an. Stapele zwei graue Hülsen als Auspuff und befestige die Haube mit zwei 3L-Achsen mit Noppe zwischen den Pfosten.
 
 ![ROBODOZ3R · 8](steps/robodoz3r-08.png)
 
@@ -156,15 +156,17 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 33–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=33) · 4 × `2780:0` · 1 × `32034:4` · 2 × `32140:0` · 1 × `32523:0` · 1 × `32525:4` · 2 × `41678:4` · 1 × `42003:4` · 4 × `43093:1` · 1 × `4519:71` · 1 × `6558:1`
 
-**EN** · Fit two red blocks to an 11L crossbar. Build the central bracket from two L beams and a 3L crosspiece. Seat it behind the lift motor and bring the leads up beside it.
+**EN** · Fit two red blocks to an 11L crossbar. Build the central bracket from two black 2×4 L beams and a 3L crosspiece. Seat it behind the lift motor and bring the leads up beside it.
 
-**NB** · Sett to røde koblinger på en 11L-tverrbjelke. Bygg midtfestet av to L-bjelker og en 3L-bjelke. Fest det bak løftemotoren og før kablene opp langs siden.
+**NB** · Sett to røde koblinger på en 11L-tverrbjelke. Bygg midtfestet av to svarte 2×4-vinkler og en 3L-bjelke. Fest det bak løftemotoren og før kablene opp langs siden.
 
-**RU** · Поставьте два красных блока на балку 11L. Соберите центральную скобу из двух уголков и перекладины 3L. Закрепите за мотором подъёма и выведите провода сбоку.
+**RU** · Поставьте два красных блока на балку 11L. Соберите центральную скобу из двух чёрных уголков 2×4 и перекладины 3L. Закрепите за мотором подъёма и выведите провода сбоку.
 
-**DE** · Setze zwei rote Verbinder auf den 11L-Querträger. Baue die mittlere Halterung aus zwei Winkeln und einem 3L-Querstück. Setze sie hinter den Hubmotor und führe die Kabel seitlich hoch.
+**DE** · Setze zwei rote Verbinder auf den 11L-Querträger. Baue die mittlere Halterung aus zwei schwarzen 2×4-Winkeln und einem 3L-Querstück. Setze sie hinter den Hubmotor und führe die Kabel seitlich hoch.
 
 ![ROBODOZ3R · 10](steps/robodoz3r-10.png)
+
+![+ 10](steps/robodoz3r-10-detail.png)
 
 ## 11 / 20
 
@@ -186,13 +188,13 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 [PDF 40–42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=40) · 2 × `32054:4` · 2 × `32140:0` · 2 × `42003:4` · 2 × `43093:1` · 3 × `4519:71` · 5 × `6558:1` · 1 × `95648:15`
 
-**EN** · Mount the touch sensor on the two red blocks with the button to the rear. Add the two side brackets. Join the drive unit to the cab, routing touch to 1, left drive to C and right drive to B.
+**EN** · Mount the touch sensor on the two red blocks with the button to the rear. Add a black 2×4 L beam to each motor, axle hole down. Join the drive unit to the cab, routing touch to 1, left drive to C and right drive to B.
 
-**NB** · Fest trykksensoren på de røde blokkene med knappen bakover. Sett på sidefestene. Koble drivenheten til førerhuset, trykksensor til 1, venstre motor til C og høyre til B.
+**NB** · Fest trykksensoren på de røde blokkene med knappen bakover. Sett en svart 2×4-vinkel på hver motor med akselhullet ned. Koble drivenheten til førerhuset, trykksensor til 1, venstre motor til C og høyre til B.
 
-**RU** · Поставьте датчик касания на красные блоки кнопкой назад. Добавьте боковые опоры. Пристыкуйте привод к кабине. Подключите датчик к 1, левый мотор к C и правый к B.
+**RU** · Поставьте датчик касания на красные блоки кнопкой назад. Добавьте по чёрному уголку 2×4 на каждый мотор, крестообразным отверстием вниз. Пристыкуйте привод к кабине. Подключите датчик к 1, левый мотор к C и правый к B.
 
-**DE** · Setze den Tastsensor mit dem Knopf nach hinten auf die roten Blöcke. Ergänze die Seitenwinkel. Verbinde Antrieb und Kabine. Schließe den Tastsensor an 1, links an C und rechts an B an.
+**DE** · Setze den Tastsensor mit dem Knopf nach hinten auf die roten Blöcke. Setze an jeden Motor einen schwarzen 2×4-Winkel mit dem Achsloch nach unten. Verbinde Antrieb und Kabine. Schließe den Tastsensor an 1, links an C und rechts an B an.
 
 ![ROBODOZ3R · 12](steps/robodoz3r-12.png)
 
@@ -292,15 +294,15 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ## 19 / 20
 
-[PDF 59–61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=59) · 2 × `2780:0` · 2 × `32140:0` · 2 × `41669:4` · 1 × `61070:15` · 1 × `61071:15`
+[PDF 59–61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf#page=59) · 2 × `2780:0` · 2 × `32140:0` · 2 × `41669:4` · 2 × `43093:1` · 1 × `61070:15` · 1 × `61071:15`
 
-**EN** · Mirror the curved white covers over the motor sockets. Pin their L brackets to the cab and add both red tips.
+**EN** · Mirror the curved white covers over the motor sockets. Fix each cover to a 2×4 L beam with one black pin and one blue axle pin. Mount both brackets on the cab and add the red tips.
 
-**NB** · Speil de hvite dekslene over motorkontaktene. Fest vinklene til førerhuset og sett på de to røde spissene.
+**NB** · Speil de hvite dekslene over motorkontaktene. Fest hvert deksel til en 2×4-vinkel med en svart pinne og en blå akselpinne. Monter vinklene på førerhuset og sett på de røde spissene.
 
-**RU** · Зеркально установите белые кожухи над разъёмами моторов. Прикрепите уголки к кабине и добавьте два красных наконечника.
+**RU** · Зеркально установите белые кожухи над разъёмами моторов. Прикрепите каждый кожух к уголку 2×4 чёрным штифтом и синим штифтом с полуосью. Установите уголки на кабину и добавьте красные наконечники.
 
-**DE** · Setze die weißen Hauben spiegelbildlich über die Motorbuchsen. Stecke die Winkel an die Kabine und ergänze die roten Spitzen.
+**DE** · Setze die weißen Hauben spiegelbildlich über die Motorbuchsen. Befestige jede Haube mit je einem schwarzen Stift und einem blauen Achsstift am 2×4-Winkel. Stecke die Winkel an die Kabine und ergänze die roten Spitzen.
 
 ![ROBODOZ3R · 19](steps/robodoz3r-19.png)
 
@@ -322,7 +324,7 @@ LEGO MINDSTORMS EV3 · 31313 · Mark Crosbie · [PDF](https://www.lego.com/cdn/p
 
 ## Inventory · Deleliste · Детали · Teileliste
 
-4 × `2736:71` · 69 × `2780:0` · 9 × `32009:0` · 1 × `32034:4` · 6 × `32054:4` · 2 × `32062:4` · 4 × `32073:71` · 4 × `32123b:14` · 10 × `32140:0` · 8 × `32184:4` · 2 × `32209:72` · 1 × `32270:0` · 12 × `32271:0` · 2 × `32278:0` · 2 × `32293:0` · 4 × `32316:0` · 2 × `32348:0` · 4 × `32498:0` · 9 × `32523:0` · 2 × `32524:0` · 1 × `32525:4` · 2 × `32526:0` · 4 × `3713:4` · 4 × `40490:0` · 4 × `41239:0` · 2 × `41669:4` · 2 × `41678:4` · 3 × `42003:4` · 3 × `42610:71` · 22 × `43093:1` · 1 × `44294:71` · 7 × `4519:71` · 2 × `48989:71` · 72 × `53992k01:256` · 2 × `55013:72` · 4 × `56145:0` · 6 × `60483:0` · 2 × `60484:0` · 1 × `61070:15` · 1 × `61071:15` · 1 × `64179:71` · 2 × `64391:15` · 2 × `64683:15` · 36 × `6558:1` · 1 × `6589:19` · 1 × `72156:15` · 2 × `75535:71` · 2 × `87083:72` · 1 × `87408:0` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
+4 × `2736:71` · 73 × `2780:0` · 9 × `32009:0` · 1 × `32034:4` · 6 × `32054:4` · 2 × `32062:4` · 4 × `32073:71` · 4 × `32123b:14` · 8 × `32140:0` · 8 × `32184:4` · 2 × `32209:72` · 1 × `32270:0` · 12 × `32271:0` · 2 × `32278:0` · 2 × `32293:0` · 4 × `32316:0` · 2 × `32348:0` · 4 × `32498:0` · 9 × `32523:0` · 2 × `32524:0` · 1 × `32525:4` · 4 × `32526:0` · 4 × `3713:4` · 4 × `40490:0` · 4 × `41239:0` · 2 × `41669:4` · 2 × `41678:4` · 3 × `42003:4` · 3 × `42610:71` · 24 × `43093:1` · 1 × `44294:71` · 5 × `4519:71` · 2 × `48989:71` · 72 × `53992k01:256` · 2 × `55013:72` · 4 × `56145:0` · 6 × `60483:0` · 2 × `60484:0` · 1 × `61070:15` · 1 × `61071:15` · 1 × `64179:71` · 2 × `64391:15` · 2 × `64683:15` · 34 × `6558:1` · 2 × `6587:28` · 1 × `6589:19` · 1 × `72156:15` · 2 × `75535:71` · 2 × `87083:72` · 1 × `87408:0` · 1 × `95646:15` · 1 × `95648:15` · 1 × `95654:15` · 2 × `95658:15` · 1 × `99455:15`
 
 [Design](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) © Mark Crosbie · [Instructions](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_ROBODOZ3R.pdf) © The LEGO Group · [LDraw](https://library.ldraw.org/documentation/licenses-and-legal/legal-information)
 
