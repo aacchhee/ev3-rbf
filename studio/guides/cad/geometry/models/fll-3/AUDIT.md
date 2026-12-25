@@ -20,3 +20,7 @@ The fit check transforms pin and hole centres into world coordinates, compares a
 For the support triangle, take the EV3 origin in the CAD as reference. If the centre of mass lies within ±40 units in X and Z, and Y from −20 through 180, its vertical projection is inside the triangle for either configuration, with at least 36 units of lateral reserve. This conditional calculation cannot establish actual mass distribution, deflection, tyre compression or pin friction. Before driving, press lightly over the rear support, roll and turn by hand and watch for beam twist or cable contact. No hardware test was performed.
 
 FLLCasts / Axles Soft Ltd retain rights to their source materials. The public preview and transcripts are external references. [LDraw terms](https://library.ldraw.org/documentation/licenses-and-legal/legal-information) apply to parts.
+
+## Transverse pin joints
+
+The proposed 48989 pegs seat coaxially in the two transverse eyes of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint. Compare the [redrawn close-up](../../../../lessons/cad-tracked/fll-3-joint.png). It uses only LDraw placements 29, 35, 36, 37 from this file, from camera `[1, -0.25, 1]`. The exceptions apply only to the two named pairs. The inferred geometry has not been checked against subscriber pages.
