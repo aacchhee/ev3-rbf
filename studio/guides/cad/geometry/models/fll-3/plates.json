@@ -2,14 +2,15 @@
   "parts": {
     "2780": "Technic Pin with Friction and Slots",
     "32054": "Technic Pin Long with Stop Bush",
-    "32073": "Technic Axle  5",
-    "32123b": "Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced",
-    "32523": "Technic Beam  3",
+    "32524": "Technic Beam  7",
     "32526": "Technic Beam  3 x  5 Bent 90",
+    "3713": "Technic Bush with Two Flanges",
+    "41239": "Technic Beam 13",
+    "44294": "Technic Axle  7",
     "44309": "Tyre 22/ 30 x 30 ZR",
     "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
+    "55615": "Technic Pin Connector Perpendicular  3 x  3 Bent 90 with 4 Pins, Slots Along Beam",
     "56145": "Wheel Rim 20 x 30 with  6 Dual Spokes and External Ribs",
-    "6558": "Technic Pin Long with Friction and Slot",
     "87082": "Technic Pin Long with Pin Hole Type 1",
     "92911": "Technic Ball Joint  2.25 Diameter Socket",
     "95646": "Electric Mindstorms EV3",
@@ -17,8 +18,7 @@
     "99948": "Technic Steel Ball 18mm for Ball Castor"
   },
   "details": [
-    "steps/fll-3-reference-03-detail.png",
-    "steps/fll-3-reference-05-detail.png",
-    "steps/fll-3-reference-07-detail.png"
+    "steps/fll-3-reference-04-detail.png",
+    "steps/fll-3-reference-06-detail.png"
   ]
 }

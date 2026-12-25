@@ -14,44 +14,49 @@
 1 4 100 0 40 -1 0 0 0 1 0 0 0 -1 32054.dat
 1 4 100 0 80 -1 0 0 0 1 0 0 0 -1 32054.dat
 0 STEP
-0 // Proposed brace. Put a black pin in each lowest side hole below the front stop. Hang a blue 3L beam by its top hole. Press the grey four-pin block across the two bottom ends. The free pins must point out, two pitches apart.
-1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -100 60 80 0 -1 0 0 0 1 -1 0 0 32523.dat
+0 // Match the grey elbow to the visible three-hole corner. Make two identical units. Point the elbow’s spare pins back. Press its two downward pins through the straight block. Check the four pins of that block point sideways.
+1 71 -120 60 40 1 0 0 0 1 0 0 0 1 55615.dat
 1 71 -120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
-1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 100 60 80 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 71 120 60 40 1 0 0 0 1 0 0 0 1 55615.dat
 1 71 120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Insert a black pin in each hanging 5L arm one hole below the bend. Slide each unit in sideways. The black pin catches its top hole and its inner rear pin enters the lowest hole of the arm. The inner front tip stays exposed as on the cover.
+1 0 -110 20 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 20 40 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // Hold a large motor on either side, white casing up, hub by inputs 1–4. Push the small tab above each hub onto the grey pins through its end holes. Check the sockets face back and both red hubs share one line.
 1 15 -140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
 1 15 140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
 0 STEP
-0 // From outside fit each 5L axle flush at the inner hub face. Add a yellow half-bush, then the grey rim seated in its tyre, recess outwards. This spacing is inferred. Rotate by hand and check tyre clearance at the angle.
-1 71 -160 140 120 1 0 0 0 1 0 0 0 1 32073.dat
-1 14 -175 140 120 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 71 -200 140 120 0 0 -1 0 1 0 1 0 0 56145.dat
-1 0 -200 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
-1 71 160 140 120 1 0 0 0 1 0 0 0 1 32073.dat
-1 14 175 140 120 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 71 200 140 120 0 0 1 0 1 0 -1 0 0 56145.dat
-1 0 200 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
+0 // Fit a 7L axle flush inside each motor. Add a grey bush, a 43.2 mm tyre on a 30 mm rim with the deep side out, then a grey bush. Check 1L projects. For stock 45544 use the [56 mm option](WHEELS.md) here instead.
+1 71 -180 140 120 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -180 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -210 140 120 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -210 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
+1 71 -220 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 180 140 120 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 180 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 210 140 120 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 210 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
+1 71 220 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Proposed rear support. Turn over. Stack one red and one black 3L beam over each rear underside row. Pin the two outer holes per stack to the brick with blue 3L pins. The inner holes must remain free.
-1 4 -40 100 -120 0 0 1 0 1 0 -1 0 0 32523.dat
-1 0 -40 120 -120 0 0 1 0 1 0 -1 0 0 32523.dat
-1 1 -40 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
-1 1 -60 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
-1 4 40 100 -120 0 0 1 0 1 0 -1 0 0 32523.dat
-1 0 40 120 -120 0 0 1 0 1 0 -1 0 0 32523.dat
-1 1 40 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
-1 1 60 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+0 // Proposed rigid bridge. Turn over. Pin holes 1 and 7 of a grey 7L across the rear underside rows using both outermost brick holes. Clip a straight four-pin block into 3 and 5. Its two free tips point towards the floor.
+1 71 0 100 -120 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 0 120 -120 0 1 0 0 0 1 1 0 0 48989.dat
 0 STEP
-0 // Proposed socket mount. Push a grey pin with eye into each free inner hole. Turn both eyes towards the rear. From behind pin the socket to the two eyes through its outer holes, mouth towards the floor. Check both pins seat together.
-1 71 -20 140 -120 0 0 1 1 0 0 0 1 0 87082.dat
-1 0 -20 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
-1 71 20 140 -120 0 0 1 1 0 0 0 1 0 87082.dat
-1 0 20 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+0 // Proposed motor lock. Lower a 13L between the block and the motors before adding pins. From behind push red stops through 1 and 13 into the inner lower motor holes. Insert black pins through the block into 6 and 8. Check both sockets stay clear and the beam resists twisting.
+1 71 0 120 -100 0 0 1 1 0 0 0 1 0 41239.dat
+1 4 -120 120 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 -20 120 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 120 120 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 20 120 -110 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Proposed socket. Push one end of each grey double pin into an outer socket hole. Keep both centre eyes vertical. Slide the pair together onto the two downward pins under the bridge. The opening faces the floor. Check both eyes seat flush.
+1 71 -20 140 -120 0 0 -1 0 1 0 1 0 0 87082.dat
+1 71 20 140 -120 0 0 -1 0 1 0 1 0 0 87082.dat
 1 71 0 180 -140 1 0 0 0 0 -1 0 1 0 92911.dat
 0 STEP
-0 // Press the steel ball into the socket from below. The creator confirms a metal third wheel. Check that all three contacts rest on a flat surface and the ball rolls freely. With the EV3 off, route left to B and right to C behind the motor cases. Keep both leads off the ball.
+0 // Push the metal ball in from below. On a flat table check all three contacts and roll in two directions. Turn each wheel fully. Route two leads behind the motors above the bridge. Use left B and right C for this profile. Lesson 130 uses A and D.
 1 494 0 180 -140 1 0 0 0 1 0 0 0 1 99948.dat

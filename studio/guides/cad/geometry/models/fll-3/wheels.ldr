@@ -1,0 +1,62 @@
+0 EasyBot | material 3 | 45544 wheel option
+0 Name: wheels.ldr
+0 Author: Brick Studio, after FLLCasts
+0 https://www.fllcasts.com/materials/3-easybot-build-with-lego-mindstorms-ev3
+0 See AUDIT.md for source scope and uncertainties.
+0 // Start with the EV3 screen up and sockets 1–4 facing you. On both sides find the L-shaped rows nearest you. The red stops are visible in the preview. The following hidden joints are proposed. Check each fit before continuing.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 STEP
+0 // Place the short arm of a grey 3×5 angle over each horizontal row. The long arm drops at the end nearer the screen. Push the two red stops per side in from outside at holes 1 and 3. Keep the middle open.
+1 71 -100 80 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 4 -100 0 40 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 0 80 1 0 0 0 1 0 0 0 1 32054.dat
+1 71 100 80 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 4 100 0 40 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 100 0 80 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Match the grey elbow to the visible three-hole corner. Make two identical units. Point the elbow’s spare pins back. Press its two downward pins through the straight block. Check the four pins of that block point sideways.
+1 71 -120 60 40 1 0 0 0 1 0 0 0 1 55615.dat
+1 71 -120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 120 60 40 1 0 0 0 1 0 0 0 1 55615.dat
+1 71 120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Insert a black pin in each hanging 5L arm one hole below the bend. Slide each unit in sideways. The black pin catches its top hole and its inner rear pin enters the lowest hole of the arm. The inner front tip stays exposed as on the cover.
+1 0 -110 20 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 20 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold a large motor on either side, white casing up, hub by inputs 1–4. Push the small tab above each hub onto the grey pins through its end holes. Check the sockets face back and both red hubs share one line.
+1 15 -140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Fit 56 mm tyres to 43 mm rims. Outer bushes end flush with the axle.
+1 71 -180 140 120 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -180 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -210 140 120 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -210 140 120 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 -240 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 180 140 120 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 180 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 210 140 120 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 210 140 120 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 240 140 120 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Proposed rigid bridge. Turn over. Pin holes 1 and 7 of a grey 7L across the rear underside rows using both outermost brick holes. Clip a straight four-pin block into 3 and 5. Its two free tips point towards the floor.
+1 71 0 100 -120 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 90 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 0 120 -120 0 1 0 0 0 1 1 0 0 48989.dat
+0 STEP
+0 // Proposed motor lock. Lower a 13L between the block and the motors before adding pins. From behind push red stops through 1 and 13 into the inner lower motor holes. Insert black pins through the block into 6 and 8. Check both sockets stay clear and the beam resists twisting.
+1 71 0 120 -100 0 0 1 1 0 0 0 1 0 41239.dat
+1 4 -120 120 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 -20 120 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 120 120 -100 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 20 120 -110 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Proposed socket. Push one end of each grey double pin into an outer socket hole. Keep both centre eyes vertical. Slide the pair together onto the two downward pins under the bridge. The opening faces the floor. Check both eyes seat flush.
+1 71 -20 140 -120 0 0 -1 0 1 0 1 0 0 87082.dat
+1 71 20 140 -120 0 0 -1 0 1 0 1 0 0 87082.dat
+1 71 0 180 -140 1 0 0 0 0 -1 0 1 0 92911.dat
+0 STEP
+0 // Push the metal ball in from below. On a flat table check all three contacts and roll in two directions. Turn each wheel fully. Route two leads behind the motors above the bridge. Use left B and right C for this profile. Lesson 130 uses A and D.
+1 494 0 180 -140 1 0 0 0 1 0 0 0 1 99948.dat
