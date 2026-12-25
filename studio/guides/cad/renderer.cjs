@@ -23,7 +23,8 @@ function shape(name,col) {
       return [ref,...args.map(Number)];
     });
     for (const [ref,type,ink,...v] of list) {
-      const c=ink===16||ink===24?color:ink;
+      // A clear LCD cover would hide the display in this opaque renderer.
+      const c=ref==='99148p01.dat' && ink===47 ? 72 : ink===16||ink===24 ? color : ink;
       const point=index=>add(pos,rot(mat,v.slice(index,index+3)));
       if(type===1) walk(ref,c,mul(mat,v.slice(3)),point(0));
       if(type===3||type===4) {
@@ -117,7 +118,12 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
       for(const value of [R,G,B])rows[k++]=Math.round(value/ss/ss);
     }
   }
-  const png=Buffer.concat([Buffer.from('89504e470d0a1a0a','hex'),chunk('IHDR',Buffer.concat([int(w),int(h),Buffer.from([8,2,0,0,0])])),chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')]);
+  const png=Buffer.concat([
+    Buffer.from('89504e470d0a1a0a','hex'),
+    chunk('IHDR',Buffer.concat([int(w),int(h),Buffer.from([8,2,0,0,0])])),
+    ...require('./credits.cjs').texts(file).map(text=>chunk('tEXt',text)),
+    chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
+  ]);
   fs.writeFileSync(file,png);
 }
 module.exports={render,shape,rot,mul,add,diff,identity};

@@ -1,0 +1,53 @@
+// PNG tEXt values use Latin-1. Keep the credit with the image even outside the reader.
+const path=require('node:path');
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const brothers='Sanjay Seshan & Arvind Seshan';
+const designs={
+  enterprise:[brothers,'Enterprise.pdf'],
+  discovery:[brothers,'discovery.pdf'],
+  endeavour:[brothers,'Endeavour.lxf'],
+  'compact-bot':['Brian Wheeler, Hoosier Girlz','compact-bot_ball-caster.lxf'],
+  'triple-torque':['David Luders','TripleTorqueBattlebot.lxf'],
+  'droidbot-2':[brothers+' (instructions by XCode Monks)','droidbot2instructions.pdf#page=138'],
+  cyberbot:[brothers,'cyberbot.lxf'],
+  nxtbot:['Tim, Team Cassapeia','NXTBot.lxf'],
+  'nxt-camp-bot':['Sam Last','campbotNXT.lxf'],
+  'four-wheel-sumo':['Sam Last','4WheelDriveSumoBot.lxf'],
+  'flipper-sumo':['David Luders','Flipper.lxf'],
+  wytch3:['Ahmad Sahar, Tomafuwi Productions','wytch3.pdf#page=80']
+};
+function fields(file){
+  const name=path.basename(file,'.png');
+  const id=Object.keys(designs).find(key=>name===key||name.startsWith(key+'-'));
+  const part=/^\d+[a-z]?$/.test(name);
+  assert.ok(id||part,'Missing drawing credit for '+name);
+  const source=part?'https://library.ldraw.org/':'https://ev3lessons.com/RobotDesigns/instructions/'+designs[id][1];
+  const credit=part?'Part '+name+' for the Enterprise and Discovery guides by '+brothers:'Original design by '+designs[id][0];
+  return {
+    Copyright:'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
+    License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+    Source:source,
+    Description:credit+'. Redrawn with parts from LDraw.org.'
+  };
+}
+function texts(file){
+  return Object.entries(fields(file)).map(([key,value])=>Buffer.from(key+'\0'+value,'latin1'));
+}
+function check(dir){
+  const files=fs.readdirSync(dir).filter(name=>name.endsWith('.png'));
+  for(const file of files){
+    const png=fs.readFileSync(path.join(dir,file));
+    const records=[];
+    for(let offset=8;offset<png.length;){
+      const n=png.readUInt32BE(offset);
+      const type=png.toString('ascii',offset+4,offset+8);
+      if(type==='tEXt') records.push(png.subarray(offset+8,offset+8+n));
+      offset+=12+n;
+    }
+    for(const field of texts(file)) assert.ok(records.some(record=>record.equals(field)),
+      file+' is missing '+field.toString('latin1').split('\0')[0]);
+  }
+  console.log(files.length+' redrawn PNGs checked for licences, credits and sources');
+}
+module.exports={texts,check};

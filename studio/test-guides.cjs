@@ -6,6 +6,12 @@ module.exports=async ({page,click})=>{
   assert.match(await page.textContent('footer'),/Simulated EV3.*84 bytes/);
   await click('guides');
   const book=page.frameLocator('#manual');
+  const checkCredit=async ()=>{
+    const link=book.locator('#licence');
+    assert.ok(await link.isVisible());
+    assert.equal(await link.getAttribute('href'),'https://creativecommons.org/licenses/by-nc-sa/4.0/');
+    assert.match(await book.locator('#credits').textContent(),/Brick Studio.*LDraw\.org/);
+  };
   const oldSize=page.viewportSize();
   await page.setViewportSize({width:390,height:820});
   assert.equal(await book.locator('#cards .guided').count(),2);
@@ -62,6 +68,7 @@ module.exports=async ({page,click})=>{
     for (const [lang,title] of Object.entries({nb:'Hjul',ru:'Колёса',de:'Räder',en:'Wheels'})) {
       await book.locator('#lang').selectOption(lang);
       await page.waitForFunction(lang=>!busy && language===lang,lang);
+      await checkCredit();
       assert.equal(await page.inputValue('#language'),lang);
       assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
       assert.equal(await book.locator('#variant').inputValue(),id+'-dual');
@@ -73,9 +80,32 @@ module.exports=async ({page,click})=>{
     await book.locator('#list').click();
   }
   assert.equal(await book.locator('#guideContent .course').count(),206);
+  for (const [id,n,file,size] of [['wytch3',80,'wytch3-80',1280],['droidbot-2',138,'droidbot-2',1440]]) {
+    await book.locator('[data-id="'+id+'"]').click();
+    await checkCredit();
+    const index=await book.locator('#guide-'+id+' .step').evaluateAll(
+      (steps,number)=>steps.findIndex(step=>Number(step.dataset.page)===number),n);
+    assert.ok(index>=0,id+' page '+n);
+    await book.locator('#stepNumber').selectOption(String(index));
+    const img=book.locator('#drawings .plate');
+    assert.ok((await img.getAttribute('src')).endsWith('/'+file+'.png'));
+    assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),size);
+    await book.locator('#seePage').click();
+    const original=book.locator('#picture');
+    await original.evaluate(i=>i.decode());
+    assert.ok((await original.getAttribute('src')).endsWith('/'+id+'/'+n+'.webp'));
+    if (id==='wytch3') {
+      const compare=book.locator('#compare button');
+      assert.deepEqual(await compare.allTextContents(),['Page 79','Page 81']);
+      await compare.last().click();
+      assert.equal(await book.locator('#page').inputValue(),'81');
+    }
+    await book.locator('#list').click();
+  }
   for (const [id,[,,folder,views]] of Object.entries(require('./guides/cad/models.json'))) {
     if (!folder) continue;
     await book.locator('[data-id="'+id+'"]').click();
+    await checkCredit();
     assert.match(await book.locator('#description').getAttribute('href'),/RobotDesigns.html#panel/);
     for (const [index,suffix] of (views||['']).entries()) {
       await book.locator('#stepNumber').selectOption(String(index));

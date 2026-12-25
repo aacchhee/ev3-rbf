@@ -47,6 +47,7 @@ module.exports = function stage(dist) {
       assert.ok([+page,...nearby].every(n=>n>0 && n<=supplements[id].pages),id);
   for (const file of ['wytch3-80.png','droidbot-2.png'])
     fs.copyFileSync('guides/lessons/cad-drive/'+file,dist+'/illustrations/cad/'+file);
+  require('./cad/credits.cjs').check(dist+'/illustrations/cad');
   const data = JSON.stringify({items,labels,supplements,pieces,details,models,related}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
     .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models,related}='+data+';')

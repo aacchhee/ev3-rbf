@@ -174,7 +174,9 @@ function showCourse() {
   if (!course) return;
   for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
-  el('credits').textContent=info ? info.credit[locale] : t('credits');
+  const redrawn=models[section]||section==='wytch3'||section==='droidbot-2';
+  const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  el('credits').textContent=redrawn ? credit+' · '+t('redraw')+' ·' : credit;
   el('licence').hidden=!!info && !info.license;
   el('cadSources').hidden=!models[section];
   if (models[section]) {

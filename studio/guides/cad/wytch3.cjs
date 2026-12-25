@@ -7,4 +7,4 @@ const pairs=[-40,40].flatMap(x=>[
   ['32184',4,[x,0,0],beams],
   ['43093',1,[x-20,-10,0],pins]
 ]);
-render(pairs,[.43,-.72,-1],1280,'studio/guides/lessons/cad-drive/wytch3-80.png');
+render(pairs,[.15,-.33,-1],1280,'studio/guides/lessons/cad-drive/wytch3-80.png');

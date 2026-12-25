@@ -18,7 +18,7 @@ The two editor views share one Python lesson. VS Code uses the
    The progress bar, light, screen, angles and log follow the simulated timeline.
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
-4. Switch between **Blocks** and **Python** inside Brick Studio. **Save** writes a
+4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save** writes a
    UTF-8 `.py` lesson. **Load** opens it on another device. In Preview, **Check .rbf**
    checks compilation and **Test transfer** verifies a simulated upload in memory.
    Both work offline without a brick.
@@ -55,14 +55,16 @@ menu updates the editor, both tabs, chapter titles and step instructions in Engl
 Norwegian Bokmål, Russian or German. The original illustrations and Python stay unchanged.
 
 Edit the [Quarto lessons](../studio/guides/lessons) once for Windows, Android and the
-website. The build embeds each drawing once in `editor/build.html`. Each `.course`
+website. The build packages each drawing once for the shared reader. Each `.course`
 uses a catalogue ID prefixed with `guide-`. Chapters contain numbered steps with
 page and view coordinates. See the [source credits and licence](../studio/guides/lessons/README.md).
 
 ## Offline manuals
 
-The catalogue groups 208 profiles under 197 source entries. All wiring,
-source credits, search and quick help ship in the shared editor. Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
+The [model inventory](../studio/guides/INVENTORY.md) groups 208 profiles under 197 source entries. The 206 guide sections include translated build notes or companion checks. All wiring,
+source credits, search and quick help ship in the shared editor. The [drawing inventory](../studio/guides/lessons/DRAWING-AUDIT.md) links to the originals, assembly instructions and redraws.
+For the [additional EV3Lessons manuals](../studio/guides/lessons/ev3lessons/CREDITS.md), open the guide online and use the picture download control to keep that guide offline. Check it again after a site update.
+Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
 this browser profile when storage is available. Keep the file to reopen it.
 The original source opens separately, including PDFs, videos and books.
 Some [FLLCasts materials](https://www.fllcasts.com/materials/554-suv-competition-box-robot-from-lego-mindstorms-ev3)
@@ -117,7 +119,8 @@ with `node studio/node_modules/playwright/cli.js install chromium`. Visit
 [workflow](../.github/workflows/classroom.yml) tests the site under
 `/ev3-rbf/` with simulated serial I/O and an offline reload. GitHub Pages
 serves the tested `build/quarto/_site` over HTTPS. Only the deploy job can
-publish. Students use the URL directly. They need no GitHub account, local
+publish. To preview an unmerged revision, use [Preview Brick Studio](https://github.com/aacchhee/ev3-rbf/actions/workflows/preview.yml) on `main` with the full commit SHA. This replaces the live site after the browser tests pass. It leaves the draft open and the Pages deployment rule on `main`.
+Students use the URL directly. They need no GitHub account, local
 Python installation or brick. Student files and imported books stay on
 the device. The information menu links to the deployed source, licences and changes.
 

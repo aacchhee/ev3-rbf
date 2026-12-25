@@ -19,7 +19,7 @@ A page-wide photo is enlarged about 3.1 times in each direction. This spreads a 
 
 Compared contact sheets and enlarged individual source photographs. To select close-ups, ranked the original grayscale photographs within each manual by the ratio of squared one-pixel to four-pixel differences, summed horizontally and vertically. This favours images with few fine edges. The resolution check covers every flagged page. The focus assessment is a sample.
 
-* **Blur on the main subject** is clearest on [Wytch3 80](wytch3/80.webp). Both small red links and blue pins lose edge detail. Check the loose parts on [79](wytch3/79.webp) and their mounted orientation on [81](wytch3/81.webp).
+* **Blur on the main subject** is clearest on [Wytch3 80](wytch3/80.webp). Both small red links and blue pins lose edge detail. The [redrawn joint](../cad-drive/wytch3-80.png) uses evidence from both neighbouring pictures. Check the loose parts on [79](wytch3/79.webp) and their mounted orientation on [81](wytch3/81.webp).
 * **Local focus loss** affects the near cable on [DroidBot 2 27](droidbot-2/27.webp), the periphery of the red bracket on 76 and the far socket on 85. The central rails and pins remain distinguishable. On [NXT Rov3r 93](nxt-rov3r/93.webp) the loose plug is soft while the sockets remain legible. Check 94. The left foreground on 85 is out of focus. On [Driving Bas3 124](driving-bas3/124.webp) the protruding axle tip is soft. Compare 126. Pages 110, 112–114 and 116 have milder focus falloff near the camera.
 * **Obstruction or low light** affects DroidBot 2 38 (cables across ports), NXT Rov3r 99 (hand) and Driving Bas3 131 (dark mechanism behind a cable). Sharpening cannot expose these connections.
 

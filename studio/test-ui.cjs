@@ -121,10 +121,13 @@ let browser, page, file;
   await require('./type-python.cjs')(page,'if robot.pressed(1):');
   await page.keyboard.press('End');
   await page.keyboard.press('Enter');
-  await page.keyboard.insertText('robot.wait(0.1)');
+  const indented=await page.inputValue('#code');
+  assert.equal(indented,'if robot.pressed(1):\n    ');
+  // One paste creates one undo stop. IME input can split a line at punctuation.
+  await require('./type-python.cjs')(page,'robot.wait(0.1)',false);
   assert.equal(await page.inputValue('#code'),'if robot.pressed(1):\n    robot.wait(0.1)');
   await page.keyboard.press('Control+z');
-  assert.doesNotMatch(await page.inputValue('#code'),/robot.wait/);
+  assert.equal(await page.inputValue('#code'),indented);
   await require('./type-python.cjs')(page,'if robot.pressed(1):\n  robot.wait(0.1)');
   await page.locator('#warning').filter({hasText:'four spaces'}).waitFor();
   await page.locator('#pythonEditor .squiggly-warning').first().waitFor();

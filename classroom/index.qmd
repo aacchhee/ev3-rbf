@@ -31,6 +31,6 @@ include-in-header:
 <div><a href="https://github.com/aacchhee/ev3-rbf" id="sourceLabel">Brick Studio source</a> · <a href="./GPL-3.0.txt">GPL v3 or later</a><br>
 <a href="https://github.com/ChristophGaukel/ev3-python3">ev3_dc</a> 0.9.10.2 · Christoph Gaukel (<a href="./ev3-dc-notice.txt" id="changesLabel">changes</a>)<br>
 <a href="./ctm-sources.json">CTM Assessment</a> · <a href="./ctm-LICENSE.txt">AGPL v3</a> · <a href="./coi-MIT.txt" id="workerLabel">Isolation worker</a><br>
-<span id="manualLabel">Illustrated manuals by</span> <a href="https://ev3lessons.com/en/RobotDesigns.html">Sanjay and Arvind Seshan</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div></details>
+<span id="manualLabel">Manuals and redraws based on</span> <a href="https://ev3lessons.com/en/RobotDesigns.html">EV3Lessons</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div></details>
 <script src="boot.js"></script>
 ```

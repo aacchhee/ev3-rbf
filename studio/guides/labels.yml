@@ -19,11 +19,12 @@ enterprise-range: [Enterprise range, Enterprise med avstandssensor, Enterprise �
 enterprise-dual: [Enterprise dual, Enterprise med to fargesensorer, Enterprise с двумя датчиками цвета, Enterprise mit zwei Farbsensoren]
 discovery-range: [Discovery range, Discovery med avstandssensor, Discovery с датчиком расстояния, Discovery mit Abstandssensor]
 discovery-dual: [Discovery dual, Discovery med to fargesensorer, Discovery с двумя датчиками цвета, Discovery mit zwei Farbsensoren]
+redraw: ["Redrawn views by Brick Studio with LDraw.org parts", "Nye tegninger fra Brick Studio med deler fra LDraw.org", "Новые иллюстрации Brick Studio с деталями LDraw.org", "Neue Zeichnungen von Brick Studio mit Teilen von LDraw.org"]
 credits:
-  - "Drawings by Sanjay and Arvind Seshan · © EV3Lessons.com 2020. Pages adapted, translated and arranged by step under"
-  - "Tegninger av Sanjay og Arvind Seshan · © EV3Lessons.com 2020. Sidene er tilrettelagt, oversatt og delt inn i trinn under lisensen"
-  - "Рисунки Санжая и Арвинда Сешан · © EV3Lessons.com 2020. Страницы адаптированы, переведены и разбиты на шаги по лицензии"
-  - "Zeichnungen von Sanjay und Arvind Seshan · © EV3Lessons.com 2020. Seiten bearbeitet, übersetzt und nach Schritten geordnet unter"
+  - "Original drawings by Sanjay and Arvind Seshan · © EV3Lessons.com 2020. Pages adapted, translated and arranged by step"
+  - "Originaltegninger av Sanjay og Arvind Seshan · © EV3Lessons.com 2020. Sidene er tilrettelagt, oversatt og delt inn i trinn"
+  - "Исходные рисунки Санжая и Арвинда Сешан · © EV3Lessons.com 2020. Страницы адаптированы, переведены и разбиты на шаги"
+  - "Originalzeichnungen von Sanjay und Arvind Seshan · © EV3Lessons.com 2020. Seiten bearbeitet, übersetzt und nach Schritten geordnet"
 step: [Step, Trinn, Шаг, Schritt]
 prevStep: [Previous step, Forrige trinn, Предыдущий шаг, Vorheriger Schritt]
 nextStep: [Next step, Neste trinn, Следующий шаг, Nächster Schritt]

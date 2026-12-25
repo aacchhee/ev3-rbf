@@ -13,10 +13,10 @@ window.addEventListener('DOMContentLoaded', () => {
 // Only these two same-origin frames can synchronize a language choice.
 const editorFrame=document.getElementById('studioFrame'),guideFrame=document.getElementById('buildFrame');
 const labels={
-  en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Illustrated manuals by'],
-  nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Illustrerte byggeveiledninger av'],
-  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Авторы инструкций с рисунками'],
-  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Illustrierte Anleitungen von']
+  en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Manuals and redraws based on'],
+  nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Byggeveiledninger og nye tegninger basert på'],
+  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
+  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
 };
 const siteLanguage=document.getElementById('siteLanguage');
 siteLanguage.onchange=()=>{
