@@ -78,7 +78,8 @@ def rail(s):
 stage(7, 'Make the first layered rail.', [1, -.85, -.45])
 rail(-1)
 stage(9, 'Corners, EV3 and end beams.', deck)
-part(95646, white, 0, 0, 0)
+# The short pins at Z = +/-40 fit only the top row of EV3 side holes.
+part(95646, white, 0, 20, 0)
 for t in (-1, 1):
     part(32525, grey, 0, 20, t*160, 'yzx')
     for s in (-1, 1):
@@ -101,8 +102,9 @@ def drive():
     for y in (-60, -80):
         p(2780, black, 30, y, 0)
     p(3706, black, -10, 0, 0)
-    p(40490, grey, 40, -80, 0, 'zxy')
-    for y in (-140, -160):
+    # On page 29 the hub runs through the second hole from the bottom.
+    p(40490, grey, 40, -60, 0, 'zxy')
+    for y in (-120, -140):
         p(43093, blue, 30, y, 0, 'XyZ')
         p(32034, black, 0, y, 0, 'yzx')
         p(43093, blue, -30, y, 0)
@@ -110,16 +112,17 @@ def drive():
 
 def rotor():
     p = arm_part
-    p(32073, grey, 0, -160, 0, 'yXz')
-    p(32072, black, 0, -120, 0, 'xZy')
-    p(32271, black, 0, -180, 0, 'Zyx')
-    p(32271, black, 0, -200, 0, 'zyX')
-    p(4519, grey, -40, -100, 0)
-    p(32072, black, -20, -100, 0, tilt('Zyx', 45))
-    p(40490, grey, -40, -80, 0, 'zxy')
-    p(3749, tan, -50, -80, 0, 'XyZ')
-    for y in (-80, -100):
-        p(3647, dark, -60, y, 0, 'Zyx')
+    p(32073, grey, 0, -140, 0, 'yXz')
+    p(32072, black, 0, -100, 0, 'xZy')
+    p(32271, black, 0, -160, 0, 'Zyx')
+    p(32271, black, 0, -180, 0, 'zyX')
+    p(4519, grey, -40, -80, 0, tilt('xyz', 45))
+    p(32072, black, -20, -80, 0, tilt('Zyx', 45))
+    p(40490, grey, -40, -60, 0, 'zxy')
+    # Turn the idler half a tooth relative to the adjacent spur gears.
+    p(3749, tan, -50, -60, 0, tilt('XyZ', 22.5))
+    p(3647, dark, -60, -60, 0, tilt('Zyx', 22.5))
+    p(3647, dark, -60, -80, 0, tilt('Zyx', 45))
     p(3649, grey, -60, 0, 0, 'Zyx')
 
 
@@ -158,6 +161,27 @@ for s in (-1, 1):
     part(48989, grey, s*40, -80, 100, 'xZy')
     part(32523, red, s*40, -100, 100)
 
+
+def check_gear_pitch():
+    """Check each arm after rotation, using the generated gear centres."""
+    wheels = []
+    for line in rows:
+        if line.endswith((' 3647.dat', ' 3649.dat')):
+            fields = line.split()
+            teeth = 8 if fields[-1] == '3647.dat' else 40
+            wheels.append((teeth, tuple(map(float, fields[2:5]))))
+    assert len(wheels) == 12
+    for i in range(0, len(wheels), 3):
+        idler, output, drive_gear = wheels[i:i+3]
+        assert (idler[0], output[0], drive_gear[0]) == (8, 8, 40)
+        for teeth, pos in (drive_gear, output):
+            # 1 mm gear module = 2.5 LDU per tooth of pitch diameter.
+            expected = 1.25 * (teeth + idler[0])
+            assert pos[0::2] == idler[1][0::2]
+            assert abs(pos[1] - idler[1][1]) == expected, (pos, idler, expected)
+
+
+check_gear_pitch()
 Path(__file__).with_name('model.ldr').write_text('\n'.join(rows) + '\n', encoding='utf-8', newline='\n')
 captions = json.loads(Path(__file__).with_name('steps.json').read_text(encoding='utf-8'))
 assert len(captions) == len(steps)
