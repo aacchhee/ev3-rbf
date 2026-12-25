@@ -1,0 +1,11 @@
+# RAC3R • RAC3 TRUCK
+
+[Laurens Valk’s design and building instructions](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf) · [Collection](https://robotsquare.com/2013/08/01/lego-mindstorms-ev3-bonus-models/) · [Reproduce](../BONUS.md)
+
+The cover calls this truck RAC3 TRUCK. The catalogue uses RAC3R. This reconstruction follows the 32-page edition, numbered by PDF page from the cover. The file has no date in its PDF metadata. The [manual](BUILD.md) records its SHA-256 digest, inventory, and the original page span above each plate. Page 2 is the parts key. Pages 3–29 show assembly and pages 30–32 show the four 25 cm connections. No published CAD or sticker artwork was imported.
+
+## Placement checks
+
+The medium motor faces −Z. Its output is the datum. The two knob wheels are spaced two holes apart and clocked 45° apart. A 12-tooth bevel turns the 20-tooth gear on the vertical shaft. The front wheels pivot on paired pin blocks between the transverse beams. This design uses a moving tie bar in place of a toothed rack. Check the offset drive, fork and return arm on pages 4–8 before closing the front end. The rear wheels share the same ground plane as the front pair. The EV3 screen faces the rear. Keep the four short leads clear of the steering shaft. Follow the coloured B and C marks on page 31 from the rear, with port 4 for the IR receiver and A for steering.
+
+The 276 rigid references include all four rims and tyres, three motors and the IR receiver. The counted 56 black friction pins, 18 long blue pins and 27 blue axle pins agree with the page 2 key. The short cross-block variants and the double pin at the steering column are interpretations of the callouts. The small upper handwheel is separate from the steering drive. The model omits flexible leads and stickers. The hidden pin depths, centre steering angle, tilt of the bumper skins, visor hinges, mirror stems and roof stays are inferred from the images. The red visor holders intersect the skin in this pose. The static placement check cannot establish exact engagement, support at every hole, freedom from interference or full lock travel. Use the original for fitting. No physical test was made.
