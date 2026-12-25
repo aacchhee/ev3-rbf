@@ -137,7 +137,7 @@ for s in sides:
 for x in (-40,0,40):
     pin(x,-60,90,'zx',32054)
 
-stage(12,13,"Pin the two steering blocks to the ends of the 15L beam. Fit ball pins, stopped axles, red bushes and wheels. Retain with yellow half bushes. Close the linkage with a 13L tie bar.|Fest styreblokkene i endene av 15L-bjelken. Sett inn kulepinner, stoppaksler, røde bøssinger og hjul. Lås med gule halvbøssinger. Lukk styringen med en 13L-styrestang.|Поставьте поворотные блоки на концы балки 15L. Добавьте шаровые штифты, оси с упорами, красные втулки и колёса. Закрепите жёлтыми полувтулками. Замкните механизм тягой 13L.|Stecke die Lenkblöcke an die Enden des 15L-Trägers. Montiere Kugelstifte, Achsen mit Anschlag, rote Buchsen und Räder. Sichere sie mit gelben Halbbuchsen und ergänze die 13L-Spurstange.",below)
+stage(12,13,"Pin the two steering blocks to the ends of the 15L beam. Fit black ball pins between the grey pegs, then add stopped axles, red bushes and wheels. Retain with yellow half bushes. Close the linkage with a 13L tie bar.|Fest styreblokkene i endene av 15L-bjelken. Sett svarte kulepinner mellom de grå tappene og monter stoppaksler, røde bøssinger og hjul. Lås med gule halvbøssinger. Lukk styringen med en 13L-styrestang.|Поставьте поворотные блоки на концы балки 15L. Вставьте чёрные шаровые штифты между серыми выступами. Установите оси с упорами, красные втулки и колёса. Закрепите жёлтыми полувтулками. Замкните механизм тягой 13L.|Stecke die Lenkblöcke an die Enden des 15L-Trägers. Stecke schwarze Kugelstifte zwischen die grauen Zapfen. Montiere Achsen mit Anschlag, rote Buchsen und Räder. Sichere sie mit gelben Halbbuchsen und ergänze die 13L-Spurstange.",below)
 beam(15,0,60,-90,'Zy')
 for s in sides:
     out='xy' if s>0 else 'Xy'
@@ -178,7 +178,7 @@ for s in sides:
     wheel(160*s,40,330)
     p(3713,4,120*s,40,330,'zy')
 
-stage(19,19,"Set two ball pins between the black pins in a 9L beam. Angle the short panels outwards, add blue axle pins and red bushes and press the bumper onto the two blue pins.|Sett to kulepinner mellom de svarte pinnene i en 9L-bjelke. Vinkle kortpanelene utover, sett på blå akselpinner og røde bøssinger og trykk støtfangeren på de to blå pinnene.|Поставьте два шаровых штифта между чёрными штифтами балки 9L. Разведите короткие панели, добавьте синие полуоси и красные втулки и наденьте бампер на два синих штифта.|Setze zwei Kugelstifte zwischen die schwarzen Stifte im 9L-Träger. Spreize die kurzen Verkleidungen, ergänze blaue Achsstifte und rote Buchsen und drücke den Stoßfänger auf die beiden blauen Stifte.")
+stage(19,19,"Set two black ball pins between the plain pins in a 9L beam. Angle the short panels outwards, add blue axle pins and red bushes and press the bumper onto the two blue pins.|Sett to svarte kulepinner mellom de vanlige pinnene i en 9L-bjelke. Vinkle kortpanelene utover, sett på blå akselpinner og røde bøssinger og trykk støtfangeren på de to blå pinnene.|Поставьте два чёрных шаровых штифта между обычными штифтами балки 9L. Разведите короткие панели, добавьте синие полуоси и красные втулки и наденьте бампер на два синих штифта.|Setze zwei schwarze Kugelstifte zwischen die normalen Stifte im 9L-Träger. Spreize die kurzen Verkleidungen, ergänze blaue Achsstifte und rote Buchsen und drücke den Stoßfänger auf die beiden blauen Stifte.")
 beam(9,0,20,-130,'yz')
 for s in sides:
     pin(60*s,20,-140,'zx')
@@ -218,15 +218,16 @@ for dx,dz in [(0,20),(17.32,-10),(-17.32,-10)]:
     pin(40+dx,-155+.407*dz,-107+.914*dz,'Yx',43093)
 p(2815,0,40,-199,-89,'xz',-24)
 
-stage(23,24,"Pin the short white panels together at the centre. Secure the grey split blocks with four red axles on the 13L rail. Lower the four pins into the sensor bridge, then fasten the pillars to the front frame.|Koble kortpanelene sammen i midten. Fest de grå delte koblingene med fire røde aksler på 13L-bjelken. Senk de fire pinnene ned i sensorbroen og fest stolpene til frontrammen.|Соедините короткие белые панели в центре. Закрепите серые разрезные блоки четырьмя красными осями на балке 13L. Вставьте четыре штифта в мост датчика и закрепите стойки на передней раме.|Verbinde die kurzen weißen Verkleidungen mittig. Sichere die grauen geteilten Blöcke mit vier roten Achsen am 13L-Träger. Stecke die vier Stifte in die Sensorbrücke und befestige die Säulen am vorderen Rahmen.")
-beam(13,0,-152,-126,'yz')
+stage(23,24,"Pin the short white panels together at the centre. Secure the grey split blocks with four red axles on the 13L rail. Fit a black ball pin from the outside of each block. Lower the four pins into the sensor bridge, then fasten the pillars to the front frame.|Koble kortpanelene sammen i midten. Fest de grå delte koblingene med fire røde aksler på 13L-bjelken. Sett en svart kulepinne inn fra utsiden av hver kobling. Senk de fire pinnene ned i sensorbroen og fest stolpene til frontrammen.|Соедините короткие белые панели в центре. Закрепите серые разрезные блоки четырьмя красными осями на балке 13L. Снаружи вставьте в каждый блок чёрный шаровой штифт. Вставьте четыре штифта в мост датчика и закрепите стойки на передней раме.|Verbinde die kurzen weißen Verkleidungen mittig. Sichere die grauen geteilten Blöcke mit vier roten Achsen am 13L-Träger. Setze von außen je einen schwarzen Kugelstift ein. Stecke die vier Stifte in die Sensorbrücke und befestige die Säulen am vorderen Rahmen.")
+beam(13,0,-160,-130,'yz')
 for x in (-40,0,40):
-    pin(x,-152,-136,'zx')
+    pin(x,-160,-140,'zx')
 for s in sides:
-    p(92907,71,90*s,-172,-116,'zy')
+    # p. 23, inset 2. The wedge straddles the rail. Its upper bore runs across the cab.
+    p(92907,71,80*s,-180,-130,'zy' if s>0 else 'Zy')
     for x in (80,100):
-        p(32062,4,x*s,-152,-126,'zx')
-    pin(90*s,-172,-136,'zx',6628)
+        p(32062,4,x*s,-160,-130,'zx')
+    pin(90*s,-180,-130,'Xy' if s>0 else 'xy',6628)
     p(64391 if s>0 else 64683,15,20*s,-160,-158,'zY' if s>0 else 'ZY')
     for x in (60,80):
         pin(x*s,-100,-138,'yx')
@@ -237,36 +238,37 @@ for s in sides:
     p(32138,71,s*100,-60,-20,'xz')
     p(61071 if s>0 else 61070,15,s*120,-60,-10)
 
-stage(26,27,"Fit three white teeth to the roof rail. Pin both long side panels beneath it. Add the red hinges, ball ends and tan axles. Join the two short visor halves and clip them across the hinges.|Fest tre hvite tenner på takbjelken. Fest langpanelene under den. Sett på røde hengsler, kuler og lysebrune aksler. Koble de to korte skjermene sammen og fest dem på hengslene.|Закрепите три белых зуба на поперечине крыши, а под ней длинные панели. Добавьте красные шарниры, шаровые опоры и бежевые оси. Соедините две половины козырька и установите на шарниры.|Stecke drei weiße Zähne auf den Dachträger und die langen Seitenteile darunter. Ergänze rote Scharniere, Kugeln und beige Achsen. Verbinde die kurzen Blendenteile und stecke sie auf die Scharniere.")
-beam(15,0,-290,-10,'Zy')
+stage(26,27,"Fit three white teeth to the roof rail. Pin both long side panels beneath it. Add the red hinges, grey towball axles and tan axles. Join the two short visor halves and clip them across the hinges.|Fest tre hvite tenner på takbjelken. Fest langpanelene under den. Sett på røde hengsler, grå kuleaksler og lysebrune aksler. Koble de to korte skjermene sammen og fest dem på hengslene.|Закрепите три белых зуба на поперечине крыши, а под ней длинные панели. Добавьте красные шарниры, серые оси с шаровыми головками и бежевые оси. Соедините две половины козырька и установите на шарниры.|Stecke drei weiße Zähne auf den Dachträger und die langen Seitenteile darunter. Ergänze rote Scharniere, graue Kugelachsen und beige Achsen. Verbinde die kurzen Blendenteile und stecke sie auf die Scharniere.")
+beam(15,0,-300,10,'Zy')
 for x in (-140,0,140):
-    pin(x,-300,-10,'Yx',43093)
-    p(41669,15,x,-310,-10,'xy')
+    pin(x,-310,10,'Yx',43093)
+    p(41669,15,x,-320,10,'xy')
 for s in sides:
     for x in (100,120):
-        pin(x*s,-280,-10,'yx')
-    p(64681 if s>0 else 64393,15,s*120,-270,-30,'ZX' if s>0 else 'zx')
+        pin(x*s,-290,10,'yx')
+    p(64393 if s>0 else 64681,15,s*120,-280,10,'Xz')
     for y in (-240,-220):
-        pin(120*s,y,30,'zx')
-    p(32184,4,s*80,-290,-30,'yx')
-    p(32062,4,s*80,-290,-20,'zx')
-    p(32039,71,s*80,-270,-50,'xy')
-    pin(60*s,-280,-10,'Yx',43093)
-    p(32184,4,s*80,-272,-86,'xy')
-    p(2736,71,s*78,-252,-86,'Xy' if s>0 else 'xy')
-    p(6587,28,s*100,-270,-50,'xy' if s>0 else 'Xy')
-    p(64391 if s>0 else 64683,15,20*s,-312,-66,'yz' if s>0 else 'Yz')
-    pin(80*s,-292,-76,'zx')
-p(48989,71,0,-292,-86,'yz')
+        pin(120*s,y,20,'zx')
+    p(32184,4,s*80,-300,-30,'yx')
+    p(32062,4,s*60,-290,-30,'yx')
+    p(32039,71,s*60,-280,-30,'xz')
+    pin(100*s,-290,-30,'Yx',43093)
+    # The tan pivot passes through the white side panel, red carrier and grey bush.
+    p(32184,4,s*80,-260,-50,'xz')
+    p(2736,71,s*90,-260,-70,'Xy' if s>0 else 'xy')
+    p(6587,28,s*80,-260,-30,'xy' if s>0 else 'Xy')
+    p(64391 if s>0 else 64683,15,20*s,-300,-50,'yz' if s>0 else 'Yz')
+    pin(80*s,-300,-40,'zx')
+p(48989,71,0,-280,-70,'yz')
 
-stage(28,29,"Pin the roof to the battery side. Fit the L feet and mount the EV3 upright, screen facing back and input ports to the side. Snap both 6L links onto the upper and lower ball pins.|Fest taket på batterisiden. Monter L-føttene og sett EV3 på høykant med skjermen bakover og inngangene til siden. Knepp begge 6L-stagene på de øvre og nedre kulene.|Прикрепите крышу со стороны батарей. Поставьте угловые опоры и закрепите EV3 вертикально экраном назад и входами вбок. Защёлкните тяги 6L на верхних и нижних шарах.|Befestige das Dach an der Batterieseite. Montiere die Winkelfüße und stelle den EV3 mit Display nach hinten und Eingängen zur Seite auf. Raste beide 6L-Stangen oben und unten auf die Kugeln.",rear)
+stage(28,29,"Pin the roof to the battery side. Fit the L feet and mount the EV3 upright, screen facing back and input ports to the side. Snap both 6L links between the grey upper and black lower balls.|Fest taket på batterisiden. Monter L-føttene og sett EV3 på høykant med skjermen bakover og inngangene til siden. Knepp begge 6L-stagene på de grå kulene oppe og de svarte nede.|Прикрепите крышу со стороны батарей. Поставьте угловые опоры и закрепите EV3 вертикально экраном назад и входами вбок. Защёлкните тяги 6L на серых верхних и чёрных нижних шарах.|Befestige das Dach an der Batterieseite. Montiere die Winkelfüße und stelle den EV3 mit Display nach hinten und Eingängen zur Seite auf. Raste beide 6L-Stangen oben auf die grauen und unten auf die schwarzen Kugeln.",rear)
 p(95646,15,0,-180,120,'yZ')
 for s in sides:
     p(32140,0,s*20,-80,120,'Zy' if s>0 else 'zy')
     for x in (40,60,80):
         pin(x*s,-90,120,'yx')
     pin(20*s,-70,120,'Yx',43093)
-    p(32005,0,90*s,-172,-146,'Yx',53.130102354)
+    p(32005,0,101*s,-180,-130,'Yx',53.130102354)
 
 # The cables are flexible. The final step keeps them as instructions.
 STEPS[-1] = (28,32,[a+" "+b for a,b in zip(STEPS[-1][2],[

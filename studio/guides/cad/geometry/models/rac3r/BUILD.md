@@ -110,13 +110,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 12–13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=12) · 2 × `32123b:14` · 2 × `32209:72` · 1 × `32278:0` · 2 × `3713:4` · 1 × `41239:0` · 2 × `44309:256` · 2 × `48989:71` · 2 × `56145:0` · 2 × `6628:0`
 
-**EN** · Pin the two steering blocks to the ends of the 15L beam. Fit ball pins, stopped axles, red bushes and wheels. Retain with yellow half bushes. Close the linkage with a 13L tie bar.
+**EN** · Pin the two steering blocks to the ends of the 15L beam. Fit black ball pins between the grey pegs, then add stopped axles, red bushes and wheels. Retain with yellow half bushes. Close the linkage with a 13L tie bar.
 
-**NB** · Fest styreblokkene i endene av 15L-bjelken. Sett inn kulepinner, stoppaksler, røde bøssinger og hjul. Lås med gule halvbøssinger. Lukk styringen med en 13L-styrestang.
+**NB** · Fest styreblokkene i endene av 15L-bjelken. Sett svarte kulepinner mellom de grå tappene og monter stoppaksler, røde bøssinger og hjul. Lås med gule halvbøssinger. Lukk styringen med en 13L-styrestang.
 
-**RU** · Поставьте поворотные блоки на концы балки 15L. Добавьте шаровые штифты, оси с упорами, красные втулки и колёса. Закрепите жёлтыми полувтулками. Замкните механизм тягой 13L.
+**RU** · Поставьте поворотные блоки на концы балки 15L. Вставьте чёрные шаровые штифты между серыми выступами. Установите оси с упорами, красные втулки и колёса. Закрепите жёлтыми полувтулками. Замкните механизм тягой 13L.
 
-**DE** · Stecke die Lenkblöcke an die Enden des 15L-Trägers. Montiere Kugelstifte, Achsen mit Anschlag, rote Buchsen und Räder. Sichere sie mit gelben Halbbuchsen und ergänze die 13L-Spurstange.
+**DE** · Stecke die Lenkblöcke an die Enden des 15L-Trägers. Stecke schwarze Kugelstifte zwischen die grauen Zapfen. Montiere Achsen mit Anschlag, rote Buchsen und Räder. Sichere sie mit gelben Halbbuchsen und ergänze die 13L-Spurstange.
 
 ![RAC3R · 7](steps/rac3r-07.png)
 
@@ -174,13 +174,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=19) · 2 × `2780:0` · 2 × `3713:4` · 1 × `40490:0` · 2 × `43093:1` · 1 × `64391:15` · 1 × `64683:15` · 2 × `6628:0`
 
-**EN** · Set two ball pins between the black pins in a 9L beam. Angle the short panels outwards, add blue axle pins and red bushes and press the bumper onto the two blue pins.
+**EN** · Set two black ball pins between the plain pins in a 9L beam. Angle the short panels outwards, add blue axle pins and red bushes and press the bumper onto the two blue pins.
 
-**NB** · Sett to kulepinner mellom de svarte pinnene i en 9L-bjelke. Vinkle kortpanelene utover, sett på blå akselpinner og røde bøssinger og trykk støtfangeren på de to blå pinnene.
+**NB** · Sett to svarte kulepinner mellom de vanlige pinnene i en 9L-bjelke. Vinkle kortpanelene utover, sett på blå akselpinner og røde bøssinger og trykk støtfangeren på de to blå pinnene.
 
-**RU** · Поставьте два шаровых штифта между чёрными штифтами балки 9L. Разведите короткие панели, добавьте синие полуоси и красные втулки и наденьте бампер на два синих штифта.
+**RU** · Поставьте два чёрных шаровых штифта между обычными штифтами балки 9L. Разведите короткие панели, добавьте синие полуоси и красные втулки и наденьте бампер на два синих штифта.
 
-**DE** · Setze zwei Kugelstifte zwischen die schwarzen Stifte im 9L-Träger. Spreize die kurzen Verkleidungen, ergänze blaue Achsstifte und rote Buchsen und drücke den Stoßfänger auf die beiden blauen Stifte.
+**DE** · Setze zwei schwarze Kugelstifte zwischen die normalen Stifte im 9L-Träger. Spreize die kurzen Verkleidungen, ergänze blaue Achsstifte und rote Buchsen und drücke den Stoßfänger auf die beiden blauen Stifte.
 
 ![RAC3R · 11](steps/rac3r-11.png)
 
@@ -220,13 +220,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 23–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=23) · 7 × `2780:0` · 4 × `32062:4` · 1 × `41239:0` · 1 × `48989:71` · 1 × `64391:15` · 1 × `64683:15` · 2 × `6628:0` · 2 × `92907:71`
 
-**EN** · Pin the short white panels together at the centre. Secure the grey split blocks with four red axles on the 13L rail. Lower the four pins into the sensor bridge, then fasten the pillars to the front frame.
+**EN** · Pin the short white panels together at the centre. Secure the grey split blocks with four red axles on the 13L rail. Fit a black ball pin from the outside of each block. Lower the four pins into the sensor bridge, then fasten the pillars to the front frame.
 
-**NB** · Koble kortpanelene sammen i midten. Fest de grå delte koblingene med fire røde aksler på 13L-bjelken. Senk de fire pinnene ned i sensorbroen og fest stolpene til frontrammen.
+**NB** · Koble kortpanelene sammen i midten. Fest de grå delte koblingene med fire røde aksler på 13L-bjelken. Sett en svart kulepinne inn fra utsiden av hver kobling. Senk de fire pinnene ned i sensorbroen og fest stolpene til frontrammen.
 
-**RU** · Соедините короткие белые панели в центре. Закрепите серые разрезные блоки четырьмя красными осями на балке 13L. Вставьте четыре штифта в мост датчика и закрепите стойки на передней раме.
+**RU** · Соедините короткие белые панели в центре. Закрепите серые разрезные блоки четырьмя красными осями на балке 13L. Снаружи вставьте в каждый блок чёрный шаровой штифт. Вставьте четыре штифта в мост датчика и закрепите стойки на передней раме.
 
-**DE** · Verbinde die kurzen weißen Verkleidungen mittig. Sichere die grauen geteilten Blöcke mit vier roten Achsen am 13L-Träger. Stecke die vier Stifte in die Sensorbrücke und befestige die Säulen am vorderen Rahmen.
+**DE** · Verbinde die kurzen weißen Verkleidungen mittig. Sichere die grauen geteilten Blöcke mit vier roten Achsen am 13L-Träger. Setze von außen je einen schwarzen Kugelstift ein. Stecke die vier Stifte in die Sensorbrücke und befestige die Säulen am vorderen Rahmen.
 
 ![RAC3R · 14](steps/rac3r-14.png)
 
@@ -252,13 +252,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 26–27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=26) · 2 × `2736:71` · 10 × `2780:0` · 2 × `32039:71` · 2 × `32062:4` · 4 × `32184:4` · 1 × `32278:0` · 3 × `41669:15` · 5 × `43093:1` · 1 × `48989:71` · 1 × `64391:15` · 1 × `64393:15` · 1 × `64681:15` · 1 × `64683:15` · 2 × `6587:28`
 
-**EN** · Fit three white teeth to the roof rail. Pin both long side panels beneath it. Add the red hinges, ball ends and tan axles. Join the two short visor halves and clip them across the hinges.
+**EN** · Fit three white teeth to the roof rail. Pin both long side panels beneath it. Add the red hinges, grey towball axles and tan axles. Join the two short visor halves and clip them across the hinges.
 
-**NB** · Fest tre hvite tenner på takbjelken. Fest langpanelene under den. Sett på røde hengsler, kuler og lysebrune aksler. Koble de to korte skjermene sammen og fest dem på hengslene.
+**NB** · Fest tre hvite tenner på takbjelken. Fest langpanelene under den. Sett på røde hengsler, grå kuleaksler og lysebrune aksler. Koble de to korte skjermene sammen og fest dem på hengslene.
 
-**RU** · Закрепите три белых зуба на поперечине крыши, а под ней длинные панели. Добавьте красные шарниры, шаровые опоры и бежевые оси. Соедините две половины козырька и установите на шарниры.
+**RU** · Закрепите три белых зуба на поперечине крыши, а под ней длинные панели. Добавьте красные шарниры, серые оси с шаровыми головками и бежевые оси. Соедините две половины козырька и установите на шарниры.
 
-**DE** · Stecke drei weiße Zähne auf den Dachträger und die langen Seitenteile darunter. Ergänze rote Scharniere, Kugeln und beige Achsen. Verbinde die kurzen Blendenteile und stecke sie auf die Scharniere.
+**DE** · Stecke drei weiße Zähne auf den Dachträger und die langen Seitenteile darunter. Ergänze rote Scharniere, graue Kugelachsen und beige Achsen. Verbinde die kurzen Blendenteile und stecke sie auf die Scharniere.
 
 ![RAC3R · 16](steps/rac3r-16.png)
 
@@ -268,13 +268,13 @@ LEGO MINDSTORMS EV3 · 31313 · Laurens Valk · [PDF](https://www.lego.com/cdn/p
 
 [PDF 28–32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_RAC3%20TRUCK.pdf#page=28) · 6 × `2780:0` · 2 × `32005:0` · 2 × `32140:0` · 2 × `43093:1` · 1 × `95646:15`
 
-**EN** · Pin the roof to the battery side. Fit the L feet and mount the EV3 upright, screen facing back and input ports to the side. Snap both 6L links onto the upper and lower ball pins. Use four 25 cm leads. Route IR to 4, the drive motors to B and C as marked on page 31 and steering to A. Keep leads off the shaft.
+**EN** · Pin the roof to the battery side. Fit the L feet and mount the EV3 upright, screen facing back and input ports to the side. Snap both 6L links between the grey upper and black lower balls. Use four 25 cm leads. Route IR to 4, the drive motors to B and C as marked on page 31 and steering to A. Keep leads off the shaft.
 
-**NB** · Fest taket på batterisiden. Monter L-føttene og sett EV3 på høykant med skjermen bakover og inngangene til siden. Knepp begge 6L-stagene på de øvre og nedre kulene. Bruk fire 25 cm kabler. Koble IR til 4, drivmotorene til B og C som på side 31 og styringen til A. Hold kablene unna akselen.
+**NB** · Fest taket på batterisiden. Monter L-føttene og sett EV3 på høykant med skjermen bakover og inngangene til siden. Knepp begge 6L-stagene på de grå kulene oppe og de svarte nede. Bruk fire 25 cm kabler. Koble IR til 4, drivmotorene til B og C som på side 31 og styringen til A. Hold kablene unna akselen.
 
-**RU** · Прикрепите крышу со стороны батарей. Поставьте угловые опоры и закрепите EV3 вертикально экраном назад и входами вбок. Защёлкните тяги 6L на верхних и нижних шарах. Возьмите четыре кабеля 25 см. Подключите ИК к 4, приводы к B и C по с. 31, рулевой мотор к A. Отведите кабели от вала.
+**RU** · Прикрепите крышу со стороны батарей. Поставьте угловые опоры и закрепите EV3 вертикально экраном назад и входами вбок. Защёлкните тяги 6L на серых верхних и чёрных нижних шарах. Возьмите четыре кабеля 25 см. Подключите ИК к 4, приводы к B и C по с. 31, рулевой мотор к A. Отведите кабели от вала.
 
-**DE** · Befestige das Dach an der Batterieseite. Montiere die Winkelfüße und stelle den EV3 mit Display nach hinten und Eingängen zur Seite auf. Raste beide 6L-Stangen oben und unten auf die Kugeln. Nimm vier 25-cm-Kabel. Verbinde IR mit 4, den Antrieb wie auf Seite 31 mit B und C und die Lenkung mit A. Halte die Welle frei.
+**DE** · Befestige das Dach an der Batterieseite. Montiere die Winkelfüße und stelle den EV3 mit Display nach hinten und Eingängen zur Seite auf. Raste beide 6L-Stangen oben auf die grauen und unten auf die schwarzen Kugeln. Nimm vier 25-cm-Kabel. Verbinde IR mit 4, den Antrieb wie auf Seite 31 mit B und C und die Lenkung mit A. Halte die Welle frei.
 
 ![RAC3R · 17](steps/rac3r-17.png)
 
