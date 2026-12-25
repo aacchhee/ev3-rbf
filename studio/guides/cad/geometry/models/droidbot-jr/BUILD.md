@@ -78,13 +78,13 @@ Sanjay Seshan & Arvind Seshan · PDF by Anderson Harayashiki Moreira · [PDF](ht
 
 ## 5 / 13
 
-**EN** · Fit the touch sensor beside the medium motor. Secure it with the side beams, button facing forward.
+**EN** · Fit the two blue axle pins into the hollow ends of the red pins as shown on PDF page 24. Add the touch sensor beside the medium motor and secure the side beams, with the button facing forward.
 
-**NB** · Sett trykksensoren ved siden av den mellomstore motoren. Fest sidebjelkene med knappen vendt fremover.
+**NB** · Sett de to blå akselpinnene inn i de hule endene på de røde pinnene som vist på PDF-side 24. Sett trykksensoren ved den mellomstore motoren, fest sidebjelkene og la knappen vende fremover.
 
-**RU** · Установите датчик касания рядом со средним мотором. Закрепите его боковыми балками, кнопкой вперёд.
+**RU** · Вставьте два синих штифта с осью в полые концы красных штифтов, как показано на странице 24 PDF. Поставьте датчик касания рядом со средним мотором и закрепите боковые балки, направив кнопку вперёд.
 
-**DE** · Setze den Berührungssensor neben den mittleren Motor. Sichere ihn mit den Seitenträgern. Der Taster zeigt nach vorn.
+**DE** · Stecke die beiden blauen Achsstifte in die hohlen Enden der roten Stifte wie auf PDF-Seite 24. Setze den Berührungssensor neben den mittleren Motor und befestige die Seitenträger mit dem Taster nach vorn.
 
 2 × `32054` · 3 × `43093` · 2 × `6558` · 1 × `99385c01` · 1 × `99386` · 2 × `40490`
 
