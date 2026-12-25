@@ -23,7 +23,8 @@ STATE = ["pressed", "released"]
 COLORS = ["red", "black", "blue", "green", "yellow", "white", "brown", "none"]
 BUTTONS = ["center", "left", "right", "up", "down"]
 ANGLE = CMP + ["changed by"]
-LIGHT = ["green", "red", "orange", "green_pulse", "red_pulse", "orange_pulse", "off"]
+LIGHT = ["green", "red", "orange", "green_pulse", "red_pulse", "orange_pulse",
+         "green_flash", "red_flash", "orange_flash", "off"]
 IMAGES = ["smile", "heart", "tick", "cross", "arrow", "surprised"]
 SOUNDS = ["chime", "click", "alert", "pop"]
 

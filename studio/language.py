@@ -12,7 +12,8 @@ OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
 BINARY = {ast.Add: "plus", ast.Sub: "minus", ast.Mult: "multiply", ast.Div: "divide",
           ast.Mod: "mod", ast.Lt: "less", ast.Gt: "greater", ast.Eq: "equal",
           ast.And: "and", ast.Or: "or"}
-HEAD = "from studio import classroom\n\n\n@classroom\ndef lesson(robot):\n"
+PLAIN = "from studio import classroom\n\n\n@classroom\ndef lesson(robot):\n"
+HEAD = "from studio import classroom, ClassroomRobot\n\n\n@classroom\ndef lesson(robot: ClassroomRobot):\n"
 TAIL = '\n\n\nif __name__ == "__main__":\n    lesson.run()\n'
 VALUES = {"value", "bool"}
 
@@ -109,6 +110,11 @@ def render(b):
         return b["args"][0]
     if op in ("set", "change"):
         return b["args"][0] + (" = " if op == "set" else " += ") + a[1]
+    if op == "drive":
+        turn, amount, unit, speed = b["args"]
+        if (type(turn) in (int, float) and -100 <= turn <= 100 and int(turn*2) == turn*2):
+            duration = a[1] if unit == "seconds" else f"{unit}={a[1]}"
+            return f"robot.drive({duration}, speed={a[3]}, turn={int(-turn*2)})"
     if op == "define":
         name, params = b["args"]
         return f"def {name}({params}):\n" + suite(b["body"])
@@ -145,11 +151,32 @@ def fail(n, reason):
     raise ValueError(f"Line {n.lineno} · {reason}")
 
 
+def drive_call(n):
+    """The existing Robot.drive scales steering left-positive, from -200 to 200."""
+    kw = {k.arg: expr(k.value) for k in n.keywords}
+    if (len(kw) != len(n.keywords) or set(kw) - {"seconds", "degrees", "rotations", "speed", "turn"}
+            or len(n.args) > 1 or ("seconds" in kw and n.args)):
+        fail(n, "Use one duration, speed and turn")
+    if n.args:
+        kw["seconds"] = expr(n.args[0])
+    units = set(kw) & {"seconds", "degrees", "rotations"}
+    if len(units) != 1:
+        fail(n, "Use seconds, degrees or rotations")
+    unit = units.pop()
+    turn = kw.get("turn", 0)
+    if type(turn) is not int or not -200 <= turn <= 200:
+        fail(n, "Use an integer turn from -200 to 200")
+    return node("drive", -turn // 2 if turn % 2 == 0 else -turn / 2,
+                kw[unit], unit, kw.get("speed", 25))
+
+
 def call(n, kinds):
     if not (isinstance(n, ast.Call) and isinstance(n.func, ast.Attribute)
             and isinstance(n.func.value, ast.Name) and n.func.value.id == "robot"):
         fail(n, "Use a robot method from the palette")
     op = n.func.attr
+    if op == "drive" and "action" in kinds and len(n.args) < 2:
+        return drive_call(n)
     if op not in BLOCKS or BLOCKS[op]["kind"] not in kinds:
         fail(n, f"Unsupported robot method here: {op}")
     params = BLOCKS[op]["args"]
@@ -246,12 +273,16 @@ def from_python(source):
     except SyntaxError as error:
         raise ValueError(f"Line {error.lineno} · {error.msg}") from None
     # Accept either a saved lesson or the bare statements in its body.
-    if body and ast.dump(body[0]) == ast.dump(ast.parse(HEAD + "    pass").body[0]):
+    if body and any(ast.dump(body[0]) == ast.dump(ast.parse(h + "    pass").body[0])
+                    for h in (HEAD, PLAIN)):
         body.pop(0)
     if body and ast.dump(body[-1]) == ast.dump(ast.parse(TAIL).body[0]):
         body.pop()
     if len(body) == 1 and isinstance(body[0], ast.FunctionDef) and body[0].name == "lesson":
         fn = body[0]
+        if len(fn.args.args) == 1 and isinstance(fn.args.args[0].annotation, ast.Name):
+            if fn.args.args[0].annotation.id == "ClassroomRobot":
+                fn.args.args[0].annotation = None
         if (not simple_def(fn) or [a.arg for a in fn.args.args] != ["robot"]
                 or [ast.unparse(d) for d in fn.decorator_list] not in ([], ["classroom"])):
             fail(fn, "Use @classroom and def lesson(robot)")

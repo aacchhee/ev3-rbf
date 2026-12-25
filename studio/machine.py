@@ -174,7 +174,10 @@ class Machine:
         if op == "math":
             return number(MATH[a[0]](number(a[1])))
         if op == "args":
-            return (a[0],) + (a[1] if isinstance(a[1], tuple) else (a[1],))
+            values = (a[0],) + (a[1] if isinstance(a[1], tuple) else (a[1],))
+            if len(values) > 24 or any(isinstance(v, (list, tuple)) for v in values):
+                raise ValueError("Use up to 24 simple inputs")
+            return values
         if op == "variable":
             return env.get(a[0], self.variables.get(a[0], 0))
         if op in ("size", "items", "item"):

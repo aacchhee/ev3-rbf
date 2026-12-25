@@ -21,3 +21,6 @@ py-modules = [
     "transfer", "vehicle", "vm_trace", "workshop"
 ]
 include-package-data = false
+
+[tool.setuptools.package-data]
+studio = ["py.typed"]

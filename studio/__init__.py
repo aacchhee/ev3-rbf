@@ -7,6 +7,7 @@ from textwrap import dedent
 
 from .language import from_python, to_python, validate
 from .machine import Machine, Simulator
+from .hints import ClassroomRobot as ClassroomRobot
 
 
 class Lesson:
@@ -17,8 +18,8 @@ class Lesson:
         return to_python(self.program)
 
     def simulate(self, inputs=None, seconds=10, seed=None):
-        if not 0 < seconds <= 60:
-            raise ValueError("Choose 0 to 60 seconds of simulation")
+        if not .001 <= seconds <= 60:
+            raise ValueError("Choose 0.001 to 60 seconds of simulation")
         return Machine(self.program, Simulator(inputs), seed).run(seconds)
 
     def robot(self):
@@ -36,5 +37,5 @@ class Lesson:
         print(json.dumps(self.simulate(), indent=2))
 
 
-def classroom(function):
+def classroom(function) -> Lesson:
     return Lesson(from_python(dedent(inspect.getsource(function))))

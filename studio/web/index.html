@@ -8,6 +8,7 @@
   <script defer src="blockly_compressed.js"></script>
   <script defer src="en.js"></script>
   <script defer src="blocks.js"></script>
+  <script defer src="zoom.js"></script>
   <script defer src="editor.js"></script>
 </head>
 <body>
@@ -18,15 +19,22 @@
     </svg>
     <strong>Brick Studio</strong><span class="badge">EV3</span>
     <span class="spacer"></span>
+    <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
+    <div class="scale" role="group" aria-label="App zoom">
+      <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
+      <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
+      <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
+    </div>
     <button id="connect"><i></i><span>Connect EV3</span></button>
-    <button id="simulate" class="go" disabled>▶ &nbsp; Simulate</button>
+    <button id="simulate" aria-label="Simulate" class="go" disabled>▶<span> &nbsp; Simulate</span></button>
   </header>
-  <nav>
+  <nav id="tools" aria-label="Lesson tools">
     <div class="mode">
       <button id="blocks" aria-pressed="true">Blocks</button>
       <button id="python" aria-pressed="false">Python</button>
     </div>
     <button id="convert" disabled>Convert to Python →</button>
+    <button id="palette" aria-pressed="true" title="Show or hide block categories">Categories</button>
     <div class="spacer"></div>
     <select id="sample" aria-label="Example lessons">
       <option value="">Examples</option>
@@ -38,10 +46,15 @@
     </select>
     <button id="open">Open .py</button><button id="save">Save .py</button>
     <button id="inspect" aria-expanded="false">Preview</button>
+    <div id="blockZoom" role="group" aria-label="Workspace zoom">
+      <button id="fewer" aria-label="Zoom out blocks">−</button>
+      <button id="fit" title="Fit blocks in view">Fit</button>
+      <button id="more" aria-label="Zoom in blocks">+</button>
+    </div>
   </nav>
   <main>
     <section id="workbench">
-      <div id="canvas"></div>
+      <div id="surface"><div id="canvas"></div></div>
       <textarea id="code" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Lesson Python" hidden></textarea>
       <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button></div>
     </section>

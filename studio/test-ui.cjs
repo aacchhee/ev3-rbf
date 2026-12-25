@@ -36,13 +36,59 @@ let browser, page, file;
   await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
   await page.waitForSelector('#simulate:enabled');
   const done = () => page.waitForFunction(() => !busy);
-  const click = async id => { await page.click('#'+id); await done(); };
+  const reveal = async id => {
+    await page.waitForFunction(() => document.documentElement.classList.contains('narrow') ===
+      (innerWidth / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 1000 ||
+       innerHeight / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 450));
+    if (!await page.isVisible('#'+id) && await page.isVisible('#menu')) await page.click('#menu');
+  };
+  const click = async id => { await reveal(id); await page.click('#'+id); await done(); };
   const status = () => page.textContent('footer');
   await click('simulate');
   assert.match(await page.textContent('#events'),/523 Hz.*784 Hz/);
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
+  const dimensions = () => page.evaluate(() => {
+    const rect = s => document.querySelector(s).getBoundingClientRect();
+    return {
+      label:rect('.blocklyToolboxCategoryLabel').height,
+      row:rect('.blocklyToolboxCategory').height,
+      button:rect('#simulate').height,
+      block:rect('.blocklyBlockCanvas .blocklyDraggable').height,
+      scale:editor.workspace.scale
+    };
+  });
+  const base = await dimensions();
+  for (let i=0; i<4; ++i) await click('larger');
+  const enlarged = await dimensions();
+  for (const k of Object.keys(base)) assert.ok(enlarged[k] > base[k]*1.8, k+' must enlarge');
+  await page.screenshot({path:'large.png'});
+  await page.locator('.blocklyToolboxCategory').filter({hasText:'My Blocks'}).click();
+  await page.waitForSelector('.blocklyFlyout .blocklyBlockCanvas .blocklyDraggable');
+  assert.ok(await page.evaluate(() => editor.workspace.getFlyout().getWorkspace().scale > 1.8));
+  await click('palette');
+  await click('palette');
+  await page.keyboard.press('Control+Equal');
+  await click('larger');
+  await page.reload();
+  await page.waitForSelector('#simulate:enabled');
+  assert.equal(await page.textContent('#scale'),'300%');
+  await page.setViewportSize({width:820,height:600});
+  await page.locator('.blocklyToolboxCategory').filter({hasText:'Movement'}).click();
+  await page.waitForFunction(() => $('surface').scrollWidth > $('surface').clientWidth);
+  await page.screenshot({path:'largest.png'});
+  await click('palette');
+  await click('python');
+  assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/523 Hz/);
+  await click('close');
+  await page.keyboard.press('Control+0');
+  assert.equal(await page.textContent('#scale'),'100%');
+  await page.setViewportSize({width:1250,height:800});
+  await click('blocks');
+  await click('palette');
   await click('convert');
   const initial = await page.inputValue('#code');
   assert.match(initial,/from studio import classroom/);
@@ -62,6 +108,7 @@ let browser, page, file;
   await page.waitForSelector('#simulate:enabled');
   assert.equal(await page.inputValue('#code'),file);
   await page.setViewportSize({width:900,height:620});
+  await reveal('sample');
   await page.selectOption('#sample','touch');
   await done();
   await click('inspect');
@@ -72,6 +119,7 @@ let browser, page, file;
   await click('close');
   await page.screenshot({path:'tablet.png'});
   await page.setViewportSize({width:400,height:750});
+  await reveal('sample');
   await page.selectOption('#sample','message');
   await done();
   await click('python');

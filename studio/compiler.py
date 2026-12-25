@@ -6,6 +6,7 @@ from logic import _Recorder
 from robot import Robot
 
 from .language import render, validate
+from .machine import SOUNDS, COLORS, BUTTONS
 
 
 class NeedsHost(ValueError):
@@ -18,7 +19,6 @@ def build(program):
         raise NeedsHost("Concurrent events and My Blocks need the classroom runtime")
     wheels, speed, volume = "BC", 50, 100
     motor = dict.fromkeys("ABCD", 75)
-    out = Robot()
     used = False
 
     def lower(blocks, depth=0):
@@ -53,15 +53,20 @@ def build(program):
                 continue
             if op in ("set", "change", "wait", "led"):
                 lines.append(render(block))
-            elif op in ("note", "beep"):
-                hz, seconds = a
+            elif op in ("note", "beep", "sound"):
+                hz, seconds = SOUNDS[a[0]] if op == "sound" else a
                 if op == "note" and type(hz) in (int, float) and 0 <= hz <= 127:
                     hz = round(440 * 2 ** ((hz - 69) / 12))
+                elif op == "note":
+                    raise NeedsHost("Use a MIDI note from 0 to 127")
                 if not all(type(x) in (int, float) for x in (seconds, hz)):
                     raise NeedsHost("Use literal tones for standalone playback")
                 lines.append(f"robot.beep({hz!r}, seconds={seconds!r}, volume={volume!r})")
             elif op == "clear":
                 lines.append("robot.clear_screen()")
+            elif op == "reset_degrees":
+                for port in a[0]:
+                    lines.append(f"robot.reset_motor_angle({port!r})")
             elif op in ("motor", "motor_at") and len(a[0]) == 1:
                 if op == "motor":
                     p, direction, amount, unit = a
@@ -82,9 +87,10 @@ def build(program):
                     v = a[3] if op == "drive" else speed
                     if op == "move":
                         turn, v = 0, v * (1 if turn == "forward" else -1)
-                    if type(turn) is not int or not -100 <= turn <= 100:
+                    if (type(turn) not in (int, float) or not -100 <= turn <= 100
+                            or int(turn * 2) != turn * 2):
                         raise NeedsHost("Use a fixed steering value from -100 to 100")
-                    lines.append(f"robot.drive({unit}={render(amount)}, speed={render(v)}, turn={-2*turn})")
+                    lines.append(f"robot.drive({unit}={render(amount)}, speed={render(v)}, turn={int(-2*turn)})")
             else:
                 raise NeedsHost(f"{op} needs the classroom runtime")
         return lines or ["pass"]
@@ -92,16 +98,52 @@ def build(program):
     source = "\n".join(lower(program[0]["body"]))
     # Only generated statements go to the existing validator. Never eval student code.
     tree = ast.parse(source)
-    for call in ast.walk(tree):
-        if isinstance(call, ast.Call) and isinstance(call.func, ast.Attribute):
-            if call.func.attr == "pressed" and len(call.args) == 2:
-                if ast.literal_eval(call.args[1]) != "pressed":
-                    raise NeedsHost("Use a pressed condition for the brick compiler")
-                call.args.pop()
-            if call.func.attr not in ("pressed", "color", "reflection", "angle", "gyro_rate",
-                                     "beep", "wait", "clear_screen", "motor", "motors", "drive", "led"):
-                raise NeedsHost(f"{call.func.attr} needs the classroom runtime")
+    tree = ast.fix_missing_locations(Reports().visit(tree))
     out = Robot(wheels)
     _Recorder(out, "robot", 100, 1).statements(tree.body)
     out.compile()
     return out
+
+
+class Reports(ast.NodeTransformer):
+    """Translate Classroom sensor predicates to integer expressions in the checked VM."""
+    def visit_Call(self, call):
+        self.generic_visit(call)
+        if not isinstance(call.func, ast.Attribute):
+            return call
+        name = call.func.attr
+        if name in ("pressed", "button_is"):
+            released = ast.literal_eval(call.args.pop()) == "released"
+            if name == "button_is":
+                call.func.attr = "button"
+                call.args = [ast.Constant(BUTTONS.index(ast.literal_eval(call.args[0])))]
+            return ast.UnaryOp(ast.Not(), call) if released else call
+        if name in ("color_is", "angle_is", "light_is", "distance_is"):
+            call.func.attr = {"color_is":"color", "light_is":"reflection", "angle_is":"angle",
+                              "distance_is":"distance_mm"}[name]
+            if name == "color_is":
+                sign, value = "=", ast.Constant(COLORS.index(ast.literal_eval(call.args[1])))
+            else:
+                sign, value = ast.literal_eval(call.args[1]), call.args[2]
+            if name == "distance_is":
+                factor = {"cm":10, "mm":1, "inches":25.4}[ast.literal_eval(call.args[3])]
+                if not isinstance(value, ast.Constant) or type(value.value) not in (int, float):
+                    raise NeedsHost("Use a fixed distance in this comparison")
+                mm = value.value * factor
+                if int(mm) != mm:
+                    raise NeedsHost("Choose a distance in whole millimeters")
+                value = ast.Constant(int(mm))
+            call.args = call.args[:1]
+            signs = {"=":ast.Eq, "<":ast.Lt, ">":ast.Gt, "<=":ast.LtE, ">=":ast.GtE}
+            if sign not in signs:
+                raise NeedsHost("Relative angles need the classroom runtime")
+            return ast.Compare(call, [signs[sign]()], [value])
+        if name == "distance" and ast.literal_eval(call.args[1]) == "mm":
+            call.func.attr = "distance_mm"
+            call.args.pop()
+        elif name == "degrees":
+            call.func.attr = "motor_angle"
+        elif name not in ("color", "reflection", "angle", "gyro_rate", "motor", "motors",
+                          "beep", "wait", "clear_screen", "drive", "led", "reset_motor_angle"):
+            raise NeedsHost(f"{name} needs the classroom runtime")
+        return call

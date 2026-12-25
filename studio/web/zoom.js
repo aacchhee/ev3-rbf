@@ -1,0 +1,93 @@
+// Scale HTML controls and Blockly independently. CSS scaling the workspace SVG
+// would displace Blockly's pointer targets and its floating field editors.
+function installZoom(editor) {
+  const levels = [1,1.25,1.5,1.75,2,2.5,3];
+  const workspace = editor.workspace, toolbox = workspace.getToolbox();
+  let scale = 1, visible = true;
+  const root = document.documentElement;
+  function menu(open) {
+    root.classList.toggle('expanded',open);
+    $('menu').setAttribute('aria-expanded',String(open));
+    if (!open) editor.resize();
+  }
+  $('menu').onclick = () => menu(!root.classList.contains('expanded'));
+  $('tools').addEventListener('click', e => {
+    if (e.target.closest('button')) menu(false);
+  });
+  $('tools').addEventListener('change', () => menu(false));
+  $('fewer').onclick = () => workspace.zoomCenter(-1);
+  $('more').onclick = () => workspace.zoomCenter(1);
+  $('fit').onclick = () => workspace.zoomToFit();
+  function sizeDrawer() {
+    if ($('canvas').hidden) return;
+    const drawer = workspace.getFlyout();
+    // A long block can be wider than the tablet. Keep its entire row reachable.
+    const needed = drawer?.isVisible() ? toolbox.getWidth()+drawer.getWidth()+75 : 0;
+    const width = needed > $('surface').clientWidth ? Math.ceil(needed)+'px' : '100%';
+    if ($('canvas').style.width !== width) {
+      $('canvas').style.width = width;
+      editor.resize();
+    }
+  }
+  function layout() {
+    const drawer = innerWidth/scale <= 1120;
+    if (drawer && !root.classList.contains('drawer')) showPanel(false);
+    root.classList.toggle('drawer',drawer);
+    const narrow = innerWidth/scale < 1000 || innerHeight/scale < 450;
+    root.classList.toggle('narrow',narrow);
+    if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'));
+    if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'));
+    if (!narrow) menu(false);
+    root.classList.toggle('tiny',innerWidth/scale < 490);
+    if (!$('canvas').hidden) {
+      editor.resize();
+      sizeDrawer();
+    }
+  }
+  function set(next) {
+    if (!levels.includes(next)) return;
+    const factor = next/scale;
+    scale = next;
+    document.documentElement.style.setProperty('--size',String(scale));
+    $('smaller').disabled = scale === levels[0];
+    $('larger').disabled = scale === levels.at(-1);
+    $('scale').textContent = Math.round(scale*100)+'%';
+    $('scale').setAttribute('aria-label','App zoom '+$('scale').textContent+'. Reset to 100 percent');
+    layout();
+    const x = workspace.scrollX, y = workspace.scrollY;
+    workspace.setScale(workspace.scale*factor);
+    workspace.scroll(x*factor,y*factor);
+    sizeDrawer();
+    try { localStorage.setItem('app-zoom',String(scale)); } catch {}
+  }
+  function step(direction) {
+    set(levels[levels.indexOf(scale)+direction]);
+  }
+  $('larger').onclick = () => step(1);
+  $('smaller').onclick = () => step(-1);
+  $('scale').onclick = () => set(1);
+  $('palette').onclick = () => {
+    toolbox.clearSelection();
+    visible = !visible;
+    toolbox.setVisible(visible);
+    $('palette').setAttribute('aria-pressed',String(visible));
+    layout();
+  };
+  window.addEventListener('keydown',event => {
+    if (event.key === 'Escape') { menu(false); showPanel(false); }
+    if (!(event.ctrlKey || event.metaKey)) return;
+    if (['+','=','-','0'].includes(event.key)) {
+      event.preventDefault();
+      if (event.key === '0') set(1);
+      else step(event.key === '-' ? -1 : 1);
+    }
+  });
+  window.addEventListener('resize',layout);
+  workspace.addChangeListener(event => {
+    if (event.type === Blockly.Events.TOOLBOX_ITEM_SELECT || event.type === Blockly.Events.VIEWPORT_CHANGE)
+      requestAnimationFrame(sizeDrawer);
+  });
+  let saved;
+  try { saved = Number(localStorage.getItem('app-zoom')); } catch {}
+  set(levels.includes(saved) ? saved : 1);
+}

@@ -49,7 +49,7 @@ function createEditor(blocks, groups) {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
     toolbox:{kind:'categoryToolbox', contents:categories},
     grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
-    zoom:{controls:true, wheel:false, pinch:true, startScale:innerWidth < 710 ? .62 : .88, minScale:.35, maxScale:1.6},
+    zoom:{controls:true, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
   function stack(body) {
@@ -102,7 +102,7 @@ function createEditor(blocks, groups) {
   };
   return {
     workspace, restore,
-    resize:() => B.svgResize(workspace),
+    resize() { B.svgResize(workspace); workspace.resize(); },
     snapshot:() => B.serialization.workspaces.save(workspace),
     load(program) {
       const saved = program.map((b,i) => ({...encode(b), x:innerWidth < 710 ? 15 : 55, y:70+i*40}));

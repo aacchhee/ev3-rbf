@@ -30,6 +30,11 @@ jobs:
       - run: npm --prefix studio run build
       - run: npm --prefix studio test
       - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
+      - name: Compile the chime in the packaged WebView2 app
+        timeout-minutes: 2
+        run: |
+          $process = Start-Process -FilePath .\dist\BrickStudio\BrickStudio.exe -ArgumentList '--offline-check' -WindowStyle Hidden -Wait -PassThru
+          exit $process.ExitCode
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: BrickStudio-Windows
@@ -65,13 +70,20 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avds"
+          mkdir -p "$ANDROID_AVD_HOME"
           image="system-images;android-35;google_apis;x86_64"
-          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "$image" > /dev/null
-          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd -n studio -k "$image" --device pixel_tablet
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "$image" > /dev/null
+          adb version
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd -n studio -k "$image" --device pixel_tablet -p "$ANDROID_AVD_HOME/studio.avd"
+          test -f "$ANDROID_AVD_HOME/studio.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/studio.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/studio.ini"
+          emulator -list-avds | grep -w studio
           sudo setfacl -m "u:$USER:rw" /dev/kvm
           "$ANDROID_HOME/emulator/emulator" -avd studio -no-window -no-snapshot -no-audio -gpu swiftshader_indirect -no-boot-anim -no-metrics > /tmp/emulator.log 2>&1 &
           trap 'adb -e emu kill || true' EXIT
           timeout 180 bash -c 'until adb -e shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done' || { tail -60 /tmp/emulator.log; exit 1; }
           test "$(adb -e shell getprop ro.kernel.qemu | tr -d '\r')" = 1
           adb -e shell input keyevent 82
-          gradle -p android --no-daemon connectedDebugAndroidTest
+          gradle -p android --no-daemon connectedDebugAndroidTest || { adb -e logcat -d -t 250 | grep -Ei 'AndroidRuntime|python|chromium|StudioActivity'; exit 1; }

@@ -69,7 +69,7 @@ class Bridge:
         return result
 
 
-def main():
+def main(*, verify=False):
     import webview
     socket.setdefaulttimeout(8)
     editor = Path(__file__).resolve().parent / "dist" / "editor" / "index.html"
@@ -78,7 +78,38 @@ def main():
     api = Bridge()
     api._window = webview.create_window(
         "Brick Studio", editor.as_uri(), js_api=api, width=1250, height=800, min_size=(700, 480))
-    webview.start(gui="edgechromium", private_mode=False)
+    if not verify:
+        webview.start(gui="edgechromium", private_mode=False)
+        return
+
+    # Run against the packaged WebView2 and Python interpreter on Windows CI.
+    # Use a disposable profile. This path never requests Bluetooth or a file.
+    import time
+    passed = False
+
+    def smoke():
+        nonlocal passed
+        view = api._window
+        try:
+            view.events.loaded.wait(30)
+            for _ in range(100):
+                if view.evaluate_js("document.querySelector('#simulate:enabled') !== null"):
+                    break
+                time.sleep(.1)
+            else:
+                return
+            view.evaluate_js("document.getElementById('compile').click()")
+            for _ in range(100):
+                if view.evaluate_js("document.querySelector('footer').textContent.includes('84 bytes')"):
+                    passed = True
+                    return
+                time.sleep(.1)
+        finally:
+            view.destroy()
+
+    webview.start(smoke, gui="edgechromium", private_mode=True)
+    if not passed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

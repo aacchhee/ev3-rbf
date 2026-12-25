@@ -42,6 +42,8 @@ function showPanel(open) {
 function switchTo(py) {
   python = py;
   $('canvas').hidden = py;
+  $('surface').hidden = py;
+  $('palette').hidden = py;
   $('code').hidden = !py;
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
@@ -145,6 +147,7 @@ function display({angles,led,display,seconds,complete,events,variables,lists}) {
 async function start() {
   const initial = await send('init');
   editor = createEditor(initial.blocks,initial.groups);
+  installZoom(editor);
   let saved;
   try { saved = JSON.parse(localStorage.getItem('lesson-v1')); } catch {}
   if (saved?.blocks) {
@@ -185,7 +188,8 @@ async function start() {
   $('save').onclick = action(async () => {
     const result = await send('convert',active());
     let source = result.source;
-    if ($('code').value.includes('@classroom')) {
+    if ($('code').value.includes('from studio import classroom') &&
+        $('code').value.includes('@classroom') && $('code').value.includes('lesson.run()')) {
       try {
         if ((await send('convert',{source:$('code').value})).source === source) source = $('code').value;
       } catch {}
