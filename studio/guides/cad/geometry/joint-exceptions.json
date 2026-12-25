@@ -34,5 +34,29 @@
     "finding": "solid-plastic",
     "placements": [120, 121],
     "reason": "PDF page 3, printed build step 1, shows the round end of a blue axle pin inside the hollow stop end of the red pin. The red pin bounding axis spans this opening."
+  },
+  {
+    "model": "triple-torque/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [22, 23],
+    "reason": "The original LXF steps 23 and 24 seat refs 22 and 21 on the same axis. The blue pin enters the hollow stop end of the red pin."
+  },
+  {
+    "model": "triple-torque/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [24, 25],
+    "reason": "The original LXF steps 24 and 25 seat refs 24 and 23 on the same axis. The blue pin enters the hollow stop end of the red pin."
+  },
+  {
+    "model": "triple-torque/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [27, 28],
+    "reason": "The original LXF steps 23 and 24 seat refs 27 and 26 on the same axis. The blue pin enters the hollow stop end of the red pin."
+  },
+  {
+    "model": "triple-torque/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [29, 30],
+    "reason": "The original LXF steps 24 and 25 seat refs 29 and 28 on the same axis. The blue pin enters the hollow stop end of the red pin."
   }
 ]

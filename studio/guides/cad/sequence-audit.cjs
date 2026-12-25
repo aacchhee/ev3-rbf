@@ -14,6 +14,7 @@ const models={
       12:'Bridge the sides with the rectangular frame. Add the opposite motor and colour sensor. Keep the space between the motors open.',
       '19.1':'Build the centre lift separately. Compare both bent arms at 19.3–19.8, align their tips and add two red axles at 19.9–19.10. Mount the whole unit at 19.',
       20:'Brace the chassis, then fit the opposite pinion, axle, wheel and retaining bush. Compare the two gear pairs.',
+      23:'Steps 23 and 24 seat four blue axle ends in the chassis. In steps 24 and 25, fit the hollow ends of the four red stop pins over the exposed round blue ends. The four pairs sit along the same beam.',
       '29.1':'Build the ultrasonic bracket separately and check that the sensor faces forward above the lift before fitting the unit at 29.',
       30:'Add the two side supports. Leave access to the sockets for the cable ends.',
       '35.1':'Match the plug groups to the two rows of EV3 sockets. Seat the brick with the numbered inputs facing forward at 35.'
