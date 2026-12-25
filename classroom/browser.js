@@ -66,11 +66,17 @@ window.browserStudio = true;
     serial=null;
     if (typeof connected!=='undefined') {
       connected=false;
-      $('play').disabled=true;
+      for (const button of document.querySelectorAll('[data-robot]')) button.disabled=true;
       $('connect').classList.remove('connected');
       $('connect').querySelector('span').textContent=t('connect');
     }
     return old?.close();
+  }
+  function connectionHelp(error) {
+    $('reason').textContent=t(error);
+    $('stepsToConnect').hidden=error==='noSerial';
+    $('connecting').showModal();
+    return JSON.stringify({error});
   }
   async function request(raw) {
     const req=JSON.parse(raw);
@@ -79,9 +85,9 @@ window.browserStudio = true;
       download(req.source,'my_lesson.py');
       return '{}';
     }
-    if (req.method==='connect' || req.method==='play') {
-      if (!navigator.serial || !crossOriginIsolated || !window.SharedArrayBuffer)
-        return JSON.stringify({error:'noSerial'});
+    if (['connect','upload','play','direct'].includes(req.method)) {
+      if (!navigator.serial?.requestPort || !isSecureContext) return connectionHelp('noSerial');
+      if (!crossOriginIsolated || !window.SharedArrayBuffer) return connectionHelp('reloadSerial');
       try {
         if (req.method==='connect') {
           const pending=navigator.serial.requestPort({filters:[{bluetoothServiceClassId:0x1101}]});
@@ -91,27 +97,21 @@ window.browserStudio = true;
           req.method='battery';
         } else {
           if (!serial) return JSON.stringify({error:'chooseFirst'});
-          if (!confirm(t('confirmPlay',{device:'EV3'})+'\n'+t('overwrite')))
-            return JSON.stringify({error:'cancelled'});
         }
         const result=JSON.parse(await invoke(JSON.stringify(req),serial));
         if (result.error) throw Error(result.error);
         if (req.method==='battery') result.device='EV3';
         return JSON.stringify(result);
       } catch(error) {
-        if (error.name==='NotFoundError') return JSON.stringify({error:'cancelled'});
+        if (error.name==='NotFoundError') return connectionHelp('cancelled');
+        if (error.name==='SecurityError') return connectionHelp('noSerial');
         await release();
-        return JSON.stringify({error:'interrupted'});
+        return connectionHelp('interrupted');
       }
     }
-    if (!['init','check','convert','simulate','compile','download','practice'].includes(req.method))
+    if (!['init','check','convert','simulate','compile','practice'].includes(req.method))
       return JSON.stringify({error:'problem'});
-    const result=await invoke(raw);
-    if (req.method==='download') {
-      const data=JSON.parse(result);
-      if (data.image) download(Uint8Array.from(atob(data.image),ch=>ch.charCodeAt(0)),'Lesson.rbf');
-    }
-    return result;
+    return invoke(raw);
   }
   // The Quarto page already has the same guide as a top-level tab.
   if (parent!==window) document.getElementById('guides').hidden=true;

@@ -8,16 +8,3 @@ format:
     minimal: true
     embed-resources: true
     html-math-method: plain
-
-filters:
-  - ctm-assessment
-
-ctm-assessment:
-  strict: true
-  export: false
-  save: none
-
-choice-exercise:
-  feedback: false
-  shuffle: false
-  reason: false

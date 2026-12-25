@@ -11,6 +11,7 @@
   <script defer src="blocks.js"></script>
   <script defer src="zoom.js"></script>
   <script defer src="guides.js"></script>
+  <script defer src="simulation.js"></script>
   <script defer src="editor.js"></script>
 </head>
 <body>
@@ -19,7 +20,7 @@
       <path fill="#8be6cf" d="M2 8h6V4h8v4h4V4h8v4h6v12H23v4h-9v-4H2z"/>
       <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
     </svg>
-    <strong>Brick Studio</strong><span class="badge">EV3</span>
+    <strong>Brick Studio</strong><span id="runtime" role="status" aria-label="Python" title="Python"></span>
     <span class="spacer"></span>
     <button id="guides">Build guides</button>
     <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
@@ -29,7 +30,12 @@
       <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
     </div>
     <button id="connect"><i></i><span>Connect EV3</span></button>
-    <button id="simulate" aria-label="Simulate" class="go" disabled>▶<span> &nbsp; Simulate</span></button>
+    <div id="robotCommands">
+      <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
+      <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
+    </div>
+    <button id="simulate" aria-label="Run simulation" disabled><b>▷</b><span> Run simulation</span></button>
+    <button id="play" data-robot class="go" disabled>▶ <span>Run on robot</span></button>
   </header>
   <nav id="tools" aria-label="Lesson tools">
     <select id="language" aria-label="Language"></select>
@@ -48,8 +54,7 @@
       <option value="message">Team signals</option>
       <option value="empty">Start fresh</option>
     </select>
-    <button id="open">Open .py</button><button id="save">Save .py</button>
-    <button id="download" hidden>↓ .rbf</button>
+    <button id="open" title=".py">Load</button><button id="save" title=".py">Save</button>
     <button id="inspect" aria-expanded="false">Preview</button>
     <div id="blockZoom" role="group" aria-label="Workspace zoom">
       <button id="fewer" aria-label="Zoom out blocks">−</button>
@@ -69,6 +74,8 @@
       <div class="title"><h2>Virtual brick</h2><span class="badge">OFFLINE</span><button id="close" aria-label="Close preview">×</button></div>
       <div class="device">
         <canvas id="screen" width="178" height="128" aria-label="Simulated EV3 screen"></canvas>
+        <output id="cue" hidden></output>
+        <progress id="timeline" value="0" hidden></progress>
         <div class="keypad"><span id="led"></span></div>
       </div>
       <div id="angles"></div>
@@ -83,14 +90,20 @@
       <div id="events">Press Simulate to try your lesson.</div>
       <div class="actions">
         <button id="compile">Check .rbf</button>
-        <button id="practice">Simulated EV3</button>
-        <button id="play" disabled>Play on EV3</button>
+        <button id="practice">Test transfer</button>
       </div>
       <small>EV3 playback accepts sound and wait blocks only.</small>
     </aside>
   </main>
   <footer role="status">Starting the offline editor…</footer>
   <dialog id="book"><iframe title="EV3" id="manual"></iframe></dialog>
+  <dialog id="connecting" aria-labelledby="connectionTitle">
+    <form method="dialog">
+      <h2 id="connectionTitle">Connect EV3</h2>
+      <p id="reason"></p><p id="stepsToConnect"></p>
+      <button>OK</button>
+    </form>
+  </dialog>
   <dialog id="pair">
     <form method="dialog">
       <h2>Choose a paired EV3</h2>

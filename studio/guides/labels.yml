@@ -1,5 +1,29 @@
 # Columns are English, Norwegian Bokmål, Russian and German.
-guided: ["Guide + exercises · EN", "Veiledning og oppgaver · EN", "Инструкция и задания · EN", "Anleitung und Übungen · EN"]
+guided: [Step by step, Trinn for trinn, По шагам, Schritt für Schritt]
+Frame: [Frame, Ramme, Рама, Rahmen]
+Wheels: [Wheels, Hjul, Колёса, Räder]
+Front: [Front, Front, Передняя часть, Vorderseite]
+Sensors: [Sensors, Sensorer, Датчики, Sensoren]
+Extras: [Extras, Tillegg, Модули, Zubehör]
+Finish: [Finish, Sluttsjekk, Проверка, Kontrolle]
+enterprise-range: [Enterprise range, Enterprise med avstandssensor, Enterprise с датчиком расстояния, Enterprise mit Abstandssensor]
+enterprise-dual: [Enterprise dual, Enterprise med to fargesensorer, Enterprise с двумя датчиками цвета, Enterprise mit zwei Farbsensoren]
+discovery-range: [Discovery range, Discovery med avstandssensor, Discovery с датчиком расстояния, Discovery mit Abstandssensor]
+discovery-dual: [Discovery dual, Discovery med to fargesensorer, Discovery с двумя датчиками цвета, Discovery mit zwei Farbsensoren]
+credits:
+  - "Drawings by Sanjay and Arvind Seshan · © EV3Lessons.com 2020. Pages adapted, translated and arranged by step under"
+  - "Tegninger av Sanjay og Arvind Seshan · © EV3Lessons.com 2020. Sidene er tilrettelagt, oversatt og delt inn i trinn under lisensen"
+  - "Рисунки Санжая и Арвинда Сешан · © EV3Lessons.com 2020. Страницы адаптированы, переведены и разбиты на шаги по лицензии"
+  - "Zeichnungen von Sanjay und Arvind Seshan · © EV3Lessons.com 2020. Seiten bearbeitet, übersetzt und nach Schritten geordnet unter"
+step: [Step, Trinn, Шаг, Schritt]
+prevStep: [Previous step, Forrige trinn, Предыдущий шаг, Vorheriger Schritt]
+nextStep: [Next step, Neste trinn, Следующий шаг, Nächster Schritt]
+parts: [Parts, Deler, Детали, Teile]
+detail: [Detail, Detalj, Деталь сборки, Detail]
+build: [Assembly, Montering, Сборка, Zusammenbau]
+fullPage: [Full page, Hele siden, Вся страница, Ganze Seite]
+toSteps: [Back to steps, Tilbake til trinnene, К шагам, Zurück zu den Schritten]
+close: [Close, Lukk, Закрыть, Schließen]
 heading: [Build guides, Byggeveiledninger, Инструкции по сборке, Bauanleitungen]
 back: [Editor, Redigering, Редактор, Editor]
 find: ["Robot, kit or lesson…", "Robot, sett eller oppgave…", "Робот, набор или урок…", "Roboter, Set oder Lektion…"]
@@ -7,7 +31,7 @@ kit: [All kits, Alle sett, Все наборы, Alle Sets]
 group: [All collections, Alle samlinger, Все коллекции, Alle Sammlungen]
 load: [Open picture pack, Åpne bildepakke, Открыть пакет схем, Bildpaket öffnen]
 only: [With offline pictures, Med bilder uten nett, С картинками офлайн, Mit Offline-Bildern]
-help: ["Choose a build to check the cables. Open an .ev3book file for offline pictures.", "Velg en modell for å sjekke kablene. Åpne en .ev3book-fil for bilder uten nett.", "Выберите модель для проверки кабелей. Откройте файл .ev3book для просмотра схем без интернета.", "Prüfe die Kabel deiner Modellwahl. Öffne eine .ev3book-Datei für Offline-Bilder."]
+help: ["Enterprise and Discovery include offline drawings. Open an .ev3book for more models.", "Enterprise og Discovery har tegninger som virker uten nett. Åpne en .ev3book for flere modeller.", "Схемы Enterprise и Discovery доступны офлайн. Для других моделей откройте файл .ev3book.", "Die Bauzeichnungen für Enterprise und Discovery sind offline verfügbar. Öffne eine .ev3book für weitere Modelle."]
 error: [Could not open this file., Klarte ikke å åpne filen., Не удалось открыть файл., Datei konnte nicht geöffnet werden.]
 language: [Language, Språk, Язык, Sprache]
 list: [All builds, Alle modeller, Все модели, Alle Modelle]
@@ -51,7 +75,7 @@ ultrasonic: [Ultrasonic, Ultralyd, Ультразвук, Ultraschall]
 session: [Reopen the pack next time on this device., Åpne pakken på nytt neste gang på denne enheten., В следующий раз откройте пакет заново., Öffne das Paket auf diesem Gerät beim nächsten Mal erneut.]
 quick: [Quick start, Kom i gang, С чего начать, Schnellstart]
 steps:
-  - "Start with Two tones in Examples. Switch between Blocks and Python with Convert. Simulate first. Save a .py copy before leaving. Pair your EV3 in system settings with iPhone mode off. Choose Connect EV3, check the device and confirm playback only for sound and wait lessons. If disconnected, check the brick before retrying. Use Open .py to recover your saved copy."
-  - "Velg To toner i eksemplene. Bytt mellom blokker og Python med Konverter. Simuler først. Lagre en .py-kopi før du går. Par EV3 i systeminnstillingene med iPhone-modus av. Koble til EV3 og sjekk enheten. Bekreft kun avspilling av lyd og venting. Ved brudd må du sjekke klossen før nytt forsøk. Åpne .py for å hente kopien."
-  - "Выберите пример с двумя тонами. Преобразуйте блоки в Python и обратно. Сначала запустите симуляцию и сохраните копию .py. Выполните сопряжение в настройках устройства, выключив режим iPhone. Подключите EV3 и проверьте устройство. Подтверждайте запуск только для уроков со звуком и ожиданием. При обрыве проверьте блок перед повтором. Откройте сохранённый файл .py для восстановления."
-  - "Wähle das Beispiel mit zwei Tönen. Wechsle durch Umwandeln zwischen Blöcken und Python. Simuliere zuerst. Speichere eine .py-Kopie. Kopple den EV3 in den Systemeinstellungen mit ausgeschaltetem iPhone-Modus. Verbinde den EV3 und prüfe das Gerät. Bestätige nur Lektionen mit Ton und Warten. Prüfe bei Verbindungsabbruch vor dem nächsten Versuch den Stein. Öffne die .py-Kopie zur Wiederherstellung."
+  - "Start with Two tones in Examples. Switch between Blocks and Python with Convert. Simulate first. Save a .py copy before leaving. Pair your EV3 in system settings with iPhone mode off. Choose Connect EV3, check the device and choose Run on robot for a sound and wait lesson. This replaces PyRBF/Lesson.rbf. If disconnected, check the brick before retrying. Use Load to recover your saved copy."
+  - "Velg To toner i eksemplene. Bytt mellom blokker og Python med Konverter. Simuler først. Lagre en .py-kopi før du går. Par EV3 i systeminnstillingene med iPhone-modus av. Koble til EV3 og sjekk enheten. Kjør på roboten erstatter PyRBF/Lesson.rbf. Bruk bare lyd og venting. Ved brudd må du sjekke klossen før nytt forsøk. Velg Last inn for å hente kopien."
+  - "Выберите пример с двумя тонами. Преобразуйте блоки в Python и обратно. Сначала запустите симуляцию и сохраните копию .py. Выполните сопряжение в настройках устройства, выключив режим iPhone. Подключите EV3 и проверьте устройство. Запуск на роботе заменяет PyRBF/Lesson.rbf. Используйте только звуки и ожидание. При обрыве проверьте блок перед повтором. Откройте сохранённый файл .py для восстановления."
+  - "Wähle das Beispiel mit zwei Tönen. Wechsle durch Umwandeln zwischen Blöcken und Python. Simuliere zuerst. Speichere eine .py-Kopie. Kopple den EV3 in den Systemeinstellungen mit ausgeschaltetem iPhone-Modus. Verbinde den EV3 und prüfe das Gerät. Der Start auf dem Roboter ersetzt PyRBF/Lesson.rbf. Verwende nur Töne und Wartezeiten. Prüfe bei Verbindungsabbruch vor dem nächsten Versuch den Stein. Öffne die .py-Kopie zur Wiederherstellung."

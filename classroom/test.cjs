@@ -3,7 +3,7 @@ const {chromium}=require('../studio/node_modules/playwright');
 const assert=require('node:assert/strict');
 const http=require('node:http'), fs=require('node:fs'), path=require('node:path');
 function fakeBluetooth() {
-  const state = window.link={commands:[],starts:0,corrupt:false,file:[],pending:[]};
+  const state = window.link={commands:[],starts:0,writes:0,tones:0,corrupt:false,file:[],pending:[]};
   function respond(frame) {
     const counter=frame.slice(2,4);
     let body;
@@ -11,9 +11,13 @@ function fakeBluetooth() {
     if (frame[4]===0) {
       const size=frame[5]+256*(frame[6]&3);
       if (size===9) body=[2,0,0,0,0,0,0,0,0,93];
+      else if (size===0 && frame[7]===0x94 && frame[8]===1) {
+        state.tones++;
+        body=[2];
+      }
       else if (size===1) {
         const start=new TextDecoder().decode(Uint8Array.from(frame)).includes('Lesson.rbf');
-        if (start) state.starts++;
+        if (start) {state.starts++;state.poll=0;}
         body=[2,start?16:64];
       } else if (size===8) {
         body=state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
@@ -23,9 +27,12 @@ function fakeBluetooth() {
       const text=at=>new TextDecoder().decode(Uint8Array.from(frame.slice(at,-1)));
       const read=data=>[8,data.length,0,0,0,1,...data];
       let result;
-      if (code===0x99) result=read(text(8)==='../prjs'?Array.from(new TextEncoder().encode('PyRBF/\n')):[]);
+      if (code===0x99) {
+        const file=state.file.length?'0'.repeat(32)+' '+state.file.length.toString(16)+' Lesson.rbf\n':'';
+        result=read(Array.from(new TextEncoder().encode(text(8)==='../prjs'?'PyRBF/\n':file)));
+      }
       else if (code===0x92 && text(10)==='../prjs/PyRBF/Lesson.rbf') result=[0,1];
-      else if (code===0x93) {state.file=frame.slice(7);result=[8,1];}
+      else if (code===0x93) {state.writes++;state.file=frame.slice(7);result=[8,1];}
       else if (code===0x94) result=read(state.corrupt?[0]:state.file);
       else throw Error('unexpected filesystem command');
       body=[3,code,...result];
@@ -67,7 +74,8 @@ const server=http.createServer((req,res)=>{
     page.setDefaultTimeout(18000);
     page.on('console',msg=>{if (['error','warning'].includes(msg.type()))console.log(msg.type(),msg.text().slice(0,280),msg.location().url?.slice(0,120))});
     page.on('pageerror',e=>unexpected.push(e.message.slice(0,250)));
-    page.on('dialog',d=>d.accept());
+    const dialogs=[];
+    page.on('dialog',d=>{dialogs.push(d.message());d.accept();});
     page.on('request',r=>{if (/^https?:/.test(r.url()) && !r.url().startsWith(root)) unexpected.push(r.url().slice(0,128));});
     page.on('requestfailed',r=>console.log('failed',r.url(),r.failure()?.errorText));
     await page.addInitScript(fakeBluetooth);
@@ -82,38 +90,100 @@ const server=http.createServer((req,res)=>{
       await app.waitForFunction(()=>!busy);
     };
     const status=()=>editor.locator('footer').textContent();
+    assert.equal(await page.locator('.nav-tabs .nav-link').count(),2);
+    assert.equal(await editor.locator('#download').count(),0);
+    assert.equal(await editor.locator('#open').innerText(),'Load');
+    assert.equal(await editor.locator('#save').innerText(),'Save');
     await click('compile');
     assert.match(await status(),/84 bytes/);
     await click('practice');
     assert.match(await status(),/Simulated EV3.*84 bytes/);
     await click('simulate');
     assert.match(await editor.locator('#events').textContent(),/523 Hz.*784 Hz/);
+    await editor.locator('#cue').filter({hasText:/523 Hz.*784 Hz/}).waitFor();
+    assert.match(await editor.locator('#screen').getAttribute('aria-label'),/523 Hz.*784 Hz/);
+    assert.deepEqual(await app.evaluate(()=>link.commands),[]);
+    assert.equal(await editor.locator('[data-robot]:disabled').count(),3);
+    await app.evaluate(()=>{
+      if (!crossOriginIsolated) throw Error('Expected isolated editor');
+      window.isolationDescriptor=Object.getOwnPropertyDescriptor(window,'crossOriginIsolated');
+      Object.defineProperty(window,'crossOriginIsolated',{configurable:true,value:false});
+    });
+    await click('connect');
+    assert.match(await editor.locator('#reason').innerText(),/reload/);
+    await editor.locator('#connecting button').click();
+    await app.evaluate(()=>Object.defineProperty(window,'crossOriginIsolated',window.isolationDescriptor));
     assert.deepEqual(await app.evaluate(()=>link.commands),[]);
     await click('connect');
     console.log('connection',await status());
     assert.match(await editor.locator('#connect').textContent(),/93%/);
+    await click('direct');
+    assert.equal(await app.evaluate(()=>link.tones),2,await status());
+    assert.deepEqual(await app.evaluate(()=>link.file),[]);
+    await click('upload');
+    assert.equal(await app.evaluate(()=>link.file.length),84);
+    assert.equal(await app.evaluate(()=>link.starts),0);
     await click('play');
     console.log('result',await status());
     assert.equal(await app.evaluate(()=>link.starts),1);
     const bytes=Buffer.from(await app.evaluate(()=>link.file));
     const crypto=require('node:crypto');
     assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),'2b1cdc81fa8009c03c64d2a5ca385a6f59d9f777d1937d755c8017d38bf22499');
-    const download=page.waitForEvent('download');
-    await click('download');
-    assert.deepEqual(fs.readFileSync(await (await download).path()),bytes);
+    await click('upload');
+    assert.equal(await app.evaluate(()=>link.starts),1);
+    assert.equal(await app.evaluate(()=>link.writes),1,'same program runs without another upload');
+    await app.evaluate(()=>{link.file=[];});
+    await click('play');
+    assert.equal(await app.evaluate(()=>link.starts),2);
+    assert.equal(await app.evaluate(()=>link.writes),2,'Run sends a missing program');
+    await app.evaluate(()=>{link.file=[99];});
+    await click('play');
+    assert.equal(await app.evaluate(()=>link.starts),3);
+    assert.equal(await app.evaluate(()=>link.writes),3,'Run updates a stale program');
+    assert.deepEqual(dialogs,[]);
     await app.evaluate(()=>{link.corrupt=true;});
     await click('play');
-    assert.equal(await app.evaluate(()=>link.starts),1);
+    assert.equal(await app.evaluate(()=>link.starts),3);
     assert.match(await status(),/interrupt/i);
+    assert.deepEqual(dialogs,[]);
+    await editor.locator('#connecting button').click();
     await click('convert');
     const lesson=await editor.locator('#code').inputValue();
     assert.match(lesson,/robot.beep/);
+    const sample='# \u00e5 \u00fc \u0434\n'+lesson;
+    const file=Buffer.from(sample);
+    const chooser=page.waitForEvent('filechooser');
+    await editor.locator('#open').click();
+    await (await chooser).setFiles({name:'student.py',mimeType:'text/plain',buffer:file});
+    await app.waitForFunction(()=>!busy);
+    assert.equal(await editor.locator('#code').inputValue(),sample);
+    const download=page.waitForEvent('download');
+    await click('save');
+    const saved=await download;
+    assert.equal(saved.suggestedFilename(),'my_lesson.py');
+    assert.deepEqual(fs.readFileSync(await saved.path()),file);
     await click('convert');
-    await page.locator('.nav-link').filter({hasText:'Python'}).click();
-    await page.getByRole('button',{name:/Run code/}).first().click();
-    await page.getByText(/440 880/).first().waitFor();
-    await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
     const book=page.frameLocator('#buildFrame');
+    await editor.locator('#language').selectOption('de');
+    await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
+    await book.locator('[data-id=enterprise]').click();
+    await book.locator('#chapters button').nth(1).click();
+    assert.match(await book.locator('.step:visible').innerText(),/Motorbuchse/);
+    await book.locator('#lang').selectOption('ru');
+    await page.locator('.nav-link').filter({hasText:'Инструкции'}).waitFor();
+    await app.waitForFunction(()=>!busy && language==='ru');
+    assert.match(await book.locator('.step:visible').innerText(),/балку/);
+    assert.equal(await book.locator('#stepNumber').inputValue(),'6');
+    await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
+    await click('python');
+    assert.equal(await editor.locator('#code').inputValue(),sample);
+    await editor.locator('#language').selectOption('nb');
+    await page.locator('.nav-link').filter({hasText:'Byggeveiledninger'}).click();
+    assert.match(await book.locator('.step:visible').innerText(),/bjelke/);
+    await book.locator('#lang').selectOption('en');
+    await app.waitForFunction(()=>!busy && language==='en');
+    await book.locator('#chapters button').first().click();
+    await book.locator('#list').click();
     await page.setViewportSize({width:390,height:820});
     await book.locator('[data-id=enterprise]').click();
     await book.locator('#variant').selectOption('enterprise-dual');
@@ -132,11 +202,12 @@ const server=http.createServer((req,res)=>{
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
     await book.locator('[data-id=discovery]').click();
     await book.locator('#chapters button').last().click();
-    const quiz=book.locator('[data-ctm-id="discovery-range-threshold"]');
-    await quiz.getByRole('radio').last().check();
-    await quiz.getByRole('button',{name:'Check',exact:true}).click();
-    await quiz.getByText(/Correct!/).first().waitFor();
+    const image=book.locator('.drawing[data-kind=build] img');
+    await image.evaluate(img=>img.decode());
+    assert.equal(await image.evaluate(img=>img.naturalWidth),1701);
+    await book.locator('#seePage').click();
+    assert.equal(await book.locator('#page').inputValue(),'8');
     assert.deepEqual(unexpected,[]);
-    console.log('Offline reload, CTM, Studio, WebAssembly, guide and Web Serial doubles passed');
+    console.log('Offline reload, code files, Studio, WebAssembly, illustrated guides and Web Serial doubles passed');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());

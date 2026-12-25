@@ -2,7 +2,7 @@
 
 **[Open Brick Studio in your browser](https://aacchhee.github.io/ev3-rbf/)**.
 Choose **Build guides** for Enterprise and Discovery. Both include offline
-checks and exercises. See the [classroom guide](classroom/README.md) for
+step-by-step drawings and wiring tables. See the [classroom guide](classroom/README.md) for
 first use and [Brick Studio](STUDIO.md) for Android, Windows and VS Code.
 
 Edit the decorated function in [lesson.py](lesson.py). The PC compiles it

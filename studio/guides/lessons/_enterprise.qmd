@@ -1,91 +1,165 @@
 ::::: {#guide-enterprise .course}
 
-:::: {.chapter data-page="3" data-tab="Frame"}
+::: {.sheets}
 
-## Build the motor frame
+- ![Enterprise by Sanjay and Arvind Seshan](enterprise/page-1.webp)
+- ![Home set 31313 and optional modules](enterprise/page-2.webp)
+- ![Steps 1–6. Motors, frame and EV3 brick](enterprise/page-3.png)
+- ![Steps 7–11. Rear supports and small wheels](enterprise/page-4.png)
+- ![Steps 12–15. Axles and drive wheels](enterprise/page-5.png)
+- ![Steps 16–17 and rear view of the base](enterprise/page-6.png)
+- ![Steps 19–22. Touch, infrared, colour and gyro sensors](enterprise/page-7.png)
+- ![Steps 23–24. Medium motor and a second colour sensor](enterprise/page-8.png)
 
-**Home set 31313 · Steps 1–6**\
-Set the EV3 brick aside, switched off. Find two large motors and the rectangular frame. Pair the motors so the red axle sockets face out on opposite sides. Pin them to the frame, then fit the long beams along the sides of the brick and join the two assemblies.
-
-::: {.plan role="img" aria-label="Enterprise layout from above. Infrared at the front, motors B and C on the sides and small wheels at the rear."}
-[Front · infrared]{.nose}
-[B]{.wheel}
-[EV3]{.hub}
-[C]{.wheel}
-[Rear · small wheels]{.tail}
 :::
 
-**Look from behind.** The left and right sockets should line up across the chassis. Check that no beam covers a cable socket. Follow the original drawings for the exact pin holes.
+:::: {.chapter data-tab="Frame"}
+
+## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#enterprise-frame}
+
+[[Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end.]{lang="en"}
+[Fest de to store motorene til den rektangulære rammen med pinner. De røde navene skal vende utover og kabelkontaktene mot samme ende.]{lang="nb"}
+[Закрепите два больших мотора на прямоугольной раме штифтами. Красные ступицы должны смотреть наружу, а разъёмы для кабелей — в одну сторону.]{lang="ru"}
+[Befestige die beiden großen Motoren mit Stiften am rechteckigen Rahmen. Die roten Naben zeigen nach außen, die Kabelbuchsen zum selben Ende.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="110 87 406 177" data-build="465 54 612 200"}
+
+[[Fix the short black beam to the frame with two black pins. Leave the two blue pins pointing out.]{lang="en"}
+[Fest den korte svarte bjelken til rammen med to svarte pinner. La de to blå pinnene peke utover.]{lang="nb"}
+[Прикрепите короткую чёрную балку к раме двумя чёрными штифтами. Два синих штифта должны выступать наружу.]{lang="ru"}
+[Befestige den kurzen schwarzen Balken mit zwei schwarzen Stiften am Rahmen. Die beiden blauen Stifte zeigen nach außen.]{lang="de"}]{.step data-step="2" data-page="3" data-parts="110 197 167 286" data-build="465 201 612 342"}
+
+[[Join the long and angled beams as shown in the inset. Pin this upright to the motor frame.]{lang="en"}
+[Sett sammen den lange og den vinklede bjelken som vist i detaljbildet. Fest støtten stående på motorrammen.]{lang="nb"}
+[Соедините длинную и угловую балки, как на маленьком рисунке. Закрепите получившуюся стойку на раме штифтами.]{lang="ru"}
+[Verbinde den langen und den abgewinkelten Balken wie im Detailbild. Befestige die Stütze aufrecht am Motorrahmen.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="110 338 217 452" data-build="453 342 663 470"}
+
+[[Fit the bent support to the side of the EV3. Lower the brick onto the motor frame with the display facing up.]{lang="en"}
+[Fest den bøyde støtten på siden av EV3-klossen. Senk klossen ned på motorrammen med skjermen opp.]{lang="nb"}
+[Установите изогнутую опору сбоку блока EV3. Опустите блок на раму экраном вверх.]{lang="ru"}
+[Bringe die gebogene Stütze seitlich am EV3-Stein an. Setze den Stein mit dem Bildschirm nach oben auf den Motorrahmen.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="110 466 358 658" data-build="446 470 689 663"}
+
+[[Make the second upright. Attach it on the other side, next to the motor sockets.]{lang="en"}
+[Bygg den andre loddrette støtten. Fest den på motsatt side, ved motorenes kabelkontakter.]{lang="nb"}
+[Соберите вторую стойку. Установите её с другой стороны рядом с разъёмами моторов.]{lang="ru"}
+[Baue die zweite senkrechte Stütze. Befestige sie auf der anderen Seite neben den Motorbuchsen.]{lang="de"}]{.step data-step="5" data-page="3" data-parts="110 658 197 807" data-build="449 663 669 850"}
+
+[[Add the second bent support. Check both sides against the drawing before pressing the pins home.]{lang="en"}
+[Sett på den andre bøyde støtten. Sammenlign begge sider med tegningen før du trykker pinnene helt inn.]{lang="nb"}
+[Установите вторую изогнутую опору. Сверьте обе стороны с рисунком, затем вдавите штифты до конца.]{lang="ru"}
+[Setze die zweite gebogene Stütze ein. Vergleiche beide Seiten mit der Zeichnung, bevor du die Stifte ganz hineindrückst.]{lang="de"}]{.step data-step="6" data-page="3" data-parts="110 847 197 1041" data-build="450 850 697 1044"}
 
 ::::
 
-:::: {.chapter data-page="4" data-tab="Wheels"}
+:::: {.chapter data-tab="Wheels"}
 
-## Leave space for the wheels
+## [Fit the wheels]{lang="en"} [Monter hjulene]{lang="nb"} [Установите колёса]{lang="ru"} [Räder montieren]{lang="de"} {#enterprise-wheels}
 
-**Steps 7–15 · Pages 4–5**\
-Fit the two side supports and the beams under the brick. Slide the rear axle through its supports. Add the small wheels and retainers, then fit the two large tyres to the drive hubs. Leave a narrow gap between each tyre and the beam beside it.
+[[Attach an L-shaped beam beside one motor socket. Point its short arm towards the rear.]{lang="en"}
+[Fest en L-formet bjelke ved den ene motorkontakten. Den korte armen skal peke bakover.]{lang="nb"}
+[Закрепите Г-образную балку рядом с разъёмом одного мотора. Короткое плечо направьте назад.]{lang="ru"}
+[Befestige einen L-förmigen Balken neben einer Motorbuchse. Der kurze Schenkel zeigt nach hinten.]{lang="de"}]{.step data-step="7" data-page="4" data-parts="166 62 225 148" data-build="411 51 590 262"}
 
-```{.choice-exercise}
-#| label: enterprise-clearance
-The right tyre rubs against a beam once per turn. What should you check first?
+[[Turn the chassis around. Attach the matching L-shaped beam so the two ends line up.]{lang="en"}
+[Snu understellet. Fest en tilsvarende L-formet bjelke slik at endene står på linje.]{lang="nb"}
+[Разверните шасси. Установите такую же Г-образную балку так, чтобы концы обеих балок были на одной линии.]{lang="ru"}
+[Drehe das Fahrgestell. Befestige den zweiten L-förmigen Balken so, dass beide Enden auf einer Linie liegen.]{lang="de"}]{.step data-step="8" data-page="4" data-parts="166 269 225 355" data-build="394 262 604 453"}
 
-1. [ ] Increase the speed in Python.
-   > Speed cannot straighten a wheel. Leave the brick off.
-2. [x] Check the tyre seating and the gap at the hub.
-3. [ ] Exchange the B and C cables.
-   > Swapping cables changes which motor gets a command. The tyre still rubs.
+[[Make two matching rails. Fit one beside each red hub with the blue pins facing out.]{lang="en"}
+[Lag to like sideskinner. Fest én ved hvert røde nav med de blå pinnene vendt utover.]{lang="nb"}
+[Соберите две одинаковые боковые планки. Установите по одной рядом с каждой красной ступицей синими штифтами наружу.]{lang="ru"}
+[Baue zwei gleiche Seitenschienen. Befestige je eine neben jeder roten Nabe. Die blauen Stifte zeigen nach außen.]{lang="de"}]{.step data-step="9" data-page="4" data-parts="166 460 254 565" data-detail="604 450 722 519" data-build="394 453 602 645"}
 
-With the brick off, check that each tyre sits evenly on its rim.
-```
+[[Slide a short black axle through each rear support. Fit the yellow bushes on the outside.]{lang="en"}
+[Skyv en kort svart aksling gjennom hver av de bakre støttene. Sett de gule hylsene på utsiden.]{lang="nb"}
+[Вставьте короткую чёрную ось в каждую заднюю опору. Наденьте жёлтые втулки снаружи.]{lang="ru"}
+[Schiebe je eine kurze schwarze Achse durch die hinteren Stützen. Setze die gelben Buchsen außen auf.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="166 652 215 713" data-build="394 645 608 852"}
+
+[[Fit the two small rims on the rear axles. Point the red connectors towards the middle.]{lang="en"}
+[Sett de to små felgene på bakakslene. De røde koblingene skal peke inn mot midten.]{lang="nb"}
+[Наденьте два маленьких обода на задние оси. Направьте красные соединители к центру.]{lang="ru"}
+[Setze die beiden kleinen Felgen auf die hinteren Achsen. Die roten Verbinder zeigen zur Mitte.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="166 859 227 975" data-build="417 852 583 1060"}
+
+[[Add the red connectors and secure the rear supports to the two blue pins.]{lang="en"}
+[Sett på de røde koblingene og fest de bakre støttene til de to blå pinnene.]{lang="nb"}
+[Добавьте красные соединители и закрепите задние опоры на двух синих штифтах.]{lang="ru"}
+[Setze die roten Verbinder ein und befestige die hinteren Stützen an den beiden blauen Stiften.]{lang="de"}]{.step data-step="12" data-page="5" data-parts="177 91 211 129" data-build="437 91 603 305"}
+
+[[Fit one long axle and a yellow bush in each drive hub. Leave equal lengths sticking out.]{lang="en"}
+[Sett en lang aksling og en gul hylse i hvert drivnav. La akslingene stikke like langt ut.]{lang="nb"}
+[Вставьте в каждую ведущую ступицу длинную ось и жёлтую втулку. Обе оси должны выступать на одинаковую длину.]{lang="ru"}
+[Setze in jede Antriebsnabe eine lange Achse mit einer gelben Buchse ein. Beide Achsen sollen gleich weit herausragen.]{lang="de"}]{.step data-step="13" data-page="5" data-parts="177 323 234 387" data-build="437 322 603 511"}
+
+[[Push a tyre onto a rim. Slide the wheel onto the first drive axle and secure it with a yellow bush.]{lang="en"}
+[Tre dekket på felgen. Skyv hjulet inn på den første drivakselen og fest det med en gul hylse.]{lang="nb"}
+[Наденьте шину на обод. Установите колесо на первую ведущую ось и закрепите жёлтой втулкой.]{lang="ru"}
+[Ziehe den Reifen auf die Felge. Schiebe das Rad auf die erste Antriebsachse und sichere es mit einer gelben Buchse.]{lang="de"}]{.step data-step="14" data-page="5" data-parts="177 526 249 680" data-build="401 525 638 752"}
+
+[[Fit the second drive wheel. Leave a small gap so neither tyre rubs against the chassis.]{lang="en"}
+[Monter det andre drivhjulet. La det være en liten klaring så ingen av dekkene gnisser mot understellet.]{lang="nb"}
+[Установите второе ведущее колесо. Оставьте небольшой зазор, чтобы шины не тёрлись о шасси.]{lang="ru"}
+[Montiere das zweite Antriebsrad. Lass etwas Platz, damit kein Reifen am Fahrgestell schleift.]{lang="de"}]{.step data-step="15" data-page="5" data-parts="174 773 247 926" data-build="401 772 638 998"}
 
 ::::
 
-:::: {.chapter data-page="6" data-tab="Front"}
+:::: {.chapter data-tab="Front"}
 
-## Make room for attachments
+## [Finish the base]{lang="en"} [Gjør understellet ferdig]{lang="nb"} [Завершите сборку шасси]{lang="ru"} [Fahrgestell fertigstellen]{lang="de"} {#enterprise-front}
 
-**Steps 16–18**\
-Turn the chassis over. Fit the lower frame across the two sides, then return the robot to its wheels. Add the short mounts for the front assembly. If you fit the medium motor, leave its output facing the attachment and use **A** for this lesson.
+[[Turn the robot over. Pin the rectangular frame across the two rails underneath the front.]{lang="en"}
+[Snu roboten opp ned. Fest den rektangulære rammen på tvers av de to skinnene under fronten.]{lang="nb"}
+[Переверните робота. Снизу спереди закрепите прямоугольную раму поперёк двух планок.]{lang="ru"}
+[Drehe den Roboter auf den Rücken. Befestige den rechteckigen Rahmen vorne an der Unterseite quer über den beiden Schienen.]{lang="de"}]{.step data-step="16" data-page="6" data-parts="182 106 280 199" data-build="422 109 642 360"}
 
-**Check the fit.** Set the robot on a level table. Look along the bottom edge from the front. No beam or cable should drag below the wheels. Trace the large motor cables, left to **B** and right to **C**, looking forward from behind the robot.
+[[Set the robot upright. Add the two angled brackets at the front, with their ends pointing down.]{lang="en"}
+[Sett roboten på hjulene. Monter de to vinkelbrakettene foran med endene ned.]{lang="nb"}
+[Поставьте робота на колёса. Установите два угловых кронштейна спереди концами вниз.]{lang="ru"}
+[Stelle den Roboter auf die Räder. Bringe die beiden Winkel vorne so an, dass ihre Enden nach unten zeigen.]{lang="de"}]{.step data-step="17" data-page="6" data-parts="185 382 237 457" data-build="394 385 629 608"}
 
-::::
-
-:::: {.chapter data-page="7" data-tab="Sensors"}
-
-## Choose the front sensors
-
-**Steps 19–24 · Pages 7–8**\
-Choose a version above and compare the wiring below with your build. Put the touch switch where its red button can move freely. Keep the dark infrared window facing forward. Point the colour sensor at the floor.
-
-- **Range** uses infrared on **4**. Keep the window clear of cables.
-- **Dual** uses two colour sensors on **1** and **3** at the same height. The second sensor replaces the touch input. You will need an extra colour sensor.
-- The gyro on **2** is optional and extra to the Home set. Fix it firmly if you use one.
-
-**Try it on paper.** Draw two tracks for the colour sensors. Place a paper line across both. Move one track slightly forward. Would both sensors reach the line together?
+[[Compare the rear of your base with this view. No new parts are needed. The base is ready for attachments.]{lang="en"}
+[Sammenlign baksiden av understellet med tegningen. Du trenger ingen nye deler. Nå kan du montere tilleggsutstyr.]{lang="nb"}
+[Сравните вид шасси сзади с рисунком. Новые детали не нужны. Теперь можно устанавливать дополнительные модули.]{lang="ru"}
+[Vergleiche die Rückseite des Fahrgestells mit der Abbildung. Du brauchst keine neuen Teile. Jetzt kannst du die Anbauten montieren.]{lang="de"}]{.step data-step="18" data-page="6" data-build="267 685 506 911"}
 
 ::::
 
-:::: {.chapter data-page="8" data-tab="Check"}
+:::: {.chapter data-tab="Sensors"}
 
-## Read the range correctly
+## [Add the sensors]{lang="en"} [Monter sensorene]{lang="nb"} [Установите датчики]{lang="ru"} [Sensoren anbringen]{lang="de"} {#enterprise-sensors}
 
-**Range version · Infrared on 4**\
-Leave the EV3 switched off. Imagine that a box moves towards the robot. The proximity reading falls from 60 to 18. A smaller reading generally means a nearer object.
+[[Attach the touch sensor on its bracket. The red button should face forward and spring back freely.]{lang="en"}
+[Fest trykksensoren på braketten. Den røde knappen skal peke fremover og fjære fritt tilbake.]{lang="nb"}
+[Закрепите датчик касания на кронштейне. Красная кнопка должна смотреть вперёд и свободно возвращаться после нажатия.]{lang="ru"}
+[Befestige den Berührungssensor an seiner Halterung. Der rote Knopf zeigt nach vorne und muss frei zurückfedern.]{lang="de"}]{.step data-step="19" data-page="7" data-parts="172 86 243 291" data-detail="628 84 716 151" data-build="369 84 628 305"}
 
-```{.choice-exercise}
-#| label: enterprise-range-units
-A lesson beeps when infrared proximity is below 20. What can you tell from the reading 18?
+[[Fit the infrared sensor on the other side. Keep its dark window clear.]{lang="en"}
+[Monter den infrarøde sensoren på motsatt side. La det mørke vinduet være fritt.]{lang="nb"}
+[Установите инфракрасный датчик с другой стороны. Оставьте тёмное окошко открытым.]{lang="ru"}
+[Befestige den Infrarotsensor auf der anderen Seite. Lass das dunkle Fenster frei.]{lang="de"}]{.step data-step="20" data-page="7" data-parts="172 302 262 471" data-detail="637 301 729 387" data-build="359 305 638 528"}
 
-1. [ ] The box is exactly 18 cm away.
-   > The infrared sensor reports relative proximity. The surface also affects the value.
-2. [ ] The box must be farther away than before.
-   > Compare 18 with the earlier reading of 60.
-3. [x] The beep condition is true, but the distance in centimetres is unknown.
+[[Pin the first colour sensor to the front rail with the lens facing the floor.]{lang="en"}
+[Fest den første fargesensoren på den fremre skinnen med linsen mot gulvet.]{lang="nb"}
+[Закрепите первый датчик цвета на передней планке линзой к полу.]{lang="ru"}
+[Befestige den ersten Farbsensor mit der Linse zum Boden an der vorderen Schiene.]{lang="de"}]{.step data-step="21" data-page="7" data-parts="172 526 243 648" data-detail="637 525 704 599" data-build="359 528 638 749"}
 
-18 is below 20. For an exact distance task, choose a sensor that measures distance in physical units.
-```
+[[For the optional gyro, turn the robot over. Build the mount and fit the sensor as shown.]{lang="en"}
+[Vil du bruke gyrosensor, snur du roboten opp ned. Bygg festet og monter sensoren som vist.]{lang="nb"}
+[Если нужен гироскоп, переверните робота. Соберите крепление и установите датчик по рисунку.]{lang="ru"}
+[Wenn du den Gyrosensor verwenden möchtest, drehe den Roboter um. Baue die Halterung und montiere den Sensor wie abgebildet.]{lang="de"}]{.step data-step="22" data-page="7" data-parts="172 746 243 899" data-detail="606 745 680 815" data-build="391 749 607 1016"}
+
+::::
+
+:::: {.chapter data-tab="Extras"}
+
+## [Fit the optional modules]{lang="en"} [Monter valgfrie moduler]{lang="nb"} [Установите дополнительные модули]{lang="ru"} [Zusatzmodule anbringen]{lang="de"} {#enterprise-extras}
+
+[[For a powered attachment, fit the pins and red connectors to the medium motor. Mount it between the rails.]{lang="en"}
+[Til et motordrevet verktøy setter du pinnene og de røde koblingene på den mellomstore motoren. Fest motoren mellom skinnene.]{lang="nb"}
+[Для модуля с приводом установите на средний мотор штифты и красные соединители. Закрепите мотор между планками.]{lang="ru"}
+[Für einen motorisierten Anbau steckst du die Stifte und roten Verbinder in den mittleren Motor. Befestige ihn zwischen den Schienen.]{lang="de"}]{.step data-step="23" data-page="8" data-parts="207 143 305 319" data-detail="607 142 709 230" data-build="405 142 607 395"}
+
+[[For the dual version, fit a second colour sensor at the same height. Use ports 1 and 3 for colour instead of using 1 for touch.]{lang="en"}
+[På modellen med to fargesensorer monterer du den andre i samme høyde som den første. Bruk port 1 og 3 til farge. Da er port 1 opptatt og kan ikke brukes til trykksensoren.]{lang="nb"}
+[В версии с двумя датчиками цвета установите второй на той же высоте. Подключите их к портам 1 и 3. Датчик касания к порту 1 в этой версии не подключают.]{lang="ru"}
+[Montiere bei der Variante mit zwei Farbsensoren den zweiten auf gleicher Höhe. Verwende die Anschlüsse 1 und 3 für die Farbsensoren. Der Berührungssensor entfällt an Anschluss 1.]{lang="de"}]{.step data-step="24" data-page="8" data-parts="204 505 275 627" data-detail="634 503 694 579" data-build="374 504 635 734"}
 
 ::::
 

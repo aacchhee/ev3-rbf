@@ -94,6 +94,7 @@ module.exports = async function review({page, click, methods}) {
     await page.evaluate(() => { $('limit').value = 1; });
     await click('simulate');
     assert.ok((await page.textContent('#events')).includes(advice));
+    await page.waitForFunction(()=>!playing);
     await page.evaluate(() => { $('limit').value = 60; });
     await click('simulate');
     assert.ok(await page.isVisible('footer.error'));

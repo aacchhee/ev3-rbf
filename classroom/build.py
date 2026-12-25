@@ -62,7 +62,7 @@ def web_editor():
         shutil.copyfile(SOURCE / name, editor / name)
     path = editor / "index.html"
     body = path.read_text(encoding="utf-8")
-    body = body.replace('id="download" hidden', 'id="download"').replace(
+    body = body.replace(
         '<script defer src="editor.js">',
         '<script defer src="serial.js"></script><script defer src="browser.js"></script>'
         '<script defer src="editor.js">')
@@ -76,34 +76,10 @@ def vendor():
     runtime.mkdir(exist_ok=True, parents=True)
     for name in ("pyodide.js", "pyodide.mjs", "pyodide.asm.js", "pyodide.asm.wasm", "pyodide-lock.json", "python_stdlib.zip"):
         shutil.copyfile(modules / "pyodide" / name, runtime / name)
-    # Mirror the dependencies used by this particular page. No dynamic package installs.
-    page = SITE / "index.html"
-    html = page.read_text(encoding="utf8")
-    for package, parts in {
-        "monaco-editor": ["min/vs/loader.js", "min/vs/editor", "min/vs/base",
-                          "min/vs/basic-languages/python"],
-        "@fortawesome/fontawesome-free": ["js/all.min.js"],
-        "mathjax": ["es5/tex-chtml-full.js", "es5/output/chtml/fonts/woff-v2"],
-    }.items():
-        src = modules / package
-        version = json.loads((src / "package.json").read_text(encoding="utf8"))["version"]
-        url = f"https://cdn.jsdelivr.net/npm/{package}@{version}/"
-        if url not in html:
-            raise ValueError(f"Review CTM dependency {package}")
-        base = "vendor/" + package + "/"
-        html = html.replace(url, "./" + base)
-        for part in parts:
-            dest = SITE / base / part
-            dest.parent.mkdir(exist_ok=True, parents=True)
-            if (src / part).is_dir():
-                shutil.copytree(src / part, dest, dirs_exist_ok=True)
-            else:
-                shutil.copyfile(src / part, dest)
-        for licence in src.glob("LICENSE*"):
-            shutil.copyfile(licence, SITE / base / licence.name)
-    html = html.replace("https://cdn.jsdelivr.net/pyodide/v0.28.3/full/", "./runtime/full/")
-    html = html.replace('"indexURL": "./runtime/full/"', '"indexURL": new URL("./runtime/full/",document.baseURI).href')
-    page.write_text(html, encoding="utf8")
+    # Use CTM's isolation worker without loading a second Python editor.
+    libs = PROJECT / "_extensions/ctm-libs"
+    shutil.copyfile(libs / "runtime/coi-serviceworker.js", SITE / "coi-serviceworker.js")
+    shutil.copyfile(libs / "LICENSES/coi-serviceworker-MIT.txt", SITE / "coi-MIT.txt")
     shutil.copyfile(PROJECT / "LICENSE", SITE / "ctm-LICENSE.txt")
     shutil.copyfile(PROJECT / "resolved-repos.json", SITE / "ctm-sources.json")
 

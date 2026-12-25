@@ -1,4 +1,6 @@
-body { margin:0; }
+body { margin:0; overflow:hidden; }
+#quarto-document-content .panel-tabset { position:fixed; inset:0; }
+#buildFrame, #studioFrame { display:block }
 #quarto-content, #quarto-document-content { display:block; padding:0; margin:0; max-width:none; }
 #quarto-document-content .panel-tabset { margin:0; }
 #quarto-document-content .tab-content { padding:0; border:0; }
@@ -7,5 +9,8 @@ body { margin:0; }
 @media (max-width:480px) { #quarto-document-content .nav-link { font-size:.94rem; padding-inline:.5rem } }
 #buildFrame, #studioFrame { width:100%; height:calc(100dvh - var(--tabs, 46px)); border:0; }
 #quarto-document-content .tab-pane:not(:has(iframe)) { max-width:58rem; padding:1rem; margin:auto; }
-#quarto-document-content .nav-tabs { padding-inline:8px; }
+#quarto-document-content .nav-tabs { padding:0 46px 0 5px; }
 #quarto-document-content .nav-tabs .nav-link { font-weight:600; }
+#credits { position:absolute; top:0; right:6px; z-index:20; }
+#credits summary { list-style:none; font-size:1.2rem; color:#415472; text-align:center; cursor:pointer; width:40px; line-height:42px; margin-left:auto; }
+#credits div { background:white; color:#162541; padding:1rem; border:1px solid #d5dfed; box-shadow:0 8px 28px #11274422; border-radius:.7rem; font-size:.94rem; line-height:1.8; max-width:92vw; }

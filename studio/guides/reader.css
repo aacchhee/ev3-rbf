@@ -33,23 +33,52 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #chapters{display:flex;flex-wrap:wrap;gap:.36rem;margin-bottom:1.1rem}
 #chapters button{flex:1 1 auto;font-weight:600;color:#364765;padding:.4rem .65rem}
 #chapters [aria-current]{background:#146759;color:white;border-color:#146759}
-#guideContent{max-width:43rem;margin:auto;line-height:1.55}
-#guideContent h2{font-size:1.45rem;line-height:1.23;letter-spacing:-.025em}
-#guideContent li{margin-bottom:.6rem}
-#guideContent ul{padding-left:1.25rem}
-#guideContent p{margin:.75rem 0}
-#guideContent .choice-exercise-cell{margin:1rem 0;min-width:0}
-#workshop .bar{margin:1rem auto 0;max-width:43rem}
-#continue{margin-left:auto;background:#5142be;color:white}
-#seePage{color:#225f54;border-color:#9bcbc5}
-.plan{background:radial-gradient(#d3dae9 1px,transparent 1px) 0 0/15px 15px,#f3f7fb;border-radius:.9rem;padding:.85rem}
-.plan p{display:grid;grid-template-columns:1fr 2.4fr 1fr;gap:.42rem;max-width:17rem;margin:auto!important;text-align:center;align-items:center}
-.plan span,.sample{border-radius:.45rem;background:#d4f3eb;color:#104d46;font-weight:600;padding:.38rem .15rem}
-.plan .nose,.plan .tail{grid-column:1/-1;justify-self:center;padding-inline:.8rem}
-.plan .tail{color:#384b67;background:#dce4ef}
-.plan .wheel{background:repeating-linear-gradient(0deg,#192944 0 5px,#2a3d5b 5px 9px);color:white;padding-block:1.1rem}
-.plan .hub{border:4px solid #a8b7cd;padding-block:1.2rem;color:#223757;background:#fff}
-.sample{display:inline-block;margin:.15rem 0;padding-inline:.5rem}
+#guideContent{max-width:53rem;margin:auto;line-height:1.5}
+#guideContent h2{font-size:1.35rem;line-height:1.23;letter-spacing:-.025em}
+#guideContent p{margin:.45rem 0 0}
+.sheets{display:none}
+#workshop .bar,.stepBar{margin:.9rem auto 0;max-width:53rem}
+.stepBar{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+#stepPrev,#stepNext{font-size:1.3rem;line-height:1;min-width:min(2.9rem,100%);padding-inline:.54rem}
+#stepNumber{font-weight:650;padding-inline:.45rem}
+#stepNext,#continue{background:#5142be;color:white}
+#continue{margin-left:auto}
+#seePage,#toSteps{color:#125a51;border-color:#9bcbc5}
+#seePage{margin-left:auto}
+#toSteps{margin-top:.8rem}
+#drawings{max-width:53rem;display:grid;margin:1rem auto 0;gap:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+#drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
+.drawing{display:grid;grid-template-rows:auto 1fr;gap:.6rem;cursor:zoom-in;padding:.8rem;background:white;border:1px solid #d8e3ec;border-radius:.9rem}
+.drawing:only-child{grid-column:1/-1}
+.drawing:hover{background:#fff;border-color:#5142be}
+.drawing b{display:flex;align-items:center;flex-wrap:wrap;gap:.2rem;color:#37516a;font-size:.91rem}
+.drawing b::after{content:'⊕';margin-left:auto;font-size:1.4rem;line-height:1;color:#5142be}
+.drawing[data-kind=build]{border-color:#92cfc2}
+.drawing[data-kind=build] b{color:#146759}
+.cutout{display:block;position:relative;overflow:hidden;margin:auto;align-self:center;width:100%;max-width:calc(21rem * var(--ratio))}
+.cutout img{position:absolute;display:block;max-width:none;height:auto;pointer-events:none}
+.drawing[data-kind=parts] .cutout{max-width:min(100%,calc(14rem * var(--ratio)),18rem)}
+#largeDrawing{width:min(94vw,52rem);max-width:96%;border:0;border-radius:1rem;padding:.8rem;max-height:95dvh;color:#192846}
+#largeDrawing::backdrop{background:#0f1938b8}
+#largeDrawing .bar{margin-top:0}
+#drawingTitle{margin-right:auto}
+#closeDetail{font-size:1.35rem;line-height:1}
+#detailScroll{overflow:auto;max-height:72dvh;overscroll-behavior:contain}
+#detailScroll .cutout{max-width:calc(70dvh * var(--ratio))}
+#detailScroll.big .cutout{max-width:none;width:180%}
+#attribution{color:#475874;font-size:.86rem;margin-top:.9rem}
+#attribution a{background:none;padding:0;color:#453b94;font-weight:600}
+@media(max-width:700px) {
+  #drawings:has(>:nth-child(3)){grid-template-columns:repeat(2,minmax(0,1fr))}
+  #drawings .drawing[data-kind=build]{grid-column:1/-1}
+  .drawing{padding:.6rem}
+  .drawing[data-kind=parts] .cutout{max-width:min(100%,calc(8rem * var(--ratio)),18rem)}
+  #drawings{gap:.48rem;grid-template-columns:1fr}
+  .stepBar{gap:.35rem}
+  #seePage{margin-left:0}
+  #stepNumber{flex:1 1 auto}
+}
+@media(max-width:360px){#drawings:has(>:nth-child(3)){grid-template-columns:1fr}}
 #cards small,#credit{color:#48597a}
 #cards span{margin-top:auto;padding:.2rem .55rem;border-radius:.45rem;background:#f0effc;color:#453b94;font-size:.86rem;font-weight:600}
 #cards span.ready{background:#cdf5ea;color:#125347}

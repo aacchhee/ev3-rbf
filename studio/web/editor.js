@@ -45,6 +45,7 @@ function persist() {
   } catch { status(t('local'),true); }
 }
 function showPanel(open) {
+  if (!open) stopReplay();
   panel.classList.toggle('shown',open);
   $('inspect').setAttribute('aria-expanded',String(open));
 }
@@ -70,6 +71,7 @@ function switchTo(py) {
 function action(fn) {
   return async () => {
     if (busy || !editor) return;
+    stopReplay();
     busy = true;
     document.querySelector('nav').inert = true;
     $('workbench').inert = true;
@@ -145,7 +147,9 @@ function fields() {
 let lastResult, pollAdvice;
 function display(result) {
   lastResult = result;
-  const {angles,led,display,seconds,complete,events,variables,lists} = result;
+  const {angles,led,display,seconds} = result;
+  $('cue').hidden=$('timeline').hidden=true;
+  panel.querySelector('.badge').textContent=t('offline');
   $('elapsed').textContent = seconds.toFixed(2)+' '+t('second');
   $('angles').replaceChildren();
   for (const [name,angle] of Object.entries(angles)) {
@@ -155,6 +159,10 @@ function display(result) {
     $('angles').append(el);
   }
   $('led').style.background = ({red:'#f44554',green:'#14bd82',orange:'#f59928'})[led.split('_')[0]] || '';
+  drawScreen(display);
+  renderEvents(result);
+}
+function drawScreen(display) {
   const ctx = $('screen').getContext('2d');
   ctx.clearRect(0,0,178,128);
   ctx.fillStyle = '#29364b';
@@ -169,6 +177,10 @@ function display(result) {
     ctx.font = ({small:'8px',normal:'10px',large:'17px',bold:'bold 12px'})[font]+' monospace';
     ctx.fillText(text,x,y);
   }
+  $('screen').setAttribute('aria-label',[t('screen'),display.image,...Object.values(display).filter(Array.isArray).map(row=>row[0])].filter(Boolean).join(' · '));
+}
+function renderEvents(result) {
+  const {events,variables,lists,complete}=result;
   $('events').replaceChildren();
   if (result.warnings?.length) {
     const tip = document.createElement('div');
@@ -177,6 +189,7 @@ function display(result) {
   }
   for (const [at,what,...data] of events) {
     const row = document.createElement('div'), time = document.createElement('time');
+    row.className='event';
     time.textContent = at.toFixed(2)+' '+t('second');
     const description = eventLabel(what,data);
     row.append(time,description);
@@ -212,7 +225,7 @@ async function start() {
   new ResizeObserver(() => {
     if (!python) editor.resize();
   }).observe($('canvas'));
-  $('language').onchange = action(async () => {
+  const changeLanguage=action(async () => {
     const id = $('language').value;
     const snapshot = editor.snapshot(), zoom = editor.workspace.scale;
     const showing = panel.classList.contains('shown');
@@ -232,6 +245,19 @@ async function start() {
     status(t('langChanged'));
     if (python) await checkSource();
   });
+  $('language').onchange = changeLanguage;
+  window.addEventListener('message',event=>{
+    if (!(window!==parent && event.source===parent) &&
+        !($('book').open && event.source===$('manual').contentWindow)) return;
+    const id=event.data?.studioLanguage;
+    if (typeof id!=='string' || !Object.hasOwn(Languages.names,id) || id===language) return;
+    const apply=()=>{
+      if (busy) { setTimeout(apply,100); return; }
+      $('language').value=id;
+      changeLanguage();
+    };
+    apply();
+  });
   let saved;
   try { saved = JSON.parse(localStorage.getItem('lesson-v1')); } catch {}
   if (saved?.blocks) {
@@ -242,7 +268,7 @@ async function start() {
 
   $('button').onchange = () => inputs.button0 = Number($('button').value);
   $('port').onchange = fields;
-  $('code').oninput = () => { persist(); scheduleCheck(); };
+  $('code').oninput = () => { stopReplay(); persist(); scheduleCheck(); };
   let tabNavigates = false;
   $('code').onkeydown = e => {
     if (e.key === 'Tab' && !tabNavigates && !e.shiftKey) {
@@ -287,8 +313,17 @@ async function start() {
     warning(issue,warnings);
     status(t(issue ? issue.kind : 'opened'));
   });
-  $('simulate').onclick = action(async () => display(await send('simulate',
-      {...active(),inputs,seconds:Number($('limit').value)})));
+  const simulate = action(async () => {
+    const lesson=active();
+    prepareAudio();
+    showPanel(true);
+    panel.scrollTop=0;
+    status(t('running'));
+    const result=await send('simulate',{...lesson,inputs,seconds:Number($('limit').value)});
+    display(result);
+    replay(result);
+  });
+  $('simulate').onclick = () => playing ? stopReplay() : simulate();
   $('compile').onclick = action(async () => {
     const result = await send('compile',active());
     const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
@@ -299,10 +334,6 @@ async function start() {
     const result = await send('practice',active());
     display(result);
     status(t('rehearsed',result));
-  });
-  $('download').onclick = action(async () => {
-    const result = await send('download',active());
-    status(t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')}));
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile && !window.browserStudio) {
@@ -315,17 +346,20 @@ async function start() {
     $('connect').querySelector('span').textContent = result.device+' · '+result.battery+'%';
     $('connect').classList.add('connected');
     connected = true;
-    $('play').disabled = false;
+    for (const button of document.querySelectorAll('[data-robot]')) button.disabled=false;
     status(t('battery'));
   });
-  $('play').onclick = action(async () => {
+  for (const [method,done] of Object.entries({play:'played',upload:'uploaded',direct:'streamed'})) $(method).onclick = action(async () => {
     if (!connected) return;
     const lesson = active();
     const result = await send('compile',lesson);
     if (!result.playable) throw Error(t('onlySound'));
-    await send('play',lesson);
-    status(t('played'));
+    status(t(method+'Hint'));
+    await send(method,lesson);
+    status(t(done));
   });
+  $('runtime').classList.add('ready');
+  $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
   $('convert').disabled = $('simulate').disabled = false;
   function welcome() {
     display({angles:{A:0,B:0,C:0,D:0},led:'off',display:{'18,46':['Brick Studio','large'],'18,72':[t('ready'),'normal']},
