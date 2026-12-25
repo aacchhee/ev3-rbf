@@ -198,15 +198,17 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 22–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=22) · 5 × `2780:0` · 1 × `32140:0` · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71` · 1 × `40490:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
+**EN** · Build a tower around the 4 × 2 elbow. Join both crosspieces to the 9-hole upright. Count down the outer 5-hole beam. Leave the top hole free for the lift shaft. Fit the long blue pins in holes 2 and 4 and point the grey pivot outwards from hole 3. Leave hole 5 empty.
 
-**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen. Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.
+**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Fest begge tverrstykkene til 9-hullsstolpen. Tell ovenfra på den ytre 5-hullsbjelken. La øverste hull stå åpent for løfteakselen. Sett de lange blå pinnene i hull 2 og 4 og la den grå tappen stikke ut av hull 3. La hull 5 stå tomt.
 
-**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями. Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.
+**RU** · Соберите стойку вокруг уголка 4 × 2. Закрепите обе поперечины на стойке с 9 отверстиями. Считайте отверстия наружной балки сверху. Оставьте первое свободным для оси подъёма. Вставьте длинные синие штифты во второе и четвёртое отверстия, а серый штифт направьте наружу из третьего. Пятое оставьте пустым.
 
-**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten. Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.
+**DE** · Baue einen Turm um den 4 × 2-Winkel. Verbinde beide Querträger mit dem 9er-Pfosten. Zähle am äußeren 5er-Träger von oben. Lass das oberste Loch für die Hubachse frei. Stecke die langen blauen Stifte in Loch 2 und 4. Der graue Drehstift ragt aus Loch 3 nach außen. Loch 5 bleibt leer.
 
 ![BOBB3E · 13](steps/bobb3e-13.png)
+
+![+ 13](steps/bobb3e-13-detail.png)
 
 ## 14 / 27
 
@@ -226,15 +228,17 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 28–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=28) · 5 × `2780:0` · 1 × `32140:0` · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71` · 1 × `40490:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
+**EN** · Build a tower around the 4 × 2 elbow. Join both crosspieces to the 9-hole upright. Count down the outer 5-hole beam. Leave the top hole free for the lift shaft. Fit the long blue pins in holes 2 and 4 and point the grey pivot outwards from hole 3. Leave hole 5 empty.
 
-**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen. Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.
+**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Fest begge tverrstykkene til 9-hullsstolpen. Tell ovenfra på den ytre 5-hullsbjelken. La øverste hull stå åpent for løfteakselen. Sett de lange blå pinnene i hull 2 og 4 og la den grå tappen stikke ut av hull 3. La hull 5 stå tomt.
 
-**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями. Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.
+**RU** · Соберите стойку вокруг уголка 4 × 2. Закрепите обе поперечины на стойке с 9 отверстиями. Считайте отверстия наружной балки сверху. Оставьте первое свободным для оси подъёма. Вставьте длинные синие штифты во второе и четвёртое отверстия, а серый штифт направьте наружу из третьего. Пятое оставьте пустым.
 
-**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten. Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.
+**DE** · Baue einen Turm um den 4 × 2-Winkel. Verbinde beide Querträger mit dem 9er-Pfosten. Zähle am äußeren 5er-Träger von oben. Lass das oberste Loch für die Hubachse frei. Stecke die langen blauen Stifte in Loch 2 und 4. Der graue Drehstift ragt aus Loch 3 nach außen. Loch 5 bleibt leer.
 
 ![BOBB3E · 15](steps/bobb3e-15.png)
+
+![+ 15](steps/bobb3e-15-detail.png)
 
 ## 16 / 27
 
@@ -332,13 +336,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 56–61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=56) · 2 × `32073:71` · 1 × `32140:0` · 2 × `32271:0` · 2 × `3713:4` · 4 × `4519:71` · 2 × `60484:0` · 4 × `6558:1` · 1 × `95654:15`
 
-**EN** · Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A. The bed angle is approximate. Both supports should line up without twisting the towers. Leave slack in the A and 4 leads.
+**EN** · Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A. Align each top hole with its red axle joiner and insert a 3L axle from outside. Pin the red rails to the front T supports. Leave slack in the A and 4 leads.
 
-**NB** · Fest IR-sensoren mellom de bøyde armene med linsene fremover. Før to 5L-aksler gjennom de røde bøssingene. Legg enheten mellom tårnene og koble blå til 4, grønn til A. Vinkelen på rammen er anslått. Begge støttene skal passe uten å vri stolpene. La kablene til A og 4 ha litt slakk.
+**NB** · Fest IR-sensoren mellom de bøyde armene med linsene fremover. Før to 5L-aksler gjennom de røde bøssingene. Legg enheten mellom tårnene og koble blå til 4, grønn til A. Rett inn hvert topphull mot den røde akselkoblingen og sett inn en 3L-aksel utenfra. Fest de røde skinnene til T-støttene foran. La kablene til A og 4 ha litt slakk.
 
-**RU** · Закрепите ИК-датчик между изогнутыми балками линзами вперёд. Проденьте две оси 5L через красные втулки. Вставьте узел между стойками и подключите синий кабель к 4, зелёный к A. Наклон рамы примерный. Обе опоры должны совместиться без перекоса стоек. Оставьте запас длины у кабелей A и 4.
+**RU** · Закрепите ИК-датчик между изогнутыми балками линзами вперёд. Проденьте две оси 5L через красные втулки. Вставьте узел между стойками и подключите синий кабель к 4, зелёный к A. Совместите верхнее отверстие каждой стойки с красной муфтой и вставьте снаружи ось 3L. Закрепите красные балки на передних Т-образных опорах. Оставьте запас длины у кабелей A и 4.
 
-**DE** · Setze den IR-Sensor mit den Linsen nach vorn zwischen die Winkelträger. Führe zwei 5L-Achsen durch die roten Buchsen. Setze die Einheit zwischen die Türme und verbinde Blau mit 4, Grün mit A. Die Neigung des Rahmens ist geschätzt. Beide Stützen sollen passen, ohne die Türme zu verdrehen. Lass den Kabeln A und 4 etwas Spiel.
+**DE** · Setze den IR-Sensor mit den Linsen nach vorn zwischen die Winkelträger. Führe zwei 5L-Achsen durch die roten Buchsen. Setze die Einheit zwischen die Türme und verbinde Blau mit 4, Grün mit A. Richte jedes oberste Loch auf den roten Achsverbinder aus und schiebe von außen eine 3L-Achse ein. Befestige die roten Träger an den vorderen T-Stützen. Lass den Kabeln an A und 4 etwas Spiel.
 
 ![BOBB3E · 22](steps/bobb3e-22.png)
 
@@ -364,13 +368,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 64–65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=64) · 4 × `2780:0` · 1 × `32271:0` · 1 × `32316:0` · 2 × `41239:0`
 
-**EN** · Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.
+**EN** · Overlap the lower beams by two holes and the upper pair by four. Fit the 5L to the grey pivot and the bent arm to the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.
 
-**NB** · Sett det nedre 13-hullsstaget på den frie pinnen og det øvre på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem.
+**NB** · La bjelkene overlappe med to hull nederst og fire øverst. Fest 5L-bjelken på den grå tappen og den bøyde armen på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem.
 
-**RU** · Наденьте нижнюю тягу на 13 отверстий на гладкий штифт, верхнюю на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима.
+**RU** · Совместите два отверстия на нижней паре балок и четыре на верхней. Посадите балку 5L на серый штифт, а изогнутый рычаг на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима.
 
-**DE** · Setze die untere 13er-Stange auf den freien Stift und die obere auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen.
+**DE** · Lass die Träger unten um zwei Löcher und oben um vier überlappen. Stecke den 5er-Träger auf den grauen Stift und den gebogenen Arm auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen.
 
 ![BOBB3E · 24](steps/bobb3e-24.png)
 
@@ -408,13 +412,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 70–72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=70) · 4 × `2780:0` · 1 × `32271:0` · 1 × `32316:0` · 2 × `41239:0`
 
-**EN** · Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints. The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.
+**EN** · Overlap the lower beams by two holes and the upper pair by four. Fit the 5L to the grey pivot and the bent arm to the lift axle. Keep them parallel and fit the fork pivots without clamping the joints. The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.
 
-**NB** · Sett det nedre 13-hullsstaget på den frie pinnen og det øvre på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem. Tegningen viser én stilling. Endestillingene er ukjente. Løft den tomme gaffelen litt for hånd. Begge tennene skal stige sammen og gå fri av beltene.
+**NB** · La bjelkene overlappe med to hull nederst og fire øverst. Fest 5L-bjelken på den grå tappen og den bøyde armen på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem. Tegningen viser én stilling. Endestillingene er ukjente. Løft den tomme gaffelen litt for hånd. Begge tennene skal stige sammen og gå fri av beltene.
 
-**RU** · Наденьте нижнюю тягу на 13 отверстий на гладкий штифт, верхнюю на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима. Показано одно положение. Пределы хода неизвестны. Слегка приподнимите пустые вилы рукой. Оба зубца должны подниматься вместе, не задевая гусеницы.
+**RU** · Совместите два отверстия на нижней паре балок и четыре на верхней. Посадите балку 5L на серый штифт, а изогнутый рычаг на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима. Показано одно положение. Пределы хода неизвестны. Слегка приподнимите пустые вилы рукой. Оба зубца должны подниматься вместе, не задевая гусеницы.
 
-**DE** · Setze die untere 13er-Stange auf den freien Stift und die obere auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen. Die Zeichnung zeigt eine Stellung. Die Endlagen sind unbekannt. Hebe die leere Gabel von Hand etwas an. Beide Zinken sollen zusammen steigen und die Ketten freilassen.
+**DE** · Lass die Träger unten um zwei Löcher und oben um vier überlappen. Stecke den 5er-Träger auf den grauen Stift und den gebogenen Arm auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen. Die Zeichnung zeigt eine Stellung. Die Endlagen sind unbekannt. Hebe die leere Gabel von Hand etwas an. Beide Zinken sollen zusammen steigen und die Ketten freilassen.
 
 ![BOBB3E · 27](steps/bobb3e-27.png)
 

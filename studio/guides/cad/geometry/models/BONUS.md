@@ -37,9 +37,9 @@ Each `assemble.py` supplies the PDF digest, front camera and numbered groups of 
 
 Run `python -B verify_bonus.py` from this directory to check the ten local chapters together. This verifies the drawing links, coverage of every assembly page, the language arrays and the counts from each LDraw file. To compare all pixels with fresh renders, run the final command above for each model using the same environment.
 
-The fastener test samples stud centres along the axes of common pins and axles. The six models in the table below also have a 7L axle check. A 32054 has a hollow bush at one end. The test accepts a coaxial axle tip only when it enters that end in the correct direction. The observed seats are six in ROBODOZ3R, four each in BOBB3E and WACK3M, and two each in DINOR3X and MR. B3AM. These samples cannot establish interference, insertion depth or motion.
+The fastener test samples stud centres along the axes of common pins and axles. All ten models include 7L axles in this check. A 32054 has a hollow bush at one end. The test accepts a coaxial axle tip only when it enters that end in the correct direction. The observed seats are six in ROBODOZ3R, four each in BOBB3E and WACK3M, and two each in DINOR3X and MR. B3AM. These samples cannot establish interference, insertion depth or motion.
 
-A separate test with 7L sampling enabled on BOBB3E flags its page 41 shaft and the blue pins from pages 22 and 28. Check the bed pivot against page 60 before relying on that pose. The booklet calls for all those parts.
+The [BOBB3E lift check](bobb3e/AUDIT.md#lift-pivot) follows the page 41 shaft through the two red joiners to the short axles on page 60. It checks both five-hole uprights, the positions of the blue pins and grey pivots, the front mounting pins and the two pairs of lift links. These checks use the raised fork position on page 72.
 
 ## Sorting parts
 

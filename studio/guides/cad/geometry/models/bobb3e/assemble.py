@@ -16,10 +16,10 @@ rim_check = (
     "Глубина установки втулок примерная. Прокрутите оба обода и проверьте зазор у наружной балки.",
     "Die Einstecktiefe ist geschätzt. Drehe beide Felgen und achte auf Abstand zum äußeren Träger.")
 tower_check = (
-    "The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.",
-    "Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.",
-    "Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.",
-    "Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.")
+    "Count down the outer 5-hole beam. Leave the top hole free for the lift shaft. Fit the long blue pins in holes 2 and 4 and point the grey pivot outwards from hole 3. Leave hole 5 empty.",
+    "Tell ovenfra på den ytre 5-hullsbjelken. La øverste hull stå åpent for løfteakselen. Sett de lange blå pinnene i hull 2 og 4 og la den grå tappen stikke ut av hull 3. La hull 5 stå tomt.",
+    "Считайте отверстия наружной балки сверху. Оставьте первое свободным для оси подъёма. Вставьте длинные синие штифты во второе и четвёртое отверстия, а серый штифт направьте наружу из третьего. Пятое оставьте пустым.",
+    "Zähle am äußeren 5er-Träger von oben. Lass das oberste Loch für die Hubachse frei. Stecke die langen blauen Stifte in Loch 2 und 4. Der graue Drehstift ragt aus Loch 3 nach außen. Loch 5 bleibt leer.")
 checks = {
     6: rim_check, 15: rim_check,
     21: ("The belt path is approximate. Roll each track by hand and check that the teeth stay centred on both rims.",
@@ -31,10 +31,10 @@ checks = {
          "Dybden på vinkelhjulet er anslått. Drei den lange akselen forsiktig og se at det lille hjulet følger uten å hoppe.",
          "Посадка конической шестерни примерная. Слегка поверните длинную ось. Малая шестерня должна вращаться без проскальзывания.",
          "Die Tiefe des Kegelrads ist geschätzt. Drehe die lange Achse vorsichtig und prüfe, ob das kleine Rad ohne Überspringen mitläuft."),
-    56: ("The bed angle is approximate. Both supports should line up without twisting the towers. Leave slack in the A and 4 leads.",
-         "Vinkelen på rammen er anslått. Begge støttene skal passe uten å vri stolpene. La kablene til A og 4 ha litt slakk.",
-         "Наклон рамы примерный. Обе опоры должны совместиться без перекоса стоек. Оставьте запас длины у кабелей A и 4.",
-         "Die Neigung des Rahmens ist geschätzt. Beide Stützen sollen passen, ohne die Türme zu verdrehen. Lass den Kabeln A und 4 etwas Spiel."),
+    56: ("Align each top hole with its red axle joiner and insert a 3L axle from outside. Pin the red rails to the front T supports. Leave slack in the A and 4 leads.",
+         "Rett inn hvert topphull mot den røde akselkoblingen og sett inn en 3L-aksel utenfra. Fest de røde skinnene til T-støttene foran. La kablene til A og 4 ha litt slakk.",
+         "Совместите верхнее отверстие каждой стойки с красной муфтой и вставьте снаружи ось 3L. Закрепите красные балки на передних Т-образных опорах. Оставьте запас длины у кабелей A и 4.",
+         "Richte jedes oberste Loch auf den roten Achsverbinder aus und schiebe von außen eine 3L-Achse ein. Befestige die roten Träger an den vorderen T-Stützen. Lass den Kabeln an A und 4 etwas Spiel."),
     70: ("The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.",
          "Tegningen viser én stilling. Endestillingene er ukjente. Løft den tomme gaffelen litt for hånd. Begge tennene skal stige sammen og gå fri av beltene.",
          "Показано одно положение. Пределы хода неизвестны. Слегка приподнимите пустые вилы рукой. Оба зубца должны подниматься вместе, не задевая гусеницы.",
@@ -189,46 +189,50 @@ stage(21, 21,
       "Натяните на каждую пару ободов по одной цельной гусенице. Расположите их по центру между балками.",
       "Ziehe je ein durchgehendes Band um jedes Felgenpaar. Richte beide Bänder mittig zwischen den Trägern aus.")
 
+# PDF pp. 22–24 and 28–30. The outside 5L is the shaft bearing.
+# Its five holes, top to bottom, carry the shaft, pin, pivot, pin and no fastener.
+lift_y, lift_z = -220, -220
+free_y = lift_y + 40
 for s,n in ((-1,22),(1,28)):
     view = [s, -0.45, -1]
-    # Three vertical layers link the motor lug and the back of the brick.
-    put(32140, black, 40*s, -120, -220, 'ZxY')
-    for y in (-180, -140):
-        pin(40*s, y, -220, across(s), 6558)
-    pin(50*s, -180, -240)
-    pin(50*s, -120, -220, across(-s), 43093)
-    bar(5, 60*s, -180, -240)
-    bar(5, 20*s, -160, -220, 'zxy')
-    pin(30*s, -160, -220, across(s), 3673)
-    put(32526, black, 60*s, -100, -220, 'Yxz')
-    bar(9, 80*s, -140, -280, 'zxy')
-    for y in (-200, -180, -160, -80):
-        pin(70*s, y, -280)
+    put(32140, black, 80*s, -140, lift_z, 'ZxY')
+    for y in (lift_y + 20, lift_y + 60):
+        pin(80*s, y, lift_z, across(s), 6558)
+    pin(70*s, -200, -240)
+    pin(70*s, -140, lift_z, across(s), 43093)
+    bar(5, 60*s, -200, -260)
+    bar(5, 100*s, free_y, lift_z, 'zxy')
+    pin(110*s, free_y, lift_z, across(s), 3673)
+    put(32526, black, 60*s, -120, -300, 'Yxz')
+    bar(9, 80*s, -180, -300, 'zxy')
+    for y in (-240, -220, -200, -120):
+        pin(70*s, y, -300)
     stage(n, n+2,
-          "Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright.",
-          "Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen.",
-          "Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями.",
-          "Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten.", view)
-    put(32009, black, 100*s, -180, -280, 'ZxY')
-    put(42003, red, 60*s, -200, -280, 'zyX')
-    pin(60*s, -220, -290, 'zyX', 43093)
-    for y in (-140, -40):
-        pin(90*s, y, -280)
-    pin(110*s, -100, -280)
-    pin(100*s, -60, -280, across(-s), 6558)
-    pin(90*s, -20, -280, across(s), 43093)
-    put(6536, red, 80*s, -120, -220)
-    pin(70*s, -100, -220)
-    put(6587, 28, 80*s, -120, -220, across(s))
+          "Build a tower around the 4 × 2 elbow. Join both crosspieces to the 9-hole upright.",
+          "Bygg et tårn rundt 4 × 2-vinkelen. Fest begge tverrstykkene til 9-hullsstolpen.",
+          "Соберите стойку вокруг уголка 4 × 2. Закрепите обе поперечины на стойке с 9 отверстиями.",
+          "Baue einen Turm um den 4 × 2-Winkel. Verbinde beide Querträger mit dem 9er-Pfosten.", view)
+    # The rear 9L ends immediately above the p. 12 L support at x = ±80.
+    put(32009, black, 100*s, -220, -300, 'ZxY')
+    put(42003, red, 60*s, -240, -300, 'zyX')
+    pin(60*s, -260, -310, 'zyX', 43093)
+    for y in (-180, -80):
+        pin(90*s, y, -300)
+    pin(110*s, -140, -300)
+    pin(100*s, -100, -300, across(-s), 6558)
+    pin(90*s, -60, -300, across(s), 43093)
+    put(6536, red, 80*s, -120, lift_z)
+    pin(80*s, -100, -210, 'zyX')
+    put(6587, 28, 60*s, -120, lift_z, across(s))
     stage(n+3, n+5,
           "Point the double bend backwards. Pin this tower to its rear L support and secure the red blocks with the studded axle.",
           "La den doble knekken peke bakover. Fest tårnet til den bakre L-støtten og lås de røde klossene med akselen med knott.",
           "Направьте двойной изгиб назад. Закрепите стойку на задней Г-образной опоре и зафиксируйте красные блоки осью с шипом.",
           "Richte den doppelten Knick nach hinten. Stecke den Turm auf seine hintere L-Stütze und sichere die roten Blöcke mit der Noppenachse.", view)
 
-put(95646, white, 0, -100, -380, 'xzY')
+put(95646, white, 0, -140, -400, 'xzY')
 for s in sides:
-    for y in (-60, -180):
+    for y in (-60, -220):
         pin(100*s, y, -360, across(-s), 32054)
 stage(34, 37,
       "Route four 25 cm leads before fitting the brick screen out. Seen from the screen, connect the left drive to C and right to B. Reserve A for the lift and 4 for infrared. Fit four red locking pins.",
@@ -236,12 +240,13 @@ stage(34, 37,
       "Проложите четыре кабеля по 25 см. Установите блок экраном наружу. Со стороны экрана левый привод подключите к C, правый к B. Оставьте A для подъёма и 4 для ИК-датчика. Вставьте четыре красных фиксатора.",
       "Verlege vier 25-cm-Kabel. Setze den EV3 mit dem Display nach außen ein. Vom Display aus gesehen kommt der linke Antrieb an C, der rechte an B. Halte A für den Hub und 4 für Infrarot frei. Setze vier rote Sicherungsstifte ein.", rear)
 for s in sides:
-    put(64681 if s<0 else 64393, white, 100*s, 0, -380, 'zXY' if s>0 else 'ZxY')
-    for y in (-40, -80):
-        pin(90*s, y, -380)
-    bar(3, 120*s, -80, -280, 'zxy')
-    put(48989, grey, 140*s, -80, -280, 'zyX')
-    put(64393 if s<0 else 64681, white, 160*s, -20, -280, 'ZxY' if s>0 else 'zXY')
+    put(64681 if s<0 else 64393, white, 100*s, -20, -400, 'zXY' if s>0 else 'ZxY')
+    for y in (-60, -100):
+        pin(90*s, y, -400)
+    # The two side pins enter the grey block along X. Its four pegs point along Z.
+    bar(3, 120*s, -120, -320, 'xZy')
+    put(48989, grey, 120*s, -120, -300)
+    put(64393 if s<0 else 64681, white, 120*s, -60, -280, 'XZY')
 stage(38, 40,
       "Fit the long white panels in pairs. The tips face up. On each tower use a short beam and a four-pin spacer behind the panel.",
       "Monter de lange hvite panelene parvis med spissene opp. Bruk en kort bjelke og et mellomstykke med fire pinner bak panelet på hvert tårn.",
@@ -250,12 +255,14 @@ stage(38, 40,
 
 # Local inclined bed. Z follows the medium motor from shaft to socket.
 from math import atan2, degrees
-pitch = -degrees(atan2(80, 160))
+# The p. 60 front pins run through (y,z)=(-100,-60), ten stud pitches from the shaft.
+# The 120 by 160 triangle fixes the pitch without rounding either attachment.
+pitch = -degrees(atan2(-100 - lift_y, -60 - lift_z))
 
 
 def bed(pid, col, x, y, z, code='xyz'):
     c, t = cos(radians(pitch)), sin(radians(pitch))
-    put(pid, col, x, -180+c*y-t*z, -220+t*y+c*z, tilt(code, pitch))
+    put(pid, col, x, lift_y+c*y-t*z, lift_z+t*y+c*z, tilt(code, pitch))
 
 
 bed(64178, grey, 0, 0, 0)
@@ -287,7 +294,7 @@ for s in sides:
         bed(2780, black, 70*s, 0, z)
     bed(42003, red, 80*s, 0, 120, 'YZx')
     bed(43093, blue, 80*s, -10, 140, 'yxZ')
-    bed(6536, red, 80*s, 0, 180, 'yzx')
+    bed(6536, red, 80*s, 0, 180, 'YZx')
     bed(43093, blue, 80*s, -10, 180, 'yxZ')
 stage(44, 48,
       "Couple the medium motor to the tan axle. Secure it between two red 11-hole beams. Leave the paired blue panel pins pointing up.",
@@ -328,9 +335,9 @@ bed(95654, white, 0, -144, -132, 'XyZ')
 bed(4519, grey, 0, -144, -132)
 bed(6558, blue, 0, -144, -112)
 for s in sides:
-    put(4519, grey, 100*s, -180, -220)
+    put(4519, grey, 100*s, lift_y, lift_z)
     pin(60*s, -100, -60, across(-s), 6558)
-    put(60484, black, 100*s, -100, -60, 'zxy')
+    put(60484, black, 80*s, -100, -60, 'zxy')
 stage(56, 61,
       "Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A.",
       "Fest IR-sensoren mellom de bøyde armene med linsene fremover. Før to 5L-aksler gjennom de røde bøssingene. Legg enheten mellom tårnene og koble blå til 4, grønn til A.",
@@ -349,44 +356,48 @@ stage(62, 63,
       "Setze beide kleinen Verkleidungen spiegelbildlich über den Sensor. Halte beide Linsen frei.", rear)
 
 def arms(s, n):
-    for y in (-140, -180):
-        bar(13, 100*s, y, -60)
-        if y == -140:
+    for y in (free_y, lift_y):
+        # pp. 64–65. Both 13L beams start three pitches forward of the tower.
+        bar(13, 100*s, y, -40)
+        if y == free_y:
             bar(5, 120*s, y, -180)
         else:
-            put(32271, black, 120*s, y, -220, 'yXz')
-        for z in (-180, -140):
+            put(32271, black, 120*s, y, lift_z, 'yXz')
+        for z in (-160, -140 if y == free_y else -100):
             pin(110*s, y, z)
     stage(n, n+1 if n==64 else 72,
-          "Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.",
-          "Sett det nedre 13-hullsstaget på den frie pinnen og det øvre på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem.",
-          "Наденьте нижнюю тягу на 13 отверстий на гладкий штифт, верхнюю на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима.",
-          "Setze die untere 13er-Stange auf den freien Stift und die obere auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen.", [s*1.4,-0.6,1])
+          "Overlap the lower beams by two holes and the upper pair by four. Fit the 5L to the grey pivot and the bent arm to the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.",
+          "La bjelkene overlappe med to hull nederst og fire øverst. Fest 5L-bjelken på den grå tappen og den bøyde armen på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem.",
+          "Совместите два отверстия на нижней паре балок и четыре на верхней. Посадите балку 5L на серый штифт, а изогнутый рычаг на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима.",
+          "Lass die Träger unten um zwei Löcher und oben um vier überlappen. Stecke den 5er-Träger auf den grauen Stift und den gebogenen Arm auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen.", [s*1.4,-0.6,1])
 
 arms(1, 64)
-put(64179, grey, 0, -160, 60, 'xZy')
+fork_y = (lift_y + free_y) // 2
+fork_z = lift_z + 15*20
+put(64179, grey, 0, fork_y, fork_z, 'xZy')
 for s in sides:
-    bar(7, 60*s, -160, 60, 'zxy')
-    bar(3, 80*s, -200, 60, 'zxy')
-    put(32526, black, 80*s, -160, 60, 'zxy')
-    for y in (-180, -140):
-        pin(80*s, y, 60, across(-s), 32556)
-    for y in (-200, -160, -120):
-        pin(60*s, y, 60, across(s), 6558)
-    for y in (-220, -100):
-        pin(70*s, y, 60)
+    bar(7, 60*s, fork_y, fork_z, 'zxy')
+    bar(3, 80*s, fork_y-40, fork_z, 'zxy')
+    put(32526, black, 80*s, fork_y, fork_z, 'zxy')
+    for y in (lift_y, free_y):
+        pin(80*s, y, fork_z, across(-s), 32556)
+    for y in (fork_y-40, fork_y, fork_y+40):
+        pin(60*s, y, fork_z, across(s), 6558)
+    for y in (fork_y-60, fork_y+60):
+        pin(70*s, y, fork_z)
 stage(66, 67,
       "Stand the second small frame on end. Add the two cheeks, keeping the four tan pivot pins facing out and the feet forward.",
       "Sett den andre lille rammen på høykant. Fest sidene med de fire beige leddpinnene ut og føttene frem.",
       "Поставьте вторую малую раму вертикально. Установите боковины так, чтобы четыре бежевых шарнирных штифта смотрели наружу, а лапки вперёд.",
       "Stelle den zweiten kleinen Rahmen hochkant. Bringe die Seitenteile mit den vier beigen Gelenkstiften nach außen und den Füßen nach vorn an.", [0.6,-0.5,1.5])
+tine_y = fork_y + 80
 for s in sides:
-    bar(9, 60*s, -80, 160)
-    bar(5, 80*s, -80, 160)
-    bar(2, 80*s, -80, 230)
-    for z in (80, 100, 120, 160, 200):
-        pin(70*s, -80, z)
-    pin(70*s, -80, 220, across(s), 43093)
+    bar(9, 60*s, tine_y, fork_z+100)
+    bar(5, 80*s, tine_y, fork_z+100)
+    bar(2, 80*s, tine_y, fork_z+160)
+    for dz in (20, 40, 60, 140, 180):
+        pin(70*s, tine_y, fork_z+dz)
+    pin(70*s, tine_y, fork_z+160, across(s), 43093)
 stage(68, 69,
       "Build both flat tines with the 9-hole beams inboard. Keep their tips level and fit the carriage to the first pair of links.",
       "Bygg begge flate gaflene med 9-hullsbjelkene innerst. Hold spissene i samme høyde og fest rammen til det første stagparet.",
