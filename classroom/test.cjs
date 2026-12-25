@@ -219,6 +219,15 @@ const server=http.createServer((req,res)=>{
     await editor.locator('#compile').click();
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
+    // No separate download of either robot was requested before going offline.
+    for(const id of ['track3r','wytch3']) {
+      await book.locator('[data-id="'+id+'"]').click();
+      await book.locator('#stepNumber').selectOption('22');
+      const shared=book.locator('#drawings .plate');
+      assert.match(await shared.getAttribute('src'),/assemblies\/track3r-23\.png$/);
+      await shared.evaluate(img=>img.decode());
+      await book.locator('#list').click();
+    }
     await book.locator('[data-id="triple-torque"]').click();
     await book.locator('#stepNumber').selectOption('27');
     assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);

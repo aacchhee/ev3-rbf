@@ -15,6 +15,18 @@ function translations(values) {
 // Image paths stay out of the HTML until a student opens a particular drawing.
 module.exports=function catalogue(get,urls,dir,dist) {
   const html=[], supplements={}, art=dist+'/illustrations';
+  require('./cad/credits.cjs').check('guides/lessons/cad-tracked');
+  const assemblies=yaml.parse(get('lessons/assemblies.yml'));
+  const plates=new Set();
+  function plateName(name) {
+    assert.ok(typeof name==='string' && /^[a-z0-9-]+$/.test(name),name);
+    if (!plates.has(name)) {
+      fs.mkdirSync(art+'/assemblies',{recursive:true});
+      fs.copyFileSync('guides/lessons/cad-tracked/'+name+'.png',art+'/assemblies/'+name+'.png');
+      plates.add(name);
+    }
+    return name;
+  }
   for (const file of ['kits','partners','ev3lessons']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
@@ -32,15 +44,25 @@ module.exports=function catalogue(get,urls,dir,dist) {
         fs.copyFileSync(input,art+'/'+path);
       }
       supplements[id]={pages,bytes,credit,license};
+      if (lesson.cover) supplements[id].cover=plateName(lesson.cover);
       html.push('<div id="guide-'+id+'" class="course" hidden>');
       let count=0;
-      for (const {title,steps} of chapters) {
+      // Expand once at build time. Both manuals get local step numbers and navigation.
+      const expanded=chapters.flatMap(chapter=>{
+        if (!Object.hasOwn(chapter,'include')) return [chapter];
+        assert.deepEqual(Object.keys(chapter),['include']);
+        assert.ok(Object.hasOwn(assemblies,chapter.include),chapter.include);
+        return assemblies[chapter.include];
+      });
+      for (const {title,steps} of expanded) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
-        for (const {page,text} of steps) {
-          if (page!=null) assert.ok(Number.isInteger(page) && page>0 && (!pages||page<=pages),id);
-          const ref=page || (pages===1?1:0);
-          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'">'+translations(text)+'</span></p>');
+        for (const {page,text,plate} of steps) {
+          const sourcePage=page ?? lesson.pageForPlate?.[plate];
+          if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
+          const ref=sourcePage || (pages===1?1:0);
+          const figure=plate?' data-plate="'+plateName(plate)+'"':'';
+          html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+'</span></p>');
         }
         html.push('</div>');
       }

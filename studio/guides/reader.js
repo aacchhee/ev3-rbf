@@ -44,8 +44,9 @@ const courses = new Map(Array.from(document.querySelectorAll('#guideContent .cou
 const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]).filter(([,images])=>images.length));
 const bundled=new Map(Object.entries(supplements).filter(([,v])=>v.pages).map(([id,v])=>[id,Array(v.pages)]));
 const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(key);
-const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key);
-const catalogue = items.slice().sort((a,b)=>Number(sheets.has(b.id))-Number(sheets.has(a.id)) || Number(bundled.has(b.id))-Number(bundled.has(a.id)));
+const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover;
+const pictureRank=id=>sheets.has(id)?2:Number(bundled.has(id)||!!supplements[id]?.cover);
+const catalogue = items.slice().sort((a,b)=>pictureRank(b.id)-pictureRank(a.id));
 const progress = new Map();
 // Captions and quantity labels stay as text even when a drawing is enlarged.
 function art(src,alt='') {
@@ -221,6 +222,9 @@ function showCourse() {
   const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn ? credit+' · '+t('redraw')+' ·' : credit;
   el('licence').hidden=!!info && !info.license;
+  const hasPlates=!!course.querySelector('[data-plate]');
+  el('plateSource').hidden=!hasPlates;
+  el('plateCredit').textContent=hasPlates&&!redrawn?t('redraw')+' · ':'';
   el('cadSources').hidden=!models[section];
   if (models[section]) {
     el('description').href='https://ev3lessons.com/en/RobotDesigns.html#panel'+models[section][0];
@@ -278,7 +282,20 @@ function showCourse() {
       el('reader').scrollIntoView();
       el('toSteps').focus({preventScroll:true});
     };
-    if (pieces[section]) {
+    const plate=step.dataset.plate;
+    el('seePage').hidden=!!plate;
+    if(plate) {
+      if (page>0 && page<=pagesFor(section)?.length) {
+        el('seePage').hidden=false;
+        el('seePage').textContent=t('fullPage')+' '+page;
+        el('seePage').onclick=openPage;
+      }
+      const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector('span:not([hidden])').textContent);
+      view.className='plate';
+      el('frameHint').hidden=false;
+      el('frameHint').textContent=t('added');
+      el('drawings').append(drawing(view,'build',index+1));
+    } else if (pieces[section]) {
       el('seePage').textContent=t('fullPage')+' '+page;
       el('seePage').onclick=openPage;
       el('drawings').append(...assembly(step));
@@ -309,7 +326,7 @@ function showCourse() {
       let start=steps.findIndex(s=>Number(s.dataset.page)===current);
       if (start<0) {
         const prior=Math.max(0,...steps.map(s=>Number(s.dataset.page)).filter(n=>n<=current));
-        start=steps.findIndex(s=>Number(s.dataset.page)===prior);
+        start=prior?steps.findIndex(s=>Number(s.dataset.page)===prior):steps.findIndex(s=>Number(s.dataset.page)>0);
       }
       choose(page===current ? position : route.findIndex(r=>r.index===Math.max(start,0)),true);
     };
@@ -329,7 +346,10 @@ function cataloguePicture(id) {
   picture.alt='';
   picture.loading='lazy';
   picture.decoding='async';
-  if (covers[id]) {
+  if (supplements[id]?.cover) {
+    picture.src='illustrations/assemblies/'+supplements[id].cover+'.png';
+    wrapper.append(picture);
+  } else if (covers[id]) {
     // Frame the robot in CSS without altering the original page or its credits.
     const [page,w,h,x,y,width,height]=covers[id];
     const window=node('span','');
@@ -367,7 +387,7 @@ function drawCards() {
     chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
-    if (pagesFor(item.id)) button.append(cataloguePicture(item.id));
+    if (pagesFor(item.id)||supplements[item.id]?.cover) button.append(cataloguePicture(item.id));
     const title=node('span','');
     title.className='modelName';
     title.append(node('b',prefix+profileName(profile)),node('small',String(profile.kit)));

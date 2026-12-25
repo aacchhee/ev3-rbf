@@ -24,6 +24,12 @@ const designs={
 };
 function fields(file){
   const name=path.basename(file,'.png');
+  if(name.startsWith('track3r-')) return {
+    Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Steps adapted by ev3-rbf contributors.',
+    License:'https://creativecommons.org/licenses/by/2.0/',
+    Source:'https://library.ldraw.org/omr/sets/1018',
+    Description:'31313-1. Regrouped assemblies, omitted stickers and cables. Parts from LDraw.org.'
+  };
   const id=Object.keys(designs).find(key=>name===key||name.startsWith(key+'-'));
   const loose=/^[0-9a-z]+_\d+$/.test(name);
   const part=loose||/^\d+[a-z]?$/.test(name);
