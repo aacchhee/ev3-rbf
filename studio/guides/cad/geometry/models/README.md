@@ -53,10 +53,10 @@ The [shared helpers](assembly.py) place matching NXT drive components on NXT Dri
 
 | Sources and uncertainties | Manual | Full view | Model | Generator |
 |---|---|---|---|---|
-| [Driving Bas3](driving-bas3/AUDIT.md) | [Build notes](driving-bas3/AUDIT.md) | [Picture](driving-bas3/driving-bas3-reference.png) | [LDraw](driving-bas3/model.ldr) | [Source](driving-bas3/assemble.py) |
-| [NXT Rov3r](nxt-rov3r/AUDIT.md) | [Build notes](nxt-rov3r/AUDIT.md) | [Picture](nxt-rov3r/nxt-rov3r-reference.png) | [LDraw](nxt-rov3r/model.ldr) | [Source](nxt-rov3r/assemble.py) |
-| [Roost3r](roost3r/AUDIT.md) | [Build notes](roost3r/AUDIT.md) | [Picture](roost3r/roost3r-reference.png) | [LDraw](roost3r/model.ldr) | [Source](roost3r/model.py) |
-| [East3r Bunny](east3r-bunny/AUDIT.md) | [Build notes](east3r-bunny/AUDIT.md) | [Picture](east3r-bunny/east3r-bunny-reference.png) | [LDraw](east3r-bunny/model.ldr) | [Source](east3r-bunny/assemble.cjs) |
+| [Driving Bas3](driving-bas3/AUDIT.md) | Finished pose | [Picture](driving-bas3/driving-bas3-reference.png) | [LDraw](driving-bas3/model.ldr) | [Source](driving-bas3/assemble.py) |
+| [NXT Rov3r](nxt-rov3r/AUDIT.md) | Finished pose | [Picture](nxt-rov3r/nxt-rov3r-reference.png) | [LDraw](nxt-rov3r/model.ldr) | [Source](nxt-rov3r/assemble.py) |
+| [Roost3r](roost3r/AUDIT.md) | Finished pose | [Picture](roost3r/roost3r-reference.png) | [LDraw](roost3r/model.ldr) | [Source](roost3r/model.py) |
+| [East3r Bunny](east3r-bunny/AUDIT.md) | Finished pose | [Picture](east3r-bunny/east3r-bunny-reference.png) | [LDraw](east3r-bunny/model.ldr) | [Source](east3r-bunny/assemble.cjs) |
 | [Wytch3](wytch3/AUDIT.md) | [38 illustrated stages](wytch3/BUILD.md) | [Picture](wytch3/wytch3-reference.png) | [LDraw](wytch3/model.ldr) | [Source](wytch3/assemble.py) |
 | [TRACK3R with spinner](track3r/AUDIT.md) | [28 illustrated stages](track3r/BUILD.md) | [Picture](track3r/track3r-reference.png) | [LDraw](track3r/model.ldr) | [Source](track3r/assemble.py) |
 

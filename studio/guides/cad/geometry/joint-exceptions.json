@@ -1,14 +1,38 @@
 [
   {
+    "model": "droidbot-jr/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      51,
+      52
+    ],
+    "reason": "The blue axle pin deliberately enters the hollow stop end of the red pin. DroidBot Jr PDF page 24, printed step 22, shows this joint. The red pin's bounding axis spans the hollow end."
+  },
+  {
+    "model": "droidbot-jr/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      58,
+      59
+    ],
+    "reason": "The second blue axle pin enters the other hollow red stop end shown on DroidBot Jr PDF page 24, printed step 22. The red pin's bounding axis spans the hollow end."
+  },
+  {
     "model": "robot-arm/model.ldr",
     "finding": "solid-plastic",
-    "placements": [89, 39],
+    "placements": [
+      89,
+      39
+    ],
     "reason": "The vertical axle runs through the transverse bore of the long pin shown in LEGO Education PDF pages 33 and 43. The pin centreline passes through this intentionally hollow crossing."
   },
   {
     "model": "robot-arm/model.ldr",
     "finding": "overlap",
-    "placements": [169, 173],
+    "placements": [
+      169,
+      173
+    ],
     "reason": "PDF pages 67–68 show two thin black liftarms stacked face to face. Their actual mesh X intervals are [-10, 0] and [0, 10] LDU, so the liftarms touch at X=0 without sharing volume. The socket-cell approximation extends outside the thin parts."
   }
 ]

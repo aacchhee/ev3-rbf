@@ -6,6 +6,7 @@ The [LDraw model](model.ldr) keeps all 150 part references from the 146 bricks i
 
 * [Pages 3–16](../../../../lessons/ev3lessons/droidbot-jr/16.webp) show the motor frame, long rails and four outer rollers. Check the rear rail fasteners against the LXF. The digital design uses stop axles at references 46 and 72.
 * [Pages 17–28](../../../../lessons/ev3lessons/droidbot-jr/28.webp) place the touch switch beside the medium motor. The [colour sensor faces down](../../../../lessons/ev3lessons/droidbot-jr/36.webp). Two [bare rear rims](../../../../lessons/ev3lessons/droidbot-jr/42.webp) act as rollers.
+* [PDF page 24, printed step 22](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf#page=24) shows a blue axle pin seated in each hollow red stop pin. The two named geometry exceptions record this nesting at placements 51–52 and 58–59 in stage 5. Both placements retain their original digital positions.
 * [Pages 43–58](../../../../lessons/ev3lessons/droidbot-jr/58.webp) show how to fit the controller, handle and braces. The drawings use final positions even for detached modules. Install the two tyres on the drive wheels only.
 * **Stop at stage 12 for the PDF configuration.** The final 20 references form a separate infrared unit in the LXF, absent from the printed instructions. Its mounting clearance and cable routing need a physical check. All views are static. They do not establish fit or movement.
 
