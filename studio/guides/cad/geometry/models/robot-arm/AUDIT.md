@@ -26,6 +26,8 @@ The 45544 core robot arm comparison has 272 top-level entries after excluding fi
 
 [The offline fit check](check_fit.py) reads the exported assembly and pinned library. It checks the visible pose, linkage lengths, selected pin centres and the projections above. The longest direct socket distances at 1° intervals over ±10° lift and ±30° yaw are 251.3 mm for A, 157.0 mm for B, 75.4 mm for C, 112.5 mm for input 1 and 240.9 mm for input 3. The calculation uses approximate socket centres. It does not trace cables around parts or allow for plugs and bends. The sampled angles describe the calculation only.
 
+The [centre pin on PDF page 33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=33) has a vertical through-hole for the axle added on page 43 (placements 89 and 39). Pages 67–68 stack the two thin black liftarms directly against each other (placements 169 and 173). The placed meshes stop at X=0 from opposite sides. The geometry check records those two intended contacts as named exceptions.
+
 These are static checks. No physical build, powered motion, continuous collision test or load test has been performed. Check hidden pins against the linked drawings before pressing the remaining beams into place.
 
 ## Rebuild offline

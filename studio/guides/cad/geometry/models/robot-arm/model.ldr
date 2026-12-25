@@ -101,7 +101,7 @@
 1 71 -100 -50 120 0 0 1 0 1 0 -1 0 0 40490.dat
 1 71 100 -50 0 1 0 0 0 1 0 0 0 1 32524.dat
 0 STEP
-0 // Pages 33-37. Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.
+0 // Pages 33-37. Make a separate deck with an 11-hole beam, two grey connectors and a centre pin with a hole. Keep the centre pin’s transverse hole vertical for the axle shown on PDF page 43. Snap the black and grey turntable halves together. Close the opposite side with the other beam. Fit the four short black pins from the outer face before closing the deck.
 1 71 -20 -130 0 0 1 0 -1 0 0 0 0 1 32525.dat
 1 71 0 -130 -80 0 0 1 -1 0 0 0 -1 0 48989.dat
 1 1 0 -130 -20 1 0 0 0 -1 0 0 0 -1 6558.dat
@@ -207,7 +207,7 @@
 1 1 0 -402 -144 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 1 0 -402 -44 1 0 0 0 -1 0 0 0 -1 6558.dat
 0 STEP
-0 // Pages 67-69. Bridge the thin black links with a 10L and a 5L axle. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.
+0 // Pages 67-69. Slide both thin black liftarms onto the 10L and 5L axles. Seat their flat faces together as on PDF page 67. Add red elbows and blue pins. Mount the first rail and put the 40-tooth gear above the small pinion. Check a three-hole pitch between the gear centres. Turn gently to test the mesh.
 1 0 0 -402 176 1 0 0 0 -1 0 0 0 -1 3737.dat
 1 71 0 -402 116 1 0 0 0 -1 0 0 0 -1 32073.dat
 1 0 -5 -402 146 0 -1 0 1 0 0 0 0 1 32449.dat
