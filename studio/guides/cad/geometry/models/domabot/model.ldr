@@ -1,0 +1,74 @@
+0 DomaBot | NXT light sensor version | independent reconstruction
+0 Name: model.ldr
+0 Author: Brick Studio, after Damien Kee
+0 https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/
+0 See AUDIT.md for source scope and uncertainties.
+0 // Set the NXT display up, four input sockets forward. Push two black pins into each rear vertical row from outside, leaving the middle hole open.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 53788.dat
+1 0 -90 -90 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -50 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -90 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -50 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Seat the short legs of the two 3×5 angles on those pins. Run both long legs forward. Clip the grey four-pin blocks onto holes 3 and 5 from the bend. Two pins on each face outward.
+1 72 -100 -50 40 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 71 -120 -50 20 0 0 1 1 0 0 0 1 0 48989.dat
+1 72 100 -50 40 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 71 120 -50 20 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Hold both NXT motors with sockets aft, orange hubs forward. Push the two outer holes in each top tab onto its pair of grey pins. Check that the hubs line up.
+1 15 -140 -10 60 -1 0 0 0 -1 0 0 0 1 53787.dat
+1 15 140 -10 60 -1 0 0 0 -1 0 0 0 1 53787.dat
+0 STEP
+0 // Turn over. Press two black pins into the inner and middle holes under each motor socket. Fit the 15L beam, end holes and neighbours. Insert blue pin ends from behind into holes 7 and 9. Both crosses protrude.
+1 0 -140 -10 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 -10 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 -10 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -10 -150 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 0 -10 -160 0 0 1 1 0 0 0 1 0 32278.dat
+1 1 -20 -10 -170 0 0 1 0 1 0 -1 0 0 43093.dat
+1 1 20 -10 -170 0 0 1 0 1 0 -1 0 0 43093.dat
+0 STEP
+0 // Press the black block across both blue ends. With the base upright, slide a 5L axle down through a bush, the centre hole, yellow half-bush, bush and grey elbow. The free round bore trails behind. Check swivel play.
+1 0 0 -10 -180 0 1 0 0 0 1 1 0 0 32184.dat
+1 71 0 0 -180 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 0 -30 -180 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 0 20 -180 1 0 0 0 0 1 0 -1 0 3713.dat
+1 14 0 5 -180 1 0 0 0 0 1 0 -1 0 32123b.dat
+1 71 0 40 -180 0 0 1 -1 0 0 0 -1 0 6536.dat
+0 STEP
+0 // Centre a 5L axle across the elbow and slide a pulley on each side. Leave a hairline gap. Turn the pair together and check the axle ends clear the beam through a full swivel.
+1 71 0 40 -200 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -16 40 -200 0 0 1 0 1 0 -1 0 0 4185a.dat
+1 71 16 40 -200 0 0 1 0 1 0 -1 0 0 4185a.dat
+0 STEP
+0 // Push a 6L axle into each orange hub from outside, flush inside. Follow with one bush per side. Seat both knobby tyres on their rims and slide on until the inner hubs touch the bushes. Check equal gaps.
+1 0 -170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 -180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -211 -10 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
+1 0 170 -10 60 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 180 -10 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 211 -10 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 211 -10 60 0 0 1 0 1 0 -1 0 0 55976.dat
+0 STEP
+0 // Push a double pin into the front two top holes per side. Facing the four sockets, put ultrasound on your left and sound on your right, both facing you. Check that both orange rings clear the case.
+1 0 -100 -90 70 1 0 0 0 0 -1 0 1 0 32138.dat
+1 15 -120 -90 80 -1 0 0 0 1 0 0 0 -1 55963.dat
+1 0 100 -90 70 1 0 0 0 0 -1 0 1 0 32138.dat
+1 15 120 -90 80 -1 0 0 0 1 0 0 0 -1 53792.dat
+0 STEP
+0 // Under the front use the two holes nearest the middle on the ultrasound side. Push in two pins and fit the short leg of the 2×4 angle. Its long leg runs forward. Slide the 5L axle up through the cross at its tip.
+1 0 20 0 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 0 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 72 20 10 180 1 0 0 0 -1 0 0 0 -1 32140.dat
+1 71 20 -10 180 0 -1 0 1 0 0 0 0 1 32073.dat
+0 STEP
+0 // Lower a bush then the twin-hole block over the shaft, holes forward in a vertical pair. Put both black pins in from the centre side. Trial-fit the height so the sensor will clear the floor.
+1 71 20 -10 180 1 0 0 0 0 1 0 -1 0 3713.dat
+1 72 20 -40 180 0 0 1 1 0 0 0 1 0 32291.dat
+1 0 10 -30 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 10 -50 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Clip the NXT light sensor sideways onto the pins, lens down. Check that it clears the table. Suggested NXT leads from behind, left B and right C. Loop light to 3, sound to 2 and ultrasound to 4 above the wheels. The software touch option on 1 is separate.
+1 15 0 -30 200 -1 0 0 0 0 -1 0 -1 0 55969.dat

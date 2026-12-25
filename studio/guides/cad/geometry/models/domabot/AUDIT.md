@@ -1,0 +1,11 @@
+# DomaBot · 2011 NXT classroom build
+
+Use the [19-picture sequence by Damien Kee](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/). Each stage in [BUILD.md](BUILD.md) links its corresponding original pictures. The model follows picture 19, including the downward light sensor. [Kee’s PDF](https://damienkee.com/img/storage/domabot_build.pdf) confirms the instrument layout on its cover. It gives a different base on pp. 3–9 with additional pins and longer drive axles. Follow the web version’s 6L axles, double pins and 5L light post here. The printed touch bumper on pp. 10–12 and pen holder on pp. 14–15 are separate attachments.
+
+## Check before building
+
+The NXT controller, two NXT geared motors, off-road tyres, paired pulley caster, sound, ultrasonic and light sensors follow pictures 1–19. An NXT educational assortment with these sensors is needed. Verify two 3×5 angles, two grey four-pin blocks, two double pins, three 5L axles and the twin-hole sensor connector against the [parts list](INVENTORY.md). The project’s NXT+EV3 label and B/C + touch 1 profile describe a software alternative. No EV3 controller or touch switch appears in this view. The suggested NXT cabling is a convention, since the source pictures show no routing. Keep all leads clear of the caster. Flexible wires are omitted from CAD.
+
+The drive centres sit 14 studs apart. The 15-hole rear beam therefore catches the middle and inner holes per motor. Check rear fork swing, axial end play, rim depth and height of the light window by hand. The selected bush spacing, sensor tab holes, rim mould and the underside pair under the light bracket are inferred. Slide the light post before tightening if the optical window touches the floor. A direct underside view with the motors and tyres installed would settle the two underside holes and the shaft projection. This neutral pose does not establish rolling contact or load capacity.
+
+[Reproduction and offline checks](../CLASSROOM.md) · run `python -B domabot/assemble.py` and `python -B classroom.py domabot --render PATH_TO_BUILD` from the models directory. Original images and instructions remain with Damien Kee. The geometry and text are independent reconstructions. No third-party manual, artwork or model is included. No physical test.

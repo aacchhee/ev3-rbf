@@ -1,0 +1,29 @@
+{
+  "parts": {
+    "2780": "Technic Pin with Friction and Slots",
+    "32073": "Technic Axle  5",
+    "32123b": "Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced",
+    "32138": "Technic Pin  3L Double with Axlehole",
+    "32140": "Technic Beam  2 x  4 Liftarm Bent 90",
+    "32184": "Technic Cross Block 1 x 3 (Axle/Pin/Axle)",
+    "32278": "Technic Beam 15",
+    "32291": "Technic Cross Block 2 x 2 (Axle/Twin Pin)",
+    "32526": "Technic Beam  3 x  5 Bent 90",
+    "3706": "Technic Axle  6",
+    "3713": "Technic Bush with Two Flanges",
+    "4185a": "Technic Wedge Belt Wheel - Not Reinforced",
+    "43093": "Technic Axle Pin with Friction",
+    "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
+    "53787": "Electric Mindstorms NXT Motor",
+    "53788": "Electric Mindstorms NXT (Complete)",
+    "53792": "Electric Mindstorms NXT Ultrasonic Sensor",
+    "55963": "Electric Mindstorms NXT Sound Sensor",
+    "55969": "Electric Mindstorms NXT Light Sensor",
+    "55976": "Tyre 26/ 52 x 30 Off Road",
+    "56145": "Wheel Rim 20 x 30 with  6 Dual Spokes and External Ribs",
+    "6536": "Technic Cross Block 1 x 2 (Axle/Pin)"
+  },
+  "details": [
+    "steps/domabot-reference-07-detail.png"
+  ]
+}
