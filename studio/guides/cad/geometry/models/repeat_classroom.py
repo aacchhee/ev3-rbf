@@ -5,7 +5,23 @@ from pathlib import Path
 import subprocess
 import sys
 
-from classroom import MODELS, ROOT, build
+from classroom import LANG, MODELS, ROOT, build, count, stages
+
+
+def wheel_option():
+    here = ROOT / "fll-3"
+    guide = (here / "WHEELS.md").read_text(encoding="utf8")
+    for code in LANG:
+        assert guide.count("**" + code.upper() + "**") == 1, code
+    step = stages(here / "wheels.ldr")[5][1]
+    for (number, colour), quantity in count(step).items():
+        assert f"{quantity} × `{number}` ({colour})" in guide, number
+    for view in ("reference", "rear-reference", "underside-reference", "step-06", "step-06-detail"):
+        picture = here / f"wheels-{view}.png"
+        assert f"({picture.name})" in guide
+        image = picture.read_bytes()
+        assert image.startswith(b"\x89PNG\r\n\x1a\n") and image.endswith(b"IEND\xaeB`\x82")
+        assert b"FLLCasts" in image and b"/materials/3-easybot" in image and b"LDraw.org" in image
 
 
 def snapshot(folder):
@@ -15,6 +31,8 @@ def snapshot(folder):
     files.extend(here.glob("*.png"))
     if folder == "explor3r":
         files.extend(here / name for name in ("colour.ldr", "COLOUR.md", "colour.yml"))
+    if folder == "fll-3":
+        files.append(here / "wheels.ldr")
     files.extend((here / "steps").glob("*.png"))
     return {p: sha256(p.read_bytes()).digest() for p in files}
 
@@ -38,6 +56,21 @@ def main():
             colour = [sys.executable, "-B", str(ROOT / d / "colour.py")]
             subprocess.run(colour + ([str(args.render.resolve())] if args.render else []), check=True)
             subprocess.run(colour + ["--check"], check=True)
+        if d == "fll-3":
+            if args.render:
+                subprocess.run([sys.executable, "-B", str(ROOT / d / "wheels.py"),
+                                str(args.render.resolve())], check=True)
+            wheel_option()
+        for name in ("check_fit.py", "check.py"):
+            if (ROOT / d / name).is_file():
+                subprocess.run([sys.executable, "-B", name], cwd=ROOT / d, check=True)
+        if d == "egg-decorator" and args.render:
+            subprocess.run(["node", str(ROOT / "classroom_gears.cjs"),
+                            str(args.render.resolve())], check=True)
+        if d.startswith("mindcub3r") and args.render:
+            edition = "45544" if d.endswith("/45544") else "home"
+            subprocess.run(["node", str(ROOT / "mindcub3r" / "check-cube.cjs"),
+                            str(args.render.resolve()), edition, "56"], check=True)
         build(d, None, True)
         print(d, "checked", flush=True)
     for d in folders:

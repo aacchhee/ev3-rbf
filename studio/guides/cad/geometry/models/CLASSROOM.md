@@ -18,7 +18,7 @@ The ten designs below have eleven manuals. MINDCUB3R has a separate build for ea
 | [Telegraph and Printer](telegraph/BUILD.md) | Key, feed and pen carriage | [View](telegraph/telegraph-reference.png) | [LDraw](telegraph/model.ldr) | [Parts](telegraph/INVENTORY.md) | [Notes](telegraph/AUDIT.md) |
 | [LuuMa EV3](luuma/BUILD.md) | Wheeled core, lid and switch | [View](luuma/luuma-reference.png) | [LDraw](luuma/model.ldr) | [Parts](luuma/INVENTORY.md) | [Notes](luuma/AUDIT.md) |
 | [Egg Decorator](egg-decorator/BUILD.md) | Egg cups, spindle and pen arm | [View](egg-decorator/egg-decorator-reference.png) | [LDraw](egg-decorator/model.ldr) | [Parts](egg-decorator/INVENTORY.md) | [Notes](egg-decorator/AUDIT.md) |
-| [EasyBot](fll-3/BUILD.md) | Material 3, proposed rear wheel mount | [View](fll-3/fll-3-reference.png) | [LDraw](fll-3/model.ldr) | [Parts](fll-3/INVENTORY.md) | [Notes](fll-3/AUDIT.md) |
+| [EasyBot](fll-3/BUILD.md) | Material 3, caster and [45544 wheel option](fll-3/WHEELS.md) | [View](fll-3/fll-3-reference.png) | [LDraw](fll-3/model.ldr) | [Parts](fll-3/INVENTORY.md) | [Notes](fll-3/AUDIT.md) |
 
 ## Reading a drawing
 
@@ -42,9 +42,41 @@ Edit the model generator to revise placements and captions together. The stage l
 
 ## Check repeatability
 
-In a clean worktree, run `python -B repeat_classroom.py --render /path/to/scratch` from this directory. This regenerates the files **in place** and compares their bytes with the versions on disk at startup. Pass space-separated model folder names to check a subset. Omit `--render` to reuse the existing pictures. The full check covers the EXPLOR3R colour attachment as well. For the stationary puzzle gauge, run the additional commands in the two MINDCUB3R notes.
+In a clean worktree, run `python -B repeat_classroom.py --render /path/to/scratch` from this directory. This regenerates the files **in place** and compares their bytes with the versions on disk at startup. Pass space-separated model folder names to check a subset. Omit `--render` to reuse the existing pictures. The comparison includes EXPLOR3R’s colour attachment and the second set of EasyBot wheels. The generators and the local `check.py` or `check_fit.py` scripts also verify selected joints and movement. The render run checks a 56 mm gauge in both MINDCUB3R editions. See the edition notes for an oversize control.
 
 Run `python -B classroom_axes.py` to screen standard pin and axle centre lines in every LDraw file. It catches coincident shafts and interior crossings within one LDraw unit, ignoring the final unit at each end. The part list is in the script. A pass leaves the diameters, moulded connectors, engagement depth, support and moving clearance to check.
+
+## Mechanical checks
+
+These checks run offline. Each model’s notes identify the measured parts, assumed dimensions and limits. Run a single check from this directory or use the full comparison above. A nominal contact or a clear path in a sample does not establish traction, stiffness, friction or safe motor limits.
+
+| Model | Command | What to inspect |
+|---|---|---|
+| EasyBot | `python -B fll-3/check_fit.py` | Two wheel sets, caster sweep and support |
+| DomaBot | `python -B domabot/check_fit.py` | Caster, axle seating and ground clearance |
+| EXPLOR3R | `python -B explor3r/check_fit.py` | Bumper contact, mount and colour variant |
+| BALANC3R | `python -B balanc3r/check_fit.py` | Pitch clearance, stops and gyro |
+| Telegraph and Printer | `python -B telegraph/check.py` | Roller contact, carriage and pen |
+| LuuMa | `python -B luuma/check.py` | Hatch links, switch, wheels and supports |
+| MINDCUB3R | `python -B mindcub3r/check_fit.py` | Both editions, tray, return links, pressure bar and scanner |
+| Egg Decorator | `python -B egg-decorator/assemble.py` | Clamp, spindle and gearing |
+| SH3LL Game | `python -B sh3ll-game/assemble.py` | Opposed jaws, shaft and paddle positions |
+| EL3CTRIC GUITAR | `python -B el3ctric-guitar/assemble.py` | Slider, lever and stand |
+
+The last three commands also regenerate the corresponding model. For the five alternate wheel views use `python -B fll-3/wheels.py /path/to/scratch` after the EasyBot generator.
+
+### Gear tooth clearance
+
+After rendering Egg Decorator, run `node classroom_gears.cjs /path/to/scratch`. Its cached library contains all four gear shapes used in these four pair tests. The render replay includes this check. The script projects the triangles of the two facing surfaces onto a common grid, one pair at a time. At each sampled angle it measures the smallest space along the separation axis. Read the results in LDraw units (1 LDU = 0.4 mm). Local tests in each model cover the actual shaft positions.
+
+| Pair | Samples | Starting gap | Smallest sampled gap |
+|---|---:|---:|---:|
+| 36T and 12T on parallel shafts | 21 | 0.093 | −0.179 |
+| 20T and 12T on parallel shafts | 21 | 0.093 | −0.157 |
+| Scanner 36T and tan bevel | 41 | 1.100 | 0.311 |
+| Pen lift bevels | 7 | 0.117 | 0.002 |
+
+The parallel shafts use nominal LEGO hole spacing and a half-tooth offset on the 12T gears. Negative values indicate slight overlap of the faceted library surfaces at intermediate angles. The largest is about 0.072 mm. A static motor housing depicts a fixed rotor. Index the real shaft to its socket and check for binding through the stroke. The very small positive bevel gaps are not tolerance margins. Real engagement and backlash need a trial assembly.
 
 ## Attribution
 
