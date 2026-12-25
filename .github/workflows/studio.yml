@@ -61,3 +61,17 @@ jobs:
           name: BrickStudio-Android
           path: android/build/outputs/apk/debug/*.apk
           if-no-files-found: error
+      - name: Open the editor and compile a chime in an Android emulator
+        shell: bash
+        run: |
+          set -euo pipefail
+          image="system-images;android-35;google_apis;x86_64"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "$image" > /dev/null
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd -n studio -k "$image" --device pixel_tablet
+          sudo setfacl -m "u:$USER:rw" /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -avd studio -no-window -no-snapshot -no-audio -gpu swiftshader_indirect -no-boot-anim -no-metrics > /tmp/emulator.log 2>&1 &
+          trap 'adb -e emu kill || true' EXIT
+          timeout 180 bash -c 'until adb -e shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done' || { tail -60 /tmp/emulator.log; exit 1; }
+          test "$(adb -e shell getprop ro.kernel.qemu | tr -d '\r')" = 1
+          adb -e shell input keyevent 82
+          gradle -p android --no-daemon connectedDebugAndroidTest
