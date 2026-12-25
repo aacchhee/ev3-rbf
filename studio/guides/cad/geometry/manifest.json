@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "library_sha256": "5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241",
+  "views": 315,
+  "parts": 640,
+  "json_sha256": "a57dd9c7d137f7f4b49799fba75cb974660831b3051dd6716519953c12a3d594",
+  "extracted": {
+    "cad.json": "dcb26bf4c607d0ebb58ba67f38519657a6aadbc76901100eb50e1014149a6445",
+    "cad-credits.json": "f0fd834426008857434e0bdcc89274298e25257580d80d796cae38fafa0215d3",
+    "animals-cad.json": "3991daa13728d49ebfdee04db5529257f1d0c92cf99943a2b7f440dbda31f0b5",
+    "animals-cad-credits.json": "bee07e38769f3c1612c8ffb7b959e12038a9aeb768259351faba499a04176ae2",
+    "bases-cad.json": "57ce58296778f5aa49132a7f56955d09b3132d346334fe19d984aa6ca0b50e83",
+    "bases-cad-credits.json": "3e129b7b112060199a32b4ada84359222c406e0681c5ac781a35233adc463b28",
+    "drive-cad.json": "29b01a826e05b107e67d0679cff761087493fd6cb500a1fa9da85851be4e87e4",
+    "drive-cad-credits.json": "ec2208d8b43a194950effc363a2819990c2a8fd3a0d97d232e2ebc05ea941d42",
+    "droid-cad.json": "d45a4060567489a0d75f858e1a13f399146cb46578ad7d569d52ac1ef846e4d4",
+    "droid-cad-credits.json": "f7ceb785e19a86e22572c85b735b27a7e3bfe43ea17e67a3064b15d3131c973d",
+    "nxt-cad.json": "d9c6698d0212bc97cbb3e939bf051abe06e984bc9b3735ce5153f2079e498d9c",
+    "nxt-cad-credits.json": "497fec21872338538c4a5e0bfe0c6def47c7f3cd286aa8fef5dfdd7d5c73ce55",
+    "sumo-cad.json": "8a07d144b124bbef6e5027be6d2fbd62de31111dde06e617d3ffb1b24605f3dd",
+    "sumo-cad-credits.json": "705651f5630744682ea4687e2dc7556d9f05c5ffb17d50dab6dd2fba0dfea169",
+    "geometry.json": "6bbe5e70f2bddd362f0f0b46c6b15a3f9a792e4073a053e697eb8bd09e63d8d6",
+    "views.json": "59ab030881cd3b87fca396a99dd24824d4d8b0b0e5278a5015dfbf18b216815f",
+    "notices.json": "06c5730e0f6bfccd5918ace1d46b4c357002ede4d361d2b880e568e89474cff4",
+    "drive-steps.json": "348567fa11b5544058e42eeb60401bbf924b4d230011f90edbba6f54f49b84f4",
+    "plates.json": "20940aea12f4b12c8096d964109d4df4db3c76fbe012bf46b4d9f837513731d1",
+    "step-parts.json": "5deb0b2af81841522e020e0c93e0ca4fb4d1c88b106f96e4ec337ed3d84bb238",
+    "trays.json": "32e66039eec30d03f1e115dcdead46ad6de14133a3878c19dfbc5a3c78787892",
+    "cameras.json": "00452d454ede48775b68ef6b3dc993c57969744bf940bd8ba7157b970cda17cb",
+    "order.json": "4aef4a90c26d6825a3fdb99d686a13e1529f789c107604b4b21295005c4fb38f",
+    "pages.json": "5a83492c2b96118a704a3b92492ae5ba61a8428e630393e56569f1a5b1801499"
+  },
+  "files": {
+    "CAreadme.txt": "c67a824bdab18e646337b5b26f7f039c84b0be71273c0c878e2749e648820497",
+    "CAlicense.txt": "487265d3a122b2e54e460954cd2eca34ac2e545bcb1b2ac23cbda2a27e49a6c2",
+    "CAlicense4.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "AUTHORS.md": "2538801e1158eddd3b8911a42c16a60e4d2ab0136d0eaf98e41638e54de4a93c",
+    "geometry.json.xz": "7341486eb30dedf84e1f5bfc0ce437ab80e9122c68961e1efba6beddeb0bf304"
+  },
+  "originals": {
+    "discovery.lxf": "4d1126bc182790eb426ed2b62e5dee7e0b3f336173228f0f0cbf8f4071b40eef",
+    "enterprise.lxf": "ab0214eb6ac32cc4d64e0ab34d467e27dbddf71d6842347b60d4c60cd060fc0f",
+    "ev3lessons-compact-bot.lxf": "6917a0d711539021141568bffd9074a55a1b764d34868474ec6859e4d81f5ea5",
+    "ev3lessons-cyberbot.lxf": "7c7ddd504d8720c3f0003bfa37701b64d4e8232d12990792b333bb411a065a1c",
+    "ev3lessons-endeavour.lxf": "33e96c36badee57228b3426b07c887f081f44f866e5be3ee7975b9a87c35321f",
+    "ev3lessons-flipper-sumo.lxf": "07e25135cf7680b9e4682387d4bb4ef2c4cc36e7228e42222c728d03ff6e2009",
+    "ev3lessons-four-wheel-sumo.lxf": "dda887f39aa139eb45f073399d44ff6f5ffb80b10af0657013cdc8474c16c581",
+    "ev3lessons-nxt-camp-bot.lxf": "a343b0573f8825fd8c68746d6623590c195e3d9ce4e75911cb8bb8bc6ca92c55",
+    "ev3lessons-nxtbot.lxf": "98f1fbbb5b45d7e4cf4b200a035d59c50dc8be4c8cf414a60d186d967d1c9c3d",
+    "ev3lessons-triple-torque.lxf": "43b29e57ca5f2a12842629f9aa2c716c4781f9b8c25e929cdb3e34f2715a9710",
+    "qabase-droidbot-2.lxf": "02390cb4fe791bc1c9b69282504f589c57889f14a374c095314d746bb47c5565"
+  }
+}
