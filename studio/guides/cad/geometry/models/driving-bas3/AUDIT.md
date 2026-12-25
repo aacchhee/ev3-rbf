@@ -1,0 +1,34 @@
+# Driving Bas3
+
+Start with Ahmad Sahar’s [design](https://ev3lessons.com/en/RobotDesigns.html#panel6), [picture](https://ev3lessons.com/RobotDesigns/images/DrivingBas3.jpg) and [original photo manual](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf). Check [page 89](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=89) for the bare drive chassis and [pages 129–132](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=129) for the completed EV3 Home robot with the lifting fork.
+
+Original PDF SHA-256 `fa9e60004398c8cfa2ab9c72e1069d5c58d6b85edc1c1ac02fc6de871b8dc2b5`.
+
+## Build from loose parts
+
+The numbers count the cover as page 1. Start with two bare EV3 large motors and the loose beams, connectors and axles in the photos. No assembled base is required.
+
+1. [Pages 2–18](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=2). Pin the long bent black beam to the first motor above the red hub. Fit the grey cross axle and red sleeve. Add the dark wheel axle, its black outside support and the lower bent outrigger with a short outward-facing axle at the tip.
+2. [Pages 19–27](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=19). Stand a light grey five-by-seven frame on its long edge. Put black pins in the second and sixth positions along the top. Fit blue axle pins and red right-angle connectors at the bottom corners. Attach the frame to the first side and fit the short central axle in the red sleeve.
+3. [Pages 28–44](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=28). Build the opposite motor side as a mirror image, keeping both motor sockets at the back. Join its red sleeve to the central axle and press the second side against the frame. Check that the front outriggers and both drive axles point outwards.
+4. [Pages 45–59](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=45). Turn the chassis over. Secure the underside frame with four red pins. Fit the small grey rollers in their forks under the long black rear beam. Add the two red brackets, with blue pins into the beam and black pins towards the motor housings. Attach the beam below the motor sockets.
+5. [Pages 60–67](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=60). Fit the upper red connectors and black L-beams above the motor sockets. Press the EV3 onto the front and rear supports, screen facing up and lettered motor sockets facing the front.
+6. [Pages 68–89](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=68). Pin each tall black brace to the EV3 and the motor side. Fit both black rims and tyres with the spoke faces outwards. Add the white pointers on the hub ends. Follow the leads to B and C, keeping the wheels clear.
+7. [Pages 90–106](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=90). Fit the first black knob gear to the medium motor. Pass the axle through its raised lugs and add the red side connectors. Join a red split block and its centre lug with a vertical grey axle. Put both black pins on the motor side of the pivot. Fit the first black T-beam and outer L-beam.
+8. [Pages 107–120](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=107). Pass the short grey shaft through the side support and fit its yellow spacer and red sleeve. Join the longer black shaft and perpendicular knob gear. Build the mirror pivot and close the other side with its T-beam, L-beam and second yellow spacer.
+9. [Pages 121–126](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=121). Join equal grey axles in the red straight connector to make the tip crossbar. Fit it between the two long bent black arms. Slide their short ends onto the lift shaft outside the yellow spacers.
+10. [Pages 127–132](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=127). Attach the lead to the medium motor before sliding it into the upright frame. Fit the two red locking pins from opposite sides. Compare their position with [the close-up on page 131](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=131).
+
+## What to compare
+
+Check all fourteen blue 43093 pins. The cross ends seat in the outer bent beams, the red 6536 elbows on page 24, the red rear brackets on pages 55 and 62, and the tips of the black uprights on page 69. The round ends go through the receiving holes. The elbows face up to meet the long blue pins through the side beams on [page 26](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=26).
+
+The 128 placements show the fork in a single intermediate position. Check the paired red sleeves on page 44, rear wheel brackets on page 59, raised motor lugs on page 97 and yellow spacers on page 120. The fork angle, pointer orientation, shaft lengths concealed inside sleeves, engagement of the knob gears, and pins hidden behind the red pivots are estimates. The scene does not establish backlash or freedom of movement.
+
+## Check the reconstruction
+
+Open [model.ldr](model.ldr) with an LDraw viewer and the official [parts library](https://library.ldraw.org/). To recreate the placement list, run `python -B assemble.py` in this folder with Python 3.11 or newer. [The generator](assemble.py) uses 20 LDraw units per stud. The drive axle midpoint is the origin, +Z points towards the fork and +Y points down. Each line beginning with 1 places one library part. The generator rejects duplicate placements and checks the rotation determinant.
+
+This is a photographic reconstruction by Brick Studio. It has been compared with the source in rendered views only. It has no physical assembly test or full interference analysis. Use the source photos for cable routing. Flexible cables, their plugs and internal mechanisms are omitted.
+
+© 2020 EV3Lessons.com. Original design and photographs by Ahmad Sahar, Tomafuwi Productions. Brick Studio's adapted placements and notes are shared under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). LDraw part files are referenced by name and retain their [own credits and terms](https://library.ldraw.org/).
