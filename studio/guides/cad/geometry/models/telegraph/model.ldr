@@ -1,0 +1,388 @@
+0 Telegraph and Printer
+0 Name: model.ldr
+0 Author: Brick Studio
+0 Design by Jason Allemann, JK Brickworks. Independent study. See AUDIT.md.
+0 https://jkbrickworks.com/telegraph-machine-and-printer/
+0 // Stand two 9L posts 24 pitches apart. From the outside put the long pins in hole 1 (bottom), axle pins in 3 and 7 and black pins in 4 and 9. Mirror the bent rails inwards, long ends pointing back. Check the 12-pitch opening.
+1 0 240 -80 0 0 1 0 0 0 1 1 0 0 40490.dat
+1 1 220 0 0 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 230 -40 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 230 -60 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 230 -160 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 220 40 0 0 1 0 -1 0 0 0 0 1 32009.dat
+1 0 220 -200 0 0 -1 0 1 0 0 0 0 1 32009.dat
+1 0 220 -60 0 0 1 0 -1 0 0 0 0 1 32526.dat
+1 0 210 -60 40 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 210 -60 80 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 200 -60 0 0 1 0 1 0 0 0 0 -1 32009.dat
+1 0 -240 -80 0 0 1 0 0 0 1 1 0 0 40490.dat
+1 1 -220 0 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -230 -40 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -230 -120 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -230 -60 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -230 -160 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -220 40 0 0 1 0 -1 0 0 0 0 1 32009.dat
+1 0 -220 -200 0 0 -1 0 1 0 0 0 0 1 32009.dat
+1 0 -220 -60 0 0 1 0 -1 0 0 0 0 1 32526.dat
+1 0 -210 -60 40 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -210 -60 80 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -200 -60 0 0 1 0 1 0 0 0 0 -1 32009.dat
+0 STEP
+0 // Pin each 5 × 7 frame flat between the rails with its long sides pointing forward. Use blue pins in holes 2 and 4 from the back through both side walls. Feed the outer axles through post hole 2. Seat a tyre on each hub and slide both in from inside. Leave a narrow gap at the bearings.
+1 71 140 -60 140 1 0 0 0 1 0 0 0 1 64179.dat
+1 1 200 -60 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 80 -60 100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 200 -60 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 80 -60 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 80 -60 180 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 220 -60 120 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 210 -20 0 -1 0 0 0 1 0 0 0 -1 44294.dat
+1 14 185 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 0 160 -20 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 160 -20 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 71 -140 -60 140 1 0 0 0 1 0 0 0 1 64179.dat
+1 1 -200 -60 100 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -80 -60 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -200 -60 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -80 -60 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -80 -60 180 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -220 -60 120 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -200 -20 0 -1 0 0 0 1 0 0 0 -1 3706.dat
+1 14 -185 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 0 -160 -20 0 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -160 -20 0 0 0 -1 0 1 0 1 0 0 44309.dat
+0 STEP
+0 // Join each outer shaft to a 6L axle with a straight red No. 2 socket. Thread the bent bearings from the centre, hole 3 from the short tip. Slip the red sleeve between the shafts. Align the three grey blocks across the middle and squeeze the halves together. Check the wheels turn as a pair.
+1 4 120 -20 0 0 0 -1 0 1 0 1 0 0 32034.dat
+1 0 60 -20 0 -1 0 0 0 1 0 0 0 -1 3706.dat
+1 14 95 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 14 45 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 0 80 40 0 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 0 60 -60 0 0 1 0 1 0 0 0 0 -1 32009.dat
+1 1 70 20 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 20 -60 120 0 1 0 -1 0 0 0 0 1 32316.dat
+1 4 -120 -20 0 0 0 -1 0 1 0 1 0 0 32034.dat
+1 0 -60 -20 0 -1 0 0 0 1 0 0 0 -1 3706.dat
+1 14 -95 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 14 -45 -20 0 0 0 -1 0 1 0 1 0 0 4265c.dat
+1 0 -80 40 0 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 0 -60 -60 0 0 1 0 1 0 0 0 0 -1 32009.dat
+1 1 -70 20 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -20 -60 120 0 1 0 -1 0 0 0 0 1 32316.dat
+1 4 0 -20 0 0 0 -1 0 1 0 1 0 0 59443.dat
+1 71 40 -60 120 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 71 0 -60 120 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 71 -40 -60 120 0 0 -1 -1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Make a stepped foot with 3L, 9L and red 11L beams, holes vertical. Snap the lower grey block into the ends of the 3L and the upper blocks into holes 1, 3, 7 and 9 of the 9L. Pin the red ends up under the frames. Check all three beams share a centre.
+1 0 0 40 200 0 0 1 0 -1 0 1 0 0 32523.dat
+1 0 0 0 200 0 0 1 0 -1 0 1 0 0 40490.dat
+1 4 0 -40 200 0 0 1 0 -1 0 1 0 0 32525.dat
+1 71 0 20 200 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 71 60 -20 200 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 71 -60 -20 200 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 0 100 -50 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -50 200 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Pin two long fingers to holes 8 and 9 of each 9L rail with the short bends descending. Put the 36-tooth gear on the left feed axle. Fit the 12-tooth gear above it in post hole 5 on the 4L stop axle. Their centres must be three holes apart.
+1 0 60 -60 180 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 70 -60 240 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 70 -60 260 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -60 -60 180 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 -70 -60 240 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -70 -60 260 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 260 -20 0 0 0 -1 0 1 0 1 0 0 32498.dat
+1 72 270 -80 0 -1 0 0 0 1 0 0 0 -1 87083.dat
+1 0 260 -80 0 0 0 -1 0 1 0 1 0 0 32270.dat
+0 STEP
+0 // Fit the grey T blocks behind the upper bends. Join the two red 11L beams with the black 9L across their inner ends. Put the 5L stiffener on the left. Pin the vertical red beam at the left end and over the pinion axle. Check the crossbar stays level.
+1 71 240 -220 -60 0 0 -1 0 1 0 1 0 0 63869.dat
+1 0 230 -200 -60 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 240 -220 -50 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 140 -220 -40 0 0 -1 1 0 0 0 -1 0 32525.dat
+1 0 40 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 80 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 71 -240 -220 -60 0 0 -1 0 1 0 1 0 0 63869.dat
+1 0 -230 -200 -60 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -240 -220 -50 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 -140 -220 -40 0 0 -1 1 0 0 0 -1 0 32525.dat
+1 0 -40 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -80 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 0 -220 -20 0 0 -1 1 0 0 0 -1 0 40490.dat
+1 0 200 -220 -20 0 0 -1 1 0 0 0 -1 0 32316.dat
+1 0 180 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 220 -220 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 4 260 -240 0 0 0 -1 0 1 0 1 0 0 42003.dat
+1 4 280 -180 0 0 1 0 0 0 1 1 0 0 32525.dat
+1 1 280 -240 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 290 -260 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 280 -220 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 260 -120 0 -1 0 0 0 -1 0 0 0 1 87082.dat
+0 STEP
+0 // Push the large feed motor onto the pinion shaft from the left, socket up. Engage its two rear lugs with the red stay. Check the gears roll freely and the connector faces away from the paper.
+1 15 320 -80 0 1 0 0 0 0 1 0 -1 0 95658.dat
+1 0 230 -140 0 -1 0 0 0 1 0 0 0 -1 2780.dat
+0 STEP
+0 // Build the upper roller separately. Put a stopped 4L through the last hole of each 5L arm, then a yellow spacer, wheel and red socket. Point the arms toward the paper entry. Do the two hubs face out?
+1 0 200 -114 42.530012 0 1 0 -0.93675 0 0.35 0.35 0 0.93675 32316.dat
+1 72 170 -128 5.060024 1 0 0 0 0.93675 0.35 0 -0.35 0.93675 87083.dat
+1 14 185 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 4265c.dat
+1 0 160 -128 5.060024 0 0 1 -0.35 0.93675 0 -0.93675 -0.35 0 56145.dat
+1 0 160 -128 5.060024 0 0 1 -0.35 0.93675 0 -0.93675 -0.35 0 44309.dat
+1 4 120 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 32034.dat
+1 0 -200 -114 42.530012 0 1 0 -0.93675 0 0.35 0.35 0 0.93675 32316.dat
+1 72 -170 -128 5.060024 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 87083.dat
+1 14 -185 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 4265c.dat
+1 0 -160 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 56145.dat
+1 0 -160 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 44309.dat
+1 4 -120 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 32034.dat
+0 STEP
+0 // Link the wheels with two 5L axles and a middle socket. Slide the L beams over the shafts with their toes up. Tie the long ends with 6L and 7L axles, grey sleeves and end bushes. Line up both free ends of the arms at the pivots before pressing in the tan pins.
+1 71 60 -128 5.060024 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 32073.dat
+1 0 40 -107 61.265006 0 -1 0 -0.93675 0 -0.35 0.35 0 -0.93675 32526.dat
+1 0 60 -114 42.530012 0 1 0 -0.93675 0 0.35 0.35 0 0.93675 32523.dat
+1 0 50 -114 42.530012 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 2780.dat
+1 71 90 -107 61.265006 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 62462.dat
+1 4 120 -107 61.265006 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 3713.dat
+1 71 -60 -128 5.060024 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 32073.dat
+1 0 -40 -107 61.265006 0 -1 0 -0.93675 0 -0.35 0.35 0 -0.93675 32526.dat
+1 0 -60 -114 42.530012 0 1 0 -0.93675 0 0.35 0.35 0 0.93675 32523.dat
+1 0 -50 -114 42.530012 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 2780.dat
+1 71 -90 -107 61.265006 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 62462.dat
+1 4 -120 -107 61.265006 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 3713.dat
+1 4 0 -128 5.060024 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 32034.dat
+1 0 -70 -107 61.265006 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 3706.dat
+1 71 60 -107 61.265006 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 44294.dat
+1 4 -10 -107 61.265006 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 59443.dat
+1 0 20 -172.469988 0.32503 0 1 0 0.35 0 0.93675 0.93675 0 -0.35 60483.dat
+1 0 0 -172.469988 0.32503 0 1 0 0.35 0 0.93675 0.93675 0 -0.35 60483.dat
+1 0 -20 -172.469988 0.32503 0 1 0 0.35 0 0.93675 0.93675 0 -0.35 60483.dat
+1 1 -30 -172.469988 0.32503 1 0 0 0 0.93675 0.35 0 -0.35 0.93675 43093.dat
+1 71 0 -153.734994 -6.67497 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 32073.dat
+1 0 30 -172.469988 0.32503 -1 0 0 0 0.93675 -0.35 0 -0.35 -0.93675 2780.dat
+1 4 20 -107 61.265006 0 0 -1 0.35 0.93675 0 0.93675 -0.35 0 3713.dat
+0 STEP
+0 // Seat the tan pivots at the top of both small L supports. The upper and lower rollers should meet above the feed axis. Check by drawing paper through by hand. The exact rest angle depends on tyre compression.
+1 19 220 -100 80 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 19 -220 -100 80 1 0 0 0 1 0 0 0 1 32556.dat
+0 STEP
+0 // Build the bed upside down. Pin the T at the middle of the 15L. Overlap the two bent extensions by four holes. Fit red cross blocks at the ends, bores vertical. Run an 8L stop axle between the angled red sockets. Check for equal overhang.
+1 0 0 -60 -100 0 0 -1 1 0 0 0 -1 0 32278.dat
+1 0 0 -20 -120 -1 0 0 0 0 -1 0 -1 0 60484.dat
+1 0 20 -60 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -20 -60 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 80 -60 -120 0 0 1 -1 0 0 0 -1 0 32271.dat
+1 0 140 -60 -80 0 0 -1 1 0 0 0 -1 0 32316.dat
+1 1 100 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 120 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 140 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 4 180 -60 -100 0 -1 0 -1 0 0 0 0 -1 42003.dat
+1 4 200 -60 -140 0 1 0 -1 0 0 0 0 1 6536.dat
+1 0 180 -60 -90 0 0 1 0 -1 0 1 0 0 2780.dat
+1 4 60 -60 -60 1 0 0 0 -1 0 0 0 -1 32192.dat
+1 1 60 -60 -90 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 -80 -60 -120 0 0 -1 -1 0 0 0 1 0 32271.dat
+1 0 -140 -60 -80 0 0 -1 1 0 0 0 -1 0 32316.dat
+1 1 -100 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -120 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -140 -60 -100 0 0 1 0 -1 0 1 0 0 6558.dat
+1 4 -180 -60 -100 0 1 0 -1 0 0 0 0 1 42003.dat
+1 4 -200 -60 -140 0 1 0 -1 0 0 0 0 1 6536.dat
+1 0 -180 -60 -90 0 0 1 0 -1 0 1 0 0 2780.dat
+1 4 -60 -60 -60 1 0 0 0 -1 0 0 0 -1 32192.dat
+1 1 -60 -60 -90 0 0 1 0 -1 0 1 0 0 43093.dat
+1 72 10 -60 -60 1 0 0 0 1 0 0 0 1 55013.dat
+1 4 80 -60 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Face the colour lens up at the centre of the sheet. Trap its two base holes between the red block and a 3 × 5 L. Point both blade guides rearwards with the smooth edge up. Slide a half sheet over the lens to check the path.
+1 4 60 -50 -110 -1 0 0 0 -1 0 0 0 1 98568p02.dat
+1 1 200 -50 -100 0 -1 0 -1 0 0 0 0 -1 43093.dat
+1 1 200 -50 -140 0 -1 0 -1 0 0 0 0 -1 43093.dat
+1 4 -60 -50 -110 -1 0 0 0 -1 0 0 0 1 98568p02.dat
+1 1 -200 -50 -100 0 -1 0 -1 0 0 0 0 -1 43093.dat
+1 1 -200 -50 -140 0 -1 0 -1 0 0 0 0 -1 43093.dat
+1 15 0 0 -140 -1 0 0 0 0 1 0 1 0 95650.dat
+1 4 20 0 -140 0 0 1 0 1 0 -1 0 0 42003.dat
+1 0 -20 20 -140 1 0 0 0 0 -1 0 1 0 32526.dat
+1 1 0 20 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 -20 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 10 0 -140 -1 0 0 0 1 0 0 0 -1 32062.dat
+0 STEP
+0 // Turn the bed upright. Stand both 5 × 11 frames on edge along the paper path, hole rows below the outer blocks. Pin the elbows from outside and lock the front feet to the lower rails. Check that the colour lens is level with the guide.
+1 71 200 0 -140 0 -1 0 1 0 0 0 0 1 64178.dat
+1 0 220 -40 -200 0 1 0 0 0 1 1 0 0 32009.dat
+1 0 240 -200 -220 0 1 0 -1 0 0 0 0 1 41239.dat
+1 1 230 -200 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 210 -140 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 210 -160 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 220 40 -160 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 220 40 -80 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 0 200 -200 -200 0 1 0 0 0 1 1 0 0 32271.dat
+1 0 210 -80 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 210 -180 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 -200 0 -140 0 -1 0 1 0 0 0 0 1 64178.dat
+1 0 -220 -40 -200 0 1 0 0 0 1 1 0 0 32009.dat
+1 0 -240 -200 -220 0 1 0 -1 0 0 0 0 1 41239.dat
+1 1 -230 -200 -200 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -210 -140 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -210 -160 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 -220 40 -160 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -220 40 -80 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 -200 -200 -200 0 1 0 0 0 1 1 0 0 32271.dat
+1 0 -210 -80 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -210 -180 -200 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Build the lift with the medium motor socket facing back. Insert the 4L axle, worm and grey end bearing. Pass the 8L shaft sideways through the 24-tooth gear two pitches above the worm. Check mesh with a slow hand turn before closing the outer brace.
+1 15 280 -40 -210 1 0 0 0 -1 0 0 0 -1 99455.dat
+1 72 280 -40 -190 0 0 1 0 -1 0 1 0 0 87083.dat
+1 71 280 -40 -180 1 0 0 0 1 0 0 0 1 4716.dat
+1 71 280 -40 -150 -1 0 0 0 0 1 0 1 0 87082.dat
+1 72 280 -80 -180 0 0 -1 0 1 0 1 0 0 3648.dat
+1 72 260 -80 -180 1 0 0 0 1 0 0 0 1 55013.dat
+1 0 320 -80 -240 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 320 -20 -280 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 310 -20 -220 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 310 -80 -240 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 310 -80 -280 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 240 -80 -240 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 240 -20 -220 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 250 -20 -220 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 250 -80 -240 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 250 -80 -280 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 300 -20 -150 0 -1 0 0 0 -1 1 0 0 60483.dat
+1 71 320 -20 -150 -1 0 0 0 1 0 0 0 -1 4519.dat
+0 STEP
+0 // Mount the lift outside the left frame. Join the long transverse shafts above the blades with a red sleeve. Use a red crank on each side with both free eyes above the shaft. Check the cranks are parallel before attaching the carriage.
+1 4 -20 -80 -180 0 0 -1 0 1 0 1 0 0 59443.dat
+1 71 70 -80 -180 -1 0 0 0 1 0 0 0 -1 60485.dat
+1 72 -100 -80 -180 -1 0 0 0 1 0 0 0 -1 55013.dat
+1 4 140 -80 -180 0 0 -1 0 1 0 1 0 0 32034.dat
+1 4 180 -100 -180 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 0 210 -100 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 210 -120 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 210 -180 -160 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 180 -100 -170 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 180 -120 -170 0 0 1 0 -1 0 1 0 0 2780.dat
+1 4 -180 -100 -180 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 4 -160 -80 -180 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 -210 -100 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -210 -120 -200 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -200 -180 -160 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -180 -100 -170 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -180 -120 -170 0 0 1 0 -1 0 1 0 0 2780.dat
+0 STEP
+0 // Start the carriage with the rear 13L beam, holes facing you. Pin the 5L and 7L extensions behind it. Use L brackets and grey four-pin blocks at both ends to support the lower 15L. Check that the bottom beam is parallel and its holes face up.
+1 0 0 -180 -160 0 0 -1 1 0 0 0 -1 0 41239.dat
+1 0 120 -180 -180 0 0 -1 1 0 0 0 -1 0 32524.dat
+1 0 -140 -180 -180 0 0 -1 1 0 0 0 -1 0 32316.dat
+1 1 100 -180 -160 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 120 -180 -160 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 160 -120 -160 -1 0 0 0 0 -1 0 -1 0 32140.dat
+1 1 160 -120 -150 0 0 1 0 -1 0 1 0 0 43093.dat
+1 4 160 -120 -140 0 1 0 0 0 1 1 0 0 6536.dat
+1 0 140 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -140 -140 0 0 1 0 -1 0 1 0 0 32316.dat
+1 0 60 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 180 -180 -160 0 -1 0 1 0 0 0 0 1 48989.dat
+1 0 220 -180 -140 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 71 160 -170 -200 0 0 -1 0 1 0 1 0 0 32138.dat
+1 1 -100 -180 -160 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -120 -180 -160 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 -160 -120 -160 1 0 0 0 0 -1 0 1 0 32140.dat
+1 1 -160 -120 -150 0 0 1 0 -1 0 1 0 0 43093.dat
+1 4 -160 -120 -140 0 -1 0 0 0 -1 1 0 0 6536.dat
+1 0 -140 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -140 -140 0 0 1 0 -1 0 1 0 0 32316.dat
+1 0 -60 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 -130 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -180 -180 -160 0 -1 0 1 0 0 0 0 1 48989.dat
+1 0 -220 -180 -140 0 0 1 -1 0 0 0 -1 0 32140.dat
+1 71 -160 -170 -200 0 0 -1 0 1 0 1 0 0 32138.dat
+1 0 0 -120 -140 0 0 1 0 -1 0 1 0 0 32278.dat
+0 STEP
+0 // Pass the 5L shaft through the middle hole and the 36-tooth gear. Place the pinion on the long stop shaft three holes to the left. Close with the second 13L. Fit the short carriers in front. Spin the shaft and watch the gap at both ends.
+1 0 0 -180 -140 1 0 0 0 1 0 0 0 1 32498.dat
+1 0 60 -180 -140 1 0 0 0 1 0 0 0 1 32270.dat
+1 71 0 -180 -100 0 0 1 0 -1 0 1 0 0 32073.dat
+1 72 60 -180 -190 0 0 1 0 1 0 -1 0 0 55013.dat
+1 0 0 -180 -120 0 0 -1 1 0 0 0 -1 0 41239.dat
+1 0 -40 -180 -100 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 0 -60 -180 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -80 -180 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -40 -180 -80 -1 0 0 0 0 1 0 1 0 60483.dat
+1 4 -40 -180 -90 0 0 1 0 -1 0 1 0 0 32062.dat
+1 0 -20 -220 -80 -1 0 0 0 0 1 0 1 0 60483.dat
+1 4 -20 -220 -90 0 0 1 0 -1 0 1 0 0 32062.dat
+1 1 -20 -200 -90 0 0 1 0 -1 0 1 0 0 43093.dat
+1 1 -40 -160 -90 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 30 -220 -100 1 0 0 0 0 1 0 -1 0 32271.dat
+1 0 -30 -220 -100 -1 0 0 0 0 1 0 1 0 32271.dat
+0 STEP
+0 // Trap the sliding 15L rails on either side of two grey spacers, pins in the end holes. Put both large rubber rings on the pulleys and slide them onto the central shaft. Add the two small tyres on smooth pins below. Check that the rail rolls sideways without tipping.
+1 0 0 -130 -80 0 0 -1 1 0 0 0 -1 0 32278.dat
+1 0 0 -130 -40 0 0 -1 1 0 0 0 -1 0 32278.dat
+1 71 140 -130 -60 0 0 1 0 -1 0 1 0 0 87082.dat
+1 71 -140 -130 -60 0 0 1 0 -1 0 1 0 0 87082.dat
+1 71 0 -180 -65 1 0 0 0 1 0 0 0 1 4185.dat
+1 0 0 -180 -65 1 0 0 0 1 0 0 0 1 70162.dat
+1 71 0 -180 -55 1 0 0 0 1 0 0 0 1 4185.dat
+1 0 0 -180 -55 1 0 0 0 1 0 0 0 1 70162.dat
+1 71 30 -100 -90 0 0 1 0 -1 0 1 0 0 3673.dat
+1 71 30 -100 -80 1 0 0 0 1 0 0 0 1 42610.dat
+1 0 30 -100 -80 1 0 0 0 1 0 0 0 1 50945.dat
+1 71 -30 -100 -90 0 0 1 0 -1 0 1 0 0 3673.dat
+1 71 -30 -100 -80 1 0 0 0 1 0 0 0 1 42610.dat
+1 0 -30 -100 -80 1 0 0 0 1 0 0 0 1 50945.dat
+0 STEP
+0 // Pin the red jaw to the middle of the moving rail. Stack the two short L pieces with a 3L axle at the right and the grey pin eye at the left. Fit the three ball studs outside. Loop the elastic around them, leaving the opening free for a gel pen.
+1 4 -40 -130 -20 0 -1 0 -1 0 0 0 0 -1 42003.dat
+1 0 -40 -130 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -60 -130 -30 0 0 1 0 -1 0 1 0 0 2780.dat
+1 71 -20 -130 -20 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 -20 -110 -20 0 0 1 0 -1 0 1 0 0 32140.dat
+1 0 -20 -150 -20 0 0 1 0 -1 0 1 0 0 32140.dat
+1 71 40 -130 0 0 0 -1 1 0 0 0 -1 0 87082.dat
+1 4 40 -130 -20 0 -1 0 0 0 -1 1 0 0 42003.dat
+1 1 40 -130 -20 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 20 -130 -20 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 0 -160 -20 0 -1 0 1 0 0 0 0 1 6628.dat
+1 0 0 -100 -20 0 -1 0 -1 0 0 0 0 -1 6628.dat
+1 0 40 -130 10 0 0 1 0 1 0 -1 0 0 6628.dat
+0 STEP
+0 // Click the clip onto the rail. Slip the large motor onto the back of the 12-tooth shaft with its cable socket to the right. Engage the blue pins through the two rear motor lugs. Check rail clearance over the lens before securing the frame.
+1 15 60 -180 -220 0 0 1 0 1 0 -1 0 0 95658.dat
+1 1 160 -180 -170 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 160 -140 -150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 1 -160 -180 -170 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 -160 -140 -150 0 0 1 0 -1 0 1 0 0 2780.dat
+0 STEP
+0 // Lower the carriage between the two 13L side rails. Secure the rear pivots before fitting the remaining red retaining pins. Check the pen tip can rise above the sheet. The crank angle and pin depths here are inferred.
+1 4 220 -40 -160 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 220 -40 -120 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 -220 -40 -160 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -220 -40 -120 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // On the separate EV3 unit put four black pins into the outer holes of the battery cover. Fit a 7L and a 9L across the ends. Pin the upright to the left side at holes 1 and 3 by the numbered sockets. Check both feet sit flat.
+1 15 480 -60 100 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 540 30 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 420 30 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 540 30 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 420 30 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 480 40 -20 0 0 1 0 -1 0 1 0 0 32524.dat
+1 0 480 40 220 0 0 1 0 -1 0 1 0 0 40490.dat
+1 0 580 -20 180 0 1 0 0 0 1 1 0 0 32524.dat
+1 1 580 -20 180 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 580 -60 180 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Pin the touch sensor to the upright with the red plunger pointing up. Add the T foot under it. Push the 2L axle into the plunger and cap it with a rubber-rimmed pulley and tan gear. Tap the key gently and check it springs back.
+1 15 600 -40 180 1 0 0 0 0 1 0 -1 0 95648.dat
+1 0 600 0 180 0 1 0 0 0 1 1 0 0 60484.dat
+1 0 590 20 180 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 590 0 180 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 600 -120 220 0 -1 0 1 0 0 0 0 1 32062.dat
+1 71 600 -125 220 1 0 0 0 0 1 0 -1 0 4185.dat
+1 0 600 -125 220 1 0 0 0 0 1 0 -1 0 70162.dat
+0 STEP
+0 // Set the key left of the feed motor. Route cables clear of the carriage. For the original design use A traverse, B feed, C lift, 1 key and 4 colour. Insert a gel pen and half a Letter sheet. With power off, check the tip just reaches the paper at the low stop.
+1 19 600 -135 220 1 0 0 0 0 -1 0 1 0 32198.dat
