@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Simulate the current Studio lesson",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "studio",
+            "pythonArgs": ["-I"],
+            "cwd": "${workspaceFolder}/.vscode",
+            "args": ["${file}"],
+            "console": "integratedTerminal"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ev3-rbf"
+version = "0.1.0"
+description = "Python lessons, offline classroom simulation and EV3 bytecode"
+requires-python = ">=3.10"
+dependencies = ["ev3_dc==0.9.10.2"]
+
+[project.optional-dependencies]
+windows = ["pywebview==6.1"]
+
+[tool.setuptools]
+packages = ["studio"]
+py-modules = [
+    "behaviors", "builders", "ev3lessons", "fllcasts", "guidance", "logic", "methods",
+    "model_base", "models", "motion", "outcomes", "panel", "profiles", "rbf",
+    "readings", "recording", "robot", "robotsquare", "runner", "runtime", "sensors",
+    "transfer", "vehicle", "vm_trace", "workshop"
+]
+include-package-data = false
+
+[tool.setuptools.package-data]
+studio = ["py.typed"]

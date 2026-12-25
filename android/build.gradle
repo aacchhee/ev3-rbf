@@ -1,0 +1,47 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+    id 'com.chaquo.python' version '16.1.0'
+}
+
+android {
+    namespace 'org.pyrbf.studio'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.pyrbf.studio'
+        minSdk 24
+        targetSdk 35
+        versionCode 1
+        testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
+        versionName '0.1'
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64' }
+    }
+    sourceSets.main.assets.srcDirs = ['../studio/dist/editor']
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+chaquopy {
+    defaultConfig {
+        version = "3.11"
+        pip {
+            install("-r", "../requirements.txt")
+        }
+    }
+    sourceSets.getByName("main") {
+        srcDir("generated")
+    }
+}
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test:runner:1.6.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.2.1'
+}
+tasks.named('preBuild') {
+    doFirst {
+        if (!file('generated/studio/api.py').exists() || !file('../studio/dist/editor/index.html').exists()) {
+            throw new GradleException("Run npm ci and npm run build in studio first")
+        }
+    }
+}

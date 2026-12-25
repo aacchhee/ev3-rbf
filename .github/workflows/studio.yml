@@ -1,0 +1,102 @@
+name: Brick Studio
+
+on:
+  push:
+    paths:
+      - "android/**"
+      - "studio/**"
+      - "*.py"
+      - "requirements.txt"
+      - "pyproject.toml"
+      - ".github/workflows/studio.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  desktop:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - run: python -m pip install ".[windows]" pyinstaller==6.17.0
+      - name: Run an exported VS Code lesson against the installed library
+        shell: python
+        run: |
+          import json, subprocess, sys, tempfile
+          from pathlib import Path
+          from studio.api import Lesson, CHIME
+          with tempfile.TemporaryDirectory() as folder:
+              path = Path(folder) / "student.py"
+              path.write_text(Lesson(CHIME).python(), encoding="utf-8")
+              body = subprocess.check_output([sys.executable, "-I", path], cwd=folder)
+              assert json.loads(body) == Lesson(CHIME).simulate()
+              subprocess.check_call([sys.executable, "-I", "-m", "studio", path, "--save", "demo.rbf"], cwd=folder)
+              assert (Path(folder) / "demo.rbf").read_bytes() == Lesson(CHIME).compile()
+      - run: npm --prefix studio ci --ignore-scripts --no-audit
+      - run: npm --prefix studio run build
+      - run: npm --prefix studio test
+      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
+      - name: Compile the chime in the packaged WebView2 app
+        timeout-minutes: 2
+        run: |
+          $process = Start-Process -FilePath .\dist\BrickStudio\BrickStudio.exe -ArgumentList '--offline-check' -WindowStyle Hidden -Wait -PassThru
+          exit $process.ExitCode
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: BrickStudio-Windows
+          path: dist/BrickStudio/
+          if-no-files-found: error
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        with:
+          gradle-version: "8.11.1"
+          cache-disabled: true
+      - run: npm --prefix studio ci --ignore-scripts --no-audit
+      - run: npm --prefix studio run build
+      - run: gradle -p android --no-daemon testDebugUnitTest assembleDebug
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: BrickStudio-Android
+          path: android/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+      - name: Open the editor and compile a chime in an Android emulator
+        shell: bash
+        run: |
+          set -euo pipefail
+          export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$PATH"
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avds"
+          mkdir -p "$ANDROID_AVD_HOME"
+          image="system-images;android-35;google_apis;x86_64"
+          "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "$image" > /dev/null
+          adb version
+          echo no | "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" create avd -n studio -k "$image" --device pixel_tablet -p "$ANDROID_AVD_HOME/studio.avd"
+          test -f "$ANDROID_AVD_HOME/studio.avd/config.ini"
+          printf 'avd.ini.encoding=UTF-8\npath=%s/studio.avd\ntarget=android-35\n' "$ANDROID_AVD_HOME" > "$ANDROID_AVD_HOME/studio.ini"
+          emulator -list-avds | grep -w studio
+          sudo setfacl -m "u:$USER:rw" /dev/kvm
+          "$ANDROID_HOME/emulator/emulator" -avd studio -no-window -no-snapshot -no-audio -gpu swiftshader_indirect -no-boot-anim -no-metrics > /tmp/emulator.log 2>&1 &
+          trap 'adb -e emu kill || true' EXIT
+          timeout 180 bash -c 'until adb -e shell getprop sys.boot_completed 2>/dev/null | grep -q 1; do sleep 3; done' || { tail -60 /tmp/emulator.log; exit 1; }
+          test "$(adb -e shell getprop ro.kernel.qemu | tr -d '\r')" = 1
+          adb -e shell input keyevent 82
+          gradle -p android --no-daemon connectedDebugAndroidTest || { adb -e logcat -d -t 250 | grep -Ei 'AndroidRuntime|python|chromium|StudioActivity'; exit 1; }

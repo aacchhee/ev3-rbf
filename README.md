@@ -1,5 +1,9 @@
 # One Python lesson, two ways to run it on the EV3
 
+**Teaching with tablets or VS Code?** See [Brick Studio](STUDIO.md) for
+the Android and Windows draft, two-way Blocks and Python editing, zoom
+controls and the offline simulator. The original Python API below remains available.
+
 Edit the decorated function in [lesson.py](lesson.py). The PC compiles it
 into a program. The EV3 reads the sensors, makes decisions and repeats
 steps, even after Bluetooth disconnects. Both launch modes use the same file.

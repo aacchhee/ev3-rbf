@@ -2,3 +2,7 @@
 __pycache__/
 *.py[cod]
 /Lesson.rbf
+/*.egg-info/
+/build/
+/dist/
+/*.spec

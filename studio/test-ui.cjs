@@ -1,0 +1,221 @@
+// Exercise the real, local Blockly build against a Python subprocess. No device methods.
+const {chromium} = require('playwright');
+const {spawn} = require('node:child_process');
+const fs = require('node:fs'), path = require('node:path');
+const {pathToFileURL} = require('node:url');
+const assert = require('node:assert/strict');
+const {createInterface} = require('node:readline');
+process.chdir(__dirname);
+const venv = path.resolve('../.venv/Scripts/python.exe');
+const proc = spawn(fs.existsSync(venv) ? venv : 'python', ['-u', '-c',
+  'import sys; from studio.api import request_json\nfor line in sys.stdin: print(request_json(line))'],
+  {cwd:'..', stdio:['pipe','pipe','inherit'], env:{...process.env, PYTHONIOENCODING:'utf-8'}});
+const waiting = [];
+const methods = [];
+createInterface({input:proc.stdout}).on('line',line => waiting.shift()(line));
+let browser, page, file;
+(async () => {
+  browser = await chromium.launch({channel:process.platform === 'win32' ? 'msedge' : 'chromium',
+                                   args:['--disable-background-networking']});
+  const errors = [];
+  page = await browser.newPage({viewport:{width:1250,height:800}});
+  page.setDefaultTimeout(7000);
+  page.on('pageerror',e => { console.error(e); errors.push(e.message); });
+  page.on('dialog', dialog => dialog.accept());
+  page.on('request', req => {
+    if (/^https?:/.test(req.url())) errors.push(req.url());
+  });
+  await page.context().setOffline(true);
+  await page.exposeFunction('nativeRequest', raw => {
+    const req = JSON.parse(raw);
+    methods.push(req.method);
+    if (req.method === 'export') { file = req.source; return '{}'; }
+    if (req.method === 'open') return JSON.stringify({source:file});
+    assert.ok(['init','check','convert','compile','simulate'].includes(req.method));
+    return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
+  });
+  await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
+  await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
+  await page.waitForSelector('#simulate:enabled');
+  const done = () => page.waitForFunction(() => !busy);
+  const reveal = async id => {
+    await page.waitForFunction(() => document.documentElement.classList.contains('narrow') ===
+      (innerWidth / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 1000 ||
+       innerHeight / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 450));
+    if (!await page.isVisible('#'+id) && await page.isVisible('#menu')) await page.click('#menu');
+  };
+  const click = async id => { await reveal(id); await page.click('#'+id); await done(); };
+  const status = () => page.textContent('footer');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/523 Hz.*784 Hz/);
+  await click('compile');
+  assert.match(await status(),/84 bytes/);
+  await page.screenshot({path:'desktop.png'});
+  await require('./test-review.cjs')({page, click, methods});
+  const dimensions = () => page.evaluate(() => {
+    const rect = s => document.querySelector(s).getBoundingClientRect();
+    return {
+      label:rect('.blocklyToolboxCategoryLabel').height,
+      row:rect('.blocklyToolboxCategory').height,
+      trash:rect('.blocklyTrash').height,
+      button:rect('#simulate').height,
+      block:rect('.blocklyBlockCanvas .blocklyDraggable').height,
+      scale:editor.workspace.scale
+    };
+  });
+  const base = await dimensions();
+  for (let i=0; i<4; ++i) await click('larger');
+  const enlarged = await dimensions();
+  for (const k of Object.keys(base)) assert.ok(enlarged[k] > base[k]*1.8, k+' must enlarge');
+  assert.ok(await page.evaluate(() => {
+    const bin = document.querySelector('.blocklyTrash').getBoundingClientRect();
+    return bin.x < innerWidth && bin.y < innerHeight && bin.y > 0;
+  }));
+  await page.screenshot({path:'large.png'});
+  await page.locator('.blocklyToolboxCategory').filter({hasText:'My Blocks'}).click();
+  await page.waitForSelector('.blocklyFlyout .blocklyBlockCanvas .blocklyDraggable');
+  assert.ok(await page.evaluate(() => editor.workspace.getFlyout().getWorkspace().scale > 1.8));
+  await click('palette');
+  await click('palette');
+  await page.keyboard.press('Control+Equal');
+  await click('larger');
+  await page.reload();
+  await page.waitForSelector('#simulate:enabled');
+  assert.equal(await page.textContent('#scale'),'300%');
+  await page.setViewportSize({width:820,height:600});
+  await page.locator('.blocklyToolboxCategory').filter({hasText:'Movement'}).click();
+  await page.waitForFunction(() => $('surface').scrollWidth > $('surface').clientWidth);
+  await page.screenshot({path:'largest.png'});
+  await page.locator('#pan').press('End');
+  assert.ok(await page.evaluate(() => $('surface').scrollLeft > 0));
+  await page.locator('#pan').press('Home');
+  await click('palette');
+  await click('python');
+  assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/523 Hz/);
+  await click('close');
+  await page.keyboard.press('Control+0');
+  assert.equal(await page.textContent('#scale'),'100%');
+  await page.setViewportSize({width:1250,height:800});
+  await click('blocks');
+  await click('palette');
+  await click('convert');
+  const initial = await page.inputValue('#code');
+  assert.match(initial,/from studio import classroom/);
+  await page.fill('#code','import os');
+  await click('convert');
+  assert.equal(await page.inputValue('#code'),'import os');
+  assert.match(await page.textContent('#warning'),/no matching block/);
+  await page.fill('#code',initial.replace('523','600'));
+  await click('convert');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/600 Hz/);
+  await click('save');
+  assert.match(file,/600/);
+  await click('open');
+  assert.equal(await page.inputValue('#code'),file);
+  await page.reload();
+  await page.waitForSelector('#simulate:enabled');
+  assert.equal(await page.inputValue('#code'),file);
+  await page.setViewportSize({width:900,height:620});
+  await reveal('sample');
+  await page.selectOption('#sample','touch');
+  await done();
+  await click('inspect');
+  await page.click('summary');
+  await page.selectOption('#sensorFields select:first-of-type','1');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/Hello!/);
+  await click('close');
+  await page.screenshot({path:'tablet.png'});
+  await page.setViewportSize({width:400,height:750});
+  await reveal('sample');
+  await page.selectOption('#sample','message');
+  await done();
+  await click('python');
+  assert.match(await page.inputValue('#code'),/broadcast_wait/);
+  await click('blocks');
+  await click('simulate');
+  assert.match(await page.textContent('#events'),/smile/);
+  await click('close');
+  await page.screenshot({path:'phone.png'});
+  await page.setViewportSize({width:1360,height:840});
+  const language = async id => {
+    await reveal('language');
+    await page.selectOption('#language',id);
+    await done();
+    assert.equal(await page.getAttribute('html','lang'),id);
+  };
+  const asPython = async () => page.inputValue('#code');
+  await click('python');
+  const edited = '# Føler · Датчик · Gerät\n'+initial.replace('523, 0.15)','523, 0.15)  # пуск');
+  await page.fill('#code',edited);
+  await click('save');
+  assert.equal(file,edited);
+  await language('ru');
+  assert.equal(await asPython(),edited);
+  await click('blocks');
+  assert.match((await page.textContent('#canvas')).replaceAll('\u00a0',' '),/когда программа запущена/);
+  await click('save');
+  assert.equal(file,edited);
+  await page.screenshot({path:'russian.png'});
+  const target = {nb:'når programmet starter',de:'wenn das Programm startet',en:'when program starts'};
+  for (const id of ['nb','de','en']) {
+    await language(id);
+    assert.ok(((await page.textContent('#canvas')).replaceAll('\u00a0',' ')).includes(target[id]));
+    await click('save');
+    assert.equal(file,edited);
+  }
+  await page.evaluate(() => {
+    const volume = editor.workspace.getTopBlocks()[0].getNextBlock();
+    volume.getNextBlock().getInputTargetBlock('A0').setFieldValue(629,'VALUE');
+    volume.dispose(true);
+  });
+  await click('python');
+  assert.equal(await asPython(),edited.replace('523','629').replace('    robot.volume(20)\n',''));
+  const beforeError = await page.evaluate(() => editor.read());
+  const complex = '# keep\nimport math\nx = math.pi\n';
+  await page.fill('#code',complex);
+  await page.waitForSelector('#warning:not([hidden])');
+  await language('de');
+  await click('blocks');
+  assert.match(await page.textContent('#warning'),/nicht als Blöcke/);
+  assert.equal(await asPython(),complex);
+  assert.deepEqual(await page.evaluate(() => editor.read()),beforeError);
+  await click('save');
+  assert.equal(file,complex);
+  await page.fill('#code',initial);
+  await click('blocks');
+  assert.equal(await page.isVisible('#warning'),false);
+  const sweep = () => page.evaluate(async () => {
+    const {blocks} = await send('init');
+    const start = body => [{op:'start', args:[], body}];
+    for (const [op, {kind,args}] of Object.entries(blocks)) {
+      const b = {op, args:Object.values(args).map(x => Array.isArray(x) ? x[0] :
+        typeof x === 'string' && x.startsWith('@') ? x.slice(1) : x)};
+      if (['hat','loop','branch'].includes(kind)) b.body = [{op:'wait',args:[1]}];
+      if (kind === 'branch') b.otherwise = [{op:'clear',args:[]}];
+      const program = kind === 'hat' ? [b] : start(['bool','value'].includes(kind) ?
+        [{op:'set',args:['result', b]}] : [b]);
+      editor.load(program);
+      const actual = editor.read();
+      if (JSON.stringify(actual) !== JSON.stringify(program)) throw Error(op+' was changed by Blockly');
+    }
+    const toolbox = editor.workspace.getToolbox();
+    for (const item of toolbox.getToolboxItems()) toolbox.setSelectedItem(item);
+    return Object.keys(blocks).length;
+  });
+  let count = 0;
+  for (const id of ['nb','ru','de','en']) {
+    await language(id);
+    count += await sweep();
+  }
+  assert.equal(count,432);
+  assert.deepEqual(errors,[]);
+  console.log(count+' blocks round-tripped. Desktop, tablet and phone passed offline.');
+})().catch(async error => {
+  console.error(error);
+  if (page) console.error(await page.textContent('footer').catch(() => 'No footer'));
+  process.exitCode = 1;
+}).finally(async () => { proc.kill(); if (browser) await browser.close(); });
