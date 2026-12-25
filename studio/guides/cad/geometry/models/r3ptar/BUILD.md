@@ -1,0 +1,195 @@
+# R3PTAR · Mission 4
+
+Start with loose parts from 31313. Follow the 22 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+
+**Static reconstruction.** Read the [source record and limitations](AUDIT.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+
+![Assembled R3PTAR](overview.png)
+
+[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+
+## Tail
+
+### 1
+
+Bridge two bent beams with the grey block. Fit the white tooth and angle the red blade up.
+
+[LEGO pp. 4-7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=4) · 2 × black `32271` · 2 × grey `4519` · 1 × grey `48989` · 1 × blue `43093` · 1 × white `41669` · 1 × red `32184` · 1 × red `32062` · 1 × grey `6536` · 1 × red `98568p02`
+
+![Bridge two bent beams with the grey block. Fit the white tooth and angle the red blade up.](steps/r3ptar-01.png)
+
+### 2
+
+Offset the second pair with two blue pins. Trap the two red axles in the joint and attach the tip.
+
+[LEGO pp. 8-11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=8) · 4 × black `32271` · 1 × grey `4519` · 1 × grey `48989` · 1 × blue `43093` · 1 × white `41669` · 1 × red `32184` · 3 × red `32062` · 2 × blue `6558` · 1 × grey `92907`
+
+![Offset the second pair with two blue pins. Trap the two red axles in the joint and attach the tip.](steps/r3ptar-02.png)
+
+### 3
+
+Join two 15-hole rails with L-beams. Add the white covers and hinge the narrow end to the tail.
+
+[LEGO pp. 12-17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=12) · 2 × black `32278` · 2 × black `32140` · 4 × blue `6558` · 2 × black `2780` · 2 × red `32062` · 2 × red `32184` · 1 × grey `4519` · 1 × grey `92907` · 1 × white `64683` · 1 × white `64391`
+
+![Join two 15-hole rails with L-beams. Add the white covers and hinge the narrow end to the tail.](steps/r3ptar-03.png)
+
+## Drive and brick
+
+### 4
+
+Pin a nine-hole rail to the bent frame. Put the red sockets across the tall end.
+
+[LEGO pp. 18-19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=18) · 1 × black `32009` · 1 × black `40490` · 2 × black `2780` · 1 × blue `6558` · 1 × blue `43093` · 1 × red `32062` · 2 × red `32034`
+
+![Pin a nine-hole rail to the bent frame. Put the red sockets across the tall end.](steps/r3ptar-04.png)
+
+### 5
+
+Run a seven-hole axle through the large motor hub. Fit both pulleys, tyres and yellow half bushes. Plug in a 25 cm lead.
+
+[LEGO pp. 20-23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=20) · 1 × white `95658` · 1 × grey `44294` · 2 × grey `4185a` · 2 × rubber black `2815` · 2 × yellow `32123b` · 1 × black `32009` · 1 × black `40490` · 2 × black `2780` · 1 × blue `6558` · 1 × blue `43093` · 1 × red `32062`
+
+![Run a seven-hole axle through the large motor hub. Fit both pulleys, tyres and yellow half bushes. Plug in a 25 cm lead.](steps/r3ptar-05.png)
+
+### 6
+
+Enclose the motor with the upper rails. Fit the crosspieces at the hub end. Use a four-hole stop axle at the tail pivot.
+
+[LEGO pp. 24-28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=24) · 2 × black `32009` · 2 × blue `43093` · 6 × black `2780` · 2 × red `42003` · 2 × blue `6558` · 2 × black `32316` · 2 × grey `4519` · 1 × black `60483` · 1 × red `3713` · 1 × red `32034` · 1 × red `32054` · 1 × dark grey `87083`
+
+![Enclose the motor with the upper rails. Fit the crosspieces at the hub end. Use a four-hole stop axle at the tail pivot.](steps/r3ptar-06.png)
+
+### 7
+
+Build a side rail with its bends facing in. Hold the centre between red blocks and leave the blue pins pointing inward.
+
+[LEGO pp. 29-31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=29) · 2 × black `32009` · 2 × grey `4519` · 4 × black `2780` · 2 × red `42003` · 2 × blue `43093` · 2 × red `32184`
+
+![Build a side rail with its bends facing in. Hold the centre between red blocks and leave the blue pins pointing inward.](steps/r3ptar-07.png)
+
+### 8
+
+Seat the small bevel gear across the fork and the larger gear on the upright axle. Pin this side to the EV3 with the screen up.
+
+[LEGO pp. 31-34](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=31) · 1 × black `87408` · 1 × grey `4519` · 1 × tan `6589` · 1 × black `3706` · 1 × tan `32198a` · 1 × red `32184` · 1 × grey `6632` · 2 × red `32062` · 2 × grey `62462` · 2 × blue `43093` · 1 × white `95646`
+
+![Seat the small bevel gear across the fork and the larger gear on the upright axle. Pin this side to the EV3 with the screen up.](steps/r3ptar-08.png)
+
+### 9
+
+Mirror the second side. Bridge the ends with the short black beams, insert the rear pivot and connect the drive to B.
+
+[LEGO pp. 35-40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=35) · 2 × black `32009` · 2 × grey `4519` · 6 × black `2780` · 2 × red `42003` · 2 × blue `43093` · 2 × red `32184` · 2 × black `32524` · 4 × grey `41678` · 2 × blue `6558` · 1 × black `32316` · 1 × dark grey `87083`
+
+![Mirror the second side. Bridge the ends with the short black beams, insert the rear pivot and connect the drive to B.](steps/r3ptar-09.png)
+
+## Steering
+
+### 10
+
+Make the first steering frame with two bent beams. Trap the small wheel and tyre on the tan pin and put a bare rim on the stop axle.
+
+[LEGO pp. 41-44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=41) · 2 × black `32009` · 1 × black `32316` · 1 × black `32523` · 3 × black `2780` · 1 × tan `32556` · 1 × blue `6558` · 1 × dark grey `87083` · 2 × grey `42610` · 1 × rubber black `50951` · 1 × red `32034` · 2 × blue `43093` · 1 × white `99455`
+
+![Make the first steering frame with two bent beams. Trap the small wheel and tyre on the tan pin and put a bare rim on the stop axle.](steps/r3ptar-10.png)
+
+### 11
+
+Close the opposite frame around the medium motor. Slide the output onto the geared shaft without forcing it.
+
+[LEGO pp. 45-49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=45) · 2 × black `32009` · 1 × black `32316` · 1 × black `32523` · 3 × black `2780` · 1 × tan `32556` · 1 × blue `6558` · 1 × dark grey `87083` · 2 × grey `42610` · 1 × rubber black `50951`
+
+![Close the opposite frame around the medium motor. Slide the output onto the geared shaft without forcing it.](steps/r3ptar-11.png)
+
+### 12
+
+Bridge the steering frame with L-beams and grey connectors. Lock the span with the long axle and fit both red sockets.
+
+[LEGO pp. 50-51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=50) · 3 × black `32140` · 2 × grey `87082` · 2 × red `42003` · 2 × blue `43093` · 2 × black `2780` · 2 × blue `6558` · 1 × grey `4519` · 1 × grey `60485`
+
+![Bridge the steering frame with L-beams and grey connectors. Lock the span with the long axle and fit both red sockets.](steps/r3ptar-12.png)
+
+### 13
+
+Build two white covers. Put four pins and a central blade on each crossbar. Fit one over steering and the other over the rear drive. Connect steering to A.
+
+[LEGO pp. 52-57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=52) · 2 × black `32316` · 8 × black `2780` · 2 × black `60483` · 2 × red `98568p02` · 2 × white `64681` · 2 × white `64393`
+
+![Build two white covers. Put four pins and a central blade on each crossbar. Fit one over steering and the other over the rear drive. Connect steering to A.](steps/r3ptar-13.png)
+
+## Neck
+
+### 14
+
+Unclip the rear cover. Pin two angled braces around the second large motor. Pass the seven-hole axle through both spacers and connect the motor to D. Refit the cover.
+
+[LEGO pp. 60-65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=60) · 1 × white `95658` · 2 × blue `43093` · 2 × black `32348` · 4 × blue `6558` · 2 × black `32523` · 2 × black `2780` · 1 × grey `44294`
+
+![Unclip the rear cover. Pin two angled braces around the second large motor. Pass the seven-hole axle through both spacers and connect the motor to D. Refit the cover.](steps/r3ptar-14.png)
+
+### 15
+
+Attach a blade and a white tooth to the paired 15-hole beams. Brace both sides of the red hub with seven-hole beams.
+
+[LEGO pp. 66-69](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=66) · 2 × black `32278` · 2 × black `32524` · 6 × black `2780` · 2 × blue `6558` · 1 × red `32184` · 1 × red `98568p02` · 1 × white `41669`
+
+![Attach a blade and a white tooth to the paired 15-hole beams. Brace both sides of the red hub with seven-hole beams.](steps/r3ptar-15.png)
+
+### 16
+
+Make the two short white cheeks on five-hole beams. Keep the tan pin on the first side. Add the bent link and the nine-hole spine between the cheeks.
+
+[LEGO pp. 70-76](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=70) · 3 × black `32316` · 1 × white `64391` · 2 × blue `43093` · 2 × red `32013` · 2 × black `2780` · 5 × blue `6558` · 1 × white `64683` · 1 × tan `32556` · 1 × black `40490` · 2 × black `32271` · 1 × grey `4519`
+
+![Make the two short white cheeks on five-hole beams. Keep the tan pin on the first side. Add the bent link and the nine-hole spine between the cheeks.](steps/r3ptar-16.png)
+
+### 17
+
+Slip the long rails over the temporary red peg. Join the tops with an L-beam. Sandwich both linkages between red blocks on two five-hole axles.
+
+[LEGO pp. 77-80](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=77) · 1 × black `32278` · 2 × black `41239` · 2 × blue `6558` · 2 × red `32184` · 1 × black `32140` · 2 × grey `32073`
+
+![Slip the long rails over the temporary red peg. Join the tops with an L-beam. Sandwich both linkages between red blocks on two five-hole axles.](steps/r3ptar-17.png)
+
+## Head and jaw
+
+### 18
+
+Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs.
+
+[LEGO pp. 81-84](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=81) · 2 × black `32524` · 4 × white `98347` · 1 × tan `32556` · 3 × blue `6558` · 1 × red `42003` · 1 × black `60483` · 1 × red `41669` · 1 × grey `4519` · 1 × grey `41678`
+
+![Build the lower jaw between two seven-hole beams. Hinge it with the tan pin and clip on four white fangs.](steps/r3ptar-18.png)
+
+### 19
+
+Set the infrared sensor between two nine-hole rails. Slide the red teeth onto the long front axle. Use two red bushes on the head hinge.
+
+[LEGO pp. 85-88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=85) · 1 × white `95654` · 2 × black `40490` · 2 × red `41669` · 2 × red `3713` · 2 × black `2780` · 2 × blue `6558` · 1 × red `32184` · 2 × grey `32073` · 1 × grey `4519`
+
+![Set the infrared sensor between two nine-hole rails. Slide the red teeth onto the long front axle. Use two red bushes on the head hinge.](steps/r3ptar-19.png)
+
+### 20
+
+Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them.
+
+[LEGO pp. 89-93](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=89) · 2 × black `32348` · 4 × black `2780` · 2 × red `32013` · 2 × red `98568p02` · 2 × blue `43093` · 2 × red `41669` · 1 × grey `4519` · 1 × white `64681` · 1 × white `64393`
+
+![Brace both sides of the jaw. Socket two blades along the back of the neck and clip the long white panels outside them.](steps/r3ptar-20.png)
+
+### 21
+
+Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg.
+
+[LEGO pp. 94-98](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=94) · 1 × grey `4519` · 2 × red `42003` · 2 × blue `43093` · 2 × red `32062` · 1 × white `61070` · 1 × white `61071`
+
+![Route the 50 cm lead to port 4 with slack at both pivots. Attach the red brackets and white head covers. Remove the temporary red peg.](steps/r3ptar-21.png)
+
+### 22
+
+Place the beacon beside the robot for Mission 4. Keep both pivots and the jaw free of cables.
+
+[LEGO pp. 98-101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf#page=98) · 1 × white `72156`
+
+![Place the beacon beside the robot for Mission 4. Keep both pivots and the jaw free of cables.](steps/r3ptar-22.png)
