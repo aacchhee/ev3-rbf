@@ -48,12 +48,13 @@ ARGS = {
     "scan_sticker": "1", "show": '"Test"', "sort_bin": "1", "steer": "10",
     "swivel": "20", "tool": "10", "turn_to": "0", "wait": "0.2",
     "wait_for_reflection": "below=35", "letter_number": "5", "print_letter": "1",
+    "line": "0, 0, 177, 127", "pixel": "0, 0",
 }
 VALUES = set("""
     across_stripe angle at_edge at_home at_intersection bin_number bumped button clear_ahead
     color count_marks direction distance_mm drifted fret gyro_rate has_piece heading line_error
     matches nearest_mm obstacle_ahead on_line path_clear pressed proximity read_card ready
-    read_code letter_number
+    read_code letter_number seek dial_x dial_y
     reflection remote score_side tipping unlocked vibrating
 """.split())
 
@@ -69,7 +70,8 @@ def method_source(cls, name):
         args = f'"{ports[0]}", "{ports[1]}", seconds=0.2, first_speed=15, second_speed=-10'
     if name == "log":
         return ["sample = 1", "r.log(sample)"]
-    target = {"rgb": "red, green, blue = ", "remote_channels": "a, b, c, d = "}.get(name, "")
+    target = {"rgb": "red, green, blue = ", "remote_channels": "a, b, c, d = ",
+              "beacon": "heading, distance = "}.get(name, "")
     if name in VALUES or name == "motor_angle":
         target = "value = "
     lines.append(f"{target}r.{name}({args})")
@@ -88,6 +90,8 @@ def fixture(cls, name):
             samples = repeat((500, 400, 300))
         elif name == "remote_channels":
             samples = repeat((5, 0, 0, 0))
+        elif name in ("beacon", "seek"):
+            samples = repeat((0, 10))
         else:
             samples = repeat(value)
         inputs[int(p)] = (KINDS[kind][0], samples)
@@ -97,7 +101,7 @@ def fixture(cls, name):
 @patch("ev3_dc.FileSystem", side_effect=AssertionError("unexpected connection"))
 class Catalog(TestCase):
     def test_all_missions_and_port_permutations(self, connection):
-        self.assertEqual(len(PROFILES), 203)
+        self.assertEqual(len(PROFILES), 208)
         for alias, model in PROFILES.items():
             with self.subTest(alias=alias):
                 demo = DEMOS[model.lesson]
@@ -142,7 +146,7 @@ class Catalog(TestCase):
             cls = model.configure()
             if cls.passive:
                 for code in ('r.motor("A", degrees=10)', "r.stop_all()", "r.drive(1)",
-                             'r.home_motor("A", speed=-10)', 'r.reset_motor_angle("B")',
+                             'r.home_motor("A", speed=-10)', 'r.motor_to("B", 20)',
                              'r.motors("B", "C", seconds=0.3, first_speed=10, second_speed=20)',
                              "r.drive_until_obstacle()", "r.turn_to(90)"):
                     with self.subTest(alias=alias, code=code), self.assertRaises(ValueError):

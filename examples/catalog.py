@@ -5,7 +5,7 @@ from typing import Callable
 
 from examples import classroom as c, community, control, core, cube, interface as ui, robots as r
 from examples import ev3lessons as el
-from examples import fllcasts, workshop
+from examples import builders, fllcasts, workshop
 from examples import robotsquare as sq
 from robot import Robot
 
@@ -50,6 +50,7 @@ def balance_inputs(keys):
 
 
 DEMOS = {
+    **dict(builders.cases(Demo)),
     **dict(workshop.cases(Demo)),
     **dict(fllcasts.cases(Demo)),
     "rac3r": Demo(sq.rac3r, BONUS, "Steer on A and recenter after travel", ir((1,))),

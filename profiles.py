@@ -41,7 +41,7 @@ class _Bound:
         return int(self.connections[str(logical)])
 
     def _encoder_port(self, port):
-        self._output(port)
+        super()._encoder_port(port)
         if port not in self.connections:
             raise ValueError(f"motor {port} is not configured for {self.profile.name}")
         return _PORTS[self.connections[port]]
@@ -78,8 +78,10 @@ class _Bound:
             if name in ("drive_until_obstacle", "obstacle_ahead") and not (
                     {"ultrasonic", "infrared"} & cls.sensor_roles.keys()):
                 continue
-            if cls.passive and name in ("motor", "motors", "stop_all", "motor_angle",
-                                        "reset_motor_angle", "home_motor", "motor_to"):
+            if cls.passive and name in ("motor", "motors", "stop_all", "home_motor", "motor_to"):
+                continue
+            if (cls.passive and name in ("motor_angle", "reset_motor_angle")
+                    and not getattr(cls, "encoder_inputs", None)):
                 continue
             if name == "motors" and sum(k in "ABCD" for k in cls.connections) < 2:
                 continue
@@ -183,7 +185,7 @@ def configure(model, *, ports=None, wheel_diameter=None, track_width=None, gear_
         chassis = "mechanism"
     elif model.lesson in _LINKAGES:
         chassis = "paired linkage"
-    elif model.lesson == "rac3r":
+    elif model.lesson in ("rac3r", "formula-ev3"):
         chassis = "steered pair"
     else:
         chassis = "differential"

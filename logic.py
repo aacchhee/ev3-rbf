@@ -375,6 +375,8 @@ class _Recorder:
                 return self.expr(arg)
             if name == "drive_straight" and key == "gyro" and isinstance(arg, ast.Constant):
                 return arg.value
+            if name in ("line", "pixel") and isinstance(arg, ast.Name):
+                return self.expr(arg)
             if name == "drive_until_color" and isinstance(arg, ast.Name) and arg.id not in self.assigned:
                 colors = ("NONE", "BLACK", "BLUE", "GREEN", "YELLOW", "RED", "WHITE", "BROWN")
                 if arg.id in colors:

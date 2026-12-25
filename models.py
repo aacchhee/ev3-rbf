@@ -4,6 +4,7 @@ Command methods record bounded motor actions. Put all decisions that use
 live inputs inside the student's @brick_lesson function.
 """
 
+from builders import BUILDERS
 from ev3lessons import COMMUNITY_MODELS, COMMUNITY_PROFILES, Discovery, Enterprise
 from fllcasts import FLL_MODELS
 from model_base import BASE, KINDS, Mechanism, Model, travel
@@ -256,9 +257,9 @@ EXAMPLE_PROFILES = {
 
 
 MODELS = {**EXAMPLE_MODELS, **STANDARD_MODELS, **COMMUNITY_MODELS, **BONUS_MODELS, **FLL_MODELS,
-          **WORKSHOP}
+          **WORKSHOP, **BUILDERS}
 PROFILES = {**EXAMPLE_PROFILES, **STANDARD_MODELS, **COMMUNITY_PROFILES, **BONUS_MODELS, **FLL_MODELS,
-            **WORKSHOP}
+            **WORKSHOP, **BUILDERS}
 
 
 def robot_for(name, **settings):
