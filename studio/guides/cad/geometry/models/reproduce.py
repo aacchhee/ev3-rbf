@@ -11,6 +11,7 @@ from guides import HERE, MODELS, stages
 COUNTS = {
     "driving-bas3": (37, 128),
     "droidbot-jr": (13, 150),
+    "nxt-rov3r": (39, 150),
     "nxt-driving-base": (9, 73),
     "simple-sugo": (10, 97),
     "sambot": (13, 140),
@@ -32,7 +33,7 @@ def verify(destination, inputs):
     shutil.copy(HERE / "assembly.py", models)
     shutil.copy(HERE.parents[1] / "prepare.py", models.parents[1])
     total, links = 0, 0
-    for key in [*MODELS, "nxt-rov3r"]:
+    for key in MODELS:
         src, out = HERE/key, models/key
         out.mkdir(exist_ok=True, parents=True)
         for name in ("assemble.py", "board.py", "steps.json"):
@@ -50,8 +51,6 @@ def verify(destination, inputs):
                 return (p/name).read_bytes().replace(b"\r\n", b"\n")
             if content(src) != content(out):
                 raise ValueError(("regeneration mismatch", key, name))
-        if key not in MODELS:
-            continue
         groups = stages(out / "model.ldr")
         count = sum(len(parts) for _, parts in groups)
         assert (len(groups), count) == COUNTS[key], (key, count)
@@ -63,7 +62,7 @@ def verify(destination, inputs):
                 if not (src / target.split("#")[0]).is_file():
                     raise ValueError(("bad relative link", key, page, target))
                 links += 1
-    print(f"Verified {total} placements, {links} local links and the NXT Rov3r rebuild")
+    print(f"Verified {total} placements, {links} local links")
 
 
 if __name__ == "__main__":

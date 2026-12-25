@@ -1,81 +1,122 @@
-0 NXT Rov3r - photographed reference assembly
+0 NXT Rov3r - photographic reconstruction
 0 Name: model.ldr
 0 Author: Brick Studio, after Ahmad Sahar / Tomafuwi Productions
 0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
 0 https://creativecommons.org/licenses/by-nc-sa/4.0/
 0 https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf
 0 See AUDIT.md for placement assumptions. +Z front, +Y down.
-0 Pages 2-24. Mirrored drive sides and front outriggers
-1 15 -60 0 0 -1 0 0 0 -1 0 0 0 1 53787.dat
-1 72 -110 0 0 1 0 0 0 1 0 0 0 1 55013.dat
-1 72 -40 -40 0 0 -1 0 -1 0 0 0 0 -1 32526.dat
-1 15 -80 -40 -80 0 -1 0 1 0 0 0 0 1 32271.dat
-1 1 -60 -40 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 1 -80 -40 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 1 -80 -40 20 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 -70 -40 40 1 0 0 0 1 0 0 0 1 2780.dat
-1 72 -100 20 0 0 -1 0 0 0 -1 1 0 0 32140.dat
-1 72 -120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 -110 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -90 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -110 20 0 1 0 0 0 1 0 0 0 1 43093.dat
-1 71 -100 8 136 0 -1 0 -1 0 0 0 0 -1 32348.dat
-1 0 -90 -24 52 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -90 -8 64 1 0 0 0 1 0 0 0 1 43093.dat
-1 72 -130 8 136 1 0 0 0 1 0 0 0 1 87083.dat
+0 // Page 4. On a bare motor, pin the dark L upright through the rearmost top hole. Slide the 8L axle outwards through the orange hub.
 1 15 60 0 0 -1 0 0 0 -1 0 0 0 1 53787.dat
-1 72 110 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
 1 72 40 -40 0 0 -1 0 -1 0 0 0 0 -1 32526.dat
-1 15 80 -40 -80 0 -1 0 1 0 0 0 0 1 32271.dat
 1 1 60 -40 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 72 110 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
+0 STEP
+0 // Page 5. Fit a second long blue pin at the front top hole. On the white beam, point the bend down and the short black pin inwards. Leave the middle motor hole open.
 1 1 80 -40 -20 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 80 -40 20 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 0 70 -40 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 80 -40 -80 0 -1 0 1 0 0 0 0 1 32271.dat
+0 STEP
+0 // Page 7. Prepare the dark 2 × 4 angle separately. Aim one black pin each way. The blue axle pin fits the cross hole. Put the long blue pin at the short tip.
 1 72 100 20 0 0 -1 0 0 0 -1 1 0 0 32140.dat
-1 72 120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
-1 0 110 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 80 -40 20 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 0 90 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 110 20 0 -1 0 0 0 1 0 0 0 -1 43093.dat
-1 71 100 8 136 0 -1 0 -1 0 0 0 0 -1 32348.dat
+0 STEP
+0 // Page 9. Add the dark three-hole beam outside the angle. Slide both over the drive axle and press the upper pins into the white beam.
+1 72 120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Page 12. Fit a black pin and a blue axle pin at the white bend. Join the grey arm with its stopped 4L axle pointing outwards. The other side is a mirror image.
 1 0 90 -24 52 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 90 -8 64 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 100 8 136 0 -1 0 -1 0 0 0 0 -1 32348.dat
 1 72 130 8 136 -1 0 0 0 1 0 0 0 -1 87083.dat
-0 Pages 25-32. Lower motor tie, central mast and front crossbeam
+0 STEP
+0 // Page 15. On a bare motor, pin the dark L upright through the rearmost top hole. Slide the 8L axle outwards through the orange hub.
+1 15 -60 0 0 -1 0 0 0 -1 0 0 0 1 53787.dat
+1 72 -40 -40 0 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 1 -60 -40 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 72 -110 0 0 1 0 0 0 1 0 0 0 1 55013.dat
+0 STEP
+0 // Page 16. Fit a second long blue pin at the front top hole. On the white beam, point the bend down and the short black pin inwards. Leave the middle motor hole open.
+1 1 -80 -40 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -70 -40 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -80 -40 -80 0 -1 0 1 0 0 0 0 1 32271.dat
+0 STEP
+0 // Page 18. Prepare the dark 2 × 4 angle separately. Aim one black pin each way. The blue axle pin fits the cross hole. Put the long blue pin at the short tip.
+1 72 -100 20 0 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 1 -80 -40 20 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -90 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 20 0 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Page 20. Add the dark three-hole beam outside the angle. Slide both over the drive axle and press the upper pins into the white beam.
+1 72 -120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Page 23. Fit a black pin and a blue axle pin at the white bend. Join the grey arm with its stopped 4L axle pointing outwards. The other side is a mirror image.
+1 0 -90 -24 52 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -90 -8 64 1 0 0 0 1 0 0 0 1 43093.dat
+1 71 -100 8 136 0 -1 0 -1 0 0 0 0 -1 32348.dat
+1 72 -130 8 136 1 0 0 0 1 0 0 0 1 87083.dat
+0 STEP
+0 // Page 27. Pass the grey 7L axle through the bottom of the black upright. Put a two-hole link on each side. Both links point forward and their black pins point out.
+1 71 0 -40 -40 1 0 0 0 1 0 0 0 1 44294.dat
+1 0 0 -60 -40 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 -20 -40 -40 0 -1 0 1 0 0 0 0 1 60483.dat
+1 0 -30 -40 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 20 -40 -40 0 -1 0 1 0 0 0 0 1 60483.dat
+1 0 30 -40 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Page 28. Join the sides. Feed the grey axle through the middle top holes and the black pins into the dark inner beams. Slide the black 12L axle through the rear corners behind the upright.
 1 0 0 -40 -80 1 0 0 0 1 0 0 0 1 3708.dat
-1 71 0 0 -80 1 0 0 0 1 0 0 0 1 44294.dat
-1 0 0 -20 -80 1 0 0 0 1 0 0 0 1 32184.dat
-1 0 -20 0 -80 0 -1 0 1 0 0 0 0 1 60483.dat
-1 0 -30 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Page 31. Push blue axle pins into the two grey blocks. Press the blocks onto the projecting pins inside the white beams. The round blue ends face up.
 1 71 -60 -40 40 0 0 1 -1 0 0 0 -1 0 42003.dat
 1 1 -60 -50 60 0 -1 0 1 0 0 0 0 1 43093.dat
-1 0 20 0 -80 0 -1 0 1 0 0 0 0 1 60483.dat
-1 0 30 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
 1 71 60 -40 40 0 0 1 -1 0 0 0 -1 0 42003.dat
 1 1 60 -50 60 0 -1 0 1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Page 32. Press the white seven-hole beam onto those two pins. Leave all five middle holes clear.
 1 15 0 -60 60 0 0 1 0 1 0 -1 0 0 32524.dat
-0 Pages 33-50. Centre motor, movable fork and front brick support
-1 15 0 -100 100 -1 0 0 0 -1 0 0 0 1 53787.dat
-1 71 0 -80 -60 1 0 0 0 1 0 0 0 1 4519.dat
-1 71 0 -100 100 1 0 0 0 1 0 0 0 1 60485.dat
-1 71 0 -260 180 1 0 0 0 1 0 0 0 1 60485.dat
+0 STEP
+0 // Page 34. Start the grey stop pins from outside at the tops of the dark uprights. Leave room for the third motor between them.
 1 71 -40 -80 -80 1 0 0 0 1 0 0 0 1 32054.dat
+1 71 40 -80 -80 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Page 35. Lower the lift motor with its hub forward. Seat the pins at the back. Pass the 3L axle through the front pair of lugs and the black upright, skipping the middle pair.
+1 15 0 -100 100 -1 0 0 0 -1 0 0 0 1 53787.dat
+1 71 0 -80 -40 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Page 39. Push a 9L axle into the short end of a bent arm and through the orange hub. The drawing shows the raised position from page 109.
+1 71 0 -100 100 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 80 -100 180 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Page 40. Fit the second arm parallel to the first. Join the long ends with the other 9L axle. Check both ends sit flush.
+1 71 0 -260 180 1 0 0 0 1 0 0 0 1 60485.dat
 1 71 -80 -100 180 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Page 43. Put a black pin at each lower bend. Mirror the grey corner blocks at the tops. Each leaves two pins pointing up.
 1 71 -100 -40 0 0 -1 0 0 0 1 -1 0 0 32009.dat
 1 0 -90 -40 -40 1 0 0 0 1 0 0 0 1 2780.dat
 1 71 -80 -180 0 0 0 1 0 -1 0 1 0 0 55615.dat
-1 71 -158 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
-1 0 -158 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
-1 25 -188 0 0 0 -1 0 0 0 -1 1 0 0 41669.dat
-1 71 40 -80 -80 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 71 80 -100 180 0 -1 0 0 0 1 -1 0 0 32009.dat
 1 71 100 -40 0 0 -1 0 0 0 1 -1 0 0 32009.dat
 1 0 90 -40 -40 1 0 0 0 1 0 0 0 1 2780.dat
 1 71 80 -180 0 0 0 -1 0 -1 0 -1 0 0 55615.dat
+0 STEP
+0 // Page 46. Fit both braces over the black axle ends and pin them to the white beams. Press the nine-hole bar onto the four upper pins.
+1 15 0 -200 0 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Page 48. Fit a tyre to a rim. Slide the wheel onto this axle with the spokes out. Add the orange pointer.
 1 71 158 0 0 0 0 -1 0 1 0 1 0 0 56145.dat
 1 0 158 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
 1 25 188 0 0 0 -1 0 0 0 -1 1 0 0 41669.dat
-1 15 0 -200 0 0 0 1 0 1 0 -1 0 0 40490.dat
-0 Pages 51-54. Twin rear rails and two crossbars
+0 STEP
+0 // Page 50. Fit a tyre to a rim. Slide the wheel onto this axle with the spokes out. Add the orange pointer.
+1 71 -158 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -158 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 25 -188 0 0 0 -1 0 0 0 -1 1 0 0 41669.dat
+0 STEP
+0 // Page 52. Start the rear frame separately. Place pins in holes 1, 5, 7 and 11 of both white bars. On the lower bar, add four pins facing the other way in holes 2, 4, 8 and 10.
 1 15 0 0 -220 0 0 1 1 0 0 0 1 0 32525.dat
 1 0 -100 0 -230 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 -20 0 -230 0 1 0 0 0 1 1 0 0 2780.dat
@@ -86,78 +127,108 @@
 1 0 -20 -80 -230 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 20 -80 -230 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 100 -80 -230 0 1 0 0 0 1 1 0 0 2780.dat
-1 15 -100 -100 -240 1 0 0 0 0 1 0 -1 0 32525.dat
-1 71 -20 -40 -240 1 0 0 0 0 1 0 -1 0 32316.dat
-1 0 -100 -200 -230 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 -40 0 -210 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 -80 0 -210 0 1 0 0 0 1 1 0 0 2780.dat
-1 15 100 -100 -240 1 0 0 0 0 1 0 -1 0 32525.dat
-1 71 20 -40 -240 1 0 0 0 0 1 0 -1 0 32316.dat
-1 0 100 -200 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 0 -210 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 40 0 -210 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 80 0 -210 0 1 0 0 0 1 1 0 0 2780.dat
-0 Pages 55-68. Trailing rim, swivel and mounting bracket, nominal straight pose
-1 71 0 20 -380 0 0 1 0 1 0 -1 0 0 56145.dat
+0 STEP
+0 // Page 53. Bridge both bars with the grey five-hole beams. Fit white rails outside, using holes 1 and 5 from the bottom. Put a forward-facing pin in each top hole.
+1 71 -20 -40 -240 1 0 0 0 0 1 0 -1 0 32316.dat
+1 15 -100 -100 -240 1 0 0 0 0 1 0 -1 0 32525.dat
+1 0 -100 -200 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 20 -40 -240 1 0 0 0 0 1 0 -1 0 32316.dat
+1 15 100 -100 -240 1 0 0 0 0 1 0 -1 0 32525.dat
+1 0 100 -200 -230 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Page 56. Press the rear frame onto both motors as on page 54. For the caster, put a half bush and a full bush on one 5L axle. Slide the bare rim over the full bush and add the other half bush.
 1 71 0 20 -380 1 0 0 0 1 0 0 0 1 32073.dat
-1 71 0 -20 -300 1 0 0 0 1 0 0 0 1 32073.dat
-1 71 -30 20 -380 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 25 20 -380 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 10 20 -380 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 0 20 -380 0 0 1 0 1 0 -1 0 0 56145.dat
+1 71 -25 20 -380 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Page 57. Pin a grey block outside each dark angle with two black pins. Put a red 2L axle in each block pointing up. Fit the angles onto the ends of the rim axle.
 1 72 -40 20 -380 0 1 0 -1 0 0 0 0 1 32526.dat
-1 71 -20 -20 -300 1 0 0 0 1 0 0 0 1 6536.dat
-1 71 -60 20 -340 0 0 -1 1 0 0 0 -1 0 42003.dat
-1 71 -40 0 -320 0 1 0 -1 0 0 0 0 1 42003.dat
-1 4 -60 10 -320 0 -1 0 1 0 0 0 0 1 32062.dat
 1 0 -50 20 -340 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -50 20 -360 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -20 0 -310 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 -20 -20 -260 1 0 0 0 1 0 0 0 1 32184.dat
-1 0 -20 -20 -250 0 1 0 0 0 1 1 0 0 2780.dat
-1 1 -20 -60 -260 0 0 1 0 1 0 -1 0 0 6558.dat
-1 71 30 20 -380 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 71 -60 20 -340 0 0 -1 1 0 0 0 -1 0 42003.dat
+1 4 -60 10 -320 0 -1 0 1 0 0 0 0 1 32062.dat
 1 72 40 20 -380 0 1 0 -1 0 0 0 0 1 32526.dat
-1 71 20 -20 -300 1 0 0 0 1 0 0 0 1 6536.dat
-1 71 60 20 -340 0 0 -1 1 0 0 0 -1 0 42003.dat
-1 71 40 0 -320 0 -1 0 1 0 0 0 0 1 42003.dat
-1 4 60 10 -320 0 -1 0 1 0 0 0 0 1 32062.dat
 1 0 50 20 -340 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 50 20 -360 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 60 20 -340 0 0 -1 1 0 0 0 -1 0 42003.dat
+1 4 60 10 -320 0 -1 0 1 0 0 0 0 1 32062.dat
+0 STEP
+0 // Page 59. Add the upper grey links and short connectors. Slide the second 5L axle through both angles and all three connectors. The middle eye faces the chassis.
+1 71 -40 0 -320 0 1 0 -1 0 0 0 0 1 42003.dat
+1 0 -20 0 -310 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -20 -20 -300 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 40 0 -320 0 -1 0 1 0 0 0 0 1 42003.dat
 1 0 20 0 -310 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 20 -20 -300 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 0 -20 -300 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 0 -20 -300 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Page 62. Sandwich the middle eye between the grey connectors. Insert the tan pivot pin vertically. Slide one 3L axle through each outer cross hole.
+1 71 0 -40 -260 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 0 -40 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 0 0 -260 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 0 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 19 0 -20 -280 0 -1 0 1 0 0 0 0 1 32556b.dat
+0 STEP
+0 // Page 65. Fit black blocks over both axle ends. Press their middle pins into the grey rear rails, one hole above the lower bar.
+1 0 -20 -20 -260 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 -20 -20 -250 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 20 -20 -260 1 0 0 0 1 0 0 0 1 32184.dat
 1 0 20 -20 -250 0 1 0 0 0 1 1 0 0 2780.dat
-1 1 20 -60 -260 0 0 1 0 1 0 -1 0 0 6558.dat
-1 71 0 -40 -260 1 0 0 0 1 0 0 0 1 4519.dat
-1 71 0 -40 -260 1 0 0 0 0 1 0 -1 0 6536.dat
-1 71 0 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
-1 71 0 0 -260 1 0 0 0 0 1 0 -1 0 6536.dat
-1 71 0 -20 -300 1 0 0 0 0 -1 0 1 0 6536.dat
-1 19 0 -20 -280 0 -1 0 1 0 0 0 0 1 32556b.dat
+0 STEP
+0 // Page 68. Stack the dark three-hole beams. Use both long blue pins through their ends into the grey rails just below the upper bar.
 1 72 0 -60 -260 0 0 1 1 0 0 0 1 0 32523.dat
 1 72 0 -60 -280 0 0 1 1 0 0 0 1 0 32523.dat
-0 Pages 69-75. Rear brick support and NXT controller
-1 15 0 -200 -220 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -20 -60 -260 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 20 -60 -260 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Page 71. Fit blue axle pins into both ends of the black blocks. Press their round ends into holes 3, 5, 9 and 11 of the white 13L beam.
 1 0 -60 -200 -240 0 1 0 0 0 1 1 0 0 32184.dat
 1 1 -40 -200 -230 0 0 1 0 1 0 -1 0 0 43093.dat
 1 1 -80 -200 -230 0 0 1 0 1 0 -1 0 0 43093.dat
-1 0 -60 -210 -240 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -60 -210 0 0 -1 0 1 0 0 0 0 1 2780.dat
 1 0 60 -200 -240 0 1 0 0 0 1 1 0 0 32184.dat
 1 1 40 -200 -230 0 0 1 0 1 0 -1 0 0 43093.dat
 1 1 80 -200 -230 0 0 1 0 1 0 -1 0 0 43093.dat
+1 15 0 -200 -220 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Page 74. Attach the bar to the rear uprights. Set two black pins in the rear blocks and two in the front crossbar. All four point up.
+1 0 -60 -210 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -210 0 0 -1 0 1 0 0 0 0 1 2780.dat
 1 0 60 -210 -240 0 -1 0 1 0 0 0 0 1 2780.dat
 1 0 60 -210 0 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Page 75. Press the NXT onto all four pins with its motor sockets towards the fork. Follow pages 76–87 for the leads. Facing the fork, connect the left drive to C, the right to B and the lift to A.
 1 15 0 -210 -120 1 0 0 0 1 0 0 0 1 53788.dat
-0 Pages 88-109. Front ultrasonic unit and two differently oriented bump switches
-1 72 0 -40 40 1 0 0 0 -1 0 0 0 -1 53792.dat
+0 STEP
+0 // Page 89. Prepare two grey blocks with blue axle pins pointing up. Insert both long blue pins from the same side.
 1 71 -20 -40 40 0 0 1 -1 0 0 0 -1 0 42003.dat
 1 1 -20 -50 60 0 -1 0 1 0 0 0 0 1 43093.dat
 1 71 20 -40 40 0 0 1 -1 0 0 0 -1 0 42003.dat
 1 1 20 -50 60 0 -1 0 1 0 0 0 0 1 43093.dat
 1 1 0 -40 20 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 -40 40 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Page 92. Clamp the ultrasonic sensor between the blocks with the long pins. Press it under the white crossbeam, eyes forward. Route the lead to input 4.
+1 72 0 -40 40 1 0 0 0 -1 0 0 0 -1 53792.dat
+0 STEP
+0 // Page 96. Prepare a dark L with two pins on the same face, one at the elbow and one beside it on the long arm.
 1 72 120 8 136 0 1 0 0 0 -1 -1 0 0 32140.dat
-1 15 140 -32 136 -1 0 0 0 0 -1 0 -1 0 53793.dat
 1 0 130 -52 136 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 130 -32 136 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Page 98. Facing the fork, fit this switch on your left. Slide the L onto the projecting axle with the button down. Connect to input 3. Check floor contact by hand.
+1 15 140 -32 136 -1 0 0 0 0 -1 0 -1 0 53793.dat
+0 STEP
+0 // Page 102. Build the second dark L with pins in the same holes but pointing in opposite directions. The elbow pin faces the chassis.
 1 72 -120 8 136 0 -1 0 -1 0 0 0 0 -1 32140.dat
-1 15 -140 8 116 -1 0 0 0 1 0 0 0 -1 53793.dat
 1 0 -130 8 96 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -110 8 76 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Page 104. Attach the second switch on your right with its button forward. Seat the elbow pin in the grey arm. Connect to input 1 and keep all leads clear of the fork.
+1 15 -140 8 116 -1 0 0 0 1 0 0 0 -1 53793.dat

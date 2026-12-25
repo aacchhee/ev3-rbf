@@ -12,6 +12,7 @@ from render import HERE, stages
 MODELS = {
     "driving-bas3": ("Driving Bas3", "DrivingBas3.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
     "droidbot-jr": ("DroidBot Jr", "DroidJR.pdf", "Sanjay Seshan & Arvind Seshan · PDF by Anderson Harayashiki Moreira", [1,-.6,.78]),
+    "nxt-rov3r": ("NXT Rov3r", "NXTRov3r.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
     "nxt-driving-base": ("NXT Driving Base", "NXTBase.pdf", "Muhannad Al-Khodari, roboticarena.net", [-.82,-.65,1]),
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
     "sambot": ("SamBot", "SamBot.pdf", "Anderson Harayashiki Moreira", [-.8,-.52,1]),
