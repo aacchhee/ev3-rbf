@@ -143,8 +143,30 @@ stage(35, 'Lock the central opening.', deck)
 for s in (-1, 1):
     for t in (-1, 1):
         part(2780, black, s*60, -70, t*40, 'yXz')
-    part(48989, grey, s*40, -80, 0, 'yzx')
-    part(32523, red, s*20, -80, 0, 'yXz')
+    part(48989, grey, s*40, -60, 0, 'yzx')
+    part(32523, red, s*20, -60, 0, 'yXz')
+
+
+def check_centre_links():
+    """Match each integral peg on page 35 to a hole in a frame or red beam."""
+    def points(line, offsets):
+        x, y, z, *m = map(float, line.split()[2:14])
+        return {tuple(origin + sum(m[i*3+j]*v for j, v in enumerate(offset))
+                      for i, origin in enumerate((x, y, z))) for offset in offsets}
+
+    pegs, sockets = set(), set()
+    for line in rows:
+        if line.endswith(' 48989.dat'):
+            pegs.update(points(line, [(0, y, z) for y in (-20, 20) for z in (-20, 20)]))
+        elif line.endswith(' 64179.dat'):
+            # The inner short end of each motor frame is at local Z = -60.
+            sockets.update(points(line, [(-20, 0, -60), (20, 0, -60)]))
+        elif line.endswith(' 32523.dat'):
+            sockets.update(points(line, [(0, 0, -20), (0, 0, 20)]))
+    assert len(pegs) == 8 and pegs <= sockets, pegs - sockets
+
+
+check_centre_links()
 stage(36, 'Cross brace and stop pins.', deck)
 part(64178, grey, 0, -80, 0, 'Zyx')
 for s in (-1, 1):
@@ -152,14 +174,21 @@ for s in (-1, 1):
         part(32054, red, s*20, -80, t*40, 'yXz')
 
 stage(42, 'Gyro and twin brackets.', deck)
-part(99380, white, 0, -80, 80, 'XyZ')
+# Page 38 from the cable end: black, blue, black, blue, empty.
+# The bracket's two lower pegs seat in the +Z motor frame at Z=80 and 120.
+gyro_z = 120
+bracket_z = 100
+beam_holes = [gyro_z + offset for offset in (-40, -20, 0, 20, 40)]
+assert beam_holes[0] > 60  # Cross brace at Z=40 and red stop heads.
+assert beam_holes[::2][:2] == [bracket_z - 20, bracket_z + 20] == [80, 120]
+part(99380, white, 0, -80, gyro_z, 'XyZ')
 for s in (-1, 1):
-    part(6558, blue, 0, -80, 80+s*20)
-    part(32316, grey, s*20, -80, 80, 'yXz')
-    for z in (80, 120):
+    part(6558, blue, 0, -80, gyro_z+s*20)
+    part(32316, grey, s*20, -80, gyro_z, 'yXz')
+    for z in (bracket_z - 20, bracket_z + 20):
         part(2780, black, s*30, -80, z)
-    part(48989, grey, s*40, -80, 100, 'xZy')
-    part(32523, red, s*40, -100, 100)
+    part(48989, grey, s*40, -80, bracket_z, 'xZy')
+    part(32523, red, s*40, -100, bracket_z)
 
 
 def check_gear_pitch():

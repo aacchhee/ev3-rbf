@@ -8,6 +8,8 @@ body { margin:0; overflow:hidden; }
 #quarto-document-content .nav-link { padding:.55rem .8rem; }
 @media (max-width:480px) { #quarto-document-content .nav-link { font-size:.94rem; padding-inline:.5rem } }
 #buildFrame, #studioFrame { width:100%; height:calc(100dvh - var(--tabs, 46px)); border:0; }
+.compact-guide:has(.tab-pane.active>#buildFrame) :is(.nav-tabs,#siteLanguage,#credits) { display:none!important; }
+.compact-guide:has(.tab-pane.active>#buildFrame) #buildFrame { height:100dvh; }
 #quarto-document-content .tab-pane:not(:has(iframe)) { max-width:58rem; padding:1rem; margin:auto; }
 #quarto-document-content .nav-tabs { padding:0 min(12.2rem,43vw) 0 5px; min-height:46px; }
 #quarto-document-content .nav-tabs .nav-link { font-weight:600; }

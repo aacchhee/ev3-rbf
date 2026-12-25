@@ -1,0 +1,10 @@
+# Captions in English, Norwegian Bokmål, Russian and German.
+color-down:
+  - title: ["Sensor carrier", "Sensorfeste", "Держатель датчика", "Sensorhalter"]
+    steps:
+      - plate: color-front-01
+        text: ["Push the grey 3L axle into the black two-hole beam.", "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken.", "Вставьте серую ось 3L в чёрную балку с двумя отверстиями.", "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."]
+      - plate: color-front-02
+        text: ["Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.", "Skyv fargesensoren inn på akselen. Fest den tynne armen på motsatt side med pinnen i sensorfoten.", "Наденьте датчик цвета на ось. С другой стороны поставьте тонкий рычаг штифтом в основание датчика.", "Schiebe den Farbsensor auf die Achse. Stecke den dünnen Hebel auf die Gegenseite und seinen Stift in den Sensorfuß."]
+      - plate: color-down-03
+        text: ["Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. Allow about 8 mm under the lens on a flat surface.", "Drei holderen en kvart omdreining på gaffelen ved D så linsen vender ned. Før 25 cm kabel til inngang 3 utenom dekket. La det være omtrent 8 mm mellom linsen og et flatt underlag.", "Поверните держатель на четверть оборота на вилке со стороны D линзой вниз. Проложите кабель 25 см мимо шины ко входу 3. На ровном полу зазор под линзой должен быть около 8 мм.", "Drehe den Halter an der Gabel auf Seite D um eine Vierteldrehung mit der Linse nach unten. Führe 25 cm Kabel am Reifen vorbei zu Eingang 3. Auf ebenem Boden bleiben etwa 8 mm Platz unter der Linse."]

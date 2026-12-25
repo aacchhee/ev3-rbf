@@ -1,0 +1,71 @@
+0 Easy Bot from EV3 · 263
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: FLLCasts - https://www.fllcasts.com/materials/263-easy-bot-from-ev3
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Set the display up with A–D towards you. On both sides push the short ends into the first and third holes of the upright row.
+1 15 0 -120 -120 1 0 0 0 1 0 0 0 1 95646.dat
+1 1 -100 -120 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 -80 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 -120 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -80 -40 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide grey 5L beams onto the pins through holes 3 and 5 from the top. Fit black pins two holes behind the upper blue pair.
+1 71 -100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 0 -90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 0 90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hang each white beam by hole 3 from the top, foot pointing back. Push a long blue pin through hole 6, short end inside.
+1 15 -100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 -120 -60 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 120 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit the grey angles over the three exposed blue ends on each side. Short arms face back. Add a black pin at each elbow.
+1 71 -120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press each motor tab sideways onto black and blue together, red output forward. Keep the lower tab against the white foot.
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Turn over. Press short ends into rear holes on the inner motor tabs. Hang white angles by the tip of the short leg, long leg below and pointing back.
+1 1 -100 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 -100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+1 1 100 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Put blue axle ends into the rear crosses of the white feet. From inside insert long ends one hole forward. Fit inner angles over all three tips, short legs down.
+1 1 -90 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -100 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 -80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+1 1 90 0 -160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 100 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+0 STEP
+0 // Place each 7L bar outside. A long blue pin locks hole 2 from the front through both angles. Fit a red pin through hole 1, bush outside.
+1 71 -120 40 -260 0 1 0 1 0 0 0 0 -1 32524.dat
+1 1 -100 40 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -120 40 -200 1 0 0 0 1 0 0 0 1 32054.dat
+1 71 120 40 -260 0 1 0 1 0 0 0 0 -1 32524.dat
+1 1 100 40 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 120 40 -200 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Press the round tan ends into the last holes from outside. Slide a narrow pulley over each cross end. Leave both discs free to roll.
+1 19 -130 40 -320 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 72 -135 40 -320 0 0 -1 0 1 0 1 0 0 4185b.dat
+1 19 130 40 -320 1 0 0 0 1 0 0 0 1 3749.dat
+1 72 135 40 -320 0 0 1 0 1 0 -1 0 0 4185b.dat
+0 STEP
+0 // Insert each 5L axle from outside until 3½ units remain beyond the red face. Keep equal lengths visible.
+1 71 -190 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 190 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Seat the rims in the tyres, deep side out. Slide them on leaving a small gap at the motor. Check four contacts and loop B/C leads above the wheels.
+1 71 -208 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -208 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 208 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 208 0 0 0 0 1 0 1 0 -1 0 0 41897.dat

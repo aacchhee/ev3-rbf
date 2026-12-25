@@ -25,7 +25,8 @@ def lesson(request):
 
 def indentation_hint(tree, text):
     """Check statement starts only. Continuations and multiline strings are data."""
-    lines = text.split("\n")
+    # Match Python's universal newlines, including files using lone carriage returns.
+    lines = re.split(r"\r\n|[\r\n]", text)
     for statement in sorted((s for s in ast.walk(tree) if isinstance(s, ast.stmt)),
                             key=lambda s: s.lineno):
         line = lines[statement.lineno - 1]
@@ -142,4 +143,9 @@ def request_json(text, channel=None):
             brick = AndroidBrick(channel)
         return json.dumps(respond(json.loads(text), brick), allow_nan=False)
     except Exception as error:
-        return json.dumps({"error": str(error) or "Check the lesson or EV3 connection"})
+        result = {"error": str(error) or "Check the lesson or EV3 connection"}
+        if channel is not None:
+            from .mobile import LinkError
+            if isinstance(error, LinkError):
+                result["transportError"] = True
+        return json.dumps(result)

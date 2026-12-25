@@ -17,7 +17,7 @@ function localize(id) {
   for (const [selector,key] of Object.entries({
     '#menu':'menu','#blocks':'blocks','#palette':'palette','#open':'open','#save':'save',
     '#practice':'practice','#inspect':'inspect','#fit':'fit','#compile':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
-    '#connectionTitle':'connect','#stepsToConnect':'portHelp',
+    '#connectionTitle':'connect','#stepsToConnect':'portHelp','#connectionReload':'reloadPage',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
     'aside small':'onlySound','#pair h2':'pair','#pair p':'addressHint',
     '#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
@@ -26,12 +26,11 @@ function localize(id) {
   }
   for (const method of ['upload','play','direct']) $(method).title=t(method+'Hint');
   $('play').setAttribute('aria-label',t('play'));
-  $('connect').title=t(window.browserStudio?'portHelp':'pair');
   $('runtime').title=$('runtime').ariaLabel='Python · '+t(editor?'ready':'start');
   $('language').value = language;
   $('guides').textContent = $('manual').title = t('guides');
   if (window.browserStudio && window!==parent) parent.postMessage({studioLanguage:id},location.origin);
-  if (!connected) q('#connect span').textContent = t('connect');
+  renderConnection();
   q('#simulate span').textContent = '  '+t('simulate');
   $('convert').textContent = t(python ? 'toBlocks':'toCode');
   ['examples','chime','touchDemo','loops','message','empty'].forEach((key,i) =>

@@ -1,0 +1,22 @@
+0 Gyro mast - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2-4. Put a 3L axle in each end of one bent white beam. Slide the gyro onto the upper axle, socket facing back.
+1 15 -20 -207.5835004 -294.124277 0 1 0 -0.0289105 0 0.999582 0.999582 0 0.0289105 32348.dat
+1 71 0 -207.5835004 -294.124277 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+1 71 0 -113.0113301 -243.3689366 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+1 15 0 -207.5835004 -294.124277 -1 0 0 0 0.999582 0.0289105 0 0.0289105 -0.999582 99380.dat
+0 STEP
+0 // Pages 4-6. Hang a second bend between the cheeks. Close with the third beam. Add a 3L axle at the elbow and one at the foot.
+1 15 0 -53.0364097 -241.6343089 0 1 0 0.0289105 0 -0.999582 -0.999582 0 -0.0289105 32348.dat
+1 15 20 -207.5835004 -294.124277 0 1 0 -0.0289105 0 0.999582 0.999582 0 0.0289105 32348.dat
+1 71 0 -147.6085801 -292.3896494 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+1 71 0 -53.0364097 -241.6343089 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+0 STEP
+0 // Pages 7. Slide a grey block over each lower axle end. Insert the two red locking pins towards the robot.
+1 72 -20 -73.0280498 -242.2125181 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 42003.dat
+1 4 -20 -93.01969 -242.7907273 0 0 -1 -0.0289105 0.999582 0 0.999582 0.0289105 0 32054.dat
+1 72 20 -73.0280498 -242.2125181 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 42003.dat
+1 4 20 -93.01969 -242.7907273 0 0 -1 -0.0289105 0.999582 0 0.999582 0.0289105 0 32054.dat
