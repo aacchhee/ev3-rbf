@@ -87,6 +87,8 @@ def main():
         raise ValueError("Unexpected number of stages")
     check_fasteners(book.rows)
     book.finish()
+    from checks import verify
+    verify(Path(__file__).with_name("model.ldr"))
 
 
 if __name__ == "__main__":

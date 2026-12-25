@@ -131,42 +131,42 @@
 1 1 80 -140 0 1 0 0 0 -1 0 0 0 -1 6558.dat
 1 1 80 -180 0 1 0 0 0 -1 0 0 0 -1 6558.dat
 0 STEP
-0 // Pages 42-43. Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible.
-1 72 -40 -140 -20 0 0 1 1 0 0 0 1 0 42003.dat
-1 72 -40 -180 -20 0 0 1 1 0 0 0 1 0 42003.dat
-1 72 -40 -170 -40 0 0 -1 -1 0 0 0 1 0 87083.dat
-1 71 -40 -160 -40 0 1 0 1 0 0 0 0 -1 63869.dat
-1 0 -20 -160 -50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 4 -20 -140 -40 0 0 -1 0 1 0 1 0 0 32054.dat
-1 4 -20 -180 -40 0 0 -1 0 1 0 1 0 0 32054.dat
-1 14 -20 -160 -20 -1 0 0 0 0 1 0 1 0 32523.dat
+0 // Pages 42-43. Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible. Slide each dark block between the motor flanges on a long blue pin.
+1 72 -60 -140 -20 0 0 1 1 0 0 0 1 0 42003.dat
+1 72 -60 -180 -20 0 0 1 1 0 0 0 1 0 42003.dat
+1 72 -60 -170 -40 0 0 -1 -1 0 0 0 1 0 87083.dat
+1 71 -60 -160 -40 0 1 0 1 0 0 0 0 -1 63869.dat
+1 0 -40 -160 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -40 -140 -40 0 0 -1 0 1 0 1 0 0 32054.dat
+1 4 -40 -180 -40 0 0 -1 0 1 0 1 0 0 32054.dat
+1 14 -40 -160 -20 -1 0 0 0 0 1 0 1 0 32523.dat
 0 STEP
 0 // Pages 44-45. Mirror the block stack. Press the gyro tab onto the pins with its socket accessible from the rear. Check the arrow faces sideways.
-1 72 40 -140 -20 0 0 1 1 0 0 0 1 0 42003.dat
-1 72 40 -180 -20 0 0 1 1 0 0 0 1 0 42003.dat
-1 72 40 -170 -40 0 0 -1 -1 0 0 0 1 0 87083.dat
-1 71 40 -160 -40 0 -1 0 1 0 0 0 0 1 63869.dat
-1 0 20 -160 -50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 4 20 -140 -40 0 0 -1 0 1 0 1 0 0 32054.dat
-1 4 20 -180 -40 0 0 -1 0 1 0 1 0 0 32054.dat
-1 15 20 -160 -20 0 1 0 0 0 -1 -1 0 0 99380.dat
+1 72 60 -140 -20 0 0 1 1 0 0 0 1 0 42003.dat
+1 72 60 -180 -20 0 0 1 1 0 0 0 1 0 42003.dat
+1 72 60 -170 -40 0 0 -1 -1 0 0 0 1 0 87083.dat
+1 71 60 -160 -40 0 -1 0 1 0 0 0 0 1 63869.dat
+1 0 40 -160 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 -140 -40 0 0 -1 0 1 0 1 0 0 32054.dat
+1 4 40 -180 -40 0 0 -1 0 1 0 1 0 0 32054.dat
+1 15 40 -160 -20 0 1 0 0 0 -1 -1 0 0 99380.dat
 0 STEP
-0 // Pages 46-49. Insert four blue axle pins into the red ends. Fit the rear 11L tie and both grey angles. Check the inferred hole order on p. 48. Plug a 25 cm cable into the gyro.
-1 1 -20 -140 -70 0 0 -1 0 1 0 1 0 0 43093.dat
-1 1 -20 -180 -70 0 0 -1 0 1 0 1 0 0 43093.dat
-1 1 20 -140 -70 0 0 -1 0 1 0 1 0 0 43093.dat
-1 1 20 -180 -70 0 0 -1 0 1 0 1 0 0 43093.dat
+0 // Pages 46-49. Insert the axle ends into the four red bushes. Engage holes 4 and 8 of the 11L tie on the black pins. Seat each grey angle on its two blue pins with its foot pointing out. Connect the 25 cm gyro lead.
+1 1 -40 -140 -70 0 0 -1 0 1 0 1 0 0 43093.dat
+1 1 -40 -180 -70 0 0 -1 0 1 0 1 0 0 43093.dat
+1 1 40 -140 -70 0 0 -1 0 1 0 1 0 0 43093.dat
+1 1 40 -180 -70 0 0 -1 0 1 0 1 0 0 43093.dat
 1 71 0 -160 -60 0 0 1 1 0 0 0 1 0 32525.dat
-1 71 -20 -120 -80 -1 0 0 0 0 -1 0 -1 0 32526.dat
-1 71 20 -120 -80 1 0 0 0 0 -1 0 1 0 32526.dat
+1 71 -40 -120 -80 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 71 40 -120 -80 1 0 0 0 0 -1 0 1 0 32526.dat
 0 STEP
 0 // Pages 50-52. Seat the first knob wheel on the medium motor with a 2L axle. Clip on both grey corners. The socket faces away from the wheel.
 1 15 0 -240 -70 -1 0 0 0 1 0 0 0 -1 99455.dat
-1 4 0 -240 -70 0 0 -1 0 1 0 1 0 0 32062.dat
-1 0 0 -240 -60 0 -1 0 1 0 0 0 0 1 32072.dat
-1 0 -30 -260 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 4 0 -240 -70 0 0.7071068 -0.7071068 0 0.7071068 0.7071068 1 0 0 32062.dat
+1 0 0 -240 -60 0.7071068 -0.7071068 0 0.7071068 0.7071068 0 0 0 1 32072.dat
+1 0 -30 -220 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 71 -40 -200 -100 0 0 -1 -1 0 0 0 1 0 55615.dat
-1 0 30 -260 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 30 -220 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 71 40 -200 -100 0 0 1 1 0 0 0 1 0 55615.dat
 0 STEP
 0 // Pages 53-55. Run the 7L axle through both corners and the touch sensor tab. Cap it with white teeth. Check that the button points back. Attach a 25 cm cable.
@@ -187,24 +187,24 @@
 1 0 -20 -280 -10 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 20 -280 -10 0 0 -1 0 1 0 1 0 0 2780.dat
 1 1 0 -280 -20 0 0 1 1 0 0 0 1 0 32523.dat
-1 0 0 -240 117 1 0 0 0 1 0 0 0 1 57518.dat
-1 0 0 -212.8 137.4 1 0 0 0 0.6 0.8 0 -0.8 0.6 57518.dat
+1 0 0 -244 117 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 0 -216.8 137.4 -1 0 0 0 -0.6 0.8 0 0.8 0.6 57518.dat
 0 STEP
-0 // Pages 63-66. Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind.
+0 // Pages 63-66. Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.
 1 0 -40 -240 -40 0 1 0 1 0 0 0 0 -1 60484.dat
-1 4 -60 -240 -20 0 1 0 1 0 0 0 0 -1 32140.dat
-1 0 -50 -220 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 4 -60 -240 0 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 -50 -240 -60 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 -50 -240 -40 1 0 0 0 -1 0 0 0 -1 3705.dat
 1 0 -20 -240 -40 0 0 1 -1 0 0 0 -1 0 32072.dat
 1 4 -90 -240 -40 0 0 1 -1 0 0 0 -1 0 59443.dat
 1 0 40 -240 -40 0 1 0 1 0 0 0 0 -1 60484.dat
-1 4 60 -240 -20 0 1 0 1 0 0 0 0 -1 32140.dat
-1 0 50 -220 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 4 60 -240 0 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 50 -240 -60 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 0 50 -240 -40 1 0 0 0 -1 0 0 0 -1 3705.dat
 1 0 20 -240 -40 0 0 1 -1 0 0 0 -1 0 32072.dat
 1 4 90 -240 -40 0 0 1 -1 0 0 0 -1 0 59443.dat
 0 STEP
-0 // Pages 67-68. Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle.
+0 // Pages 67-68. Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle. Keep the two rails parallel.
 1 71 0 -220 -260 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 0 0 -220 -260 0 0 1 1 0 0 0 1 0 45590.dat
 1 0 -40 -220 -260 0 -1 0 -1 0 0 0 0 -1 32014.dat
@@ -217,18 +217,18 @@
 1 4 40 -220 -100 0 0 -1 1 0 0 0 -1 0 32054.dat
 0 STEP
 0 // Pages 69-70. Pin the black T inside the first grey upright. Fit the tan pin below the long blue pin. Clip it to the red bracket and fit the 25 cm drive cable for A. Check the upper pin clears the motor.
-1 71 -80 -240 -80 0 1 0 0 0 -1 -1 0 0 32271.dat
-1 0 -60 -280 -80 0 1 0 0 0 -1 -1 0 0 60484.dat
-1 0 -70 -280 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 -70 -300 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 1 -80 -260 -80 1 0 0 0 -1 0 0 0 -1 6558.dat
-1 19 -70 -240 -80 1 0 0 0 -1 0 0 0 -1 3749.dat
-1 71 -60 -384 -112 1 0 0 0 1 0 0 0 1 87082.dat
+1 71 -60 -240 -80 0 1 0 0 0 -1 -1 0 0 32271.dat
+1 0 -40 -280 -80 0 1 0 0 0 -1 -1 0 0 60484.dat
+1 0 -50 -280 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -50 -320 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 -40 -260 -80 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 19 -50 -240 -80 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 71 -80 -372 -96 1 0 0 0 1 0 0 0 1 87082.dat
 0 STEP
-0 // Pages 71. Insert the red pivot from inside, one hole before the bend. Clip the short leg onto the 9L axle. Check both proposed black pin positions against p. 71.
-1 0 -60 -360 -80 0 -1 0 0.8 0 0.6 -0.6 0 0.8 6629.dat
-1 0 -80 -348 -64 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 -80 -324 -32 1 0 0 0 -1 0 0 0 -1 2780.dat
+0 // Pages 71. Seat the blue axle end at the top of the black link. Insert the red pin one hole before the bend. Put one black pin in the first round hole and one beside the lower axle hole. Slide the tip onto the 9L axle.
+1 0 -80 -360 -80 0 -1 0 0.8 0 0.6 -0.6 0 0.8 6629.dat
+1 0 -90 -348 -64 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -90 -260 0 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 -70 -360 -80 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 4 -80 -312 -16 -1 0 0 0 1 0 0 0 -1 32054.dat
 0 STEP
@@ -241,18 +241,18 @@
 1 4 40 -320 -100 1 0 0 0 -1 0 0 0 -1 32054.dat
 0 STEP
 0 // Pages 73-74. Fit the matching upright over both projecting bars. Check that the tips are level. Attach the second 25 cm drive cable for D. Check the upper pin reaches the outer frame.
-1 71 80 -240 -80 0 1 0 0 0 -1 -1 0 0 32271.dat
-1 0 60 -280 -80 0 1 0 0 0 -1 -1 0 0 60484.dat
-1 0 70 -280 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 70 -300 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 1 80 -260 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 19 70 -240 -80 -1 0 0 0 1 0 0 0 -1 3749.dat
-1 71 60 -384 -112 1 0 0 0 1 0 0 0 1 87082.dat
+1 71 60 -240 -80 0 1 0 0 0 -1 -1 0 0 32271.dat
+1 0 40 -280 -80 0 1 0 0 0 -1 -1 0 0 60484.dat
+1 0 50 -280 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 50 -320 -80 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 40 -260 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 19 50 -240 -80 1 0 0 0 -1 0 0 0 -1 3749.dat
+1 71 80 -372 -96 1 0 0 0 1 0 0 0 1 87082.dat
 0 STEP
 0 // Pages 75-77. Add the other black link. Pin the grey forward rail to the red pivot and the white L above it. Check the two free black pins line up with the EV3 holes.
-1 0 60 -360 -80 0 -1 0 0.8 0 0.6 -0.6 0 0.8 6629.dat
-1 0 80 -348 -64 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 80 -324 -32 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 80 -360 -80 0 -1 0 0.8 0 0.6 -0.6 0 0.8 6629.dat
+1 0 90 -348 -64 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 90 -260 0 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 1 70 -360 -80 1 0 0 0 -1 0 0 0 -1 43093.dat
 1 4 80 -312 -16 1 0 0 0 -1 0 0 0 -1 32054.dat
 1 71 100 -345.6 99.2 0 -1 0 -0.96 0 0.28 -0.28 0 -0.96 32271.dat
@@ -286,7 +286,7 @@
 1 0 140 -240 -40 0 0 1 -0.6 -0.8 0 0.8 -0.6 0 32013.dat
 1 1 140 -240 -40 0 0 -1 -0.6 0.8 0 0.8 0.6 0 6558.dat
 1 71 140 -244 -68 -1 0 0 0 -0.6 0.8 0 0.8 0.6 32316.dat
-1 1 140 -254 -88 0 0 -1 -0.6 0.8 0 0.8 0.6 0 43093.dat
+1 1 140 -254 -88 0 0 -1 0.6 -0.8 0 -0.8 -0.6 0 43093.dat
 1 4 140 -242 -104 0 -1 0 0.8 0 -0.6 0.6 0 0.8 59443.dat
 0 STEP
 0 // Pages 88. Put a blue axle pin through the end hole of the white arm. Press on the second 5L beam. Check the two grey beams are parallel.
@@ -296,30 +296,30 @@
 0 STEP
 0 // Pages 89-90. Make a separate elbow. Insert blue and black pins in holes 1 and 3 of the long black leg. Press the grey four-pin block on from inside.
 1 0 216 -269.6 -87.2 0 0.8 0.6 -0.6 -0.48 0.64 0.8 -0.36 0.48 6629.dat
-1 1 208 -264.8 -83.6 -0.8 0.5144958 -0.3086975 0.48 0.8574929 0.1852185 0.36 0 -0.9329523 43093.dat
+1 1 208 -264.8 -83.6 0.8 -0.5144958 -0.3086975 -0.48 -0.8574929 0.1852185 -0.36 0 -0.9329523 43093.dat
 1 0 232 -239.2 -64.4 0.8 -0.5144958 -0.3086975 -0.48 -0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
 1 71 212 -247.2 -70.4 0.8 0.6 0 -0.48 0.64 -0.6 -0.36 0.48 0.8 48989.dat
 0 STEP
-0 // Pages 91-94. Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94.
-1 1 284 -210.4 -42.8 -0.8 0.5144958 -0.3086975 0.48 0.8574929 0.1852185 0.36 0 -0.9329523 43093.dat
+0 // Pages 91-94. Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94. The lower axle passes through the round hole of the short black beam between the fork arms.
+1 1 284 -210.4 -42.8 0.8 -0.5144958 -0.3086975 -0.48 -0.8574929 0.1852185 -0.36 0 -0.9329523 43093.dat
 1 0 291.2 -212.32 -24.24 0.8 -0.5144958 -0.3086975 -0.48 -0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
 1 0 298.4 -214.24 -5.68 0.8 -0.5144958 -0.3086975 -0.48 -0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
-1 0 293.2 -235.52 -16.64 0.36 0.8 0.48 -0.096 -0.48 0.872 0.928 -0.36 -0.096 41678.dat
-1 72 282.4 -232.64 -44.48 0.36 0.48 -0.8 -0.096 0.872 0.48 0.928 -0.096 0.36 42003.dat
-1 0 280.8 -226.88 -0.16 0.48 0.8 -0.36 0.872 -0.48 0.096 -0.096 -0.36 -0.928 60483.dat
-1 71 296.8 -236.48 -7.36 0.36 0 -0.9329523 -0.096 0.9946918 -0.0370437 0.928 0.1028992 0.358089 4519.dat
-1 0 254.2 -255.52 -76.64 0 -0.8 -0.6 -0.6 0.48 -0.64 0.8 0.36 -0.48 57518.dat
+1 0 293.2 -235.52 -16.64 0.36 -0.8 -0.48 -0.096 0.48 -0.872 0.928 0.36 0.096 41678.dat
+1 72 282.4 -232.64 -44.48 0.8 -0.48 -0.36 -0.48 -0.872 0.096 -0.36 0.096 -0.928 42003.dat
+1 0 283.6 -252.96 -14.72 -0.8 0.36 0.48 0.48 -0.096 0.872 0.36 0.928 -0.096 60483.dat
+1 71 289.6 -234.56 -25.92 0.36 0 -0.9329523 -0.096 0.9946918 -0.0370437 0.928 0.1028992 0.358089 4519.dat
+1 0 247.2 -258.12 -99.84 0.6 0.8 0 0.64 -0.48 0.6 0.48 -0.36 -0.8 57518.dat
 0 STEP
-0 // Pages 95-96. With the lens forward, insert the black pin in the rear hole and blue pin in the centre of the colour sensor. Add the grey eye and black fork. Slide the 3L axle through the eye. Keep the socket clear. Check the wrist axle clears the black pin.
-1 15 264.8 -217.28 7.04 0.48 0.8 -0.36 0.872 -0.48 0.096 -0.096 -0.36 -0.928 95650.dat
-1 1 260 -226 8 -0.48 0 -0.8772685 -0.872 0.1094306 0.4771173 0.096 0.9939944 -0.0525267 43093.dat
-1 0 252.8 -224.08 -10.56 0.48 0 -0.8772685 0.872 -0.1094306 0.4771173 -0.096 -0.9939944 -0.0525267 2780.dat
-1 71 262.4 -236.64 27.52 0.48 0.8 -0.36 0.872 -0.48 0.096 -0.096 -0.36 -0.928 87082.dat
-1 0 267.6 -243.36 -7.52 0.36 -0.48 0.8 -0.096 -0.872 -0.48 0.928 0.096 -0.36 41678.dat
-1 71 274.8 -245.28 11.04 0.36 0 -0.9329523 -0.096 0.9946918 -0.0370437 0.928 0.1028992 0.358089 4519.dat
+0 // Pages 95-96. With the lens forward, put the black pin in the rear hole, the blue axle end in the centre and the grey eye in front. Seat the black fork on both pins. Pass the upper 3L axle through the fork and short black beam into the grey block. Keep the eye free.
+1 15 280.8 -226.88 -0.16 0.48 0.8 -0.36 0.872 -0.48 0.096 -0.096 -0.36 -0.928 95650.dat
+1 1 276 -235.6 0.8 0.48 0 -0.8772685 0.872 -0.1094306 0.4771173 -0.096 -0.9939944 -0.0525267 43093.dat
+1 0 268.8 -233.68 -17.76 0.48 0 -0.8772685 0.872 -0.1094306 0.4771173 -0.096 -0.9939944 -0.0525267 2780.dat
+1 71 278.4 -246.24 20.32 0.48 0.8 -0.36 0.872 -0.48 0.096 -0.096 -0.36 -0.928 87082.dat
+1 0 283.6 -252.96 -14.72 0.36 -0.48 0.8 -0.096 -0.872 -0.48 0.928 0.096 -0.36 41678.dat
+1 71 280 -252 -24 0.36 0 -0.9329523 -0.096 0.9946918 -0.0370437 0.928 0.1028992 0.358089 4519.dat
 0 STEP
 0 // Pages 97-99. Seat panel 1 from above. Clip the elbow under the white beam and route the lead from 1 behind it. Check the estimated panel angle. The lens and wheel must stay clear.
-1 0 280 -252 -24 0.8 -0.36 0.48 -0.48 0.096 0.872 -0.36 -0.928 -0.096 87080.dat
+1 0 270.4 -269.44 -22.08 0.8 -0.36 0.48 -0.48 0.096 0.872 -0.36 -0.928 -0.096 87080.dat
 0 STEP
 0 // Pages 100-101. Mirror the shoulder frame on the port 4 side. Push the two pins up, clip on the turntable and insert the red stop at the rear. Check that the grey fork faces out.
 1 71 -100 -200 -40 0 -1 0 0 0 -1 1 0 0 64179.dat
@@ -336,7 +336,7 @@
 1 0 -140 -240 -40 0 0 -1 -0.6 0.8 0 0.8 0.6 0 32013.dat
 1 1 -140 -240 -40 0 0 -1 -0.6 0.8 0 0.8 0.6 0 6558.dat
 1 71 -140 -244 -68 -1 0 0 0 -0.6 0.8 0 0.8 0.6 32316.dat
-1 1 -140 -254 -88 0 0 -1 -0.6 0.8 0 0.8 0.6 0 43093.dat
+1 1 -140 -254 -88 0 0 -1 0.6 -0.8 0 -0.8 -0.6 0 43093.dat
 1 4 -140 -242 -104 0 -1 0 0.8 0 -0.6 0.6 0 0.8 59443.dat
 0 STEP
 0 // Pages 104. Insert the blue pin through the white beam end. Seat the other grey 5L beam on the projecting pins. Check that both white arms reach equally far.
@@ -346,27 +346,27 @@
 0 STEP
 0 // Pages 105-106. Start the other elbow separately. Mirror the two pins in holes 1 and 3. Press the grey block on the inner face of the long leg.
 1 0 -216 -269.6 -87.2 0 0.8 -0.6 -0.6 0.48 0.64 0.8 0.36 0.48 6629.dat
-1 1 -208 -264.8 -83.6 0.8 0.5144958 0.3086975 0.48 -0.8574929 0.1852185 0.36 0 -0.9329523 43093.dat
+1 1 -208 -264.8 -83.6 -0.8 -0.5144958 0.3086975 -0.48 0.8574929 0.1852185 -0.36 0 -0.9329523 43093.dat
 1 0 -232 -239.2 -64.4 -0.8 -0.5144958 0.3086975 -0.48 0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
 1 71 -212 -247.2 -70.4 -0.8 -0.6 0 -0.48 0.64 0.6 -0.36 0.48 -0.8 48989.dat
 0 STEP
-0 // Pages 107-110. Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110.
-1 1 -284 -210.4 -42.8 0.8 0.5144958 0.3086975 0.48 -0.8574929 0.1852185 0.36 0 -0.9329523 43093.dat
+0 // Pages 107-110. Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110. Put the round hole of the short black beam between the fork arms.
+1 1 -284 -210.4 -42.8 -0.8 -0.5144958 0.3086975 -0.48 0.8574929 0.1852185 -0.36 0 -0.9329523 43093.dat
 1 0 -291.2 -212.32 -24.24 -0.8 -0.5144958 0.3086975 -0.48 0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
 1 0 -298.4 -214.24 -5.68 -0.8 -0.5144958 0.3086975 -0.48 0.8574929 0.1852185 -0.36 0 -0.9329523 2780.dat
-1 0 -293.2 -235.52 -16.64 -0.36 0.8 -0.48 -0.096 0.48 0.872 0.928 0.36 -0.096 41678.dat
-1 72 -282.4 -232.64 -44.48 0.36 -0.48 0.8 0.096 0.872 0.48 -0.928 -0.096 0.36 42003.dat
-1 0 -280.8 -226.88 -0.16 -0.48 0.8 0.36 0.872 0.48 0.096 -0.096 0.36 -0.928 60483.dat
-1 71 -296.8 -236.48 -7.36 -0.36 0 -0.9329523 -0.096 0.9946918 0.0370437 0.928 0.1028992 -0.358089 4519.dat
-1 0 -254.2 -255.52 -76.64 0 0.8 0.6 0.6 0.48 -0.64 -0.8 0.36 -0.48 57518.dat
+1 0 -293.2 -235.52 -16.64 -0.36 -0.8 0.48 -0.096 -0.48 -0.872 0.928 -0.36 0.096 41678.dat
+1 72 -282.4 -232.64 -44.48 -0.8 0.48 -0.36 -0.48 -0.872 -0.096 -0.36 0.096 0.928 42003.dat
+1 0 -283.6 -252.96 -14.72 -0.8 -0.36 -0.48 -0.48 -0.096 0.872 -0.36 0.928 -0.096 60483.dat
+1 71 -289.6 -234.56 -25.92 -0.36 0 -0.9329523 -0.096 0.9946918 0.0370437 0.928 0.1028992 -0.358089 4519.dat
+1 0 -247.2 -258.12 -99.84 0.6 -0.8 0 -0.64 -0.48 0.6 -0.48 -0.36 -0.8 57518.dat
 0 STEP
-0 // Pages 111-112. Fit the eye and fork to the ultrasonic sensor tab. Push the 3L axle through from the front. Seat the sensor with the two transducers one above the other. Check the wrist axle clears the rear black pin.
-1 15 -264.8 -217.28 7.04 0.48 -0.8 0.36 -0.872 -0.48 0.096 0.096 -0.36 -0.928 95652.dat
-1 1 -260 -226 8 0.48 0 -0.8772685 -0.872 0.1094306 -0.4771173 0.096 0.9939944 0.0525267 43093.dat
-1 0 -252.8 -224.08 -10.56 -0.48 0 -0.8772685 0.872 -0.1094306 -0.4771173 -0.096 -0.9939944 0.0525267 2780.dat
-1 71 -262.4 -236.64 27.52 -0.48 -0.8 -0.36 0.872 -0.48 -0.096 -0.096 -0.36 0.928 87082.dat
-1 0 -267.6 -243.36 -7.52 -0.36 -0.48 -0.8 -0.096 0.872 -0.48 0.928 -0.096 -0.36 41678.dat
-1 71 -274.8 -245.28 11.04 -0.36 0 -0.9329523 -0.096 0.9946918 0.0370437 0.928 0.1028992 -0.358089 4519.dat
+0 // Pages 111-112. Place the black pin at the rear, blue axle end in the centre and grey eye in front. Seat the fork and slide the upper 3L axle through the fork and black beam into the grey block. Stack the two transducers vertically.
+1 15 -280.8 -226.88 -0.16 0.48 -0.8 0.36 -0.872 -0.48 0.096 0.096 -0.36 -0.928 95652.dat
+1 1 -276 -235.6 0.8 -0.48 0 -0.8772685 0.872 -0.1094306 -0.4771173 -0.096 -0.9939944 0.0525267 43093.dat
+1 0 -268.8 -233.68 -17.76 -0.48 0 -0.8772685 0.872 -0.1094306 -0.4771173 -0.096 -0.9939944 0.0525267 2780.dat
+1 71 -278.4 -246.24 20.32 -0.48 -0.8 -0.36 0.872 -0.48 -0.096 -0.096 -0.36 0.928 87082.dat
+1 0 -283.6 -252.96 -14.72 -0.36 -0.48 -0.8 -0.096 0.872 -0.48 0.928 -0.096 -0.36 41678.dat
+1 71 -280 -252 -24 -0.36 0 -0.9329523 -0.096 0.9946918 0.0370437 0.928 0.1028992 -0.358089 4519.dat
 0 STEP
 0 // Pages 113-119. Fit panel 2 from above and clip the elbow under the white beam. Connect 4 to the sensor and C to the medium motor with 50 cm. Check cable slack and wrist clearance. Support the robot and slide the stand under the touch sensor as on p. 119.
-1 0 -280 -252 -24 0.8 0.36 -0.48 0.48 0.096 0.872 0.36 -0.928 -0.096 87086.dat
+1 0 -270.4 -269.44 -22.08 0.8 0.36 -0.48 0.48 0.096 0.872 0.36 -0.928 -0.096 87086.dat

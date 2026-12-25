@@ -120,11 +120,11 @@ Insert the black and grey pins in the two crossbars. Leave two long blue pins pr
 
 ### 14
 
-Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible.
+Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible. Slide each dark block between the motor flanges on a long blue pin.
 
 [LEGO pp. 42-43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=42) · 2 × dark grey `42003` · 1 × dark grey `87083` · 1 × grey `63869` · 1 × black `2780` · 2 × red `32054` · 1 × yellow `32523`
 
-![Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible.](steps/gyro-boy-14.png)
+![Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible. Slide each dark block between the motor flanges on a long blue pin.](steps/gyro-boy-14.png)
 
 ### 15
 
@@ -136,11 +136,11 @@ Mirror the block stack. Press the gyro tab onto the pins with its socket accessi
 
 ### 16
 
-Insert four blue axle pins into the red ends. Fit the rear 11L tie and both grey angles. Check the inferred hole order on p. 48. Plug a 25 cm cable into the gyro.
+Insert the axle ends into the four red bushes. Engage holes 4 and 8 of the 11L tie on the black pins. Seat each grey angle on its two blue pins with its foot pointing out. Connect the 25 cm gyro lead.
 
 [LEGO pp. 46-49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=46) · 4 × blue `43093` · 1 × grey `32525` · 2 × grey `32526`
 
-![Insert four blue axle pins into the red ends. Fit the rear 11L tie and both grey angles. Check the inferred hole order on p. 48. Plug a 25 cm cable into the gyro.](steps/gyro-boy-16.png)
+![Insert the axle ends into the four red bushes. Engage holes 4 and 8 of the 11L tie on the black pins. Seat each grey angle on its two blue pins with its foot pointing out. Connect the 25 cm gyro lead.](steps/gyro-boy-16.png)
 
 ### 17
 
@@ -176,19 +176,19 @@ Pin the blue beam across the upright tips. Hinge two tread links over the front 
 
 ### 21
 
-Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind.
+Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.
 
 [LEGO pp. 63-66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=63) · 2 × black `60484` · 2 × red `32140` · 2 × black `2780` · 2 × black `3705` · 2 × black `32072` · 2 × red `59443`
 
-![Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind.](steps/gyro-boy-21.png)
+![Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.](steps/gyro-boy-21.png)
 
 ### 22
 
-Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle.
+Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle. Keep the two rails parallel.
 
 [LEGO pp. 67-68](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=67) · 1 × grey `4519` · 1 × black `45590` · 2 × black `32014` · 2 × grey `44294` · 2 × black `32013` · 2 × red `32054`
 
-![Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle.](steps/gyro-boy-22.png)
+![Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle. Keep the two rails parallel.](steps/gyro-boy-22.png)
 
 ## Tilted EV3 brick
 
@@ -202,11 +202,11 @@ Pin the black T inside the first grey upright. Fit the tan pin below the long bl
 
 ### 24
 
-Insert the red pivot from inside, one hole before the bend. Clip the short leg onto the 9L axle. Check both proposed black pin positions against p. 71.
+Seat the blue axle end at the top of the black link. Insert the red pin one hole before the bend. Put one black pin in the first round hole and one beside the lower axle hole. Slide the tip onto the 9L axle.
 
 [LEGO pp. 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71) · 1 × black `6629` · 2 × black `2780` · 1 × blue `43093` · 1 × red `32054`
 
-![Insert the red pivot from inside, one hole before the bend. Clip the short leg onto the 9L axle. Check both proposed black pin positions against p. 71.](steps/gyro-boy-24.png)
+![Seat the blue axle end at the top of the black link. Insert the red pin one hole before the bend. Put one black pin in the first round hole and one beside the lower axle hole. Slide the tip onto the 9L axle.](steps/gyro-boy-24.png)
 
 ### 25
 
@@ -284,19 +284,19 @@ Make a separate elbow. Insert blue and black pins in holes 1 and 3 of the long b
 
 ### 34
 
-Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94.
+Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94. The lower axle passes through the round hole of the short black beam between the fork arms.
 
 [LEGO pp. 91-94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=91) · 1 × blue `43093` · 2 × black `2780` · 1 × black `41678` · 1 × dark grey `42003` · 1 × black `60483` · 1 × grey `4519` · 1 × black `57518`
 
-![Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94.](steps/gyro-boy-34.png)
+![Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94. The lower axle passes through the round hole of the short black beam between the fork arms.](steps/gyro-boy-34.png)
 
 ### 35
 
-With the lens forward, insert the black pin in the rear hole and blue pin in the centre of the colour sensor. Add the grey eye and black fork. Slide the 3L axle through the eye. Keep the socket clear. Check the wrist axle clears the black pin.
+With the lens forward, put the black pin in the rear hole, the blue axle end in the centre and the grey eye in front. Seat the black fork on both pins. Pass the upper 3L axle through the fork and short black beam into the grey block. Keep the eye free.
 
 [LEGO pp. 95-96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=95) · 1 × white `95650` · 1 × blue `43093` · 1 × black `2780` · 1 × grey `87082` · 1 × black `41678` · 1 × grey `4519`
 
-![With the lens forward, insert the black pin in the rear hole and blue pin in the centre of the colour sensor. Add the grey eye and black fork. Slide the 3L axle through the eye. Keep the socket clear. Check the wrist axle clears the black pin.](steps/gyro-boy-35.png)
+![With the lens forward, put the black pin in the rear hole, the blue axle end in the centre and the grey eye in front. Seat the black fork on both pins. Pass the upper 3L axle through the fork and short black beam into the grey block. Keep the eye free.](steps/gyro-boy-35.png)
 
 ### 36
 
@@ -342,19 +342,19 @@ Start the other elbow separately. Mirror the two pins in holes 1 and 3. Press th
 
 ### 41
 
-Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110.
+Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110. Put the round hole of the short black beam between the fork arms.
 
 [LEGO pp. 107-110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=107) · 1 × blue `43093` · 2 × black `2780` · 1 × black `41678` · 1 × dark grey `42003` · 1 × black `60483` · 1 × grey `4519` · 1 × black `57518`
 
-![Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110.](steps/gyro-boy-41.png)
+![Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110. Put the round hole of the short black beam between the fork arms.](steps/gyro-boy-41.png)
 
 ### 42
 
-Fit the eye and fork to the ultrasonic sensor tab. Push the 3L axle through from the front. Seat the sensor with the two transducers one above the other. Check the wrist axle clears the rear black pin.
+Place the black pin at the rear, blue axle end in the centre and grey eye in front. Seat the fork and slide the upper 3L axle through the fork and black beam into the grey block. Stack the two transducers vertically.
 
 [LEGO pp. 111-112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=111) · 1 × white `95652` · 1 × blue `43093` · 1 × black `2780` · 1 × grey `87082` · 1 × black `41678` · 1 × grey `4519`
 
-![Fit the eye and fork to the ultrasonic sensor tab. Push the 3L axle through from the front. Seat the sensor with the two transducers one above the other. Check the wrist axle clears the rear black pin.](steps/gyro-boy-42.png)
+![Place the black pin at the rear, blue axle end in the centre and grey eye in front. Seat the fork and slide the upper 3L axle through the fork and black beam into the grey block. Stack the two transducers vertically.](steps/gyro-boy-42.png)
 
 ### 43
 

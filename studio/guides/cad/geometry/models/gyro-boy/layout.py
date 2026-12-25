@@ -105,33 +105,36 @@ def gyro(b):
     for s, n in ((-1, 14), (1, 15)):
         b.stage(n, [s, -.55, -1], n)
         for y in (-7, -9):
-            b.part(42003, DARK, (s*2, y, -1), Y, Z)
-        b.pin((s*2, -8.5, -2), U, 87083, DARK)
-        b.part(63869, GREY, (s*2, -8, -2), Y, X*(-s))
-        b.pin((s, -8, -2.5), Z)
+            # The 42003 fits between the two flanges of the motor at x=±3.
+            b.part(42003, DARK, (s*3, y, -1), Y, Z)
+        b.pin((s*3, -8.5, -2), U, 87083, DARK)
+        b.part(63869, GREY, (s*3, -8, -2), Y, X*(-s))
+        b.pin((s*2, -8, -2.5), Z)
         for y in (-7, -9):
-            b.pin((s, y, -2), Z, 32054)
+            b.pin((s*2, y, -2), Z, 32054)
         if s < 0:
-            b.beam(3, (-1, -8, -1), Y, Z, YELLOW)
+            b.beam(3, (-2, -8, -1), Y, Z, YELLOW)
         else:
-            b.part(99380, WHITE, (1, -8, -1), -Z, X)
+            b.part(99380, WHITE, (2, -8, -1), -Z, X)
     b.stage(16, REAR, 7)
     for s in (-1, 1):
         for y in (-7, -9):
             # The axle end (+X locally) goes into the red bush, round end out.
-            b.pin((s, y, -3.5), Z, 43093)
+            b.pin((s*2, y, -3.5), Z, 43093)
     b.beam(11, (0, -8, -3), X, Z, GREY)
     for s in (-1, 1):
-        bent(b, 32526, GREY, (s, -6, -4), U, X*s)
+        bent(b, 32526, GREY, (s*2, -6, -4), U, X*s)
 
 
 def motor(b):
     b.stage(17, [-.8, -.6, 1], 17)
     b.part(99455, WHITE, (0, -12, -3.5), -X, Y)
-    b.axle(2, (0, -12, -3.5), Z)
-    b.wheel(32072, BLACK, (0, -12, -3), Z)
+    # Place a gap between two central knobs opposite each side wheel.
+    diagonal = (X+Y).unit()
+    b.part(32062, RED, (0, -12, -3.5), Z, diagonal)
+    b.part(32072, BLACK, (0, -12, -3), diagonal, Z.cross(diagonal))
     for s in (-1, 1):
-        b.pin((s*1.5, -13, -4))
+        b.pin((s*1.5, -11, -4))
         b.part(55615, GREY, (s*2, -10, -5), Y*s, Z)
     b.stage(18, REAR, 17)
     b.axle(7, (0, -10, -6))
@@ -148,13 +151,13 @@ def motor(b):
     for s in (-1, 1):
         b.pin((s, -14, -.5), Z)
     b.beam(3, (0, -14, -1), X, Z, BLUE)
-    b.part(57518, BLACK, (0, -12, 5.85), X, Y)
-    b.part(57518, BLACK, (0, -10.64, 6.87), X, .6*Y-.8*Z)
+    b.part(57518, BLACK, (0, -12.2, 5.85), -X, U)
+    b.part(57518, BLACK, (0, -10.84, 6.87), -X, .6*U+.8*Z)
     b.stage(21, REAR, 7)
     for s in (-1, 1):
         bent(b, 60484, BLACK, (s*2, -12, -2), -Z, Y)
-        bent(b, 32140, RED, (s*3, -12, -1), -Z, Y)
-        b.pin((s*2.5, -11, -4), X)
+        bent(b, 32140, RED, (s*3, -12, 0), -Z, Y)
+        b.pin((s*2.5, -12, -3), X)
         b.axle(4, (s*2.5, -12, -2))
         b.wheel(32072, BLACK, (s, -12, -2), X)
         b.wheel(59443, RED, (s*4.5, -12, -2), X)
@@ -174,19 +177,19 @@ def head(b):
     slope = .28*Y-.96*Z
 
     def post(s):
-        bent(b, 32271, GREY, (s*4, -12, -4), U, -Z)
-        bent(b, 60484, BLACK, (s*3, -14, -4), U, -Z)
-        for y in (-14, -15):
-            b.pin((s*3.5, y, -4))
-        b.pin((s*4, -13, -4), -s*X, 6558)
-        b.pin((s*3.5, -12, -4), -s*X, 3749, TAN)
-        b.part(87082, GREY, (s*3, -19.2, -5.6), X, Y)
+        bent(b, 32271, GREY, (s*3, -12, -4), U, -Z)
+        bent(b, 60484, BLACK, (s*2, -14, -4), U, -Z)
+        for y in (-14, -16):
+            b.pin((s*2.5, y, -4))
+        b.pin((s*2, -13, -4), -s*X, 6558)
+        b.pin((s*2.5, -12, -4), s*X, 3749, TAN)
+        b.part(87082, GREY, (s*4, -18.6, -4.8), X, Y)
 
     def link(s):
         # Hole 4 carries the red pivot. The toe seats on the 9L cross axle.
-        bent(b, 6629, BLACK, (s*3, -18, -4), out, up)
-        b.pin((s*4, -17.4, -3.2), X)
-        b.pin((s*4, -16.2, -1.6), X)
+        bent(b, 6629, BLACK, (s*4, -18, -4), out, up)
+        b.pin((s*4.5, -17.4, -3.2), X)
+        b.pin((s*4.5, -13, 0), X)
         b.pin((s*3.5, -18, -4), s*X, 43093)
         b.pin((s*4, -15.6, -.8), s*X, 32054)
 
@@ -244,7 +247,7 @@ def arms(b):
         b.part(32013, BLACK, root, across, side.cross(across))
         b.pin(root, across, 6558)
         b.beam(5, root-along-across, along, across, GREY)
-        b.pin(root-2*along-1.5*across, across, 43093)
+        b.pin(root-2*along-1.5*across, -across, 43093)
         b.wheel(59443, RED, root-2*along-2.5*across, across)
         b.stage(first+2, [s, -.9, -.65], 7)
         pivot = root-2*along
@@ -258,28 +261,29 @@ def arms(b):
         joint = pivot+3*side+run-across
         start = joint+outward-run
         bent(b, 6629, BLACK, start, run, across)
-        b.pin(start-.5*outward, -outward, 43093)
+        b.pin(start-.5*outward, outward, 43093)
         b.pin(start+2*run-.5*outward, outward)
         b.part(48989, GREY, joint, outward, run)
         elbow = start+5*run
         front, down = .6*run+.8*across, .8*run-.6*across
         b.stage(first+4, eye, first+3)
-        b.pin(elbow+.5*outward, -outward, 43093)
+        b.pin(elbow+.5*outward, outward, 43093)
         for step in (1, 2):
             b.pin(elbow+step*front+.5*outward, outward)
-        b.part(41678, BLACK, elbow+outward+1.5*front-down, front, outward*s)
-        b.part(42003, DARK, elbow+outward-down, front*s, down)
-        b.part(60483, BLACK, elbow+2*front-down, down, outward*s)
-        b.axle(3, elbow+outward+2*front-down, front)
-        b.part(57518, BLACK, start+1.85*run+outward, across*s, -outward)
+        # Two parallel 3L axles pass through different rows (pp.92–96).
+        b.part(41678, BLACK, elbow+outward+1.5*front-down, front, -outward*s)
+        b.part(42003, DARK, elbow+outward-down, outward, -down)
+        b.part(60483, BLACK, elbow+outward+1.5*front-2*down, front.cross(down), front)
+        b.axle(3, elbow+outward+front-down, front)
+        b.part(57518, BLACK, start+run-.85*across+1.2*outward, run*s, outward)
         b.stage(first+5, other, first+3)
-        hand = elbow+2*front-outward-down
+        hand = elbow+2*front-down
         b.part(95650 if s > 0 else 95652, WHITE, hand, down*s, outward)
-        b.pin(hand-.5*down, -down, 43093)
+        b.pin(hand-.5*down, down, 43093)
         b.pin(hand-front-.5*down, down)
         b.part(87082, GREY, hand+front-down, down, outward)
         b.part(41678, BLACK, hand-.5*front-down+outward, front, -down*s)
-        b.axle(3, hand+.5*front-down+outward, front)
+        b.axle(3, hand-front-down+outward, front)
         b.stage(first+6, eye, 7 if s > 0 else 1)
-        b.part(87080 if s > 0 else 87086, BLACK, elbow+front+outward-2*down,
+        b.part(87080 if s > 0 else 87086, BLACK, elbow+front+outward-3*down,
                outward*s, -front)
