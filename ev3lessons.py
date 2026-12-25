@@ -1,5 +1,6 @@
 """EV3Lessons builds. NXT chassis use an EV3 brick, motors and compatible inputs."""
 
+from guidance import ClassroomBase
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, command
 from vehicle import TwoWheelVehicle
@@ -17,13 +18,13 @@ class _ModularBase(TwoWheelVehicle):
         self.motor("A", degrees=travel(degrees, 180), speed=15 if degrees > 0 else -15)
 
 
-class Enterprise(_ModularBase):
+class Enterprise(ClassroomBase, _ModularBase):
     """EV3Lessons Home build. Proximity is a relative infrared reading."""
 
     range_sensor = "infrared"
 
 
-class Discovery(_ModularBase):
+class Discovery(ClassroomBase, _ModularBase):
     """EV3Lessons Education build. Ultrasonic distance is measured in mm."""
 
     range_sensor = "ultrasonic"

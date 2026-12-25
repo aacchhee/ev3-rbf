@@ -8,6 +8,7 @@ import ev3_dc as ev
 
 from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES, SampleGroup,
                    command, condition_sensors, record)
+from methods import brick_method
 from motion import Drive as _Drive, motor_travel
 from outcomes import FAULT_MS, GLOBAL_BYTES, MAGIC, SUCCESS_MS, Result
 from panel import Panel, PanelCommands
@@ -15,7 +16,7 @@ from rbf import Program
 from recording import MAX_ROWS, Recording
 from runner import run_lesson
 from runtime import COMPARE32, Values
-from sensors import REFLECTION, TOUCH, Sensor
+from sensors import REFLECTION, SOURCES, TOUCH, Sensor
 
 
 MAX_STEPS = 100
@@ -47,6 +48,11 @@ class _BrakeAll:
 
 
 @dataclass(frozen=True)
+class _RequireTarget:
+    text: str = "End lesson with a fault if target not reached"
+
+
+@dataclass(frozen=True)
 class _SensorWait:
     sensor: Sensor
     port: int
@@ -55,7 +61,7 @@ class _SensorWait:
 
 
 _Action = (_Beep | _Wait | _Drive | _SensorWait | Block | Marker | Assign | Log
-           | SampleGroup | Panel | _BrakeAll)
+           | SampleGroup | Panel | _BrakeAll | _RequireTarget)
 _PORTS = {"A": ev.PORT_A, "B": ev.PORT_B, "C": ev.PORT_C, "D": ev.PORT_D}
 _COMPARE = {"<": ev.opJr_Lt8, "<=": ev.opJr_Lteq8, "==": ev.opJr_Eq8,
             "!=": ev.opJr_Neq8, ">=": ev.opJr_Gteq8, ">": ev.opJr_Gt8}
@@ -86,6 +92,12 @@ class Robot(PanelCommands):
         if len(self._actions) >= MAX_STEPS:
             raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
         self._actions.append(action)
+
+    def _require_target(self):
+        self._record(_RequireTarget())
+
+    def _sensor_port(self, method, port, default):
+        return default if port is None else port
 
     @property
     def motor_mask(self) -> int:
@@ -310,7 +322,14 @@ def _max_drive(actions, cost) -> int:
 
 
 def _reads(action):
-    if isinstance(action, SampleGroup):
+    if isinstance(action, _Drive):
+        if action.guard:
+            for source, _ in action.guard.sources:
+                yield SOURCES[source][0]
+        for arg in (action.turn, action.speed, action.degrees, action.rotations, action.seconds):
+            if isinstance(arg, Expr):
+                yield from arg.sensors()
+    elif isinstance(action, SampleGroup):
         yield action.sensor
     elif isinstance(action, Assign):
         yield from action.expr.sensors()
@@ -352,9 +371,9 @@ def _budget(actions) -> int:
                 if drives > MAX_STEPS:
                     raise ValueError(f"loops exceed {MAX_STEPS} drive calls. Lower max_iterations")
             if isinstance(action, Log):
-                if columns is not None and columns != action.names:
+                if columns is not None and columns != action.columns:
                     raise ValueError("use the same log columns in the same order throughout a lesson")
-                columns = action.names
+                columns = action.columns
                 rows += repeats
                 if rows > MAX_ROWS:
                     raise ValueError(f"limit of {MAX_ROWS} logged rows across all paths")
@@ -366,7 +385,7 @@ def _budget(actions) -> int:
 
 
 def _duration(action: _Action) -> int:
-    if isinstance(action, (Assign, Log, SampleGroup, Panel, _BrakeAll)):
+    if isinstance(action, (Assign, Log, SampleGroup, Panel, _BrakeAll, _RequireTarget)):
         return 0
     if isinstance(action, _SensorWait):
         return action.ticks * action.sensor.poll_ms
@@ -376,10 +395,10 @@ def _duration(action: _Action) -> int:
 
 
 def _describe(action: _Action) -> str:
-    if isinstance(action, (Assign, Block, SampleGroup, Panel, _BrakeAll)):
+    if isinstance(action, (Assign, Block, SampleGroup, Panel, _BrakeAll, _RequireTarget)):
         return action.text
     if isinstance(action, Log):
-        return f"Log elapsed_ms, {', '.join(action.names)} to Samples.bin"
+        return f"Log elapsed_ms, {', '.join(action.columns)} to Samples.bin"
     if isinstance(action, Marker):
         return action.kind
     if isinstance(action, _SensorWait):
@@ -418,6 +437,11 @@ def _describe(action: _Action) -> str:
             description += f" for {duration}"
         if action.calculated:
             details.append("checked on brick")
+        if action.guard:
+            g = action.guard
+            inputs = " and ".join(f"{name}({port + 1})" for name, port in g.sources)
+            details.append(f"until {inputs} {g.op} {g.threshold}" +
+                           (f" +/- {g.tolerance}" if g.tolerance else ""))
         if details:
             description += f" ({', '.join(details)})"
         if action.ms < SHORT_DRIVE_MS:
@@ -467,7 +491,7 @@ class _Lesson:
             self.counts = p.local(4), p.local(4)
             self.changed = p.local(4), p.local(4)
         if sensors:
-            if drive:
+            if drive and not any(isinstance(a, _Drive) and a.guard for a in actions):
                 # Sensor waits and drives never overlap. The next drive rewrites
                 # all three values, including the full DATA32 start time.
                 self.ticks, self.reading, self.armed = self.kind, self.busy, self.start
@@ -478,7 +502,7 @@ class _Lesson:
         p.emit(ev.opMove8_8, MAGIC, ev.GVX(0))
         self.values = Values(p, self.fault, self.sample)
         log = next((a for a in actions if isinstance(a, Log)), None)
-        self.recording = Recording(p, log.names) if log else None
+        self.recording = Recording(p, log.columns) if log else None
 
     def fault(self, code: Result, port: int = 0) -> str:
         return self.faults.setdefault((code, port), f"fault_{code.name}_{port}")
@@ -502,7 +526,11 @@ class _Lesson:
         elif isinstance(action, _BrakeAll):
             self.p.emit(ev.opOutput_Stop, 0, 15, 1)
         elif isinstance(action, Log):
-            self.recording.append(self.values.variables)
+            self.recording.append({c: self.values.variables[n]
+                                   for c, n in zip(action.columns, action.names)})
+        elif isinstance(action, _RequireTarget):
+            self.p.jump(ev.opJr_Eq32, self.fault(Result.TARGET),
+                        self.values.variables["goal.result"], 0)
         elif isinstance(action, _Beep):
             self.p.tone(action.hz, action.ms, action.volume)
         elif isinstance(action, _Wait):
@@ -597,9 +625,57 @@ class _Lesson:
         p.label(ready)
         return result
 
+    def guard(self, step, guard, *, moving):
+        """Prime modes at rest. Never wait for a bad sensor with motors running."""
+        p = self.p
+        phase = "moving" if moving else "initial"
+        label = f"guard_{step}_{phase}"
+        readings = []
+        for source, port in guard.sources:
+            sensor = SOURCES[source][0]
+            key = f"{label}_{port}"
+            raw = (self.read_sensor(sensor, port, key, self.fault(sensor.timeout, port + 1))
+                   if moving else self.sample(sensor, port, key))
+            if sensor.raw_count:
+                readings.append(raw[0])
+            else:
+                # Percent reads share a single byte. Snapshot each before reading the next.
+                reading = p.local(4)
+                p.emit(ev.opMove8_32, raw, reading)
+                readings.append(reading)
+        threshold = self.values.evaluate(guard.threshold)
+        hit = f"moving_target_{step}" if moving else f"target_{step}"
+        miss = label + "_miss"
+        if guard.tolerance:
+            # The sensor's positive direction is clockwise. Positive lesson turns go left.
+            error = p.local(4)
+            p.emit(ev.opSub32, readings[0], threshold, error)
+            p.jump(ev.opJr_Lteq32, hit, self.values.absolute(error), guard.tolerance)
+            if moving:
+                product = p.local(4)
+                p.emit(ev.opMul32, error, self.values.variables["goal.turn"], product)
+                p.jump(ev.opJr_Lt32, f"overshoot_{step}", product, 0)
+            else:
+                self.values.store("goal.turn", 200)
+                p.jump(ev.opJr_Gt32, miss, error, 0)
+                self.values.store("goal.turn", -200)
+        else:
+            for i, reading in enumerate(readings):
+                if guard.sources[i][0] == "distance_mm":
+                    p.jump(ev.opJr_Eq32, f"brake_{step}", reading, 2550)
+                passed = f"{label}_{i}_ok"
+                p.jump(COMPARE32[guard.op], passed, reading, threshold)
+                p.jump(ev.opJr, miss)
+                p.label(passed)
+            p.jump(ev.opJr, hit)
+        p.label(miss)
+
     def drive(self, step: int, action: _Drive) -> None:
         p = self.p
         deadline = _duration(action)
+        if action.guard:
+            self.values.store("goal.result", 0)
+            self.guard(step, action.guard, moving=False)
         if action.calculated:
             speed, wire_turn, turn, amount = self.values.drive(action)
             if action.seconds is not None:
@@ -662,14 +738,19 @@ class _Lesson:
             p.jump(ev.opJr_Gteq32, self.fault(Result.NO_ROTATION, index + 1),
                    self.elapsed, NO_ROTATION_MS)
             p.label(checked)
+        if action.guard:
+            self.guard(step, action.guard, moving=True)
         p.emit(ev.opOutput_Test, 0, mask, self.busy)
         p.jump(ev.opJr_False, done, self.busy)
         p.emit(ev.opTimer_Read, self.elapsed)
         p.emit(ev.opSub32, self.elapsed, self.start, self.elapsed)
         p.jump(ev.opJr_Gteq32, self.fault(Result.DEADLINE), self.elapsed, deadline)
         p.jump(ev.opJr, moving)
+        if action.guard:
+            p.label(f"moving_target_{step}")
+            self.values.store("goal.result", 1)
         p.label(done)
-        if (len(action.ports) == 1 or action.calculated or action.measured
+        if (len(action.ports) == 1 or action.calculated or action.measured or action.guard
                 or (self.loops and action.ms < SHORT_DRIVE_MS)):
             # A short pass can finish before the stall timer expires. After
             # at least one wait, last == start means no count ever changed.
@@ -682,6 +763,13 @@ class _Lesson:
                     p.jump(ev.opJr_Eq32, self.fault(Result.NO_ROTATION, port.bit_length()),
                            last, self.start)
                     p.label(skip)
+        if action.guard:
+            p.jump(ev.opJr, f"brake_{step}")
+            p.label(f"target_{step}")
+            self.values.store("goal.result", 1)
+            p.label(f"overshoot_{step}")
+            p.label(f"brake_{step}")
+            p.emit(ev.opOutput_Stop, 0, mask, 1)
 
     def sensor(self, step: int, action: _SensorWait) -> None:
         p = self.p
