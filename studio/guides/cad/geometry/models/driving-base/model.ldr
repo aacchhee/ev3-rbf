@@ -1,0 +1,119 @@
+0 Robot Educator · Driving base - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2-5. Put a long blue pin above the hub. Fit the grey bent rail with its tip down. Join the black 4L axle to a red sleeve at the rear. Add an axle pin at the tip and three pins along the rail.
+1 15 60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 1 80 -60 -40 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 71 80 -60 -80 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 70 -60 -80 1 0 0 0 -1 0 0 0 -1 3705.dat
+1 4 30 -60 -80 0 0 1 -1 0 0 0 -1 0 59443.dat
+1 1 90 -28 64 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 0 90 -60 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 80 -60 20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 80 -60 40 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Pages 6-8. Hang the grey L from the rail. Pin above and below the hub. Pass the 8L axle from inside and cap the two pins with the black beam.
+1 71 100 20 0 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 110 -20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 110 20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 72 108 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
+1 0 120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Pages 9. Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose.
+1 15 100 4 148 0 -1 0 -1 0 0 0 0 -1 32348.dat
+1 1 90 -44 52 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 72 128 4 148 -1 0 0 0 1 0 0 0 -1 87083.dat
+0 STEP
+0 // Pages 10-12. Build the 5 × 7 bridge separately. Insert two black pins along the top edge. Put two blue axle pins and grey cross blocks on the lower corners.
+1 71 0 -80 40 0 0 -1 -1 0 0 0 1 0 64179.dat
+1 0 -40 -130 40 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 1 -60 -40 30 0 0 -1 0 -1 0 -1 0 0 43093.dat
+1 71 -60 -40 20 0 0 1 0 -1 0 1 0 0 6536.dat
+1 0 40 -130 40 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 1 60 -40 30 0 0 -1 0 -1 0 -1 0 0 43093.dat
+1 71 60 -40 20 0 0 1 0 -1 0 1 0 0 6536.dat
+0 STEP
+0 // Pages 13-14. Press the bridge onto the two projecting blue pins. Insert the grey 3L axle halfway across the red coupling.
+1 71 0 -60 -80 1 0 0 0 -1 0 0 0 -1 4519.dat
+0 STEP
+0 // Pages 15-17. Start the opposite motor separately. Mirror the rail and pin layout. Point the second red sleeve towards the first.
+1 15 -60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 1 -80 -60 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -80 -60 -80 0 -1 0 1 0 0 0 0 1 32271.dat
+1 0 -70 -60 -80 1 0 0 0 -1 0 0 0 -1 3705.dat
+1 4 -30 -60 -80 0 0 1 -1 0 0 0 -1 0 59443.dat
+1 1 -90 -28 64 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -90 -60 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 1 -80 -60 20 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 1 -80 -60 40 1 0 0 0 -1 0 0 0 -1 6558.dat
+0 STEP
+0 // Pages 18-20. Pin on the L and black beam. Feed the second 8L axle out through the red hub.
+1 71 -100 20 0 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 -110 -20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -110 20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 72 -108 0 0 1 0 0 0 -1 0 0 0 -1 55013.dat
+1 0 -120 0 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Pages 21. Add the other white fork and outward stop axle. Keep both fork tips level.
+1 15 -100 4 148 0 -1 0 -1 0 0 0 0 -1 32348.dat
+1 1 -90 -44 52 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 72 -128 4 148 1 0 0 0 -1 0 0 0 -1 87083.dat
+0 STEP
+0 // Pages 22-24. Join both motors at the bridge and red sleeves. Turn over. Lock the long frame across the motor tails with two red bush pins per side.
+1 71 0 0 -160 0 0 -1 0 1 0 1 0 0 64178.dat
+1 4 -80 0 -180 1 0 0 0 -1 0 0 0 -1 32054.dat
+1 4 -80 0 -140 1 0 0 0 -1 0 0 0 -1 32054.dat
+1 4 80 0 -180 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 80 0 -140 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Pages 25-29. Make a separate caster. Slide the axle and long pin through a red elbow, socket and matching elbow. Clip a grey corner unit on each side.
+1 4 -20 0 -280 0 1 0 -1 0 0 0 0 1 32140.dat
+1 71 0 0 -280 1 0 0 0 -1 0 0 0 -1 4519.dat
+1 1 0 0 -240 1 0 0 0 -1 0 0 0 -1 6558.dat
+1 71 -40 0 -220 0 0 -1 -1 0 0 0 1 0 55615.dat
+1 72 0 40 -260 0 -1 0 0 0 -1 1 0 0 92911.dat
+1 4 20 0 -280 0 1 0 -1 0 0 0 0 1 32140.dat
+1 71 40 0 -220 0 0 1 1 0 0 0 1 0 55615.dat
+0 STEP
+0 // Pages 30-32. Make two black crossbars with two blue axle pins and one black pin each. Fit both, press in the steel ball and attach the caster behind the long frame.
+1 0 -60 -20 -220 0 1 0 1 0 0 0 0 -1 32184.dat
+1 0 -60 -20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -40 -10 -220 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 1 -80 -10 -220 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 0 60 -20 -220 0 1 0 1 0 0 0 0 -1 32184.dat
+1 0 60 -20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 40 -10 -220 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 1 80 -10 -220 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 80 0 40 -260 1 0 0 0 1 0 0 0 1 99948.dat
+0 STEP
+0 // Pages 33-35. Press four pins into the rear motor ears. Add the grey five-hole beam between the red corners. Point two new pins up.
+1 71 0 -100 -220 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -40 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -60 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -60 -120 -220 0 -1 0 0 0 -1 1 0 0 44809.dat
+1 0 -60 -130 -200 0 0 -1 -1 0 0 0 1 0 2780.dat
+1 0 40 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 60 -100 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 60 -120 -220 0 -1 0 0 0 -1 1 0 0 44809.dat
+1 0 60 -130 -200 0 0 -1 -1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Pages 36-37. Fit the battery pack as shown by LEGO. Lower the EV3 onto the four upright pins with outputs A–D towards the forks.
+1 15 0 -220 -80 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 // Pages 38-40. Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth.
+1 15 100 -60 0 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 90 -220 0 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 0 90 -180 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 71 150 0 0 0 0 -1 1 0 0 0 -1 0 56908.dat
+1 0 147.5 0 0 0 0 -1 1 0 0 0 -1 0 41897.dat
+1 15 192 0 0 0 1 0 1 0 0 0 0 -1 41669.dat
+0 STEP
+0 // Pages 41-46. Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels.
+1 15 -100 -60 0 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 1 -90 -220 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -90 -180 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 71 -150 0 0 0 0 1 -1 0 0 0 -1 0 56908.dat
+1 0 -147.5 0 0 0 0 1 -1 0 0 0 -1 0 41897.dat
+1 15 -192 0 0 0 -1 0 -1 0 0 0 0 -1 41669.dat
