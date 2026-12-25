@@ -30,8 +30,8 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 ### 3
 
-Turn the same carrier a quarter turn on the A-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.
+Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5)
 
-![Turn the same carrier a quarter turn on the A-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.](steps/color-down-03.png)
+![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.](steps/color-down-03.png)

@@ -11,7 +11,7 @@ def probe(key):
     # Both colour guides show the same loose part stack on pp. 2–3.
     touch = key == "touch"
     down = key == "color-down"
-    s = 1 if touch else -1
+    s = -1 if touch else 1
     b = make(key, {"touch": "Touch sensor", "color-down": "Colour sensor facing down",
                    "color-front": "Colour sensor facing forward"}[key])
     b.chapter("Sensor carrier|Sensorfeste|Держатель датчика|Sensorhalter")
@@ -21,11 +21,11 @@ def probe(key):
     axis = tip - forward
     b.step("2", "Push the grey 3L axle into the black two-hole beam.|Skyv den grå 3L-akselen inn i den svarte tohullsbjelken.|Вставьте серую ось 3L в чёрную балку с двумя отверстиями.|Schiebe die graue 3L-Achse in den schwarzen Zweierbalken.")
     b.axle(3, axis)
-    b.part(60483, BLACK, axis - s*X, -s*vertical, -s*X)
+    b.part(60483, BLACK, axis - s*X, s*vertical, -s*X)
     b.step("3-4", "Seat the red button at the front. Close the axle with the thin black lever on the outside.|Vend den røde knappen fremover. Lås akselen med den tynne svarte armen på utsiden.|Направьте красную кнопку вперёд. Закройте ось тонким чёрным рычагом снаружи.|Richte den roten Taster nach vorn. Sichere die Achse außen mit dem dünnen schwarzen Hebel." if touch else
            "Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.|Skyv fargesensoren inn på akselen. Fest den tynne armen på motsatt side med pinnen i sensorfoten.|Наденьте датчик цвета на ось. С другой стороны поставьте тонкий рычаг штифтом в основание датчика.|Schiebe den Farbsensor auf die Achse. Stecke den dünnen Hebel auf die Gegenseite und seinen Stift in den Sensorfuß.")
     b.part(95648 if touch else 95650, WHITE, axis, -X, vertical)
-    b.part("33299a", BLACK, tip + s*X, s*vertical, -s*X)
+    b.part("33299a", BLACK, tip + s*X, -s*vertical, -s*X)
     return b
 
 
@@ -33,13 +33,13 @@ def gyro():
     b = make("gyro", "Gyro mast")
     b.chapter("Rear mast|Bakre mast|Задняя стойка|Hinterer Mast")
     b.step("2-4", "Put a 3L axle in each end of one bent white beam. Slide the gyro onto the upper axle, socket facing back.|Sett en 3L-aksel i hver ende av en hvit vinkelbjelke. Skyv gyroen på øvre aksel med kontakten bakover.|Вставьте оси 3L в концы белой изогнутой балки. Наденьте гироскоп на верхнюю ось разъёмом назад.|Stecke je eine 3L-Achse in die Enden eines weißen Winkelbalkens. Schiebe den Gyrosensor mit der Buchse nach hinten auf die obere Achse.", eye=REAR)
-    b.part(32348, WHITE, (-1, -10.8, -14.4), Z, -X)
+    b.part(32348, WHITE, (-1, -10.8, -14.4), Z, X)
     for y, z in ((-10.8, -14.4), (-6, -12)):
         b.axle(3, (0, y, z))
     b.part(99380, WHITE, (0, -10.8, -14.4), -X, Y)
     b.step("4-6", "Hang a second bend between the cheeks. Close with the third beam. Add a 3L axle at the elbow and one at the foot.|Heng en ny vinkel mellom sidene. Lukk med tredje bjelke. Sett en 3L-aksel i knekken og en i foten.|Подвесьте вторую балку между боковинами. Закройте третьей. Вставьте оси 3L в сгиб и основание.|Hänge den zweiten Winkel zwischen die Wangen. Schließe mit dem dritten Balken. Stecke je eine 3L-Achse in Knick und Fuß.", eye=REAR)
     b.part(32348, WHITE, (0, -3, -12), -Z, X)
-    b.part(32348, WHITE, (1, -10.8, -14.4), Z, -X)
+    b.part(32348, WHITE, (1, -10.8, -14.4), Z, X)
     for y, z in ((-7.8, -14.4), (-3, -12)):
         b.axle(3, (0, y, z))
     b.step("7", "Slide a grey block over each lower axle end. Insert the two red locking pins towards the robot.|Sett en grå kobling på hver ende av den nederste akselen. Før begge røde låsepinner mot roboten.|Наденьте серые соединители на концы нижней оси. Направьте два красных штифта к роботу.|Schiebe graue Verbinder auf beide Enden der unteren Achse. Richte die roten Sicherungsstifte zum Roboter.", eye=REAR)
@@ -141,9 +141,9 @@ def lifter():
 
 
 MOUNT = {
-    "color-front": ("5-7", "Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.|Bruk gaffelen på A-siden med linsen fremover. Før 25 cm kabel over hjulet til inngang 3.|Установите на вилку со стороны A линзой вперёд. Проведите кабель 25 см над колесом ко входу 3.|Nutze die Gabel auf Seite A mit der Linse nach vorn. Führe 25 cm Kabel über das Rad zu Eingang 3."),
-    "color-down": ("5-7", "Turn the same carrier a quarter turn on the A-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.|Drei holderen en kvart omdreining på gaffelen ved A så linsen vender ned. Før 25 cm kabel til inngang 3 utenom dekket.|Поверните держатель на четверть оборота на вилке со стороны A линзой вниз. Проложите кабель 25 см мимо шины ко входу 3.|Drehe den Halter an der Gabel auf Seite A um eine Vierteldrehung mit der Linse nach unten. Führe 25 cm Kabel am Reifen vorbei zu Eingang 3."),
-    "touch": ("5-7", "Slide onto the D-side fork with the button forward. Run 25 cm to input 1 above the tyre.|Skyv inn på gaffelen ved D med knappen frem. Før 25 cm kabel over dekket til inngang 1.|Наденьте на вилку со стороны D кнопкой вперёд. Проведите кабель 25 см над шиной ко входу 1.|Schiebe den Halter mit dem Taster nach vorn auf die Gabel bei D. Führe 25 cm Kabel über den Reifen zu Eingang 1."),
+    "color-front": ("5-7", "Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.|Bruk gaffelen på D-siden med linsen fremover. Før 25 cm kabel over hjulet til inngang 3.|Установите на вилку со стороны D линзой вперёд. Проведите кабель 25 см над колесом ко входу 3.|Nutze die Gabel auf Seite D mit der Linse nach vorn. Führe 25 cm Kabel über das Rad zu Eingang 3."),
+    "color-down": ("5-7", "Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.|Drei holderen en kvart omdreining på gaffelen ved D så linsen vender ned. Før 25 cm kabel til inngang 3 utenom dekket.|Поверните держатель на четверть оборота на вилке со стороны D линзой вниз. Проложите кабель 25 см мимо шины ко входу 3.|Drehe den Halter an der Gabel auf Seite D um eine Vierteldrehung mit der Linse nach unten. Führe 25 cm Kabel am Reifen vorbei zu Eingang 3."),
+    "touch": ("5-7", "Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.|Skyv inn på gaffelen ved A med knappen frem. Før 25 cm kabel over dekket til inngang 1.|Наденьте на вилку со стороны A кнопкой вперёд. Проведите кабель 25 см над шиной ко входу 1.|Schiebe den Halter mit dem Taster nach vorn auf die Gabel bei A. Führe 25 cm Kabel über den Reifen zu Eingang 1."),
     "gyro": ("8-10", "Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2.|Trykk begge pinnene inn i den bakre femhullsbjelken. Før 50 cm kabel over kulehjulet til inngang 2.|Вставьте штифты в заднюю балку с пятью отверстиями. Проведите кабель 50 см над шаровой опорой ко входу 2.|Drücke beide Stifte in den hinteren Fünferbalken. Führe 50 cm Kabel über der Kugelrolle zu Eingang 2."),
     "medium": ("20-21", "Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.|Koble 25 cm kabel til A. Hold den over drevene og unna gaffelen.|Подключите кабель 25 см к A. Проложите его над передачей вне хода вилки.|Verbinde das 25-cm-Kabel mit A. Halte es über den Rädern des Getriebes und außerhalb des Gabelwegs."),
     "ultrasonic": ("6-9", "Press the two blue pins into the lower front rail. Route 25 cm underneath between the motors and up to input 4, clear of the ball.|Trykk de blå pinnene inn i nedre frontbjelke. Før 25 cm kabel under mellom motorene og opp til inngang 4 utenom kulen.|Вставьте синие штифты в нижнюю переднюю балку. Проведите кабель 25 см снизу между моторами ко входу 4 в обход шара.|Drücke die blauen Stifte in den unteren Frontbalken. Führe 25 cm Kabel unten zwischen den Motoren an der Kugel vorbei zu Eingang 4."),
@@ -182,7 +182,7 @@ def finish_module(b, chassis, render):
                       ("back", [0, 0, -1]), ("overview", FRONT)]:
         jobs.append([name + ".png", eye, rows, 0, 900])
     n = len(groups) + 1
-    eye = {"gyro": REAR, "touch": FRONT, "color-down": (-1, .3, .63)}.get(key, (-.82, -.57, 1))
+    eye = {"gyro": REAR, "color-down": (-1, .3, .63)}.get(key, (-.82, -.57, 1))
     base_rows = [] if key == "cuboid" else chassis
     jobs.append([f"steps/{key}-{n:02}.png", eye, base_rows + rows, len(base_rows), 1000])
     if render:

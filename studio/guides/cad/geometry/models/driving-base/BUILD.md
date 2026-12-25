@@ -167,11 +167,11 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 #### 3
 
-Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.
+Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5)
 
-![Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.](color-front/steps/color-front-03.png)
+![Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.](color-front/steps/color-front-03.png)
 
 
 ## Colour sensor facing down
@@ -200,11 +200,11 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 #### 3
 
-Turn the same carrier a quarter turn on the A-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.
+Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5)
 
-![Turn the same carrier a quarter turn on the A-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.](color-down/steps/color-down-03.png)
+![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.](color-down/steps/color-down-03.png)
 
 
 ## Touch sensor
@@ -231,11 +231,11 @@ Seat the red button at the front. Close the axle with the thin black lever on th
 
 #### 3
 
-Slide onto the D-side fork with the button forward. Run 25 cm to input 1 above the tyre.
+Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5)
 
-![Slide onto the D-side fork with the button forward. Run 25 cm to input 1 above the tyre.](touch/steps/touch-03.png)
+![Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.](touch/steps/touch-03.png)
 
 
 ## Gyro mast

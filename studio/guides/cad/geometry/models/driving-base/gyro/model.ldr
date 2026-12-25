@@ -4,14 +4,14 @@
 0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us
 0 // Independent reconstruction. See AUDIT.md for scope and limitations.
 0 // Pages 2-4. Put a 3L axle in each end of one bent white beam. Slide the gyro onto the upper axle, socket facing back.
-1 15 -20 -216 -288 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 15 -20 -216 -288 0 1 0 0 0 1 1 0 0 32348.dat
 1 71 0 -216 -288 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 71 0 -120 -240 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 15 0 -216 -288 -1 0 0 0 1 0 0 0 -1 99380.dat
 0 STEP
 0 // Pages 4-6. Hang a second bend between the cheeks. Close with the third beam. Add a 3L axle at the elbow and one at the foot.
 1 15 0 -60 -240 0 1 0 0 0 -1 -1 0 0 32348.dat
-1 15 20 -216 -288 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 15 20 -216 -288 0 1 0 0 0 1 1 0 0 32348.dat
 1 71 0 -156 -288 1 0 0 0 -1 0 0 0 -1 4519.dat
 1 71 0 -60 -240 1 0 0 0 -1 0 0 0 -1 4519.dat
 0 STEP

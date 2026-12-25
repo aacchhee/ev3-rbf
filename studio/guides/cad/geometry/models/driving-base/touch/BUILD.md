@@ -28,8 +28,8 @@ Seat the red button at the front. Close the axle with the thin black lever on th
 
 ### 3
 
-Slide onto the D-side fork with the button forward. Run 25 cm to input 1 above the tyre.
+Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us#page=5)
 
-![Slide onto the D-side fork with the button forward. Run 25 cm to input 1 above the tyre.](steps/touch-03.png)
+![Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.](steps/touch-03.png)

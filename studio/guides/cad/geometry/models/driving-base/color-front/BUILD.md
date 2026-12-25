@@ -30,8 +30,8 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 ### 3
 
-Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.
+Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt4e905d4d328957d7/5f8801d9d041c37a4af70688/ev3-color-sensor-forward-driving-base.pdf?locale=en-us#page=5)
 
-![Use the fork on the A side with the lens forward. Connect 25 cm to input 3 above the wheel.](steps/color-front-03.png)
+![Use the fork on the D side with the lens forward. Connect 25 cm to input 3 above the wheel.](steps/color-front-03.png)
