@@ -110,7 +110,7 @@
 1 0 147.5 0 0 0 0 -1 1 0 0 0 -1 0 41897.dat
 1 15 192 0 0 0 1 0 1 0 0 0 0 -1 41669.dat
 0 STEP
-0 // Pages 41-46. Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels.
+0 // Pages 41-46. Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.
 1 15 -100 -60 0 0 -1 0 0 0 1 -1 0 0 32009.dat
 1 1 -90 -220 0 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 0 -90 -180 0 1 0 0 0 -1 0 0 0 -1 2780.dat

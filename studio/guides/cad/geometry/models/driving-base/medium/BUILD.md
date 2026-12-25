@@ -70,8 +70,8 @@ Plug in the motor before sliding it through the bridge. Insert four red pins, tw
 
 ### 8
 
-Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.
+Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep. Seat all four red stops flush. Check the fork can swing freely.
 
 [LEGO pp. 20-21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
-![Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.](steps/medium-08.png)
+![Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep. Seat all four red stops flush. Check the fork can swing freely.](steps/medium-08.png)

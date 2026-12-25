@@ -130,11 +130,11 @@ Pin the tall white brace between the rail and EV3. Press the rim into the tyre. 
 
 ### 15
 
-Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels.
+Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.
 
 [LEGO pp. 41-46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=41) · 1 × white `32009` · 1 × blue `43093` · 1 × black `2780` · 1 × grey `56908` · 1 × black `41897` · 1 × white `41669`
 
-![Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels.](steps/driving-base-15.png)
+![Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.](steps/driving-base-15.png)
 
 ## Optional builds
 
@@ -200,11 +200,11 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 #### 3
 
-Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.
+Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. The height is approximate. Keep a gap under the lens.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5)
 
-![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre.](color-down/steps/color-down-03.png)
+![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. The height is approximate. Keep a gap under the lens.](color-down/steps/color-down-03.png)
 
 
 ## Touch sensor
@@ -270,11 +270,11 @@ Slide a grey block over each lower axle end. Insert the two red locking pins tow
 
 #### 4
 
-Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2.
+Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.
 
 [LEGO pp. 8-10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=8)
 
-![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2.](gyro/steps/gyro-04.png)
+![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.](gyro/steps/gyro-04.png)
 
 
 ## Ultrasonic rangefinder
@@ -382,11 +382,11 @@ Plug in the motor before sliding it through the bridge. Insert four red pins, tw
 
 #### 8
 
-Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.
+Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep. Seat all four red stops flush. Check the fork can swing freely.
 
 [LEGO pp. 20-21](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=20)
 
-![Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep.](medium/steps/medium-08.png)
+![Connect the 25 cm lead to A. Keep it above the gears and outside the fork sweep. Seat all four red stops flush. Check the fork can swing freely.](medium/steps/medium-08.png)
 
 
 ## Colour cuboid
@@ -405,11 +405,11 @@ Lay a 5 × 7 frame flat. Stand four long blue pins along each long edge, skippin
 
 #### 2
 
-Stack two beams of each colour. Pair green with red and yellow with blue. Pin each pair through its centre.
+Stack two beams of each colour. Pair green with red and yellow with blue. Insert one black pin into the middle hole of each same-colour stack.
 
 [LEGO pp. 3-4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=3) · 2 × red `32523` · 4 × black `2780` · 2 × green `32523` · 2 × blue `32523` · 2 × yellow `32523`
 
-![Stack two beams of each colour. Pair green with red and yellow with blue. Pin each pair through its centre.](cuboid/steps/cuboid-02.png)
+![Stack two beams of each colour. Pair green with red and yellow with blue. Insert one black pin into the middle hole of each same-colour stack.](cuboid/steps/cuboid-02.png)
 
 #### 3
 

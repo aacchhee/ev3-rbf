@@ -20,11 +20,11 @@ Lay a 5 × 7 frame flat. Stand four long blue pins along each long edge, skippin
 
 ### 2
 
-Stack two beams of each colour. Pair green with red and yellow with blue. Pin each pair through its centre.
+Stack two beams of each colour. Pair green with red and yellow with blue. Insert one black pin into the middle hole of each same-colour stack.
 
 [LEGO pp. 3-4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1fe124b60c33b2b7/5f8801dd30c48e7ee7c062df/ev3-cuboid.pdf?locale=en-us#page=3) · 2 × red `32523` · 4 × black `2780` · 2 × green `32523` · 2 × blue `32523` · 2 × yellow `32523`
 
-![Stack two beams of each colour. Pair green with red and yellow with blue. Pin each pair through its centre.](steps/cuboid-02.png)
+![Stack two beams of each colour. Pair green with red and yellow with blue. Insert one black pin into the middle hole of each same-colour stack.](steps/cuboid-02.png)
 
 ### 3
 

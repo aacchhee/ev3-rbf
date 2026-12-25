@@ -36,8 +36,8 @@ Slide a grey block over each lower axle end. Insert the two red locking pins tow
 
 ### 4
 
-Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2.
+Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.
 
 [LEGO pp. 8-10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=8)
 
-![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2.](steps/gyro-04.png)
+![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.](steps/gyro-04.png)
