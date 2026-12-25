@@ -1,0 +1,17 @@
+# Egg Decorator · Education 45544
+
+Filipp Sudanov’s [15-minute building video](https://www.youtube.com/watch?v=1yc62Ku6-4I) credits the [RoboCamp Home edition](https://www.robocamp.eu/en/robotic-egg-decorator-mindstorms-ev3/). This is an independent stud-grid reconstruction of the Education variant. Original design and footage remain with their owners. See [stages with time links](BUILD.md), [parts list](INVENTORY.md) and [LEGO’s element survey](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltaf75c010020dcf87/5ec7f38823113b7a82b6e834/ev3-design-engineering-element-survey.pdf?locale=en-us).
+
+## Reference checks
+
+The EV3 brackets and transverse drive appear at [01:30](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=90s), lift bevel at [06:01](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=361s), parallel rails and clamp in the sequence [07:31](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=451s) to [10:32](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=632s). Compare the blue pins and yellow spacers at [12:02](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=722s) with the assembled jaws and pen drive at [13:20](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=800s).
+
+The fork is fitted by hand at [14:12](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=852s), followed by the marker at [14:22](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=862s) and elastic at [14:32](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=872s). Compare the assembled empty holder at [14:42](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=882s), manual loading at [14:52](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=892s) and the loaded horizontal egg at [14:57](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=897s). These shots establish where the pen and egg sit. I could not verify powered rotation, pen sweep or lift from the sampled footage. The intended motions come from the project file.
+
+## Before running
+
+The drawings show a setup pose without egg, felt pen, elastic or cables. Leave slack in all leads clear of the jaw discs and pivot. Check the program **before plugging in**. In the [creator’s project](https://github.com/filippsudanov/ev3/blob/master/egg_painter.ev3) both the diagram note and the motor blocks in `Program.ev3p` give **A large spin, B large sweep, C medium lift**. The classroom catalogue instead lists A medium and B and C large. Swap the A and C leads when changing between these assignments and test one motor at a time with the holder empty. The project archive inspected had SHA-256 `0c7b0800d2d029e893b16b177a5ab67ab94ace3f47bb578b5638a0cea50c8edd`.
+
+Use a light dummy egg first. The driven cup faces right. The opposing disc should rotate freely. Set the gap by hand. Check that all four rubber links are level and secure on their half-stud engagement, then check a full turn for wobble. Set the tip high, sweep the empty arm by hand and lower to a light mark only after checking clearance. The proposed plate spacing, hidden axle retainers, motor feet, gear bearings, worm linkage and elastic tension need bench checks. The drawing locates the worm drive but does not establish a working feed from that drive to the spindle. Verify the lever travel and restraint before relying on it. Colours and substituted fasteners may differ from the set.
+
+From the models folder run `python -B egg-decorator/assemble.py` and `python -B classroom.py egg-decorator --render PATH_TO_BUILD`. [Offline preparation](../CLASSROOM.md).
