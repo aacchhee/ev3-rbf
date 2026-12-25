@@ -1,6 +1,6 @@
 # Brick Studio geometry archive
 
-**[Open the 17 standalone models, build notes and review pictures](models/README.md)** · [Additional design sources](models/SOURCES.md)
+**[Open 27 robot models, a separate controller, build notes and pictures](models/README.md)** · [Additional design sources](models/SOURCES.md)
 
 The source branch keeps the inputs for 315 teaching views. The website and apps use the rendered pictures. Recovering a scene needs no network, LDraw installation, conversion map or physical brick.
 

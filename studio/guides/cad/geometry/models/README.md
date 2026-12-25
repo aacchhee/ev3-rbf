@@ -1,8 +1,30 @@
 # Robot model library
 
-Open the originals before the redraws. This branch holds **17 complete static poses** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
+Open the originals before the redraws. This branch holds **27 catalogue robots and a separate controller** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
 
-## New reconstructions
+## Illustrated EV3Lessons builds
+
+Each manual starts from loose parts. The captions run in English, Norwegian Bokmål, Russian and German. The 128 stages link to original drawings or the digital source. Each drawing highlights the group being installed. Use the linked original for pin insertion, hidden connections and cable routing. The 139 drawings and 1,671 placements are static reconstructions for comparison. No physical build or motion test has been run.
+
+| Manual | Stages | Placements | Evidence | Full view | Model | Source |
+|---|---:|---:|---|---|---|---|
+| [DroidBot Jr](droidbot-jr/BUILD.md) | 13 | 150 | [Originals and build notes](droidbot-jr/AUDIT.md) | [Picture](droidbot-jr/droidbot-jr-reference.png) | [LDraw](droidbot-jr/model.ldr) | [Generator](droidbot-jr/assemble.py) |
+| [NXT Driving Base](nxt-driving-base/BUILD.md) | 9 | 71 | [Originals and build notes](nxt-driving-base/AUDIT.md) | [Picture](nxt-driving-base/nxt-driving-base-reference.png) | [LDraw](nxt-driving-base/model.ldr) | [Generator](nxt-driving-base/assemble.py) |
+| [Simple SuGo Bot](simple-sugo/BUILD.md) | 10 | 97 | [Originals and build notes](simple-sugo/AUDIT.md) | [Picture](simple-sugo/simple-sugo-reference.png) | [LDraw](simple-sugo/model.ldr) | [Generator](simple-sugo/assemble.py) |
+| [SamBot](sambot/BUILD.md) | 13 | 140 | [Originals and build notes](sambot/AUDIT.md) | [Picture](sambot/sambot-reference.png) | [LDraw](sambot/model.ldr) | [Generator](sambot/assemble.py) |
+| [I'm Possible Too](im-possible-too/BUILD.md) | 16 | 231 | [Originals and build notes](im-possible-too/AUDIT.md) | [Picture](im-possible-too/im-possible-too-reference.png) | [LDraw](im-possible-too/model.ldr) | [Generator](im-possible-too/assemble.py) |
+| [COR3](cor3/BUILD.md) | 11 | 174 | [Originals and build notes](cor3/AUDIT.md) | [Picture](cor3/cor3-reference.png) | [LDraw](cor3/model.ldr) | [Generator](cor3/assemble.py) |
+| [HOMI3](homi3/BUILD.md) | 15 | 195 | [Originals and build notes](homi3/AUDIT.md) | [Picture](homi3/homi3-reference.png) | [LDraw](homi3/model.ldr) | [Generator](homi3/assemble.py) |
+| [Quadcopter](quadcopter/BUILD.md) | 11 | 185 | [Originals and build notes](quadcopter/AUDIT.md) | [Picture](quadcopter/quadcopter-reference.png) | [LDraw](quadcopter/model.ldr) | [Generator](quadcopter/assemble.py) |
+| [Quadcopter Controller](quadcopter/controller/BUILD.md) | 8 | 51 | [Originals and build notes](quadcopter/controller/AUDIT.md) | [Picture](quadcopter/controller/quadcopter-controller-reference.png) | [LDraw](quadcopter/controller/model.ldr) | [Generator](quadcopter/controller/assemble.py) |
+| [Porter Robot](porter/BUILD.md) | 12 | 195 | [Originals and build notes](porter/AUDIT.md) | [Picture](porter/porter-reference.png) | [LDraw](porter/model.ldr) | [Generator](porter/assemble.py) |
+| [Seesaw](seesaw/BUILD.md) | 10 | 182 | [Originals and build notes](seesaw/AUDIT.md) | [Picture](seesaw/seesaw-reference.png) | [LDraw](seesaw/model.ldr) | [Generator](seesaw/assemble.py) |
+
+The Quadcopter and its controller use different assemblies. Count them as one catalogue robot. Keep the Quadcopter unpowered. DroidBot Jr includes the extra infrared assembly from the digital model as a separate final stage. COR3 shows the base machine without optional tools. Simple SuGo Bot needs [sugoeyes.dat](simple-sugo/sugoeyes.dat) beside its model for the approximate third-party sensor housing. These files store rigid placements. A motor shortcut may include a hub, and cables are generally omitted.
+
+The [shared helpers](assembly.py) place matching NXT drive components on NXT Driving Base and NXT Rov3r. The 56 mm wheel assembly also appears on Simple SuGo with its own spacing. Each model contains the full set of placements.
+
+## Earlier reconstructions
 
 | Sources and uncertainties | Manual | Full view | Model | Generator |
 |---|---|---|---|---|
@@ -52,9 +74,14 @@ python -B ../snapshot.py verify
 python -B export.py --check
 python -B render.py
 python -B manuals.py --check
+python -B guides.py
 ```
 
-[export.py](export.py) exports the 11 digital poses from the verified archive. To regenerate the other six, run the generator linked in the table above from its model directory. Use Node 22.15+ for the Bunny and Python 3.11+ for the rest. For the tracked pair, the common and variant files are included. To reimport the original MPD, run `python -B tracked-base/convert.py "path/to/31313 - Mindstorms EV3 - Track3r.mpd"` first, then run both generators.
+[guides.py](guides.py) checks the 11 newer manuals and their credited illustrations. Use `python -B guides.py --render path/to/library-folder --write` to regenerate all 139 images and manuals. Append one or more folder names to regenerate a subset. For example, use `python -B guides.py --render path/to/library-folder --write quadcopter quadcopter/controller`. Use Node 22.15+ with the [pinned LDraw archive](../../prepare.py) in that folder. Temporary mesh files are generated there. Each stage needs a page number, camera and four captions in `steps.json`. Only DroidBot Jr's optional LXF-only stage uses a null page.
+
+[reproduce.py](reproduce.py) rebuilds the eleven assemblies and NXT Rov3r in a temporary folder, checks the placement and stage counts and follows every local source and illustration link in the new manuals. Use `python -B reproduce.py path/to/input-folder` with the pinned [DroidJR.lxf](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.lxf) and [ldraw.xml](../../README.md) in that folder. See [the conversion notes](droidbot-jr/AUDIT.md) for details.
+
+[export.py](export.py) exports the 11 digital poses from the verified archive. To regenerate the six earlier reconstructions, run the generator linked in the table above from its model directory. Use Node 22.15+ for the Bunny and Python 3.11+ for the rest. For the tracked pair, the common and variant files are included. To reimport the original MPD, run `python -B tracked-base/convert.py "path/to/31313 - Mindstorms EV3 - Track3r.mpd"` first, then run both generators.
 
 [render.py](render.py) validates the six placement sets, right-handed transforms, complete shared base and credited pictures. To rebuild the 49 review PNGs, run `python -B render.py --render path/to/library-folder`. That folder must contain the pinned `ldraw-library.zip` from [prepare.py](../../prepare.py). It receives two temporary JSON files. Node loads these to render each scene. Early assemblies appear separately until fitted. The script flags hidden parts for review. [manuals.py](manuals.py) refreshes both illustrated manuals. Review the generated changes before committing.
 
