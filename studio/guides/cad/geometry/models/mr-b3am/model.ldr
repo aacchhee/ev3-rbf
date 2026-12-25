@@ -1,0 +1,410 @@
+0 MR. B3AM | LEGO MINDSTORMS EV3 31313 | static review
+0 Name: model.ldr
+0 // Design by Kenneth Madsen
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf
+0 // PDF SHA256 96b8605bc308282daceecce0db12d263f09e4f75ef6502948e529fef7476d041
+0 // See AUDIT.md for scope and inferences.
+0 // 1 | PDF 2-3 | Stand a long frame upright and pin a small one above it. Turn the red bearings out so the top pair of round holes lies six studs apart.
+1 71 40 -40 0 0 1 0 1 0 0 0 0 -1 64178.dat
+1 0 40 -90 -40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -90 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -90 40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 40 -140 0 0 1 0 1 0 0 0 0 -1 64179.dat
+1 0 40 -190 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 1 40 -190 -40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 40 -200 -40 0 0 -1 -1 0 0 0 1 0 6536.dat
+1 1 40 -190 40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 40 -200 40 0 0 1 1 0 0 0 1 0 6536.dat
+0 STEP
+0 // 2 | PDF 4-7 | On both edges add vertical 5-hole beams. Pin one red upright to each beam and set a short black liftarm on its red axle, pointing inwards.
+1 0 40 -140 -80 -1 0 0 0 0 1 0 1 0 32316.dat
+1 0 40 -160 -70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 40 -120 -80 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 40 -100 -90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 -120 -100 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 20 -140 -100 0 1 0 1 0 0 0 0 -1 60483.dat
+1 4 30 -140 -100 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 40 -140 80 -1 0 0 0 0 1 0 1 0 32316.dat
+1 0 40 -160 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 40 -120 80 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 40 -100 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 -120 100 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 20 -140 100 0 1 0 -1 0 0 0 0 1 60483.dat
+1 4 30 -140 100 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // 3 | PDF 8-10 | Push four stop axles in from behind. Fit a yellow half bush, a tyre on its rim, a red bush and another yellow half bush on each shaft. Bush depth is estimated. Check that all four rims turn clear of the frame.
+1 72 -25 -80 -60 1 0 0 0 1 0 0 0 1 55013.dat
+1 14 25 -80 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 0 -80 -60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 0 -80 -60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -10 -80 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -25 -80 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 72 -25 -80 60 1 0 0 0 1 0 0 0 1 55013.dat
+1 14 25 -80 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 0 -80 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 0 -80 60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -10 -80 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -25 -80 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 72 -25 -200 -60 1 0 0 0 1 0 0 0 1 55013.dat
+1 14 25 -200 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 0 -200 -60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 0 -200 -60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -10 -200 -60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -25 -200 -60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 72 -25 -200 60 1 0 0 0 1 0 0 0 1 55013.dat
+1 14 25 -200 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 0 -200 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 0 -200 60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -10 -200 60 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -25 -200 60 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // 4 | PDF 11-13 | Build the second wall separately. Insert the 7-hole spacer between its frames and cap the small frame with the 5-hole beam. Let the blue centre pin project.
+1 71 -40 -40 0 0 1 0 1 0 0 0 0 -1 64178.dat
+1 71 -40 -160 0 0 1 0 1 0 0 0 0 -1 64179.dat
+1 0 -40 -100 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 -40 -220 0 1 0 0 0 1 0 0 0 1 32316.dat
+1 1 -40 -100 -40 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 -40 -210 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+1 1 -40 -100 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -40 -220 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -40 -100 40 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 -40 -210 40 0 1 0 -1 0 0 0 0 1 2780.dat
+0 STEP
+0 // 5 | PDF 14-17 | Add the two red 11-hole uprights and the short black ties. Slide the wall onto all four wheel shafts. Place the four large gears outside.
+1 0 -50 -180 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -100 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -120 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -60 -100 -60 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 -50 -180 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -100 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -120 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -60 -100 60 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 -60 -180 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -60 -100 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -80 -80 -60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -80 60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -200 -60 0 0 1 0 1 0 -1 0 0 32498.dat
+1 0 -80 -200 60 0 0 1 0 1 0 -1 0 0 32498.dat
+0 STEP
+0 // 6 | PDF 18-19 | Thread the 15-hole base rail through both lower windows. On the gear side fit two red blocks and leave both 3L axles exposed.
+1 0 0 -20 0 0 0 -1 0 1 0 1 0 0 32278.dat
+1 0 -40 -10 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -140 -10 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -140 0 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -140 0 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 40 -10 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 -10 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -140 0 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -100 0 0 1 0 0 0 0 1 0 -1 0 32184.dat
+0 STEP
+0 // 7 | PDF 20-22 | Stack the black elbows around the T brace. Insert the small red axle through the two-hole beam. Leave the ball stud clear for the tray.
+1 0 40 -20 -100 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 0 40 -30 -100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -30 -120 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 40 -30 -160 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 20 -30 -180 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 20 -40 -180 0 0 -1 0 1 0 1 0 0 32140.dat
+1 0 -40 -20 -160 1 0 0 0 1 0 0 0 1 60483.dat
+1 4 -40 -30 -160 0 1 0 1 0 0 0 0 -1 32062.dat
+1 0 40 -50 -140 0 1 0 1 0 0 0 0 -1 6628.dat
+1 0 0 -30 -100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -40 -10 -100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 0 -20 -140 1 0 0 0 1 0 0 0 1 60484.dat
+1 0 -40 -30 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // 8 | PDF 23-27 | Centre the red pivot on the 6L axle with a yellow spacer on each side. Join the two white halves. Attach the tray below the rollers and swing it down towards the table. The angle is approximate. Check that a loose beam can slide up the centre without catching on the pivot.
+1 0 0 -40 -200 1 0 0 0 1 0 0 0 1 3706.dat
+1 4 0 -40 -200 1 0 0 0 0.62932 0.777146 0 -0.777146 0.62932 41678.dat
+1 14 -25 -40 -200 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 4 -40 -40 -180 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 1 -40 -30 -180 0 1 0 -1 0 0 0 0 1 43093.dat
+1 15 -10 -30.370104 -243.672246 0 1 0 -0.777146 0 -0.62932 -0.62932 0 0.777146 64683.dat
+1 0 -10 -42.956511 -228.129327 0 0 -1 -0.62932 0.777146 0 0.777146 0.62932 0 2780.dat
+1 14 25 -40 -200 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 4 40 -40 -180 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 1 40 -30 -180 0 1 0 -1 0 0 0 0 1 43093.dat
+1 15 10 -30.370104 -243.672246 0 -1 0 0.777146 0 -0.62932 0.62932 0 0.777146 64391.dat
+1 0 10 -42.956511 -228.129327 0 0 -1 -0.62932 0.777146 0 0.777146 0.62932 0 2780.dat
+1 0 0 -55.542919 -212.586408 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 0 -80.715735 -181.500569 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -40 -60 -140 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 -60 -80 -140 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 -60 -40 -140 0 0 -1 0 1 0 1 0 0 42003.dat
+1 0 -50 -100 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -60 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -40 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -20 -140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 9 | PDF 28-33 | Join the split blocks with a 2L axle. Add the two bent supports and red feet. Push the upright up underneath the free end of the base rail.
+1 4 120 -60 -90 0 0 1 0 -1 0 1 0 0 32291.dat
+1 4 120 -60 -90 0 -1 0 0 0 -1 1 0 0 41678.dat
+1 4 120 -60 -90 0 0 -1 0 1 0 1 0 0 32062.dat
+1 1 140 -80 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 130 -40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 140 -80 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 130 -40 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 140 0 -100 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 140 0 -80 0 1 0 0 0 1 1 0 0 32009.dat
+1 1 160 -160 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 130 -20 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 0 -20 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 -10 0 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 120 0 -20 0 0 -1 1 0 0 0 -1 0 42003.dat
+1 1 120 0 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 -10 0 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 140 0 -20 0 0 -1 1 0 0 0 -1 0 42003.dat
+0 STEP
+0 // 10 | PDF 34-37 | Stack two grey pin blocks against the black T. Add the round sleeves. Make two equal crossbars from straight red joiners and four 3L axles.
+1 71 60 -60 0 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 60 -80 0 0 0 1 1 0 0 0 1 0 48989.dat
+1 0 60 -90 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 90 -60 -20 1 0 0 0 1 0 0 0 1 75535.dat
+1 0 60 -90 20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 90 -60 20 1 0 0 0 1 0 0 0 1 75535.dat
+1 0 70 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 80 -40 0 0 1 0 0 0 -1 -1 0 0 60484.dat
+1 0 110 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 100 -80 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 120 -80 0 1 0 0 0 1 0 0 0 1 32034.dat
+1 71 120 -80 -40 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 120 -80 40 0 0 -1 0 1 0 1 0 0 4519.dat
+1 4 120 -40 0 1 0 0 0 1 0 0 0 1 32034.dat
+1 71 120 -40 -40 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 120 -40 40 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // 11 | PDF 38-38 | Slide the first bent leg onto both shafts. Lock it with a red block. Fit a short red axle into each end of the straight joiner at the toe.
+1 0 120 -20 40 1 0 0 0 0 1 0 -1 0 32009.dat
+1 4 120 -60 60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 4 200 -20 0 0 1 0 1 0 0 0 0 -1 32034.dat
+1 4 200 -20 -30 0 0 -1 0 1 0 1 0 0 32062.dat
+1 4 200 -20 30 0 0 -1 0 1 0 1 0 0 32062.dat
+0 STEP
+0 // 12 | PDF 39-42 | Point the colour sensor lens through the frame towards the gap between the tyres. Fit its top axle pair and second leg. Pin the assembly to the wall. Check the estimated offset by looking down the tray. The lens must face the side of a beam between the rollers.
+1 15 100 -180 0 0 0 1 0 -1 0 1 0 0 95650.dat
+1 71 80 -180 0 0 0 -1 0 1 0 1 0 0 32073.dat
+1 71 120 -180 0 0 0 -1 0 1 0 1 0 0 32073.dat
+1 4 80 -180 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 100 -180 -20 0 1 0 0 0 1 1 0 0 32184.dat
+1 0 100 -190 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 80 -180 -60 -1 0 0 0 1 0 0 0 -1 32013.dat
+1 0 50 -180 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 100 -180 20 0 1 0 0 0 1 1 0 0 32184.dat
+1 0 100 -190 20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 80 -180 60 1 0 0 0 1 0 0 0 1 32013.dat
+1 0 50 -180 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 120 -20 -40 1 0 0 0 0 1 0 -1 0 32009.dat
+1 4 120 -60 -60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 0 150 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -80 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 13 | PDF 43-44 | Pin the 9-hole beam across the legs. Stack the T brace and short beam above the sensor, then bridge to the opposite wall with the 7-hole beam.
+1 0 160 -80 -20 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 60 -200 0 0 0 1 0 1 0 -1 0 0 60484.dat
+1 0 80 -220 0 0 0 -1 0 1 0 1 0 0 32523.dat
+1 1 60 -220 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 80 -220 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 100 -210 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 20 -240 0 0 0 -1 0 1 0 1 0 0 32524.dat
+0 STEP
+0 // 14 | PDF 45-46 | Fit eight pins around the medium motor output. Hang a 13-hole rail from one side. Thread two 7L axles through it, with a red block above each axle.
+1 15 -120 -260 0 0 0 1 0 -1 0 1 0 0 99455.dat
+1 0 -110 -280 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -110 -240 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -130 -260 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -280 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -280 30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -110 -240 30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -130 -260 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -240 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -160 -40 -1 0 0 0 0 1 0 1 0 41239.dat
+1 0 -110 -140 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 -110 -180 0 0 0 -1 0 1 0 1 0 0 44294.dat
+1 4 -110 -200 -60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 1 -110 -220 -50 0 0 -1 0 1 0 1 0 0 43093.dat
+1 71 -110 -60 0 0 0 -1 0 1 0 1 0 0 44294.dat
+1 4 -110 -80 -60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 1 -110 -100 -50 0 0 -1 0 1 0 1 0 0 43093.dat
+0 STEP
+0 // 15 | PDF 47-49 | Sandwich the grey pin blocks between the 9-hole beams. Slide this spine onto the long axles. Close the other side with the long beams and matching red blocks.
+1 0 -110 -120 -20 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 -110 -120 20 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 -110 -180 0 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 -110 -60 0 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 -110 -140 30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -130 -40 0 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -110 -160 40 -1 0 0 0 0 1 0 1 0 41239.dat
+1 0 -130 -140 0 0 1 0 0 0 1 1 0 0 32278.dat
+1 4 -110 -200 60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 1 -110 -220 50 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 -110 -80 60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 1 -110 -100 50 0 0 1 0 1 0 -1 0 0 43093.dat
+0 STEP
+0 // 16 | PDF 50-52 | Pair each 12-tooth pinion with a knob wheel on the opposite end of its 5L axle. Add both black elbows and fit the small tan bevel gear to the motor.
+1 71 -110 -200 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 -80 -200 0 0 0 1 0 1 0 -1 0 0 32270.dat
+1 0 -150 -200 0 0 0 1 0 1 0 -1 0 0 32072.dat
+1 71 -110 -80 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 -80 -80 0 0 0 1 0 1 0 -1 0 0 32270.dat
+1 0 -150 -80 0 0 0 1 0 1 0 -1 0 0 32072.dat
+1 0 -130 -220 -40 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 0 -150 -240 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -160 -220 -20 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -130 -220 40 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 0 -150 -240 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -160 -220 20 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 -130 -260 0 1 0 0 0 1 0 0 0 1 4519.dat
+1 19 -150 -260 0 0 0 -1 0 1 0 1 0 0 6589.dat
+1 0 -150 -300 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 17 | PDF 53-53 | Start a vertical shaft with a red bush between two straight red joiners. Fit a blue axle pin in each end of both joiners.
+1 0 -170 -130 0 0 1 0 1 0 0 0 0 -1 3706.dat
+1 4 -170 -140 0 1 0 0 0 0 1 0 -1 0 3713.dat
+1 4 -170 -160 0 0 0 1 1 0 0 0 1 0 32034.dat
+1 1 -200 -160 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -140 -160 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 4 -170 -120 0 0 0 1 1 0 0 0 1 0 32034.dat
+1 1 -200 -120 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -140 -120 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // 18 | PDF 54-56 | Add both knob wheels. Extend the top with the tan axle, third bearing and large bevel. Press the shaft onto the spine with the tan gears facing each other. The knob phase is inferred. Turn the shaft gently by hand and check that both pinions move in opposite directions.
+1 0 -170 -180 0 1 0 0 0 0 1 0 -1 0 32072.dat
+1 0 -170 -100 0 1 0 0 0 0 1 0 -1 0 32072.dat
+1 4 -170 -190 0 1 0 0 0 0 1 0 -1 0 59443.dat
+1 19 -170 -230 0 0 1 0 1 0 0 0 0 -1 99008.dat
+1 4 -170 -220 0 0 0 1 1 0 0 0 1 0 32034.dat
+1 1 -200 -220 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -140 -220 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 19 -170 -240 0 1 0 0 0 0 -1 0 1 0 32198a.dat
+1 4 -170 -265 0 1 0 0 0 0 1 0 -1 0 59443.dat
+0 STEP
+0 // 19 | PDF 57-60 | Hang two long white guards with their tips down. Tie the broad ends together with the grey pins and short black beams. Push the guard onto the motor support.
+1 15 -190 -260 -20 -1 0 0 0 0 1 0 1 0 64681.dat
+1 1 -190 -280 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 -190 -260 20 1 0 0 0 0 1 0 -1 0 64393.dat
+1 1 -190 -280 20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -190 -240 0 0 0 -1 0 1 0 1 0 0 87082.dat
+1 0 -200 -240 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -190 -280 0 -1 0 0 0 0 1 0 1 0 48989.dat
+1 0 -220 -280 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 -280 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -170 -280 0 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // 20 | PDF 61-64 | Close the front with a red 11-hole beam and the short cap. Fit the two short white panels above the rollers. Slide the tower home with the pinions between the large gears. The guard positions are estimated. Check the tyre clearance and keep all teeth free.
+1 4 -210 -180 0 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -190 -280 0 0 1 0 1 0 0 0 0 -1 4519.dat
+1 0 -190 -300 0 1 0 0 0 1 0 0 0 1 32523.dat
+1 15 -70 -300 -60 0 0 1 0 -1 0 1 0 0 64391.dat
+1 4 -90 -280 -40 0 0 1 0 1 0 -1 0 0 42003.dat
+1 1 -90 -300 -30 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 -80 -280 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -80 -260 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -260 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 15 -70 -300 60 0 0 1 0 -1 0 1 0 0 64683.dat
+1 4 -90 -280 40 0 0 1 0 1 0 -1 0 0 42003.dat
+1 1 -90 -300 30 0 0 -1 0 1 0 1 0 0 43093.dat
+1 0 -80 -280 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -80 -260 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -260 30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // 21 | PDF 65-65 | Join two red feet with the grey pin. Press their lower axle holes onto the exposed base shafts and the centre hole onto the blue pin.
+1 71 -160 -40 0 0 1 0 0 0 1 1 0 0 87082.dat
+1 4 -160 -20 -20 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 4 -160 -20 20 1 0 0 0 -1 0 0 0 -1 42003.dat
+0 STEP
+0 // 22 | PDF 66-67 | Start the tray-side brace with a grey pin bearing and two perpendicular axles. Add a short elbow and point the red pin towards the gears.
+1 71 -60 -100 -120 1 0 0 0 0 -1 0 1 0 87082.dat
+1 71 -60 -100 -100 0 0 -1 0 1 0 1 0 0 4519.dat
+1 19 -20 -100 -120 1 0 0 0 1 0 0 0 1 99008.dat
+1 0 -60 -100 -100 0 0 1 -1 0 0 0 -1 0 32140.dat
+1 0 0 -100 -90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 0 -120 -90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -60 -100 -60 0 0 -1 0 1 0 1 0 0 32054.dat
+0 STEP
+0 // 23 | PDF 68-70 | Pair a long and short angled arm. Pin the top edges together, then secure the brace over the tray between the two frames.
+1 4 0 -80 -120 1 0 0 0 1 0 0 0 1 32184.dat
+1 4 -10 -60 -120 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 -20 -60 -120 0 -1 0 0 0 -1 1 0 0 32271.dat
+1 1 -10 -204 -88 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 0 -120 -120 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 0 20 -100 -120 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 -10 -120 -120 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // 24 | PDF 71-72 | Mirror the pin bearing behind the rollers. Reverse the elbow so the red pin points inwards again.
+1 71 -60 -100 120 1 0 0 0 0 -1 0 1 0 87082.dat
+1 71 -60 -100 100 0 0 -1 0 1 0 1 0 0 4519.dat
+1 19 -20 -100 120 1 0 0 0 1 0 0 0 1 99008.dat
+1 0 -60 -100 100 0 0 1 -1 0 0 0 -1 0 32140.dat
+1 0 0 -100 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 0 -120 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -60 -100 60 0 0 1 0 1 0 -1 0 0 32054.dat
+0 STEP
+0 // 25 | PDF 73-75 | Close the second pair of angled arms. Fit it on the opposite edge, with the short arm facing the sensor.
+1 4 0 -80 120 1 0 0 0 1 0 0 0 1 32184.dat
+1 4 -10 -60 120 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 -20 -60 120 0 1 0 0 0 -1 -1 0 0 32271.dat
+1 1 -10 -204 88 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 0 -120 120 0 1 0 0 0 -1 -1 0 0 32348.dat
+1 0 20 -100 120 0 1 0 1 0 0 0 0 -1 60483.dat
+1 1 -10 -120 120 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // 26 | PDF 76-77 | Extend the base under the sensor with a 7-hole beam. Stack the 9- and 13-hole beams over it. Leave the last blue pins pointing down for the far foot.
+1 0 260 0 0 0 0 -1 0 1 0 1 0 0 32524.dat
+1 1 200 -20 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 220 -20 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 240 -20 0 0 1 0 -1 0 0 0 0 1 6558.dat
+1 0 280 -20 0 0 0 -1 0 1 0 1 0 0 40490.dat
+1 0 320 -40 0 0 0 -1 0 1 0 1 0 0 41239.dat
+1 1 260 -20 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 280 -20 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 300 -20 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 360 -20 0 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 440 -20 0 0 1 0 1 0 0 0 0 -1 6558.dat
+0 STEP
+0 // 27 | PDF 78-80 | Build the outer foot across two 7-hole beams. Raise the bent leg at one end. Thread two black shafts through the opposite end and join them with a red block.
+1 0 380 0 0 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 420 0 0 0 1 0 -1 0 0 0 0 1 32524.dat
+1 1 400 0 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 400 0 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 400 0 -80 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 400 0 -60 0 1 0 0 0 1 1 0 0 32009.dat
+1 71 400 0 60 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 400 0 -20 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 410 0 -20 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 410 0 20 1 0 0 0 1 0 0 0 1 3706.dat
+1 4 460 0 0 1 0 0 0 0 1 0 -1 0 32184.dat
+0 STEP
+0 // 28 | PDF 81-83 | Insert the five black pins and the blue top pivot. Fit the paired split blocks. Press the outer foot onto the projecting pins at the end of the rail.
+1 4 360 0 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 1 390 -160 -60 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 390 -40 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 390 -80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 390 -40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 390 -80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 410 -60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 440 0 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 380 -60 -70 0 0 1 0 -1 0 1 0 0 32291.dat
+1 4 380 -60 -70 0 -1 0 0 0 -1 1 0 0 41678.dat
+1 4 380 -60 -70 0 0 -1 0 1 0 1 0 0 32062.dat
+0 STEP
+0 // 29 | PDF 84-84 | Put a red stop pin at each end of both 9-hole rails. Set the rails at equal angles, with all four pins pointing towards the EV3. The slope is inferred. Check that the feet sit flat and the top holes align before pressing the pins in.
+1 0 180 -120 -104 0 1 0 0.6 0 0.8 0.8 0 -0.6 40490.dat
+1 4 190 -56 -152 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 190 -184 -56 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 380 -120 -104 0 1 0 0.6 0 0.8 0.8 0 -0.6 40490.dat
+1 4 370 -56 -152 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 370 -184 -56 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // 30 | PDF 85-86 | Seat the EV3 with the screen above the keys. Use two 25 cm cables. Connect the medium motor to A and the colour sensor to 3. Route both behind the display.
+1 15 280 -132 -120 1 0 0 0 0.6 -0.8 0 0.8 0.6 95646.dat
+0 STEP
+0 // 31 | PDF 87-88 | Insert two black pins per side and add the long white panels beside the keys, tips upwards. Keep the tray clear at the entry to the four rollers.
+1 0 190 -68 -168 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 -100 -144 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 180 -36 -192 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 64681.dat
+1 0 370 -68 -168 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 370 -100 -144 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 380 -36 -192 0 -1 0 0.6 0 -0.8 0.8 0 0.6 64393.dat

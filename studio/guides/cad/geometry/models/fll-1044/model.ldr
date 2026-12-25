@@ -1,0 +1,177 @@
+0 Five-minute robot + rails!
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: FLLCasts - https://www.fllcasts.com/materials/1044-five-minute-robot-rails
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Put the display up and the A–D sockets towards you. This edge is the front.
+1 15 0 -120 -120 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 // On each side use the front group of five holes. Push short ends of blue pins into the top and bottom of the front column. Put black in the back hole of the top row.
+1 1 -100 -120 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 -80 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 -120 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -80 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hang each long white arm on the black pin through hole 3 from the top. Point the short foot back. Leave both cross holes open.
+1 15 -100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 15 100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Slide each 5L beam on the blue tips using holes 3 and 5 from the top. Leave one length of each pin showing.
+1 71 -100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 71 100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+0 STEP
+0 // Set each grey L one hole lower, short leg pointing back. Press holes 2 and 4 of the long leg onto the blue pins.
+1 71 -120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 71 120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+0 STEP
+0 // Black goes into each grey elbow. Push the long blue end through the rear tip into the white arm. Leave equal stubs for the motors.
+1 0 -130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -120 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 -60 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Face both red hubs forward. Slide each motor straight in from its side, matching the two upper pins and the lower support. Keep B and C clear.
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Hold a 5L beam behind each white foot. From inside press one long blue end through the middle foot hole and another through hole 1 of the 5L into separate motor holes. Both collars stay inside with 1L tips free.
+1 71 -100 0 -220 0 1 0 1 0 0 0 0 -1 32316.dat
+1 71 100 0 -220 0 1 0 1 0 0 0 0 -1 32316.dat
+1 1 -100 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Insert the blue cross ends into the last white holes. Put the black pins halfway through hole 3 of the grey beams. Four round ends now face inwards on each side.
+1 1 -90 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 90 0 -160 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -90 0 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 -220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit each 7L beam from inside on holes 1, 2, 3 and 5 from the front. Keep both last holes aligned. Push red stops into the forward outer tabs from outside.
+1 71 -80 0 -200 0 1 0 1 0 0 0 0 -1 32524.dat
+1 71 80 0 -200 0 1 0 1 0 0 0 0 -1 32524.dat
+1 4 -160 0 -140 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 160 0 -140 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Pass the 9L axles through the rear bearings. Leave 2L inside and 5L outside. Fit one bush inside against each beam and three outside. Allow free rotation.
+1 71 -120 0 -260 1 0 0 0 0.978147601 0.207911691 0 -0.207911691 0.978147601 60485.dat
+1 71 120 0 -260 1 0 0 0 0.978147601 0.207911691 0 -0.207911691 0.978147601 60485.dat
+1 71 -60 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 -120 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 -140 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 -160 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 60 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 120 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 140 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+1 71 160 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 3713.dat
+0 STEP
+0 // Push 5L axles into both drive hubs until flush inside. All four shafts should now show 2L outside. Keep B/C loops off the wheels.
+1 71 -160 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 160 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+0 STEP
+0 // Fit all four sprockets up to the shoulders. Align each front and rear pair along one straight line. Leave the rear wheels free.
+1 0 -180 0 0 0 0 1 0 1 0 -1 0 0 57519.dat
+1 0 -180 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 57519.dat
+1 0 180 0 0 0 0 1 0 1 0 -1 0 0 57519.dat
+1 0 180 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 57519.dat
+0 STEP
+0 // Retain the four wheels with yellow half bushes. Keep a little play. Set the carriage aside.
+1 14 -195 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -195 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 32123b.dat
+1 14 195 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 195 0 -260 0 0 1 -0.207911691 0.978147601 0 -0.978147601 -0.207911691 0 32123b.dat
+0 STEP
+0 // Keep the carriage aside until step 20. Make two end ties. Lay two 11L beams end to end for each, holes up. Leave one empty hole width between them.
+1 71 -120 72.55 253 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 120 72.55 253 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 -120 72.55 -587 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 120 72.55 -587 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // On each lower beam place pins in holes 1 and 6 from the gap. Press the 13L bridge over them at holes 1, 6, 8 and 13. Keep the carriage aside.
+1 0 -120 62.55 253 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 62.55 253 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 62.55 253 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 62.55 253 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 62.55 -587 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 62.55 -587 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 62.55 -587 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 62.55 -587 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 52.55 253 0 0 1 0 1 0 -1 0 0 41239.dat
+1 71 0 52.55 -587 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // Push the round tan ends down into holes 2 and 4 from every outside end. Cross ends point up as locating pegs. Set the ties 336 mm apart, centre to centre. Keep the carriage aside.
+1 19 -160 62.55 253 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 -200 62.55 253 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 160 62.55 253 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 200 62.55 253 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 -160 62.55 -587 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 -200 62.55 -587 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 160 62.55 -587 0 1 0 -1 0 0 0 0 1 3749.dat
+1 19 200 62.55 -587 0 1 0 -1 0 0 0 0 1 3749.dat
+0 STEP
+0 // Build two identical chains separately, flat faces down. Snap three links together for each. Keep hooks towards the back and the raised ridges up. Keep the carriage aside.
+1 0 -180 48.55 270 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 240 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 210 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 270 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 240 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 210 -1 0 0 0 -1 0 0 0 1 57518.dat
+0 STEP
+0 // Extend each row by twelve links. Count 15 per side. Keep both rows open and untwisted. Keep the carriage aside.
+1 0 -180 48.55 180 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 150 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 120 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 90 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 60 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 30 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 0 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -30 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -60 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -90 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -120 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -150 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 180 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 150 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 120 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 90 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 60 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 30 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 0 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -30 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -60 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -90 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -120 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -150 -1 0 0 0 -1 0 0 0 1 57518.dat
+0 STEP
+0 // Add 14 links to each row for 29 each. Lower both end links over the tan pegs. Keep the rails 144 mm apart along their centrelines. Lower the carriage last. Check the tooth seating before rolling.
+1 0 -180 48.55 -180 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -210 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -240 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -270 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -300 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -330 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -360 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -390 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -420 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -450 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -480 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -510 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -540 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 -180 48.55 -570 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -180 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -210 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -240 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -270 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -300 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -330 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -360 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -390 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -420 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -450 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -480 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -510 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -540 -1 0 0 0 -1 0 0 0 1 57518.dat
+1 0 180 48.55 -570 -1 0 0 0 -1 0 0 0 1 57518.dat

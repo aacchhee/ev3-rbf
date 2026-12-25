@@ -1,0 +1,12 @@
+0 Colour sensor facing down - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2. Push the grey 3L axle into the black two-hole beam.
+1 71 140 -20.2720603 147.4755694 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+1 0 120 -20.2720603 147.4755694 0 -1 0 0.0289105 0 0.999582 -0.999582 0 0.0289105 60483.dat
+0 STEP
+0 // Pages 3-4. Slide the colour sensor onto the axle. Fit the thin lever on the other side with its pin in the sensor foot.
+1 15 140 -20.2720603 147.4755694 -1 0 0 0 0.0289105 -0.999582 0 -0.999582 -0.0289105 95650.dat
+1 0 160 -0.2804202 148.0537786 0 -1 0 -0.0289105 0 -0.999582 0.999582 0 -0.0289105 33299a.dat

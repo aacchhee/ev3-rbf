@@ -1,0 +1,11 @@
+# Simple SuGo Bot · reference build
+
+Start with Phil Malone's [GEARS instructions](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf), [front and rear views](../../../../lessons/ev3lessons/simple-sugo/1.webp) and [parts photo](../../../../lessons/ev3lessons/simple-sugo/12.webp). The [illustrated sequence](BUILD.md) follows the ten numbered steps. Each view shows the new parts in their installed positions. Use the insets to check insertion direction before closing the brackets.
+
+1. Check both [motor mounts](../../../../lessons/ev3lessons/simple-sugo/2.webp) against the white elbows and the two overhead bars. The [wheel inset](../../../../lessons/ev3lessons/simple-sugo/4.webp) shows the pins, grey discs and six-stud axles. Check pin seating and clearance before attaching the wheels.
+2. The [yellow roller](../../../../lessons/ev3lessons/simple-sugo/5.webp) is represented with two small grooved rims. Its exact profile, the grey disc variant, the front catcher pin holes and the cable guides are inferred from the photographs. Confirm that the front beam and both lenses clear the floor.
+3. [The middle module](../../../../lessons/ev3lessons/simple-sugo/8.webp) is a separate mindsensors.com NXTSumoEyes-v2 device. The [local SumoEyes part](sugoeyes.dat) represents the outside envelope only. Its centre spacing of eight hole pitches, outlines, openings and socket are estimates. It is neither a stock LEGO part nor a fabrication drawing. Check the holes and lead direction against the real module. Use [page 9](../../../../lessons/ev3lessons/simple-sugo/9.webp) and [page 11](../../../../lessons/ev3lessons/simple-sugo/11.webp) for the cables omitted from the drawing. No sensor software or physical test is implied.
+
+Keep [model.ldr](model.ldr) and [sugoeyes.dat](sugoeyes.dat) together when opening this model. Run `python -B assemble.py` here to regenerate both from [the placement script](assemble.py), [the sensor outline](board.py) and [shared wheel geometry](../assembly.py). +Z points towards the numbered ports and +Y down.
+
+Design by Phil Malone, GEARS, © 2020 EV3Lessons.com. Brick Studio reconstructed these static views, dimensions and instructions under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Standard parts come from [LDraw.org](https://library.ldraw.org/).

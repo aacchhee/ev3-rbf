@@ -2,7 +2,6 @@
 from math import cos, sin, radians
 
 
-
 def basis(code):
     """Three local axes in world coordinates. Uppercase denotes a negative direction."""
     columns = [[(1 if k.islower() else -1) * int(k.lower() == c) for c in 'xyz'] for k in code]

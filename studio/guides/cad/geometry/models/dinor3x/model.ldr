@@ -1,0 +1,524 @@
+0 DINOR3X | LEGO MINDSTORMS EV3 31313 | static review
+0 Name: model.ldr
+0 // Design by Lasse Lauesen
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_DINOREX.pdf
+0 // PDF SHA256 35ff3d945fb15da75587e1b0204fefe45018c138ef3ffc936cb904192a438814
+0 // See AUDIT.md for scope and inferences.
+0 // 1 | PDF 2-4 | On a vertical nine-hole beam put long pins through the bottom hole and third from bottom. Fit the switch button up. Pivot the seven-hole beam just over it with grey tips forward.
+1 0 20 60 -80 0 1 0 0 0 1 1 0 0 40490.dat
+1 1 0 140 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 0 100 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 30 60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 10 40 -80 1 0 0 0 1 0 0 0 1 43093.dat
+1 15 0 120 -80 1 0 0 0 0 1 0 -1 0 95648.dat
+1 0 0 40 -20 0 1 0 1 0 0 0 0 -1 32524.dat
+1 4 0 40 -20 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 0 40 40 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 0 60 0 -1 0 0 0 -1 0 0 0 1 92907.dat
+1 71 0 60 20 1 0 0 0 -1 0 0 0 -1 92907.dat
+1 0 0 60 10 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // 2 | PDF 5-6 | Close the switch between the two uprights. Pin on both short L pieces. Try the inferred pivot position. The beam must depress and release the red button freely.
+1 0 -20 60 -80 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -30 60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -40 60 -20 0 1 0 1 0 0 0 0 -1 32140.dat
+1 1 -50 60 -20 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -50 60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 40 60 -20 0 1 0 1 0 0 0 0 -1 32140.dat
+1 1 50 60 -20 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 50 60 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 3 | PDF 7-8 | Fit a short black crank to each inner red hub on a 2L axle and pin. Keep both cranks pointing towards the sockets. Slide the motors onto the brackets from opposite sides.
+1 15 -60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
+1 0 -20 0 0 0 1 0 1 0 0 0 0 -1 60483.dat
+1 4 -30 0 0 -1 0 0 0 1 0 0 0 -1 32062.dat
+1 0 -30 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
+1 0 20 0 0 0 1 0 1 0 0 0 0 -1 60483.dat
+1 4 30 0 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 30 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 4 | PDF 9-10 | Lay a 5 × 7 frame over the motor sockets. From each side insert red, short blue and long blue fasteners, red nearest the sockets. Leave two long blue pins upright at the front. Hidden seats inferred. Try the fit before closing the joint.
+1 71 0 0 -160 0 0 -1 0 1 0 1 0 0 64179.dat
+1 4 -60 0 -180 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 1 -70 0 -160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -60 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -20 -10 -200 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 -10 -200 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 -10 -120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -40 0 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -40 20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -20 -20 -120 0 0 -1 -1 0 0 0 1 0 6558.dat
+1 4 60 0 -180 1 0 0 0 1 0 0 0 1 32054.dat
+1 1 70 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 60 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 20 -10 -200 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 60 -10 -200 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 60 -10 -120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 60 20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 0 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 20 -210 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 20 -20 -120 0 0 -1 -1 0 0 0 1 0 6558.dat
+0 STEP
+0 // 5 | PDF 11-13 | Centre 3L in the grey block. Cap it with the three-hole beam. Pin two T pieces stems up behind the frame, then fit the five-hole rails. Check that both sockets remain open. Hidden seats inferred. Try the fit before closing the joint.
+1 71 0 -20 -100 1 0 0 0 0 1 0 -1 0 63869.dat
+1 71 0 -20 -100 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 0 -40 -120 0 0 -1 0 1 0 1 0 0 32523.dat
+1 0 -40 -40 -220 1 0 0 0 0 1 0 -1 0 60484.dat
+1 0 -60 -20 -160 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -60 -30 -140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 40 -40 -220 1 0 0 0 0 1 0 -1 0 60484.dat
+1 0 60 -20 -160 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 60 -30 -140 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // 6 | PDF 14-14 | Put a red bush inside hole four from the rear of a 15-hole beam. Pass the short end of the 5.5L stop axle through the bush and press the beam onto the exposed pins, long axle end outside.
+1 0 100 0 -40 0 1 0 1 0 0 0 0 -1 32278.dat
+1 4 72 0 -120 0 0 1 1 0 0 0 1 0 3713.dat
+1 72 117 0 -120 1 0 0 0 1 0 0 0 1 32209.dat
+0 STEP
+0 // 7 | PDF 15-17 | Start the front box separately. Pass a 5L axle through each end of the long frame, trapping a black three-hole piece between two red blocks. Leave the blocks able to swing. Hidden seats inferred. Try the fit before closing the joint.
+1 71 0 20 80 0 0 -1 0 1 0 1 0 0 64178.dat
+1 71 -80 20 80 0 0 -1 0 1 0 1 0 0 32073.dat
+1 4 -80 0 60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 4 -80 0 100 0 0 -1 0 1 0 1 0 0 32184.dat
+1 0 -80 0 80 0 1 0 0 0 1 1 0 0 32523.dat
+1 71 80 20 80 0 0 -1 0 1 0 1 0 0 32073.dat
+1 4 80 0 60 0 0 -1 0 1 0 1 0 0 32184.dat
+1 4 80 0 100 0 0 -1 0 1 0 1 0 0 32184.dat
+1 0 80 0 80 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // 8 | PDF 18-20 | Centre the two pulleys between grey pin blocks. Put two upright pin holders on each stopped 8L axle, alternating holders and red bushes. Leave equal lengths sticking out. Hidden seats inferred. Try the fit before closing the joint.
+1 0 0 0 100 1 0 0 0 0 -1 0 1 0 32523.dat
+1 0 0 20 110 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 0 0 110 0 0 -1 0 1 0 1 0 0 43093.dat
+1 14 0 0 115 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 0 0 125 1 0 0 0 1 0 0 0 1 32123a.dat
+1 71 0 0 40 0 1 0 0 0 1 1 0 0 48989.dat
+1 71 0 0 80 0 0 -1 0 1 0 1 0 0 48989.dat
+1 71 0 0 55 1 0 0 0 1 0 0 0 1 4185a.dat
+1 71 0 0 65 1 0 0 0 1 0 0 0 1 4185a.dat
+1 72 -90 0 120 1 0 0 0 1 0 0 0 1 55013.dat
+1 71 -20 0 120 0 1 0 1 0 0 0 0 -1 87082.dat
+1 4 -40 0 120 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 -60 0 120 0 1 0 1 0 0 0 0 -1 87082.dat
+1 4 -80 0 120 0 0 1 1 0 0 0 1 0 3713.dat
+1 72 90 0 120 -1 0 0 0 1 0 0 0 -1 55013.dat
+1 71 20 0 120 0 1 0 1 0 0 0 0 -1 87082.dat
+1 4 40 0 120 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 60 0 120 0 1 0 1 0 0 0 0 -1 87082.dat
+1 4 80 0 120 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // 9 | PDF 21-25 | Swing the red blocks upright and close with the second frame and two 5L shafts. Check the inferred pulley clearance before locking the four side pins into the box and mounting it to the rail.
+1 71 0 -20 80 0 0 -1 0 1 0 1 0 0 64178.dat
+1 1 0 0 60 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 -80 -20 80 0 0 -1 0 1 0 1 0 0 32073.dat
+1 0 -90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -60 -30 40 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 80 -20 80 0 0 -1 0 1 0 1 0 0 32073.dat
+1 0 90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 60 -30 40 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // 10 | PDF 26-29 | Close the other side with a matching 15-hole rail. Fit the short outer cranks pointing down on both hubs. Put tan pins in their free ends. Add two upper rails with the end pins upright.
+1 0 -100 0 -40 0 1 0 1 0 0 0 0 -1 32278.dat
+1 4 -72 0 -120 0 0 1 1 0 0 0 1 0 3713.dat
+1 72 -117 0 -120 -1 0 0 0 1 0 0 0 -1 32209.dat
+1 0 -100 0 0 0 1 0 0 0 1 1 0 0 60483.dat
+1 19 -90 0 0 -1 0 0 0 1 0 0 0 -1 99008.dat
+1 19 -140 20 0 -1 0 0 0 1 0 0 0 -1 32556a.dat
+1 0 -60 -40 -60 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 -60 -50 -100 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 -50 80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 100 0 0 0 1 0 0 0 1 1 0 0 60483.dat
+1 19 90 0 0 1 0 0 0 1 0 0 0 1 99008.dat
+1 19 140 20 0 1 0 0 0 1 0 0 0 1 32556a.dat
+1 0 60 -40 -60 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 60 -50 -100 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 60 -50 80 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // 11 | PDF 30-31 | Mount the rear L on its axle and pivot the first nine-hole beam on the grey pin. Put its sixth hole over the tan crank pin. Cross the second beam outside it with the three-hole spacer at the top. Both balls face out.
+1 0 -120 -56.972158 -63.837974 0 1 0 0.702025 0 0.712152 0.712152 0 -0.702025 32526.dat
+1 0 -140 4.605568 -12.767595 0 1 0 0.63838 0 -0.769722 -0.769722 0 -0.63838 40490.dat
+1 0 -150 66.183295 38.302784 1 0 0 0 1 0 0 0 1 6628.dat
+1 71 -130 -56.972158 -63.837974 -1 0 0 0 1 0 0 0 -1 3673.dat
+1 0 -120 -56.972158 63.837974 0 -1 0 0.702025 0 0.712152 -0.712152 0 0.702025 32526.dat
+1 0 -160 4.605568 12.767595 0 1 0 -0.63838 0 -0.769722 -0.769722 0 0.63838 40490.dat
+1 0 -170 66.183295 -38.302784 1 0 0 0 1 0 0 0 1 6628.dat
+1 19 -140 -56.972158 63.837974 -1 0 0 0 1 0 0 0 -1 32556a.dat
+1 0 -140 -41.577726 51.070379 0 1 0 -0.63838 0 -0.769722 -0.769722 0 0.63838 32523.dat
+1 0 -150 -41.577726 51.070379 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 12 | PDF 32-34 | Make a front foot. Use the blue axle pin at the top of the short L. Stand the seven- and five-hole rails side by side with their lower ends level. Leave three black pins projecting. Hidden seats inferred. Try the fit before closing the joint.
+1 0 -140 193.074321 183.649234 0 1 0 0 0 1 1 0 0 32140.dat
+1 1 -130 193.074321 183.649234 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -130 213.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 253.074321 203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -120 193.074321 183.649234 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -120 213.074321 203.649234 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 -130 173.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 253.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 173.074321 203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 13 | PDF 35-38 | Add a three-hole crosspiece above the heel. Slide 3L through the ankle and keep the yellow half bush inside. Put the white guard over the inner bent beam before the outer beam. The grey ball faces out.
+1 0 -100 133.074321 183.649234 0 1 0 0.225511 0 -0.974241 -0.974241 0 -0.225511 32271.dat
+1 1 -110 16.2 156.4 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -140 133.074321 183.649234 0 1 0 0.225511 0 -0.974241 -0.974241 0 -0.225511 32271.dat
+1 1 -150 16.2 156.4 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -160 16.2 156.4 0 1 0 0.906308 0 0.422618 0.422618 0 -0.906308 60483.dat
+1 71 -100 133.074321 183.649234 1 0 0 0 1 0 0 0 1 4519.dat
+1 14 -85 133.074321 183.649234 0 0 1 1 0 0 0 1 0 32123a.dat
+1 0 -140 173.074321 183.649234 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 -150 133.074321 183.649234 1 0 0 0 1 0 0 0 1 2736.dat
+1 4 -100 16.165437 156.587958 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 -90 55.135065 165.608383 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -80 35.650251 161.098171 1 0 0 0 0.225511 0.974241 0 -0.974241 0.225511 61070.dat
+0 STEP
+0 // 14 | PDF 39-40 | Slide the leg onto the projecting shaft. Snap a long rod over the adjacent black and grey balls. The pose is inferred. Turn the crank by hand and check the crossed bars stay in separate layers.
+1 0 -160 66.183295 38.302784 0 1 0 -0.908415 0 0.418069 0.418069 0 0.908415 32293.dat
+0 STEP
+0 // 15 | PDF 41-43 | For the hind foot stand the long bent beam beside the seven-hole upright. Keep the bend at the top pointing back. Use the grey free pin above the black pins. Hidden seats inferred. Try the fit before closing the joint.
+1 0 -160 193.074321 -183.649234 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 1 -150 193.074321 -183.649234 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -150 213.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 253.074321 -203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -140 193.074321 -183.649234 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -140 253.074321 -203.649234 0 1 0 0 0 -1 -1 0 0 32271.dat
+1 0 -150 173.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 253.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -150 173.074321 -203.649234 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // 16 | PDF 44-45 | Trap the three-hole bridge between the rear links. Push 3L from the yellow half bush towards the grey ball. Keep the two short bends pointing towards the body.
+1 0 -120 133.074321 -183.649234 0 -1 0 0.225511 0 -0.974241 0.974241 0 0.225511 32271.dat
+1 0 -160 133.074321 -183.649234 0 -1 0 0.225511 0 -0.974241 0.974241 0 0.225511 32271.dat
+1 1 -170 16.2 -156.4 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -180 16.2 -156.4 0 1 0 -0.906308 0 0.422618 0.422618 0 0.906308 60483.dat
+1 71 -120 133.074321 -183.649234 1 0 0 0 1 0 0 0 1 4519.dat
+1 14 -105 133.074321 -183.649234 0 0 1 1 0 0 0 1 0 32123a.dat
+1 0 -160 173.074321 -183.649234 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 -170 133.074321 -183.649234 1 0 0 0 1 0 0 0 1 2736.dat
+1 0 -150 113.074321 -179.649234 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 17 | PDF 46-47 | Slide the leg onto the projecting shaft. Snap a long rod over the adjacent black and grey balls. The pose is inferred. Turn the crank by hand and check the crossed bars stay in separate layers.
+1 0 -180 66.183295 -38.302784 0 1 0 0.908415 0 0.418069 0.418069 0 -0.908415 32293.dat
+0 STEP
+0 // 18 | PDF 48-49 | Mount the rear L on its axle and pivot the first nine-hole beam on the grey pin. Put its sixth hole over the tan crank pin. Cross the second beam outside it with the three-hole spacer at the top. Both balls face out.
+1 0 120 -56.972158 -63.837974 0 1 0 0.702025 0 0.712152 0.712152 0 -0.702025 32526.dat
+1 0 140 4.605568 -12.767595 0 1 0 0.63838 0 -0.769722 -0.769722 0 -0.63838 40490.dat
+1 0 150 66.183295 38.302784 -1 0 0 0 1 0 0 0 -1 6628.dat
+1 71 130 -56.972158 -63.837974 1 0 0 0 1 0 0 0 1 3673.dat
+1 0 120 -56.972158 63.837974 0 -1 0 0.702025 0 0.712152 -0.712152 0 0.702025 32526.dat
+1 0 160 4.605568 12.767595 0 1 0 -0.63838 0 -0.769722 -0.769722 0 0.63838 40490.dat
+1 0 170 66.183295 -38.302784 -1 0 0 0 1 0 0 0 -1 6628.dat
+1 19 140 -56.972158 63.837974 1 0 0 0 1 0 0 0 1 32556a.dat
+1 0 140 -41.577726 51.070379 0 1 0 -0.63838 0 -0.769722 -0.769722 0 0.63838 32523.dat
+1 0 150 -41.577726 51.070379 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 19 | PDF 50-52 | Make a front foot. Use the blue axle pin at the top of the short L. Stand the seven- and five-hole rails side by side with their lower ends level. Leave three black pins projecting. Hidden seats inferred. Try the fit before closing the joint.
+1 0 140 193.074321 183.649234 0 1 0 0 0 1 1 0 0 32140.dat
+1 1 130 193.074321 183.649234 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 130 213.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 253.074321 203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 120 193.074321 183.649234 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 120 213.074321 203.649234 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 130 173.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 253.074321 183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 173.074321 203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 20 | PDF 53-56 | Add a three-hole crosspiece above the heel. Slide 3L through the ankle and keep the yellow half bush inside. Put the white guard over the inner bent beam before the outer beam. The grey ball faces out.
+1 0 100 133.074321 183.649234 0 1 0 0.225511 0 -0.974241 -0.974241 0 -0.225511 32271.dat
+1 1 110 16.2 156.4 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 140 133.074321 183.649234 0 1 0 0.225511 0 -0.974241 -0.974241 0 -0.225511 32271.dat
+1 1 150 16.2 156.4 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 160 16.2 156.4 0 1 0 0.906308 0 0.422618 0.422618 0 -0.906308 60483.dat
+1 71 100 133.074321 183.649234 -1 0 0 0 1 0 0 0 -1 4519.dat
+1 14 85 133.074321 183.649234 0 0 1 1 0 0 0 1 0 32123a.dat
+1 0 140 173.074321 183.649234 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 150 133.074321 183.649234 -1 0 0 0 1 0 0 0 -1 2736.dat
+1 4 100 16.165437 156.587958 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 0 90 55.135065 165.608383 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 80 35.650251 161.098171 1 0 0 0 0.225511 0.974241 0 -0.974241 0.225511 61071.dat
+0 STEP
+0 // 21 | PDF 57-58 | Slide the leg onto the projecting shaft. Snap a long rod over the adjacent black and grey balls. The pose is inferred. Turn the crank by hand and check the crossed bars stay in separate layers.
+1 0 160 66.183295 38.302784 0 1 0 -0.908415 0 0.418069 0.418069 0 0.908415 32293.dat
+0 STEP
+0 // 22 | PDF 59-61 | For the hind foot stand the long bent beam beside the seven-hole upright. Keep the bend at the top pointing back. Use the grey free pin above the black pins. Hidden seats inferred. Try the fit before closing the joint.
+1 0 160 193.074321 -183.649234 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 1 150 193.074321 -183.649234 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 150 213.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 253.074321 -203.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 140 193.074321 -183.649234 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 140 253.074321 -203.649234 0 1 0 0 0 -1 -1 0 0 32271.dat
+1 0 150 173.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 253.074321 -183.649234 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 150 173.074321 -203.649234 -1 0 0 0 1 0 0 0 -1 3673.dat
+0 STEP
+0 // 23 | PDF 62-63 | Trap the three-hole bridge between the rear links. Push 3L from the yellow half bush towards the grey ball. Keep the two short bends pointing towards the body.
+1 0 120 133.074321 -183.649234 0 -1 0 0.225511 0 -0.974241 0.974241 0 0.225511 32271.dat
+1 0 160 133.074321 -183.649234 0 -1 0 0.225511 0 -0.974241 0.974241 0 0.225511 32271.dat
+1 1 170 16.2 -156.4 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 180 16.2 -156.4 0 1 0 -0.906308 0 0.422618 0.422618 0 0.906308 60483.dat
+1 71 120 133.074321 -183.649234 -1 0 0 0 1 0 0 0 -1 4519.dat
+1 14 105 133.074321 -183.649234 0 0 1 1 0 0 0 1 0 32123a.dat
+1 0 160 173.074321 -183.649234 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 170 133.074321 -183.649234 -1 0 0 0 1 0 0 0 -1 2736.dat
+1 0 150 113.074321 -179.649234 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 24 | PDF 64-65 | Slide the leg onto the projecting shaft. Snap a long rod over the adjacent black and grey balls. The pose is inferred. Turn the crank by hand and check the crossed bars stay in separate layers.
+1 0 180 66.183295 -38.302784 0 1 0 0.908415 0 0.418069 0.418069 0 -0.908415 32293.dat
+0 STEP
+0 // 25 | PDF 66-67 | Stand a 5 × 7 frame on the two rear T pieces with the red pins low. Press the brick onto the top rails with the screen up and the motor ports towards the white knees.
+1 71 0 -80 -240 1 0 0 0 0 -1 0 1 0 64179.dat
+1 4 -40 -20 -220 0 0 1 0 1 0 -1 0 0 32054.dat
+1 4 40 -20 -220 0 0 1 0 1 0 -1 0 0 32054.dat
+1 15 0 -140 -60 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // 26 | PDF 68-73 | Looking from tail to head use 35 cm leads for B left and C right. Route them over the brick. Plug the 25 cm switch lead into 1. Run 50 cm from A under the belly to the front. Pin a short L beside each rear post.
+1 0 -60 -80 -200 0 1 0 1 0 0 0 0 -1 32140.dat
+1 4 -40 -80 -240 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 0 -50 -80 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 60 -80 -200 0 1 0 1 0 0 0 0 -1 32140.dat
+1 4 40 -80 -240 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 50 -80 -220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 27 | PDF 74-75 | Thread 9L through the rear posts and centre a bent black beam on it. Make the red hinge on 3L. Drop both red tabs over the back of the frame and keep the cables between them. Hidden seats inferred. Try the fit before closing the joint.
+1 71 0 -120 -240 1 0 0 0 1 0 0 0 1 60485.dat
+1 0 0 -120 -240 0 -1 0 -0.422618 0 0.906308 -0.906308 0 -0.422618 32348.dat
+1 71 0 -140 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 0 -140 -260 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 -40 -140 -260 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 1 -30 -100 -260 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 4 -40 -120 -260 1 0 0 0 1 0 0 0 1 42003.dat
+1 4 40 -140 -260 1 0 0 0 1 0 0 0 1 32054.dat
+1 1 30 -100 -260 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 40 -120 -260 1 0 0 0 1 0 0 0 1 42003.dat
+0 STEP
+0 // 28 | PDF 76-77 | Start the tail on a 13-hole beam. Two long pins face out near the top. Fit a five-hole beam to each side of the grey four-pin block and seat it against the inside of the rail.
+1 0 -40 0.640468 -325.356684 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 41239.dat
+1 1 -40 -66.453177 -281.785561 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 -32.906355 -303.571123 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -30 34.187291 -347.142246 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 84.507525 -379.820588 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 0 -49.679766 -292.678342 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 48989.dat
+1 0 -20 -49.679766 -292.678342 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 32316.dat
+1 0 20 -49.679766 -292.678342 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 32316.dat
+0 STEP
+0 // 29 | PDF 78-80 | Stack the two double bends on the 5L axle with the red spacer inside. Close the upturned tip on 3L. Add the second side rail. Tail angle inferred. Check that the lower end clears the feet and the four leads run freely.
+1 71 0 17.41388 -336.249465 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 0 17.41388 -336.249465 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 0 50.960702 -358.035026 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 41239.dat
+1 0 -20 151.60117 -423.391711 0 -1 0 -0.544639 0 0.838671 -0.838671 0 -0.544639 32009.dat
+1 0 20 151.60117 -423.391711 0 -1 0 -0.544639 0 0.838671 -0.838671 0 -0.544639 32009.dat
+1 1 0 67.734114 -368.927807 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 118.054348 -401.606149 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 0 108.030048 -490.485356 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 0 108.030048 -490.485356 0 1 0 0.838671 0 -0.544639 -0.544639 0 -0.838671 32524.dat
+1 0 40 0.640468 -325.356684 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 41239.dat
+1 1 40 -66.453177 -281.785561 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -32.906355 -303.571123 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 30 34.187291 -347.142246 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 84.507525 -379.820588 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 30 | PDF 81-82 | Hang the long white outer panels on the blue pins with the tips down. Centre the short axle, then insert four long blue pins across the middle of the tail.
+1 15 -60 -83.226589 -270.892781 1 0 0 0 -0.544639 0.838671 0 -0.838671 -0.544639 64681.dat
+1 15 60 -83.226589 -270.892781 1 0 0 0 -0.544639 0.838671 0 -0.838671 -0.544639 64393.dat
+1 71 0 -49.679766 -292.678342 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -83.226589 -270.892781 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -16.132943 -314.463904 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0.640468 -325.356684 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 50.960702 -358.035026 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // 31 | PDF 83-84 | Put the long central panels on the lower pair of pins. Add the shorter upper pair like overlapping scales. Verify both pairs lie outside the cable loop.
+1 15 -9 -27.132943 -331.463904 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 64393.dat
+1 15 -9 -77.453177 -298.785561 0 1 0 0.544639 0 0.838671 0.838671 0 -0.544639 64391.dat
+1 15 9 -27.132943 -331.463904 0 -1 0 -0.544639 0 0.838671 -0.838671 0 -0.544639 64681.dat
+1 15 9 -77.453177 -298.785561 0 -1 0 -0.544639 0 0.838671 -0.838671 0 -0.544639 64683.dat
+0 STEP
+0 // 32 | PDF 85-88 | Cap the rear frame with two white teeth. On this side put three pins in the brick and attach the short rail. Join the long and short white panels at the red tooth, long tip towards the tail. Hidden seats inferred. Try the fit before closing the joint.
+1 4 -60 -120 -240 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 -90 -120 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -20 -150 -240 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 15 -20 -160 -240 1 0 0 0 1 0 0 0 1 41669.dat
+1 1 20 -150 -240 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 15 20 -160 -240 1 0 0 0 1 0 0 0 1 41669.dat
+1 4 -80 -120 -220 1 0 0 0 0 -1 0 1 0 32184.dat
+1 1 -90 -120 -200 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -100 -120 -160 0 1 0 1 0 0 0 0 -1 32316.dat
+1 15 -120 -100 -80 -1 0 0 0 1 0 0 0 -1 64681.dat
+1 15 -120 -100 -40 1 0 0 0 1 0 0 0 1 64391.dat
+1 1 -100 -140 -60 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -100 -120 -60 0 0 1 0 1 0 -1 0 0 6558.dat
+1 4 -110 -100 -60 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -120 -100 -60 0 1 0 0 0 1 1 0 0 41669.dat
+1 4 -100 -120 -60 -1 0 0 0 -1 0 0 0 1 42003.dat
+0 STEP
+0 // 33 | PDF 89-92 | Fit the opposite flank, placing the red three-hole block behind its panel joint. Check the inferred pin depth. Neither white panel should rub a moving leg.
+1 4 60 -120 -240 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 90 -120 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -140 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 80 -120 -220 1 0 0 0 0 -1 0 1 0 32184.dat
+1 1 90 -120 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 100 -120 -160 0 1 0 1 0 0 0 0 -1 32316.dat
+1 15 120 -100 -80 -1 0 0 0 1 0 0 0 -1 64393.dat
+1 15 120 -100 -40 1 0 0 0 1 0 0 0 1 64683.dat
+1 1 100 -140 -60 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 100 -120 -60 0 0 -1 0 1 0 1 0 0 6558.dat
+1 4 110 -100 -60 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 120 -100 -60 0 -1 0 0 0 1 -1 0 0 41669.dat
+1 4 100 -120 -60 -1 0 0 0 -1 0 0 0 1 42003.dat
+0 STEP
+0 // 34 | PDF 93-95 | Start a separate head with the medium motor tabs up. Pin the fork around its output and slide in 3L with a yellow half bush and small bevel. Feed 5L across the fork with the second half bush inside.
+1 15 0 60 250 1 0 0 0 -1 0 0 0 -1 99455.dat
+1 0 0 60 250 0 0 -1 1 0 0 0 -1 0 87408.dat
+1 1 -20 60 250 0 0 1 0 1 0 -1 0 0 43093.dat
+1 1 20 60 250 0 0 1 0 1 0 -1 0 0 43093.dat
+1 71 0 60 260 0 0 -1 0 1 0 1 0 0 4519.dat
+1 14 0 60 265 1 0 0 0 1 0 0 0 1 32123a.dat
+1 19 0 60 274 1 0 0 0 1 0 0 0 1 6589.dat
+1 71 0 60 300 1 0 0 0 1 0 0 0 1 32073.dat
+1 14 -15 60 300 0 0 1 1 0 0 0 1 0 32123a.dat
+0 STEP
+0 // 35 | PDF 96-99 | Thread the long lower jaw onto the cross shaft with the tip curling up. Mesh the large bevel with the small one. Add the two outer red blocks and link the front 5L and 3L shafts with the other pair.
+1 0 0 60 300 0 1 0 -1 0 0 0 0 1 32271.dat
+1 19 18.2 60 300 0 0 1 1 0 0 0 1 0 32198a.dat
+1 4 -40 60 320 1 0 0 0 0 -1 0 1 0 32184.dat
+1 4 40 60 320 1 0 0 0 0 -1 0 1 0 32184.dat
+1 71 0 60 420 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 0 28 444 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -20 44 432 1 0 0 0 0.8 0.6 0 -0.6 0.8 32184.dat
+1 4 20 44 432 1 0 0 0 0.8 0.6 0 -0.6 0.8 32184.dat
+0 STEP
+0 // 36 | PDF 100-101 | Seat the red lower teeth on the projecting axle ends. Pin the two small red blocks upright behind them. Check the inferred gear depth by swinging the jaw without forcing it.
+1 71 0 60 380 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -40 60 420 0 1 0 -0.819152 0 0.573576 0.573576 0 0.819152 41669.dat
+1 0 -20 30 410 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 -20 60 380 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 0 -20 40 390 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 60 420 0 1 0 -0.819152 0 0.573576 0.573576 0 0.819152 41669.dat
+1 0 20 30 410 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 20 60 380 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 0 20 40 390 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // 37 | PDF 102-104 | Anchor two T pieces with three pins each beside the motor output. Pass 5L across the upper tabs and grey block. Add the long blue pin and red blocks. Keep the two 3L shafts parallel. Hidden seats inferred. Try the fit before closing the joint.
+1 0 -40 60 280 0 1 0 1 0 0 0 0 -1 60484.dat
+1 0 -30 40 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 80 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 60 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 40 60 280 0 1 0 1 0 0 0 0 -1 60484.dat
+1 0 30 40 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 80 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 60 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 0 0 200 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 0 20 200 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 0 20 200 1 0 0 0 -1 0 0 0 -1 63869.dat
+1 4 0 0 220 1 0 0 0 1 0 0 0 1 32184.dat
+1 4 0 0 180 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 71 0 20 180 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 0 20 220 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // 38 | PDF 105-108 | Leave the blue axle ends facing back for the body joint. Centre the black 6L shaft above the motor. Pin a nine-hole rail to the L and double bend on the first cheek. Put three long pins inwards. Hidden seats inferred. Try the fit before closing the joint.
+1 71 -40 20 200 0 1 0 0 0 1 1 0 0 87082.dat
+1 1 -40 20 170 0 0 1 0 1 0 -1 0 0 43093.dat
+1 71 40 20 200 0 1 0 0 0 1 1 0 0 87082.dat
+1 1 40 20 170 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 0 -20 220 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 40 -20 280 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 60 -20 360 0 -1 0 1 0 0 0 0 1 32009.dat
+1 0 40 -20 280 0 1 0 1 0 0 0 0 -1 40490.dat
+1 0 50 -20 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -20 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -20 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 20 -20 220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 20 -20 260 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 20 -20 300 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // 39 | PDF 109-109 | Build the snout on 5L above 6L. Put a red block on each side of the central beam. Clamp the two white tips between black rails and slide the projecting shafts into the open cheek. Hidden seats inferred. Try the fit before closing the joint.
+1 71 0 0 360 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 0 40 360 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 0 0 380 0 1 0 1 0 0 0 0 -1 32316.dat
+1 4 -30 20 360 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 -20 0 400 0 1 0 1 0 0 0 0 -1 32523.dat
+1 15 -5 0 420 1 0 0 0 -0.438371 0.898794 0 -0.898794 -0.438371 98347.dat
+1 4 -40 0 360 0 1 0 -0.939693 0 0.34202 0.34202 0 0.939693 41669.dat
+1 4 30 20 360 1 0 0 0 1 0 0 0 1 32184.dat
+1 0 20 0 400 0 1 0 1 0 0 0 0 -1 32523.dat
+1 15 5 0 420 1 0 0 0 -0.438371 0.898794 0 -0.898794 -0.438371 98347.dat
+1 4 40 0 360 0 1 0 -0.939693 0 0.34202 0.34202 0 0.939693 41669.dat
+1 1 0 0 380 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0 400 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0 420 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // 40 | PDF 110-112 | Put the infrared sensor between the cheeks with the black window facing the snout. Close the second side with the nine-hole rail and double bend. Leave the rear socket clear.
+1 15 0 -20 280 -1 0 0 0 1 0 0 0 -1 95654.dat
+1 0 -40 -20 280 0 1 0 1 0 0 0 0 -1 40490.dat
+1 0 -60 -20 360 0 -1 0 1 0 0 0 0 1 32009.dat
+1 0 -50 -20 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -20 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -20 280 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 41 | PDF 113-114 | Fit two angled red sockets on 3L above the red teeth. Close one side with its L and cam. Confirm the estimated cam angle leaves room for the lower jaw to rise.
+1 71 0 -20 360 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -40 -20 360 1 0 0 0 0.707107 0.707107 0 -0.707107 0.707107 32192.dat
+1 4 40 -20 360 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 32192.dat
+1 0 -40 -20 280 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -50 20 360 0 0 1 0 1 0 -1 0 0 6575a.dat
+0 STEP
+0 // 42 | PDF 115-115 | Put a red bush between the ears of a split block. Feed one blade across the top of the window. Pin the black cheek brace to its base. Keep the infrared lenses clear. Hidden seats inferred. Try the fit before closing the joint.
+1 4 -70 -120 300 1 0 0 0 1 0 0 0 1 41678.dat
+1 4 -70 -120 300 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 -70 -100 310 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -70 -116 315.4 0.034899 0.190693 -0.981029 0 0.981627 0.190809 0.999391 -0.006659 0.034258 98568.dat
+1 0 -70 -4 300 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 1 -60 -4 300 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // 43 | PDF 116-118 | Build the red crest bar on three 3L shafts and two red sleeves. Centre the split holder with three black pins facing forward. Turn the head, fit the second cam and add the other blade above the infrared window. Hidden seats inferred. Try the fit before closing the joint.
+1 4 0 -140 300 1 0 0 0 1 0 0 0 1 41678.dat
+1 4 0 -120 320 1 0 0 0 1 0 0 0 1 32291.dat
+1 4 0 -140 300 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 -10 -130 310 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 10 -130 310 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 0 -160 310 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 0 -120 320 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 0 -160 300 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -60 -120 320 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -30 -120 320 0 0 1 1 0 0 0 1 0 59443.dat
+1 4 -60 -120 320 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 71 60 -120 320 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 30 -120 320 0 0 1 1 0 0 0 1 0 59443.dat
+1 4 60 -120 320 1 0 0 0 -1 0 0 0 -1 6536.dat
+1 0 50 20 360 0 0 1 0 1 0 -1 0 0 6575a.dat
+1 4 70 -120 300 1 0 0 0 1 0 0 0 1 41678.dat
+1 4 70 -120 300 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 70 -100 310 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 70 -116 324.6 0.034899 -0.190693 0.981029 0 0.981627 0.190809 -0.999391 -0.006659 0.034258 98568.dat
+1 0 70 -4 300 0 -1 0 0 0 -1 1 0 0 32348.dat
+1 1 60 -4 300 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // 44 | PDF 119-121 | Pin a bent beam behind the crest. Put the white teeth outside the red sockets. Fan four blades upwards, narrow pair in the middle. Splay inferred. Test that no tip touches the brick or the cable when the head moves.
+1 0 -48 -120 280 -0.45399 0 0.891007 0.891007 0 0.45399 0 1 0 32348.dat
+1 4 -48 -120 290 0 0 -1 0 1 0 1 0 0 32062.dat
+1 0 -20 -136 270 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -40 -136 270 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 -40 -140 280 0 0.75471 -0.656059 0 0.656059 0.75471 1 0 0 32034.dat
+1 15 -60 -120 320 0.62932 0 0.777146 0.777146 0 -0.62932 0 1 0 41669.dat
+1 4 -20 -160 280 0 0.258819 -0.965926 0 0.965926 0.258819 1 0 0 32013.dat
+1 4 -20 -160 280 0.945519 0.12196 0.301862 -0.325568 0.354197 0.87667 0 -0.927184 0.374607 98568.dat
+1 4 -46 -140 280 0.559193 0.310563 0.76867 -0.829038 0.209477 0.518475 0 -0.927184 0.374607 98568.dat
+1 4 48 -120 290 0 0 -1 0 1 0 1 0 0 32062.dat
+1 0 20 -136 270 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 -136 270 0 0 -1 0 1 0 1 0 0 2780.dat
+1 4 40 -140 280 0 -0.75471 -0.656059 0 0.656059 -0.75471 1 0 0 32034.dat
+1 15 60 -120 320 0.62932 0 -0.777146 -0.777146 0 -0.62932 0 1 0 41669.dat
+1 4 20 -160 280 0 -0.258819 -0.965926 0 0.965926 -0.258819 1 0 0 32013.dat
+1 4 20 -160 280 0.945519 -0.12196 -0.301862 0.325568 0.354197 0.87667 0 -0.927184 0.374607 98568.dat
+1 4 46 -140 280 0.559193 -0.310563 -0.76867 0.829038 0.209477 0.518475 0 -0.927184 0.374607 98568.dat
+0 STEP
+0 // 45 | PDF 122-125 | Plug the waiting A lead into the jaw motor and attach the head below the front frame. Run 25 cm from the infrared sensor to input 4. Add the white neck panels. Check the jaw by hand and keep the cable clear of the front feet. Hidden seats inferred. Try the fit before closing the joint.
+1 15 -60 20 140 1 0 0 0 1 0 0 0 1 64683.dat
+1 15 60 20 140 1 0 0 0 1 0 0 0 1 64391.dat

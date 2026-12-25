@@ -15,8 +15,11 @@ module.exports=async ({page,click})=>{
   const oldSize=page.viewportSize();
   await page.setViewportSize({width:390,height:820});
   assert.equal(await book.locator('#cards .guided').count(),2);
+  assert.ok(await book.locator('header #guideZoom').isVisible());
+  assert.ok(await book.locator('#back').isVisible());
+  assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
-  assert.equal(await portraits.count(),26);
+  assert.equal(await portraits.count(),27);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
   assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
   const pages=require('./guides/card-pages.json');
@@ -26,7 +29,10 @@ module.exports=async ({page,click})=>{
     return [img.closest('button').dataset.id,img.getAttribute('src'),img.naturalWidth,img.naturalHeight];
   })));
   for(const [id,file,w,h] of pictures){
-    if(pages[id]){
+    if(id==='track3r'){
+      assert.equal(file,'illustrations/assemblies/track3r-cover.png');
+      assert.equal(Math.max(w,h),720);
+    } else if(pages[id]){
       const [n,width,height]=pages[id];
       assert.deepEqual([file,w,h],['illustrations/ev3lessons/'+id+'/'+n+'.webp',width,height]);
     } else {
@@ -34,12 +40,40 @@ module.exports=async ({page,click})=>{
       assert.equal(Math.max(w,h),720);
     }
   }
+  // Exercise every introduction without loading any external lesson or motor code.
+  const coverage=await book.locator('#cards').evaluate(cards=>{
+    const ids=[...cards.querySelectorAll('button')].map(b=>b.dataset.id);
+    const saved=locale;
+    for (const id of ids) {
+      for (locale=0;locale<4;locale++) {
+        introduction(id);
+        const projects=[...el('ideas').children];
+        const texts=projects.map(li=>{
+          const sections=[...li.querySelectorAll('dd')].map(dd=>dd.textContent.trim());
+          if (sections.length!==3 || sections.some(text=>!text)) throw Error(id+' '+locale);
+          return sections.join(' ');
+        });
+        if (texts.length<3 || texts.length>5 || new Set(texts).size!==texts.length ||
+            !el('summary').textContent.trim()) throw Error(id+' '+locale);
+      }
+    }
+    locale=saved;
+    return ids.length;
+  });
+  assert.equal(coverage,require('./guides/catalogue.json').length);
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
     assert.equal(await book.locator('#reader').isVisible(),false);
     assert.equal(await book.locator('.course:visible .chapter:visible').count(),1);
     const tabs=book.locator('#chapters button');
     assert.equal(await tabs.count(),5);
+    assert.equal(await book.locator('#guideNav').locator('button, select:visible').evaluateAll(controls=>
+      ['list','variant','buildTab','ideasTab'].every(id=>controls.some(control=>control.id===id))),true);
+    const rowTops=await tabs.evaluateAll(buttons=>buttons.map(button=>button.getBoundingClientRect().top));
+    assert.equal(new Set(rowTops).size,1,'all chapters use the same row');
+    const stepTops=await book.locator('.stepBar > *').evaluateAll(controls=>
+      controls.map(control=>control.getBoundingClientRect().top));
+    assert.equal(new Set(stepTops).size,1,'Back, Step and Next share one row');
     const count=id==='enterprise'?24:20;
     const steps=book.locator('#stepNumber');
     assert.equal(await steps.locator('option').count(),count);
@@ -99,6 +133,53 @@ module.exports=async ({page,click})=>{
     await book.locator('#list').click();
   }
   assert.equal(await book.locator('#guideContent .course').count(),206);
+  const shared=[];
+  for (const id of ['wytch3','track3r']) {
+    await book.locator('[data-id="'+id+'"]').click();
+    const steps=book.locator('#stepNumber');
+    const group=book.locator('#guide-'+id+' .step[data-plate]');
+    const positions=await group.evaluateAll(rows=>rows.map(s=>[
+      s.dataset.step,s.dataset.plate,...Array.from(s.querySelectorAll('span[lang]'),t=>t.textContent.trim())
+    ]));
+    assert.equal(positions.length,id==='wytch3'?23:28);
+    assert.ok(positions.every(row=>row.length===6 && row.every(Boolean)));
+    if(id==='wytch3') shared.push(...positions);
+    else assert.deepEqual(positions.slice(0,23),shared);
+    assert.equal(await steps.inputValue(),'0');
+    assert.ok(await book.locator('#plateSource').isVisible());
+    for(let n=1;n<=positions.length;n++) {
+      if(n!==1) await book.locator('#stepNext').click();
+      assert.equal(await steps.inputValue(),String(n-1));
+      const img=book.locator('#drawings .plate');
+      const file='illustrations/assemblies/track3r-'+String(n).padStart(2,'0')+'.png';
+      assert.equal(await img.getAttribute('src'),file);
+      assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1200);
+      assert.equal(await book.locator('#seePage').isVisible(),false);
+      if(n===23) {
+        await book.locator('#drawings .drawing').click();
+        assert.equal(await book.locator('#detailScroll img').getAttribute('src'),file);
+        await book.locator('#closeDetail').click();
+        for(const [i,lang] of ['en','nb','ru','de','en'].entries()) {
+          await book.locator('#lang').selectOption(lang);
+          await page.waitForFunction(lang=>!busy && language===lang,lang);
+          assert.equal(await steps.inputValue(),'22');
+          const text=await book.locator('.step:visible span:visible').textContent();
+          assert.equal(text,positions[22][2+i%4]);
+          assert.match(text,/1–23/);
+          assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+        }
+      }
+    }
+    await book.locator('#stepNext').click();
+    assert.equal(await book.locator('#seePage').isVisible(),true);
+    if(id==='wytch3') {
+      assert.match(await book.locator('#drawings .sheetPreview img').getAttribute('src'),/wytch3\/2\.webp$/);
+    } else {
+      assert.match(await book.locator('#link').getAttribute('href'),/TRACK3R\.pdf(#page=39)?$/);
+      assert.equal(await book.locator('#drawings img').count(),0);
+    }
+    await book.locator('#list').click();
+  }
   for (const [id,n,file,size] of [['wytch3',80,'wytch3-80',1280],['droidbot-2',138,'droidbot-2',1440]]) {
     await book.locator('[data-id="'+id+'"]').click();
     await checkCredit();
@@ -210,15 +291,24 @@ module.exports=async ({page,click})=>{
   await book.locator('#find').fill('enterprise');
   const image=await page.evaluate(()=>document.getElementById('screen').toDataURL('image/webp'));
   const bytes=Buffer.from(image.split(',')[1],'base64');
-  const index=Buffer.from(JSON.stringify({enterprise:Array(8).fill(bytes.length)}));
+  const index=Buffer.from(JSON.stringify({enterprise:Array(8).fill(bytes.length),track3r:Array(32).fill(bytes.length)}));
   const size=Buffer.alloc(4);
   size.writeUInt32LE(index.length);
-  const file=Buffer.concat([Buffer.from('EV3BOOK1'),size,index,...Array(8).fill(bytes)]);
+  const file=Buffer.concat([Buffer.from('EV3BOOK1'),size,index,...Array(40).fill(bytes)]);
   const pack=buffer=>book.locator('#pack').setInputFiles({name:'book.ev3book',mimeType:'application/octet-stream',buffer});
   await pack(file);
   await book.locator('#notice').filter({hasText:'Offline'}).waitFor();
   await pack(file.subarray(0,-1));
   await book.locator('#notice').filter({hasText:'Could not'}).waitFor();
+  await book.locator('#find').fill('track3r');
+  await book.locator('[data-id=track3r]').click();
+  await book.locator('#stepNumber').selectOption('0');
+  await book.locator('#seePage').click();
+  assert.equal(await book.locator('#page').inputValue(),'6');
+  await book.locator('#toSteps').click();
+  assert.equal(await book.locator('#stepNumber').inputValue(),'0');
+  await book.locator('#list').click();
+  await book.locator('#find').fill('enterprise');
   await book.locator('[data-id=enterprise]').click();
   await book.locator('#chapters button').nth(2).click();
   await book.locator('#seePage').click();

@@ -1,5 +1,9 @@
 'use strict';
 document.getElementById('guides').onclick = () => {
+  if (window.mobile) {
+    send('guide',{language}).catch(e=>status(e.message,true));
+    return;
+  }
   const params = new URLSearchParams({lang:language, app:1,
     zoom:Math.round(100*Number(getComputedStyle(document.documentElement).getPropertyValue('--size')))});
   if (!window.browserStudio) params.set('native',1);

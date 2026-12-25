@@ -1,0 +1,12 @@
+0 Touch sensor - 45544 static study
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by LEGO. https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt95682a19090a6923/5f8801e2ad20281d51fbc1cc/ev3-touch-sensor-driving-base.pdf?locale=en-us
+0 // Independent reconstruction. See AUDIT.md for scope and limitations.
+0 // Pages 2. Push the grey 3L axle into the black two-hole beam.
+1 71 -140 0.297789 128.0621385 1 0 0 0 -0.999582 0.0289105 0 -0.0289105 -0.999582 4519.dat
+1 0 -120 0.297789 128.0621385 0 1 0 -0.999582 0 -0.0289105 -0.0289105 0 0.999582 60483.dat
+0 STEP
+0 // Pages 3-4. Seat the red button at the front. Close the axle with the thin black lever on the outside.
+1 15 -140 0.297789 128.0621385 -1 0 0 0 0.999582 0.0289105 0 0.0289105 -0.999582 95648.dat
+1 0 -160 -0.2804202 148.0537786 0 1 0 0.999582 0 0.0289105 0.0289105 0 -0.999582 33299a.dat

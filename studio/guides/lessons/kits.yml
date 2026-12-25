@@ -204,22 +204,15 @@ robot-arm:
           text: ["Hang the empty gripper from the arm. Fit the links and leave a loose cable loop at the elbow.", "Heng den tomme kloen på armen. Fest leddene og la kabelen danne en løs bue ved albuen.", "Подвесьте пустой захват к руке. Поставьте тяги и оставьте свободную петлю кабеля у локтя.", "Hänge den leeren Greifer an den Arm. Montiere die Streben und lass am Ellenbogen eine lockere Kabelschlaufe."]
 
 track3r:
-  credit: ["LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["LEGO · 31313", "LEGO · 31313", "LEGO · 31313", "LEGO · 31313"]
+  cover: track3r-cover
+  # Only the TRACK3R manual has these page anchors. Imported packs keep their own reader.
+  pageForPlate: {track3r-01: 6, track3r-05: 12, track3r-15: 17, track3r-23: 32, track3r-26: 28}
   chapters:
-    - title: ["Tracked base", "Belteunderstell", "Гусеничное шасси", "Kettenfahrwerk"]
+    - include: tracked-base
+    - include: spinner
+    - title: ["Other tools", "Andre verktøy", "Другие насадки", "Weitere Werkzeuge"]
       steps:
-        - page: 6
-          text: ["Pin the grey frames together. Fit a large motor on each side with its red hub facing out.", "Fest de grå rammene sammen. Monter en stor motor på hver side med det røde navet ut.", "Соедините серые рамы штифтами. По бокам установите большие моторы красными ступицами наружу.", "Verbinde die grauen Rahmen. Setze auf jede Seite einen großen Motor mit der roten Nabe nach außen."]
-        - page: 12
-          text: ["Check the wheel face against the tick mark. Build both track units and loop the treads around the wheels.", "Sjekk hjulsiden mot det grønne merket. Bygg begge belteenhetene og legg beltene rundt hjulene.", "Сверьте сторону колеса с зелёной галочкой. Соберите оба узла и наденьте гусеницы на колёса.", "Vergleiche die Radseite mit dem grünen Haken. Baue beide Laufwerke und lege die Ketten um die Räder."]
-        - page: 17
-          text: ["Connect the drive leads to B and C. Add the white side panels and mount the medium motor at the front.", "Koble motorkablene til B og C. Sett på de hvite sideplatene og fest den mellomstore motoren foran.", "Подключите моторы к B и C. Установите белые боковые панели и закрепите средний мотор спереди.", "Schließe die Antriebskabel an B und C an. Setze die weißen Seitenplatten auf und montiere den mittleren Motor vorn."]
-    - title: ["Choose one tool", "Velg ett verktøy", "Выберите одну насадку", "Ein Werkzeug auswählen"]
-      steps:
-        - page: 28
-          text: ["Join the curved blades at the centre. Fit the spinner to the front shaft with room to turn.", "Koble de bøyde bladene sammen i midten. Sett rotoren på akslingen foran med plass til å snurre.", "Соедините изогнутые лопасти в центре. Поставьте ротор на переднюю ось, оставив место для вращения.", "Verbinde die gebogenen Blätter in der Mitte. Stecke den Rotor mit Platz zum Drehen auf die vordere Welle."]
-        - page: 32
-          text: ["Mount the infrared sensor at the back, facing out. Follow its cable to input 4.", "Fest den infrarøde sensoren bak med øynene ut. Før kabelen til inngang 4.", "Установите ИК-датчик сзади глазками наружу. Подведите кабель ко входу 4.", "Montiere den Infrarotsensor hinten mit Blick nach außen. Führe sein Kabel zu Eingang 4."]
         - page: 39
           text: ["For the ball attachment, remove the spinner. Assemble the geared unit between its side plates and leave it empty.", "Ta av rotoren for å montere ballmodulen. Bygg giret mellom sideplatene og la modulen være tom.", "Для модуля с шариками снимите ротор. Соберите передачу между боковыми пластинами. Оставьте модуль пустым.", "Ziehe für den Ballaufsatz den Rotor ab. Baue das Getriebe zwischen den Seitenplatten und lass den Aufsatz leer."]
         - page: 54

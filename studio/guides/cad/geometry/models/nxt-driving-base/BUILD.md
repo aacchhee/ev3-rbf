@@ -14,15 +14,15 @@ Muhannad Al-Khodari, roboticarena.net · [PDF](https://ev3lessons.com/RobotDesig
 
 ## 1 / 9
 
-**EN** · Fit the drive axle and two bent beams on the first motor. The long upright points up. Line up both yellow half bushes with the hole for the cross shaft.
+**EN** · Fit the 8L axle through the hub. Above it, place the short black pin, 4L axle and long blue pin in order from front to rear. Add both bent beams and a yellow half bush at each end of the 4L axle.
 
-**NB** · Sett drivakselen og to vinkelbjelker på den første motoren. Den lange stolpen skal peke opp. Rett inn begge de gule halvbøssingene mot hullet for tverrakselen.
+**NB** · Tre 8L-akselen gjennom navet. Bruk en kort svart pinne, en 4L-aksel og en lang blå pinne i de tre hullene over navet, forfra og bakover. Sett på begge vinkelbjelkene og en gul halvbøssing i hver ende av 4L-akselen.
 
-**RU** · Установите ось и две изогнутые балки на первый мотор. Длинная стойка смотрит вверх. Совместите обе жёлтые полувтулки с отверстием для поперечной оси.
+**RU** · Проденьте ось 8L через ступицу. В три отверстия сверху вставьте спереди назад короткий чёрный штифт, ось 4L и длинный синий штифт. Добавьте две изогнутые балки и жёлтые полувтулки на концы оси 4L.
 
-**DE** · Stecke die Antriebsachse und zwei geknickte Träger an den ersten Motor. Die lange Stütze zeigt nach oben. Richte die beiden gelben Halbbuchsen am Loch für die Querachse aus.
+**DE** · Stecke die 8L-Achse durch die Nabe. Setze darüber von vorn nach hinten einen kurzen schwarzen Stift, die 4L-Achse und einen langen blauen Stift ein. Montiere beide geknickten Träger und an jedem Ende der 4L-Achse eine gelbe Halbbuchse.
 
-1 × `53787` · 1 × `3707` · 1 × `6558` · 1 × `2780` · 1 × `6629` · 1 × `32009` · 2 × `32123a`
+1 × `53787` · 1 × `3707` · 1 × `6558` · 1 × `2780` · 1 × `3705` · 1 × `6629` · 1 × `32009` · 2 × `32123a`
 
 ![NXT Driving Base · 1](steps/nxt-driving-base-reference-01.png)
 
@@ -46,15 +46,15 @@ Muhannad Al-Khodari, roboticarena.net · [PDF](https://ev3lessons.com/RobotDesig
 
 ## 3 / 9
 
-**EN** · Join four short axles with two sleeves and the centre connector. Thread one end through the two yellow bushes.
+**EN** · Join four grey 3L axles with two sleeves and the centre connector. Slide one end through the rear hole in the upright, behind the blue pin.
 
-**NB** · Koble fire korte aksler med to hylser og midtstykket. Før den ene enden gjennom de to gule bøssingene.
+**NB** · Koble sammen fire grå 3L-aksler med to hylser og midtstykket. Før enden gjennom det bakerste hullet i stolpen, bak den blå pinnen.
 
-**RU** · Соедините четыре короткие оси двумя муфтами и центральным соединителем. Проденьте один конец через две жёлтые втулки.
+**RU** · Соедините четыре серые оси 3L двумя муфтами и центральным соединителем. Вставьте конец в заднее отверстие стойки позади синего штифта.
 
-**DE** · Verbinde vier kurze Achsen mit zwei Hülsen und dem Mittelstück. Schiebe ein Ende durch die beiden gelben Buchsen.
+**DE** · Verbinde vier graue 3L-Achsen mit zwei Hülsen und dem Mittelstück. Schiebe ein Ende durch das hinterste Loch der Stütze hinter dem blauen Stift.
 
-1 × `32184` · 4 × `4519` · 2 × `6538b`
+1 × `32034` · 4 × `4519` · 2 × `6538b`
 
 ![NXT Driving Base · 3](steps/nxt-driving-base-reference-03.png)
 
@@ -70,7 +70,7 @@ Muhannad Al-Khodari, roboticarena.net · [PDF](https://ev3lessons.com/RobotDesig
 
 **DE** · Baue die andere Motorseite spiegelbildlich. Die Buchse bleibt hinten und die lange Stütze außen.
 
-1 × `53787` · 1 × `3707` · 1 × `6558` · 1 × `2780` · 1 × `6629` · 1 × `32009` · 2 × `32123a`
+1 × `53787` · 1 × `3707` · 1 × `6558` · 1 × `2780` · 1 × `3705` · 1 × `6629` · 1 × `32009` · 2 × `32123a`
 
 ![NXT Driving Base · 4](steps/nxt-driving-base-reference-04.png)
 

@@ -4,6 +4,7 @@ First read the original description and inspect the full-size picture or manual 
 
 | Design | Reference | New catalogue picture | What to compare |
 |---|---|---|---|
+| track3r | [Original assembly and steps](cad-tracked/AUDIT.md) | [Cover](cad-tracked/track3r-cover.png) | Check both track loops, side panels, sensor and paired rotor blades. |
 | enterprise | [Guide view](cad/enterprise-24.png) | [Cover](cad-covers/enterprise.png) | Compare the two additional sensors with the final assembly. |
 | discovery | [Guide view](cad/discovery-20.png) | [Cover](cad-covers/discovery.png) | Check the two colour sensors and the angle of the central motor hub. |
 | droidbot-2 | [Guide view](cad-drive/droidbot-2.png) | [Cover](cad-covers/droidbot-2.png) | Look under the rear crossbar. Check the caster correction against the photographs on pages 106–110. |

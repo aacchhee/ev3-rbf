@@ -1,0 +1,305 @@
+[
+  {
+    "eye": [
+      0.88,
+      -0.65,
+      1
+    ],
+    "text": [
+      "Set the display up with A–D towards you. On both sides push the short ends into the first and third holes of the upright row.",
+      "Legg skjermen opp med A–D mot deg. Sett kortendene i første og tredje hull i den loddrette raden på hver side.",
+      "Положите блок экраном вверх и портами A–D к себе. С обеих сторон вставьте короткие концы в первое и третье отверстия по вертикали.",
+      "Lege den Bildschirm nach oben und A–D zu dir. Stecke die kurzen Enden beidseits in Loch eins und drei der senkrechten Reihe."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order",
+    "first": 1,
+    "last": 5
+  },
+  {
+    "eye": [
+      1,
+      -0.15,
+      0.48
+    ],
+    "text": [
+      "Slide grey 5L beams onto the pins through holes 3 and 5 from the top. Fit black pins two holes behind the upper blue pair.",
+      "Skyv grå 5L-bjelker på pinnene med hull 3 og 5 ovenfra. Sett svarte pinner to hull bak de øverste blå.",
+      "Наденьте серые балки 5L отверстиями 3 и 5 сверху. Поставьте чёрные штифты на два отверстия позади верхних синих.",
+      "Schiebe graue 5L-Balken mit Loch 3 und 5 von oben auf die Stifte. Schwarze Stifte zwei Löcher hinter den oberen blauen einsetzen."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order",
+    "detail_eye": [
+      -1,
+      -0.15,
+      0.48
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "first": 6,
+    "last": 9
+  },
+  {
+    "eye": [
+      0.88,
+      -0.65,
+      1
+    ],
+    "text": [
+      "Hang each white beam by hole 3 from the top, foot pointing back. Push a long blue pin through hole 6, short end inside.",
+      "Heng hver hvit bjelke i hull 3 ovenfra med foten bakover. Stikk en lang blå pinne i hull 6 med kortenden inn.",
+      "Подвесьте белые балки за отверстие 3 сверху, стопы назад. Вставьте длинные синие штифты в отверстия 6 короткими концами внутрь.",
+      "Hänge die weißen Balken an Loch 3 von oben ein, Fuß nach hinten. Lange blaue Stifte durch Loch 6 stecken, kurzes Ende nach innen."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order",
+    "detail_eye": [
+      -0.88,
+      -0.65,
+      1
+    ],
+    "focus": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "first": 10,
+    "last": 13
+  },
+  {
+    "eye": [
+      1,
+      -0.3,
+      0.4
+    ],
+    "text": [
+      "Fit the grey angles over the three exposed blue ends on each side. Short arms face back. Add a black pin at each elbow.",
+      "Sett grå vinkler på de tre blå endene på hver side. Kortarmene peker bakover. Sett en svart pinne i hver knekk.",
+      "Наденьте серые угольники на три синих конца с каждой стороны. Короткие плечи назад. Вставьте чёрные штифты в углы.",
+      "Setze die Winkel auf je drei blaue Enden. Kurze Schenkel nach hinten. In jede Ecke kommt ein schwarzer Stift."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order",
+    "detail_eye": [
+      -1,
+      -0.3,
+      0.4
+    ],
+    "focus": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "first": 14,
+    "last": 17
+  },
+  {
+    "eye": [
+      0.88,
+      -0.65,
+      1
+    ],
+    "text": [
+      "Press each motor tab sideways onto black and blue together, red output forward. Keep the lower tab against the white foot.",
+      "Trykk hvert motorfeste på svart og blå pinne samtidig, rødt nav frem. Hold nedre feste mot den hvite foten.",
+      "Насадите крепление каждого мотора сразу на чёрный и синий штифты, красные ступицы вперёд. Нижний выступ прижмите к белой стопе.",
+      "Drücke die Motorlaschen seitlich auf Schwarz und Blau zugleich, rote Naben vorn. Die untere Lasche liegt am weißen Fuß."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order",
+    "first": 18,
+    "last": 19
+  },
+  {
+    "eye": [
+      1,
+      0.78,
+      -0.8
+    ],
+    "text": [
+      "Turn over. Press short ends into rear holes on the inner motor tabs. Hang white angles by the tip of the short leg, long leg below and pointing back.",
+      "Snu. Sett kortendene i bakerste hull på indre motorfester. Heng hvite vinkler i tuppen av kortarmen. Langarmen nederst peker bakover.",
+      "Переверните. Вставьте короткие концы в задние отверстия внутренних креплений моторов. Навесьте уголки за концы коротких плеч, длинные внизу направьте назад.",
+      "Umdrehen. Kurze Enden hinten in die inneren Motorlaschen stecken. Weiße Winkel am Ende des kurzen Schenkels aufhängen, langer Schenkel unten nach hinten."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · proposed rear support",
+    "detail_eye": [
+      -1,
+      0.78,
+      -0.8
+    ],
+    "focus": [
+      9,
+      11,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "first": 20,
+    "last": 23
+  },
+  {
+    "eye": [
+      0.45,
+      0.9,
+      -1
+    ],
+    "text": [
+      "Put blue axle ends into the rear crosses of the white feet. From inside insert long ends one hole forward. Fit inner angles over all three tips, short legs down.",
+      "Sett blå akselender i de bakerste kryssene i føttene. Før lange ender innenfra ett hull lenger frem. Fest vinklene over alle tre tuppene med kortarmene ned.",
+      "Вставьте синие осевые концы в задние кресты стоп. Изнутри введите длинные концы на отверстие впереди. Наденьте угольники на три штифта короткими плечами вниз.",
+      "Blaue Achsenden hinten in die Kreuze der Füße setzen. Lange Enden von innen ein Loch weiter vorn einschieben. Winkel über alle drei Spitzen setzen, kurze Schenkel nach unten."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · proposed rear support",
+    "detail_eye": [
+      -0.45,
+      0.9,
+      -1
+    ],
+    "focus": [
+      9,
+      11,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "first": 24,
+    "last": 29
+  },
+  {
+    "eye": [
+      1,
+      0.78,
+      -0.8
+    ],
+    "text": [
+      "Place each 7L bar outside. A long blue pin locks hole 2 from the front through both angles. Fit a red pin through hole 1, bush outside.",
+      "Legg 7L-bjelkene ytterst. Lås hull 2 forfra med en lang blå pinne gjennom begge vinklene. Sett rød pinne i hull 1, bøssing ut.",
+      "Расположите балки 7L снаружи. В отверстие 2 спереди вставьте длинный синий штифт через оба уголка. В первое вставьте красный, втулкой наружу.",
+      "Lege die 7L-Balken außen an. Lange blaue Stifte in Loch 2 von vorn durch beide Winkel stecken. Rote Stifte in Loch 1, Buchsen außen."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · proposed rear support",
+    "detail_eye": [
+      -1,
+      0.78,
+      -0.8
+    ],
+    "focus": [
+      20,
+      22,
+      25,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "first": 30,
+    "last": 35
+  },
+  {
+    "eye": [
+      -0.95,
+      -0.55,
+      -1
+    ],
+    "text": [
+      "Press the round tan ends into the last holes from outside. Slide a narrow pulley over each cross end. Leave both discs free to roll.",
+      "Trykk de runde beige endene utenfra i de siste hullene. Tre et smalt hjul på hvert kryss. Begge må kunne rulle.",
+      "Вставьте круглые бежевые концы снаружи в последние отверстия. Наденьте узкие шкивы на крестовые концы. Оба должны вращаться.",
+      "Drücke die runden beigen Enden von außen ins letzte Loch. Schiebe die schmalen Räder auf die Kreuzenden. Beide müssen frei rollen."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · proposed rear support",
+    "detail_eye": [
+      0.95,
+      -0.55,
+      -1
+    ],
+    "focus": [
+      29,
+      32,
+      35,
+      36,
+      37,
+      38
+    ],
+    "first": 36,
+    "last": 39
+  },
+  {
+    "eye": [
+      -0.5,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Insert each 5L axle from outside until 3½ units remain beyond the red face. Keep equal lengths visible.",
+      "Skyv inn hver 5L-aksel utenfra til 3½ enheter stikker ut fra det røde navet. Kontroller lik lengde.",
+      "Вставьте оси 5L снаружи, оставив 3½ модуля за красными ступицами. Сравните выступы.",
+      "Schiebe die 5L-Achsen von außen ein, bis noch 3½ Einheiten vor der roten Fläche liegen. Vergleiche beide Seiten."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · visible wheel pair",
+    "detail_eye": [
+      0.5,
+      -0.35,
+      1
+    ],
+    "focus": [
+      17,
+      18,
+      39,
+      40
+    ],
+    "first": 40,
+    "last": 41
+  },
+  {
+    "eye": [
+      0.88,
+      -0.65,
+      1
+    ],
+    "text": [
+      "Seat the rims in the tyres, deep side out. Slide them on leaving a small gap at the motor. Check four contacts and loop B/C leads above the wheels.",
+      "Sett felgene i dekkene med dyp side ut. Skyv dem på med litt klaring til motoren. Sjekk fire kontaktpunkter og før B/C-kablene over hjulene.",
+      "Вставьте диски в шины выемкой наружу. Наденьте с зазором у мотора. Проверьте четыре опоры и проложите кабели B/C над колёсами.",
+      "Setze die Felgen mit tiefer Seite außen in die Reifen. Lasse am Motor etwas Spiel. Prüfe vier Auflagepunkte und führe die B/C-Kabel über den Rädern."
+    ],
+    "source": "[#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · visible wheel pair",
+    "first": 42,
+    "last": 45
+  }
+]

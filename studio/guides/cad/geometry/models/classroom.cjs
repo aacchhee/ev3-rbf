@@ -17,13 +17,13 @@ credits.texts = () => Object.entries({
 for (const [name,eye,parts,prior,size] of jobs) {
   const file = path.join(root,name);
   const seams = folder === 'luuma';
-  const pixels = render(parts,eye,size,file,2,[0,-1,0],prior,seams);
+  const pixels = render(parts,eye,size,file,2,[0,-1,0],prior,{seams});
   // If the body hides an addition, show the new group on its own too.
   if (pixels.some(p => p < 12)) {
     const inset = name.replace('.png','-detail.png');
     const [x,y,z] = eye;
     render(parts.slice(prior),[-x,y>0 ? -.55 : .45,-z],560,
-           path.join(root,inset),2,[0,-1,0],0,seams);
+           path.join(root,inset),2,[0,-1,0],0,{seams});
     console.log(inset);
   }
 }

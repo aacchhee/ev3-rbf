@@ -13,11 +13,15 @@ import android.net.Uri;
 import android.webkit.ValueCallback;
 import android.os.Build;
 import android.os.Bundle;
+import android.view.WindowInsets;
+import android.view.WindowInsetsController;
+import android.widget.FrameLayout;
 import android.webkit.JavascriptInterface;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import androidx.browser.customtabs.CustomTabsIntent;
 import com.chaquo.python.Python;
 import com.chaquo.python.android.AndroidPlatform;
 import org.json.JSONObject;
@@ -57,13 +61,30 @@ public final class StudioActivity extends Activity {
         } catch (Exception e) {
             throw new IllegalStateException("Missing bundled languages", e);
         }
+        // Size the WebView itself to the safe area. Padding a WebView does
+        // not reliably inset the web page painted inside it.
+        var content = new FrameLayout(this);
+        content.setBackgroundColor(0xff172541);
         view = new WebView(this);
-        view.setOnApplyWindowInsetsListener((v, insets) -> {
-            v.setPadding(insets.getSystemWindowInsetLeft(), insets.getSystemWindowInsetTop(),
-                         insets.getSystemWindowInsetRight(), insets.getSystemWindowInsetBottom());
-            return insets;
-        });
-        setContentView(view);
+        content.addView(view, new FrameLayout.LayoutParams(
+                FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT));
+        if (Build.VERSION.SDK_INT >= 35) {
+            content.setOnApplyWindowInsetsListener((container, insets) -> {
+                var safe = insets.getInsets(WindowInsets.Type.systemBars()
+                        | WindowInsets.Type.displayCutout() | WindowInsets.Type.ime());
+                container.setPadding(safe.left, safe.top, safe.right, safe.bottom);
+                return WindowInsets.CONSUMED;
+            });
+        }
+        setContentView(content);
+        if (Build.VERSION.SDK_INT >= 35) {
+            var controls = getWindow().getInsetsController();
+            if (controls != null) {
+                controls.setSystemBarsAppearance(0, WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
+                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS);
+            }
+            content.requestApplyInsets();
+        }
         var settings = view.getSettings();
         settings.setJavaScriptEnabled(true);
         settings.setDomStorageEnabled(true);
@@ -87,9 +108,7 @@ public final class StudioActivity extends Activity {
         });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
-                // Only the bundled reader may navigate inside the local editor.
-                return r.isForMainFrame() || !r.getUrl().buildUpon().clearQuery().build().toString()
-                        .equals("file:///android_asset/build.html");
+                return true;
             }
         });
         view.addJavascriptInterface(new Bridge(), "mobile");
@@ -132,16 +151,12 @@ public final class StudioActivity extends Activity {
                             submit(id, raw, selected);
                             break;
                         case "guide":
-                            try (var input = getAssets().open("sources.json");
-                                 var reader = new java.io.InputStreamReader(input, StandardCharsets.UTF_8)) {
-                                StringBuilder data = new StringBuilder();
-                                char[] buffer = new char[4096];
-                                for (int n; (n = reader.read(buffer)) != -1;) data.append(buffer, 0, n);
-                                Uri url = Uri.parse(new JSONObject(data.toString()).getString(req.getString("id")));
-                                if (!"https".equals(url.getScheme())) throw new IOException();
-                                startActivity(new Intent(Intent.ACTION_VIEW, url));
-                                reply(id, "{}");
-                            }
+                            Uri guides = Uri.parse("https://aacchhee.github.io/ev3-rbf/").buildUpon()
+                                .appendQueryParameter("view", "guides")
+                                .appendQueryParameter("lang", req.getString("language"))
+                                .build();
+                            new CustomTabsIntent.Builder().build().launchUrl(StudioActivity.this, guides);
+                            reply(id, "{}");
                             break;
                         case "open":
                             pending = id;

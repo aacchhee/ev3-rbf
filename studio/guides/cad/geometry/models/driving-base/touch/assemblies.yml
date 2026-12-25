@@ -1,0 +1,10 @@
+# Captions in English, Norwegian Bokmål, Russian and German.
+touch:
+  - title: ["Sensor carrier", "Sensorfeste", "Держатель датчика", "Sensorhalter"]
+    steps:
+      - plate: touch-01
+        text: ["Push the grey 3L axle into the black two-hole beam.", "Skyv den grå 3L-akselen inn i den svarte tohullsbjelken.", "Вставьте серую ось 3L в чёрную балку с двумя отверстиями.", "Schiebe die graue 3L-Achse in den schwarzen Zweierbalken."]
+      - plate: touch-02
+        text: ["Seat the red button at the front. Close the axle with the thin black lever on the outside.", "Vend den røde knappen fremover. Lås akselen med den tynne svarte armen på utsiden.", "Направьте красную кнопку вперёд. Закройте ось тонким чёрным рычагом снаружи.", "Richte den roten Taster nach vorn. Sichere die Achse außen mit dem dünnen schwarzen Hebel."]
+      - plate: touch-03
+        text: ["Slide onto the A-side fork with the button forward. Run 25 cm to input 1 above the tyre.", "Skyv inn på gaffelen ved A med knappen frem. Før 25 cm kabel over dekket til inngang 1.", "Наденьте на вилку со стороны A кнопкой вперёд. Проведите кабель 25 см над шиной ко входу 1.", "Schiebe den Halter mit dem Taster nach vorn auf die Gabel bei A. Führe 25 cm Kabel über den Reifen zu Eingang 1."]

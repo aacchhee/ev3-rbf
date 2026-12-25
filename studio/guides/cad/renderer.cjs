@@ -44,7 +44,8 @@ function chunk(name,bytes=Buffer.alloc(0)){
  const buf=Buffer.concat([Buffer.from(name),bytes]);
  return Buffer.concat([int(bytes.length),buf,int(z.crc32(buf))]);
 }
-function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,seams=false){
+function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,
+                {seams=false,credits=require('./credits.cjs').texts}={}){
   const f=unit(eye),r=unit(cross(up,f)),d=cross(r,f);
   // LDraw has positive Y down. Right-handed view.
   const camera=[...r,...d,...f];
@@ -137,7 +138,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,seams=false){
   const png=Buffer.concat([
     Buffer.from('89504e470d0a1a0a','hex'),
     chunk('IHDR',Buffer.concat([int(w),int(h),Buffer.from([8,2,0,0,0])])),
-    ...require('./credits.cjs').texts(file).map(text=>chunk('tEXt',text)),
+    ...credits(file).map(text=>chunk('tEXt',text)),
     chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
   ]);
   fs.writeFileSync(file,png);
