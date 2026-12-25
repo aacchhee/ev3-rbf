@@ -1,6 +1,6 @@
 # Telegraph and Printer
 
-Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LDraw](model.ldr) · [× 334](INVENTORY.md) · [Notes](AUDIT.md)
+Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LDraw](model.ldr) · [× 336](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -236,15 +236,15 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 62–65](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=62)
 
-**EN** · Build the lift with the medium motor socket facing back. Insert the 4L axle, worm and grey end bearing. Pass the 8L shaft sideways through the 24-tooth gear two pitches above the worm. Check mesh with a slow hand turn before closing the outer brace.
+**EN** · Use a 5L here in place of the short stop axle. Push its end one pitch into the medium motor. Add the worm and grey end bearing. Pin the 3L stay to the small L and onto the bearing. Run the 8L through the 24-tooth gear two pitches above the worm. Turn by hand.
 
-**NB** · Bygg løftet med kontakten på medium-motoren bakover. Sett inn 4L-aksel, snekkeskrue og grått endelager. Før 8L-akselen på tvers gjennom 24-tannshjulet to hullavstander over skruen. Drei langsomt for hånd før ytre støtte monteres.
+**NB** · Bruk en 5L her i stedet for den korte stoppakselen. Før den ett hull inn i mellomstor motor. Legg til snekke og grått endelager. Fest 3L til den lille L-en og lageret. Før 8L gjennom 24-tannshjulet to hull over snekken. Drei for hånd.
 
-**RU** · Соберите подъёмник разъёмом среднего мотора назад. Установите ось 4L, червяк и серую опору. Проведите ось 8L поперёк через колесо 24 зуба на два шага выше червяка. Перед закрытием опоры проверьте зацепление рукой.
+**RU** · Вместо короткой оси с упором возьмите 5L. Введите конец на один шаг в средний мотор. Наденьте червяк и серую опору. Свяжите опору с малым уголком балкой 3L. Пропустите 8L через колесо на 24 зуба двумя шагами выше червяка. Проверните рукой.
 
-**DE** · Baue den Hub mit der Buchse des mittleren Motors nach hinten. Setze 4L-Achse, Schnecke und graues Endlager ein. Schiebe die 8L-Welle quer durch das 24er-Rad zwei Raster über der Schnecke. Prüfe den Eingriff von Hand, bevor du die äußere Strebe schließt.
+**DE** · Nimm hier eine 5L anstelle der kurzen Anschlagachse. Stecke sie eine Noppe tief in den mittleren Motor. Ergänze Schnecke und graues Endlager. Verbinde das Lager über die 3L mit dem kleinen Winkel. Führe die 8L durch das 24er-Rad zwei Löcher über der Schnecke. Drehe von Hand.
 
-1 × `99455` (15) · 1 × `87083` (72) · 1 × `4716` (71) · 1 × `87082` (71) · 1 × `3648` (72) · 1 × `55013` (72) · 2 × `32524` (0) · 1 × `32271` (0) · 5 × `2780` (0) · 1 × `32140` (0) · 1 × `43093` (1) · 1 × `60483` (0) · 1 × `4519` (71)
+1 × `99455` (15) · 1 × `32073` (71) · 1 × `4716` (71) · 1 × `87082` (71) · 1 × `32523` (0) · 6 × `2780` (0) · 1 × `3648` (72) · 1 × `55013` (72) · 2 × `32524` (0) · 1 × `32271` (0) · 1 × `32140` (0) · 1 × `43093` (1) · 1 × `60483` (0) · 1 × `4519` (71)
 
 ![Telegraph and Printer · 14](steps/telegraph-reference-14.png)
 
@@ -284,13 +284,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 44–47](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=44)
 
-**EN** · Pass the 5L shaft through the middle hole and the 36-tooth gear. Place the pinion on the long stop shaft three holes to the left. Close with the second 13L. Fit the short carriers in front. Spin the shaft and watch the gap at both ends.
+**EN** · Fit the 36-tooth gear on the middle 5L shaft. Put the pinion three holes left, teeth facing gaps. Close with the second 13L. Join each bent arm to its short support through the top two holes. Hang both from hole 3 with the black pins in step 20.
 
-**NB** · Før 5L-akselen gjennom midten og 36-tannshjulet. Sett drevet på den lange stoppakselen tre hull til venstre. Lukk med den andre 13L. Monter de korte støttene foran. Drei akselen og se etter klaring.
+**NB** · Sett 36-tannshjulet på midtre 5L. Sett drevet tre hull til venstre med tenner mot mellomrom. Lukk med den andre 13L. Koble hver vinkelarm til kort støtte gjennom de to øverste hullene. Heng dem i hull 3 med de svarte pinnene i trinn 20.
 
-**RU** · Вставьте ось 5L в середину и колесо 36 зубьев. Малую шестерню на длинной оси с упором поставьте на три отверстия левее. Закройте второй 13L. Установите короткие опоры спереди. Поверните ось и проверьте зазоры.
+**RU** · Наденьте колесо на 36 зубьев на среднюю ось 5L. На три отверстия левее поставьте малую шестерню, зубья напротив впадин. Закройте второй 13L. Соедините гнутые рычаги с опорами через два верхних отверстия. В шаге 20 подвесьте их за третье на чёрных штифтах.
 
-**DE** · Schiebe die 5L-Achse durch die Mitte und das 36er-Rad. Setze das Ritzel auf die lange Anschlagachse drei Löcher links. Schließe mit dem zweiten 13L und befestige die kurzen Stützen vorne. Drehe die Achse und prüfe das Spiel.
+**DE** · Setze das 36er-Rad auf die mittlere 5L-Achse. Setze das Ritzel drei Löcher links ein, Zähne auf Lücken. Schließe mit der zweiten 13L. Verbinde beide Winkelarme durch die oberen zwei Löcher mit ihren kurzen Stützen. Hänge sie in Schritt 20 an Loch 3 auf die schwarzen Stifte.
 
 1 × `32498` (0) · 1 × `32270` (0) · 1 × `32073` (71) · 1 × `55013` (72) · 1 × `41239` (0) · 1 × `32140` (0) · 1 × `6558` (1) · 3 × `2780` (0) · 1 × `43093` (1) · 2 × `60483` (0) · 2 × `32062` (4) · 2 × `32271` (0)
 
@@ -300,13 +300,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 48–50](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=48)
 
-**EN** · Join the sliding 15L beams at the end holes with two grey pin eyes. Put both rubber rings on their pulleys. Slide the pair onto the 5L above the rear rail. Fit the small tyres on smooth pins in the seventh holes from the top. Check the rail can slide four pitches each way by hand.
+**EN** · Join the sliding 15L beams at their ends with grey pin eyes. Seat the rubber rings on the pulleys above the rear rail. Fit both small tyres on smooth pins in hole 7 of each arm. Swing the lower ends together about 20° to the right until both tyres touch the rail.
 
-**NB** · Skjøt 15L-skinnene i endehullene med to grå tappeøyne. Sett gummiringene på skivene. Tre begge på 5L over bakre skinne. Sett små dekk på glatte tapper i sjuende hull ovenfra. Sjekk for hånd at skinnen glir fire hull hver vei.
+**NB** · Koble endene på de to 15L med grå pinneøyne. Sett gummiringene på remskivene over bakre skinne. Monter de små dekkene med glatte pinner i hull 7 på armene. Sving begge nedre ender omtrent 20° mot høyre til dekkene berører skinnen.
 
-**RU** · Соедините направляющие 15L за крайние отверстия серыми соединителями. Наденьте резиновые кольца на шкивы, оба шкива на 5L над задней рейкой. Малые шины установите на гладких штифтах в седьмых отверстиях сверху. Вручную проверьте ход на четыре шага в обе стороны.
+**RU** · Свяжите концы двух подвижных 15L серыми соединителями. Установите резиновые кольца на шкивы над задней рейкой. Поставьте малые шины на гладких штифтах в отверстия 7 обоих рычагов. Отклоните нижние концы вместе примерно на 20° вправо до касания рейки.
 
-**DE** · Verbinde die 15L-Schienen in den Endlöchern mit grauen Stiftösen. Setze Gummiringe auf die Rollen und schiebe beide auf die 5L über der hinteren Schiene. Stecke die kleinen Reifen mit glatten Stiften ins siebte Loch von oben. Prüfe von Hand vier Raster Weg in beide Richtungen.
+**DE** · Verbinde die Enden beider 15L mit grauen Stiftösen. Lege die Gummiringe auf die Rollen über der hinteren Schiene. Setze die kleinen Reifen mit glatten Stiften in Loch 7 beider Arme. Schwenke beide unteren Enden etwa 20° nach rechts, bis die Reifen die Schiene berühren.
 
 2 × `32278` (0) · 2 × `87082` (71) · 2 × `4185` (71) · 2 × `70162` (0) · 2 × `3673` (71) · 2 × `42610` (71) · 2 × `50945` (0)
 
@@ -332,13 +332,13 @@ Jason Allemann · [Original](https://www.youtube.com/watch?v=dIgSKPzLC9g) · [LD
 
 [1701printer 51–52](https://bricksafe.com/files/JKBrickworks/instructions/1701printer.pdf#page=51)
 
-**EN** · Click the clip onto the rail. Slip the large motor onto the back of the 12-tooth shaft with its cable socket to the right. Engage the blue pins through the two rear motor lugs. Check rail clearance over the lens before securing the frame.
+**EN** · Insert the two black pivot pins and check all four rubber surfaces touch the rail. Slide it four pitches each way. Seat the large motor on the pinion shaft, socket right. Engage both rear lug pins. Recheck traction and lens clearance before locking the sides.
 
-**NB** · Fest klemmen på skinnen. Tre den store motoren på baksiden av drevet med kontakten til høyre. Trykk blå pinner gjennom begge motorfestene. Sjekk klaringen over linsen før du låser rammen.
+**NB** · Sett inn de to svarte dreiepinnene. Sjekk at alle fire gummiflatene berører skinnen. Skyv den fire hull hver vei. Sett stor motor på drevakselen, kontakten mot høyre. Fest begge bakre ører. Sjekk grep og klaring til linsen før sidene låses.
 
-**RU** · Защёлкните зажим. Сзади наденьте большой мотор на ось малой шестерни разъёмом вправо. Вставьте синие штифты через оба крепления мотора. До фиксации рамы проверьте зазор над линзой.
+**RU** · Вставьте два чёрных штифта шарниров. Проверьте касание рейки всеми четырьмя резиновыми поверхностями. Сдвиньте её на четыре шага в обе стороны. Посадите большой мотор на ось шестерни разъёмом вправо. Зацепите задние ушки. До фиксации проверьте тягу и зазор у линзы.
 
-**DE** · Raste die Klemme ein. Schiebe den großen Motor von hinten auf die Ritzelachse, Buchse nach rechts. Drücke die blauen Stifte durch beide Motorlaschen. Prüfe den Abstand zur Linse vor dem Fixieren des Rahmens.
+**DE** · Stecke beide schwarzen Drehstifte ein. Prüfe, ob alle vier Gummiflächen die Schiene berühren. Verschiebe sie vier Noppen in beide Richtungen. Setze den großen Motor mit der Buchse rechts auf die Ritzelachse. Raste beide hinteren Laschen ein. Prüfe Grip und Abstand zur Linse.
 
 1 × `95658` (15) · 2 × `6558` (1) · 2 × `2780` (0)
 

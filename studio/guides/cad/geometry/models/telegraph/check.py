@@ -54,21 +54,33 @@ for s in (-1,1):
     bearing = part(32316,10*s,5.7,4-2*cos(radians(20.487315)),"x",1)
     mate(bearing(0,0,2),(10*s,5,4))
     mate(bearing(0,0,-2),(10*s,6.4,4-4*cos(radians(20.487315))))
-    part(87083,8.5*s,6.4,4-4*cos(radians(20.487315)),"x")
+    upper = part(87083,8.6*s,6.4,4-4*cos(radians(20.487315)),"x")
+    mate(upper(1.9,0,0),bearing(0,-.5*s,-2))
 nip = hypot(5.4,4-4*cos(radians(20.487315))) - 108/20
 assert 0 <= nip < .01, nip
 
 # Parallel 12/36 spur pairs use the nominal 2.5 LDU pitch diameter per tooth.
 for a,b,axis in (((-13,1,0),(-13,4,0),"x"),((0,9,-10),(-3,9,-10),"z")):
     part(32498,*a,axis,2)
-    part(32270,*b,axis,2)
+    pinion = part(32270,*b,axis,2)
+    # Index the pinion half a tooth away from a cardinal tooth on the 36.
+    u,v = pinion(1,0,0),pinion(0,1,0)
+    components = [abs(i-j) for q in (u,v) for i,j in zip(q,b)]
+    assert abs(max(components)-cos(radians(15))) < 1e-5
     assert dist(a,b)*20 == (36+12)*2.5/2
 part(4716,-14,4,-13,"z",2)
 part(3648,-14,6,-13,"x",2)
-part(87083,-14,4,-13.5,"z")
-part(55013,-10.5,6,-13,"x")
+feed = part(87083,-13.4,4,0,"x")
+mate(feed(1.9,0,0),(-11.5,4,0))
+worm = part(32073,-14,4,-13,"z")
+motor = part(99455,-14,4,-14.5,"z",2)
+mate(worm(-2.5,0,0),motor(0,0,1))
+part(87082,-14,4,-11,"x")
+part(32523,-13,4,-11,"x",1)
+part(2780,-12.5,4,-12,"x")
+part(55013,-10.6,6,-13,"x")
 part(60485,-1,6,-13,"x")
-part(55013,7.5,6,-13,"x")
+part(55013,7.6,6,-13,"x")
 part(32034,-6,6,-13,"x",2)
 part(59443,3.5,6,-13,"x",2)
 part(95658,-3,9,-14,"z")
@@ -90,31 +102,38 @@ for s in (-1,1):
     for i in (0,1):
         mate(crank(0,i,0),link(-1,.5-i,0))
         mate(rear(0,0,i+1),link(1,.5-i,0))
-    part(3673,s,5,-7.5,"z")
-    part(50945,s,5,-7,"z",2)
-    part(87082,7*s,6.5,-6,"z")
+    swing = (16-3.75**2)**.5
+    arm = part(32271,s-swing/2,10.875,-8,"z",1)
+    mate(arm(0,0,2),(s,9,-8))
+    mate(arm(0,0,6),(s+swing,5.25,-8))
+    part(2780,s,9,-8.5,"z")
+    part(3673,s+swing,5.25,-7.5,"z")
+    part(50945,s+swing,5.25,-7,"z",2)
+    part(87082,7*s,6.65,-6,"z")
     part(4185,0,9,-7+s*.25,"z",2)
     part(70162,0,9,-7+s*.25,"z",2)
-    part(32278,0,6.5,-6+s,"z",1)
-    part(2780,2.5+s*.5,6.5,-4.5,"z")
-    part(32140,1,6.5+s,-4,"y",1)
-part(4519,1,6.5,-4,"y")
-part(87082,-2,6.5,-3,"y")
-part(6628,-2,6.5,-2.5,"z")
+    part(32278,0,6.65,-6+s,"z",1)
+    part(2780,2.5+s*.5,6.65,-4.5,"z")
+    part(32140,1,6.65+s,-4,"y",1)
+part(4519,1,6.65,-4,"y")
+part(87082,-2,6.65,-3,"y")
+part(6628,-2,6.65,-2.5,"z")
 
 # Mesh radii in studs. This checks the guide section and longitudinal overlap.
 for n in range(-80,81):
     travel = n/20
-    assert abs(travel)+1+.95 < 7-.5  # both idlers inside the end connectors
+    for s in (-1,1):
+        assert abs(s+swing-travel) < 7-.5  # tangent point inside the end connectors
     assert abs(travel)+1.9 < 7-.5  # drive rings
-    assert 5+.95 <= 6.5-.45 < 6.5+.45 <= 9-1.9
+    assert abs(5.25+.95-(6.65-.45)) < 1e-6
+    assert abs(9-1.9-(6.65+.45)) < 1e-6
 
 # Nominal jaw point on the rigid crank carrier, measured from the transverse axis.
 def path(angle):
     a = radians(angle)
-    return 6+.5*cos(a)+9*sin(a), -13+9*cos(a)-.5*sin(a)
+    return 6+.65*cos(a)+9*sin(a), -13+9*cos(a)-.65*sin(a)
 
 rise = path(3)[0] - path(0)[0]
 assert .46 < rise < .48
 print(f"{checked} axes, paired holes, 3:1 drives, {nip*8:.3f} mm nominal nip gap, "
-      f"161 rail samples, {rise*8:.2f} mm nominal jaw rise over 3 degrees")
+      f"161 tangent rail samples, {rise*8:.2f} mm nominal jaw rise over 3 degrees")

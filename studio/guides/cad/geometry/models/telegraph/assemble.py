@@ -1,6 +1,6 @@
 """Independent static reconstruction in stud coordinates. Run with Python 3.11+."""
 from pathlib import Path
-from math import cos, sin, radians
+from math import acos, degrees, cos, sin, radians
 import json
 import sys
 
@@ -24,6 +24,8 @@ def place(pid, color, x, h, z, axes="xyz"):
         z -= 4
     if 16 <= len(notes) <= 20:
         z -= 3
+    if len(notes) == 19:
+        h += .15  # jaw follows the sliding rail
     # With +Z towards the viewer, LDraw +X runs left on the printed page.
     # Pick the symmetric section of each part to preserve right-handed axes.
     matrix = basis(axes) if isinstance(axes, str) else axes
@@ -34,6 +36,13 @@ def place(pid, color, x, h, z, axes="xyz"):
     pose = tuple(v*(-1 if (j < 3) != (j % 3 == mirror) else 1)
                  for j,v in enumerate(matrix))
     part(rows, pid, color, -20*x, -20*h, 20*z, pose)
+
+
+def turn_z(axes, angle):
+    c, b = cos(radians(angle)), sin(radians(angle))
+    m = basis(axes)
+    return (*(c*i-b*k for i,k in zip(m[:3],m[3:6])),
+            *(b*i+c*k for i,k in zip(m[:3],m[3:6])),*m[6:])
 
 
 def beam(n, x, h, z, axes="yzx", color=0):
@@ -159,8 +168,9 @@ for s in sides:
     for z in (12,13):
         pin(3.5*s, 3, z)
 place(32498, 0, -13, 1, 0, "Zyx")
-axle(4, -14, 4, 0)
-place(32270, 0, -13, 4, 0, "Zyx")
+# Half a 12-tooth pitch places a tooth opposite the other gear's gap.
+place(87083, 72, -13.4, 4, 0, tilt("xyz",15))
+place(32270, 0, -13, 4, 0, tilt("Zyx",15))
 
 stage("1701printer 29–35", """
 Fit the grey T blocks behind the upper bends. Join the two red 11L beams with the black 9L across their inner ends. Put the 5L stiffener on the left. Pin the vertical red beam at the left end and over the pinion axle. Check the crossbar stays level.
@@ -210,7 +220,7 @@ Baue die obere Rolle getrennt. Schiebe je eine 4L mit Anschlag durch das letzte 
 """, (.55,-1,1), 8)
 for s in sides:
     rocker(32316, 0, 10*s, 0, 2, "Yxz")
-    rocker(87083, 72, 8.5*s, 0, 4, "xyz" if s>0 else "XyZ")
+    rocker(87083, 72, 8.6*s, 0, 4, "xyz" if s>0 else "XyZ")
     rocker("4265c", 14, 9.25*s, 0, 4, "Zyx")
     for pid in (56145,44309):
         rocker(pid, 0, 8*s, 0, 4, "zyX" if s>0 else "Zyx")
@@ -272,7 +282,7 @@ for s in sides:
     pin(9*s, 3, -4.5, "z")
     place(32192, 4, 3*s, 3, -3, "xYZ")
     pin(3*s, 3, -4.5, "z", 43093)
-axle(8, -.5, 3, -3, "X")
+axle(8, -.6, 3, -3, "X")
 bush(-4, 3, -3)
 
 stage("1701printer 58–61", """
@@ -315,17 +325,19 @@ for s in sides:
         pin(s*10.5, 9, -13)
 
 stage("1701printer 62–65", """
-Build the lift with the medium motor socket facing back. Insert the 4L axle, worm and grey end bearing. Pass the 8L shaft sideways through the 24-tooth gear two pitches above the worm. Check mesh with a slow hand turn before closing the outer brace.
-Bygg løftet med kontakten på medium-motoren bakover. Sett inn 4L-aksel, snekkeskrue og grått endelager. Før 8L-akselen på tvers gjennom 24-tannshjulet to hullavstander over skruen. Drei langsomt for hånd før ytre støtte monteres.
-Соберите подъёмник разъёмом среднего мотора назад. Установите ось 4L, червяк и серую опору. Проведите ось 8L поперёк через колесо 24 зуба на два шага выше червяка. Перед закрытием опоры проверьте зацепление рукой.
-Baue den Hub mit der Buchse des mittleren Motors nach hinten. Setze 4L-Achse, Schnecke und graues Endlager ein. Schiebe die 8L-Welle quer durch das 24er-Rad zwei Raster über der Schnecke. Prüfe den Eingriff von Hand, bevor du die äußere Strebe schließt.
+Use a 5L here in place of the short stop axle. Push its end one pitch into the medium motor. Add the worm and grey end bearing. Pin the 3L stay to the small L and onto the bearing. Run the 8L through the 24-tooth gear two pitches above the worm. Turn by hand.
+Bruk en 5L her i stedet for den korte stoppakselen. Før den ett hull inn i mellomstor motor. Legg til snekke og grått endelager. Fest 3L til den lille L-en og lageret. Før 8L gjennom 24-tannshjulet to hull over snekken. Drei for hånd.
+Вместо короткой оси с упором возьмите 5L. Введите конец на один шаг в средний мотор. Наденьте червяк и серую опору. Свяжите опору с малым уголком балкой 3L. Пропустите 8L через колесо на 24 зуба двумя шагами выше червяка. Проверните рукой.
+Nimm hier eine 5L anstelle der kurzen Anschlagachse. Stecke sie eine Noppe tief in den mittleren Motor. Ergänze Schnecke und graues Endlager. Verbinde das Lager über die 3L mit dem kleinen Winkel. Führe die 8L durch das 24er-Rad zwei Löcher über der Schnecke. Drehe von Hand.
 """, (-1,-.4,-.4),14)
 place(99455, 15, -14, 2, -10.5, "xYZ")
-axle(4, -14, 2, -9.5, "z")
+axle(5, -14, 2, -9, "z")
 place(4716, 71, -14, 2, -9)
-place(87082, 71, -14, 2, -7.5, "xZy")
+place(87082, 71, -14, 2, -7, "xZy")
+beam(3, -13, 2, -7, "Yxz")
+pin(-12.5, 2, -8)
 place(3648, 72, -14, 4, -9, "Zyx")
-axle(8, -10.5, 4, -9, "X")
+axle(8, -10.6, 4, -9, "X")
 for x in (-16,-12):
     beam(7, x, 4, -12, "Yxz")
     if x == -16:
@@ -349,7 +361,7 @@ Schiebe beide Kurbeln vor dem Koppeln auf. Führe die 9L links in Nr. 2 und die 
 """, rear)
 place(59443, 4, 3.5, 4, -9, "Zyx")
 axle(9, -1, 4, -9)
-axle(8, 7.5, 4, -9)
+axle(8, 7.6, 4, -9)
 place(32034, 4, -6, 4, -9, "Zyx")
 for s in sides:
     place(42003, 4, 8*s, 5, -9, "XYz")
@@ -384,46 +396,51 @@ for s in sides:
 beam(15, 0, 6, -7, "zyX")
 
 stage("1701printer 44–47", """
-Pass the 5L shaft through the middle hole and the 36-tooth gear. Place the pinion on the long stop shaft three holes to the left. Close with the second 13L. Fit the short carriers in front. Spin the shaft and watch the gap at both ends.
-Før 5L-akselen gjennom midten og 36-tannshjulet. Sett drevet på den lange stoppakselen tre hull til venstre. Lukk med den andre 13L. Monter de korte støttene foran. Drei akselen og se etter klaring.
-Вставьте ось 5L в середину и колесо 36 зубьев. Малую шестерню на длинной оси с упором поставьте на три отверстия левее. Закройте второй 13L. Установите короткие опоры спереди. Поверните ось и проверьте зазоры.
-Schiebe die 5L-Achse durch die Mitte und das 36er-Rad. Setze das Ritzel auf die lange Anschlagachse drei Löcher links. Schließe mit dem zweiten 13L und befestige die kurzen Stützen vorne. Drehe die Achse und prüfe das Spiel.
+Fit the 36-tooth gear on the middle 5L shaft. Put the pinion three holes left, teeth facing gaps. Close with the second 13L. Join each bent arm to its short support through the top two holes. Hang both from hole 3 with the black pins in step 20.
+Sett 36-tannshjulet på midtre 5L. Sett drevet tre hull til venstre med tenner mot mellomrom. Lukk med den andre 13L. Koble hver vinkelarm til kort støtte gjennom de to øverste hullene. Heng dem i hull 3 med de svarte pinnene i trinn 20.
+Наденьте колесо на 36 зубьев на среднюю ось 5L. На три отверстия левее поставьте малую шестерню, зубья напротив впадин. Закройте второй 13L. Соедините гнутые рычаги с опорами через два верхних отверстия. В шаге 20 подвесьте их за третье на чёрных штифтах.
+Setze das 36er-Rad auf die mittlere 5L-Achse. Setze das Ritzel drei Löcher links ein, Zähne auf Lücken. Schließe mit der zweiten 13L. Verbinde beide Winkelarme durch die oberen zwei Löcher mit ihren kurzen Stützen. Hänge sie in Schritt 20 an Loch 3 auf die schwarzen Stifte.
 """, (-.65,-.6,1),16)
 place(32498, 0, 0, 9, -7)
-place(32270, 0, -3, 9, -7)
+place(32270, 0, -3, 9, -7, turn_z("xyz",15))
 axle(5, 0, 9, -6, "z")
-axle(8, -3, 9, -9.5, "Z")
+place(55013, 72, -3, 9, -9.5, turn_z(rx["Z"],15))
 beam(13, 0, 9, -6)
 place(32140, 0, 3, 9, -5, "YZx")
 pin(4,9,-6,"z",6558)
 pin(5,9,-5.5,"z")
 pin(3,9,-5.5,"z",43093)
-place(60483, 0, -1, 11, -6, "xZy")
-axle(2, -1, 11, -5.5, "z")
-place(60483, 0, 1, 11, -6, "xZy")
-axle(2, 1, 11, -5.5, "z")
-pin(1, 10, -5.5, "z")
-pin(-1, 10, -5.5, "z")
+# Centre the rail between the two drive rings and the lower idlers.
+# The bent arms hang from their third holes. Swing both the same way.
+drop = 1.9 + .9 + .95
+swing = (4**2-drop**2)**.5
+arm_angle = degrees(acos(drop/4))
 for s in sides:
-    place(32271, 0, s, 11, -5, "Xzy" if s<0 else "xZy")
+    x, h = s-swing/2, 9+drop/2
+    place(60483, 0, x, h, -6, turn_z("xZy",-arm_angle))
+    place(32062, 4, x, h, -5.5, turn_z(rx["z"],-arm_angle))
+    pin(s-swing/4, 9+drop/4, -5.5, "z")
+    shape = "Xzy" if s < 0 else "xZy"
+    place(32271, 0, x, h, -5, turn_z(shape,-arm_angle))
+
 
 stage("1701printer 48–50", """
-Join the sliding 15L beams at the end holes with two grey pin eyes. Put both rubber rings on their pulleys. Slide the pair onto the 5L above the rear rail. Fit the small tyres on smooth pins in the seventh holes from the top. Check the rail can slide four pitches each way by hand.
-Skjøt 15L-skinnene i endehullene med to grå tappeøyne. Sett gummiringene på skivene. Tre begge på 5L over bakre skinne. Sett små dekk på glatte tapper i sjuende hull ovenfra. Sjekk for hånd at skinnen glir fire hull hver vei.
-Соедините направляющие 15L за крайние отверстия серыми соединителями. Наденьте резиновые кольца на шкивы, оба шкива на 5L над задней рейкой. Малые шины установите на гладких штифтах в седьмых отверстиях сверху. Вручную проверьте ход на четыре шага в обе стороны.
-Verbinde die 15L-Schienen in den Endlöchern mit grauen Stiftösen. Setze Gummiringe auf die Rollen und schiebe beide auf die 5L über der hinteren Schiene. Stecke die kleinen Reifen mit glatten Stiften ins siebte Loch von oben. Prüfe von Hand vier Raster Weg in beide Richtungen.
+Join the sliding 15L beams at their ends with grey pin eyes. Seat the rubber rings on the pulleys above the rear rail. Fit both small tyres on smooth pins in hole 7 of each arm. Swing the lower ends together about 20° to the right until both tyres touch the rail.
+Koble endene på de to 15L med grå pinneøyne. Sett gummiringene på remskivene over bakre skinne. Monter de små dekkene med glatte pinner i hull 7 på armene. Sving begge nedre ender omtrent 20° mot høyre til dekkene berører skinnen.
+Свяжите концы двух подвижных 15L серыми соединителями. Установите резиновые кольца на шкивы над задней рейкой. Поставьте малые шины на гладких штифтах в отверстия 7 обоих рычагов. Отклоните нижние концы вместе примерно на 20° вправо до касания рейки.
+Verbinde die Enden beider 15L mit grauen Stiftösen. Lege die Gummiringe auf die Rollen über der hinteren Schiene. Setze die kleinen Reifen mit glatten Stiften in Loch 7 beider Arme. Schwenke beide unteren Enden etwa 20° nach rechts, bis die Reifen die Schiene berühren.
 """, front,16)
 for z in (-4,-2):
-    beam(15, 0, 6.5, z)
+    beam(15, 0, 6.65, z)
 for x in (-7,7):
-    place(87082, 71, x, 6.5, -3, "zyX")
+    place(87082, 71, x, 6.65, -3, "zyX")
 for z in (-4.25,-3.75):
     place(4185, 71, 0, 9, z)
     place(70162, 0, 0, 9, z)
 for s in sides:
-    pin(s,5,-4.5,"z",3673)
-    place(42610, 71, s,5,-4)
-    place(50945, 0, s,5,-4)
+    pin(s+swing,9-drop,-4.5,"z",3673)
+    place(42610, 71, s+swing,9-drop,-4)
+    place(50945, 0, s+swing,9-drop,-4)
 
 stage("1701printer 37–38", """
 Pin the red jaw to the middle of the moving rail. Stack the two short L pieces with a 3L axle at the right and the grey pin eye at the left. Fit the three ball studs outside. Loop the elastic around them, leaving the opening free for a gel pen.
@@ -446,10 +463,10 @@ place(6628, 0, 0,5,-1, "Yxz")
 place(6628, 0, -2,6.5,.5, "Zyx")
 
 stage("1701printer 51–52", """
-Click the clip onto the rail. Slip the large motor onto the back of the 12-tooth shaft with its cable socket to the right. Engage the blue pins through the two rear motor lugs. Check rail clearance over the lens before securing the frame.
-Fest klemmen på skinnen. Tre den store motoren på baksiden av drevet med kontakten til høyre. Trykk blå pinner gjennom begge motorfestene. Sjekk klaringen over linsen før du låser rammen.
-Защёлкните зажим. Сзади наденьте большой мотор на ось малой шестерни разъёмом вправо. Вставьте синие штифты через оба крепления мотора. До фиксации рамы проверьте зазор над линзой.
-Raste die Klemme ein. Schiebe den großen Motor von hinten auf die Ritzelachse, Buchse nach rechts. Drücke die blauen Stifte durch beide Motorlaschen. Prüfe den Abstand zur Linse vor dem Fixieren des Rahmens.
+Insert the two black pivot pins and check all four rubber surfaces touch the rail. Slide it four pitches each way. Seat the large motor on the pinion shaft, socket right. Engage both rear lug pins. Recheck traction and lens clearance before locking the sides.
+Sett inn de to svarte dreiepinnene. Sjekk at alle fire gummiflatene berører skinnen. Skyv den fire hull hver vei. Sett stor motor på drevakselen, kontakten mot høyre. Fest begge bakre ører. Sjekk grep og klaring til linsen før sidene låses.
+Вставьте два чёрных штифта шарниров. Проверьте касание рейки всеми четырьмя резиновыми поверхностями. Сдвиньте её на четыре шага в обе стороны. Посадите большой мотор на ось шестерни разъёмом вправо. Зацепите задние ушки. До фиксации проверьте тягу и зазор у линзы.
+Stecke beide schwarzen Drehstifte ein. Prüfe, ob alle vier Gummiflächen die Schiene berühren. Verschiebe sie vier Noppen in beide Richtungen. Setze den großen Motor mit der Buchse rechts auf die Ritzelachse. Raste beide hinteren Laschen ein. Prüfe Grip und Abstand zur Linse.
 """, (.4,-.6,-1),16)
 place(95658, 15, -3, 9, -11, "zyX")
 for s in sides:

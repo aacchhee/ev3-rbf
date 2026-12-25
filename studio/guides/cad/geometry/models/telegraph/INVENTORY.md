@@ -1,13 +1,13 @@
-# Telegraph and Printer · 334
+# Telegraph and Printer · 336
 
 LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 ---|---|---:|---
-`2780` | 0 | 70 | Technic Pin with Friction and Slots
+`2780` | 0 | 71 | Technic Pin with Friction and Slots
 `32009` | 0 | 10 | Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double
 `32034` | 4 | 6 | Technic Angle Connector #2 (180 degree)
 `32054` | 4 | 8 | Technic Pin Long with Stop Bush
 `32062` | 4 | 4 | Technic Axle  2 Notched
-`32073` | 71 | 4 | Technic Axle  5
+`32073` | 71 | 5 | Technic Axle  5
 `32138` | 71 | 2 | Technic Pin  3L Double with Axlehole
 `32140` | 0 | 8 | Technic Beam  2 x  4 Liftarm Bent 90
 `32192` | 4 | 2 | Technic Angle Connector #4 (135 degree)
@@ -18,7 +18,7 @@ LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 `32316` | 0 | 10 | Technic Beam  5
 `32348` | 0 | 2 | Technic Beam  4 x  4 Liftarm Bent 53.13
 `32498` | 0 | 2 | Technic Gear 36 Tooth Double Bevel
-`32523` | 0 | 5 | Technic Beam  3
+`32523` | 0 | 6 | Technic Beam  3
 `32524` | 0 | 5 | Technic Beam  7
 `32525` | 4 | 4 | Technic Beam 11
 `32526` | 0 | 5 | Technic Beam  3 x  5 Bent 90
@@ -55,7 +55,7 @@ LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 `6628` | 0 | 3 | Technic Pin Towball with Friction
 `70162` | 0 | 3 | ~Moved to 2815
 `87082` | 71 | 5 | Technic Pin Long with Pin Hole Type 1
-`87083` | 72 | 4 | Technic Axle  4 with Stop
+`87083` | 72 | 3 | Technic Axle  4 with Stop
 `95646` | 15 | 1 | Electric Mindstorms EV3
 `95648` | 15 | 1 | Electric Mindstorms EV3 Touch Sensor
 `95650` | 15 | 1 | Electric Mindstorms EV3 Colour Sensor
