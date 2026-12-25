@@ -12,17 +12,17 @@ Start with loose parts from 31313. Follow the 32 stages in order. New parts are 
 
 ### 1
 
-Pin the five-hole spacers to the bent rails. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.
+Pin the three-hole spacers to the bent rails. Join each 5L beam to a 9L beam. Leave the transverse axle holes open. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.
 
-[LEGO pp. 4-7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=4) · 2 × black `32271` · 2 × black `32316` · 2 × black `40490` · 2 × red `32184` · 10 × black `2780` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
+[LEGO pp. 4-7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=4) · 2 × black `32271` · 2 × black `32523` · 2 × black `40490` · 2 × black `32316` · 3 × red `32184` · 10 × black `2780` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
 
-![Pin the five-hole spacers to the bent rails. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.](steps/ev3rstorm-01.png)
+![Pin the three-hole spacers to the bent rails. Join each 5L beam to a 9L beam. Leave the transverse axle holes open. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.](steps/ev3rstorm-01.png)
 
 ### 2
 
 Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears. Turn the rim by hand. The belt should stay centred.
 
-[LEGO pp. 7-9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=7) · 1 × grey `32073` · 2 × grey `32269` · 2 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
+[LEGO pp. 7-9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=7) · 1 × grey `32073` · 2 × grey `32269` · 3 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
 
 ![Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears. Turn the rim by hand. The belt should stay centred.](steps/ev3rstorm-02.png)
 
@@ -38,7 +38,7 @@ Fit the grey block and T-beam to the first large motor. Plug in a 25 cm lead and
 
 Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot. Check the estimated spacing before closing. Both axles should slide in without bending the rails.
 
-[LEGO pp. 13-18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=13) · 1 × black `32140` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `42003` · 2 × black `2780` · 1 × blue `6558` · 3 × blue `43093` · 1 × red `32184` · 2 × black `32271` · 1 × black `41239`
+[LEGO pp. 13-18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=13) · 1 × black `32140` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `32184` · 2 × black `2780` · 1 × blue `6558` · 3 × blue `43093` · 1 × red `42003` · 2 × black `32271` · 1 × black `41239`
 
 ![Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot. Check the estimated spacing before closing. Both axles should slide in without bending the rails.](steps/ev3rstorm-04.png)
 
@@ -64,7 +64,7 @@ Clip on the white fairings. Swing the motor upright, lock the upper axle and add
 
 Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor. Stand both feet together. The axle ends should face each other.
 
-[LEGO pp. 28-31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=28) · 2 × black `32271` · 2 × black `32316` · 2 × black `40490` · 2 × red `32184` · 10 × black `2780` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
+[LEGO pp. 28-31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=28) · 2 × black `32271` · 2 × black `32523` · 2 × black `40490` · 2 × black `32316` · 3 × red `32184` · 10 × black `2780` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
 
 ![Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor. Stand both feet together. The axle ends should face each other.](steps/ev3rstorm-07.png)
 
@@ -72,7 +72,7 @@ Reverse the second pair of rails and spacers. Leave the long end of the rim axle
 
 Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears. The two rim centres must be level.
 
-[LEGO pp. 31-33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=31) · 1 × grey `32073` · 2 × grey `32269` · 2 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
+[LEGO pp. 31-33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=31) · 1 × grey `32073` · 2 × grey `32269` · 3 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
 
 ![Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears. The two rim centres must be level.](steps/ev3rstorm-08.png)
 
@@ -88,17 +88,17 @@ Pin the second T-beam and grey block to the other motor. Plug in its 25 cm lead 
 
 Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot. Check both hips from behind. The red blocks should line up.
 
-[LEGO pp. 37-40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=37) · 1 × black `32140` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `42003` · 2 × black `2780` · 1 × blue `6558` · 3 × blue `43093` · 1 × red `32184` · 2 × black `32271` · 1 × black `41239`
+[LEGO pp. 37-40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=37) · 1 × black `32140` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `32184` · 2 × black `2780` · 1 × blue `6558` · 3 × blue `43093` · 1 × red `42003` · 2 × black `32271` · 1 × black `41239`
 
 ![Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot. Check both hips from behind. The red blocks should line up.](steps/ev3rstorm-10.png)
 
 ### 11
 
-Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the outer end of the stop axle. Check both small wheels turn freely.
+Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the stopped end of the axle. Check both small wheels turn freely.
 
 [LEGO pp. 41-45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=41) · 1 × black `40490` · 1 × dark grey `55013` · 1 × grey `42610` · 1 × rubber black `50951` · 1 × grey `48989` · 1 × black `32140` · 2 × black `32009` · 2 × black `60483` · 2 × blue `43093` · 2 × black `2780` · 2 × blue `6558` · 1 × grey `4519` · 1 × black `3706`
 
-![Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the outer end of the stop axle. Check both small wheels turn freely.](steps/ev3rstorm-11.png)
+![Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the stopped end of the axle. Check both small wheels turn freely.](steps/ev3rstorm-11.png)
 
 ### 12
 
@@ -146,11 +146,11 @@ With the display facing you, fit the touch sensor on the left and the colour sen
 
 ### 17
 
-Make two worm shafts. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears. Check the inferred gear depth. Turn each shaft slowly by hand and watch its black gear.
+Run both 8L worm shafts through the round ends of the grey blocks. The support axles go through the opposite ends. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears. Check the inferred gear depth. Turn each shaft slowly by hand and watch its black gear.
 
-[LEGO pp. 69-71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=69) · 2 × black `3707` · 2 × red `3713` · 6 × grey `32068` · 2 × grey `4716` · 4 × yellow `32123b` · 2 × grey `32270` · 2 × black `41239` · 2 × blue `43093` · 2 × grey `32073` · 2 × black `3648b`
+[LEGO pp. 69-71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=69) · 2 × black `3707` · 2 × red `3713` · 4 × grey `32068` · 2 × grey `4519` · 2 × grey `4716` · 4 × yellow `32123b` · 2 × grey `32270` · 2 × black `41239` · 2 × blue `6558` · 2 × grey `32073` · 2 × black `3648b`
 
-![Make two worm shafts. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears. Check the inferred gear depth. Turn each shaft slowly by hand and watch its black gear.](steps/ev3rstorm-17.png)
+![Run both 8L worm shafts through the round ends of the grey blocks. The support axles go through the opposite ends. Put a yellow half bush on each side of each worm. Add the small bevel gears, long rails and black elbow gears. Check the inferred gear depth. Turn each shaft slowly by hand and watch its black gear.](steps/ev3rstorm-17.png)
 
 ### 18
 
@@ -224,19 +224,19 @@ Join the head to the shoulder frame on a three-hole axle. Route the infrared lea
 
 ### 26
 
-Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Check gear spacing against page 108 with the motor disconnected.
+Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Insert the other 3L axle one hole off centre in the gear. Check gear spacing against page 108 with the motor disconnected.
 
 [LEGO pp. 106-108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=106) · 2 × black `32316` · 2 × black `2780` · 2 × grey `3673` · 2 × grey `4519` · 1 × grey `32498` · 1 × red `32034` · 2 × blue `43093` · 1 × tan `6587` · 1 × tan `6589` · 1 × yellow `32123b`
 
-![Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Check gear spacing against page 108 with the motor disconnected.](steps/ev3rstorm-26.png)
+![Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Insert the other 3L axle one hole off centre in the gear. Check gear spacing against page 108 with the motor disconnected.](steps/ev3rstorm-26.png)
 
 ### 27
 
-Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks. The fork should point away from the large gear.
+Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks. Point the fork away from the gear. Verify the estimated lower shaft position on page 110 before closing.
 
 [LEGO pp. 109-112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=109) · 1 × dark grey `54271` · 2 × red `32062` · 2 × red `32138` · 2 × black `32316` · 2 × black `2780` · 2 × grey `3673` · 2 × red `42003` · 2 × grey `4519` · 1 × black `3706` · 1 × red `32013` · 1 × black `60483` · 1 × tan `32556`
 
-![Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks. The fork should point away from the large gear.](steps/ev3rstorm-27.png)
+![Join the fork to the red connectors with short axles. Insert the long centre axle, close the side rails and add the red blocks. Point the fork away from the gear. Verify the estimated lower shaft position on page 110 before closing.](steps/ev3rstorm-27.png)
 
 ### 28
 
@@ -250,11 +250,11 @@ Close the rear bracket around the two seven-hole beams. Fit the magazine and cap
 
 ### 29
 
-Start the separate rover with a bent beam and two-hole spacer. Fit the rear axle and red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.
+Start the separate rover with a bent beam and two-hole spacer. Use the last angled hole for the 9L rear axle and fit the red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.
 
-[LEGO pp. 120-122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=120) · 1 × black `32271` · 3 × black `60483` · 3 × black `2780` · 1 × grey `44294` · 1 × red `41669` · 2 × black `32140` · 2 × tan `32556` · 2 × grey `4519` · 1 × red `42003` · 1 × blue `6558`
+[LEGO pp. 120-122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=120) · 1 × black `32271` · 3 × black `60483` · 3 × black `2780` · 1 × grey `60485` · 1 × red `41669` · 2 × black `32140` · 2 × tan `32556` · 2 × grey `4519` · 1 × red `42003` · 3 × blue `6558`
 
-![Start the separate rover with a bent beam and two-hole spacer. Fit the rear axle and red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.](steps/ev3rstorm-29.png)
+![Start the separate rover with a bent beam and two-hole spacer. Use the last angled hole for the 9L rear axle and fit the red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.](steps/ev3rstorm-29.png)
 
 ### 30
 
@@ -268,7 +268,7 @@ Centre the large wheel inside its tyre between two pulley wheels. Add two small 
 
 Pin the beacon between two angled rails. Leave the buttons accessible and face the black end away from the red teeth. Check the estimated tilt. The lower edge must clear the wheel.
 
-[LEGO pp. 125-126](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=125) · 1 × white `72156` · 2 × black `32348` · 2 × black `32523` · 6 × black `2780` · 2 × blue `43093`
+[LEGO pp. 125-126](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=125) · 1 × white `72156` · 2 × black `32348` · 4 × black `2780` · 2 × blue `43093`
 
 ![Pin the beacon between two angled rails. Leave the buttons accessible and face the black end away from the red teeth. Check the estimated tilt. The lower edge must clear the wheel.](steps/ev3rstorm-31.png)
 
