@@ -1,0 +1,156 @@
+[
+  {
+    "page": 3,
+    "text": [
+      "Pin the seven-hole beam and white elbow above the first hub.",
+      "Fest sjuhullsbjelken og den hvite vinkelen over det første navet.",
+      "Закрепите балку с семью отверстиями и белый уголок над первой ступицей.",
+      "Befestige den Siebenlochbalken und den weißen Winkel über der ersten Nabe."
+    ],
+    "eye": [
+      -1,
+      -0.5,
+      0.7
+    ]
+  },
+  {
+    "page": 4,
+    "text": [
+      "Add the upright and fit the knob gear to the medium motor.",
+      "Monter stolpen og sett knasthjulet på den mellomstore motoren.",
+      "Поставьте стойку и установите кулачковую шестерню на средний мотор.",
+      "Setze die Stütze ein und stecke das Knopfrad auf den mittleren Motor."
+    ],
+    "eye": [
+      -1,
+      -0.5,
+      0.7
+    ]
+  },
+  {
+    "page": 6,
+    "text": [
+      "Hang the touch sensor facing forward and the colour sensor facing down.",
+      "Fest trykksensoren forover og fargesensoren nedover.",
+      "Направьте датчик касания вперёд, а датчик цвета вниз.",
+      "Richte den Berührungssensor nach vorn und den Farbsensor nach unten."
+    ],
+    "eye": [
+      -0.8,
+      0.42,
+      1
+    ]
+  },
+  {
+    "page": 10,
+    "text": [
+      "Close the front tower, join the rear lugs and fit the second motor.",
+      "Lukk frontstativet, koble sammen de bakre festene og sett på den andre motoren.",
+      "Соберите вторую стойку, соедините задние крепления и добавьте второй мотор.",
+      "Schließe den vorderen Rahmen, verbinde die hinteren Laschen und setze den zweiten Motor ein."
+    ],
+    "eye": [
+      0.85,
+      -0.48,
+      1
+    ]
+  },
+  {
+    "page": 15,
+    "text": [
+      "Centre the transverse knob gear between the yellow half bushes. Add the red sleeves.",
+      "Sentrer knasthjulet mellom de gule halvforingene og sett på de røde hylsene.",
+      "Поместите поперечную шестерню между жёлтыми полувтулками. Наденьте красные муфты.",
+      "Zentriere das Querrad zwischen den gelben Halbbuchsen. Stecke die roten Hülsen auf."
+    ],
+    "eye": [
+      0.85,
+      -0.48,
+      1
+    ]
+  },
+  {
+    "page": 19,
+    "text": [
+      "Pin a large black gear to each hub and attach the two rear frames.",
+      "Fest et stort svart tannhjul på hvert nav og monter de to bakre rammene.",
+      "Закрепите большие чёрные шестерни на ступицах и добавьте две задние рамы.",
+      "Stecke ein großes schwarzes Zahnrad auf jede Nabe und befestige die beiden hinteren Rahmen."
+    ],
+    "eye": [
+      0.8,
+      -0.65,
+      -1
+    ]
+  },
+  {
+    "page": 21,
+    "text": [
+      "Trap the steel ball in its socket and brace the back with two white bends.",
+      "Sett stålkulen i holderen og stiv av bakenden med to hvite vinkelbjelker.",
+      "Вставьте стальной шар в держатель и укрепите заднюю часть двумя белыми балками.",
+      "Drücke die Stahlkugel in die Halterung und versteife das Heck mit zwei weißen Winkelbalken."
+    ],
+    "eye": [
+      0.8,
+      -0.65,
+      -1
+    ]
+  },
+  {
+    "page": 24,
+    "text": [
+      "Stand the third frame upright behind the motor sockets. Leave both ports clear.",
+      "Reis den tredje rammen bak motorkontaktene. Hold begge portene åpne.",
+      "Установите третью раму вертикально за моторами. Оставьте оба разъёма доступными.",
+      "Stelle den dritten Rahmen hinter den Motorbuchsen auf. Lass beide Anschlüsse frei."
+    ],
+    "eye": [
+      0.8,
+      -0.65,
+      -1
+    ]
+  },
+  {
+    "page": 27,
+    "text": [
+      "Extend both white guards around the wheel openings and brace their ends.",
+      "Legg de hvite bøylene rundt hjulåpningene og fest endene.",
+      "Обведите колёсные ниши белыми балками и закрепите концы.",
+      "Führe die weißen Bügel um die Radausschnitte und befestige die Enden."
+    ],
+    "eye": [
+      0.85,
+      -0.48,
+      1
+    ]
+  },
+  {
+    "page": 31,
+    "text": [
+      "Seat the tyres on the grey rims. Slide an axle through each hub and fit the bushes.",
+      "Sett dekkene på de grå felgene. Skyv en aksling gjennom hvert nav og sett på foringene.",
+      "Наденьте шины на серые диски. Проведите оси через ступицы и закрепите втулками.",
+      "Ziehe die Reifen auf die grauen Felgen. Schiebe die Achsen durch die Naben und sichere sie mit Buchsen."
+    ],
+    "eye": [
+      0.85,
+      -0.48,
+      1
+    ]
+  },
+  {
+    "page": 32,
+    "text": [
+      "Lower the EV3 onto the supports and lock the two side stays beside the screen.",
+      "Senk EV3 ned på støttene og lås de to stagene ved skjermen.",
+      "Опустите EV3 на опоры и закрепите боковые распорки у экрана.",
+      "Setze den EV3 auf die Stützen und befestige die beiden Streben neben dem Bildschirm."
+    ],
+    "eye": [
+      0.85,
+      -0.48,
+      1
+    ]
+  }
+]
