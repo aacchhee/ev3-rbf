@@ -6,6 +6,8 @@ from functools import wraps
 import inspect
 import textwrap
 
+from outcomes import SENSOR_LIMIT
+
 
 def source_only(function):
     @wraps(function)
@@ -16,8 +18,8 @@ def source_only(function):
 
 def brick_method(function=None, *, max_iterations=None):
     """A reusable, source-backed lesson fragment with an optional final return."""
-    if max_iterations is not None and (type(max_iterations) is not int or not 1 <= max_iterations <= 100):
-        raise ValueError("use a method loop bound from 1 to 100")
+    if max_iterations is not None and (type(max_iterations) is not int or not 1 <= max_iterations <= SENSOR_LIMIT):
+        raise ValueError(f"use a method loop bound from 1 to {SENSOR_LIMIT}")
     if function is None:
         return lambda fn: brick_method(fn, max_iterations=max_iterations)
     if (not inspect.isfunction(function) or function.__name__.startswith("_")

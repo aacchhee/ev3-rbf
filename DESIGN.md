@@ -115,18 +115,40 @@ Rejected syntax and invalid arguments include the source line where available.
   invalid reading at 100 ms intervals, up to ten attempts per operand.
   Missing devices and exhausted attempts take the existing fault paths,
   even under negation. A skipped operand makes no sensor request.
-- Fixed counts and `@brick_lesson(max_iterations=100)` accept 1–100.
-  Each while loop defaults to 100 passes per entry. After the last permitted
-  pass, a final false test exits normally. A true test releases configured
-  motors, reports code 11 on the loop step with port 0 and skips the rest.
+- Fixed counts accept 1–100. Both `@brick_lesson` and `@brick_method`
+  accept integer `max_iterations` from 1 to 500 for while loops. Python
+  defaults to 100 to preserve the timing of existing lessons. Each loop
+  takes the smallest enclosing lesson and method bound. A loop that
+  could move a motor is further capped at 100, preserving the existing
+  maximum exposure to repeated movement. An explicit larger request can
+  thus extend a sensor wait in the same lesson without extending a drive.
+- The recorder examines the complete loop body after method and command
+  expansion. A drive in either arm, a nested loop or an unknown action
+  selects the shorter bound. Every supported VM drive waits for completion
+  or issues a stop before continuing. A later wait can have its own limit.
+- Studio chooses 500 for **Repeat until** bodies containing only waits,
+  sensor reads and passive control flow. At 0.1 s per wait this gives
+  about 50 s for classroom input. Other bodies get 100. The compiler
+  and simulator share the block analysis. It accounts for starts that
+  survive a branch or a previous pass, called blocks and concurrent
+  stacks. Uncertain motion selects 100. The simulator also checks running
+  ports on entry. Continuous starts remain simulator-only.
+- Each entry resets its counter. After the last permitted pass a final
+  false while test exits normally. A true test releases configured motors,
+  reports code 11 on the loop step with port 0 and skips the rest.
   `continue` consumes a pass. `break` exits the nearest loop directly.
-  Drives finish before the next test. A loop cannot interrupt a drive.
+  The image and live monitor use the same step-specific bound for
+  “Loop limit hit (500)” or the corresponding shorter message. The
+  four-byte reply is unchanged.
 
 The 100-step cap includes block starts, else and end markers. Each end
 is a real VM join with a step number, preserving the monitor's final-step
 check when an arm or whole loop is skipped. The source is limited to 100
-sensor predicates. Nested loop bounds multiply to at most 100. Reduce
-`max_iterations` when nesting loops. The recorded action limit of 100
+sensor predicates. Along a nesting path the product of fixed and driving
+loop bounds is at most 100. The product of the other while bounds is at
+most 500. A 100-round driving loop can therefore enter a 500-round
+sensor wait on each pass. Both factors count toward the live deadline
+and log allocation. The recorded action limit of 100
 counts both branches and expands fixed repeats, counting each while body
 once. For motion, the additional limit of 100 drive calls counts every
 possible iteration and both branches. Live duration estimates include both arms, repeated work,
@@ -226,7 +248,13 @@ the compiler and the trace. The PC experiments have no connection code.
 
 [Robot](robot.py) snapshots the list and emits one VMTHREAD via
 [Program](rbf.py). Per-lesson locals are aligned. A basic mixed lesson uses
-28 short local bytes plus one DATA8 per active loop depth, up to four.
+28 short local bytes plus one counter per active loop depth, up to four.
+Siblings reuse a slot sized for the largest bound at that depth. Bounds
+through 127 use signed DATA8. Larger bounds use aligned DATA32 for
+initialization, the zero comparison and each decrement. A fixed loop
+sharing a wide slot also compares all 32 bits on its back edge. Reusing
+the existing DATA32 instructions keeps the offline interpreter and VM
+on the same operations. A loop-free image reserves no counter storage.
 Variables and calculation temporaries use dedicated DATA32 slots. Log
 arrays reserve additional space. Starting at offset 128, the builder
 emits a two-byte local index to avoid signed-byte packing in the pinned
@@ -235,7 +263,7 @@ Each drive initializes its own counts and timestamps.
 Sensor waits borrow three drive locals. The timer doubles as a temporary
 DATA32 outside `TIMER_WAIT` / `TIMER_READY` pairs. Each step
 updates the step number in globals. Fault handlers are shared by code and
-port. User programs include `OBJECT_END`. The firmware supplies that
+port, with separate exits for distinct loop limits. User programs include `OBJECT_END`. The firmware supplies that
 terminator for the short control commands.
 
 The live runner checks the user slot and [transfers](transfer.py) exactly

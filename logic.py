@@ -100,6 +100,7 @@ class Block:
     condition: Test | Compare | Logic | None
     limit: int = 0
     has_else: bool = False
+    driving: bool = False
 
 
 @dataclass(frozen=True)
@@ -113,7 +114,7 @@ COMPARISONS = {ast.Lt: "<", ast.LtE: "<=", ast.Eq: "==", ast.NotEq: "!=",
 ARITHMETIC = {ast.Add: "+", ast.Sub: "-", ast.Mult: "*", ast.FloorDiv: "//", ast.Mod: "%"}
 VALUE_LIMIT = 32767  # Even a product of two allowed values fits in a signed DATA32.
 SAMPLE_TRIES = 10
-MAX_LOOP_DEPTH = 4  # one DATA8 per level, even in lessons using 28 motor bytes
+MAX_LOOP_DEPTH = 4
 
 
 def command(method):
@@ -432,7 +433,7 @@ class _Recorder:
             self.error(node, f"limit of {MAX_LOOP_DEPTH} nested loops")
         if isinstance(node, ast.While):
             limit = min(self.limit, getattr(node, "brick_limit", self.limit))
-            block = Block("while", f"while {ast.unparse(node.test)} (limit {limit})",
+            block = Block("while", f"while {ast.unparse(node.test)}",
                           self.condition(node.test), limit)
         else:
             call = node.iter
@@ -456,7 +457,7 @@ class _Recorder:
         if block.kind == "for":
             self.indices.pop()
         self.loops.pop()
-        self.robot._record(Marker("end", step))
+        self.robot._finish_loop(step)
 
     def statements(self, body):
         for node in body:

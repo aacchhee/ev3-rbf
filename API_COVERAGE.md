@@ -32,8 +32,9 @@ This evidence cannot prove every combination or physical behavior.
   return and a single consistent log schema. Runtime floats, arbitrary
   imports, dynamically allocated collections, recursion, event threads
   and unrestricted Python on the brick are outside this compiler.
-- At most 100 recorded steps, 100 loop iterations across nested bounds,
-  100 possible drives and 100 logged rows. The VM runs a single lesson
+- At most 100 recorded steps, 100 possible drives and 100 logged rows.
+  Python while loops default to 100 rounds. Non-driving loops can request
+  up to 500. See [nested bounds](DESIGN.md#decisions-and-loops). The VM runs a single lesson
   thread. Independent motor pairs share a duration. There is no general
   parallel scheduler, multi-brick messaging or continuous PC streaming.
 - The profiles cover declared EV3 sensors and EV3/NXT touch. Separate NXT

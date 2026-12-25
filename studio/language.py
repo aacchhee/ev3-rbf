@@ -9,7 +9,6 @@ from .catalog import BLOCKS
 from .comments import preserve
 
 MAX_SOURCE_CHARS = 40000
-UNTIL_LIMIT = 100
 
 OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
        "less": "<", "equal": "==", "greater": ">", "and": "and", "or": "or"}

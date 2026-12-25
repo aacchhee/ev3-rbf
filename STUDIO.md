@@ -111,7 +111,16 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 | **Check .rbf** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
 | **Play on EV3** | Future bench work only. One confirmed sound/wait stack. Replaces `../prjs/PyRBF/Lesson.rbf`, reads back and verifies the bytes, then requests one start. There is no app path to start motors. |
 
-**Repeat until** allows up to 100 rounds each time you enter the loop. The simulator and the compiled lesson both check the condition before the first round and once more after round 100. If it is still false, the lesson stops with a fault and skips the next block. For example, 100 waits of 0.1 s take about 10 s. A press at 15 s is too late. **Check .rbf** shows this limit for lessons with a repeat-until loop.
+### How long can Repeat until run?
+
+**Check .rbf** shows a limit for each **Repeat until** step. The count starts over each time the lesson enters that loop.
+
+- **500 rounds** for a loop that only waits or reads sensors. Waiting 0.1 seconds each round gives a student about 50 seconds to respond. To see the whole wait in **Simulate**, set **Preview length** to 60 seconds.
+- **100 rounds** for other loops. This keeps the existing motion limit. A motor command inside a branch, another loop or a My Block counts even if you expect to skip it. A motor that might still be running when the loop starts also gives it the shorter limit.
+
+Try waiting for Touch 1 in a loop with a 0.1 second wait. A press at 15 seconds now works. The simulator and compiled lesson check before the first round and once more after the last. If the condition is still false, the lesson stops, skips the next block and shows the actual limit, such as **Loop limit hit (500)**. The app translates the warning. The brick uses short English messages.
+
+The same Studio rule applies when you write the loop as `while not robot.pressed(1):` in the Python view. The separate [Python library](README.md) keeps its 100-round default for existing lessons. A lesson can still command at most 100 drives in total. A **Repeat** block with a fixed count has its own existing bounds.
 
 Two other [brick limits](DESIGN.md) can stop a lesson even when a preview succeeds. Measured drives have a 10 s deadline, and runtime integer expressions must stay between −32,767 and 32,767.
 
