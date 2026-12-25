@@ -62,11 +62,14 @@ def place(number, color, x, y, z, orientation='xyz'):
 left = [1, -.56, .92]
 whole = [1, -.42, .5]
 right = [-1, -.53, -.85]
+link_angle = -9.594068
 
 
 def motor():
     p = place
-    p(95658, white, 0, 0, 0, 'xZy')
+    # The lower link's second hole engages the rotating red hub (PDF pp. 4 and 8).
+    p('99550c01', white, 0, 0, 0, 'xZy')
+    p('99617c01', red, 0, 0, 0, tilt('xZy', link_angle))
     p(32009, grey, 20, 60, 60, 'zxy')
     for y in (-80, -40):
         p(2780, blue, 10, y, 60)
@@ -92,12 +95,12 @@ def legs():
     reach = (120**2-20**2)**.5
     for s in (-1, 1):
         for y in (-60, 0):
-            p(32524, grey, 60*s, y+10, reach/2, tilt('yXz', -9.594068))
+            p(32524, grey, 60*s, y+10, reach/2, tilt('yXz', link_angle))
             if y == -60:
                 p('32556a', grey, 60*s, y+20, reach)
             else:
                 p(3673, grey, 50*s, y+20, reach)
-        p(6558, blue, 40*s, 3.3333, reach/6)
+        p(6558, blue, 40*s, 3.3333, reach/6, 'xyz' if s == 1 else 'XyZ')
         p(32524, grey, 40*s, 20, reach, 'zxy')
         for y in (-20, 0):
             p(6558, black, 60*s, y, reach)

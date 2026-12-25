@@ -65,7 +65,12 @@ def document(key):
                 raise ValueError((key, n, original))
             source = f"[{name} · {page}]({original}) · [PDF {page}]({BASE}{pdf}#page={page})"
         file = f"steps/{stem}-{n:02}.png"
-        lines += [f"## {n} / {len(groups)}", "", *captions(text), inventory(additions), "",
+        counted = additions
+        if key == "seesaw":
+            # The rotating hub and fixed case are one physical EV3 motor.
+            counted = [row if row[0] != "99550c01" else ["95658", *row[1:]]
+                       for row in additions if row[0] != "99617c01"]
+        lines += [f"## {n} / {len(groups)}", "", *captions(text), inventory(counted), "",
                   f"![{name} · {n}]({file})", "", source, ""]
         rows = rows + additions
         jobs.append([f"{key}/{file}", eye, rows, len(rows)-len(additions), 850])

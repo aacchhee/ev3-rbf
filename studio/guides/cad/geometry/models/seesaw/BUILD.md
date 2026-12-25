@@ -30,13 +30,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/S
 
 ## 2 / 10
 
-**EN** · Join the two parallel links on each side with an upright. Add the knees and paired L-shaped feet.
+**EN** · Turn the red motor hub until its next hole lines up with the second hole in the lower link. Insert the blue long pin there, with the long end through the link. Join the parallel links on each side with an upright. Add the knees and paired L-shaped feet.
 
-**NB** · Koble de parallelle leddene på hver side med en stolpe. Monter knær og doble L-formede føtter.
+**NB** · Drei det røde motornavet til det neste hullet flukter med hull nummer to i det nedre staget. Sett den lange blå pinnen der, med den lange enden gjennom staget. Koble de parallelle stagene på hver side med en stolpe. Monter knær og doble L-formede føtter.
 
-**RU** · Соедините параллельные тяги с каждой стороны стойкой. Соберите колени и двойные Г-образные ступни.
+**RU** · Поверните красную ступицу мотора, чтобы соседнее отверстие совпало со вторым отверстием нижней тяги. Вставьте туда длинный синий штифт так, чтобы его длинный конец прошёл через тягу. Соедините параллельные тяги с каждой стороны стойкой. Соберите колени и двойные Г-образные ступни.
 
-**DE** · Verbinde die parallelen Stangen jeder Seite mit einem Pfosten. Baue die Knie und die doppelten L-Füße an.
+**DE** · Drehe die rote Motornabe, bis das nächste Loch mit dem zweiten Loch der unteren Stange fluchtet. Stecke den langen blauen Stift dort mit dem langen Ende durch die Stange. Verbinde die parallelen Stangen jeder Seite mit einem Pfosten. Baue die Knie und die doppelten L-Füße an.
 
 6 × `32524` · 2 × `32556a` · 2 × `3673` · 6 × `6558` · 8 × `2780` · 2 × `32523` · 4 × `32526`
 
