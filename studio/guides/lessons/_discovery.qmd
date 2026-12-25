@@ -73,10 +73,10 @@
 [Закрепите красные соединители на блоке EV3. Установите блок на опоры экраном вверх и прижмите.]{lang="ru"}
 [Bringe die roten Verbinder am EV3-Stein an. Drücke den Stein mit dem Bildschirm nach oben auf die Stützen.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="139 423 314 619" data-build="453 414 631 614"}
 
-[[Secure the brick with the four vertical beams. Match the beam lengths on the two sides.]{lang="en"}
-[Fest klossen med de fire loddrette bjelkene. Bruk like lange bjelker på hver side av klossen.]{lang="nb"}
-[Закрепите блок четырьмя вертикальными балками. Длины соответствующих балок с обеих сторон должны совпадать.]{lang="ru"}
-[Sichere den Stein mit den vier senkrechten Balken. Verwende auf beiden Seiten jeweils gleich lange Balken.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="139 623 256 778" data-build="453 614 631 813"}
+[[Secure the brick with the four vertical beams. On each side, put the 13-hole beam at the back and the 11-hole beam at the front.]{lang="en"}
+[Fest klossen med de fire loddrette bjelkene. På hver side skal bjelken med 13 hull stå bak og den med 11 hull foran.]{lang="nb"}
+[Закрепите блок четырьмя вертикальными балками. С каждой стороны поставьте балку с 13 отверстиями сзади, а с 11 отверстиями спереди.]{lang="ru"}
+[Sichere den Stein mit den vier senkrechten Balken. Montiere auf jeder Seite hinten den Balken mit 13 Löchern und vorne den mit 11 Löchern.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="139 623 256 778" data-build="453 614 631 813"}
 
 [[Attach the long white crossbeam to the two blue pins at the front.]{lang="en"}
 [Fest den lange hvite tverrbjelken til de to blå pinnene foran.]{lang="nb"}

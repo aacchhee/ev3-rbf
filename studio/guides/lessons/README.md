@@ -9,8 +9,8 @@ Keep the credits, source links and licence with copies. These materials are sepa
 the GPL code. No endorsement is implied.
 
 The first two pages are WebP reproductions. For pages 3–8 we extracted the original
-1701 × 2201 RGB images losslessly to PNG. The Quarto step descriptions select parts, detail
-and assembly views from those pages. Regions give left, top, right and bottom coordinates
+1701 × 2201 RGB images losslessly to PNG. The [drawing audit](DRAWING-AUDIT.md) maps the original views to redrawn parts, details
+and assemblies. Regions give left, top, right and bottom coordinates
 on an 850 × 1100 reference grid. Each heading and step contains four Quarto
 spans marked with the language codes `en`, `nb`, `ru` and `de`. Translations share
 the same step number, page and image coordinates. The complete pages remain available alongside the steps.
@@ -20,3 +20,15 @@ Original PDF SHA-256 digests
 
 - Enterprise `d8384c7cde030a6c0729cef77d08ccf19905d6fc6d8db0613214d3a58f8f573e`
 - Discovery `27b0e02d257b1bc8404a372b82c719c358f040acd4a59dba3a6885f233398125`
+
+## Redrawn views
+
+The [CAD process](../cad/README.md) renders geometry from the authors' digital models and
+the [LDraw.org parts library](https://library.ldraw.org/). New instructional drawings and
+captions for both models are shared under the same CC BY-NC-SA 4.0 as the manuals.
+The [library licences](https://www.ldraw.org/article/227.html) apply to the underlying parts.
+The site includes rendered images, with no part meshes. LDraw part contributors used here include
+
+Alex Taylor [anathema], Chris Dee [cwdee], Donald Sutter [technog], Franklin W. Cain [fwcain], Gerald Lasser [GeraldLasser], Guy Vivan [guyvivan], Ishino Keiichiro, J.C. Tchang [tchang], James Jessiman, Jeff Boen [onyx], Jens Brühl [jb70], Jonathan P. Brown, Kevin Clague [kclague], Lutz Uhlmann [El-Lutzo], Magnus Forsberg [MagFors], Marc Klein [marckl], Mark Kennedy [mkennedy], Massimo Maso [Sirio], Max Martin Richter [MMR1988], Max Murtazin [SwampKryakwa], Michael Heidemann [mikeheide], Niels Karsdorp [nielsk], Orion Pobursky [OrionP], Owen Burgoyne [C3POwen], Paul Easter [pneaster], Philippe Hurbain [Philo], Ross Crawford [rosco], Santeri Piippo [arezey], Steffen [Steffen], Steve Bliss [sbliss], Tim Gould [timgould], Tore Eriksson [Tore_Eriksson], Travis Cobbs [tcobbs], Willy Tschager [Holly-Wood], [PTadmin].
+
+See [EV3Lessons picture sources](ev3lessons/CREDITS.md) for the other illustrated guides. The notes for LEGO, book, video and subscription entries link to their original publications. Private picture packs are never published.
