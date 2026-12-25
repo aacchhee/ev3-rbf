@@ -1,6 +1,6 @@
 # MINDCUB3R · Home 31313
 
-David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) · [LDraw](model.ldr) · [× 390](INVENTORY.md) · [Notes](AUDIT.md)
+David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) · [LDraw](model.ldr) · [× 399](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -78,7 +78,7 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 **DE** · Verbinde die hinteren Füße mit zwei 11ern über einem kürzeren Träger. Sichere die Naht von unten. Prüfe die waagerechte Lage und den Zugang zu allen vier Enden.
 
-2 × `32525` (4) · 1 × `40490` (0) · 4 × `2780` (0)
+2 × `32525` (4) · 1 × `40490` (0) · 3 × `2780` (0) · 1 × `6558` (1)
 
 ![MINDCUB3R · Home 31313 · 4](steps/mindcub3r-reference-04.png)
 
@@ -130,7 +130,7 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 **DE** · Erhöhe das linke Rahmenende. Stelle A mit der Nabe oben und der Buchse unten auf. Schiebe die 7L-Achse durch die Nabe. Prüfe vor dem Anbau der Wangen den gleichen Überstand.
 
-1 × `48989` (71) · 3 × `2780` (0) · 1 × `40490` (0) · 1 × `32524` (0) · 1 × `95658` (15) · 1 × `44294` (71) · 1 × `6558` (1)
+1 × `48989` (71) · 3 × `2780` (0) · 1 × `40490` (0) · 2 × `32524` (0) · 2 × `6536` (0) · 2 × `4519` (71) · 1 × `95658` (15) · 1 × `44294` (71) · 1 × `6558` (1)
 
 ![MINDCUB3R · Home 31313 · 7](steps/mindcub3r-reference-07.png)
 
@@ -140,15 +140,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 26–34](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=26)
 
-**EN** · Add the mirrored doglegs along the frame. Slide the short crank links onto the hub axle from outside. Match both angles. Leave the outer pivots free to receive the fork.
+**EN** · Pin on the doglegs. Fit both cranks to A pointing down and slightly left. Join hole 2 of each 7 to its crank with the axle end in the crank. Leave the far end free for the fork.
 
-**NB** · Legg de speilvendte knekkbjelkene langs rammen. Skyv de korte veivene inn på navakslingen utenfra. Still begge likt. La de ytre festene være frie til gaffelen.
+**NB** · Fest de bøyde bjelkene. Sett begge veiver på A ned og litt til venstre. Fest hull 2 i hver 7-er med akselenden i veiven. La den andre enden være fri til gaffelen.
 
-**RU** · Установите зеркальные изогнутые балки вдоль рамы. Наденьте короткие кривошипы снаружи под одним углом. Оставьте внешние шарниры свободными для вилки.
+**RU** · Закрепите изогнутые балки. Поставьте кривошипы A вниз и чуть влево. Подсоедините вторые отверстия балок на 7 осевыми концами штифтов в кривошипы. Оставьте дальние концы для вилки.
 
-**DE** · Lege die geknickten Träger spiegelbildlich an den Rahmen. Schiebe die kurzen Kurbeln von außen auf die Nabenachse. Richte beide gleich aus. Die äußeren Gelenke bleiben für die Gabel frei.
+**DE** · Befestige die geknickten Träger. Richte beide Kurbeln an A nach unten und leicht nach links. Verbinde Loch 2 jedes 7ers mit dem Achsende des Stifts in der Kurbel. Halte das andere Ende für die Gabel frei.
 
-2 × `32009` (0) · 2 × `42003` (4) · 2 × `32524` (0) · 2 × `2780` (0) · 3 × `6558` (1) · 1 × `64179` (71)
+2 × `32009` (0) · 2 × `32184` (4) · 2 × `32524` (0) · 2 × `43093` (1) · 3 × `6558` (1) · 1 × `64179` (71)
 
 ![MINDCUB3R · Home 31313 · 8](steps/mindcub3r-reference-08.png)
 
@@ -166,7 +166,7 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 **DE** · Stecke den rechten Turm auf die beiden Beinstifte. Drehe den Boden um. Führe vier senkrechte Fußachsen durch die Eckverbinder. Die Enden bleiben parallel.
 
-1 × `32524` (0) · 6 × `2780` (0) · 2 × `32316` (0) · 4 × `32013` (4) · 4 × `32062` (4) · 4 × `4519` (71)
+3 × `32316` (0) · 4 × `2780` (0) · 2 × `43093` (1) · 4 × `32013` (4) · 4 × `32062` (4) · 4 × `4519` (71)
 
 ![MINDCUB3R · Home 31313 · 9](steps/mindcub3r-reference-09.png)
 
@@ -228,15 +228,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 46–48](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=46)
 
-**EN** · Cover the hub with parallel slats. Pin the outer slats first, then slide the two 9-hole edge beams over the projecting pins. Check the centre is flat and nothing rubs below.
+**EN** · Pin the four small blocks upright over the ends of the base. Set a 5 and two 7s on each side. Pin the slats through their middle holes. Pass two 7L axles through all six slats and the inner blocks, one pitch either side of centre.
 
-**NB** · Dekk navet med parallelle bjelker. Fest de ytre først og skyv de to 9-bjelkene inn på pinnene. Kontroller at midten er flat og at ingenting subber under.
+**NB** · Fest fire små blokker over endene. Legg en 5-er og to 7-ere på hver side. Fest bjelkene i midten. Før to 7L-akslinger gjennom alle seks bjelker og de indre blokkene, ett hull på hver side av midten.
 
-**RU** · Закройте ступицу параллельными балками. Скрепите крайние, затем наденьте две балки на 9 на выступающие штифты. Проверьте плоскость и свободный ход снизу.
+**RU** · Закрепите четыре маленьких блока у концов основания. С каждой стороны положите одну балку на 5 и две на 7. Вставьте штифты в середину. Проденьте две оси 7L через все шесть балок и внутренние блоки в шаге от центра.
 
-**DE** · Decke die Nabe mit parallelen Trägern ab. Verbinde zuerst die äußeren. Schiebe zwei 9er auf die vorstehenden Stifte. Prüfe die ebene Mitte und den Freigang unten.
+**DE** · Befestige die vier kleinen Blöcke an den Enden. Lege auf jede Seite einen 5er und zwei 7er. Verbinde die Leisten in der Mitte mit Stiften. Schiebe zwei 7L-Achsen durch alle sechs Leisten und die inneren Blöcke, je ein Loch neben der Mitte.
 
-7 × `32316` (0) · 2 × `32524` (0) · 2 × `2780` (0) · 2 × `40490` (0) · 10 × `6558` (1)
+2 × `32184` (0) · 2 × `6536` (0) · 8 × `2780` (0) · 2 × `32316` (0) · 4 × `32524` (0) · 2 × `6558` (1) · 2 × `44294` (71)
 
 ![MINDCUB3R · Home 31313 · 13](steps/mindcub3r-reference-13.png)
 
@@ -246,31 +246,33 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 49–53](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=49)
 
-**EN** · Lift the front and rear stops from the ends of each 9. Slide an 8L axle through their top eyes, with one sleeve between two bushes. Leave the faces parallel.
+**EN** · Stand two blocks on each long edge, axle holes up. Pin the lower holes to the outer slat. Thread each 7L axle through a bush, block, half bush, sleeve and their mirror partners. Centre the sleeve.
 
-**NB** · Reis stoppene i begge ender av 9-bjelkene. Skyv en 8L-aksling gjennom topphullene med en hylse mellom to bøssinger. Sidene skal være parallelle.
+**NB** · Sett to blokker på hver langside med akselhullene opp. Fest nedre hull til ytterste bjelke. Træ hver 7L gjennom bøssing, blokk, halvbøssing, hylse og samme deler i motsatt rekkefølge. Sentrer hylsen.
 
-**RU** · Поднимите ограничители у концов балок на 9. Пропустите ось 8L сквозь верхние отверстия, поставив муфту между двумя втулками. Грани параллельны.
+**RU** · Поставьте по два блока по длинным краям осевыми отверстиями вверх. Приколите низ к крайней балке. Нанижите на 7L втулку, блок, полувтулку, муфту и те же детали в обратном порядке. Выровняйте муфту.
 
-**DE** · Richte an den Enden der 9er die Anschläge auf. Schiebe eine 8L-Achse durch die oberen Augen, eine Hülse zwischen zwei Buchsen. Die Seiten bleiben parallel.
+**DE** · Stelle je zwei Blöcke an die langen Kanten, Achslöcher oben. Verbinde sie unten mit der äußeren Leiste. Schiebe Buchse, Block, Halbbuchse, Hülse und die übrigen Teile spiegelbildlich auf jede 7L-Achse. Mittig ausrichten.
 
-2 × `3707` (0) · 2 × `6538` (71) · 4 × `3713` (4) · 8 × `60483` (0) · 4 × `2780` (0)
+2 × `44294` (71) · 2 × `6538` (71) · 4 × `32123` (14) · 4 × `42003` (0) · 4 × `2780` (0) · 4 × `3713` (4)
 
 ![MINDCUB3R · Home 31313 · 14](steps/mindcub3r-reference-14.png)
+
+![MINDCUB3R · Home 31313 · 14 +](steps/mindcub3r-reference-14-detail.png)
 
 ## 15 / 31
 
 [PDF 54–58](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=54)
 
-**EN** · For this proposed tray use two shorter 6L side rails to clear the 8L ends. Centre the sleeves. Put two upright links on either side of each sleeve. Lock the lower edges with paired 5s. Check the opposing rails are eight pitches apart.
+**EN** · Key the short sides to the outer blocks with red 2L axles. Put one bush between each pair and pass a 5L axle through all three. Bush both ends. Measure eight pitches between opposite shafts.
 
-**NB** · Bruk to kortere 6L-sideakslinger i dette forslaget så 8L-endene går fri. Sentrer hylsene. Sett to stående ledd på hver side av hver hylse. Lås underkantene med par av 5-bjelker. Kontroller åtte hullavstander mellom motstående stenger.
+**NB** · Sett de korte sidene på ytterblokkene med røde 2L-akslinger. Legg en bøssing mellom hvert par og skyv en 5L gjennom alle tre. Sett bøssinger på endene. Mål åtte hullavstander mellom motstående akslinger.
 
-**RU** · Здесь предложены боковые оси 6L, чтобы концы осей 8L оставались свободными. Выровняйте муфты по центру. Поставьте по два вертикальных звена с каждой стороны муфты и закрепите низ парами балок на 5. Между осями противоположных сторон восемь шагов.
+**RU** · Соедините короткие борта с крайними блоками красными осями 2L. Между каждой парой поставьте втулку и пропустите через все три детали ось 5L. Зафиксируйте концы втулками. Между противоположными осями восемь шагов.
 
-**DE** · Nimm hier versuchsweise zwei kürzere 6L-Seitenachsen, damit die 8L-Enden frei bleiben. Zentriere die Hülsen. Setze je zwei aufrechte Laschen auf beide Seiten jeder Hülse. Sichere die Unterkanten mit je zwei 5ern. Prüfe acht Lochabstände zwischen gegenüberliegenden Stangen.
+**DE** · Verbinde die kurzen Seiten mit roten 2L-Achsen an den äußeren Blöcken. Lege je eine Buchse dazwischen und schiebe eine 5L-Achse durch alle drei Teile. Sichere die Enden mit Buchsen. Prüfe acht Lochabstände zwischen gegenüberliegenden Achsen.
 
-2 × `3706` (0) · 2 × `6538` (4) · 8 × `60483` (0) · 8 × `2780` (0) · 4 × `43093` (1) · 4 × `32316` (0) · 4 × `42003` (4)
+2 × `32073` (71) · 6 × `3713` (4) · 4 × `42003` (0) · 4 × `32062` (4)
 
 ![MINDCUB3R · Home 31313 · 15](steps/mindcub3r-reference-15.png)
 
@@ -296,13 +298,13 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 60–63](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=60)
 
-**EN** · Start the fork separately. Make opposite cheeks, short bent ends inward. Insert the blue pins from the outside. Overlap the 11-hole tails by four holes, keeping both tails flush.
+**EN** · Build the two cheeks separately. Overlap each 11 and 7 by four holes. Push long blue pins through the first and third holes of the overlap. Leave one pitch projecting inward.
 
-**NB** · Start gaffelen separat. Lag to speilvendte sider med knekkene inn. Sett blå pinner inn utenfra. Overlapp 11-bjelkene med fire hull og rett inn endene.
+**NB** · Lag to sider hver for seg. La hver 11-er og 7-er overlappe fire hull. Før lange blå pinner gjennom første og tredje hull i skjøten med én hullavstand innover.
 
-**RU** · Соберите вилку отдельно. Короткие загибы направьте внутрь. Снаружи вставьте синие штифты. Наложите хвостовики на 11 с перекрытием в четыре отверстия. Выровняйте концы.
+**RU** · Соберите боковины по отдельности. Наложите балки на 11 и 7 с перекрытием в четыре отверстия. Вставьте длинные синие штифты в первое и третье, оставив по шагу внутри.
 
-**DE** · Baue die Gabel separat. Richte die kurzen Knicke nach innen. Setze die blauen Stifte von außen ein. Überlappe die 11er um vier Löcher. Richte beide Enden bündig aus.
+**DE** · Baue beide Seiten einzeln. Lege die 11er und 7er vier Löcher übereinander. Stecke lange blaue Stifte ins erste und dritte Loch der Überlappung. Lasse innen eine Lochbreite frei.
 
 2 × `32525` (4) · 2 × `32524` (0) · 4 × `6558` (1)
 
@@ -312,15 +314,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 64–67](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=64)
 
-**EN** · Join both sides with the 7-hole ties. Push the 15s onto the outer pins and add the short tip connectors. Count the same number of exposed holes on each side.
+**EN** · Press the 15s onto the inner ends and add the short doublers. Slide the 10L across the middle holes of both 15s. Fit half bushes outside and keep the arms parallel.
 
-**NB** · Bind sidene sammen med 7-bjelkene. Trykk 15-bjelkene på ytterpinnene og sett korte koblinger i spissene. Tell like mange frie hull på begge sider.
+**NB** · Trykk 15-erne på de indre endene og sett på de korte forsterkningene. Før 10L gjennom midthullet på begge 15-erne. Sett halvbøssinger utenpå og hold armene parallelle.
 
-**RU** · Свяжите стороны перемычками на 7. Насадите балки на 15 на внешние штифты и добавьте короткие наконечники. Сверьте число свободных отверстий по сторонам.
+**RU** · Насадите балки на 15 изнутри и добавьте короткие накладки. Проведите 10L через средние отверстия обеих балок на 15. Поставьте снаружи полувтулки. Проверьте параллельность.
 
-**DE** · Verbinde beide Seiten mit den 7ern. Drücke die 15er auf die äußeren Stifte und ergänze die kurzen Endverbinder. Zähle auf beiden Seiten gleich viele freie Löcher.
+**DE** · Drücke die 15er innen auf und füge die kurzen Verstärkungen an. Schiebe die 10L-Achse durch beide Mittellöcher der 15er. Setze außen Halbbuchsen auf und halte die Arme parallel.
 
-2 × `32278` (0) · 2 × `32316` (0) · 16 × `2780` (0) · 2 × `42003` (4) · 2 × `32524` (0) · 2 × `32316` (4)
+2 × `32278` (0) · 2 × `32523` (0) · 8 × `2780` (0) · 2 × `32123` (14) · 1 × `3737` (0)
 
 ![MINDCUB3R · Home 31313 · 18](steps/mindcub3r-reference-18.png)
 
@@ -330,33 +332,31 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 68–73](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=68)
 
-**EN** · Make the pressing bar. Sandwich the two hanging ends between 9s. Insert red stops from the front, then the axle and spacers below. Seat the bar squarely across the fork. Both stops must face the tray.
+**EN** · Pin an elbow to the last and third-last holes of each 15. Pass the second 10L across the penultimate holes below. Centre the sleeve between two bushes on each side. Secure the ends with half bushes.
 
-**NB** · Lag pressbøylen. Legg de hengende endene mellom to 9-bjelker. Sett inn røde stoppere forfra, så aksling og avstandsstykker under. Fest bøylen på tvers med begge stoppere mot brettet.
+**NB** · Fest en vinkel i siste og tredje siste hull i hver 15-er. Før den andre 10L gjennom de nest nederste hullene. Sentrer hylsen med to bøssinger på hver side. Lås endene med halvbøssinger.
 
-**RU** · Соберите прижим. Зажмите подвесы между балками на 9. Вставьте красные упоры спереди, ниже ось с втулками. Закрепите поперёк вилки. Оба упора обращены к лотку.
+**RU** · Прикрепите уголки к последним и третьим с конца отверстиям балок на 15. Через вторые снизу отверстия проведите вторую ось 10L. По сторонам муфты поставьте по две втулки. На концах поставьте полувтулки.
 
-**DE** · Baue den Druckbügel. Lege die Hänger zwischen zwei 9er. Stecke rote Anschläge von vorn, dann Achse und Hülsen unten ein. Setze den Bügel quer ein. Beide Anschläge zeigen zum Teller.
+**DE** · Stecke die Winkel am letzten und drittletzten Loch der 15er fest. Schiebe die zweite 10L-Achse durch die vorletzten Löcher unten. Setze je zwei Buchsen neben die mittlere Hülse. Sichere außen mit Halbbuchsen.
 
-2 × `40490` (0) · 2 × `32316` (0) · 6 × `2780` (0) · 2 × `6558` (1) · 2 × `32054` (4) · 2 × `32523` (4) · 1 × `3707` (0) · 1 × `6538` (4) · 2 × `3713` (0)
+2 × `32526` (0) · 4 × `2780` (0) · 2 × `32123` (14) · 4 × `3713` (0) · 1 × `3737` (0) · 1 × `6538` (4)
 
 ![MINDCUB3R · Home 31313 · 19](steps/mindcub3r-reference-19.png)
-
-![MINDCUB3R · Home 31313 · 19 +](steps/mindcub3r-reference-19-detail.png)
 
 ## 20 / 31
 
 [PDF 74–80](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=74)
 
-**EN** · Assemble the return yoke from the bottom axle up. Put the two black angles between the bushes. Insert the upper pins last. This proposed linkage should fold without twisting the two arms.
+**EN** · Put a 7 inside each long arm, one hole past the cross shaft. Join the lower ends to two parallel cranks. Pass a 7L axle through the right ends of the two base rails and fit the cranks outside.
 
-**NB** · Bygg returbøylen fra den nedre akslingen. Legg de svarte vinklene mellom bøssingene. Sett inn toppinnene sist. Prøv at det foreslåtte leddet foldes uten å vri armene.
+**NB** · Fest en 7-er innenfor hver lang arm ett hull etter tverrakslingen. Koble nedre ender til to parallelle veiver. Før en 7L gjennom høyre ende av begge grunnskinnene og sett veivene utenpå.
 
-**RU** · Соберите обратную тягу с нижней оси. Между втулками поместите два чёрных уголка. Верхние штифты вставьте последними. Проверьте, что предложенная тяга складывается без перекоса.
+**RU** · Закрепите изнутри по балке на 7 через отверстие сразу после поперечной оси. Подсоедините снизу параллельные кривошипы. Проденьте 7L через правые концы реек основания и насадите кривошипы снаружи.
 
-**DE** · Baue den Rückführbügel von der unteren Achse aus. Setze beide schwarzen Winkel zwischen die Buchsen. Stecke die oberen Stifte zuletzt ein. Prüfe, ob die vorgeschlagene Kopplung ohne Verwindung einklappt.
+**DE** · Setze je einen 7er innen ein Loch hinter der Querachse ein. Verbinde die unteren Enden mit zwei parallelen Kurbeln. Führe eine 7L-Achse durch die rechten Enden beider Grundschienen. Stecke die Kurbeln außen auf.
 
-2 × `32524` (0) · 2 × `2780` (0) · 1 × `3707` (0) · 2 × `32123` (14) · 2 × `32526` (0)
+2 × `32524` (0) · 2 × `32184` (0) · 2 × `3673` (71) · 2 × `43093` (1) · 1 × `44294` (71)
 
 ![MINDCUB3R · Home 31313 · 20](steps/mindcub3r-reference-20.png)
 
@@ -366,15 +366,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 81–83](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=81)
 
-**EN** · Lower the fork over A. Feed the pivot axles from the outside and pin the fairings on with their narrow ends down. The crank angle is inferred. Move by hand and stop at any contact with the brick.
+**EN** · Line up the fifth holes of the 11s with the left base pivots. Fit the 12L axle and half bushes. Pin each free rod end to hole 2 of its 11. Add the panels. Move by hand and stop at first contact.
 
-**NB** · Senk gaffelen over A. Før akslingene inn utenfra og fest panelene med spissene ned. Veivvinkelen er anslått. Beveg for hånd og stopp ved kontakt med EV3.
+**NB** · Rett inn femte hull på 11-erne med venstre lagerhull. Sett i 12L og halvbøssinger. Fest hver fri stangende i hull 2 på sin 11-er. Sett på panelene. Beveg for hånd til første kontakt.
 
-**RU** · Опустите вилку над A. Введите оси снаружи и закрепите панели узкими концами вниз. Угол кривошипа предположительный. Двигайте рукой до первого касания блока.
+**RU** · Совместите пятые отверстия балок на 11 с левыми опорами. Вставьте ось 12L и полувтулки. Закрепите концы тяг во вторых отверстиях балок на 11. Поставьте панели. Двигайте рукой до первого касания.
 
-**DE** · Senke die Gabel über A. Schiebe die Achsen von außen ein. Befestige die Verkleidung mit Spitzen nach unten. Der Kurbelwinkel ist geschätzt. Bewege von Hand und stoppe bei Kontakt mit dem Stein.
+**DE** · Richte die fünften Löcher der 11er an den linken Lagern aus. Setze die 12L-Achse mit Halbbuchsen ein. Befestige jede freie Stange am zweiten Loch ihres 11ers. Bringe die Blenden an. Bewege von Hand bis zur ersten Berührung.
 
-2 × `4519` (71) · 2 × `48989` (71) · 1 × `64681` (15) · 1 × `64391` (15) · 4 × `2780` (0) · 1 × `64393` (15) · 1 × `64683` (15)
+1 × `3708` (0) · 2 × `32123` (14) · 2 × `3673` (71) · 1 × `64681` (15) · 6 × `2780` (0) · 2 × `32523` (0) · 1 × `64391` (15) · 4 × `6558` (1) · 1 × `64393` (15) · 1 × `64683` (15)
 
 ![MINDCUB3R · Home 31313 · 21](steps/mindcub3r-reference-21.png)
 
@@ -384,31 +384,33 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 84–86](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=84)
 
-**EN** · Stand one H frame upright. Pin C to the inside, socket down. Put a 3L shaft and the tan bevel on the upward output. Check the small gear turns without touching the frame.
+**EN** · Point C up with the lugs inside the H. Pin the second row from the bottom. Pass the 6L through the last row, one hole out to the left. Face the tan teeth up on the 3L. Leave about one pitch above C.
 
-**NB** · Reis én H-ramme. Fest C på innsiden med kontakten ned. Sett en 3L-aksling og det lyse vinkelhjulet på utgangen øverst. Sjekk at hjulet går fritt.
+**NB** · Vend C opp med festene i H-en. Fest andre rad nedenfra. Skyv 6L gjennom nederste rad med én hullavstand fri til venstre. Sett det lyse hjulet med tennene opp på 3L omtrent én hullavstand over C.
 
-**RU** · Поставьте Н-раму вертикально. Закрепите C изнутри гнездом вниз. На верхний выход поставьте ось 3L и бежевую коническую шестерню. Проверьте зазор до рамы.
+**RU** · Направьте C вверх, ушки внутри Н-рамки. Вставьте штифты во второй ряд снизу, ось 6L в нижний с выступом на шаг слева. Поставьте бежевую шестерню зубьями вверх на 3L примерно на шаг выше C.
 
-**DE** · Stelle einen H-Rahmen auf. Befestige C innen mit der Buchse unten. Stecke eine 3L-Achse und das beige Kegelrad oben auf. Prüfe den Abstand zum Rahmen.
+**DE** · Richte C nach oben mit den Laschen im H. Setze die Stifte in die zweite Reihe von unten, die 6L-Achse unten mit einem Loch Überstand links. Stecke das beige Rad mit den Zähnen nach oben etwa einen Lochabstand über C auf die 3L-Achse.
 
-1 × `64178` (71) · 1 × `99455` (15) · 2 × `2780` (0) · 1 × `4519` (71) · 1 × `6589` (19)
+1 × `64178` (71) · 1 × `99455` (15) · 1 × `3706` (0) · 2 × `2780` (0) · 1 × `4519` (71) · 1 × `6589` (19)
 
 ![MINDCUB3R · Home 31313 · 22](steps/mindcub3r-reference-22.png)
+
+![MINDCUB3R · Home 31313 · 22 +](steps/mindcub3r-reference-22-detail.png)
 
 ## 23 / 31
 
 [PDF 87–91](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=87)
 
-**EN** · Mirror the H frame. Insert the 36-tooth wheel between the frames before closing them. Run the 7L axle horizontally through the bearing links. Check the proposed bevel mesh by hand before fitting the crank.
+**EN** · Hang the blocks between bushes. Slide the 7L shaft through the front bearing, 36T wheel, two bushes and rear bearing. Mesh teeth with valleys. Set both cranks two pitches right, slightly down. Turn by hand.
 
-**NB** · Speilvend H-rammen. Legg 36-tannshjulet mellom rammene før de lukkes. Før 7L-akslingen vannrett gjennom lagerleddene. Kontroller inngrepet for hånd før du monterer sveiven.
+**NB** · Heng blokkene mellom bøssinger. Før 7L gjennom fremre lager, 36-hjul, to bøssinger og bakre lager. Før tennene i mellomrommene. Rett begge veivene to hull mot høyre og litt ned. Drei for hånd.
 
-**RU** · Установите вторую Н-раму зеркально. До закрытия поместите между рамами колесо на 36 зубьев. Проденьте ось 7L горизонтально через опоры. Проверьте предполагаемое зацепление до установки кривошипа.
+**RU** · Подвесьте опоры между втулками. Проведите 7L через переднюю опору, колесо 36T, две втулки и заднюю опору. Совместите зубья с впадинами. Направьте кривошипы на два шага вправо и чуть вниз. Проверните вручную.
 
-**DE** · Spiegele den H-Rahmen. Setze das 36er-Rad vor dem Schließen zwischen die Rahmen. Schiebe die 7L-Achse waagerecht durch die Lager. Prüfe den vorgeschlagenen Eingriff vor der Kurbelmontage.
+**DE** · Hänge die Lagerblöcke zwischen Buchsen. Führe die 7L-Achse durch vorderes Lager, 36er-Rad, zwei Buchsen und hinteres Lager. Richte die Zähne auf die Lücken aus. Stelle beide Kurbeln zwei Löcher nach rechts und leicht nach unten. Prüfe von Hand.
 
-1 × `64178` (71) · 4 × `2780` (0) · 2 × `32523` (4) · 1 × `48989` (71) · 1 × `32498` (0) · 1 × `44294` (71) · 2 × `32184` (4)
+1 × `64178` (71) · 1 × `32498` (0) · 6 × `3713` (4) · 1 × `44294` (71) · 2 × `32073` (71) · 2 × `42003` (4) · 2 × `32184` (4)
 
 ![MINDCUB3R · Home 31313 · 23](steps/mindcub3r-reference-23.png)
 
@@ -418,33 +420,31 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 92–94](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=92)
 
-**EN** · Pin the first two 13s outside the uprights. Build the sensor bridge with the bends facing each other. Feed its axle through the centre of the colour sensor tab. Aim the window down, socket up.
+**EN** · Join the two bent beams with their long ends facing left. Key the colour sensor to those ends with a 3L axle. The window looks straight down. Overlap the L and straight rails with their end holes four pitches apart. Add the two inner rockers between matching end holes.
 
-**NB** · Fest de to første 13-bjelkene på utsiden. Bygg sensorbroen med knekkene mot hverandre. Før akslingen gjennom midten av fargesensorens feste. Vindu ned, kontakt opp.
+**NB** · Vend de lange endene av vinkelbjelkene mot venstre. Fest fargesensoren der med 3L-akslingen og vinduet ned. Legg L-bjelkene og de rette skinnene sammen med fire hullavstander mellom endehullene. Sett de to innerste armene mellom tilsvarende hull.
 
-**RU** · Снаружи установите первые две балки на 13. Соберите мостик загибами навстречу. Проденьте ось через центр крепления датчика цвета. Окно вниз, гнездо вверх.
+**RU** · Разверните длинные плечи угловых балок влево. Закрепите там датчик цвета осью 3L окном вниз. Наложите Г-образные балки на прямые, между крайними отверстиями четыре шага. Поставьте пару внутренних рычагов между соответствующими отверстиями.
 
-**DE** · Stecke die ersten beiden 13er außen an die Stützen. Baue die Sensorbrücke mit den Knicken zueinander. Schiebe die Achse durch die Mitte der Farbsensorlasche. Fenster unten, Buchse oben.
+**DE** · Richte die langen Schenkel nach links. Befestige den Farbsensor mit der 3L-Achse am Ende, Fenster nach unten. Lege die L-Träger und die geraden Schienen übereinander, vier Lochabstände zwischen den Enden. Die beiden inneren Arme verbinden die entsprechenden Endlöcher.
 
-2 × `41239` (0) · 2 × `2780` (0) · 2 × `32009` (0) · 1 × `95650` (15) · 1 × `4519` (71)
+4 × `32316` (0) · 2 × `41239` (0) · 2 × `32009` (0) · 2 × `32526` (0) · 6 × `2780` (0) · 1 × `3737` (0) · 2 × `32123` (14) · 1 × `95650` (15) · 1 × `4519` (71)
 
 ![MINDCUB3R · Home 31313 · 24](steps/mindcub3r-reference-24.png)
-
-![MINDCUB3R · Home 31313 · 24 +](steps/mindcub3r-reference-24-detail.png)
 
 ## 25 / 31
 
 [PDF 95–97](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=95)
 
-**EN** · Close the parallelogram with the second pair of 13s. Feed pivots inwards through the ends. Match both crank links. Sweep the head by hand. The lens must stay horizontal and the links clear the gear.
+**EN** · Fit the second 13s parallel to the first pair. In this linkage, take hole 4 from the foot of each inner arm to hole 1 of a 5. Join hole 4 of that 5 to the crank with the 3L shaft and a bush in between. Keep the fifth hole free. Swing both sides together. The sensor must stay level.
 
-**NB** · Lukk parallellogrammet med det andre paret 13-bjelker. Sett leddpinner innover gjennom endene. Still veivene likt. Beveg hodet for hånd. Linsen skal ligge vannrett og leddene gå klar av tannhjulet.
+**NB** · Monter neste par 13-ere parallelt. Forbind hull 4 fra foten på hver indre arm med hull 1 i en 5-er. Fest hull 4 på 5-eren til veiven med 3L-aksling og en bøssing imellom. La hull 5 stå fritt. Beveg begge sider sammen. Sensoren skal være vannrett.
 
-**RU** · Замкните параллелограмм второй парой балок на 13. Вставьте шарниры снаружи через концы. Выровняйте кривошипы. Вручную проверьте горизонтальность окна и зазор до колеса.
+**RU** · Установите вторую пару балок 13 параллельно первой. Соедините отверстие 4 от низа каждого внутреннего рычага с первым отверстием балки 5. Из отверстия 4 балки 5 проведите ось 3L через втулку в кривошип. Отверстие 5 свободно. Поверните обе стороны вместе. Датчик остаётся горизонтальным.
 
-**DE** · Schließe das Parallelogramm mit den übrigen 13ern. Stecke die Gelenke von außen ein. Stelle beide Kurbeln gleich. Prüfe von Hand, ob die Linse waagerecht bleibt und die Streben am Zahnrad vorbeilaufen.
+**DE** · Setze das zweite Paar 13er parallel zum ersten. Verbinde Loch 4 von unten am inneren Arm mit Loch 1 eines 5ers. Verbinde Loch 4 des 5ers über eine Buchse mit der Kurbel durch die 3L-Achse. Loch 5 bleibt frei. Bewege beide Seiten zusammen. Der Sensor bleibt waagerecht.
 
-2 × `41239` (0) · 4 × `2780` (0) · 2 × `32524` (0) · 2 × `6558` (1) · 2 × `32316` (0) · 2 × `43093` (1)
+2 × `41239` (0) · 4 × `32556` (71) · 2 × `32316` (0) · 2 × `3673` (71) · 2 × `4519` (71) · 2 × `3713` (4)
 
 ![MINDCUB3R · Home 31313 · 25](steps/mindcub3r-reference-25.png)
 
@@ -454,15 +454,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 98](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=98)
 
-**EN** · Offer the tower to the right-hand bracket. Slide the 5L cross axle in from the front. Check the proposed attachment at both lower corners. Move the head away from the tray for loading.
+**EN** · Fit the lower brace to the projecting 6L. Pin the bridge above the end of the right rail. Lock its blocks with a blue pin and feed the 10L through both inner rocker feet. Fit half bushes. Park the sensor to the right.
 
-**NB** · Sett tårnet mot festet til høyre. Før 5L-akslingen inn forfra. Kontroller de foreslåtte festene i begge nedre hjørner. Flytt hodet bort fra brettet før innlasting.
+**NB** · Sett nedre støtte på 6L-enden. Fest broen over enden av høyre skinne. Lås blokkene med en blå pinne og før 10L gjennom begge indre armføtter. Lås med halvbøssinger. Parker sensoren til høyre.
 
-**RU** · Подведите башню к правой опоре. Вставьте ось 5L спереди. Проверьте предложенные нижние крепления с обеих сторон. Отведите головку от лотка перед загрузкой.
+**RU** · Наденьте распорку на конец 6L. Закрепите мост над концом правой рейки. Соедините блоки синим штифтом. Проведите 10L через низ обеих внутренних стоек и поставьте полувтулки. Отведите датчик вправо.
 
-**DE** · Setze den Turm rechts an. Schiebe die 5L-Achse von vorn ein. Prüfe beide vorgeschlagenen unteren Eckbefestigungen. Schwenke den Kopf vor dem Einsetzen vom Teller weg.
+**DE** · Setze die untere Strebe auf den 6L-Überstand. Befestige die Brücke über dem Ende der rechten Schiene. Verbinde die Blöcke mit einem blauen Stift. Stecke die 10L-Achse durch die inneren Armfüße und sichere sie mit Halbbuchsen. Parke den Sensor rechts.
 
-1 × `32073` (71) · 2 × `32523` (0) · 2 × `32054` (4) · 1 × `6558` (1)
+2 × `42003` (4) · 2 × `43093` (1) · 2 × `32123` (14) · 1 × `3737` (0) · 2 × `6558` (1) · 3 × `32523` (0) · 2 × `2780` (0)
 
 ![MINDCUB3R · Home 31313 · 26](steps/mindcub3r-reference-26.png)
 
@@ -488,17 +488,19 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 105–109](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=105)
 
-**EN** · Build the lower mask on a 5L axle. Clip it below the IR window, then add the two bent struts from behind. Check the struts lean towards the tray and the window stays open.
+**EN** · Pass a 7L axle through both black struts and the lower sensor lug. Fit the short front mask on a 3L. Check the dark window faces the tray.
 
-**NB** · Bygg underdelen på en 5L-aksling. Fest under IR-vinduet. Legg til de to knekkbjelkene bakfra. De skal helle mot brettet og la vinduet være fritt.
+**NB** · Skyv en 7L-aksling gjennom begge svarte støtter og nedre sensorfeste. Sett den korte fronten på en 3L. Sjekk at det mørke vinduet vender mot brettet.
 
-**RU** · Соберите нижнюю часть на оси 5L. Закрепите под ИК-окном, затем поставьте сзади две изогнутые стойки. Наклоните их к лотку, оставив окно открытым.
+**RU** · Проденьте ось 7L через чёрные стойки и нижнюю проушину датчика. Поставьте короткую маску на 3L. Проверьте, что тёмное окно смотрит на лоток.
 
-**DE** · Baue die Unterseite auf einer 5L-Achse. Befestige sie unter dem IR-Fenster und setze hinten zwei geknickte Streben an. Sie neigen sich zum Teller. Das Fenster bleibt frei.
+**DE** · Führe eine 7L-Achse durch beide schwarzen Stützen und die untere Sensorlasche. Setze die kurze Front auf eine 3L-Achse. Das dunkle Fenster zeigt zum Teller.
 
-1 × `32073` (71) · 1 × `32523` (4) · 2 × `32009` (0) · 2 × `60483` (4)
+1 × `44294` (71) · 1 × `4519` (71) · 1 × `32523` (4) · 2 × `32009` (0) · 2 × `60483` (4)
 
 ![MINDCUB3R · Home 31313 · 28](steps/mindcub3r-reference-28.png)
+
+![MINDCUB3R · Home 31313 · 28 +](steps/mindcub3r-reference-28-detail.png)
 
 ## 29 / 31
 
@@ -520,15 +522,15 @@ David Gilday · [Original](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) �
 
 [PDF 111–113](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf#page=111)
 
-**EN** · Fit the two 5s behind the rail, posts six pitches apart. The proposed setback adds three pitches behind the tray. Check a 56 mm cube with the fork parked. Run the 35 cm distance lead underneath. Leave a loop in the 50 cm colour lead outside the moving arms. Check both sight lines with the tray empty.
+**EN** · Fit the two 7s six pitches apart behind the bed. Seat the left 5 under the splice on the projecting blue pin. Clip the uprights onto both blocks. With the fork raised, check a 56 mm gauge. Route the 35 cm lead below, leave the 50 cm loop outside the scanner arms.
 
-**NB** · Fest to 5-ere bak bjelken, stolper seks hullavstander fra hverandre. Forslaget flytter hodet tre hull bakover. Prøv en kube på 56 mm med gaffelen oppe. Legg avstandskabelen på 35 cm under. La fargekabelen på 50 cm ha en løkke utenfor armene. Sjekk siktlinjene med tomt brett.
+**NB** · Legg de to 7-erne seks hullavstander fra hverandre bak rammen. Fest venstre 5-er under skjøten på den blå pinnen. Fest stolpene på begge blokkene. Løft gaffelen og prøv en kube på 56 mm. Før 35 cm under, la løkken på 50 cm ligge utenfor skanneren.
 
-**RU** · Закрепите две балки 5 за рельсом, между стойками шесть шагов. Головка смещена назад на три шага. Примерьте кубик 56 мм с поднятой вилкой. Снизу проложите провод дальномера 35 см. Оставьте петлю провода цвета 50 см снаружи рычагов. Проверьте обзор обоих датчиков.
+**RU** · Установите две балки на 7 сзади с интервалом в шесть шагов. Под стыком слева закрепите балку на 5 на выступающем синем штифте. Установите стойки на блоки. Поднимите вилку и проверьте куб 56 мм. Кабель 35 см проложите снизу, петлю 50 см оставьте снаружи сканера.
 
-**DE** · Setze zwei 5er hinter die Schiene, Pfosten sechs Lochabstände auseinander. Der Kopf ist probeweise drei Löcher nach hinten versetzt. Prüfe mit einem 56-mm-Würfel bei gehobener Gabel. Führe das 35-cm-Abstandskabel unten durch. Lasse im 50-cm-Farbkabel außen eine Schlaufe. Prüfe beide Sichtlinien bei leerem Teller.
+**DE** · Setze beide 7er hinten mit sechs Lochabständen ein. Stecke den linken 5er unter der Verbindung auf den blauen Stift. Befestige die Stützen an den Blöcken. Prüfe bei angehobener Gabel einen 56-mm-Würfel. Führe das 35-cm-Kabel unten und die 50-cm-Schlaufe außen um den Scanner.
 
-2 × `32316` (0) · 2 × `48989` (71) · 10 × `2780` (0) · 2 × `32524` (0) · 2 × `32062` (4)
+4 × `32524` (0) · 1 × `32316` (0) · 10 × `2780` (0) · 2 × `42003` (4) · 2 × `43093` (1) · 2 × `32062` (4)
 
 ![MINDCUB3R · Home 31313 · 30](steps/mindcub3r-reference-30.png)
 
