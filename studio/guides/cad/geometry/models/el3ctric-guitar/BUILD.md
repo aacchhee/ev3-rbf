@@ -1,6 +1,6 @@
 # EL3CTRIC GUITAR
 
-Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [LDraw](model.ldr) · [× 224](INVENTORY.md) · [Notes](AUDIT.md)
+Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf) · [LDraw](model.ldr) · [× 223](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -82,15 +82,15 @@ Daniele Benedettelli · [Original](https://www.lego.com/cdn/product-assets/produ
 
 [pp. 11–12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf#page=11)
 
-**EN** · Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 1 and 3, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
+**EN** · Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 3 and 5, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
 
-**NB** · Reis fem 5L på kant. Forbind parene med grå blokker i hull 1 og 3, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.
+**NB** · Reis fem 5L på kant. Forbind parene med grå blokker i hull 3 og 5, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.
 
-**RU** · Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 1 и 3, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.
+**RU** · Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 3 и 5, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.
 
-**DE** · Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 1 und 3, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.
+**DE** · Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 3 und 5, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.
 
-5 × `32316` (0) · 3 × `48989` (71) · 2 × `6558` (1) · 1 × `95648` (71) · 4 × `2780` (0)
+5 × `32316` (0) · 3 × `48989` (71) · 2 × `6558` (1) · 1 × `95648` (71) · 3 × `2780` (0)
 
 ![EL3CTRIC GUITAR · 5](steps/el3ctric-guitar-reference-05.png)
 

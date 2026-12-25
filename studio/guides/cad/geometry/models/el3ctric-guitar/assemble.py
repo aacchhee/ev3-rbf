@@ -100,19 +100,19 @@ for s in both:
     p(62462, 71, -2, 6.5, s*6, V)
 
 step('pp. 11–12',
-     'Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 1 and 3, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.',
-     'Reis fem 5L på kant. Forbind parene med grå blokker i hull 1 og 3, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.',
-     'Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 1 и 3, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.',
-     'Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 1 und 3, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.', side, 5)
+     'Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 3 and 5, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.',
+     'Reis fem 5L på kant. Forbind parene med grå blokker i hull 3 og 5, deretter 2 og 4, så 1 og 3. La siste par stå åpent. Før blå pinner gjennom 3 og 5 og lukk om trykksensorens flik med knappen opp.',
+     'Поставьте пять балок 5L на ребро. Серые блоки вставляйте поочерёдно в отверстия 3 и 5, 2 и 4, затем 1 и 3. Оставьте последнюю пару открытой. Пропустите синие штифты в 3 и 5 и зажмите лапку датчика кнопкой вверх.',
+     'Fünf 5L hochkant stellen. Paare mit grauen Blöcken in Loch 3 und 5, dann 2 und 4, dann 1 und 3 verbinden. Letztes Paar offen lassen. Blaue Stifte durch 3 und 5 schieben und die Sensorlasche mit Knopf oben einschließen.', side, 5)
 for z in (-4,-2,0,2,4):
     p(32316, 0, 5, 2, z, 'xZy')
 for z in (-3,-1,1):
-    p(48989, 71, 5, 2 if z == -1 else 1, z)
+    p(48989, 71, 5, {-3:3, -1:2, 1:1}[z], z)
 for y in (2,4):
     p(6558, 1, 5, y, 3, W)
 p(95648, 71, 5, 3, 3, 'ZXy')
 for z in (-4,4):
-    for y in (0,2):
+    for y in ((0,) if z<0 else (0,1)):
         pin(4.5,y,z)
 
 step('pp. 13–14',
@@ -126,7 +126,7 @@ for z in (0,2):
     p(32184, 4, 6, -1.5, z, 'zxy')
 p(32073, 71, 5, -1.5, 2, W)
 p(6628, 0, 6, -1.5, 2.5, W)
-p(6628, 0, 5.5, 4, 4)
+p(6628, 0, 5.5, 3, 4)
 
 step('pp. 15–16',
      'Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.',

@@ -1,8 +1,8 @@
-# EL3CTRIC GUITAR · 224
+# EL3CTRIC GUITAR · 223
 
 LDraw ID | Colour / Farge / Цвет / Farbe | × | LDraw
 ---|---|---:|---
-`2780` | 0 | 52 | Technic Pin with Friction and Slots
+`2780` | 0 | 51 | Technic Pin with Friction and Slots
 `32009` | 0 | 6 | Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double
 `32062` | 4 | 4 | Technic Axle  2 Notched
 `32073` | 71 | 3 | Technic Axle  5

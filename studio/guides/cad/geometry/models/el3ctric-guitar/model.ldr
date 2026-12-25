@@ -55,22 +55,21 @@
 1 1 -40 120 120 0 -1 0 1 0 0 0 0 1 6558.dat
 1 71 -40 130 120 0 -1 0 1 0 0 0 0 1 62462.dat
 0 STEP
-0 // Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 1 and 3, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
+0 // Stand five 5L beams on edge. Couple consecutive pairs with the grey blocks in holes 3 and 5, then 2 and 4, then 1 and 3. Leave the final pair open. Push blue pins through holes 3 and 5 and close around the touch tab with the button up.
 1 0 100 40 -80 1 0 0 0 0 1 0 -1 0 32316.dat
 1 0 100 40 -40 1 0 0 0 0 1 0 -1 0 32316.dat
 1 0 100 40 0 1 0 0 0 0 1 0 -1 0 32316.dat
 1 0 100 40 40 1 0 0 0 0 1 0 -1 0 32316.dat
 1 0 100 40 80 1 0 0 0 0 1 0 -1 0 32316.dat
-1 71 100 20 -60 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 100 60 -60 1 0 0 0 1 0 0 0 1 48989.dat
 1 71 100 40 -20 1 0 0 0 1 0 0 0 1 48989.dat
 1 71 100 20 20 1 0 0 0 1 0 0 0 1 48989.dat
 1 1 100 40 60 0 1 0 0 0 1 1 0 0 6558.dat
 1 1 100 80 60 0 1 0 0 0 1 1 0 0 6558.dat
 1 71 100 60 60 0 -1 0 0 0 1 -1 0 0 95648.dat
 1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // Pass the stopped axle through the pulley and link. Fit a ball pin at the outer hole and a return anchor below. Loop the red band between them. Clip the bank onto EV3 at the two outer side rows. Check the wheel releases the button.
 1 0 140 -20 20 1 0 0 0 1 0 0 0 1 4185a.dat
@@ -79,7 +78,7 @@
 1 4 120 -30 40 0 1 0 0 0 1 1 0 0 32184.dat
 1 71 100 -30 40 0 1 0 0 0 1 1 0 0 32073.dat
 1 0 120 -30 50 0 1 0 0 0 1 1 0 0 6628.dat
-1 0 110 80 80 1 0 0 0 1 0 0 0 1 6628.dat
+1 0 110 60 80 1 0 0 0 1 0 0 0 1 6628.dat
 0 STEP
 0 // Hold a 5×7 frame upright, long edge horizontal. Insert four pins in the end pairs. Join the motor by its lower tab with the output pointing out. Add red blocks at the corners and a black 2×4 under the face. Leave the output cross open.
 1 71 180 40 0 0 1 0 1 0 0 0 0 -1 64179.dat
