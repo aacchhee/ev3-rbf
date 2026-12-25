@@ -19,7 +19,7 @@ The page numbers below count the cover as page 1. The diagrams link to the corre
 
 ## Scope and reproduction
 
-This is the separate controller, built without the aircraft. The 51 placements reproduce the illustrated neutral position. Cable routing is omitted. The partly hidden pin depth behind the motor, slope registration on the end brackets and crank angle are inferred from the views. Check the two stand corners and clearance of the motor arm before use. The pose is a static reconstruction, without a stability or switch-travel test.
+This is the separate controller, built without the aircraft. PDF page 5 shows the two pegs in the lower sloping beam and the other two pegs in the long crossbar. The corrected corners follow those two axes and the crossbar follows their transverse pegs. Pages 10 and 11 show the 3L axle seated in the motor's output. Its exact depth is inferred from a one-stud engagement in the measured hub bore. Page 20 shows the 5L lever axle passing through the grey transverse eye and its two bushes. The checker approximates the double pin by a line across its hollow eye, so the sole named exception covers that pair. The 51 placements pass the checker with zero faults. Cable routing, dynamic clearance and switch travel still require physical verification.
 
 Run `python assemble.py` in this folder with Python 3.10 or later to regenerate [model.ldr](model.ldr) and check the page and viewpoint for each stage against [steps.json](steps.json). A hole pitch is 20 LDraw units. The first group starts the build and each subsequent `0 STEP` adds parts to it. Use the LDraw parts library for display. The model contains placements, not part geometry.
 

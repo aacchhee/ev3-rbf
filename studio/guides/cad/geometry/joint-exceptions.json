@@ -70,5 +70,11 @@
     "finding": "solid-plastic",
     "placements": [181, 180],
     "reason": "PDF page 48 calls for a second copy of the foot bar shown on page 46. Its 3L axle runs through the perpendicular eye of 15100. The checker extends the pin axis across the eye."
+  },
+  {
+    "model": "quadcopter/controller/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [43, 44],
+    "reason": "PDF page 20 puts the 5L axle coaxially through the transverse eye of 87082, with one bush on each side. The bounding pin axis crosses the empty eye."
   }
 ]

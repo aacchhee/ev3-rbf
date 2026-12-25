@@ -48,6 +48,7 @@ steps = []
 deck = [1, -.55, -.6]
 back = [-1, -.5, .53]
 slope = -36.86989765  # 3:4:5 triangle of the bent braces
+stand_pin_angle = slope + 90
 
 
 def brace(s):
@@ -67,9 +68,11 @@ for y in (20, 40):
     part(2780, black, 90, y, 80)
 
 stage(6, 'Crossbar and opposite stand.', [-1, .7, -.58])
-part(41239, grey, 0, 252, 36, tilt('Zyx', slope))
+# PDF page 5 shows each connector's outward pegs going into the last and
+# third-from-last holes of the sloped beam. Its other two pegs fit the crossbar.
+part(41239, grey, 0, 248, 64, tilt('Zyx', stand_pin_angle))
 for s in (1, -1):
-    part(55615, grey, s*100, 236, 48, tilt('zyX' if s == 1 else 'Zyx', slope))
+    part(55615, grey, s*100, 236, 48, tilt('zyX' if s == 1 else 'Zyx', stand_pin_angle))
 brace(-1)
 
 stage(9, 'Motor and remaining upright.', back)
@@ -78,7 +81,7 @@ part(32525, grey, -120, 120, 80, 'zxy')
 part(2780, black, -90, 20, 80)
 part(6558, blue, -120, 60, 80)
 stage(11, 'Motor crank.', back)
-part(4519, grey, -120, -1, 40, 'yXz')
+part(4519, grey, -120, -20, 40, 'yXz')
 part(32184, dark, -120, -20, 60, 'yzx')
 part(4519, grey, -120, -40, 80, 'yXz')
 part(32184, dark, -120, -60, 100, 'yzx')

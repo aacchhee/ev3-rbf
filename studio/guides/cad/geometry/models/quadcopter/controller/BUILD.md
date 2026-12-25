@@ -30,13 +30,13 @@ Sanjay Seshan & Arvind Seshan · [PDF](https://ev3lessons.com/RobotDesigns/instr
 
 ## 2 / 8
 
-**EN** · Fit the crossbar with two corner pieces. Mirror the bent brace and sloping beam.
+**EN** · Join the sloping beams with the 13-hole crossbar and two grey corner connectors. On each slope, use the last hole and the third hole from the lower end.
 
-**NB** · Fest tverrbjelken med to hjørnestykker. Speil den vinklede og den skrå bjelken.
+**NB** · Koble skråbjelkene sammen med tverrbjelken med 13 hull og to grå hjørnekoblinger. På hver skråbjelke bruker du det nederste og det tredje hullet nedenfra.
 
-**RU** · Соедините поперечину с двумя уголками. Зеркально повторите изогнутую и наклонную балки.
+**RU** · Соедините наклонные балки поперечиной на 13 отверстий и двумя серыми уголками. На каждой наклонной балке используйте последнее и третье отверстия от нижнего края.
 
-**DE** · Befestige den Querbalken mit zwei Eckstücken. Spiegle den Winkelbalken und den schrägen Balken.
+**DE** · Verbinde die schrägen Balken mit dem 13-Loch-Querbalken und zwei grauen Eckverbindern. Verwende an jedem schrägen Balken das letzte und das drittletzte Loch vom unteren Ende.
 
 1 × `41239` · 2 × `55615` · 1 × `32271` · 2 × `43093` · 2 × `2780` · 1 × `32525`
 
@@ -62,13 +62,13 @@ Sanjay Seshan & Arvind Seshan · [PDF](https://ev3lessons.com/RobotDesigns/instr
 
 ## 4 / 8
 
-**EN** · Stack the crank arms on the short axles.
+**EN** · Seat the first grey 3L axle in the red motor hub and fit the lower crank block. Use the second axle to join the outer holes of the two staggered blocks.
 
-**NB** · Sett sveivarmene på de korte akslingene.
+**NB** · Sett den første grå 3L-akselen i det røde motornavet, og monter den nedre sveivklossen. Bruk den andre akselen til å koble de ytterste hullene i de to forskjøvede klossene.
 
-**RU** · Наденьте рычаги рукоятки на короткие оси.
+**RU** · Вставьте первую серую ось 3L в красную ступицу мотора и поставьте нижний блок рукоятки. Второй осью соедините крайние отверстия двух смещённых блоков.
 
-**DE** · Stecke die Kurbelarme auf die kurzen Achsen.
+**DE** · Setze die erste graue 3L-Achse in die rote Motornabe und montiere den unteren Kurbelblock. Verbinde mit der zweiten Achse die äußeren Löcher der beiden versetzten Blöcke.
 
 2 × `4519` · 2 × `32184`
 
@@ -110,13 +110,13 @@ Sanjay Seshan & Arvind Seshan · [PDF](https://ev3lessons.com/RobotDesigns/instr
 
 ## 7 / 8
 
-**EN** · Slide the pivot axle through the frame, two bushes and the centre joint. Fit a sleeve on each end of the lever.
+**EN** · Pass the 5L axle through both bushes and the side eye of the grey double pin. Fit a round sleeve on each end of the lever.
 
-**NB** · Før akslingen gjennom rammen, to foringer og midtleddet. Sett en hylse på hver ende av spaken.
+**NB** · Før 5L-akselen gjennom begge foringene og sideøyet i den grå dobbeltpinnen. Sett en rund hylse på hver ende av spaken.
 
-**RU** · Проденьте ось через раму, две втулки и центральный шарнир. Наденьте муфты на оба конца рычага.
+**RU** · Проденьте ось 5L через обе втулки и боковое ушко серого двойного штифта. Наденьте круглую муфту на каждый конец рычага.
 
-**DE** · Schiebe die Achse durch Rahmen, zwei Buchsen und Mittelgelenk. Stecke eine Hülse auf jedes Hebelende.
+**DE** · Schiebe die 5L-Achse durch beide Buchsen und die seitliche Öse des grauen Doppelstifts. Stecke eine runde Hülse auf jedes Hebelende.
 
 1 × `87082` · 1 × `32073` · 2 × `3713` · 2 × `62462`
 
