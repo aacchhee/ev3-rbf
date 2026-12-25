@@ -36,11 +36,14 @@ jobs:
           set -euo pipefail
           runs=$(gh api --method GET --paginate "repos/$GITHUB_REPOSITORY/actions/runs" \
             -f head_sha="$REVISION" -f per_page=100)
-          for workflow in ci.yml studio.yml classroom.yml; do
+          for workflow in ci.yml studio.yml classroom.yml cad.yml; do
             latest=$(jq -cs --arg path ".github/workflows/$workflow" \
               --arg sha "$REVISION" \
               '[.[].workflow_runs[] | select(.head_sha == $sha and (.path | split("@")[0]) == $path)]
                | max_by(.id) // empty' <<<"$runs")
+            if [[ "$workflow" == cad.yml && -z "$latest" ]]; then
+              continue
+            fi
             if [[ -z "$latest" ]] || ! jq -e '.status == "completed" and .conclusion == "success"' <<<"$latest" >/dev/null; then
               echo "::error::$workflow has no successful latest run for $REVISION"
               exit 1
