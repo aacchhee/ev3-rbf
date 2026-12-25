@@ -1,0 +1,322 @@
+0 PLOTT3R | LEGO MINDSTORMS EV3 31313 | static review
+0 Name: model.ldr
+0 // Design by Ralph Hempel
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf
+0 // PDF SHA256 ff1936bbcb4c94532aa5067af1a5b2105202afba92131eb5abe5ac9dafc47177
+0 // See AUDIT.md for scope and inferences.
+0 // 1 | PDF 2-2 | Set three red bearings on the 15-hole rail, centres three holes apart. Pass the stop axle through the small gear and middle bearing.
+1 0 -80 20 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 4 -80 0 -60 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 -80 10 -80 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -80 10 -40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 -80 0 0 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 -80 10 -20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -80 10 20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 -80 0 60 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 -80 10 40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -80 10 80 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 -80 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -80 30 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 72 -90 0 0 -1 0 0 0 -1 0 0 0 1 87083.dat
+1 0 -100 0 0 0 0 -1 0 1 0 1 0 0 32270.dat
+0 STEP
+0 // 2 | PDF 3-4 | Join a 7L and a 5L axle. Push two tyres onto their rims. Secure the wheels with red bushes and seat the long end in the first outer bearing.
+1 71 -60 0 60 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 60 0 60 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 10 0 60 0 0 -1 0 1 0 1 0 0 59443.dat
+1 4 60 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -20 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -60 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 30 0 60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 30 0 60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 -30 0 60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -30 0 60 0 0 -1 0 1 0 1 0 0 44309.dat
+0 STEP
+0 // 3 | PDF 5-7 | Build the other rail without a gear. Fit the second twin roller in the far bearings. Leave the three drive ends on the same side.
+1 0 80 20 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 4 80 0 -60 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 80 10 -80 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 80 10 -40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 80 0 0 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 80 10 -20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 80 10 20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 80 0 60 0 0 -1 -1 0 0 0 1 0 32184.dat
+1 1 80 10 40 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 80 10 80 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 80 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 30 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 -60 0 -60 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 60 0 -60 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 10 0 -60 0 0 -1 0 1 0 1 0 0 59443.dat
+1 4 60 0 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -20 0 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -60 0 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 30 0 -60 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 30 0 -60 0 0 1 0 1 0 -1 0 0 44309.dat
+1 0 -30 0 -60 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -30 0 -60 0 0 -1 0 1 0 1 0 0 44309.dat
+0 STEP
+0 // 4 | PDF 8-10 | Stand a long frame across each end. Mesh both 36-tooth gears with the centre pinion, then close the three axle ends with a 13-hole rail and add the short rear bracket.
+1 71 0 0 -140 0 0 -1 -1 0 0 0 1 0 64178.dat
+1 0 -100 0 -60 0 0 -1 0 1 0 1 0 0 32498.dat
+1 71 0 0 140 0 0 -1 -1 0 0 0 1 0 64178.dat
+1 0 -100 0 60 0 0 -1 0 1 0 1 0 0 32498.dat
+1 0 -140 20 -140 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 -100 30 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 -160 40 -140 0 1 0 -1 0 0 0 0 1 32054.dat
+1 0 -120 0 -60 0 -1 0 1 0 0 0 0 1 41239.dat
+1 4 -140 0 -140 1 0 0 0 -1 0 0 0 -1 32054.dat
+1 4 -140 0 -180 1 0 0 0 -1 0 0 0 -1 32054.dat
+0 STEP
+0 // 5 | PDF 11-13 | Add the stepped front support under the frame. Mount two short beams along the upper edge. Keep the gap in the centre.
+1 0 -60 60 140 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 -120 80 140 0 0 1 0 1 0 -1 0 0 40490.dat
+1 1 -40 60 140 0 1 0 1 0 0 0 0 -1 6558.dat
+1 1 -100 60 140 0 1 0 1 0 0 0 0 -1 6558.dat
+1 4 -160 100 140 0 1 0 -1 0 0 0 0 1 32054.dat
+1 0 60 -40 160 0 0 -1 -1 0 0 0 1 0 32316.dat
+1 0 20 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 60 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -60 -40 160 0 0 -1 -1 0 0 0 1 0 32316.dat
+1 0 -20 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -60 -40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+0 STEP
+0 // 6 | PDF 14-17 | Pair the four bent legs. Seat their short ends on the lower pins with the long arms splayed away from the tyres.
+1 1 20 40 150 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 60 40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 132 136 160 -0.8 0 -0.6 0.6 0 -0.8 0 -1 0 32271.dat
+1 1 -20 40 150 0 0 1 0 -1 0 1 0 0 43093.dat
+1 0 -60 40 150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -132 136 160 0.8 0 0.6 0.6 0 -0.8 0 1 0 32271.dat
+1 1 20 40 -150 0 0 -1 0 -1 0 -1 0 0 43093.dat
+1 0 60 40 -150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 132 136 -160 -0.8 0 -0.6 0.6 0 -0.8 0 -1 0 32271.dat
+1 1 -20 40 -150 0 0 -1 0 -1 0 -1 0 0 43093.dat
+1 0 -60 40 -150 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -132 136 -160 0.8 0 0.6 0.6 0 -0.8 0 1 0 32271.dat
+0 STEP
+0 // 7 | PDF 18-21 | Pin the two long rails across the top. Invert the bed and snap both links over the four ball studs beneath the roller shafts.
+1 0 100 -60 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 100 -50 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 -50 -140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 30 -100 0 1 0 -1 0 0 0 0 1 6628.dat
+1 0 -80 30 -100 0 1 0 -1 0 0 0 0 1 6628.dat
+1 0 80 40 -100 0 0 -1 0 1 0 1 0 0 32293.dat
+1 0 -100 -60 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 100 -50 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -100 -50 140 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 30 100 0 1 0 -1 0 0 0 0 1 6628.dat
+1 0 -80 30 100 0 1 0 -1 0 0 0 0 1 6628.dat
+1 0 80 40 100 0 0 -1 0 1 0 1 0 0 32293.dat
+0 STEP
+0 // 8 | PDF 22-23 | Seat the first red crossbeam on two grey four-pin blocks. Keep the two 3-hole vertical stops on the geared side.
+1 4 0 -100 -40 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 100 -80 -20 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 -100 -80 -20 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 -120 -80 -40 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 0 -110 -80 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -120 -80 0 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 0 -110 -80 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 100 -90 -40 0 1 0 -1 0 0 0 0 1 2780.dat
+0 STEP
+0 // 9 | PDF 24-27 | Centre the black tie with four red end fittings. Add the second red crossbeam parallel to the first, with the short black guides outside.
+1 0 0 -80 0 0 0 -1 -1 0 0 0 1 0 40490.dat
+1 1 60 -80 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 80 -80 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 4 80 -80 -20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 100 -70 -20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 80 -80 20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 100 -70 20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -60 -80 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -80 -80 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 4 -80 -80 -20 0 -1 0 -1 0 0 0 0 -1 42003.dat
+1 1 -100 -70 -20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 -80 -80 20 0 -1 0 -1 0 0 0 0 -1 42003.dat
+1 1 -100 -70 20 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 0 -100 40 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 100 -80 60 1 0 0 0 1 0 0 0 1 48989.dat
+1 71 -100 -80 60 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 -120 -80 40 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 0 -110 -80 40 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -120 -80 80 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 0 -110 -80 80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 120 -70 40 0 -1 0 0 0 1 -1 0 0 60483.dat
+1 0 120 -70 80 0 -1 0 0 0 1 -1 0 0 60483.dat
+1 1 110 -80 40 1 0 0 0 -1 0 0 0 -1 43093.dat
+1 1 110 -80 80 1 0 0 0 -1 0 0 0 -1 43093.dat
+0 STEP
+0 // 10 | PDF 28-30 | Fit the 20-tooth gear to the first large motor. Face the socket backwards and attach the front lugs to the upper guide blocks on the geared side.
+1 15 -180 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 0 -220 0 0 0 0 -1 0 1 0 1 0 0 32269.dat
+1 72 -190 0 0 -1 0 0 0 -1 0 0 0 1 87083.dat
+1 4 -180 0 -160 1 0 0 0 0 1 0 -1 0 6536.dat
+1 28 -180 0 -160 -1 0 0 0 -1 0 0 0 1 6587.dat
+1 71 -140 -60 -60 0 0 -1 -1 0 0 0 1 0 48989.dat
+0 STEP
+0 // 11 | PDF 31-31 | Make a motor stand with two double bends and a red foot. Pin the short top beam into the motor mounts. Spread the toes outwards.
+1 0 -220 0 -160 0 -1 0 1 0 0 0 0 1 32316.dat
+1 4 -220 160 -160 0 -1 0 1 0 0 0 0 1 32525.dat
+1 0 -240 160 -200 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 -210 0 -180 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 0 -200 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 160 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 160 -260 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -240 160 -120 0 1 0 0 0 1 1 0 0 32009.dat
+1 0 -210 0 -140 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 0 -120 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 160 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 160 -60 -1 0 0 0 -1 0 0 0 1 2780.dat
+0 STEP
+0 // 12 | PDF 32-35 | Assemble the other drive with its offset pin, sleeve and upright linkage. Fit the outer gear. Match both grey blocks to the opposite guide and close the drive side.
+1 15 180 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 71 150 20 0 -1 0 0 0 -1 0 0 0 1 3673.dat
+1 71 120 20 0 0 -1 0 -1 0 0 0 0 -1 75535.dat
+1 71 120 0 0 0 -1 0 -1 0 0 0 0 -1 87082.dat
+1 71 120 40 0 0 -1 0 -1 0 0 0 0 -1 87082.dat
+1 4 120 -40 0 1 0 0 0 0 1 0 -1 0 32034.dat
+1 71 140 -60 -60 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 0 140 -80 0 1 0 0 0 1 0 0 0 1 40490.dat
+1 0 140 -70 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 140 -70 -40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 140 -70 40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 140 -70 80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 140 -60 60 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 71 200 0 0 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 220 0 0 0 0 1 0 1 0 -1 0 0 32269.dat
+0 STEP
+0 // 13 | PDF 36-36 | Make a motor stand with two double bends and a red foot. Pin the short top beam into the motor mounts. Spread the toes outwards.
+1 0 220 0 -160 0 -1 0 1 0 0 0 0 1 32316.dat
+1 4 220 160 -160 0 -1 0 1 0 0 0 0 1 32525.dat
+1 0 240 160 -200 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 210 0 -180 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 0 -200 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 160 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 160 -260 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 240 160 -120 0 1 0 0 0 1 1 0 0 32009.dat
+1 0 210 0 -140 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 0 -120 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 160 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 230 160 -60 -1 0 0 0 -1 0 0 0 1 2780.dat
+0 STEP
+0 // 14 | PDF 37-37 | Join the two 9-hole beams with the short middle overlap. Press the bridge across both motors just above their sockets.
+1 0 90 -100 -220 0 0 -1 -1 0 0 0 1 0 40490.dat
+1 0 30 -100 -230 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 50 -100 -230 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 150 -100 -210 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 170 -100 -210 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -90 -100 -220 0 0 -1 -1 0 0 0 1 0 40490.dat
+1 0 -30 -100 -230 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -50 -100 -230 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -150 -100 -210 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 -170 -100 -210 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 0 -100 -240 0 0 -1 -1 0 0 0 1 0 32524.dat
+0 STEP
+0 // 15 | PDF 38-38 | Insert the red axle and tan bevel into the medium motor. Sandwich the grey spacer between the pairs of short and long black rails.
+1 15 -180 -20 60 -1 0 0 0 -1 0 0 0 1 99455.dat
+1 4 -180 -20 60 0 0 1 0 1 0 -1 0 0 32062.dat
+1 19 -180 -20 52 -1 0 0 0 1 0 0 0 -1 6589.dat
+1 0 -150 -40 70 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -150 0 70 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -140 -60 30 0 -1 0 1 0 0 0 0 1 40490.dat
+1 0 -160 -60 0 0 -1 0 1 0 0 0 0 1 32316.dat
+1 0 -150 -60 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -150 -60 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -150 -60 130 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -210 -40 70 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -210 0 70 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -220 -60 30 0 -1 0 1 0 0 0 0 1 40490.dat
+1 0 -200 -60 0 0 -1 0 1 0 0 0 0 1 32316.dat
+1 0 -210 -60 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -210 -60 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -210 -60 130 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 71 -180 -60 0 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 0 -180 -70 20 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // 16 | PDF 39-42 | Stack the large and small gears on the upright stop axle with the crank on top. Fit the small frame below the motor and seat this unit between the red locking pins.
+1 72 -200 -60 110 -1 0 0 0 -1 0 0 0 1 87083.dat
+1 71 -240 -60 40 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 0 -240 -70 40 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -260 -60 40 0 -1 0 1 0 0 0 0 1 32316.dat
+1 0 -230 -60 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -230 -60 80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 72 -180 -70 0 0 1 0 -1 0 0 0 0 1 87083.dat
+1 0 -180 -40 0 1 0 0 0 0 1 0 -1 0 32498.dat
+1 0 -180 -80 0 1 0 0 0 0 1 0 -1 0 32269.dat
+1 0 -180 -120 0 0 0 1 0 -1 0 1 0 0 32140.dat
+1 0 -120 -130 20 0 1 0 1 0 0 0 0 -1 6628.dat
+1 71 -180 10 130 1 0 0 0 0 1 0 -1 0 64179.dat
+0 STEP
+0 // 17 | PDF 43-45 | Add a horizontal 9-hole beam ahead of and behind the red guides. Check from above that neither crosses the paper opening.
+1 0 0 -100 -80 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 0 -100 80 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // 18 | PDF 46-48 | Join two pairs of 5L axles with straight red connectors. Keep the bent arms parallel and lock the lower pivot between the red bushes and end blocks.
+1 4 0 -100 80 0 0 1 0 1 0 -1 0 0 32034.dat
+1 71 60 -100 80 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -60 -100 80 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 0 -180 240 0 0 1 0 1 0 -1 0 0 32034.dat
+1 71 60 -180 240 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -60 -180 240 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 80 -100 240 0 1 0 -1 0 0 0 0 1 32009.dat
+1 4 60 -100 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 100 -100 80 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 -80 -100 240 0 1 0 -1 0 0 0 0 1 32009.dat
+1 4 -60 -100 80 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -100 -100 80 1 0 0 0 0 1 0 -1 0 6536.dat
+0 STEP
+0 // 19 | PDF 49-49 | For the carriage, trap two T pieces between parallel 13-hole beams. Mount the four upright red blocks with their axle holes down. Leave the black pins pointing up.
+1 0 40 -120 -20 0 0 -1 -1 0 0 0 1 0 41239.dat
+1 0 40 -160 0 1 0 0 0 0 1 0 -1 0 60484.dat
+1 1 60 -120 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 20 -120 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 40 -160 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 71 40 -180 0 0 0 1 0 1 0 -1 0 0 87082.dat
+1 0 40 -190 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 40 -160 -20 -1 0 0 0 -1 0 0 0 1 42003.dat
+1 4 40 -160 20 -1 0 0 0 -1 0 0 0 1 42003.dat
+1 0 40 -120 20 0 0 -1 -1 0 0 0 1 0 41239.dat
+1 0 -40 -160 0 1 0 0 0 0 1 0 -1 0 60484.dat
+1 1 -20 -120 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -60 -120 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -40 -160 0 0 0 1 0 -1 0 1 0 0 6558.dat
+1 71 -40 -180 0 0 0 1 0 1 0 -1 0 0 87082.dat
+1 0 -40 -190 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 -40 -160 -20 -1 0 0 0 -1 0 0 0 1 42003.dat
+1 4 -40 -160 20 -1 0 0 0 -1 0 0 0 1 42003.dat
+0 STEP
+0 // 20 | PDF 50-52 | Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Insert a marker point down, place the carriage on the guides and clip its link to the crank.
+1 72 -20 -140 -40 -1 0 0 0 -1 0 0 0 1 55013.dat
+1 4 40 -140 -40 -1 0 0 0 1 0 0 0 -1 41678.dat
+1 4 -40 -140 -40 -1 0 0 0 1 0 0 0 -1 41678.dat
+1 71 40 -200 0 0 0 1 0 1 0 -1 0 0 92907.dat
+1 71 20 -220 0 0 0 1 0 1 0 -1 0 0 32073.dat
+1 4 -80 -140 -20 1 0 0 0 1 0 0 0 1 32184.dat
+1 4 0 -220 -40 0 -1 0 0 0 1 -1 0 0 32184.dat
+1 72 -20 -140 40 -1 0 0 0 -1 0 0 0 1 55013.dat
+1 4 40 -140 40 1 0 0 0 1 0 0 0 1 41678.dat
+1 4 -40 -140 40 1 0 0 0 1 0 0 0 1 41678.dat
+1 71 -40 -200 0 0 0 -1 0 1 0 1 0 0 92907.dat
+1 71 -20 -220 0 0 0 1 0 1 0 -1 0 0 32073.dat
+1 4 -80 -140 20 1 0 0 0 1 0 0 0 1 32184.dat
+1 4 0 -220 40 0 -1 0 0 0 1 -1 0 0 32184.dat
+1 0 -40 -150 -40 0 1 0 -1 0 0 0 0 1 6628.dat
+1 0 -40 -140 -40 0.6 0 -0.8 0 1 0 0.8 0 0.6 32005.dat
+0 STEP
+0 // 21 | PDF 53-59 | Build the four small elbows on the EV3 side. Face the screen upwards and engage the two extended blue pins in the nearest motor stand. Connect A to the medium motor (50 cm), B to the near large motor (25 cm) and C to the far one (35 cm).
+1 15 360 70 -160 1 0 0 0 1 0 0 0 1 95646.dat
+1 0 260 70 -180 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 270 70 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 250 70 -220 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 260 110 -180 0 1 0 1 0 0 0 0 -1 32140.dat
+1 0 270 110 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 250 110 -220 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 270 90 -240 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 260 70 -200 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 0 260 70 -140 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 270 70 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 250 70 -100 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 260 110 -140 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 270 110 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 250 110 -100 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 270 90 -80 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 260 70 -120 -1 0 0 0 -1 0 0 0 1 6558.dat
