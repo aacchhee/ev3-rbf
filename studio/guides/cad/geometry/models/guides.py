@@ -19,7 +19,7 @@ MODELS = {
     "homi3": ("HOMI3", "HOMI.pdf", "Markus Böge, Team SAPfinity", [.95,-.55,1]),
     "quadcopter": ("Quadcopter", "Quadcopter.pdf", "Sanjay Seshan & Arvind Seshan", [-1,-1.25,-.55]),
     "quadcopter/controller": ("Quadcopter Controller", "Controller.pdf", "Sanjay Seshan & Arvind Seshan", [1,-.55,-.6]),
-    "porter": ("Porter Robot", "Porter.pdf", "Young-jun Yi, Funers", [-.8,-.6,1]),
+    "porter": ("Porter Robot", "Porter.pdf", "Young-jun Yi, Funers", [1,-.54,.78]),
     "seesaw": ("Seesaw", "Seesaw.pdf", "Young-jun Yi, Funers", [1,-.46,.55]),
 }
 BASE = "https://ev3lessons.com/RobotDesigns/instructions/"
