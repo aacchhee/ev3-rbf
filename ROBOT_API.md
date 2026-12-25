@@ -99,6 +99,14 @@ or a reported fault, including outputs it never drove.
   The default is 1 except Triple Torque at −3. Frankenstein and Strange
   Bot additionally reverse the left shaft for body-relative commands.
   On tracks use an effective rolling diameter and measure turn slip.
+- Ready-made wheel moves and `mission()` use the sign of the configured
+  gearing, including remote control, steering and sensor-triggered moves.
+  Reversing the sign reverses wheel motor speeds and leaves steering
+  linkages and attachments alone. Fixed travel stays in motor units.
+  For example, Triple Torque's `quarter_wheel()` still requests 270 motor
+  degrees, which gives a quarter wheel turn with the original 3:1 gearing.
+  Calls to `drive()`, `motor()` and `motors()` in your own lessons and
+  methods keep their raw motor directions.
 - RAC3R uses a steering linkage and straight rear axle. Walkers and paired
   linkages retain bounded shaft commands. Stationary mechanisms expose
   their individual axes. Input-only builds reject motor and brake actions.

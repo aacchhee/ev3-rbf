@@ -30,6 +30,13 @@ def brick_method(function=None, *, max_iterations=None):
     return placeholder
 
 
+def wheel_method(function):
+    """Catalog fragment whose drive calls describe wheel direction."""
+    method = brick_method(function)
+    method.__brick_wheels__ = True
+    return method
+
+
 class _Scope(ast.NodeTransformer):
     """A private namespace per call. Dots cannot occur in a Python identifier."""
 
@@ -69,6 +76,10 @@ class Expander(ast.NodeTransformer):
     def visit_Call(self, node):
         if self.method(node):
             return self.expand(node, inline=True)[1]
+        # Only the fragment that owns a drive call sets its coordinates.
+        # A student's own drive() stays raw, even alongside a mission.
+        if self.stack and getattr(self.stack[-1], "__brick_wheels__", False):
+            node.brick_wheels = True
         return self.generic_visit(node)
 
     def visit_While(self, node):

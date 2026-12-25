@@ -67,23 +67,23 @@ class CompactBot(Robot):
 class Cyberbot(Robot):
     @command
     def back_away(self):
-        self.drive(degrees=60, speed=-15)
+        self._drive_wheels(degrees=60, speed=-15)
 
 
 class NxtRov3r(Robot):
     @command
     def clear_bumper(self):
-        self.drive(degrees=45, speed=-15)
+        self._drive_wheels(degrees=45, speed=-15)
 
 
 class NxtBot(Robot):
     @command
     def left_escape(self):
-        self.drive(0.2, speed=-15, turn=-70)
+        self._drive_wheels(0.2, speed=-15, turn=-70)
 
     @command
     def right_escape(self):
-        self.drive(0.2, speed=-15, turn=70)
+        self._drive_wheels(0.2, speed=-15, turn=70)
 
 
 class NxtDrivingBase(TwoWheelVehicle):
@@ -93,22 +93,24 @@ class NxtDrivingBase(TwoWheelVehicle):
 class NxtCampBot(Robot):
     @command
     def nudge(self):
-        self.drive(degrees=60, speed=15)
+        self._drive_wheels(degrees=60, speed=15)
 
 
 class DomaBot(Robot):
     @command
     def reverse(self):
         self.led("orange")
-        self.drive(0.3, speed=-15)
+        self._drive_wheels(0.3, speed=-15)
         self.led("off")
 
 
 class TripleTorque(Robot):
+    ratio = -3
+
     @command
     def quarter_wheel(self):
         # One 12:36 mesh reverses the output and divides travel by three.
-        self.drive(degrees=270, speed=-15)
+        self._drive_wheels(degrees=270, speed=15)
 
     @command
     def try_flipper(self):
@@ -121,23 +123,23 @@ class SimpleSuGo(Robot):
 
     @command
     def retreat(self):
-        self.drive(degrees=60, speed=-15)
+        self._drive_wheels(degrees=60, speed=-15)
 
 
 class SamBot(Robot):
     @command
     def face_left(self):
-        self.drive(0.15, speed=15, turn=100)
+        self._drive_wheels(0.15, speed=15, turn=100)
 
     @command
     def face_right(self):
-        self.drive(0.15, speed=15, turn=-100)
+        self._drive_wheels(0.15, speed=15, turn=-100)
 
 
 class FourWheelSumo(Robot):
     @command
     def retreat(self):
-        self.drive(degrees=45, speed=-15)
+        self._drive_wheels(degrees=45, speed=-15)
 
 
 class FlipperSumo(Robot):
@@ -156,7 +158,7 @@ class Quadcopter(Mechanism):
 class Wytch3(Robot):
     @command
     def twirl(self):
-        self.drive(0.25, speed=15, turn=200)
+        self._drive_wheels(0.25, speed=15, turn=200)
 
 
 class Seesaw(Mechanism):

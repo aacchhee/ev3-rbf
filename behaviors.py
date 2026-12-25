@@ -4,6 +4,7 @@ A @command records literal actions. A @brick_method reads the brick at run time.
 Each family uses the logical wiring in its original lesson.
 """
 
+from methods import wheel_method
 from model_base import travel
 from robot import brick_method, command
 
@@ -66,7 +67,7 @@ class Arm:
 
 
 class Tracks:
-    @brick_method
+    @wheel_method
     def remote_step(self):
         key = self.remote()
         if 0 < key and key <= 8:
@@ -125,7 +126,7 @@ class Front:
 
 
 class Bumper:
-    @brick_method
+    @wheel_method
     def retreat_on_contact(self, degrees=45):
         if self.pressed():
             self.drive(degrees=degrees, speed=-15)
@@ -218,7 +219,7 @@ class Racer:
 
 
 def _axis_pair(robot, degrees, limit):
-    robot.drive(degrees=travel(degrees, limit), speed=15 if degrees > 0 else -15)
+    robot._drive_wheels(degrees=travel(degrees, limit), speed=15 if degrees > 0 else -15)
 
 
 class Dozer(Tracks):

@@ -413,6 +413,8 @@ class _Recorder:
         try:
             if name == "turn_to" and "gyro.zero" not in self.assigned:
                 self.error(node, "call reset_heading() on every path first")
+            if name == "drive" and getattr(node, "brick_wheels", False):
+                return self.robot._drive_wheels(*args, **kwargs)
             builder = getattr(method, "__brick_builder__", method)
             result = builder(self.robot, *args, **kwargs)
             if name == "reset_heading" and result == "gyro.zero":

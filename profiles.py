@@ -6,9 +6,10 @@ from types import MappingProxyType
 
 from behaviors import behavior_for
 from guidance import Approach, Inputs, KINDS, Navigation, check_wiring
+from methods import wheel_method
 from model_base import Mechanism
 from motion import Drive, finite_number
-from robot import _BrakeAll, _PORTS, brick_method, command
+from robot import _BrakeAll, _PORTS, command
 from vehicle import Geometry, TwoWheelVehicle
 
 
@@ -48,9 +49,7 @@ class _Bound:
 
     def _control(self, drive):
         # Adapt guided body motion before either navigation mixin records it.
-        if self.ratio < 0:
-            drive = replace(drive, speed=-drive.speed)
-        super()._control(drive)
+        super()._control(replace(drive, speed=self._shaft_speed(drive.speed)))
 
     def _record(self, action):
         if isinstance(action, Drive):
@@ -121,15 +120,13 @@ class _BodyMotion:
         """Use body-forward speed with motor units and constant steering."""
         if type(speed) is not int or type(turn) is not int or not -200 <= turn <= 200:
             raise ValueError("use integer speed and steering from -200 to 200")
-        if self.ratio < 0:
-            speed = -speed
         if self.profile.lesson == "fll-reverse":
             # The left motor is mounted backwards. Invert just its wheel velocity.
             if turn >= 0:
                 turn = 200 - turn
             else:
                 turn, speed = -200 - turn, -speed
-        self.drive(seconds, speed=speed, turn=turn, degrees=degrees, rotations=rotations)
+        self._drive_wheels(seconds, speed=speed, turn=turn, degrees=degrees, rotations=rotations)
 
 
 class _Paths(_BodyMotion):
@@ -141,7 +138,7 @@ class _Straight:
     drive_straight = TwoWheelVehicle.drive_straight
 
     def _path(self, *, degrees, speed, turn=0):
-        self.drive(degrees=degrees, speed=-speed if self.ratio < 0 else speed)
+        self._drive_wheels(degrees=degrees, speed=speed)
 
 
 def _wiring(model, ports):
@@ -193,7 +190,7 @@ def configure(model, *, ports=None, wheel_diameter=None, track_width=None, gear_
     if chassis == "steered pair" and track_width is not None:
         raise ValueError("use the steering linkage on RAC3R")
     if gear_ratio is None:
-        gear_ratio = -3 if model.lesson == "triple-torque" else 1
+        gear_ratio = getattr(original, "ratio", 1)
     ratio = finite_number(gear_ratio, "gear_ratio")
     if not ratio:
         raise ValueError("gear_ratio must be nonzero")
@@ -214,7 +211,7 @@ def configure(model, *, ports=None, wheel_diameter=None, track_width=None, gear_
     base.append(original)
 
     demo = DEMOS[model.lesson].lesson
-    mission = brick_method(demo.__wrapped__)
+    mission = wheel_method(demo.__wrapped__)
     mission.__brick_iterations__ = demo.max_iterations
     physical = replace(model, wiring={mapping[p]: kind for p, kind in model.wiring.items()},
                        optional="".join(mapping[p] for p in model.optional))

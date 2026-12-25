@@ -1,5 +1,6 @@
 """Five EV3 builds with original lesson fragments and explicit classroom port choices."""
 
+from methods import wheel_method
 from model_base import BASE, Mechanism, Model, rock, travel
 from robot import Robot, _PORTS, brick_method, command
 from robotsquare import Rac3r
@@ -29,10 +30,10 @@ class FormulaEV3(Rac3r):
     @command
     def corner(self, steering=10, degrees=60):
         self.steer(steering)
-        self.drive(degrees=travel(degrees, 360), speed=20 if degrees > 0 else -20)
+        self._drive_wheels(degrees=travel(degrees, 360), speed=20 if degrees > 0 else -20)
         self.steer(-steering)
 
-    @brick_method
+    @wheel_method
     def race_step(self):
         key = self.remote()
         if key == 1:
@@ -81,7 +82,7 @@ class Snatch3r(Robot):
     def raise_grabber(self, degrees=45):
         self.motor("A", degrees=travel(degrees, 180), speed=15 if degrees > 0 else -15)
 
-    @brick_method
+    @wheel_method
     def seek(self, attempts=6):
         """Return true only for a near, centered beacon. Stop on lost signal."""
         found = 0
