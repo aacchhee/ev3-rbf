@@ -23,7 +23,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 
 | Model and original source | Guide | Source images | New illustrations | Python profiles and method counts |
 |---|---|---:|---|---|
-| [Robot Educator](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) | Companion + 7 sections |  |  | `driving-base` (43) |
+| [Robot Educator](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us) | Companion and seven modules |  |  | `driving-base` (43) |
 | [Color Sorter](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us) | Companion |  |  | `color-sorter` (27) |
 | [Gyro Boy](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us) | Companion |  |  | `gyro-boy` (23) |
 | [Puppy](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us) | Companion |  |  | `puppy` (28) |
@@ -58,7 +58,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 | [Simple SuGo Bot](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | Manual with milestones | 12 |  | `simple-sugo` (34) |
 | [SamBot](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | Manual with milestones | 51 |  | `sambot` (27) |
 | [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | Model views | 1 | 6 views | `flipper-sumo` (37) |
-| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | Manual with milestones + 1 sections | 65 |  | `quadcopter` (11) |
+| [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | Manual with milestones and controller | 65 |  | `quadcopter` (11) |
 | [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | Manual with milestones | 97 | Joint on p. 80 | `wytch3` (29) |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | Manual with milestones | 16 |  | `seesaw` (18) |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | Manual with milestones | 18 |  | `porter` (24) |
@@ -236,7 +236,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 
 | Model and original source | Guide | Source images | New illustrations | Python profiles and method counts |
 |---|---|---:|---|---|
-| [MINDCUB3R](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) | Companion + 1 sections |  |  | `mindcub3r` (16)<br>`mindcub3r-white` (16) |
+| [MINDCUB3R](https://mindcuber.com/mindcub3r/MindCub3r-v1p0.pdf) | Companion and Education edition |  |  | `mindcub3r` (16)<br>`mindcub3r-white` (16) |
 
 ## YouTube
 

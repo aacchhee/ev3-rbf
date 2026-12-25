@@ -60,9 +60,9 @@ and the [complete method implementations](behaviors.py).
 | `fll-788`, `fll-748` | `scan_strip()`, `count_marks()` | Read a color sequence or count button edges |
 | `explor3r`, `mindcub3r`, `balanc3r` | `path_clear()`, `scan_sticker(0)`, `vibrating()` | Test a bumper and range, log RGB or check gyro rate |
 
-The 191 original profiles plus ten existing exercise variants give 201
-selectable names. They include overlapping builds, attachments, sensor
-variants and reused control programs. The four TRACK3R attachments, two
+The [model inventory](studio/guides/INVENTORY.md) lists 197 catalogue entries
+and 208 selectable profiles, including attachments, sensor variants and
+reused control programs. The four TRACK3R attachments, two
 EXPLOR3R modes, two BALANC3R modes and two MINDCUB3R modes appear under
 `ev3dev2`. The existing EV3D4 web replay uses the same class as `ev3d4`.
 
