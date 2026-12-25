@@ -84,13 +84,18 @@ pin(-1,-3,6.5,W)
 pin(1,0,13.5,W)
 
 step('03:31–04:30',
-     'Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the small gear gently. Three input teeth should move three large-wheel teeth, one third the angle.',
-     'Tre grå 5L gjennom det svarte doble 12-tenners hjulet inn i det røde navet under. Sett på gul halvbøssing. Bruk tre hulls senteravstand. Drei det lille hjulet forsiktig. Tre tenner flytter også det store tre tenner, en tredel av vinkelen.',
-     'Вставьте серую 5L через двойную шестерню на 12 зубьев в нижнюю красную ступицу. Добавьте жёлтую полувтулку. Между осями три модуля. Осторожно поверните малую шестерню на три зуба. Большая пройдёт три зуба, то есть втрое меньший угол.',
-     'Grauen 5L durch das schwarze 12er-Doppelkegelrad unten in die rote Nabe stecken. Gelbe Halbbuchse aufsetzen. Drei Noppen Achsabstand prüfen. Das kleine Rad vorsichtig um drei Zähne drehen. Das große folgt um drei Zähne mit einem Drittel des Winkels.', front)
-p(32073, 71, -2, 0, 8.5, W)
-p(32270, 0, -2, 0, 7)
-p('32123b', 14, -2, 0, 6.25)
+     'Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the 12t half a tooth to put a gap under a large tooth. Three input teeth should move three large-wheel teeth, one third the angle.',
+     'Tre grå 5L gjennom det svarte doble 12-tenners hjulet inn i det røde navet under. Sett på gul halvbøssing. Bruk tre hulls senteravstand. Drei 12t en halv tann så en stor tann går i mellomrommet. Tre tenner flytter også det store tre tenner, en tredel av vinkelen.',
+     'Вставьте серую 5L через двойную шестерню на 12 зубьев в нижнюю красную ступицу. Добавьте жёлтую полувтулку. Между осями три модуля. Поверните малую на ползуба до зацепления, затем на три зуба. Большая пройдёт три зуба, то есть втрое меньший угол.',
+     'Grauen 5L durch das schwarze 12er-Doppelkegelrad unten in die rote Nabe stecken. Gelbe Halbbuchse aufsetzen. Drei Noppen Achsabstand prüfen. Das 12er um einen halben Zahn bis zur Lücke drehen, dann um drei Zähne. Das große folgt um drei Zähne mit einem Drittel des Winkels.', front)
+# Both wheel files have a tooth on each cardinal axis. Key the small
+# shaft and half-bush to its tooth gap by half a 12t pitch.
+from math import sin, cos, radians
+cp,sp12=cos(radians(15)),sin(radians(15))
+index12=(cp,-sp12,0, sp12,cp,0, 0,0,1)
+p(32073, 71, -2, 0, 8.5, (0,cp,-sp12, 0,sp12,cp, 1,0,0))
+p(32270, 0, -2, 0, 7, index12)
+p('32123b', 14, -2, 0, 6.25, index12)
 
 step('04:30–06:01',
      'Build the lift separately. Seat the medium motor between two grey 5L side bars. Pin each bar to both round holes in the bottom tab and add a vertical 7L at the front. Hold its output facing you. Keep the cable hole at the rear clear.',
@@ -108,14 +113,14 @@ for s in both:
     p(6558, 1, x,-7,4,'xyz' if s<0 else 'XYz')
 
 step('06:01',
-     'Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.',
-     'Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Sett tannsidene mot hverandre. Fest to svarte kryssblokker på nedre tverrbjelke. Koble de øvre kryssene til stolpene med blå akselpinner. Lås bjelken på svingakselen. Prøv begge aksler med motorene av.',
-     'На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Сведите зубцы. На нижней поперечине закрепите два чёрных блока. Верхние кресты соедините со стойками синими штифтами. Зафиксируйте поперечину на оси поворота. Проверьте обе оси без питания.',
-     '3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Zähne zueinander richten. Zwei schwarze Kreuzverbinder an den unteren Querbalken stecken. Obere Kreuze mit blauen Achsstiften an den Pfosten befestigen. Querbalken mit der Schwenkachse verbinden. Beide Achsen stromlos prüfen.',front)
-p(4519, 71, -2, -8, 3.25, W)
-p(6589, 19, -2, -8, 1.75, 'XyZ')
-p(32073, 71, -3, -8, 1)
-p(6589, 19, -2.75, -8, 1, across)
+     'Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Index the transverse shaft half a tooth (15°) for the mesh. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.',
+     'Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Drei tverrakselen en halv tann (15°) til inngrep. Fest to svarte kryssblokker på nedre tverrbjelke. Koble de øvre kryssene til stolpene med blå akselpinner. Lås bjelken på svingakselen. Prøv begge aksler med motorene av.',
+     'На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Поверните поперечную ось на ползуба (15°) до зацепления. На нижней поперечине закрепите два чёрных блока. Верхние кресты соедините со стойками синими штифтами. Зафиксируйте поперечину на оси поворота. Проверьте обе оси без питания.',
+     '3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Querachse für den Eingriff um einen halben Zahn (15°) drehen. Zwei schwarze Kreuzverbinder an den unteren Querbalken stecken. Obere Kreuze mit blauen Achsstiften an den Pfosten befestigen. Querbalken mit der Schwenkachse verbinden. Beide Achsen stromlos prüfen.',front)
+p(4519, 71, -2, -8, 3, W)
+p(6589, 19, -2, -8, 1.85, 'XyZ')
+p(32073, 71, -3, -8, 1, tilt('xyz',15))
+p(6589, 19, -2.85, -8, 1, tilt(across,15))
 p(32524, 71, -2, -3, 5, Xbeam)
 for x in (-4,0):
     p(42003,0,x,-3,4)
@@ -292,7 +297,7 @@ step('14:12–14:42',
      'Sett gaffelen ved vinkelakselen. Fest 12-tenners hjul ytterst og 20-tenners hjul på parallell aksel to hull foran. Plasser tusjen bak de gule bjelkene, mellom de grå. Legg strikk over hver ende rundt tusjen.',
      'Подведите вилку к конической передаче. Снаружи насадите шестерню на 12 зубьев, двумя отверстиями ближе на параллельную ось вилки поставьте колесо на 20 зубьев. Прижмите фломастер сзади к жёлтым балкам между серыми и закрепите резинками сверху и снизу.',
      'Gabel an die Kegelradachse halten. Außen 12er-Rad aufsetzen, zwei Löcher weiter vorn 20er auf die parallele Gabelachse. Stift hinten an die gelben Balken zwischen den grauen anlegen. Oben und unten je ein Gummiband um den Schaft legen.',left)
-p(32270, 0, -5, -8, 1, across)
+p(32270, 0, -5, -8, 1, tilt(across,15))
 p(18575, 0, -5, -8, -1, across)
 p(3706, 0, -2.5, -8, -1)
 p(32524, 71, -4, -8, 2, BZ)
@@ -385,15 +390,28 @@ assert .85 < stroke < .87
 large = at(32498,(-2,-3,7),through=(Z,Z))
 small = at(32270,(-2,0,7),through=(Z,Z))
 assert dist(large,small)==(36+12)/16
+for pid,q,local in [(32270,small,(1,0,0)),('32123b',(-2,0,6.25),(1,0,0)),
+                    (32073,(-2,0,8.5),(0,1,0))]:
+    assert dist(at(pid,q,local),(q[0]+cp,q[1]+sp12,q[2])) < 1e-6
+assert dist(at(32498,large,(0,1,0)),(-2,-2,7)) < 1e-6
 axis(Z,small,at(32073,(-2,0,8.5),through=(X,Z)),at(95658,(-2,0,11),through=(X,Z)))
 axis(Z,at(32498,large,(1,0,0)),at(60483,(-2,-3,6),(0,0,1)),at(2780,(-1,-3,6.5),through=(X,Z)))
 axis(Z,large,at(60483,(-2,-3,6),through=(Y,Z)),at(3737,(-2,-3,8.5),through=(X,Z)),
      *(at(32009,(-2,0,z),(3,0,0),(Y,Z)) for z in (9,13)),
      at(60483,(-2,-3,4),through=(Y,Z)))
+# The 12t bevel backs face outward. A .85 offset leaves the +.35 tooth
+# ends half a stud from the two-axis intersection, with .50 stud keyed.
+bevel=at(6589,(-2,-8,1.85),through=(Z,Z))
+axis(Z,bevel,at(4519,(-2,-8,3),through=(X,Z)),at(99455,(-2,-8,3.5),through=(Z,Z)))
+for b in (bevel,at(6589,(-2.85,-8,1))):
+    assert abs(dist(b,(-2,-8,1))-.85)<1e-6
 drive=at(32270,(-5,-8,1),through=(Z,X))
 fork=at(18575,(-5,-8,-1),through=(Z,X))
+for pid,q in [(32270,drive),(6589,(-2.85,-8,1)),(32073,(-3,-8,1))]:
+    assert dist(at(pid,q,(0,1,0)),(q[0],q[1]+cp,q[2]+sp12)) < 1e-6
+assert dist(at(18575,fork,(0,1,0)),(-5,-7,-1)) < 1e-6
 assert dist(drive,fork)==(12+20)/16
-axis(X,drive,at(32073,(-3,-8,1),through=(X,X)),at(6589,(-2.75,-8,1),through=(Z,X)),
+axis(X,drive,at(32073,(-3,-8,1),through=(X,X)),at(6589,(-2.85,-8,1),through=(Z,X)),
      at(32524,(-4,-8,2),(0,0,-1),(Y,X)))
 axis(X,fork,at(3706,(-2.5,-8,-1),through=(X,X)),at(60483,(0,-8,-1),through=(Y,X)),
      at(32524,(-4,-8,2),(0,0,-3),(Y,X)),

@@ -8,6 +8,10 @@ The EV3 brackets and transverse drive appear at [01:30](https://www.youtube.com/
 
 The fork is fitted by hand at [14:12](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=852s), followed by the marker at [14:22](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=862s) and elastic at [14:32](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=872s). Compare the assembled empty holder at [14:42](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=882s), manual loading at [14:52](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=892s) and the loaded horizontal egg at [14:57](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=897s). These shots establish where the pen and egg sit. I could not verify powered rotation, pen sweep or lift from the sampled footage. The intended motions come from the project file.
 
+## Gear indexing
+
+The LDraw double bevels place tooth centres on cardinal axes. Index the 12t below the 36t by half its tooth pitch (15°) so a valley faces the large wheel. The 5L shaft and yellow spacer share that rotation. The transverse 5L lift shaft is likewise indexed by 15° with both its tan bevel and its black 12t to present a gap to the 20t fork wheel. The script checks the angular offsets as well as shaft centres. The library motor part has a fixed red rotor. Turn the real output to match the keyed axle before seating. Backlash and loaded motion require a physical check.
+
 ## Before running
 
 The drawings show a setup pose without egg, felt pen, elastic or cables. Leave slack in all leads clear of the jaw discs and pivot. Check the program **before plugging in**. In the [creator’s project](https://github.com/filippsudanov/ev3/blob/master/egg_painter.ev3) both the diagram note and the motor blocks in `Program.ev3p` give **A large spin, B large sweep, C medium lift**. The classroom catalogue instead lists A medium and B and C large. Swap the A and C leads when changing between these assignments and test one motor at a time with the holder empty. The project archive inspected had SHA-256 `0c7b0800d2d029e893b16b177a5ab67ab94ace3f47bb578b5638a0cea50c8edd`.

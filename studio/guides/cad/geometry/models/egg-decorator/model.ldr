@@ -30,10 +30,10 @@
 1 0 -20 -60 130 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 20 0 270 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the small gear gently. Three input teeth should move three large-wheel teeth, one third the angle.
-1 71 -40 0 170 0 1 0 0 0 1 1 0 0 32073.dat
-1 0 -40 0 140 1 0 0 0 1 0 0 0 1 32270.dat
-1 14 -40 0 125 1 0 0 0 1 0 0 0 1 32123b.dat
+0 // Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the 12t half a tooth to put a gap under a large tooth. Three input teeth should move three large-wheel teeth, one third the angle.
+1 71 -40 0 170 0 0.965926 -0.258819 0 0.258819 0.965926 1 0 0 32073.dat
+1 0 -40 0 140 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32270.dat
+1 14 -40 0 125 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32123b.dat
 0 STEP
 0 // Build the lift separately. Seat the medium motor between two grey 5L side bars. Pin each bar to both round holes in the bottom tab and add a vertical 7L at the front. Hold its output facing you. Keep the cable hole at the rear clear.
 1 71 -40 -160 70 1 0 0 0 1 0 0 0 1 99455.dat
@@ -50,11 +50,11 @@
 1 0 10 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 0 -140 80 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
-1 71 -40 -160 65 0 1 0 0 0 1 1 0 0 4519.dat
-1 19 -40 -160 35 -1 0 0 0 1 0 0 0 -1 6589.dat
-1 71 -60 -160 20 1 0 0 0 1 0 0 0 1 32073.dat
-1 19 -55 -160 20 0 0 1 0 1 0 -1 0 0 6589.dat
+0 // Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Index the transverse shaft half a tooth (15°) for the mesh. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
+1 71 -40 -160 60 0 1 0 0 0 1 1 0 0 4519.dat
+1 19 -40 -160 37 -1 0 0 0 1 0 0 0 -1 6589.dat
+1 71 -60 -160 20 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
+1 19 -57 -160 20 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 6589.dat
 1 71 -40 -60 100 0 0 1 1 0 0 0 1 0 32524.dat
 1 0 -80 -60 80 1 0 0 0 1 0 0 0 1 42003.dat
 1 1 -90 -80 80 1 0 0 0 1 0 0 0 1 43093.dat
@@ -215,7 +215,7 @@
 1 0 -70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
 0 // Bring the fork to the bevel shaft. Fit the 12-tooth wheel to the outer end and the 20-tooth wheel to the parallel fork axle two holes forward. Seat the pen on the rear faces of the yellow bars, between the greys. Loop an elastic over each end and around the barrel.
-1 0 -100 -160 20 0 0 1 0 1 0 -1 0 0 32270.dat
+1 0 -100 -160 20 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 32270.dat
 1 0 -100 -160 -20 0 0 1 0 1 0 -1 0 0 18575.dat
 1 0 -50 -160 -20 1 0 0 0 1 0 0 0 1 3706.dat
 1 71 -80 -160 40 0 1 0 -1 0 0 0 0 1 32524.dat

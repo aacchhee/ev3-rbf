@@ -68,13 +68,13 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 [03:31–04:30](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=211s)
 
-**EN** · Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the small gear gently. Three input teeth should move three large-wheel teeth, one third the angle.
+**EN** · Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the 12t half a tooth to put a gap under a large tooth. Three input teeth should move three large-wheel teeth, one third the angle.
 
-**NB** · Tre grå 5L gjennom det svarte doble 12-tenners hjulet inn i det røde navet under. Sett på gul halvbøssing. Bruk tre hulls senteravstand. Drei det lille hjulet forsiktig. Tre tenner flytter også det store tre tenner, en tredel av vinkelen.
+**NB** · Tre grå 5L gjennom det svarte doble 12-tenners hjulet inn i det røde navet under. Sett på gul halvbøssing. Bruk tre hulls senteravstand. Drei 12t en halv tann så en stor tann går i mellomrommet. Tre tenner flytter også det store tre tenner, en tredel av vinkelen.
 
-**RU** · Вставьте серую 5L через двойную шестерню на 12 зубьев в нижнюю красную ступицу. Добавьте жёлтую полувтулку. Между осями три модуля. Осторожно поверните малую шестерню на три зуба. Большая пройдёт три зуба, то есть втрое меньший угол.
+**RU** · Вставьте серую 5L через двойную шестерню на 12 зубьев в нижнюю красную ступицу. Добавьте жёлтую полувтулку. Между осями три модуля. Поверните малую на ползуба до зацепления, затем на три зуба. Большая пройдёт три зуба, то есть втрое меньший угол.
 
-**DE** · Grauen 5L durch das schwarze 12er-Doppelkegelrad unten in die rote Nabe stecken. Gelbe Halbbuchse aufsetzen. Drei Noppen Achsabstand prüfen. Das kleine Rad vorsichtig um drei Zähne drehen. Das große folgt um drei Zähne mit einem Drittel des Winkels.
+**DE** · Grauen 5L durch das schwarze 12er-Doppelkegelrad unten in die rote Nabe stecken. Gelbe Halbbuchse aufsetzen. Drei Noppen Achsabstand prüfen. Das 12er um einen halben Zahn bis zur Lücke drehen, dann um drei Zähne. Das große folgt um drei Zähne mit einem Drittel des Winkels.
 
 1 × `32073` (71) · 1 × `32270` (0) · 1 × `32123b` (14)
 
@@ -100,13 +100,13 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 [06:01](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=361s)
 
-**EN** · Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
+**EN** · Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Index the transverse shaft half a tooth (15°) for the mesh. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
 
-**NB** · Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Sett tannsidene mot hverandre. Fest to svarte kryssblokker på nedre tverrbjelke. Koble de øvre kryssene til stolpene med blå akselpinner. Lås bjelken på svingakselen. Prøv begge aksler med motorene av.
+**NB** · Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Drei tverrakselen en halv tann (15°) til inngrep. Fest to svarte kryssblokker på nedre tverrbjelke. Koble de øvre kryssene til stolpene med blå akselpinner. Lås bjelken på svingakselen. Prøv begge aksler med motorene av.
 
-**RU** · На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Сведите зубцы. На нижней поперечине закрепите два чёрных блока. Верхние кресты соедините со стойками синими штифтами. Зафиксируйте поперечину на оси поворота. Проверьте обе оси без питания.
+**RU** · На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Поверните поперечную ось на ползуба (15°) до зацепления. На нижней поперечине закрепите два чёрных блока. Верхние кресты соедините со стойками синими штифтами. Зафиксируйте поперечину на оси поворота. Проверьте обе оси без питания.
 
-**DE** · 3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Zähne zueinander richten. Zwei schwarze Kreuzverbinder an den unteren Querbalken stecken. Obere Kreuze mit blauen Achsstiften an den Pfosten befestigen. Querbalken mit der Schwenkachse verbinden. Beide Achsen stromlos prüfen.
+**DE** · 3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Querachse für den Eingriff um einen halben Zahn (15°) drehen. Zwei schwarze Kreuzverbinder an den unteren Querbalken stecken. Obere Kreuze mit blauen Achsstiften an den Pfosten befestigen. Querbalken mit der Schwenkachse verbinden. Beide Achsen stromlos prüfen.
 
 1 × `4519` (71) · 2 × `6589` (19) · 1 × `32073` (71) · 1 × `32524` (71) · 2 × `42003` (0) · 2 × `43093` (1) · 3 × `2780` (0) · 1 × `60483` (0)
 
