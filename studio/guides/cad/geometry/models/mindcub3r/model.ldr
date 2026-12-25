@@ -1,0 +1,455 @@
+0 MINDCUB3R Home 31313 - independent study of David Gilday's design
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Provisional joints and substitutions in AUDIT.md. No cables or reference cube in this file.
+0 // PDF 3–5 - Centre a three-hole link behind each crossbar. Feed two axles through the outer eyes from the left. Cap both pairs. The two middle holes stay open.
+1 0 -260 80 0 0 -1 0 -1 0 0 0 0 -1 40490.dat
+1 71 -260 80 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -280 80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 71 -260 80 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -240 80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 120 80 0 0 -1 0 -1 0 0 0 0 -1 40490.dat
+1 71 120 80 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 100 80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 71 120 80 20 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 140 80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+0 STEP
+0 // PDF 6–8 - Lay the lower spine holes up. Set the long rail over the right foot and the short end over the left. Seat the upright 5 × 7 frame on three pins. Leave the centre shaft line clear.
+1 0 -260 60 0 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 20 40 0 0 0 1 0 1 0 -1 0 0 32278.dat
+1 0 -200 40 0 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -160 60 0 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 -180 50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -280 40 0 0 0 -1 0 1 0 1 0 0 60484.dat
+1 0 -320 50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -300 50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -260 70 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 60 80 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 0 100 50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 120 60 0 0 -1 0 1 0 0 0 0 1 6558.dat
+1 71 -240 -20 0 0 0 1 1 0 0 0 1 0 64179.dat
+1 0 -280 30 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -240 30 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -200 30 0 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // PDF 9–11 - Thread two 25 cm leads under the spine, A to the left and C to the right. Fit the bent legs in mirror pairs. Pin across the legs at offsets ±3 and ±4 from centre (Education ±5 and ±6, including the preloaded pins). Keep the loops below the frame.
+1 0 -240 80 -20 0 1 0 -1 0 0 0 0 1 32009.dat
+1 0 -250 80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -250 80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -240 80 20 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 0 -250 80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -250 80 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 140 80 -20 0 1 0 -1 0 0 0 0 1 32009.dat
+1 0 130 80 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 140 80 20 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 0 130 80 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 80 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF 12–15 - Bridge the rear toes with two 11s, joined end to end over the shorter splice. Pin the seam from below. Check both rails are level. Keep the four outer ends accessible.
+1 4 -160 60 180 0 0 1 0 1 0 -1 0 0 32525.dat
+1 4 60 60 180 0 0 1 0 1 0 -1 0 0 32525.dat
+1 0 -40 80 180 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 -120 70 180 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 70 180 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 70 180 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 70 180 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // PDF 16–17 - Lay motor B on its side with the hub up and socket at the rear. Pin its rear lugs to the two vertical 3s. Step the right socket bracket back two pitches and bush its axle below. Pass the third 25 cm lead forward clear of the hub.
+1 15 60 0 0 0 1 0 1 0 0 0 0 -1 95658.dat
+1 0 20 60 200 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 -40 20 220 -1 0 0 0 0 1 0 1 0 32523.dat
+1 0 -40 0 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 20 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 40 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 -20 40 200 0 -1 0 1 0 0 0 0 1 6536.dat
+1 1 -20 50 200 0 1 0 -1 0 0 0 0 1 43093.dat
+1 0 -60 40 180 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -60 50 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -60 60 180 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 40 20 220 -1 0 0 0 0 1 0 1 0 32523.dat
+1 0 40 0 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 20 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 40 230 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 20 40 240 0 1 0 1 0 0 0 0 -1 6536.dat
+1 0 20 80 220 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 20 70 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 20 60 240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 20 60 240 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 60 40 180 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 60 50 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 50 180 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // PDF 18–21 - Stack the bent bearings around the idle shaft. Feed two 6L axles down through the 15-hole top rail in holes 6 and 12 from the left. Fit a 12-tooth gear on each. Count six pitches between centres.
+1 0 0 -20 0 0 0 1 0 -1 0 1 0 0 32009.dat
+1 0 0 20 0 0 0 1 0 -1 0 1 0 0 32009.dat
+1 71 -100 0 0 0 1 0 0 0 1 1 0 0 48989.dat
+1 1 -140 0 0 0 -1 0 1 0 0 0 0 1 6558.dat
+1 71 0 0 80 0 -1 0 1 0 0 0 0 1 4519.dat
+1 1 0 0 40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -20 -40 0 0 0 1 0 1 0 -1 0 0 32278.dat
+1 0 -60 -10 0 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 -60 -60 0 1 0 0 0 0 1 0 -1 0 32270.dat
+1 0 60 -10 0 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 60 -60 0 1 0 0 0 0 1 0 -1 0 32270.dat
+1 14 -60 -5 0 1 0 0 0 0 1 0 -1 0 32123.dat
+1 14 -60 5 0 1 0 0 0 0 1 0 -1 0 32123.dat
+0 STEP
+0 // PDF 22–25 - Build up the left end of the frame. Stand A with its hub above the rail and outlet down. Slide the 7L axle across the hub. Check equal projection on both sides before fixing the cheeks.
+1 71 -140 -60 0 0 1 0 0 0 1 1 0 0 48989.dat
+1 0 -240 -70 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -200 -80 0 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 -260 -100 0 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -280 -90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -220 -90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -440 -140 0 0 -1 0 0 0 -1 1 0 0 95658.dat
+1 71 -440 -140 0 0 1 0 0 0 1 1 0 0 44294.dat
+1 1 -380 -60 0 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // PDF 26–34 - Add the mirrored doglegs along the frame. Slide the short crank links onto the hub axle from outside. Match both angles. Leave the outer pivots free to receive the fork.
+1 0 -380 -60 -20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 4 -440 -120 -60 0 0 -1 0 1 0 1 0 0 42003.dat
+1 0 -380 -100 -80 0 0 1 1 0 0 0 1 0 32524.dat
+1 0 -440 -100 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -380 -60 20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 1 -260 -60 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 4 -440 -120 60 0 0 -1 0 1 0 1 0 0 42003.dat
+1 0 -380 -100 80 0 0 1 1 0 0 0 1 0 32524.dat
+1 0 -440 -100 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -240 -20 -40 0 0 1 1 0 0 0 1 0 64179.dat
+1 1 -280 -60 -20 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -200 -60 -20 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // PDF 35–38 - Fit the right tower on the two leg pins. Turn the base over. Insert the four vertical foot axles through the corner blocks. Keep the lower ends parallel.
+1 0 160 -60 0 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 100 -50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 120 -50 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 160 -20 -20 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 150 20 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -260 80 -180 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 -250 80 -180 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 -260 120 -180 0 -1 0 1 0 0 0 0 1 4519.dat
+1 4 160 80 -180 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 150 80 -180 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 160 120 -180 0 -1 0 1 0 0 0 0 1 4519.dat
+1 0 160 -20 20 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 150 20 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -260 80 180 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 -250 80 180 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 -260 120 180 0 -1 0 1 0 0 0 0 1 4519.dat
+1 4 160 80 180 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 150 80 180 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 160 120 180 0 -1 0 1 0 0 0 0 1 4519.dat
+0 STEP
+0 // PDF 39 - Press tyres over all four rims. Slide them flat onto the axles from below, spokes up. Place on a level surface and check that every tyre bears weight.
+1 0 -260 130 -180 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 -260 130 -180 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 -260 130 180 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 -260 130 180 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 160 130 -180 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 160 130 -180 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 160 130 180 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 160 130 180 1 0 0 0 0 1 0 -1 0 44309.dat
+0 STEP
+0 // PDF 40–43 - Build the tray separately. Thread two parallel 8L axles through the outer bores of the cross blocks. Keep the middle row vertical and the two ends square. Check the proposed spacing against the gear.
+1 0 0 -80 -20 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 0 -80 20 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 -60 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 -40 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 -20 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 0 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 20 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 40 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 60 -80 0 1 0 0 0 0 1 0 -1 0 32184.dat
+0 STEP
+0 // PDF 44–45 - Push two blue axle pins through opposite gear sockets, one pitch either side of centre. Clip the 36-tooth wheel under the tray. Lower the 8L centre shaft through both. Check for a straight spindle.
+1 0 0 -60 0 1 0 0 0 0 1 0 -1 0 32498.dat
+1 1 -20 -70 0 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 20 -70 0 0 -1 0 1 0 0 0 0 1 43093.dat
+1 0 0 -30 0 0 -1 0 1 0 0 0 0 1 3707.dat
+0 STEP
+0 // PDF 46–48 - Cover the hub with parallel slats. Pin the outer slats first, then slide the two 9-hole edge beams over the projecting pins. Check the centre is flat and nothing rubs below.
+1 0 0 -100 -40 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 0 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 20 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 40 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 -60 -100 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 -60 -90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -100 -60 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 -80 0 0 1 1 0 0 0 1 0 40490.dat
+1 1 -40 -100 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 0 -100 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -100 -60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -20 -100 20 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 60 -100 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 60 -90 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -100 60 0 0 1 1 0 0 0 1 0 32316.dat
+1 0 0 -100 80 0 0 1 1 0 0 0 1 0 40490.dat
+1 1 -40 -100 60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -40 -100 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 0 -100 60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -100 60 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -100 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 20 -100 -20 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // PDF 49–53 - Lift the front and rear stops from the ends of each 9. Slide an 8L axle through their top eyes, with one sleeve between two bushes. Leave the faces parallel.
+1 0 0 -140 -80 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 0 -140 -80 0 0 1 1 0 0 0 1 0 6538.dat
+1 4 -30 -140 -80 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 -50 -140 -80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 -70 -140 -80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 -60 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 30 -140 -80 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 50 -140 -80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 70 -140 -80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 60 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 0 -140 80 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 0 -140 80 0 0 1 1 0 0 0 1 0 6538.dat
+1 4 -30 -140 80 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 -50 -140 80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 -70 -140 80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 -60 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 30 -140 80 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 50 -140 80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 70 -140 80 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 60 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF 54–58 - For this proposed tray use two shorter 6L side rails to clear the 8L ends. Centre the sleeves. Put two upright links on either side of each sleeve. Lock the lower edges with paired 5s. Check the opposing rails are eight pitches apart.
+1 0 -80 -140 0 0 1 0 0 0 1 1 0 0 3706.dat
+1 4 -80 -140 0 1 0 0 0 1 0 0 0 1 6538.dat
+1 0 -80 -140 -30 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 -80 -140 -50 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 -80 -120 -40 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 -80 -100 -70 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 -50 -80 -80 0 0 1 1 0 0 0 1 0 32316.dat
+1 4 -100 -120 -80 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 -90 -80 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 -140 30 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 -80 -140 50 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 -80 -120 40 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 -80 -100 70 0 1 0 0 0 1 1 0 0 43093.dat
+1 0 50 -80 -80 0 0 1 1 0 0 0 1 0 32316.dat
+1 4 100 -120 -80 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 90 -80 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 -140 0 0 1 0 0 0 1 1 0 0 3706.dat
+1 4 80 -140 0 1 0 0 0 1 0 0 0 1 6538.dat
+1 0 80 -140 -30 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 80 -140 -50 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 80 -120 -40 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 80 -100 -70 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 -50 -80 80 0 0 1 1 0 0 0 1 0 32316.dat
+1 4 -100 -120 80 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 -90 -80 70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 -140 30 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 80 -140 50 -1 0 0 0 0 1 0 1 0 60483.dat
+1 0 80 -120 40 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 80 -100 70 0 1 0 0 0 1 1 0 0 43093.dat
+1 0 50 -80 80 0 0 1 1 0 0 0 1 0 32316.dat
+1 4 100 -120 80 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 90 -80 70 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // PDF 59 - Feed the shaft through the central bearing. Trap the spacer between the bearing rails before pushing through the bottom hole. Turn slowly. Both small gears must stay in mesh without lifting the tray.
+1 71 0 0 0 1 0 0 0 0 1 0 -1 0 4716.dat
+1 14 0 -25 0 1 0 0 0 0 1 0 -1 0 32123.dat
+1 14 0 25 0 1 0 0 0 0 1 0 -1 0 32123.dat
+0 STEP
+0 // PDF 60–63 - Start the fork separately. Make opposite cheeks, short bent ends inward. Insert the blue pins from the outside. Overlap the 11-hole tails by four holes, keeping both tails flush.
+1 4 -306.617388 -114.862897 -100 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32525.dat
+1 0 -239.704327 -189.177379 -80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32524.dat
+1 1 -279.852164 -144.58869 -80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 6558.dat
+1 1 -253.086939 -174.314483 -80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 6558.dat
+1 4 -306.617388 -114.862897 100 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32525.dat
+1 0 -239.704327 -189.177379 80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32524.dat
+1 1 -279.852164 -144.58869 80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 6558.dat
+1 1 -253.086939 -174.314483 80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 6558.dat
+0 STEP
+0 // PDF 64–67 - Join both sides with the 7-hole ties. Push the 15s onto the outer pins and add the short tip connectors. Count the same number of exposed holes on each side.
+1 0 -199.556491 -233.766069 -60 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32278.dat
+1 0 -159.408654 -278.354758 -80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32316.dat
+1 0 -266.469551 -159.451586 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -239.704327 -189.177379 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -212.939103 -218.903172 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -186.173879 -248.628965 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -159.408654 -278.354758 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 4 -104.397922 -309.560836 -80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 42003.dat
+1 0 -119.260818 -322.943448 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -199.556491 -233.766069 60 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32278.dat
+1 0 -159.408654 -278.354758 80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32316.dat
+1 0 -266.469551 -159.451586 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -239.704327 -189.177379 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -212.939103 -218.903172 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -186.173879 -248.628965 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -159.408654 -278.354758 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 4 -104.397922 -309.560836 80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 42003.dat
+1 0 -119.260818 -322.943448 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -238.224043 -160.93187 0 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 32524.dat
+1 4 -211.458819 -190.657663 -80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32316.dat
+1 0 -238.224043 -160.93187 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 4 -211.458819 -190.657663 80 0.743145 0 0.669131 0.669131 0 -0.743145 0 1 0 32316.dat
+1 0 -238.224043 -160.93187 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -184.693594 -220.383456 0 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 32524.dat
+1 0 -184.693594 -220.383456 -70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -184.693594 -220.383456 70 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+0 STEP
+0 // PDF 68–73 - Make the pressing bar. Sandwich the two hanging ends between 9s. Insert red stops from the front, then the axle and spacers below. Seat the bar squarely across the fork. Both stops must face the tray.
+1 0 -92.495594 -352.669241 0 -0.743145 -0.669131 0 -0.669131 0.743145 0 0 0 -1 40490.dat
+1 0 -79.112982 -367.532137 0 -0.743145 -0.669131 0 -0.669131 0.743145 0 0 0 -1 40490.dat
+1 0 -76.152413 -311.04112 -80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 32316.dat
+1 0 -85.804288 -360.100689 -40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 0 -85.804288 -360.100689 -60 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 1 -92.495594 -352.669241 -80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 6558.dat
+1 4 -46.42662 -284.275896 -80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 32054.dat
+1 4 -62.769801 -325.904016 -80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 32523.dat
+1 0 -69.461107 -318.472568 -80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 0 -76.152413 -311.04112 80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 32316.dat
+1 0 -85.804288 -360.100689 40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 0 -85.804288 -360.100689 60 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 1 -92.495594 -352.669241 80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 6558.dat
+1 4 -46.42662 -284.275896 80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 32054.dat
+1 4 -62.769801 -325.904016 80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 32523.dat
+1 0 -69.461107 -318.472568 80 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 2780.dat
+1 0 -61.289516 -297.658508 0 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 3707.dat
+1 4 -61.289516 -297.658508 0 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 6538.dat
+1 0 -61.289516 -297.658508 -40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 3713.dat
+1 0 -61.289516 -297.658508 40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 3713.dat
+0 STEP
+0 // PDF 74–80 - Assemble the return yoke from the bottom axle up. Put the two black angles between the bushes. Insert the upper pins last. This proposed linkage should fold without twisting the two arms.
+1 0 -205.828199 -174.094755 -40 -0.994522 0 -0.104528 -0.104528 0 0.994522 0 1 0 32524.dat
+1 0 -199.556491 -233.766069 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -205.828199 -174.094755 40 -0.994522 0 -0.104528 -0.104528 0 0.994522 0 1 0 32524.dat
+1 0 -199.556491 -233.766069 50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -212.099906 -114.423441 0 0 1 0 0 0 1 1 0 0 3707.dat
+1 14 -212.099906 -114.423441 -65 1 0 0 0 1 0 0 0 1 32123.dat
+1 0 -212.099906 -114.423441 -20 1 0 0 0 0 -1 0 1 0 32526.dat
+1 14 -212.099906 -114.423441 65 1 0 0 0 1 0 0 0 1 32123.dat
+1 0 -212.099906 -114.423441 20 1 0 0 0 0 -1 0 1 0 32526.dat
+0 STEP
+0 // PDF 81–83 - Lower the fork over A. Feed the pivot axles from the outside and pin the fairings on with their narrow ends down. The crank angle is inferred. Move by hand and stop at any contact with the brick.
+1 71 -320 -100 -80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 4519.dat
+1 71 -320 -100 -40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 48989.dat
+1 15 -266.469551 -159.451586 -120 0 0.743145 -0.669131 0 0.669131 0.743145 1 0 0 64681.dat
+1 15 -253.086939 -174.314483 -120 0 0.743145 0.669131 0 0.669131 -0.743145 -1 0 0 64391.dat
+1 0 -306.617388 -114.862897 -110 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -293.234776 -129.725793 -110 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 71 -320 -100 80 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 4519.dat
+1 71 -320 -100 40 0.669131 0.743145 0 -0.743145 0.669131 0 0 0 1 48989.dat
+1 15 -266.469551 -159.451586 120 0 0.743145 -0.669131 0 0.669131 0.743145 1 0 0 64393.dat
+1 15 -253.086939 -174.314483 120 0 0.743145 0.669131 0 0.669131 -0.743145 -1 0 0 64683.dat
+1 0 -306.617388 -114.862897 110 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+1 0 -293.234776 -129.725793 110 0 0.669131 0.743145 0 -0.743145 0.669131 1 0 0 2780.dat
+0 STEP
+0 // PDF 84–86 - Stand one H frame upright. Pin C to the inside, socket down. Put a 3L shaft and the tan bevel on the upward output. Check the small gear turns without touching the frame.
+1 71 260 -80 -40 1 0 0 0 0 1 0 -1 0 64178.dat
+1 15 260 -70 0 0 1 0 0 0 1 1 0 0 99455.dat
+1 0 240 -60 -30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 280 -60 -30 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 260 -80 0 0 -1 0 1 0 0 0 0 1 4519.dat
+1 19 260 -85 0 1 0 0 0 0 1 0 -1 0 6589.dat
+0 STEP
+0 // PDF 87–91 - Mirror the H frame. Insert the 36-tooth wheel between the frames before closing them. Run the 7L axle horizontally through the bearing links. Check the proposed bevel mesh by hand before fitting the crank.
+1 71 260 -80 40 1 0 0 0 0 1 0 -1 0 64178.dat
+1 0 240 -60 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 280 -60 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 260 -130 -60 0 0 1 1 0 0 0 1 0 32523.dat
+1 71 320 -60 0 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 240 -130 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 260 -130 60 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 240 -130 50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 260 -130 -15 1 0 0 0 1 0 0 0 1 32498.dat
+1 71 260 -130 0 0 1 0 0 0 1 1 0 0 44294.dat
+1 4 240 -130 -80 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 240 -130 80 0 1 0 0 0 1 1 0 0 32184.dat
+0 STEP
+0 // PDF 92–94 - Pin the first two 13s outside the uprights. Build the sensor bridge with the bends facing each other. Feed its axle through the centre of the colour sensor tab. Aim the window down, socket up.
+1 0 292 -136 -60 0.8 0 0.6 0.6 0 -0.8 0 1 0 41239.dat
+1 0 220 -40 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 364 -272 -20 0 0 1 1 0 0 0 1 0 32009.dat
+1 0 292 -136 60 0.8 0 0.6 0.6 0 -0.8 0 1 0 41239.dat
+1 0 220 -40 50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 364 -272 20 0 0 1 1 0 0 0 1 0 32009.dat
+1 15 204 -272 0 0 1 0 0 0 -1 -1 0 0 95650.dat
+1 71 204 -272 0 0 1 0 0 0 1 1 0 0 4519.dat
+0 STEP
+0 // PDF 95–97 - Close the parallelogram with the second pair of 13s. Feed pivots inwards through the ends. Match both crank links. Sweep the head by hand. The lens must stay horizontal and the links clear the gear.
+1 0 372 -136 -60 0.8 0 0.6 0.6 0 -0.8 0 1 0 41239.dat
+1 0 300 -40 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 384 -232 -40 0 0 1 1 0 0 0 1 0 32524.dat
+1 1 364 -232 -40 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 444 -232 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 260 -130 -100 0 0 1 1 0 0 0 1 0 32316.dat
+1 1 220 -130 -90 0 1 0 0 0 1 1 0 0 43093.dat
+1 0 372 -136 60 0.8 0 0.6 0.6 0 -0.8 0 1 0 41239.dat
+1 0 300 -40 50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 384 -232 40 0 0 1 1 0 0 0 1 0 32524.dat
+1 1 364 -232 40 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 444 -232 50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 260 -130 100 0 0 1 1 0 0 0 1 0 32316.dat
+1 1 220 -130 90 0 0 1 0 1 0 -1 0 0 43093.dat
+0 STEP
+0 // PDF 98 - Offer the tower to the right-hand bracket. Slide the 5L cross axle in from the front. Check the proposed attachment at both lower corners. Move the head away from the tray for loading.
+1 71 220 -60 0 0 1 0 0 0 1 1 0 0 32073.dat
+1 0 200 -60 -20 0 0 1 1 0 0 0 1 0 32523.dat
+1 4 180 -60 -40 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 200 -60 20 0 0 1 1 0 0 0 1 0 32523.dat
+1 1 200 -60 0 0 1 0 0 0 1 1 0 0 6558.dat
+1 4 180 -60 40 0 0 1 0 1 0 -1 0 0 32054.dat
+0 STEP
+0 // PDF 99–104 - Build the infrared head separately. Turn the dark window forward. Fit the side blocks and pass two 6L shafts through the red connectors above the window. Leave the centre for the crest.
+1 15 20 -220 180 1 0 0 0 1 0 0 0 1 95654.dat
+1 71 -30 -260 180 1 0 0 0 1 0 0 0 1 48989.dat
+1 4 0 -300 160 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 0 -300 160 0 1 0 0 0 1 1 0 0 3706.dat
+1 15 -20 -300 160 0 0 -1 0 1 0 1 0 0 11946.dat
+1 71 70 -260 180 1 0 0 0 1 0 0 0 1 48989.dat
+1 4 40 -300 160 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 40 -300 160 0 1 0 0 0 1 1 0 0 3706.dat
+1 15 60 -300 160 0 0 1 0 1 0 -1 0 0 11947.dat
+0 STEP
+0 // PDF 105–109 - Build the lower mask on a 5L axle. Clip it below the IR window, then add the two bent struts from behind. Check the struts lean towards the tray and the window stays open.
+1 71 20 -200 140 0 1 0 0 0 1 1 0 0 32073.dat
+1 4 20 -200 120 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -40 -200 260 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 4 -20 -200 120 0 0 -1 -1 0 0 0 1 0 60483.dat
+1 0 80 -200 260 0 1 0 0 0 -1 -1 0 0 32009.dat
+1 4 60 -200 120 0 0 1 1 0 0 0 1 0 60483.dat
+0 STEP
+0 // PDF 110 - Press three blade roots into the red crown connectors. Place the tallest upright, then fan the others towards the rear. Confirm all tips clear the arm.
+1 4 20 -315 136 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 20 -324 136 1 0 0 0 0 1 0 -1 0 98568.dat
+1 4 20 -315 164 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 20 -324 164 1 0 0 0 -0.406737 0.913545 0 -0.913545 -0.406737 98568.dat
+1 4 20 -315 192 1 0 0 0 0 -1 0 1 0 32013.dat
+1 4 20 -324 192 1 0 0 0 -0.882948 0.469472 0 -0.469472 -0.882948 98568.dat
+0 STEP
+0 // PDF 111–113 - Fit the two 5s behind the rail, posts six pitches apart. The proposed setback adds three pitches behind the tray. Check a 56 mm cube with the fork parked. Run the 35 cm distance lead underneath. Leave a loop in the 50 cm colour lead outside the moving arms. Check both sight lines with the tray empty.
+1 0 -40 80 240 1 0 0 0 1 0 0 0 1 32316.dat
+1 71 -40 60 260 0 0 -1 1 0 0 0 -1 0 48989.dat
+1 0 -40 70 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 70 240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 70 280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 0 260 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 -50 60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -50 -40 260 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 80 80 240 1 0 0 0 1 0 0 0 1 32316.dat
+1 71 80 60 260 0 0 -1 1 0 0 0 -1 0 48989.dat
+1 0 80 70 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 70 240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 70 280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 0 260 0 1 0 0 0 1 1 0 0 32524.dat
+1 0 90 60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 90 -40 260 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // PDF 114–116 - Seat the EV3 screen up, buttons left. Trace A to the fork, B to the tray, C to the scanner. In the original, distance goes to 1 and colour to 2. The project expects colour on 3. Check your choice and test an empty sweep first.
+1 15 -160 -20 -140 0 0 1 0 1 0 -1 0 0 95646.dat
+1 71 -280 80 -140 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -280 70 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -280 70 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -240 20 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -240 -20 -40 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -240 -20 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -220 -20 -50 0 1 0 0 0 1 1 0 0 2780.dat
