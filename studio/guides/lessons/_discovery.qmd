@@ -1,0 +1,94 @@
+::::: {#guide-discovery .course}
+
+:::: {.chapter data-page="3" data-tab="Frame"}
+
+## Make a balanced base
+
+**Education set 45544 · Steps 1–7**\
+Keep the brick switched off. Place the two large motors side by side with their axle sockets facing outwards. Connect them across the frame. Build the support for the steel ball and attach it at the rear, opposite the sensor mounts.
+
+::: {.plan role="img" aria-label="Discovery layout from above. Ultrasonic at the front, motors B and C on the sides and a ball caster at the rear."}
+[Front · ultrasonic]{.nose}
+[B]{.wheel}
+[EV3]{.hub}
+[C]{.wheel}
+[Rear · ball caster]{.tail}
+:::
+
+**Check the ball.** It should turn in its housing. Compare both sides of the frame before fitting the brick. Use the original drawings for the exact pin holes.
+
+::::
+
+:::: {.chapter data-page="4" data-tab="Wheels"}
+
+## Set the brick between the wheels
+
+**Steps 8–13 · Pages 4–5**\
+Fit the second frame and side beams. Place the EV3 on top with the display visible and its sockets accessible. Add the lower crossbeam, then build a matching pair of wheels. Press each axle into a large motor, leaving the tyre clear of the side beam.
+
+```{.choice-exercise}
+#| label: discovery-balance
+Which three parts should touch a flat table under the finished base?
+
+1. [x] Both drive tyres and the ball caster.
+2. [ ] Both tyres and a colour sensor.
+   > A colour sensor needs a small gap above the surface.
+3. [ ] One tyre, the ball and the underside of the brick.
+   > Check the two wheels for equal height and matching rims.
+
+Three contact points let the ball roll freely as the wheels turn the chassis.
+```
+
+::::
+
+:::: {.chapter data-page="6" data-tab="Front"}
+
+## Fit the front module
+
+**Steps 14–16**\
+Build the front frame separately. Pin the medium motor into the frame and attach the module between the side beams. Fit the touch sensor so the red button can press and spring back. Leave access to the motor shaft.
+
+**Trace the cables with the power off.** Looking forward from behind the robot, follow the left wheel to **B** and the right wheel to **C**. Use **A** for the optional medium motor. Leave enough slack for the front module without making a loop near a tyre.
+
+::::
+
+:::: {.chapter data-page="7" data-tab="Sensors"}
+
+## Keep the two round eyes clear
+
+**Steps 17–20 · Pages 7–8**\
+Face the ultrasonic sensor forward and the colour sensor down. Keep cables away from the ultrasonic openings. Compare the top and bottom of your robot with the final two views on page 8.
+
+- **Range** needs the ultrasonic sensor on **4**. Its readings can be expressed in centimetres.
+- **Dual** needs a second colour sensor. Connect the pair to **1** and **3** instead of using **1** for touch. Line up the lenses at the same height.
+- If you use the gyro, secure it to the frame and connect it to **2**.
+
+**Check the geometry.** Slide a strip of paper under the front edge. It should pass under the colour sensors without catching.
+
+::::
+
+:::: {.chapter data-page="8" data-tab="Check"}
+
+## Predict the first beep
+
+**Range version · Ultrasonic on 4**\
+Leave the brick off. A lesson checks a distance after each short wait. It beeps on the first reading **strictly less than 20 cm**. Read these pretend measurements in order.
+
+[38 cm]{.sample} [24 cm]{.sample} [20 cm]{.sample} [17 cm]{.sample}
+
+```{.choice-exercise}
+#| label: discovery-range-threshold
+At which reading does the lesson beep?
+
+1. [ ] 24 cm
+   > The box is getting closer but 24 is still greater than 20.
+2. [ ] 20 cm
+   > At 20 the values are equal. The lesson uses a strict comparison.
+3. [x] 17 cm
+
+17 is the first reading below 20. How would the answer change if the lesson used less than or equal to 20?
+```
+
+::::
+
+:::::

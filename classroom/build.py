@@ -1,42 +1,29 @@
-"""Build a private static site from the shared Studio bundle and CTM Assessment."""
+"""Build the GitHub Pages site from the shared Studio bundle and CTM Assessment."""
 
 from hashlib import sha256
 from importlib.metadata import distribution
 import json
+import os
+import re
 from pathlib import Path
 import shutil
-import subprocess
-from urllib.request import urlopen
 from zipfile import ZipFile, ZIP_DEFLATED
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "classroom"
-BUILD = ROOT / "build"
+from quarto_build import BUILD, ROOT, SOURCE, render
+
 PROJECT = BUILD / "quarto"
 SITE = PROJECT / "_site"
-CTM = "https://erasmus-ctm.github.io/ctm-assessment/ctm-assessment.zip"
-CTM_SHA = "47c37300ea7021cc17c7f79947eb13501f02e4b184ffd407a4528c33096edfed"
 
 
 def setup():
-    PROJECT.mkdir(exist_ok=True, parents=True)
-    archive = BUILD / "ctm-assessment.zip"
-    if not archive.exists():
-        with urlopen(CTM, timeout=90) as response:
-            data = response.read()
-        if sha256(data).hexdigest() != CTM_SHA:
-            raise ValueError("CTM release changed. Review the new archive before updating the pin.")
-        archive.write_bytes(data)
-    if sha256(archive.read_bytes()).hexdigest() != CTM_SHA:
-        raise ValueError("Unexpected CTM archive")
-    with ZipFile(archive) as bundle:
-        bundle.extractall(PROJECT)
-    for name in ("index.qmd", "_quarto.yml", "classroom.css", "boot.js"):
-        shutil.copyfile(SOURCE / name, PROJECT / name)
-    quarto = shutil.which("quarto")
-    if not quarto:
-        raise RuntimeError("Install Quarto first")
-    subprocess.run([quarto, "render"], cwd=PROJECT, check=True)
+    render(PROJECT, SOURCE, ("index.qmd", "_quarto.yml", "classroom.css", "boot.js"))
+    shutil.copyfile(ROOT / "LICENSE", SITE / "GPL-3.0.txt")
+    revision = os.getenv("GITHUB_SHA")
+    if revision and re.fullmatch(r"[0-9a-f]{40}", revision):
+        page = SITE / "index.html"
+        link = "https://github.com/aacchhee/ev3-rbf"
+        html = page.read_text(encoding="utf8").replace(f'href="{link}"', f'href="{link}/tree/{revision}"')
+        page.write_text(html, encoding="utf8")
 
 
 def compiler(folder):
@@ -62,8 +49,10 @@ def compiler(folder):
                 code = code.replace("    import usb.util", "    usb = None  # Brick Studio web build, no USB")
             output.writestr(relative, code)
         output.writestr("ev3_dc/LICENSE", package.read_text("LICENSE"))
-        output.writestr("ev3_dc/NOTICE", "ev3_dc 0.9.10.2, Christoph Gaukel. GPL-3.0-or-later.\n"
-                        "Brick Studio uses a reduced __init__.py and omits USB loading in ev3.py.\n")
+        notice = ("ev3_dc 0.9.10.2, Christoph Gaukel. GPL-3.0-or-later.\n"
+                  "Brick Studio uses a reduced __init__.py and omits USB loading in ev3.py.\n")
+        output.writestr("ev3_dc/NOTICE", notice)
+        (SITE / "ev3-dc-notice.txt").write_text(notice + "\n" + package.read_text("LICENSE"), encoding="utf8")
 
 
 def web_editor():

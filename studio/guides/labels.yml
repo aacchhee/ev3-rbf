@@ -1,4 +1,5 @@
 # Columns are English, Norwegian Bokmål, Russian and German.
+guided: ["Guide + exercises · EN", "Veiledning og oppgaver · EN", "Инструкция и задания · EN", "Anleitung und Übungen · EN"]
 heading: [Build guides, Byggeveiledninger, Инструкции по сборке, Bauanleitungen]
 back: [Editor, Redigering, Редактор, Editor]
 find: ["Robot, kit or lesson…", "Robot, sett eller oppgave…", "Робот, набор или урок…", "Roboter, Set oder Lektion…"]

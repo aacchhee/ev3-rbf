@@ -1,0 +1,92 @@
+::::: {#guide-enterprise .course}
+
+:::: {.chapter data-page="3" data-tab="Frame"}
+
+## Build the motor frame
+
+**Home set 31313 · Steps 1–6**\
+Set the EV3 brick aside, switched off. Find two large motors and the rectangular frame. Pair the motors so the red axle sockets face out on opposite sides. Pin them to the frame, then fit the long beams along the sides of the brick and join the two assemblies.
+
+::: {.plan role="img" aria-label="Enterprise layout from above. Infrared at the front, motors B and C on the sides and small wheels at the rear."}
+[Front · infrared]{.nose}
+[B]{.wheel}
+[EV3]{.hub}
+[C]{.wheel}
+[Rear · small wheels]{.tail}
+:::
+
+**Look from behind.** The left and right sockets should line up across the chassis. Check that no beam covers a cable socket. Follow the original drawings for the exact pin holes.
+
+::::
+
+:::: {.chapter data-page="4" data-tab="Wheels"}
+
+## Leave space for the wheels
+
+**Steps 7–15 · Pages 4–5**\
+Fit the two side supports and the beams under the brick. Slide the rear axle through its supports. Add the small wheels and retainers, then fit the two large tyres to the drive hubs. Leave a narrow gap between each tyre and the beam beside it.
+
+```{.choice-exercise}
+#| label: enterprise-clearance
+The right tyre rubs against a beam once per turn. What should you check first?
+
+1. [ ] Increase the speed in Python.
+   > Speed cannot straighten a wheel. Leave the brick off.
+2. [x] Check the tyre seating and the gap at the hub.
+3. [ ] Exchange the B and C cables.
+   > Swapping cables changes which motor gets a command. The tyre still rubs.
+
+With the brick off, check that each tyre sits evenly on its rim.
+```
+
+::::
+
+:::: {.chapter data-page="6" data-tab="Front"}
+
+## Make room for attachments
+
+**Steps 16–18**\
+Turn the chassis over. Fit the lower frame across the two sides, then return the robot to its wheels. Add the short mounts for the front assembly. If you fit the medium motor, leave its output facing the attachment and use **A** for this lesson.
+
+**Check the fit.** Set the robot on a level table. Look along the bottom edge from the front. No beam or cable should drag below the wheels. Trace the large motor cables, left to **B** and right to **C**, looking forward from behind the robot.
+
+::::
+
+:::: {.chapter data-page="7" data-tab="Sensors"}
+
+## Choose the front sensors
+
+**Steps 19–24 · Pages 7–8**\
+Choose a version above and compare the wiring below with your build. Put the touch switch where its red button can move freely. Keep the dark infrared window facing forward. Point the colour sensor at the floor.
+
+- **Range** uses infrared on **4**. Keep the window clear of cables.
+- **Dual** uses two colour sensors on **1** and **3** at the same height. The second sensor replaces the touch input. You will need an extra colour sensor.
+- The gyro on **2** is optional and extra to the Home set. Fix it firmly if you use one.
+
+**Try it on paper.** Draw two tracks for the colour sensors. Place a paper line across both. Move one track slightly forward. Would both sensors reach the line together?
+
+::::
+
+:::: {.chapter data-page="8" data-tab="Check"}
+
+## Read the range correctly
+
+**Range version · Infrared on 4**\
+Leave the EV3 switched off. Imagine that a box moves towards the robot. The proximity reading falls from 60 to 18. A smaller reading generally means a nearer object.
+
+```{.choice-exercise}
+#| label: enterprise-range-units
+A lesson beeps when infrared proximity is below 20. What can you tell from the reading 18?
+
+1. [ ] The box is exactly 18 cm away.
+   > The infrared sensor reports relative proximity. The surface also affects the value.
+2. [ ] The box must be farther away than before.
+   > Compare 18 with the earlier reading of 60.
+3. [x] The beep condition is true, but the distance in centimetres is unknown.
+
+18 is below 20. For an exact distance task, choose a sensor that measures distance in physical units.
+```
+
+::::
+
+:::::

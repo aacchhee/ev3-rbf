@@ -47,6 +47,10 @@ If you double the frequency and leave the duration alone, what changes?
 Try both numbers in the two-tone example in Brick Studio.
 ```
 
+[Brick Studio source](https://github.com/aacchhee/ev3-rbf) · [GPL v3 or later](./GPL-3.0.txt)\
+[ev3_dc](https://github.com/ChristophGaukel/ev3-python3) 0.9.10.2 by Christoph Gaukel
+([changes](./ev3-dc-notice.txt)) · [CTM Assessment](./ctm-sources.json) ([AGPL v3](./ctm-LICENSE.txt))
+
 :::
 
 ```{=html}

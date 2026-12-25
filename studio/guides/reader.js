@@ -33,10 +33,57 @@ function options(id,pairs,initial) {
   select.replaceChildren(...pairs.map(([key,text])=>new Option(text,key)));
   if (pairs.some(([key])=>key === initial)) select.value = initial;
 }
+// Only the checked-in Quarto document supplies teaching content. Packs supply pictures.
+const courses = new Map(Array.from(document.querySelectorAll('#guideContent .course'),
+  course=>[course.id.slice('guide-'.length),course]));
+const catalogue = items.slice().sort((a,b)=>Number(courses.has(b.id))-Number(courses.has(a.id)));
+const progress = new Map();
+function showCourse() {
+  const course = courses.get(section);
+  el('workshop').hidden = !course;
+  if (!course) return;
+  for (const item of courses.values()) item.hidden = item!==course;
+  const chapters = [...course.querySelectorAll('.chapter')];
+  const buttons = chapters.map((chapter,i)=>{
+    const button = node('button',(i+1)+' · '+chapter.dataset.tab);
+    button.onclick = ()=>choose(i,true);
+    return button;
+  });
+  el('chapters').replaceChildren(...buttons);
+  el('chapters').setAttribute('aria-label',el('title').textContent);
+  function choose(index,focus) {
+    progress.set(section,index);
+    const active = chapters[index];
+    chapters.forEach((chapter,i)=>{
+      chapter.hidden = index!==i;
+      if (index===i) buttons[i].setAttribute('aria-current','step');
+      else buttons[i].removeAttribute('aria-current');
+    });
+    const page = Number(active.dataset.page);
+    el('seePage').hidden = !(book?.sections.get(section)?.length>=page);
+    el('seePage').textContent = t('page')+' '+page+' ↓';
+    el('seePage').onclick = ()=>{
+      turn(page);
+      el('reader').scrollIntoView();
+      el('page').focus({preventScroll:true});
+    };
+    if (!args.has('native')) el('link').href = guides.get(section)+'#page='+page;
+    const next = chapters[index+1];
+    el('continue').textContent = (next ? next.dataset.tab : t('wiring'))+' →';
+    el('continue').onclick = ()=>next ? choose(index+1,true) : el('wiring').focus();
+    if (focus) {
+      const heading = active.querySelector('h2');
+      heading.tabIndex = -1;
+      heading.focus({preventScroll:true});
+      el('workshop').scrollIntoView();
+    }
+  }
+  choose(progress.get(section)||0,false);
+}
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
   const cards = [];
-  for (const item of items) {
+  for (const item of catalogue) {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
     if (el('kit').value && String(profile.kit) !== el('kit').value) continue;
@@ -46,7 +93,10 @@ function drawCards() {
     if (!term.every(w=>words.includes(w))) continue;
     const button = document.createElement('button');
     const ready = book?.keys.has(item.id);
-    const chip = node('span',ready ? t('ready') : t(item.kind));
+    const course = courses.has(item.id);
+    const chip = node('span',[course && t('guided'), ready && t('ready'),
+      !ready && !course && t(item.kind)].filter(Boolean).join(' · '));
+    if (course) button.classList.add('guided');
     if (ready) chip.className = 'ready';
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
     if (ready && book.sections.has(item.id)) {
@@ -93,6 +143,7 @@ function show() {
     el('ports').append(box);
   }
   el('lesson').textContent = p.lesson;
+  showCourse();
   el('reader').hidden = !book?.sections.has(section);
   if (!el('reader').hidden) el('access').textContent=t('ready')+' · '+t('pages');
   el('sheet').classList.remove('big');
@@ -308,7 +359,7 @@ document.addEventListener('keydown',event=>{
     else if (selected) el('list').click();
     else if (embedded) el('back').click();
   }
-  if (!selected || el('reader').hidden || /INPUT|SELECT/.test(event.target.tagName)) return;
+  if (!selected || el('reader').hidden || /INPUT|SELECT/.test(event.target.tagName) || event.target.closest('#workshop')) return;
   if (event.key==='ArrowRight') el('next').click();
   if (event.key==='ArrowLeft') el('prev').click();
 });

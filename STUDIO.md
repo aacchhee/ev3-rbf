@@ -6,7 +6,7 @@ A student can start with blocks on an Android tablet, convert the lesson to Pyth
 
 ## First lesson
 
-1. On [draft #22](https://github.com/aacchhee/ev3-rbf/pull/22), download the Windows or Android archive. Extract it. On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
+1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. **Build guides** includes the interactive Enterprise and Discovery lessons. For native apps, use the [Windows or Android build](https://github.com/aacchhee/ev3-rbf/actions/workflows/studio.yml). On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
 2. The first lesson plays two tones. Tap **Simulate**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The simulation records tones visually. **Check .rbf** should report 84 bytes without using the brick.
 3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
 4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
@@ -140,7 +140,7 @@ Events, open-ended motion, full display, lists, text, custom blocks, unbounded l
 
 The four [YAML files](studio/locales) share the sections `groups`, `blocks`, `choices` and `ui`. Keys are stable identifiers. Each block input appears once as `%1`, `%2`, etc. Translators may reorder these placeholders. The [build validator](studio/localize.cjs) checks the key sets and placeholder signatures against [catalog.py](studio/catalog.py) and the English interface strings, then packages local translations and Blockly's messages. To add another language, register its locale in the validator, supply the matching Blockly messages and YAML file, and extend the language tests.
 
-The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
+Install Quarto 1.9.35 for the shared [guide build](classroom/README.md). The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
 
 ```powershell
 python -m pip install -e ".[windows]"

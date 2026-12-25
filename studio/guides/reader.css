@@ -4,9 +4,9 @@
 body{margin:0;overflow-wrap:anywhere}
 header,.bar,.filters,.source{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
 header{background:#172541;color:white;padding:.7rem 1rem}
-strong{margin-right:auto;font-size:1.2rem}
+header strong{margin-right:auto;font-size:1.2rem}
 button,input,select,a{font:inherit;max-width:100%;min-width:0}
-button,select,input:not([type=checkbox]),a{padding:.56rem .82rem;min-height:2.8rem;border-radius:.65rem;border:1px solid #cbd4e3;color:#192846;background:white}
+button,select,input:not([type=checkbox]):not([type=radio]),a{padding:.56rem .82rem;min-height:2.8rem;border-radius:.65rem;border:1px solid #cbd4e3;color:#192846;background:white}
 button,select,a,label{cursor:pointer;touch-action:manipulation}
 button:disabled{opacity:.45}
 button:hover,a:hover{border-color:#6256c7;background:#f8f7ff}
@@ -26,6 +26,30 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #cards button{text-align:left;padding:1rem;border-radius:1rem;display:flex;flex-direction:column;gap:.5rem;box-shadow:0 2px 4px #18254406}
 #cards img{width:100%;height:9rem;object-fit:contain;background:white;border-radius:.5rem}
 #cards b{font-size:1.2rem;letter-spacing:-.02em;line-height:1.25}
+#cards button.guided{border-color:#9bcbc5;background:linear-gradient(120deg,#fff,#e8f8f3)}
+#cards button.guided span{background:#d3f1e9;color:#125347}
+#cards button.guided:hover{border-color:#117364}
+#workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
+#chapters{display:flex;flex-wrap:wrap;gap:.36rem;margin-bottom:1.1rem}
+#chapters button{flex:1 1 auto;font-weight:600;color:#364765;padding:.4rem .65rem}
+#chapters [aria-current]{background:#146759;color:white;border-color:#146759}
+#guideContent{max-width:43rem;margin:auto;line-height:1.55}
+#guideContent h2{font-size:1.45rem;line-height:1.23;letter-spacing:-.025em}
+#guideContent li{margin-bottom:.6rem}
+#guideContent ul{padding-left:1.25rem}
+#guideContent p{margin:.75rem 0}
+#guideContent .choice-exercise-cell{margin:1rem 0;min-width:0}
+#workshop .bar{margin:1rem auto 0;max-width:43rem}
+#continue{margin-left:auto;background:#5142be;color:white}
+#seePage{color:#225f54;border-color:#9bcbc5}
+.plan{background:radial-gradient(#d3dae9 1px,transparent 1px) 0 0/15px 15px,#f3f7fb;border-radius:.9rem;padding:.85rem}
+.plan p{display:grid;grid-template-columns:1fr 2.4fr 1fr;gap:.42rem;max-width:17rem;margin:auto!important;text-align:center;align-items:center}
+.plan span,.sample{border-radius:.45rem;background:#d4f3eb;color:#104d46;font-weight:600;padding:.38rem .15rem}
+.plan .nose,.plan .tail{grid-column:1/-1;justify-self:center;padding-inline:.8rem}
+.plan .tail{color:#384b67;background:#dce4ef}
+.plan .wheel{background:repeating-linear-gradient(0deg,#192944 0 5px,#2a3d5b 5px 9px);color:white;padding-block:1.1rem}
+.plan .hub{border:4px solid #a8b7cd;padding-block:1.2rem;color:#223757;background:#fff}
+.sample{display:inline-block;margin:.15rem 0;padding-inline:.5rem}
 #cards small,#credit{color:#48597a}
 #cards span{margin-top:auto;padding:.2rem .55rem;border-radius:.45rem;background:#f0effc;color:#453b94;font-size:.86rem;font-weight:600}
 #cards span.ready{background:#cdf5ea;color:#125347}

@@ -7,7 +7,7 @@ The browser also downloads a compiled file with **↓ .rbf**. VS Code uses the
 
 ## Student page
 
-1. Open the site over HTTPS in a current Chrome or Edge browser. Wait for the
+1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. Wait for the
    first load and reload once while online. Test a second reload in airplane
    mode before relying on the cache. A school browser can evict site data.
 2. **Build guides** searches names, lesson IDs, sensors, kit numbers and FLLCasts
@@ -33,6 +33,24 @@ The browser also downloads a compiled file with **↓ .rbf**. VS Code uses the
    replace `PyRBF/Lesson.rbf` and starts the verified copy once. If the battery,
    selected device or playback is unexpected, stop and check the brick before
    another attempt. Only simple sound and wait stacks can be sent.
+
+## Enterprise and Discovery
+
+Choose **Build guides** and either of the first two cards. Choose Frame,
+Wheels, Front, Sensors or Check. Try a wrong answer and then correct it with
+**Check**. The four practice questions use no hardware and keep answers
+only while the reader is open. Changing the wiring version keeps your place.
+The English lessons, schematics and questions work without a picture pack.
+For exact pin positions use **Original PDF** or, with the corresponding local
+pack, tap **Page** to jump to a drawing. The PDF link opens the relevant page
+in browsers that support page fragments. Native viewers open the source.
+
+Edit the [Quarto lessons](../studio/guides/lessons) once. The shared build
+renders both includes to one offline HTML document with CTM Assessment
+choice exercises. Each `.course` uses a catalogue ID prefixed with `guide-`.
+Each `.chapter` supplies a short `data-tab`, a `data-page` and a heading.
+Use unique exercise labels. Windows, Android and the site read the same
+`editor/build.html`. A user's local files supply images only.
 
 ## Offline manuals
 
@@ -76,8 +94,7 @@ editing the profiles or source tables.
 
 Use Quarto 1.9.35, Node 22+ and Python 3.12 with the project requirements.
 The normal build downloads CTM Assessment 0.13.0 once and checks the archive
-digest. A changed release fails closed. The CTM toolchain and its dependencies
-are separate from the Python package and native shells.
+digest. A changed release fails closed. Only the build needs Quarto. The apps include the rendered guides and CTM choice controls.
 
 ```sh
 npm --prefix studio ci --ignore-scripts
@@ -91,9 +108,13 @@ python -m http.server 8000 --bind 127.0.0.1 --directory build/quarto/_site
 The browser test uses installed Edge on Windows. On Linux install Chromium
 with `node studio/node_modules/playwright/cli.js install chromium`. Visit
 [localhost](http://127.0.0.1:8000/) for local development. The
-[workflow](../.github/workflows/classroom.yml) uploads the site as a private
-artifact. Extract it under a dedicated HTTPS origin for a class. There is no
-server-side Python, deployment job, account or hardware requirement to build it.
+[workflow](../.github/workflows/classroom.yml) tests the site under
+`/ev3-rbf/` with simulated serial I/O and an offline reload. GitHub Pages
+serves the tested `build/quarto/_site` over HTTPS. Only the deploy job can
+publish. Students use the URL directly. They need no GitHub account, local
+Python installation or brick. Imported books and students' answers stay
+on the device. The Python tab links to the deployed source revision,
+licenses and the ev3_dc changes.
 
 [CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment) provides the
 practice cell, choice check and isolation bootstrap. The static build mirrors

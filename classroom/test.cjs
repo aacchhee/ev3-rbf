@@ -47,17 +47,19 @@ function fakeBluetooth() {
 }
 const site=path.resolve('build/quarto/_site');
 const types={'.mjs':'text/javascript','.js':'text/javascript','.html':'text/html','.wasm':'application/wasm','.css':'text/css','.json':'application/json','.svg':'image/svg+xml'};
+const prefix='/ev3-rbf/';
 const server=http.createServer((req,res)=>{
   const url=new URL(req.url,'http://localhost');
   if (url.pathname==='/favicon.ico') {res.writeHead(204);res.end();return;}
-  const file=path.resolve(site,'.'+decodeURIComponent(url.pathname)+(url.pathname.endsWith('/')?'index.html':''));
+  if (!url.pathname.startsWith(prefix)) {res.writeHead(404);res.end();return;}
+  const file=path.resolve(site,decodeURIComponent(url.pathname.slice(prefix.length))+(url.pathname.endsWith('/')?'index.html':''));
   if (!file.startsWith(site+path.sep) || !fs.existsSync(file)) {res.writeHead(404); res.end();console.log('missing',req.url);return;}
   res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');
   fs.createReadStream(file).pipe(res);
 });
 (async()=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
-  const root='http://127.0.0.1:'+server.address().port+'/';
+  const root='http://127.0.0.1:'+server.address().port+prefix;
   const browser=await chromium.launch({channel:process.platform==='win32'?'msedge':undefined,args:['--disable-background-networking','--no-proxy-server','--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1']});
   try {
     const unexpected=[];
@@ -116,6 +118,10 @@ const server=http.createServer((req,res)=>{
     await book.locator('[data-id=enterprise]').click();
     await book.locator('#variant').selectOption('enterprise-dual');
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);
+    assert.ok(fs.readFileSync(path.join(site,'editor/build.html')).equals(fs.readFileSync('studio/dist/editor/build.html')));
+    assert.equal(await book.locator('#chapters button').count(),5);
+    assert.equal(await book.locator('#reader').isVisible(),false);
+    assert.match(await book.locator('#link').getAttribute('href'),/Enterprise.pdf#page=3$/);
     await page.context().setOffline(true);
     await page.reload();
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
@@ -123,6 +129,13 @@ const server=http.createServer((req,res)=>{
     await editor.locator('#simulate:enabled').waitFor();
     await editor.locator('#compile').click();
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
+    await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
+    await book.locator('[data-id=discovery]').click();
+    await book.locator('#chapters button').last().click();
+    const quiz=book.locator('[data-ctm-id="discovery-range-threshold"]');
+    await quiz.getByRole('radio').last().check();
+    await quiz.getByRole('button',{name:'Check',exact:true}).click();
+    await quiz.getByText(/Correct!/).first().waitFor();
     assert.deepEqual(unexpected,[]);
     console.log('Offline reload, CTM, Studio, WebAssembly, guide and Web Serial doubles passed');
   } finally {await browser.close();}

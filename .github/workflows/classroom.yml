@@ -5,6 +5,8 @@ on:
       - "classroom/**"
       - "studio/**"
       - "*.py"
+      - "LICENSE"
+      - "requirements.txt"
       - ".github/workflows/classroom.yml"
   workflow_dispatch:
 
@@ -33,8 +35,26 @@ jobs:
       - run: python classroom/build.py
       - run: node studio/node_modules/playwright/cli.js install --with-deps chromium
       - run: node classroom/test.cjs
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - name: Stage the tested website for GitHub Pages
+        if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/codex/quarto-robot-guides'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
-          name: BrickStudio-Classroom
           path: build/quarto/_site/
-          if-no-files-found: error
+
+  publish:
+    needs: offline-browser
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/codex/quarto-robot-guides'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: classroom-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
