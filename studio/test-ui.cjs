@@ -11,6 +11,7 @@ const proc = spawn(fs.existsSync(venv) ? venv : 'python', ['-u', '-c',
   'import sys; from studio.api import request_json\nfor line in sys.stdin: print(request_json(line))'],
   {cwd:'..', stdio:['pipe','pipe','inherit'], env:{...process.env, PYTHONIOENCODING:'utf-8'}});
 const waiting = [];
+const methods = [];
 createInterface({input:proc.stdout}).on('line',line => waiting.shift()(line));
 let browser, page, file;
 (async () => {
@@ -27,6 +28,7 @@ let browser, page, file;
   await page.context().setOffline(true);
   await page.exposeFunction('nativeRequest', raw => {
     const req = JSON.parse(raw);
+    methods.push(req.method);
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
     assert.ok(['init','check','convert','compile','simulate'].includes(req.method));
@@ -49,6 +51,7 @@ let browser, page, file;
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
+  await require('./test-review.cjs')({page, click, methods});
   const dimensions = () => page.evaluate(() => {
     const rect = s => document.querySelector(s).getBoundingClientRect();
     return {

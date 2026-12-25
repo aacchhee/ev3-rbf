@@ -2,10 +2,17 @@ package org.pyrbf.studio;
 
 import android.view.ViewGroup;
 import android.webkit.WebView;
+import android.app.Activity;
+import android.content.Intent;
+import android.net.Uri;
 import androidx.test.core.app.ActivityScenario;
 import androidx.test.ext.junit.runners.AndroidJUnit4;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.concurrent.atomic.AtomicReference;
 import org.junit.Test;
 import org.junit.runner.RunWith;
 import static org.junit.Assert.*;
@@ -28,6 +35,34 @@ public final class OfflineTest {
             Thread.sleep(250);
         }
         fail(condition + " failed. Footer " + eval(app, "document.querySelector('footer')?.textContent"));
+    }
+
+    private String importViaPicker(ActivityScenario<StudioActivity> app, byte[] bytes) throws Exception {
+        var cache = new AtomicReference<Path>();
+        app.onActivity(activity -> cache.set(activity.getCacheDir().toPath()));
+        Path file = Files.createTempFile(cache.get(), "student", ".py");
+        try {
+            Files.write(file, bytes);
+            eval(app, "window.fileResult = null; window.complete = (id,json) => window.fileResult = JSON.parse(json)");
+            // Deliver a local file as the OPEN result without launching a picker or using a device.
+            app.onActivity(activity -> activity.onActivityResult(3, Activity.RESULT_OK,
+                    new Intent().setData(Uri.fromFile(file.toFile()))));
+            until(app, "window.fileResult !== null");
+            return eval(app, "window.fileResult.error || window.fileResult.source");
+        } finally {
+            Files.deleteIfExists(file);
+        }
+    }
+
+    @Test public void importedTextRequiresValidUtf8() throws Exception {
+        try (var app = ActivityScenario.launch(StudioActivity.class)) {
+            until(app, "document.querySelector('#simulate:enabled') !== null");
+            String text = "# spill av lyd på nytt · ü";
+            assertEquals("\"" + text + "\"", importViaPicker(app, text.getBytes(StandardCharsets.UTF_8)));
+            assertEquals("\"file\"", importViaPicker(app, text.getBytes("windows-1252")));
+            assertEquals("\"file\"", importViaPicker(app, new byte[]{35, 32, (byte) 0xc3}));
+            assertEquals("false", eval(app, "'source' in window.fileResult"));
+        }
     }
 
     @Test public void editorUsesEmbeddedPythonOffline() throws Exception {
