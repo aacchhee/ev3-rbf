@@ -15,6 +15,9 @@ module.exports=async ({page,click})=>{
   const oldSize=page.viewportSize();
   await page.setViewportSize({width:390,height:820});
   assert.equal(await book.locator('#cards .guided').count(),2);
+  assert.ok(await book.locator('header #guideZoom').isVisible());
+  assert.ok(await book.locator('#back').isVisible());
+  assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
   assert.equal(await portraits.count(),27);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
@@ -37,6 +40,22 @@ module.exports=async ({page,click})=>{
       assert.equal(Math.max(w,h),720);
     }
   }
+  // Exercise every introduction without loading any external lesson or motor code.
+  const coverage=await book.locator('#cards').evaluate(cards=>{
+    const ids=[...cards.querySelectorAll('button')].map(b=>b.dataset.id);
+    const saved=locale;
+    for (const id of ids) {
+      for (locale=0;locale<4;locale++) {
+        introduction(id);
+        const texts=[...el('ideas').children].map(li=>li.firstChild.textContent);
+        if (texts.length<3 || texts.length>5 || new Set(texts).size!==texts.length ||
+            !el('summary').textContent.trim() || texts.some(t=>!t.trim())) throw Error(id+' '+locale);
+      }
+    }
+    locale=saved;
+    return ids.length;
+  });
+  assert.equal(coverage,require('./guides/catalogue.json').length);
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
     assert.equal(await book.locator('#reader').isVisible(),false);

@@ -166,12 +166,40 @@ const server=http.createServer((req,res)=>{
     const book=page.frameLocator('#buildFrame');
     await page.locator('#siteLanguage').selectOption('de');
     await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
+    await book.locator('#find').waitFor();
+    assert.equal(await book.locator('header').isVisible(),false);
+    for (const [width,height] of [[1204,700],[768,1024],[390,820]]) {
+      await page.setViewportSize({width,height});
+      const layout=await book.locator('#results').evaluate(row=>{
+        const zoom=row.querySelector('#guideZoom').getBoundingClientRect();
+        return [document.getElementById('find').getBoundingClientRect().top,zoom.height,
+          zoom.right<=document.documentElement.clientWidth,row.getBoundingClientRect().height];
+      });
+      assert.ok(layout[0]<24 && layout[1]<=48 && layout[2] && layout[3]<82,JSON.stringify({width,layout}));
+    }
+    await page.setViewportSize({width:1204,height:700});
+    await book.locator('#more').click();
+    assert.equal(await book.locator('#scale').textContent(),'125%');
     await book.locator('[data-id=enterprise]').click();
+    assert.equal(await book.locator('#detail #guideZoom').isVisible(),true);
+    await book.locator('#scale').click();
+    assert.equal(await book.locator('#scale').textContent(),'100%');
+    const picture=await book.locator('[data-id=enterprise] img').getAttribute('src');
+    assert.equal(await book.locator('#portrait img').getAttribute('src'),picture);
+    assert.match(await book.locator('#summary').textContent(),/Infrarot/);
     await book.locator('#chapters button').nth(1).click();
     assert.match(await book.locator('.step:visible').innerText(),/Motorbuchse/);
+    await book.locator('#buildTab').press('ArrowRight');
+    assert.equal(await book.locator('#ideasTab').getAttribute('aria-selected'),'true');
+    assert.equal(await book.locator('#workshop').isVisible(),false);
+    assert.equal(await book.locator('#ideas li').count(),4);
+    assert.match(await book.locator('#ideas').innerText(),/Pappbecher/);
     await page.locator('#siteLanguage').selectOption('ru');
     await page.locator('.nav-link').filter({hasText:'Инструкции'}).waitFor();
     await app.waitForFunction(()=>!busy && language==='ru');
+    assert.match(await book.locator('#ideasTab').innerText(),/Проекты/);
+    assert.match(await book.locator('#ideas').innerText(),/восьмёрку/);
+    await book.locator('#buildTab').click();
     assert.match(await book.locator('.step:visible').innerText(),/балку/);
     assert.equal(await book.locator('#stepNumber').inputValue(),'6');
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
@@ -185,6 +213,13 @@ const server=http.createServer((req,res)=>{
     await book.locator('#chapters button').first().click();
     await book.locator('#list').click();
     await page.setViewportSize({width:390,height:820});
+    assert.ok(await book.locator('#results #guideZoom').isVisible());
+    await book.locator('[data-id=sk3tchbot]').click();
+    assert.equal(await book.locator('#portrait img').count(),0);
+    assert.match(await book.locator('#summary').innerText(),/dials/);
+    await book.locator('#ideasTab').click();
+    assert.equal(await book.locator('#ideas li').count(),3);
+    await book.locator('#list').click();
     await book.locator('[data-id=enterprise]').click();
     await book.locator('#variant').selectOption('enterprise-dual');
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);

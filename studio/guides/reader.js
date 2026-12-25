@@ -9,6 +9,14 @@ if (locale < 0) locale = 0;
 const t = key => labels[key]?.[locale] || key;
 const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
+const tabbed = parent !== window && !embedded;
+document.documentElement.classList.toggle('tabbed',tabbed);
+function view(detail) {
+  el('library').hidden=detail;
+  el('detail').hidden=!detail;
+  // The classroom already supplies the title and language in its tab bar.
+  if (tabbed) document.querySelector(detail?'#detail > .bar':'#results').append(el('guideZoom'));
+}
 let book, selected, section, current = 1, image, scale = 100;
 function sourceFor(key,index) {
   if (sheets.has(key)) return sheets.get(key)[index].src;
@@ -25,6 +33,7 @@ function zoom(value) {
   scale = Math.max(100,Math.min(300,Number(value) || 100));
   document.documentElement.style.zoom = scale/100;
   el('scale').textContent = scale+'%';
+  el('scale').setAttribute('aria-label',t('resetZoom')+' · '+scale+'%');
   el('less').disabled = scale === 100;
   el('more').disabled = scale === 300;
 }
@@ -399,8 +408,9 @@ function drawCards() {
       options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
       el('variant').hidden = item.profiles.length === 1;
       el('module').hidden = !item.modules;
-      el('library').hidden = true;
-      el('detail').hidden = false;
+      view(true);
+      selectTab(el('buildTab'));
+      if (button.querySelector('.portrait')) el('portrait').replaceChildren(cataloguePicture(item.id));
       show();
       el('title').focus();
       scrollTo(0,0);
@@ -411,10 +421,52 @@ function drawCards() {
   el('cards').replaceChildren(...cards);
   el('count').textContent = cards.length+' / '+items.length;
 }
+function selectTab(active) {
+  for (const tab of [el('buildTab'),el('ideasTab')]) {
+    tab.setAttribute('aria-selected',String(tab===active));
+    tab.tabIndex=tab===active ? 0 : -1;
+    el(tab.getAttribute('aria-controls')).hidden=tab!==active;
+  }
+}
+for (const tab of [el('buildTab'),el('ideasTab')]) {
+  tab.onclick=()=>selectTab(tab);
+  tab.onkeydown=event=>{
+    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const first=event.key==='Home'||(event.key!=='End' && tab===el('ideasTab'));
+    const target=el(first?'buildTab':'ideasTab');
+    selectTab(target);
+    target.focus();
+  };
+}
+function introduction(id) {
+  const {summary,projects}=introductions[id];
+  el('summary').textContent=summary[locale];
+  el('buildTab').textContent=t('buildTab');
+  el('ideasTab').textContent=t('ideasTab')+' ('+projects.length+')';
+  el('ideas').replaceChildren(...projects.map(key=>{
+    const li=node('li',activities[key][locale]);
+    if (sources[key]) {
+      const [author,url]=sources[key];
+      const link=node('a',t('inspired')+' '+author+' ↗');
+      link.href=url;
+      if (args.has('native')) link.onclick=event=>{
+        event.preventDefault();
+        parent.postMessage({guide:'source',id:'project/'+key},'*');
+      };
+      link.target='_blank';
+      link.rel='noopener noreferrer';
+      li.append(link);
+    }
+    return li;
+  }));
+}
 function show() {
   const p = selected.profiles.find(p=>p.id===el('variant').value);
   section = el('module').value;
   el('title').textContent = profileName(p);
+  introduction(selected.id);
   el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,p.id])].join(' · ');
   el('link').href = guides.get(section);
   el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');
@@ -474,6 +526,7 @@ function translate() {
   document.documentElement.lang = el('lang').value = id;
   for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   document.title = 'Brick Studio · '+t('heading');
+  zoom(scale);
   for (const id of ['heading','load','only','link','wiring','note','quick','steps','credits']) el(id).textContent=t(id);
   for (const id of ['back','list']) el(id).textContent='← '+t(id);
   for (const id of ['prev','next','focus','overview']) {
@@ -600,8 +653,10 @@ el('list').onclick=()=>{
   const key=selected.id;
   clearPreview();
   selected=null;
-  el('library').hidden=false;
-  el('detail').hidden=true;
+  const portrait=el('portrait').querySelector('img');
+  if (portrait) URL.revokeObjectURL(portrait.src);
+  el('portrait').replaceChildren();
+  view(false);
   el('cards').querySelector('[data-id="'+key+'"]')?.focus();
 };
 el('less').onclick=()=>zoom(scale-25);
@@ -665,7 +720,8 @@ el('pack').onchange=async()=>{
   } catch { el('notice').textContent=t('error'); }
 };
 options('lang',Object.entries(languages),Object.keys(languages)[locale]);
-el('lang').hidden=parent!==window && !embedded;
+el('lang').hidden=tabbed;
+view(false);
 zoom(args.get('zoom'));
 if (typeof includedPages !== 'undefined') {
   const sections=new Map(Object.entries(includedPages).map(([key,count])=>[key,Array(count)]));
@@ -686,11 +742,16 @@ document.addEventListener('keydown',event=>{
   if (event.key==='Escape') {
     if (!el('thumbs').hidden) closeOverview();
     else if (document.body.classList.contains('reading')) el('focus').click();
+    else if (selected && !el('projects').hidden) {
+      selectTab(el('buildTab'));
+      el('buildTab').focus();
+      return;
+    }
     else if (selected && !el('reader').hidden && courses.has(section)) el('toSteps').click();
     else if (selected) el('list').click();
     else if (embedded) el('back').click();
   }
-  if (!selected || /INPUT|SELECT/.test(event.target.tagName)) return;
+  if (!selected || el('instructions').hidden || /INPUT|SELECT/.test(event.target.tagName)) return;
   const stepMode=!el('workshop').hidden;
   if (!stepMode && el('reader').hidden) return;
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
