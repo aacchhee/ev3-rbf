@@ -82,8 +82,13 @@ def generate(robot, tmp, library, check):
             if any(abs(sum(a*b for a,b in zip(u,v)) - int(i==j)) > .00001
                    for i,u in enumerate(cols) for j,v in enumerate(cols)):
                 raise ValueError(("non-rigid",n,pid))
+        # Show a standalone accessory at its own scale, without the completed robot.
+        start = source.get("FOCUS", {}).get(n, 1)
+        if not 1 <= start <= n:
+            raise ValueError(("first visible step", n, start))
+        skip = sum(len(group[1]) for group in groups[:start-1])
         jobs.append([f"steps/{robot}-{n:02}.png",camera(step[4] if len(step)>4 else eye),
-                     parts.copy(),prior,800,step[0]])
+                     parts[skip:],prior-skip,800,step[0]])
     x,y,z = eye
     for label,view in (("reference",eye),("rear",[-x,y,-z]),("underside",[x,1.6,z])):
         jobs.append([f"{robot}-{label}.png",view,parts,0,1080,1])

@@ -1,0 +1,83 @@
+"""Offline consistency checks for the ten EV3 Home reconstruction chapters."""
+from collections import defaultdict
+import json
+from pathlib import Path
+import re
+import runpy
+from tempfile import TemporaryDirectory
+
+from bonus import HERE, PAGES, generate
+from render import stages
+
+# Sample the nominal occupied stud centres of common fasteners. For ball ends
+# sample only the shank. End stops and assembly tolerances are not modelled.
+LENGTH = {
+    '32556': 3, '32556a': 3, '2780': 2, '43093': 2, '6558': 3,
+    '32054': 3, '3673': 2, '6628': 1, '2736': 1, '4519': 3,
+    '32073': 5, '3706': 6, '32062': 2, '60485': 9, '55013': 8,
+    '99008': 4, '87083': 4, '32209': 5,
+}
+
+
+def inspect_fasteners(groups):
+    holders = defaultdict(list)
+    for step, (_, refs) in enumerate(groups, 1):
+        for pid, _, position, rotation in refs:
+            if pid not in LENGTH:
+                continue
+            axis = rotation[::3]
+            count = LENGTH[pid]
+            for i in range(count):
+                offset = 10 if pid in ('2736', '6628') else 20*i - 10*(count-1)
+                centre = tuple(round((p + offset*d)/20, 3) for p, d in zip(position, axis))
+                holders[centre].append((pid, i, axis, step))
+    sockets = 0
+    for centre, uses in holders.items():
+        if len(uses) == 1:
+            continue
+        # 32054 has a hollow bush at local -X. A 3L axle can end there.
+        if len(uses) == 2:
+            (a, i, u, _), (b, j, v, _) = sorted(uses)
+            if (a, i, b) == ('32054', 0, '4519') and j in (0, 2):
+                if abs(sum(x*y for x, y in zip(u, v))) > .99999:
+                    sockets += 1
+                    continue
+        raise ValueError(('review shared fastener centre', centre, uses))
+    return sockets
+
+
+def chapter(robot, last_page):
+    folder = HERE / robot
+    with TemporaryDirectory(prefix=robot+'-check-') as tmp:
+        generate(robot, Path(tmp), None, True)
+    groups = stages(folder / 'model.ldr')
+    steps = runpy.run_path(str(folder / 'assemble.py'))['STEPS']
+    first = 3 if robot == 'rac3r' else 2  # RAC3 TRUCK page 2 is an inventory.
+    covered = [p for a, b, *_ in steps for p in range(a, b+1)]
+    if covered != list(range(first, last_page+1)):
+        raise ValueError((robot, 'check source page order'))
+    text = (folder / 'assemblies.yml').read_text(encoding='utf8')
+    labels = [json.loads(t) for t in re.findall(r'^        text: (.+)$', text, re.M)]
+    if labels != [list(step[2]) for step in steps]:
+        raise ValueError((robot, 'chapter captions'))
+    md = (folder / 'BUILD.md').read_text(encoding='utf8')
+    pictures = {path.relative_to(folder).as_posix() for path in folder.rglob('*.png')}
+    links = set(re.findall(r'\]\(([^)]+\.png)\)', md))
+    if not pictures or links != pictures:
+        raise ValueError((robot, 'illustrations', pictures ^ links))
+    for page in folder.glob('*.md'):
+        for url in re.findall(r'\]\((?!https?://)([^)]+)\)', page.read_text(encoding='utf8')):
+            if not (folder / url.split('#')[0]).exists():
+                raise ValueError((page, 'broken file link', url))
+    try:
+        sockets = inspect_fasteners(groups)
+    except ValueError as issue:
+        raise ValueError(robot, issue) from issue
+    print(f'  {len(pictures)} illustrations, {sockets} shared axle/bush centres')
+    return len(groups), len(pictures), sum(len(refs) for _, refs in groups)
+
+
+if __name__ == '__main__':
+    totals = [chapter(robot, end) for robot, end in PAGES.items()]
+    steps, views, parts = map(sum, zip(*totals))
+    print(f'{len(totals)} models, {steps} steps, {views} drawings, {parts} references')
