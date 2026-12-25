@@ -195,13 +195,13 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 ## 11 / 20
 
-**EN** · Pass the 9L axles through the rear bearings. Leave 2L inside and 5L outside. Fit one bush inside against each beam and three outside. Allow free rotation.
+**EN** · Slide each 9L axle through the last holes of the 5L and 7L beams. Leave 2L inside and 5L outside. Fit one bush against the 7L beam inside and three outside the 5L beam. Keep the axle free to turn.
 
-**NB** · Tre 9L-akslene gjennom bakre lagre med 2L inne og 5L ute. Sett én bøssing inntil bjelken innenfor og tre utenfor. La akslene rotere fritt.
+**NB** · Tre hver 9L-aksel gjennom de bakerste hullene i 5L- og 7L-bjelkene. La 2L stå igjen innenfor og 5L utenfor. Sett én bøssing innenfor 7L-bjelken og tre utenfor 5L-bjelken. Akselen skal dreie fritt.
 
-**RU** · Проведите оси 9L через задние опоры. Оставьте 2L внутри и 5L снаружи. На каждой оси подвиньте одну втулку к балке изнутри и три снаружи. Не зажимайте оси.
+**RU** · Проденьте каждую ось 9L через задние отверстия балок 5L и 7L. Оставьте 2L внутри и 5L снаружи. Наденьте одну втулку изнутри у балки 7L и три снаружи у балки 5L. Ось должна вращаться свободно.
 
-**DE** · Schiebe die 9L-Achsen durch die hinteren Lager. Lass innen 2L und außen 5L frei. Setze innen je eine Buchse an den Balken und außen drei. Lass die Achsen frei drehen.
+**DE** · Schiebe jede 9L-Achse durch die hintersten Löcher der 5L- und 7L-Balken. Lass innen 2L und außen 5L frei. Setze eine Buchse innen an den 7L-Balken und drei außen an den 5L-Balken. Die Achse muss sich frei drehen.
 
 - **2 ×** Technic Axle 9 · Light Bluish Grey · `60485`
 - **8 ×** Technic Bush with Two Flanges · Light Bluish Grey · `3713`
@@ -357,13 +357,13 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 ## 20 / 20
 
-**EN** · Add 14 links to each row for 29 each. Lower both end links over the tan pegs. Keep the rails 144 mm apart along their centrelines. Lower the carriage last. Check the tooth seating before rolling.
+**EN** · Add 14 links per rail for 29 each. Lower each end link onto two tan pegs. Keep the rail centres 144 mm apart. Seat all four sprockets. Let the carriage rise slightly as the teeth pass. Stop if it binds.
 
-**NB** · Legg til 14 ledd i hver rad til 29. Senk endeleddene over de beige tappene. Hold 144 mm mellom midtlinjene. Sett vognen ned til slutt. Sjekk tanninngrepet før den ruller.
+**NB** · Legg til 14 ledd per skinne, til 29 på hver. Senk hvert endeledd ned på to beige tapper. Hold 144 mm mellom midtlinjene. Sett alle fire kjedehjulene i inngrep. La vognen løfte seg litt når tennene passerer. Stopp hvis den setter seg fast.
 
-**RU** · Добавьте ещё по 14 звеньев до 29 в каждом ряду. Опустите крайние звенья на бежевые направляющие. Между осями рельсов 144 мм. Установите тележку сверху. Проверьте зацепление перед движением.
+**RU** · Добавьте по 14 звеньев, чтобы на каждом рельсе было 29. Опустите каждое крайнее звено на два бежевых штифта. Между осями рельсов должно быть 144 мм. Введите все четыре звёздочки в зацепление. Дайте тележке слегка приподниматься при проходе зубьев. Если её заклинило, остановитесь.
 
-**DE** · Ergänze je 14 Glieder auf 29. Senke die Endglieder auf die beigen Stifte. Halte 144 mm Abstand zwischen den Schienenmitten. Setze zuletzt den Wagen auf. Prüfe den Zahneingriff vor dem Rollen.
+**DE** · Ergänze jede Schiene um 14 Glieder auf 29. Setze jedes Endglied auf zwei beige Stifte. Halte 144 mm Abstand zwischen den Schienenmitten. Lass alle vier Kettenräder eingreifen. Der Wagen darf sich beim Abrollen leicht heben. Halte an, wenn er klemmt.
 
 - **28 ×** Technic Chain Tread 5 Wide · Black · `57518`
 

@@ -7,7 +7,9 @@
 * **15–17** reproduce the two grey end ties. Each bridge is 13L, above two 11L beams. Compare the first four pins on the front bridge with the cover before copying it at the far end. The tan axle ends are proposed locating pegs. The tracks lift off. Do not lift the assembly by the carriage.
 * **18–20** reconstruct two equal rails with open ends. Measure both from the first to the last pair of pin holes. Each has **29 links** and **28 spaces × 12 mm = 336 mm** between those pairs. Each run spans 348 mm over its 29 hinge pitches. Use **144 mm** between rail centrelines at both ends. Hidden links make the count an estimate. The carriage is drawn in its final position throughout. Build the two strips off the carriage and set it down last.
 
-The two ties support the strips at their ends. Check for sag and keep the rails parallel. Check that the axle tips, studs and cables clear the moving parts. The drawings show one static tooth position. They do not establish loaded contact or clearance through a full rotation.
+The drawing shows the carriage unloaded. Its axle centres sit 20 mm above the hinge axes of the links. This small starting clearance lets the teeth enter the gaps between the links. Lower the carriage gently and let it rise and settle as the teeth pass. Holding it at a fixed height can make the teeth catch. If the carriage binds, lift it off, straighten the rails and check all four sprockets before trying again.
+
+The ties support only the ends of the rails. Look for sag and keep both rows parallel. Check that the axle tips and cables clear the moving parts. The drawing does not predict the loaded height, grip or rolling resistance.
 
 ## Parts
 

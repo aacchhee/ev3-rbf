@@ -12,10 +12,10 @@ ref = "#265 · steel ball in the public transcript of tutorial 386. Cradle and h
 add(a, [part(92911, 72, 0, 40, -140, "xzY")] +
     [part(6558, 1, s*20, 0, -140, "zxy") for s in sides] +
     [part(87082, 71, s*80, 0, -140, "zxy") for s in sides], [.7, .58, 1], ref,
-    "Build separately. Mouth down, blue pins through both side ears with equal lengths front and rear. Set the two grey double pins parallel with their centre holes facing sideways."
-    "|Bygg separat. Hold åpningen ned. Sett blå pinner gjennom ørene med like mye foran og bak. Legg de grå dobbeltpinnene parallelt med midthullene vendt til siden."
-    "|Собирайте отдельно. Поверните гнездо вниз. Синие штифты должны одинаково выступать из ушек спереди и сзади. Положите рядом серые двойные штифты центральными отверстиями в стороны."
-    "|Baue separat. Öffnung nach unten, blaue Stifte gleich weit durch beide Laschen. Lege die grauen Doppelstifte parallel dazu, mittlere Löcher zur Seite.",
+    "Build the cradle separately, cup facing down. Push the long end of each blue pin through a side lug from the rear. Leave 1L showing at each end. Lay the two grey double pins parallel to them, eyes facing sideways."
+    "|Bygg holderen separat med åpningen ned. Skyv langenden av hver blå pinne bakfra gjennom et sidefeste. La 1L stikke ut i hver ende. Legg de to grå dobbeltpinnene parallelt med de blå, med midthullene vendt til siden."
+    "|Соберите опору отдельно, отверстием вниз. Сзади вставьте длинный конец каждого синего штифта в боковое ушко. Оставьте по 1L с обоих концов. Рядом положите параллельно два серых двойных штифта, центральными отверстиями в стороны."
+    "|Baue die Halterung separat mit der Öffnung nach unten. Schiebe das lange Ende jedes blauen Stifts von hinten durch eine Seitenlasche. Lass an beiden Enden je 1L frei. Lege die beiden grauen Doppelstifte parallel dazu, die Ösen zur Seite.",
     list(range(17, 22)))
 add(a, [part(40490, 71, 0, 0, z, "yzx") for z in (-160, -120)], [.45, .9, -.65], ref,
     "Sandwich the socket between two 9L beams. Use holes 4 and 6 for blue, 1 and 9 for grey. Lift this unit from below between the white feet."
@@ -25,10 +25,10 @@ add(a, [part(40490, 71, 0, 0, z, "yzx") for z in (-160, -120)], [.45, .9, -.65],
     list(range(17, 24)), [.45, -.8, 1])
 add(a, [part(6558, 1, s*100, 0, -140, outward(-s)) for s in sides] +
     [part(99948, 494, 0, 40, -140)], [.7, 1, .28], ref,
-    "From each side push the long blue end through the middle foot hole into the grey eye. Press the ball up into the cup. Check that the lip retains it."
-    "|Trykk de lange blå endene fra siden gjennom midthullet i hver fot inn i det grå øyet. Press kula opp i holderen. Sjekk at kanten holder den fast."
-    "|С боков введите длинные синие концы через середину белых опор в серые проушины. Вдавите шар снизу. Проверьте, удерживает ли его край гнезда."
-    "|Schiebe die langen blauen Enden seitlich durch die mittleren Fußlöcher in die grauen Ösen. Drücke die Kugel von unten ein. Prüfe den Halt am Rand.",
+    "Push the long blue ends from outside through the middle holes in the white feet and through the grey eyes. Leave 1L outside each foot for the motor. Press the ball up into the cup. Check the lip holds it."
+    "|Skyv de lange blå endene utenfra gjennom midthullene i de hvite føttene og videre gjennom de grå øynene. La 1L stå ut til hver motor. Press kula opp i holderen. Sjekk at kanten holder den på plass."
+    "|Снаружи проденьте длинные синие концы через средние отверстия белых опор и серые проушины. Оставьте снаружи по 1L для моторов. Вдавите шар снизу. Проверьте, удерживает ли его край гнезда."
+    "|Schiebe die langen blauen Enden von außen durch die mittleren Löcher der weißen Füße und durch die grauen Ösen. Lass außen je 1L für den Motor frei. Drücke die Kugel von unten ein. Prüfe, ob der Rand sie hält.",
     [8, 17, 19, 21, 23, 25, 26], [1, .8, -.4])
 motors(a, 265, [25])
 add(a, [part(3705, 0, s*130, 0, -160) for s in sides], [.82, .8, -.62], ref,

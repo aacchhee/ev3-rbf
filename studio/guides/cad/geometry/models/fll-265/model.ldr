@@ -32,7 +32,7 @@
 1 1 -120 -55.593445028 -83.122613469 1 0 0 0 0.998541578 -0.053988121 0 0.053988121 0.998541578 6558.dat
 1 1 120 -55.593445028 -83.122613469 -1 0 0 0 0.998541578 0.053988121 0 0.053988121 -0.998541578 6558.dat
 0 STEP
-0 // Build separately. Mouth down, blue pins through both side ears with equal lengths front and rear. Set the two grey double pins parallel with their centre holes facing sideways.
+0 // Build the cradle separately, cup facing down. Push the long end of each blue pin through a side lug from the rear. Leave 1L showing at each end. Lay the two grey double pins parallel to them, eyes facing sideways.
 1 72 0 47.5 -137.636296085 1 0 0 0 -0.053988121 -0.998541578 0 0.998541578 -0.053988121 92911.dat
 1 1 -20 7.558336883 -139.795820909 0 1 0 -0.053988121 0 0.998541578 0.998541578 0 0.053988121 6558.dat
 1 1 20 7.558336883 -139.795820909 0 1 0 -0.053988121 0 0.998541578 0.998541578 0 0.053988121 6558.dat
@@ -43,7 +43,7 @@
 1 71 0 8.638099295 -159.766652467 0 0 1 0.998541578 -0.053988121 0 0.053988121 0.998541578 0 40490.dat
 1 71 0 6.478574471 -119.82498935 0 0 1 0.998541578 -0.053988121 0 0.053988121 0.998541578 0 40490.dat
 0 STEP
-0 // From each side push the long blue end through the middle foot hole into the grey eye. Press the ball up into the cup. Check that the lip retains it.
+0 // Push the long blue ends from outside through the middle holes in the white feet and through the grey eyes. Leave 1L outside each foot for the motor. Press the ball up into the cup. Check the lip holds it.
 1 1 -100 7.558336883 -139.795820909 1 0 0 0 0.998541578 -0.053988121 0 0.053988121 0.998541578 6558.dat
 1 1 100 7.558336883 -139.795820909 -1 0 0 0 0.998541578 0.053988121 0 0.053988121 -0.998541578 6558.dat
 1 494 0 47.5 -137.636296085 1 0 0 0 0.998541578 -0.053988121 0 0.053988121 0.998541578 99948.dat

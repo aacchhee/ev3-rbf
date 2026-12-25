@@ -15,6 +15,12 @@ Use the [52 rigid pieces](parts.md) and three flexible leads. Count the EV3 with
 
 ## Sight along the floor
 
+In step 6, use the rearmost pair of grey eyes for the upright black pins.
+Sight down both holes before seating the bridge in step 7. The other pair
+stays empty. Check the two skid tips together from behind the bumper. If
+one sits higher, compare the fork slots on the two motors before adjusting
+the sensor.
+
 Both 56 mm tyres and both skid tips meet a nominal plane 70 LDraw units below the drive axis. With a 20-unit module, wheel centres are 120 mm apart. Pitch the frame until the rear tips touch. The lowest point on the proposed sensor housing then sits about 3.9 mm above the plane. Check that a flat card can slide underneath without tilting the chassis. Loaded tyre compression, lead bends and moving clearances have not been tested.
 
 From the models directory run `python -B check_fieldguide.py --replay SCRATCH fll-414`. Put the [pinned LDraw archive](../../../prepare.py) in SCRATCH first. The [generator](assemble.py) uses +Z towards the rear and +Y down. [Part credits and licences](credits.json) accompany the rendered views.

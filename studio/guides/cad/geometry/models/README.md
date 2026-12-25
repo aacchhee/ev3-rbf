@@ -4,6 +4,13 @@ Open the originals before the redraws. This branch holds **33 catalogue robots a
 
 ## FLLCasts builds
 
+For a tablet, run `python -B fieldbook.py OUTPUT fll-282` here with Quarto installed.
+Open `OUTPUT/fll-282.html` offline. Pick EN, NB, RU or DE and start at Parts.
+Use the numbers to revisit a joint, or choose Views for the front, back and underside.
+The [exporter](fieldbook.py) accepts any of the six folder names below, separately
+or together. It checks each manual and embeds its drawings, parts and credits.
+Use a destination outside this checkout.
+
 Each manual starts with loose parts. Use the detail views before covering the pins. The source notes identify the public photos and explain which hidden connections are proposed. The numbered sequences are independent reconstructions. Check the fit, wiring and clearance before use. These static models have not been physically tested.
 
 | Manual | Stages | Rigid placements | Views and fit checks | Editable model |

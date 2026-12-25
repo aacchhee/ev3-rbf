@@ -10,6 +10,12 @@ These are independent assembly steps from the public preview. The subscriber seq
 
 ## Check the stance
 
+Before step 8, look along both 9L beams from the screen end. Each black spacer
+covers holes 7–9. Its blue pin must project one hole pitch above hole 9. Lower the
+EV3 straight onto the two exposed tips before fitting the white side braces.
+The rear socket uses the two holes either side of the centre of the lower 13L
+beam. Keep that centre free. The Five Minute Bot uses a different support.
+
 - One stud pitch is 20 LDraw units or 8 mm. The wheel centres are 300 units apart. The 56 mm tyres put the floor 70 units below the drive axis. Leave the recesses facing out and a gap between the tyres and side braces.
 - In the chassis frame the ball centre is 240 units behind and 20 below the drive axis. A rear-down pitch of about 6.6° brings the 22.5-unit radius ball to the same plane as both tyres. The socket and ball share their centre. Two black pins run longitudinally through the socket ears into the lower cross rail. Look underneath for an unobstructed lip. These are rigid nominal dimensions. Rolling, snap fit and loaded clearance are untested.
 - Plan two motor leads to B and C along the top edges, clear of the tyres, screen and ball. The [parts list](parts.md) counts 51 rigid pieces, including one complete EV3 and two complete motors. Allow two additional flexible leads. No cable geometry or alternate beams are in the count.

@@ -120,13 +120,13 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 ## 7 / 13
 
-**EN** · Build separately. Mouth down, blue pins through both side ears with equal lengths front and rear. Set the two grey double pins parallel with their centre holes facing sideways.
+**EN** · Build the cradle separately, cup facing down. Push the long end of each blue pin through a side lug from the rear. Leave 1L showing at each end. Lay the two grey double pins parallel to them, eyes facing sideways.
 
-**NB** · Bygg separat. Hold åpningen ned. Sett blå pinner gjennom ørene med like mye foran og bak. Legg de grå dobbeltpinnene parallelt med midthullene vendt til siden.
+**NB** · Bygg holderen separat med åpningen ned. Skyv langenden av hver blå pinne bakfra gjennom et sidefeste. La 1L stikke ut i hver ende. Legg de to grå dobbeltpinnene parallelt med de blå, med midthullene vendt til siden.
 
-**RU** · Собирайте отдельно. Поверните гнездо вниз. Синие штифты должны одинаково выступать из ушек спереди и сзади. Положите рядом серые двойные штифты центральными отверстиями в стороны.
+**RU** · Соберите опору отдельно, отверстием вниз. Сзади вставьте длинный конец каждого синего штифта в боковое ушко. Оставьте по 1L с обоих концов. Рядом положите параллельно два серых двойных штифта, центральными отверстиями в стороны.
 
-**DE** · Baue separat. Öffnung nach unten, blaue Stifte gleich weit durch beide Laschen. Lege die grauen Doppelstifte parallel dazu, mittlere Löcher zur Seite.
+**DE** · Baue die Halterung separat mit der Öffnung nach unten. Schiebe das lange Ende jedes blauen Stifts von hinten durch eine Seitenlasche. Lass an beiden Enden je 1L frei. Lege die beiden grauen Doppelstifte parallel dazu, die Ösen zur Seite.
 
 - **1 ×** Technic Ball Joint 2.25 Diameter Socket · Dark Bluish Grey · `92911`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
@@ -158,13 +158,13 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 ## 9 / 13
 
-**EN** · From each side push the long blue end through the middle foot hole into the grey eye. Press the ball up into the cup. Check that the lip retains it.
+**EN** · Push the long blue ends from outside through the middle holes in the white feet and through the grey eyes. Leave 1L outside each foot for the motor. Press the ball up into the cup. Check the lip holds it.
 
-**NB** · Trykk de lange blå endene fra siden gjennom midthullet i hver fot inn i det grå øyet. Press kula opp i holderen. Sjekk at kanten holder den fast.
+**NB** · Skyv de lange blå endene utenfra gjennom midthullene i de hvite føttene og videre gjennom de grå øynene. La 1L stå ut til hver motor. Press kula opp i holderen. Sjekk at kanten holder den på plass.
 
-**RU** · С боков введите длинные синие концы через середину белых опор в серые проушины. Вдавите шар снизу. Проверьте, удерживает ли его край гнезда.
+**RU** · Снаружи проденьте длинные синие концы через средние отверстия белых опор и серые проушины. Оставьте снаружи по 1L для моторов. Вдавите шар снизу. Проверьте, удерживает ли его край гнезда.
 
-**DE** · Schiebe die langen blauen Enden seitlich durch die mittleren Fußlöcher in die grauen Ösen. Drücke die Kugel von unten ein. Prüfe den Halt am Rand.
+**DE** · Schiebe die langen blauen Enden von außen durch die mittleren Löcher der weißen Füße und durch die grauen Ösen. Lass außen je 1L für den Motor frei. Drücke die Kugel von unten ein. Prüfe, ob der Rand sie hält.
 
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **1 ×** Technic Steel Ball 18mm for Ball Castor · Electric Contact Alloy · `99948`
