@@ -13,6 +13,8 @@ def snapshot(folder):
     files = [here / name for name in ("model.ldr", "stages.json", "assemblies.yml",
                                       "plates.json", "INVENTORY.md", "BUILD.md")]
     files.extend(here.glob("*.png"))
+    if folder == "explor3r":
+        files.extend(here / name for name in ("colour.ldr", "COLOUR.md", "colour.yml"))
     files.extend((here / "steps").glob("*.png"))
     return {p: sha256(p.read_bytes()).digest() for p in files}
 
@@ -32,6 +34,10 @@ def main():
     for d in folders:
         subprocess.run([sys.executable, "-B", "assemble.py"], cwd=ROOT / d, check=True)
         build(d, args.render, False)
+        if d == "explor3r":
+            colour = [sys.executable, "-B", str(ROOT / d / "colour.py")]
+            subprocess.run(colour + ([str(args.render.resolve())] if args.render else []), check=True)
+            subprocess.run(colour + ["--check"], check=True)
         build(d, None, True)
         print(d, "checked", flush=True)
     for d in folders:
