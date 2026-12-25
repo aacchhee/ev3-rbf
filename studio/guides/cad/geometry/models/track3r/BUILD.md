@@ -40,6 +40,8 @@ Seat the other large motor. Align the EV3 with the four pins.
 
 ## 5
 
+Set aside the four black 13-hole beams (41239) from the [31313 parts list](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47). Use one as the [first rail](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=15) and one to [close the track](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=19). Save the other two for the [second track](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=20). Each short black beam has three holes.
+
 Left track. Pin two short beams to the long rail.
 
 1 × `41239` · 2 × `2780` · 1 × `6558` · 2 × `32523`
