@@ -157,14 +157,14 @@ group('2-6  Medium motor and bevel drive',O,eye,()=>{
 
 group('5-27  Frame, muzzle and crown',[23,2,0],rz(34),()=>{
   part(64178,71,O,mm(rz(-66),basis(neg(Z),X)));
-  beam(32524,0,[1,-3,0],Z,X);
+  beam(32524,0,[1,1,0],Z,Y);
   sides((s,z)=>{
     part(32526,0,[-1,-3,2*s],basis(z,mul(X,s)));
-    for (const y of [-3,1]) blue([0,y,2*s],X);
+    for (const y of [-3,1]) blue([-1,y,2*s],neg(X));
     part(6536,4,[0,0,4*s],basis(z,Y));
-    for (const d of [1,2]) part(32271,0,[.2,-3.6,d*s],frame(Z,[.8,.6,0]));
-    blue([1,-3,2*s],z);
-    blue([5,0,s],neg(z));
+    // Two layers per side. Through pins at holes one and six land on the two bridges.
+    for (const d of [-1,0]) part(32271,0,[0,d,2*s],frame(mul(Y,s),X));
+    for (const x of [1,6]) blue([x,0,2*s],Y);
     const f = turn(-12);
     part(s>0?64391:64683,15,[.5,1.25,4*s],frame(turn(78),f));
     part(32009,0,[-2,-5,2*s],frame(neg(Z),turn(194)));
@@ -181,12 +181,12 @@ group('5-27  Frame, muzzle and crown',[23,2,0],rz(34),()=>{
   });
   part(32009,0,[-2,-5,0],frame(neg(Z),turn(194)));
   // The two red cross blocks each have a local X axle bore.
-  part(42003,4,[5,1,1],basis(X,Z));
-  part(6536,4,[5,1,-1],basis(X,neg(Z)));
-  part(60483,0,[4,1,-1],frame(X,Z));
-  axle(32062,4,[4.5,1,-1],X);
-  axle(87083,72,[5.5,1,0],X);
-  part(57585,71,[6.85,1,0],frame(X,Y));
+  part(42003,4,[6,1,1],basis(X,Z));
+  part(6536,4,[6,1,-1],basis(X,neg(Z)));
+  part(60483,0,[5,1,-1],frame(X,Z));
+  axle(32062,4,[5.5,1,-1],X);
+  axle(87083,72,[6.5,1,0],X);
+  part(57585,71,[7.85,1,0],frame(X,Y));
 
   sides((s,z)=>{
     const direction = unit([-.62,-.8,.23*s]);
