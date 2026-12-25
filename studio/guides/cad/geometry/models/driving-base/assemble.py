@@ -1,11 +1,12 @@
 """Robot Educator, Education 45544. Hole pitch is one, +Z faces the forks."""
 import json
+from math import asin, atan2, cos, hypot, sin
 from pathlib import Path
 import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
-from home_steps import Build, X, Y, Z, U, RED, BLUE, GREY, WHITE, BLACK, DARK, YELLOW
+from home_steps import Build, Vec, X, Y, Z, U, RED, BLUE, GREY, WHITE, BLACK, DARK, YELLOW
 from render import stages
 
 ENTRY = next(e for e in json.loads((HERE.parents[3] / "catalogue.json").read_text(encoding="utf8"))
@@ -15,10 +16,31 @@ REAR = (-.8, -.55, -1)
 FRONT = (.86, -.53, 1)
 
 
+# 41897 radius 70 LDU. The 22.5 LDU ball is 40 down and 260 behind the hubs.
+# In the pitched frame the rear contact lies at 40 cos(a) + 260 sin(a) + 22.5.
+PITCH = asin((70-22.5) / hypot(40, 260)) - atan2(40, 260)
+
+
+def pitched(v):
+    x, y, z = v
+    return Vec(x, cos(PITCH)*y - sin(PITCH)*z, sin(PITCH)*y + cos(PITCH)*z)
+
+
+class Mounted(Build):
+    def part(self, pid, colour, pos, x=X, y=Y):
+        # The driven wheels can spin about the axle. Keep a tread and a pole
+        # of the free steel ball precisely on the floor even in the faceted mesh.
+        if pid in (41897, 56908, 41669, 55013, 99948):
+            super().part(pid, colour, pitched(pos), x, y)
+        else:
+            super().part(pid, colour, pitched(pos), pitched(x), pitched(y))
+
+
 def make(key, title):
     folder = HERE if key == "driving-base" else HERE / key
     folder.mkdir(exist_ok=True)
-    return Build(folder / "model.ldr", kit=45544, title=title,
+    cls = Build if key == 'cuboid' else Mounted
+    return cls(folder / "model.ldr", kit=45544, title=title,
                  manual=ENTRY.get("modules", {}).get(key, ENTRY["url"]))
 
 
@@ -29,7 +51,7 @@ def drive(b, s):
     b.part(32271, GREY, (4*s, -3, -4), Y, -X)
     b.axle(4, (3.5*s, -3, -4))
     b.wheel(59443, RED, (1.5*s, -3, -4))
-    b.pin((4.5*s, -1.4, 3.2), s*X, 43093)
+    b.pin((4.5*s, -1.4, 3.2), -s*X, 43093)
     b.pin((4.5*s, -3, 0))
     for z in (1, 2):
         b.pin((4*s, -3, z), -s*X, 6558)
@@ -45,7 +67,7 @@ def hub(b, s):
 
 def fork(b, s):
     b.part(32348, WHITE, (5*s, .2, 7.4), U, -X)
-    b.pin((4.5*s, -2.2, 2.6), -s*X, 43093)
+    b.pin((4.5*s, -2.2, 2.6), s*X, 43093)
     b.pin((6.4*s, .2, 7.4), -s*X, 87083, DARK)
 
 
@@ -56,7 +78,7 @@ def base():
     drive(b, 1)
     b.step("6-8", "Hang the grey L from the rail. Pin above and below the hub. Pass the 8L axle from inside and cap the two pins with the black beam.|Heng den grå L-bjelken på skinnen. Sett pinner over og under navet. Skyv 8L-akselen inn fra innsiden og fest den svarte bjelken på pinnene.|Подвесьте серый уголок. Поставьте штифты над и под ступицей. Проденьте ось 8L изнутри и наденьте чёрную балку на штифты.|Hänge den grauen L-Balken ein. Setze je einen Stift über und unter die Nabe. Schiebe die 8L-Achse von innen ein und setze den schwarzen Balken auf die Stifte.", eye=FRONT)
     hub(b, 1)
-    b.step("9", "Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose.|Fest den hvite gaffelen i skrådelen med en blå akselpinne. Før 4L-akselen med stopp ut gjennom spissen.|Прикрепите белую вилку к скосу синей полуосью. Проденьте ось 4L с упором наружу через носок.|Befestige die weiße Gabel mit einem blauen Achsstift an der Schräge. Schiebe die 4L-Achse mit Anschlag nach außen durch die Spitze.", eye=FRONT)
+    b.step("9", "Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose. The cross ends of the two blue axle pins face opposite ways, each into an end hole.|Fest den hvite gaffelen i skrådelen med en blå akselpinne. Før 4L-akselen med stopp ut gjennom spissen. Kryssendene på de to blå akselpinnene peker hver sin vei inn i hvert sitt endehull.|Прикрепите белую вилку к скосу синей полуосью. Проденьте ось 4L с упором наружу через носок. Крестовые концы двух синих полуосей направьте в противоположные стороны, каждый в крайнее отверстие балки.|Befestige die weiße Gabel mit einem blauen Achsstift an der Schräge. Schiebe die 4L-Achse mit Anschlag nach außen durch die Spitze. Die Kreuzenden der zwei blauen Achsstifte zeigen in entgegengesetzte Richtungen, jeweils in ein Endloch.", eye=FRONT)
     fork(b, 1)
     b.step("10-12", "Build the 5 × 7 bridge separately. Insert two black pins along the top edge. Put two blue axle pins and grey cross blocks on the lower corners.|Bygg broen på 5 × 7 separat. Sett to svarte pinner øverst. Fest to blå akselpinner og grå krysskoblinger i de nedre hjørnene.|Отдельно соберите раму 5 × 7. Вставьте два чёрных штифта сверху. Установите в нижних углах синие полуоси и серые поперечные соединители.|Baue die Brücke aus dem 5 × 7-Rahmen separat. Stecke oben zwei schwarze Stifte ein. Setze unten zwei blaue Achsstifte und graue Querverbinder in die Ecken.", start=4, eye=REAR)
     b.part(64179, GREY, (0, -4, 2), U, Z)
@@ -105,15 +127,15 @@ def base():
     b.part('95646c01', WHITE, (0, -11, -4))
     b.chapter("Wheels and wiring|Hjul og kabler|Колёса и кабели|Räder und Kabel")
     for s, pages, caption in [
-        (1, "38-40", "Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth.|Fest den høye hvite støtten mellom skinnen og EV3. Trykk felgen i dekket. Skyv hjulet på akselen og lås med den hvite tannen.|Закрепите белую стойку между балкой и EV3. Вставьте обод в шину. Наденьте колесо на ось и закрепите белым зубом.|Stecke die hohe weiße Strebe zwischen Balken und EV3. Drücke die Felge in den Reifen. Schiebe das Rad auf die Achse und sichere es mit dem weißen Zahn."),
-        (-1, "41-46", "Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.|Speilvend støtten, hjulet og tannen. Sett fra kulehjulet mot fronten går en 35 cm kabel fra venstre motor til B og en fra høyre til C. Hold kablene unna hjulene. Høyden på kulehjulet er anslått. Kontroller at begge dekk og kulen når gulvet, og at hjulene går fri av støttene.|Повторите стойку, колесо и зуб с другой стороны. Если смотреть от шаровой опоры вперёд, соедините левый мотор с B и правый с C кабелями 35 см. Отведите петли от колёс. Высота опоры приблизительная. Оба колеса и шар должны касаться пола. Колёса не должны задевать стойки.|Spiegle Strebe, Rad und Zahn. Von der Kugelrolle nach vorn gesehen kommt der linke Motor an B und der rechte an C. Halte beide 35-cm-Kabel von den Rädern fern. Die Höhe der Kugelrolle ist geschätzt. Beide Reifen und die Kugel müssen den Boden berühren. Prüfe, ob die Räder frei laufen.")]:
+        (1, "38-40", "Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth. Seat the tooth against the centre boss with the tip pointing forward.|Fest den høye hvite støtten mellom skinnen og EV3. Trykk felgen i dekket. Skyv hjulet på akselen og lås med den hvite tannen. Skyv tannen inn mot navet med spissen fremover.|Закрепите белую стойку между балкой и EV3. Вставьте обод в шину. Наденьте колесо на ось и закрепите белым зубом. Прижмите зуб к ступице остриём вперёд.|Stecke die hohe weiße Strebe zwischen Balken und EV3. Drücke die Felge in den Reifen. Schiebe das Rad auf die Achse und sichere es mit dem weißen Zahn. Schiebe den Zahn bis an die Nabe, die Spitze zeigt nach vorn."),
+        (-1, "41-46", "Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The nose rises about 1.66° at rest. Check both tyres and the ball touch the floor and both wheels clear their braces.|Speilvend støtten, hjulet og tannen. Sett fra kulehjulet mot fronten går en 35 cm kabel fra venstre motor til B og en fra høyre til C. Hold kablene unna hjulene. Fronten peker omtrent 1,66° opp i hvile. Kontroller at begge dekk og kulen når gulvet, og at hjulene går fri av støttene.|Повторите стойку, колесо и зуб с другой стороны. Если смотреть от шаровой опоры вперёд, соедините левый мотор с B и правый с C кабелями 35 см. Отведите петли от колёс. В покое передняя часть приподнята примерно на 1,66°. Оба колеса и шар должны касаться пола. Колёса не должны задевать стойки.|Spiegle Strebe, Rad und Zahn. Von der Kugelrolle nach vorn gesehen kommt der linke Motor an B und der rechte an C. Halte beide 35-cm-Kabel von den Rädern fern. Vorn ist das Fahrgestell in Ruhe um etwa 1,66° angehoben. Beide Reifen und die Kugel müssen den Boden berühren. Prüfe, ob die Räder frei laufen.")]:
         b.step(pages, caption, eye=(s, -.44, .55))
         b.part(32009, WHITE, (5*s, -3, 0), -Z, -X)
         b.pin((4.5*s, -11, 0), s*X, 43093)
         b.pin((4.5*s, -9, 0))
         b.wheel(56908, GREY, (7.5*s, 0, 0), -s*X)
-        b.wheel(41897, BLACK, (7.375*s, 0, 0), -s*X)
-        b.part(41669, WHITE, (9.6*s, 0, 0), s*Y, s*X)
+        b.wheel(41897, BLACK, (7.5*s, 0, 0), -s*X)
+        b.part(41669, WHITE, (9*s, 0, 0), s*Y, s*X)
     b.finish()
     return b
 

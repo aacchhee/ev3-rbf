@@ -28,11 +28,11 @@ Hang the grey L from the rail. Pin above and below the hub. Pass the 8L axle fro
 
 ### 3
 
-Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose.
+Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose. The cross ends of the two blue axle pins face opposite ways, each into an end hole.
 
 [LEGO pp. 9](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=9) · 1 × white `32348` · 1 × blue `43093` · 1 × dark grey `87083`
 
-![Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose.](steps/driving-base-03.png)
+![Fit the white fork to the slope with a blue axle pin. Push the 4L stop axle out through its nose. The cross ends of the two blue axle pins face opposite ways, each into an end hole.](steps/driving-base-03.png)
 
 ### 4
 
@@ -122,19 +122,19 @@ Fit the battery pack as shown by LEGO. Lower the EV3 onto the four upright pins 
 
 ### 14
 
-Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth.
+Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth. Seat the tooth against the centre boss with the tip pointing forward.
 
 [LEGO pp. 38-40](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=38) · 1 × white `32009` · 1 × blue `43093` · 1 × black `2780` · 1 × grey `56908` · 1 × black `41897` · 1 × white `41669`
 
-![Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth.](steps/driving-base-14.png)
+![Pin the tall white brace between the rail and EV3. Press the rim into the tyre. Slide it onto the shaft and secure it with the white tooth. Seat the tooth against the centre boss with the tip pointing forward.](steps/driving-base-14.png)
 
 ### 15
 
-Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.
+Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The nose rises about 1.66° at rest. Check both tyres and the ball touch the floor and both wheels clear their braces.
 
 [LEGO pp. 41-46](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc8481dd2666822ff/5f8801e3f4f4cf0fa39d2fef/ev3-rem-driving-base.pdf?locale=en-us#page=41) · 1 × white `32009` · 1 × blue `43093` · 1 × black `2780` · 1 × grey `56908` · 1 × black `41897` · 1 × white `41669`
 
-![Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The caster height is estimated. Check both tyres and the ball touch the floor and both wheels clear their braces.](steps/driving-base-15.png)
+![Mirror the brace, wheel and tooth. Run separate 35 cm leads from left motor to B and right motor to C, facing forward from the caster. Keep the loops clear of both wheels. The nose rises about 1.66° at rest. Check both tyres and the ball touch the floor and both wheels clear their braces.](steps/driving-base-15.png)
 
 ## Optional builds
 
@@ -200,11 +200,11 @@ Slide the colour sensor onto the axle. Fit the thin lever on the other side with
 
 #### 3
 
-Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. The height is approximate. Keep a gap under the lens.
+Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. Allow about 8 mm under the lens on a flat surface.
 
 [LEGO pp. 5-7](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt8b300493e30608e9/5f8801dfb8b59a77a945d13c/ev3-rem-color-sensor-down-driving-base.pdf?locale=en-us#page=5)
 
-![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. The height is approximate. Keep a gap under the lens.](color-down/steps/color-down-03.png)
+![Turn the same carrier a quarter turn on the D-side fork so the lens faces the floor. Run 25 cm to input 3 clear of the tyre. Allow about 8 mm under the lens on a flat surface.](color-down/steps/color-down-03.png)
 
 
 ## Touch sensor
@@ -270,11 +270,11 @@ Slide a grey block over each lower axle end. Insert the two red locking pins tow
 
 #### 4
 
-Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.
+Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the upper mast follows the tilt of the EV3 and the loop clears the ball.
 
 [LEGO pp. 8-10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc961107e6587a579/5f8801dd3b19d21d4a6085bf/ev3-gyro-sensor-driving-base.pdf?locale=en-us#page=8)
 
-![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the mast stands upright and the loop clears the ball.](gyro/steps/gyro-04.png)
+![Press both pins into the rear five-hole beam. Loop the 50 cm cable above the caster to input 2. Check the upper mast follows the tilt of the EV3 and the loop clears the ball.](gyro/steps/gyro-04.png)
 
 
 ## Ultrasonic rangefinder
@@ -340,11 +340,11 @@ Put both grey cross blocks on the 7L axle with the pin holes over the motor pins
 
 #### 3
 
-Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.
+Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side. Point the split block’s two holes back towards the bridge and the other two towards the fork.
 
 [LEGO pp. 6-8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=6) · 1 × black `41678` · 1 × grey `4519` · 1 × black `32291` · 2 × black `2780` · 1 × black `60484` · 1 × white `32526`
 
-![Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.](medium/steps/medium-03.png)
+![Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side. Point the split block’s two holes back towards the bridge and the other two towards the fork.](medium/steps/medium-03.png)
 
 #### 4
 
@@ -356,11 +356,11 @@ Fit a red sleeve and 5L axle through the white L. Add the yellow half bush. Inse
 
 #### 5
 
-Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.
+Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles. Aim one knob between two on the other wheel before seating the shaft.
 
 [LEGO pp. 11-13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=11) · 1 × black `41678` · 1 × grey `4519` · 1 × black `32291` · 2 × black `2780` · 1 × black `60484` · 1 × white `32526` · 1 × yellow `32123a`
 
-![Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.](medium/steps/medium-05.png)
+![Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles. Aim one knob between two on the other wheel before seating the shaft.](medium/steps/medium-05.png)
 
 ### Moving fork
 

@@ -28,11 +28,11 @@ Put both grey cross blocks on the 7L axle with the pin holes over the motor pins
 
 ### 3
 
-Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.
+Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side. Point the split block’s two holes back towards the bridge and the other two towards the fork.
 
 [LEGO pp. 6-8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=6) · 1 × black `41678` · 1 × grey `4519` · 1 × black `32291` · 2 × black `2780` · 1 × black `60484` · 1 × white `32526`
 
-![Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side.](steps/medium-03.png)
+![Join the split and solid blocks on a vertical 3L axle. Add two pins. Fasten a T-beam and a white L on this side. Point the split block’s two holes back towards the bridge and the other two towards the fork.](steps/medium-03.png)
 
 ### 4
 
@@ -44,11 +44,11 @@ Fit a red sleeve and 5L axle through the white L. Add the yellow half bush. Inse
 
 ### 5
 
-Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.
+Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles. Aim one knob between two on the other wheel before seating the shaft.
 
 [LEGO pp. 11-13](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9f94cc95ebe17900/5f8801dd69efd81ab4debf02/ev3-medium-motor-driving-base.pdf?locale=en-us#page=11) · 1 × black `41678` · 1 × grey `4519` · 1 × black `32291` · 2 × black `2780` · 1 × black `60484` · 1 × white `32526` · 1 × yellow `32123a`
 
-![Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles.](steps/medium-05.png)
+![Mirror the vertical bracket, T-beam and white L. Add the second half bush. Check the two knob wheels meet at right angles. Aim one knob between two on the other wheel before seating the shaft.](steps/medium-05.png)
 
 ## Moving fork
 

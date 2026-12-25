@@ -110,7 +110,9 @@ def check_carrier(front, down):
         target = [centre[0]+x, centre[1]+z, centre[2]-y]
         # A cross axle is invariant under quarter turns around its own axis.
         matrix = rot if pid == "4519" else rot[:3] + rot[6:] + [-a for a in rot[3:6]]
-        if [pid, colour, target, matrix] != other:
+        # A pitched assembly is rounded to seven decimal places on export.
+        if (other[:2] != [pid, colour] or dist(target, other[2]) > 1e-6 or
+                dist(matrix, other[3]) > 1e-6):
             raise ValueError(("Carrier quarter turn", pid))
 
 
