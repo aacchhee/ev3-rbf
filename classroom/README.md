@@ -70,9 +70,9 @@ The language menu updates the editor, both tabs, chapter titles and step instruc
 Norwegian Bokmål, Russian or German. The original illustrations and Python stay unchanged.
 
 Edit the [Quarto lessons](../studio/guides/lessons) once for Windows, Android and the
-website. Android opens the published website in a Custom Tab, so guide updates reach
-installed apps as soon as Pages publishes them. The Windows app includes a local
-copy. Each `.course`
+website. Android opens the published guides in a Custom Tab and Windows opens them
+in the default browser. Updates reach both apps as soon as Pages publishes them.
+Each `.course`
 uses a catalogue ID prefixed with `guide-`. Chapters contain numbered steps with
 page and view coordinates. See the [source credits and licence](../studio/guides/lessons/README.md).
 

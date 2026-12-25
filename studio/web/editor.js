@@ -273,8 +273,7 @@ async function start() {
   });
   $('language').onchange = changeLanguage;
   window.addEventListener('message',event=>{
-    if (!(window!==parent && event.source===parent) &&
-        !($('book').open && event.source===$('manual').contentWindow)) return;
+    if (window===parent || event.source!==parent || event.origin!==location.origin) return;
     const id=event.data?.studioLanguage;
     if (typeof id!=='string' || !Object.hasOwn(Languages.names,id) || id===language) return;
     const apply=()=>{

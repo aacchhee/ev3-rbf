@@ -1,22 +1,16 @@
 const assert=require('node:assert/strict');
-module.exports=async ({page,click})=>{
-  const snapshot=()=>page.evaluate(()=>JSON.stringify(editor.read()));
-  const before=await snapshot();
-  await click('practice');
-  assert.match(await page.textContent('footer'),/Simulated EV3.*84 bytes/);
-  await click('guides');
-  const book=page.frameLocator('#manual');
+module.exports=async book=>{
   const checkCredit=async ()=>{
     const link=book.locator('#licence');
     assert.ok(await link.isVisible());
     assert.equal(await link.getAttribute('href'),'https://creativecommons.org/licenses/by-nc-sa/4.0/');
     assert.match(await book.locator('#credits').textContent(),/Brick Studio.*LDraw\.org/);
   };
-  const oldSize=page.viewportSize();
-  await page.setViewportSize({width:390,height:820});
+  const oldSize=book.viewportSize();
+  await book.setViewportSize({width:390,height:820});
   assert.equal(await book.locator('#cards .guided').count(),2);
   assert.ok(await book.locator('header #guideZoom').isVisible());
-  assert.ok(await book.locator('#back').isVisible());
+  assert.equal(await book.locator('#back').isVisible(),false);
   assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
   assert.equal(await portraits.count(),27);
@@ -108,7 +102,7 @@ module.exports=async ({page,click})=>{
     await book.locator('.drawing[data-kind=build]').click();
     await book.locator('#fitDetail').click();
     assert.equal(await book.locator('#detailScroll.big img').isVisible(),true);
-    await page.keyboard.press('Escape');
+    await book.keyboard.press('Escape');
     await book.locator('#largeDrawing').waitFor({state:'hidden'});
     await book.locator('#seePage').click();
     assert.equal(await book.locator('#page').inputValue(),'4');
@@ -120,9 +114,8 @@ module.exports=async ({page,click})=>{
     assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
     for (const [lang,title] of Object.entries({nb:'Hjul',ru:'Колёса',de:'Räder',en:'Wheels'})) {
       await book.locator('#lang').selectOption(lang);
-      await page.waitForFunction(lang=>!busy && language===lang,lang);
       await checkCredit();
-      assert.equal(await page.inputValue('#language'),lang);
+      assert.equal(await book.inputValue('#lang'),lang);
       assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
       assert.equal(await book.locator('#variant').inputValue(),id+'-dual');
       assert.equal(await book.locator('.step:visible span:visible').getAttribute('lang'),lang);
@@ -161,7 +154,7 @@ module.exports=async ({page,click})=>{
         await book.locator('#closeDetail').click();
         for(const [i,lang] of ['en','nb','ru','de','en'].entries()) {
           await book.locator('#lang').selectOption(lang);
-          await page.waitForFunction(lang=>!busy && language===lang,lang);
+          assert.equal(await book.locator('html').getAttribute('lang'),lang);
           assert.equal(await steps.inputValue(),'22');
           const text=await book.locator('.step:visible span:visible').textContent();
           assert.equal(text,positions[22][2+i%4]);
@@ -224,7 +217,7 @@ module.exports=async ({page,click})=>{
     assert.equal(await book.locator('#pageDetail .drawing').isVisible(),true);
     await book.locator('#pageDetail .drawing').click();
     await book.locator('#largeDrawing').waitFor();
-    await page.keyboard.press('Escape');
+    await book.keyboard.press('Escape');
     await book.locator('#list').click();
   }
   for (const [id,[,,folder,views]] of Object.entries(require('./guides/cad/models.json'))) {
@@ -280,7 +273,7 @@ module.exports=async ({page,click})=>{
     await book.locator('#picture').evaluate(img=>img.decode());
     await book.locator('#list').click();
   }
-  await page.setViewportSize(oldSize);
+  await book.setViewportSize(oldSize);
   await book.locator('#find').fill('554');
   await book.locator('[data-id=fll-554]').click();
   assert.equal(await book.locator('#workshop').isVisible(),true);
@@ -289,31 +282,10 @@ module.exports=async ({page,click})=>{
   assert.match(await book.locator('#link').getAttribute('href'),/materials\/554-/);
   await book.locator('#list').click();
   await book.locator('#find').fill('enterprise');
-  const image=await page.evaluate(()=>document.getElementById('screen').toDataURL('image/webp'));
-  const bytes=Buffer.from(image.split(',')[1],'base64');
-  const index=Buffer.from(JSON.stringify({enterprise:Array(8).fill(bytes.length),track3r:Array(32).fill(bytes.length)}));
-  const size=Buffer.alloc(4);
-  size.writeUInt32LE(index.length);
-  const file=Buffer.concat([Buffer.from('EV3BOOK1'),size,index,...Array(40).fill(bytes)]);
-  const pack=buffer=>book.locator('#pack').setInputFiles({name:'book.ev3book',mimeType:'application/octet-stream',buffer});
-  await pack(file);
-  await book.locator('#notice').filter({hasText:'Offline'}).waitFor();
-  await pack(file.subarray(0,-1));
-  await book.locator('#notice').filter({hasText:'Could not'}).waitFor();
-  await book.locator('#find').fill('track3r');
-  await book.locator('[data-id=track3r]').click();
-  await book.locator('#stepNumber').selectOption('0');
-  await book.locator('#seePage').click();
-  assert.equal(await book.locator('#page').inputValue(),'6');
-  await book.locator('#toSteps').click();
-  assert.equal(await book.locator('#stepNumber').inputValue(),'0');
-  await book.locator('#list').click();
-  await book.locator('#find').fill('enterprise');
   await book.locator('[data-id=enterprise]').click();
   await book.locator('#chapters button').nth(2).click();
   await book.locator('#seePage').click();
   assert.equal(await book.locator('#page').inputValue(),'6');
-  // A private pack must not silently downgrade the built-in diagrams.
   await book.locator('#picture').evaluate(image=>image.decode());
   assert.equal(await book.locator('#picture').evaluate(image=>image.naturalWidth),1701);
   await book.locator('#page').fill('1');
@@ -326,11 +298,7 @@ module.exports=async ({page,click})=>{
   for (const language of ['de','ru','nb','en']) {
     await book.locator('#lang').selectOption(language);
     assert.equal(await book.locator('html').getAttribute('lang'),language);
-    await page.waitForFunction(id=>!busy && language===id,language);
     assert.ok(await book.locator('#reader').isVisible());
     assert.equal(await book.locator('#page').inputValue(),'1');
   }
-  await book.locator('#back').click();
-  await page.locator('#book').waitFor({state:'hidden'});
-  assert.equal(await snapshot(),before);
 };

@@ -171,8 +171,6 @@ aside.running .device { box-shadow:inset 0 0 0 3px #23ac8f; background:#e2f6f3 }
   #robotCommands button,#play,#simulate,#connect { padding:5px 9px; font-size:14px }
 }
 header #guides { background:#31415c; color:white; border-color:#516181 }
-#book { margin:0; padding:0; width:100%; height:100%; max-width:none; max-height:none; border-radius:0; zoom:1 }
-#manual { display:block; width:100%; height:100%; border:0 }
 #warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
 #warning details { margin:0; padding:3px 0; border:0 }
 #warning summary { font-size:inherit; color:inherit }

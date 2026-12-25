@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import socket
 from threading import Lock
+from urllib.parse import urlencode
 
 from .api import respond
 from .language import MAX_SOURCE_CHARS
@@ -35,9 +36,8 @@ class Bridge:
         method = req["method"]
         if method == "guide":
             import webbrowser
-            data = Path(__file__).resolve().parent / "dist" / "editor" / "sources.json"
-            url = json.loads(data.read_text(encoding="utf-8")).get(req.get("id"))
-            if not url or not url.startswith("https://") or not webbrowser.open(url):
+            query = urlencode({"view": "guides", "lang": req["language"]})
+            if not webbrowser.open(f"https://aacchhee.github.io/ev3-rbf/?{query}"):
                 raise ValueError("problem")
             return {}
         if method == "open":
@@ -95,6 +95,7 @@ def main(*, verify=False):
     # Run against the packaged WebView2 and Python interpreter on Windows CI.
     # Use a disposable profile. This path never requests Bluetooth or a file.
     import time
+    from unittest.mock import patch
     passed = False
 
     def smoke():
@@ -115,12 +116,21 @@ def main(*, verify=False):
                 time.sleep(.1)
             else:
                 return
-            view.evaluate_js("document.getElementById('guides').click()")
+            view.evaluate_js("document.getElementById('simulate').click()")
             for _ in range(100):
-                if view.evaluate_js("document.getElementById('book').dataset.ready === 'true'"):
-                    passed = True
-                    return
+                if view.evaluate_js("document.getElementById('events').textContent.includes('784 Hz')"):
+                    break
                 time.sleep(.1)
+            else:
+                return
+            with patch("webbrowser.open", return_value=True) as launch:
+                view.evaluate_js("document.getElementById('guides').click()")
+                for _ in range(100):
+                    if launch.called:
+                        launch.assert_called_once_with("https://aacchhee.github.io/ev3-rbf/?view=guides&lang=en")
+                        passed = True
+                        return
+                    time.sleep(.1)
         finally:
             view.destroy()
 

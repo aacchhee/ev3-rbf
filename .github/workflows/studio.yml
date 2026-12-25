@@ -46,7 +46,7 @@ jobs:
           version: "1.9.35"
       - run: npm --prefix studio run build
       - run: npm --prefix studio test
-      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
+      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/native-editor:studio/dist/editor" windows_launcher.py
       - name: Compile the chime in the packaged WebView2 app
         timeout-minutes: 2
         run: |

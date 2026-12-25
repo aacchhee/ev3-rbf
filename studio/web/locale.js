@@ -28,7 +28,7 @@ function localize(id) {
   $('play').setAttribute('aria-label',t('play'));
   $('runtime').title=$('runtime').ariaLabel='Python · '+t(editor?'ready':'start');
   $('language').value = language;
-  $('guides').textContent = $('manual').title = t('guides');
+  $('guides').textContent = t('guides');
   if (window.browserStudio && window!==parent) parent.postMessage({studioLanguage:id},location.origin);
   renderConnection();
   q('#simulate span').textContent = '  '+t('simulate');

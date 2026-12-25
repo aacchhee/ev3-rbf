@@ -12,13 +12,15 @@ const proc = spawn(fs.existsSync(venv) ? venv : 'python', ['-u', '-c',
   {cwd:'..', stdio:['pipe','pipe','inherit'], env:{...process.env, PYTHONIOENCODING:'utf-8'}});
 const waiting = [];
 const methods = [];
+const guideLanguages = [];
 createInterface({input:proc.stdout}).on('line',line => waiting.shift()(line));
 let browser, page, file;
 (async () => {
   browser = await chromium.launch({channel:process.platform === 'win32' ? 'msedge' : 'chromium',
                                    args:['--disable-background-networking']});
   const errors = [];
-  page = await browser.newPage({viewport:{width:1250,height:800}});
+  const context = await browser.newContext({viewport:{width:1250,height:800}});
+  page = await context.newPage();
   page.setDefaultTimeout(7000);
   page.on('pageerror',e => { console.error(e); errors.push(e.message); });
   page.on('dialog', dialog => dialog.accept());
@@ -29,6 +31,7 @@ let browser, page, file;
   await page.exposeFunction('nativeRequest', raw => {
     const req = JSON.parse(raw);
     methods.push(req.method);
+    if (req.method === 'guide') { guideLanguages.push(req.language); return '{}'; }
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
     assert.ok(['init','check','convert','compile','simulate','practice'].includes(req.method));
@@ -59,7 +62,15 @@ let browser, page, file;
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
-  await require('./test-guides.cjs')({page,click});
+  const beforeGuide = await page.evaluate(()=>JSON.stringify(editor.read()));
+  await click('guides');
+  assert.deepEqual(guideLanguages,['en']);
+  assert.equal(await page.evaluate(()=>JSON.stringify(editor.read())),beforeGuide);
+  const book = await context.newPage();
+  try {
+    await book.goto(pathToFileURL(path.resolve('dist/editor/build.html')).href);
+    await require('./test-guides.cjs')(book);
+  } finally { await book.close(); }
   await require('./test-review.cjs')({page, click, methods});
   const dimensions = () => page.evaluate(() => {
     const rect = s => document.querySelector(s).getBoundingClientRect();

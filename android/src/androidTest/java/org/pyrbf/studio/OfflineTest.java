@@ -183,7 +183,7 @@ public final class OfflineTest {
             assertEquals("/ev3-rbf/", intent.getData().getPath());
             assertEquals("guides", intent.getData().getQueryParameter("view"));
             assertEquals(eval(app, "language"), "\"" + intent.getData().getQueryParameter("lang") + "\"");
-            assertEquals("false", eval(app, "document.getElementById('book').open"));
+            assertEquals("true", eval(app, "document.getElementById('book') === null"));
         } finally {
             instrumentation.removeMonitor(monitor);
         }

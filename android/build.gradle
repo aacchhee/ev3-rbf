@@ -15,7 +15,7 @@ android {
         versionName '0.1'
         ndk { abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64' }
     }
-    sourceSets.main.assets.srcDirs = [layout.buildDirectory.dir('editor-assets').get().asFile]
+    sourceSets.main.assets.srcDirs = ['../studio/dist/native-editor']
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
@@ -39,16 +39,9 @@ dependencies {
     androidTestImplementation 'androidx.test:runner:1.6.2'
     androidTestImplementation 'androidx.test.ext:junit:1.2.1'
 }
-def stageEditorAssets = tasks.register('stageEditorAssets', Sync) {
-    from('../studio/dist/editor') {
-        exclude 'build.html', 'illustrations/**', 'sources.json'
-    }
-    into(layout.buildDirectory.dir('editor-assets'))
-}
 tasks.named('preBuild') {
-    dependsOn(stageEditorAssets)
     doFirst {
-        if (!file('generated/studio/api.py').exists() || !file('../studio/dist/editor/index.html').exists()) {
+        if (!file('generated/studio/api.py').exists() || !file('../studio/dist/native-editor/index.html').exists()) {
             throw new GradleException("Run npm ci and npm run build in studio first")
         }
     }

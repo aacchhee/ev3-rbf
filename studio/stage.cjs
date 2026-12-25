@@ -1,8 +1,8 @@
 // Prepare exactly the same local web assets and compiler for both shells.
 const fs = require('node:fs'), path = require('node:path');
 process.chdir(__dirname);
-const dist = 'dist/editor', modules = '../android/generated';
-for (const dir of [dist, modules]) {
+const dist = 'dist/editor', native = 'dist/native-editor', modules = '../android/generated';
+for (const dir of [dist, native, modules]) {
   fs.rmSync(dir, {recursive: true, force: true});
   fs.mkdirSync(dir, {recursive: true});
 }
@@ -29,6 +29,9 @@ for (const file of ['blockly_compressed.js']) {
 }
 fs.cpSync(base+'media', dist+'/media', {recursive: true,
   filter: file => !/\.(mp3|ogg|wav)$/.test(file)});
+const webOnly = new Set(['build.html','illustrations','sources.json']);
+fs.cpSync(dist, native, {recursive:true,
+  filter:file=>!webOnly.has(path.relative(dist,file).split(path.sep)[0])});
 for (const name of ['robot', 'rbf', 'vm_trace', 'logic', 'loop_timing', 'methods', 'panel', 'runtime', 'recording',
                     'runner', 'sensors', 'transfer', 'outcomes', 'motion']) {
   fs.copyFileSync('../'+name+'.py', modules+'/'+name+'.py');
