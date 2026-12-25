@@ -1,0 +1,128 @@
+[
+  {
+    "page": 2,
+    "eye": [
+      -1,
+      -0.62,
+      0.7
+    ],
+    "text": [
+      "Fit the drive axle and two bent beams on the first motor. The long upright points up. Line up both yellow half bushes with the hole for the cross shaft.",
+      "Sett drivakselen og to vinkelbjelker på den første motoren. Den lange stolpen skal peke opp. Rett inn begge de gule halvbøssingene mot hullet for tverrakselen.",
+      "Установите ось и две изогнутые балки на первый мотор. Длинная стойка смотрит вверх. Совместите обе жёлтые полувтулки с отверстием для поперечной оси.",
+      "Stecke die Antriebsachse und zwei geknickte Träger an den ersten Motor. Die lange Stütze zeigt nach oben. Richte die beiden gelben Halbbuchsen am Loch für die Querachse aus."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      -1,
+      -0.55,
+      1
+    ],
+    "text": [
+      "Slide the L-shaped support and three-hole beam over the axle. Pin the front fork to the inside of the sloping beam. Its stop axle points outwards.",
+      "Skyv L-støtten og trehullsbjelken over akselen. Fest gaffelen foran på innsiden av skråbjelken. Akselen med stopp peker utover.",
+      "Наденьте угловую опору и балку с тремя отверстиями на ось. Закрепите вилку изнутри наклонной балки. Ось с упором направьте наружу.",
+      "Schiebe die L-Stütze und den Dreilochträger über die Achse. Stecke die vordere Gabel innen an den schrägen Träger. Die Achse mit Anschlag zeigt nach außen."
+    ]
+  },
+  {
+    "page": 9,
+    "eye": [
+      1,
+      -0.6,
+      -1
+    ],
+    "text": [
+      "Join four short axles with two sleeves and the centre connector. Thread one end through the two yellow bushes.",
+      "Koble fire korte aksler med to hylser og midtstykket. Før den ene enden gjennom de to gule bøssingene.",
+      "Соедините четыре короткие оси двумя муфтами и центральным соединителем. Проденьте один конец через две жёлтые втулки.",
+      "Verbinde vier kurze Achsen mit zwei Hülsen und dem Mittelstück. Schiebe ein Ende durch die beiden gelben Buchsen."
+    ]
+  },
+  {
+    "page": 11,
+    "eye": [
+      1,
+      -0.5,
+      -0.7
+    ],
+    "text": [
+      "Build the opposite motor as a mirror image. Keep the socket at the rear and the long upright on the outside.",
+      "Bygg den andre motorsiden speilvendt. Hold kontakten bak og den lange stolpen på utsiden.",
+      "Соберите вторую сторону зеркально. Разъём мотора должен быть сзади, длинная стойка снаружи.",
+      "Baue die andere Motorseite spiegelbildlich. Die Buchse bleibt hinten und die lange Stütze außen."
+    ]
+  },
+  {
+    "page": 15,
+    "eye": [
+      1,
+      -0.55,
+      1
+    ],
+    "text": [
+      "Fit the second fork and axle support. Push the motor onto the free end of the cross shaft. Check that the forks are parallel.",
+      "Sett på den andre gaffelen og akselstøtten. Skyv motoren inn på den frie enden av tverrakselen. Sjekk at gaflene er parallelle.",
+      "Поставьте вторую вилку и опору оси. Надвиньте мотор на свободный конец поперечной оси. Вилки должны быть параллельны.",
+      "Montiere die zweite Gabel und die Achsstütze. Schiebe den Motor auf das freie Ende der Querachse. Prüfe, ob die Gabeln parallel sind."
+    ]
+  },
+  {
+    "page": 18,
+    "eye": [
+      -0.72,
+      -0.55,
+      -1
+    ],
+    "text": [
+      "Join the backs of the motors with the nine-hole beam and four black pins. Add a blue axle pin and a black pin to each upright.",
+      "Fest nihullsbjelken bak på motorene med fire svarte pinner. Sett en blå akselpinne og en svart pinne i hver stolpe.",
+      "Соедините задние части моторов балкой с девятью отверстиями и четырьмя чёрными штифтами. Вставьте синий осевой и чёрный штифты в каждую стойку.",
+      "Verbinde die Motoren hinten mit dem Neunlochträger und vier schwarzen Stiften. Setze je einen blauen Achsstift und einen schwarzen Stift in jede Stütze."
+    ]
+  },
+  {
+    "page": 19,
+    "eye": [
+      0.85,
+      -0.62,
+      -1
+    ],
+    "text": [
+      "Fit a tyre to each rim. Slide the drive wheels onto the long axles and fit the grey retainers on the outside.",
+      "Sett et dekk på hver felg. Skyv drivhjulene på de lange akslene og sett på de grå låsene på utsiden.",
+      "Наденьте шины на обода. Установите колёса на длинные оси и закрепите серые фиксаторы снаружи.",
+      "Ziehe die Reifen auf die Felgen. Schiebe die Räder auf die langen Achsen und setze die grauen Halter außen auf."
+    ]
+  },
+  {
+    "page": 20,
+    "eye": [
+      -0.9,
+      -0.72,
+      1
+    ],
+    "text": [
+      "Seat the NXT between the uprights. The four numbered ports face the forks. Check the original diagram for cables.",
+      "Sett NXT-klossen mellom stolpene. De fire nummererte portene skal vende mot gaflene. Se originalen for kablene.",
+      "Установите блок NXT между стойками. Четыре пронумерованных порта смотрят в сторону вилок. Подключение кабелей показано в оригинале.",
+      "Setze den NXT zwischen die Stützen. Die vier nummerierten Anschlüsse zeigen zu den Gabeln. Prüfe die Kabel in der Originalzeichnung."
+    ]
+  },
+  {
+    "page": 24,
+    "eye": [
+      0.86,
+      0.2,
+      -1
+    ],
+    "text": [
+      "Pin a small pulley to each rear elbow and fit both elbows to the motors. Check that the pulleys spin freely.",
+      "Sett et lite trinsehjul på hver bakre vinkel og fest begge vinklene på motorene. Sjekk at trinsene roterer fritt.",
+      "Установите маленькие шкивы на задние уголки. Прикрепите уголки к моторам. Убедитесь, что шкивы вращаются свободно.",
+      "Setze je eine kleine Riemenscheibe auf die hinteren Winkel und befestige beide an den Motoren. Prüfe, ob sich die Scheiben frei drehen."
+    ]
+  }
+]

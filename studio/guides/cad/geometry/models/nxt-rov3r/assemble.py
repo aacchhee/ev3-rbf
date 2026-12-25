@@ -1,35 +1,13 @@
 """Rebuild the photographed reference assembly in model.ldr. No network or extra packages."""
 from math import cos, sin, radians
 from pathlib import Path
+from functools import partial
+import sys
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from assembly import (part as add, tilt, black, blue, red, yellow, white, orange, grey, dark,
+                      nxt_motor, outer_bearing, driven_wheel)
 
-def basis(code):
-    """Three local axes in world coordinates. Uppercase denotes a negative direction."""
-    columns = [[(1 if k.islower() else -1) * int(k.lower() == c) for c in 'xyz'] for k in code]
-    return sum(zip(*columns), ())
-
-
-def tilt(code, degrees):
-    """Pitch the assembly around its transverse X axis."""
-    c, s = cos(radians(degrees)), sin(radians(degrees))
-    m = basis(code)
-    return (*m[:3], *(c*a - s*b for a, b in zip(m[3:6], m[6:])),
-            *(s*a + c*b for a, b in zip(m[3:6], m[6:])))
-
-
-def part(number, color, x, y, z, orientation='xyz'):
-    matrix = basis(orientation) if isinstance(orientation, str) else orientation
-    a,b,c,d,e,f,g,h,i = matrix
-    assert abs(a*(e*i-f*h) + b*(f*g-d*i) + c*(d*h-e*g) - 1) < 1e-7, (number, orientation)
-    values = ' '.join(f'{v:.6f}'.rstrip('0').rstrip('.') if abs(v) > 1e-6 else '0'
-                      for v in (x, y, z, *matrix))
-    line = f'1 {color} {values} {number}.dat'
-    assert line not in rows
-    rows.append(line)
-
-
-# For 43093 the first letter gives the axle direction. The round pin faces the opposite way.
-black, blue, red, yellow, white, orange, grey, dark = 0, 1, 4, 14, 15, 25, 71, 72
 rows = ['0 NXT Rov3r - photographed reference assembly',
         '0 Name: model.ldr', '0 Author: Brick Studio, after Ahmad Sahar / Tomafuwi Productions',
         '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
@@ -37,11 +15,12 @@ rows = ['0 NXT Rov3r - photographed reference assembly',
         '0 https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf',
         '0 See AUDIT.md for placement assumptions. +Z front, +Y down.']
 
+part = partial(add, rows)
 rows.append('0 Pages 2-24. Mirrored drive sides and front outriggers')
 for s in (-1, 1):
     out = 'xyz' if s == 1 else 'XyZ'
     inward = 'XyZ' if s == 1 else 'xyz'
-    part(53787, white, s*60,0,0,'XYz')
+    nxt_motor(part, s)
     part(55013, dark, s*110,0,0,inward)
     part(32526, dark, s*40,-40,0,'YXZ')
     part(32271, white, s*80,-40,-80,'yXz')
@@ -50,8 +29,7 @@ for s in (-1, 1):
     part(6558, blue, s*80,-40,20,inward)
     part(2780, black, s*70,-40,40)
     part(32140, dark, s*100,20,0,'zXY')
-    part(32523, dark, s*120,0,0,'zxy')
-    part(2780, black, s*110,-20,0)
+    outer_bearing(part, s)
     part(2780, black, s*90,-40,0)
     part(43093, blue, s*110,20,0,inward)
     part(32348, grey, s*100,8,136,'YXZ')
@@ -84,8 +62,7 @@ for s in (-1,1):
     part(32009, grey, s*100,-40,0,'ZXy')
     part(2780, black, s*90,-40,-40)
     part(55615, grey, s*80,-180,0,'ZYX' if s == 1 else 'zYx')
-    part(56145, grey, s*158,0,0,'zyX' if s == 1 else 'Zyx')
-    part(44309, black, s*158,0,0,'Zyx')
+    driven_wheel(part, s)
     part(41669, orange, s*188,0,0,'zXY')
 part(40490, white, 0,-200,0,'Zyx')
 
