@@ -71,6 +71,13 @@ class Expander(ast.NodeTransformer):
             return self.expand(node, inline=True)[1]
         return self.generic_visit(node)
 
+    def visit_While(self, node):
+        limits = [fn.__brick_iterations__ for fn in self.stack
+                  if fn.__brick_iterations__ is not None]
+        if limits:
+            node.brick_limit = min(limits)
+        return self.generic_visit(node)
+
     def expand(self, call, inline=False):
         fn = self.method(call)
         self.calls += 1
@@ -115,12 +122,6 @@ class Expander(ast.NodeTransformer):
                 value = ast.Constant(value)
             arguments[name] = slots.get(value, value)
         body = node.body[1:] if ast.get_docstring(node) is not None else node.body
-        # Reusing an existing lesson as a method must preserve its tighter loop cap.
-        limit = getattr(fn, "__brick_iterations__", None)
-        if limit is not None:
-            for loop in ast.walk(node):
-                if isinstance(loop, ast.While):
-                    loop.brick_limit = limit
         scope = _Scope(prefix, receiver, self.name, arguments)
         body = [scope.visit(stmt) for stmt in body]
         result = body.pop().value if body and isinstance(body[-1], ast.Return) else None

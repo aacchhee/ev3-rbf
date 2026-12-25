@@ -63,6 +63,8 @@ def method_source(cls, name):
     lines = ["r.reset_heading()"] if name in ("drifted", "heading", "turn_to") else []
     args = ARGS.get(name, "")
     ports = [p for p in cls.connections if p in "ABCD"]
+    if name == "motor_to":
+        lines.append(f'r.reset_motor_angle("{ports[0]}")')
     if name in ("motor", "motor_angle", "reset_motor_angle", "home_motor", "motor_to"):
         args = f'"{ports[0]}"' + {"motor": ", degrees=30", "home_motor": ", speed=10",
                                  "motor_to": ", 0"}.get(name, "")

@@ -46,6 +46,12 @@ class _Bound:
             raise ValueError(f"motor {port} is not configured for {self.profile.name}")
         return _PORTS[self.connections[port]]
 
+    def _control(self, drive):
+        # Adapt guided body motion before either navigation mixin records it.
+        if self.ratio < 0:
+            drive = replace(drive, speed=-drive.speed)
+        super()._control(drive)
+
     def _record(self, action):
         if isinstance(action, Drive):
             if self.passive:
@@ -110,11 +116,6 @@ class _BodyMotion:
     def _path(self, *, degrees, speed, turn=0):
         self.move(degrees=degrees, speed=speed, turn=turn)
 
-    def _control(self, drive):
-        if self.ratio < 0:
-            drive = replace(drive, speed=-drive.speed)
-        self._record(drive)
-
     @command
     def move(self, seconds=None, *, speed=25, turn=0, degrees=None, rotations=None):
         """Use body-forward speed with motor units and constant steering."""
@@ -141,9 +142,6 @@ class _Straight:
 
     def _path(self, *, degrees, speed, turn=0):
         self.drive(degrees=degrees, speed=-speed if self.ratio < 0 else speed)
-
-    def _control(self, drive):
-        self._record(replace(drive, speed=-drive.speed) if self.ratio < 0 else drive)
 
 
 def _wiring(model, ports):

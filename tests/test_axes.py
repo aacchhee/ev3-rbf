@@ -98,8 +98,9 @@ class Axes(TestCase):
     def test_position_target_reverse_and_no_zero_command(self):
         for angle, end, result in ((0, 0, Result.DONE), (-80, -80, Result.DONE),
                                    (80, 82, Result.DONE), (80, 63, Result.TARGET)):
-            lesson = snippet(Robot, [f'r.motor_to("C", {angle})', 'r.show("OK")'])
-            events, status, _ = simulate(lesson, counts=lambda i, ms: end if ms else 0)
+            lesson = snippet(Robot, ['r.reset_motor_angle("C")', f'r.motor_to("C", {angle})',
+                                     'r.show("OK")'])
+            events, status, _ = simulate(lesson, counts=lambda i, ms: 1500 + (end if ms else 0))
             self.assertEqual(status[-1], result)
             self.assertEqual(moves(events), [(4, 15 if angle > 0 else -15, 80)] if angle else [])
             self.assertEqual(("show", "OK", 0) in events, result == Result.DONE)

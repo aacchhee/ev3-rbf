@@ -89,7 +89,8 @@ Map both sides of a swap. Defaults, explicit arguments, waits, motion guards
 and attachment commands all use that map. `.profile` describes the resulting
 physical wiring for the device checker. Optional roles still require the
 device when a program uses them. A raw `stop_all()` explicitly brakes all
-four outputs wherever available.
+four outputs wherever available. The lesson releases all four on completion
+or a reported fault, including outputs it never drove.
 
 - `drive` uses the original shaft coordinates. `move` uses body-forward
   speed on a differential chassis, with time, motor degrees or rotations.
