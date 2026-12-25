@@ -1,7 +1,7 @@
 // Orthographic software renderer for static LDraw teaching plates.
 const fs=require('node:fs'),path=require('node:path'),z=require('node:zlib');
 const source=require(process.env.EV3_CAD_SOURCE || '../../../build/cad.json');
-const palette={0:'303c49',1:'1662c8',2:'00a06c',4:'d32222',7:'a2a6af',14:'ffc929',15:'edf1f4',16:'adb5bd',19:'cab680',25:'fc9637',28:'92ad55',47:'dee8ee',71:'abb3bd',72:'69737e',80:'999fa5',135:'a5acb6',179:'adb4bc',256:'252c34',32:'19272d',324:'d95930',494:'c4c5c6',334:'cba254',10:'99c9b7',8:'535866',151:'d8dce2'};
+const palette={0:'303c49',1:'1662c8',2:'00a06c',4:'d32222',7:'a2a6af',14:'ffc929',15:'edf1f4',16:'adb5bd',19:'cab680',25:'fc9637',28:'897d62',47:'dee8ee',71:'abb3bd',72:'69737e',80:'999fa5',135:'a5acb6',179:'adb4bc',256:'252c34',32:'19272d',324:'d95930',494:'c4c5c6',334:'cba254',10:'99c9b7',8:'535866',151:'d8dce2'};
 const identity=[1,0,0,0,1,0,0,0,1];
 function dot(a,b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2]}
 const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]];
@@ -44,7 +44,7 @@ function chunk(name,bytes=Buffer.alloc(0)){
  const buf=Buffer.concat([Buffer.from(name),bytes]);
  return Buffer.concat([int(bytes.length),buf,int(z.crc32(buf))]);
 }
-function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
+function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
   const f=unit(eye),r=unit(cross(up,f)),d=cross(r,f);
   // LDraw has positive Y down. Right-handed view.
   const camera=[...r,...d,...f];
@@ -65,7 +65,12 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
   const depth=new Float32Array(W*H).fill(-1e6),paint=new Uint32Array(W*H).fill(0xffffff);
   const normals=new Int8Array(W*H*3);
   const lamp=unit([-.45,-.82,.65]);
+  // Assembly sequences keep new pieces at full contrast. Track which ones
+  // survive the depth test so a hidden addition can get a different camera.
+  const owners=previous>0?new Uint16Array(W*H):null;
+  let partIndex=0;
   for(const {faces,m,t} of instances){
+    partIndex++;
     function project(v){
       const [x,y,z]=rot(m,v);
       return [(x+t[0]-xmin)*scale+6*ss,(y+t[1]-ymin)*scale+6*ss,(z+t[2])*scale];
@@ -88,12 +93,14 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
         const off=y*W+x,z=a[2]+s*u[2]+l*v[2];
         if(z<=depth[off])continue;
         depth[off]=z;paint[off]=shade;
+        if(owners)owners[off]=partIndex;
         for(let i=0;i<3;i++)normals[off*3+i]=normal[i]*125;
       }
     }
   }
   const rows=Buffer.alloc(h*(1+w*3));
   const edges=[1,-1,W,-W];
+  const visible=Array(instances.length).fill(0);
   let k=0;
   for(let y=0;y<h;y++){
     rows[k++]=0;
@@ -112,6 +119,14 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
             if(cosine<9900)edge=.44;
           }
         }
+        if(owners && owners[at]){
+          visible[owners[at]-1]++;
+          if(owners[at]<=previous){
+            const grey=Math.round(148+.3*(ink&255)-65*edge);
+            R+=grey;G+=grey+7;B+=grey+14;
+            continue;
+          }
+        }
         const line=(ink>>16)<75?136:18;
         R+=(ink>>16)*(1-edge)+line*edge;G+=((ink>>8)&255)*(1-edge)+(line+10)*edge;B+=(ink&255)*(1-edge)+(line+19)*edge;
       }
@@ -125,5 +140,6 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0]){
     chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
   ]);
   fs.writeFileSync(file,png);
+  return owners ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
 }
 module.exports={render,shape,rot,mul,add,diff,identity};

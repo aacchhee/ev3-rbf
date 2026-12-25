@@ -64,6 +64,8 @@ page and view coordinates. See the [source credits and licence](../studio/guides
 The [model inventory](../studio/guides/INVENTORY.md) groups 208 profiles under 197 source entries. The 206 guide sections include translated build notes or companion checks. All wiring,
 source credits, search and quick help ship in the shared editor. The [drawing inventory](../studio/guides/lessons/DRAWING-AUDIT.md) links to the originals, assembly instructions and redraws.
 For the [additional EV3Lessons manuals](../studio/guides/lessons/ev3lessons/CREDITS.md), open the guide online and use the picture download control to keep that guide offline. Check it again after a site update.
+
+In Triple Torque and Flipper, choose an overview and use the LXF step selector or the arrows to follow the recorded build. A decimal step builds a separate unit. The next whole step shows where it fits. Tap a drawing to enlarge it. The picture download includes the step drawings. Follow the classroom port map when wiring your own robot.
 Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
 this browser profile when storage is available. Keep the file to reopen it.
 The original source opens separately, including PDFs, videos and books.

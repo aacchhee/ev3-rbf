@@ -143,8 +143,24 @@ h2{font-size:1.2rem;margin:0}
 .insets img{height:8rem}
 .insets:has(>:only-child) img{height:auto;max-height:17rem}
 .plate{max-height:29rem;align-self:center}
-.sheetPreview{grid-column:1/-1;cursor:zoom-in}
+.sheetPreview{cursor:zoom-in}
+.sheetPreview:only-child{grid-column:1/-1}
+#sequence{gap:.45rem}
+#sequence select{font-weight:600;color:#125a51}
+#frameHint{color:#37516a;flex:1 1 14rem;font-size:.94rem}
+#pageDetail{float:right;width:min(32%,20rem);margin:.4rem 0 .45rem .6rem}
+#pageDetail button{width:100%}
+#pageDetail img{max-height:35dvh}
+#reader{display:flow-root}
+#reader:has(#thumbs:not([hidden])) #pageDetail,.reading #pageDetail{display:none}
+@media(max-width:640px){
+  #pageDetail{float:none;width:100%;margin:.4rem 0}
+  #pageDetail img{max-height:21dvh}
+  #sequence #frame{flex:1 1 auto}
+}
+@media(min-width:701px){#drawings:has(.sheetPreview.drawing){grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sheetPreview img{max-height:70vh}
+.sheetPreview.drawing img{max-height:29rem}
 #detailScroll .plate{max-height:70dvh}
 #detailScroll :is(.inventory,.insets){grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));text-align:center}
 #detailScroll :is(.inventory,.insets) img{height:14rem}

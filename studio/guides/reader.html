@@ -37,6 +37,12 @@
       <button id="stepNext">→</button>
       <button id="seePage"></button>
     </div>
+    <div id="sequence" class="bar" hidden>
+      <button id="earlier">←</button>
+      <select id="frame"></select>
+      <button id="later">→</button>
+      <span id="frameHint"></span>
+    </div>
     <div id="drawings"></div>
     <div class="bar"><button id="continue"></button></div>
   </section>
@@ -55,6 +61,7 @@
       <button id="overview" aria-expanded="false" aria-controls="thumbs"></button>
       <button id="focus" aria-pressed="false">⛶</button>
     </div>
+    <div id="pageDetail" hidden></div>
     <div id="compare" hidden></div>
     <div id="thumbs" hidden></div>
     <div id="sheet"><img id="picture" alt=""></div>

@@ -19,9 +19,11 @@ async function localAsset(request) {
   const hit=await cache.match(url.href,{ignoreSearch:true});
   if (hit) return hit;
   const response=await fetch(request);
-  const directory=new URL('editor/illustrations/ev3lessons/',self.registration.scope);
-  if (response.ok && url.href.startsWith(directory.href) && url.pathname.endsWith('.webp') &&
-      response.headers.get('Content-Type')?.startsWith('image/webp')) {
+  const pictures=new URL('editor/illustrations/',self.registration.scope);
+  const folder=url.href.startsWith(pictures.href) && url.href.slice(pictures.href.length);
+  const format=folder && (folder.startsWith('ev3lessons/') ? 'webp' : folder.startsWith('sequences/') ? 'png' : null);
+  if (response.ok && format && url.pathname.endsWith('.'+format) &&
+      response.headers.get('Content-Type')?.startsWith('image/'+format)) {
     try {await cache.put(url.href,response.clone());} catch {} // Storage pressure must not block reading.
   }
   return response;

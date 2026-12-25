@@ -52,11 +52,13 @@ The website description uses contrasting gear colours to explain the ratio. The 
 
 ### [DroidBot 2.0](droidbot-2.png)
 
-Compare the [original photographs](../ev3lessons/photos-base.md) with this front three-quarter view. The drawing measures 1440 × 1241 and includes 217 component references from 213 assemblies and individual pieces. The model records only the finished robot.
+Compare the [original photographs](../ev3lessons/photos-base.md) with this front three-quarter view. The drawing measures 1440 × 1241 and includes all 217 component references from 213 assemblies and individual pieces plus one photographed caster pin. The model records only the finished robot.
 
 1. Face the numbered sockets forward. Compare the space between the two drive wheels and the white outer rails on pages 132 and 138.
 2. Find the downward-facing colour sensors `126` and `202` behind the front bar. The ultrasonic sensor `20` faces forward between them. Check the green marker and its red pin on page 135.
 3. The file includes gyro `36` in the position marked on page 6. At the rear, compare the ball `215` and socket `216` with page 108.
+
+The [source LXF](https://ev3lessons.com/RobotDesigns/instructions/droidbot2.lxf) positions the caster over the gap between two beams. Check [the loose pin](../ev3lessons/droidbot-2/106.webp), [the socket](../ev3lessons/droidbot-2/107.webp) and [the installed caster](../ev3lessons/droidbot-2/110.webp) first. The [shared correction](../../cad/drive/droidbot-caster.cjs) moves the ball and socket one stud towards the rear onto the centre of white beam `91` and adds the black pin there. The photographs establish the mounting hole, though the exact pin mould is uncertain. See the [photo milestone record](DROIDBOT-STEPS.md) for the coordinates and other assembly views.
 
 The file omits all cable routes. Use the original photographs for wiring and sensor substitutions. This drawing supplements the finished view.
 

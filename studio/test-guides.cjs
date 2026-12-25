@@ -102,17 +102,71 @@ module.exports=async ({page,click})=>{
     }
     await book.locator('#list').click();
   }
+  for(const [id,{pages}] of Object.entries(require('./guides/cad/pages.json'))){
+    await book.locator('[data-id="'+id+'"]').click();
+    await checkCredit();
+    for(const n of pages){
+      const index=await book.locator('#guide-'+id+' .step').evaluateAll(
+        (steps,number)=>steps.findIndex(step=>Number(step.dataset.page)===number),n);
+      assert.ok(index>=0,id+' page '+n);
+      await book.locator('#stepNumber').selectOption(String(index));
+      const pics=book.locator('#drawings img');
+      assert.equal(await pics.count(),2);
+      const [drawing,original]=await pics.evaluateAll(async images=>{
+        await Promise.all(images.map(i=>i.decode()));
+        return images.map(i=>i.src);
+      });
+      assert.ok(drawing.endsWith('/'+id+'-p'+n+'.png'));
+      assert.ok(original.endsWith('/'+id+'/'+n+'.webp'));
+      assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+    }
+    await book.locator('#drawings .sheetPreview').click();
+    assert.equal(await book.locator('#pageDetail .drawing').isVisible(),true);
+    await book.locator('#pageDetail .drawing').click();
+    await book.locator('#largeDrawing').waitFor();
+    await page.keyboard.press('Escape');
+    await book.locator('#list').click();
+  }
   for (const [id,[,,folder,views]] of Object.entries(require('./guides/cad/models.json'))) {
     if (!folder) continue;
     await book.locator('[data-id="'+id+'"]').click();
     await checkCredit();
     assert.match(await book.locator('#description').getAttribute('href'),/RobotDesigns.html#panel/);
+    const seen=[];
     for (const [index,suffix] of (views||['']).entries()) {
       await book.locator('#stepNumber').selectOption(String(index));
       const img=book.locator('#drawings .plate').last();
       assert.ok((await img.getAttribute('src')).endsWith('/'+id+suffix+'.png'));
       assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1440);
+      if(await book.locator('#sequence').isVisible()){
+        const frames=book.locator('#frame');
+        const values=await frames.locator('option').evaluateAll(opts=>opts.slice(1).map(o=>o.value));
+        assert.ok(values.length);
+        assert.equal(await book.locator('#earlier').isDisabled(),true);
+        await book.locator('#later').click();
+        assert.equal(await frames.inputValue(),values[0]);
+        for(const n of values){
+          await frames.selectOption(n);
+          seen.push(n);
+          assert.ok((await img.getAttribute('src')).endsWith('/'+id+'-s'+n+'.png'));
+          const parts=require('./guides/cad/trays.json')[id][n]?.split(' ')||[];
+          assert.equal(await book.locator('#drawings .inventory img').count(),parts.length);
+          assert.ok(await book.locator('#drawings img').evaluateAll(async pics=>{
+            await Promise.all(pics.map(i=>i.decode()));
+            return pics.every(i=>Math.max(i.naturalWidth,i.naturalHeight)===(i.classList.contains('plate')?1200:640));
+          }));
+          assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+        }
+        assert.equal(await book.locator('#later').isDisabled(),true);
+        if(values.length>1){
+          await book.locator('#earlier').click();
+          assert.equal(await frames.inputValue(),values[values.length-2]);
+          await book.locator('#continue').click();
+          assert.equal(await frames.inputValue(),values.at(-1));
+        }
+      }
     }
+    assert.deepEqual(seen,require('./guides/cad/order.json')[id]?.map(row=>row[0])||[]);
     await book.locator('#seePage').click();
     await book.locator('#picture').evaluate(img=>img.decode());
     await book.locator('#list').click();

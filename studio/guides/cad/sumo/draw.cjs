@@ -59,8 +59,9 @@ function plate(name, rows, eye) {
   if (Math.max(width, height) !== 1440) throw Error(name + ' size mismatch');
   console.log(name, width, height, rows.length, 'source parts');
 }
-fs.mkdirSync(out, {recursive:true});
-for (const [name, {rows, stages}] of Object.entries(robots)) {
+module.exports={pose};
+if (require.main===module) for (const [name, {rows, stages}] of Object.entries(robots)) {
+  fs.mkdirSync(out, {recursive:true});
   const all = rows.map(pose);
   plate(name, all, views[name]);
   if (name === 'flipper-sumo') {

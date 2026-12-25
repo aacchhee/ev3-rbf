@@ -38,8 +38,7 @@ function options(id,pairs,initial) {
   select.replaceChildren(...pairs.map(([key,text])=>new Option(text,key)));
   if (pairs.some(([key])=>key === initial)) select.value = initial;
 }
-// Quarto embeds the original sheets once. Step views frame the relevant regions
-// of the same drawings. Only the authored guide can define captions or views.
+// Only the authored guide can define captions, CAD views or original sheets.
 const courses = new Map(Array.from(document.querySelectorAll('#guideContent .course'),
   course=>[course.id.slice('guide-'.length),course]));
 const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]).filter(([,images])=>images.length));
@@ -56,11 +55,11 @@ function art(src,alt='') {
   img.src=src;
   return img;
 }
-function drawing(area,label,step) {
+function drawing(area,label,step,caption=t('step')+' '+step) {
   const button=node('button','');
   button.className='drawing';
   button.dataset.kind=label;
-  const name=t(label)+' · '+t('step')+' '+step;
+  const name=t(label)+' · '+caption;
   button.setAttribute('aria-label',t('magnify')+' · '+name+' '+area.textContent);
   button.setAttribute('aria-haspopup','dialog');
   button.append(node('b',t(label)),area);
@@ -72,22 +71,24 @@ function drawing(area,label,step) {
   };
   return button;
 }
+function partTray(inventory) {
+  const list=node('span','');
+  list.className='inventory';
+  for (const entry of inventory.split(' ')) {
+    const [id,count='1']=entry.split(':');
+    const part=id.startsWith('933c01_')?t('plug'):id.split('_')[0].replace(/[gwrd]$/,'');
+    const item=node('span','');
+    item.append(art('illustrations/cad/'+id+'.png'),node('strong',count+'× '),node('small',part));
+    list.append(item);
+  }
+  return list;
+}
 function assembly(step) {
   const n=step.dataset.step, key=section+'-'+n;
   const views=[];
   const path='illustrations/cad/';
   const inventory=pieces[section][n-1];
-  if (inventory) {
-    const list=node('span','');
-    list.className='inventory';
-    for (const entry of inventory.split(' ')) {
-      const [id,count='1']=entry.split(':');
-      const item=node('span',''), part=id.replace(/[gwrd]$/,'');
-      item.append(art(path+id+'.png'),node('strong',count+'× '),node('small',part));
-      list.append(item);
-    }
-    views.push(drawing(list,'parts',n));
-  }
+  if(inventory) views.push(drawing(partTray(inventory),'parts',n));
   const count=details[key] || 0;
   if (count) {
     const strip=node('span','');
@@ -104,6 +105,58 @@ function assembly(step) {
   view.className='plate';
   views.push(drawing(view,'build',n));
   return views;
+}
+function pageDrawing(number){
+  const [file,kind,source]=pageViews[section][number];
+  const label=t('page')+' '+(source||number);
+  const view=art('illustrations/cad/'+file+'.png',t(kind)+' · '+label);
+  view.className='plate';
+  const button=drawing(view,kind,number,label);
+  if(source) button.firstChild.textContent+=' · '+label;
+  return button;
+}
+const framePosition=new Map();
+const frameUrl=(id,n)=>'illustrations/sequences/'+id+'-s'+n+'.png';
+function sequenceControls(index,overview){
+  const order=sequences[section]?.[index];
+  if(!order?.length) return;
+  const position=section+'-'+index;
+  const select=el('frame');
+  const standardLabel=el('continue').textContent;
+  const name=n=>'LXF '+(section==='flipper-sumo'?'2.':'')+n;
+  el('sequence').hidden=false;
+  select.setAttribute('aria-label',t('frame'));
+  options('frame',[['',t('summaryView')],...order.map(n=>[n,name(n)])],framePosition.get(position));
+  const prev=el('earlier'),next=el('later');
+  prev.setAttribute('aria-label',t('earlier'));
+  next.setAttribute('aria-label',t('later'));
+  function display(){
+    const n=select.value;
+    framePosition.set(position,n);
+    prev.disabled=!n;
+    next.disabled=select.selectedIndex===order.length;
+    el('continue').textContent=n && !next.disabled?t('later')+' →':standardLabel;
+    const label=el('frameHint');
+    if(!n){
+      label.textContent=t('showFrames')+' · '+order.length;
+      el('drawings').replaceChildren(overview);
+      return;
+    }
+    const nested=n.includes('.');
+    const join=order.includes(n+'.1');
+    const view=art(frameUrl(section,n),name(n));
+    view.className='plate';
+    view.onerror=()=>{view.alt=t('unavailable');};
+    const parts=trays[section][n];
+    const hint=nested?t('moduleView'):join?t('fitModule'):'';
+    label.textContent=[hint,parts?.includes('933c01_')?t('wiringAdvice'):t('added')].filter(Boolean).join(' ');
+    const items=parts?[drawing(partTray(parts),'parts',n,name(n))]:[];
+    el('drawings').replaceChildren(...items,drawing(view,nested?'detail':'build',n,name(n)));
+  }
+  select.onchange=display;
+  prev.onclick=()=>{select.selectedIndex--;display();};
+  next.onclick=()=>{select.selectedIndex++;display();};
+  display();
 }
 function sourceLink(page) {
   const url=guides.get(section);
@@ -146,7 +199,7 @@ function downloadControl() {
   const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
   button.disabled=!!state && !state.failed;
   button.textContent=state?.done ? t('ready')+' ✓' :
-    state?.failed ? t('retryPictures') : state ? state.count+' / '+info.pages :
+    state?.failed ? t('retryPictures') : state ? state.count+' / '+(info.pages+(sequences[section]?.flat().length||0)) :
       t('savePictures')+' · '+amount+' MB';
 }
 el('savePictures').onclick=async()=>{
@@ -154,8 +207,10 @@ el('savePictures').onclick=async()=>{
   downloads.set(id,state);
   downloadControl();
   try {
-    for(let i=0;i<info.pages;i++) {
-      const url=new URL(sourceFor(id,i),location.href);
+    const files=Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
+    for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
+    for(const file of files) {
+      const url=new URL(file,location.href);
       const response=await fetch(url);
       if (!response.ok || !(await caches.match(url.href))) throw Error();
       await response.arrayBuffer();
@@ -174,7 +229,7 @@ function showCourse() {
   if (!course) return;
   for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
-  const redrawn=models[section]||section==='wytch3'||section==='droidbot-2';
+  const redrawn=models[section]||pageViews[section];
   const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn ? credit+' · '+t('redraw')+' ·' : credit;
   el('licence').hidden=!!info && !info.license;
@@ -216,6 +271,9 @@ function showCourse() {
     const page=Number(step.dataset.page);
     sourceLink(page);
     clearPreview();
+    const next=steps[index+1];
+    el('continue').textContent=(next ? t('nextStep') : t('wiring'))+' →';
+    el('sequence').hidden=true;
     const openPage=()=>{
       el('workshop').hidden=true;
       el('reader').hidden=false;
@@ -237,19 +295,18 @@ function showCourse() {
         part.className='plate';
         el('drawings').append(drawing(part,'detail',index+1));
       }
-      el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
+      const overview=drawing(view,models[section][3]?'build':'reference',index+1);
+      el('drawings').append(overview);
+      sequenceControls(index,overview);
       el('seePage').textContent=t('original');
       el('seePage').onclick=openPage;
-    } else {
-      if (section==='wytch3' && page===80 || section==='droidbot-2' && page===138) {
-        const witch=section==='wytch3';
-        const view=art('illustrations/cad/'+(witch?'wytch3-80':'droidbot-2')+'.png',el('title').textContent);
-        view.className='plate';
-        el('drawings').append(drawing(view,witch?'build':'reference',index+1));
-        el('seePage').textContent=t('original')+' · '+page;
-        el('seePage').onclick=openPage;
-      } else el('drawings').append(...companionPage(page,openPage));
-    }
+    } else if(pageViews[section]?.[page]){
+      el('drawings').append(pageDrawing(page));
+      const [thumb]=companionPage(page,openPage);
+      thumb.classList.add('drawing');
+      thumb.prepend(node('b',t('original')+' · '+page));
+      el('drawings').append(thumb);
+    } else el('drawings').append(...companionPage(page,openPage));
     el('toSteps').onclick=()=>{
       closeOverview();
       el('reader').hidden=true;
@@ -261,9 +318,13 @@ function showCourse() {
       }
       choose(page===current ? index : Math.max(start,0),true);
     };
-    const next=steps[index+1];
-    el('continue').textContent=(next ? t('nextStep') : t('wiring'))+' →';
-    el('continue').onclick=()=>next ? choose(index+1,true) : el('wiring').focus();
+    el('continue').onclick=()=>{
+      if(!el('sequence').hidden && el('frame').value && !el('later').disabled) {
+        el('later').click();
+        el('sequence').scrollIntoView({block:'nearest'});
+      } else if(next) choose(index+1,true);
+      else el('wiring').focus();
+    };
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
@@ -352,6 +413,10 @@ function turn(n) {
   current = Math.min(pages.length,Math.max(1,Math.round(n)||1));
   closeOverview();
   sourceLink(current);
+  const extra=el('pageDetail');
+  extra.hidden=!pageViews[section]?.[current];
+  extra.replaceChildren();
+  if(!extra.hidden) extra.append(pageDrawing(current));
   const alternatives=related[section]?.[current]||[];
   const also=el('compare');
   also.hidden=!alternatives.length;
@@ -595,6 +660,10 @@ document.addEventListener('keydown',event=>{
   if (!selected || /INPUT|SELECT/.test(event.target.tagName)) return;
   const stepMode=!el('workshop').hidden;
   if (!stepMode && el('reader').hidden) return;
+  if(stepMode && !el('sequence').hidden && el('frame').value) {
+    if(event.key==='ArrowRight' && !el('later').disabled) return el('later').click();
+    if(event.key==='ArrowLeft') return el('earlier').click();
+  }
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
   if (event.key==='ArrowLeft') el(stepMode?'stepPrev':'prev').click();
 });

@@ -162,6 +162,8 @@ driving-bas3:
           text: ["Pin the bent black beam above the first hub. Slide the grey axle through the red sleeve.", "Fest den bøyde svarte bjelken over det første navet. Skyv den grå akselen gjennom den røde hylsen.", "Прикрепите чёрную изогнутую балку над первой ступицей. Проденьте серую ось через красную муфту.", "Befestige den schwarzen Winkelbalken über der ersten Nabe. Schiebe die graue Achse durch die rote Hülse."]
         - page: 18
           text: ["Add the outer bracket and axle. Point the bent arm forward.", "Monter ytre brakett og aksel. Rett den bøyde armen fremover.", "Установите наружный кронштейн и ось. Направьте изогнутый рычаг вперёд.", "Montiere den äußeren Halter und die Achse. Richte den gebogenen Arm nach vorne."]
+        - page: 24
+          text: ["Fit the red connectors over the blue axle tips, with their round holes facing along the short sides of the frame.", "Sett de røde koblingene på de blå akseltappene slik at de runde hullene ligger langs kortsidene på rammen.", "Наденьте красные соединители на синие крестообразные концы так, чтобы круглые отверстия располагались вдоль коротких сторон рамки.", "Steckt die roten Verbinder auf die blauen Achsenden, sodass die runden Löcher an den kurzen Seiten des Rahmens liegen."]
         - page: 27
           text: ["Pin the red connectors to the small frame. Stand the frame upright on the first motor assembly.", "Fest de røde koblingene på den lille rammen. Sett rammen oppreist på den første motorenheten.", "Прикрепите красные соединители к малой раме. Установите раму вертикально на первый узел мотора.", "Stecke die roten Verbinder an den kleinen Rahmen. Stelle ihn senkrecht an die erste Motorbaugruppe."]
         - page: 44
@@ -170,6 +172,8 @@ driving-bas3:
       steps:
         - page: 48
           text: ["Turn the motors upside down. Lock the lower frame with four red pins.", "Snu motorene opp ned. Lås den nedre rammen med fire røde pinner.", "Переверните моторы. Закрепите нижнюю раму четырьмя красными штифтами.", "Drehe die Motoren um. Sichere den unteren Rahmen mit vier roten Stiften."]
+        - page: 55
+          text: ["Make two identical red brackets with both blue pins pointing up and one black pin pointing out of the middle.", "Lag to like røde fester med begge blå pinner opp og én svart pinne ut fra midten.", "Соберите два одинаковых красных крепления так, чтобы оба синих штифта смотрели вверх, а чёрный выходил сбоку из середины.", "Baut zwei gleiche rote Halter mit beiden blauen Stiften nach oben und einem schwarzen Stift seitlich in der Mitte."]
         - page: 57
           text: ["Mount both small rollers on the black beam and attach it across the rear.", "Monter begge små ruller på den svarte bjelken og fest den på tvers bak.", "Установите оба малых ролика на чёрной балке и закрепите её поперёк задней части.", "Setze beide kleinen Rollen auf den schwarzen Balken und befestige ihn quer am Heck."]
         - page: 70
@@ -180,10 +184,16 @@ driving-bas3:
       steps:
         - page: 89
           text: ["Connect the two drive motors before filling the gap at the front.", "Koble til begge drivmotorene før du fyller åpningen foran.", "Подключите оба приводных мотора, пока спереди есть доступ.", "Schließe die beiden Antriebsmotoren an, solange die Öffnung vorne frei ist."]
+        - page: 101
+          text: ["With the grey axle pointing up and the pins facing you, put both black pins on the right.", "Hold den grå akslingen opp og pinnene mot deg, med begge svarte pinner på høyre side.", "Направьте серую ось вверх и оба чёрных штифта к себе так, чтобы они находились справа.", "Haltet die graue Achse nach oben und richtet beide schwarzen Stifte auf der rechten Seite zu euch."]
         - page: 102
           text: ["Fit the short axle, red side beams and first pivot to the medium motor.", "Monter den korte akselen, de røde sidebjelkene og det første leddet på den mellomstore motoren.", "Установите на средний мотор короткую ось, красные боковые балки и первый шарнир.", "Montiere die kurze Achse, die roten Seitenbalken und das erste Gelenk am mittleren Motor."]
+        - page: 115
+          text: ["Mirror the first pivot so the axle still points up and the two black pins face you on the left.", "Speil det første leddet slik at akslingen fortsatt peker opp og de to svarte pinnene peker mot deg på venstre side.", "Соберите второй шарнир зеркально, чтобы ось по-прежнему смотрела вверх, а два чёрных штифта были слева и смотрели на вас.", "Baut das erste Gelenk spiegelverkehrt nach, sodass die Achse nach oben und die beiden schwarzen Stifte links zu euch zeigen."]
         - page: 120
           text: ["Build the two side links around the transverse axles. Keep the yellow bushes outside.", "Bygg begge sideleddene rundt tverrakslene. Hold de gule bøssingene på utsiden.", "Соберите боковые тяги на поперечных осях. Оставьте жёлтые втулки снаружи.", "Setze die beiden seitlichen Hebel auf die Querachsen. Die gelben Buchsen bleiben außen."]
+        - page: 124
+          text: ["Push the two matching grey axles into opposite ends of the red connector and leave its middle hole open.", "Skyv de to like grå akslingene inn fra hver sin ende av den røde koblingen og la hullet i midten stå åpent.", "Вставьте две одинаковые серые оси с разных концов красного соединителя и оставьте среднее отверстие свободным.", "Schiebt die beiden gleich langen grauen Achsen von beiden Seiten in den roten Verbinder und lasst das mittlere Loch frei."]
         - page: 126
           text: ["Join the long bent arms with the grey axles and red centre sleeve.", "Koble de lange vinkelarmene med de grå akslene og den røde midthylsen.", "Соедините длинные изогнутые рычаги серыми осями и красной муфтой по центру.", "Verbinde die langen Winkelarme mit den grauen Achsen und der roten Mittelhülse."]
         - page: 132
@@ -248,16 +258,26 @@ nxt-rov3r:
       steps:
         - page: 50
           text: ["Brace the fork motor from above and secure both wheels with orange stops.", "Støtt gaffelmotoren ovenfra og fest hjulene med oransje stoppere.", "Укрепите мотор вилки сверху и закрепите оба колеса оранжевыми стопорами.", "Stütze den Gabelmotor von oben ab und sichere beide Räder mit den orangefarbenen Anschlägen."]
+        - page: 53
+          text: ["Leave four black pins sticking up along the motor edge and one at the free end of each long side beam.", "La fire svarte pinner stikke opp langs kanten mot motorene og én i den frie enden av hver lang sidebjelke.", "Оставьте четыре чёрных штифта торчать вверх со стороны моторов и ещё по одному на свободном конце каждой длинной боковой балки.", "Lasst vier schwarze Stifte an der Motorseite und je einen am freien Ende der beiden langen Seitenträger nach oben ragen."]
         - page: 59
           text: ["Connect the rear uprights. Build the swivel fork around the small bare rim.", "Koble sammen bakstøttene. Bygg svinggaffelen rundt den lille felgen uten dekk.", "Соедините задние стойки. Соберите поворотную вилку вокруг малого обода без шины.", "Verbinde die hinteren Stützen. Baue die Schwenkgabel um die kleine Felge ohne Reifen."]
         - page: 68
           text: ["Attach the swivel at the centre of the rear frame. Check that it turns freely.", "Fest svinghjulet midt på bakrammen. Sjekk at det kan svinge fritt.", "Закрепите поворотное колесо по центру задней рамы. Проверьте свободу поворота.", "Befestige die Lenkrolle mittig am hinteren Rahmen. Sie muss frei schwenken können."]
+        - page: 71
+          text: ["Fit the two black connectors under the white beam, leaving two free holes at each end.", "Fest de to svarte koblingene under den hvite bjelken og la to hull stå åpne i hver ende.", "Закрепите два чёрных соединителя под белой балкой, оставив по два свободных отверстия на каждом конце.", "Befestigt die beiden schwarzen Verbinder unter dem weißen Balken und lasst an jedem Ende zwei Löcher frei."]
         - page: 75
           text: ["Close the rear crossbar. The drawing shows an NXT. Adapt the supports for the EV3 before wiring.", "Fest bakre tverrbjelke. Bildet viser en NXT-kloss. Tilpass støttene til EV3 før du kobler til kablene.", "Закрепите заднюю поперечину. На фото блок NXT. До подключения кабелей подгоните опоры под EV3.", "Montiere die hintere Querstrebe. Das Bild zeigt einen NXT. Passe die Halter vor dem Verkabeln an den EV3 an."]
     - title: ["Front sensors", "Sensorer foran", "Передние датчики", "Vordere Sensoren"]
       steps:
+        - page: 89
+          text: ["Point the short blue pins upwards and insert both long pins through the round holes of just one grey bracket.", "La de korte blå pinnene peke opp og sett begge de lange pinnene i de runde hullene på bare det ene grå festet.", "Направьте короткие синие штифты вверх и вставьте оба длинных штифта в круглые отверстия только одного серого крепления.", "Richtet die kurzen blauen Stifte nach oben und steckt beide langen Stifte in die runden Löcher nur eines der grauen Halter."]
         - page: 92
           text: ["On the original NXT, the ultrasonic sensor sits under the fork motor. Keep the fork clear.", "På den opprinnelige NXT-modellen sitter ultralydsensoren under gaffelmotoren. La gaffelen bevege seg fritt.", "На исходной модели NXT ультразвуковой датчик стоит под мотором вилки. Оставьте место для хода вилки.", "Beim NXT sitzt der Ultraschallsensor unter dem Gabelmotor. Halte den Weg der Gabel frei."]
+        - page: 96
+          text: ["Fit the two black pins side by side at the bend, pointing the same way.", "Sett de to svarte pinnene ved siden av hverandre i vinkelen slik at de peker samme vei.", "Вставьте два чёрных штифта рядом на сгибе так, чтобы они смотрели в одну сторону.", "Steckt die beiden schwarzen Stifte am Knick nebeneinander in dieselbe Richtung."]
+        - page: 102
+          text: ["On the second bracket, insert the two black pins beside the bend from opposite sides.", "På det andre festet setter du de to svarte pinnene ved vinkelen inn fra hver sin side.", "На втором креплении вставьте два чёрных штифта возле сгиба с противоположных сторон.", "Steckt die beiden schwarzen Stifte am Knick des zweiten Halters von entgegengesetzten Seiten ein."]
         - page: 109
           text: ["The photos show two different side sensors. Our EV3 version uses two forward-facing touch sensors on 1 and 2.", "Bildene viser to ulike sidesensorer. EV3-versjonen vår bruker to fremovervendte trykksensorer på 1 og 2.", "На фото по бокам разные датчики. В нашей версии EV3 установите два датчика касания вперёд и подключите к 1 и 2.", "Die Fotos zeigen zwei verschiedene Seitensensoren. Unsere EV3-Version nutzt zwei nach vorn gerichtete Berührungssensoren an 1 und 2."]
 

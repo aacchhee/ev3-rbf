@@ -90,13 +90,15 @@ function check(key, pieces) {
   }
 }
 
-fs.mkdirSync(out, {recursive: true});
-for (const [key, rows] of Object.entries(models)) {
+module.exports={place,check};
+if (require.main===module) for (const [key, rows] of Object.entries(models)) {
+  fs.mkdirSync(out, {recursive: true});
   const pieces = rows.map(place);
   check(key, pieces);
+  const complete = key === 'droidbot-2' ? require('./droidbot-caster.cjs')(pieces) : pieces;
   const file = path.join(out, key + '.png');
-  render(pieces, views[key], 1440, file, 2);
-  console.log(key, pieces.length, 'components', fs.statSync(file).size, 'bytes');
+  render(complete, views[key], 1440, file, 2);
+  console.log(key, complete.length, 'components', fs.statSync(file).size, 'bytes');
   if (key === 'triple-torque') {
     for (const [step,eye] of Object.entries(torqueViews)) {
       const partial = pieces.filter(p => stages[p[4]] <= Number(step));

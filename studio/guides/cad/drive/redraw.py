@@ -50,8 +50,6 @@ def build(droid=False):
     mapping = ET.parse(prepare.source("ldraw.xml"))
     aliases = {b.get("lego"): b.get("ldraw").removesuffix(".dat") for b in mapping.iter("Brick")}
     colours = {m.get("lego"): int(m.get("ldraw")) for m in mapping.iter("Material")}
-    # The teaching palette's 28 is green. Use the tan swatch for dark tan.
-    colours["138"] = 19
     transforms = {t.get("ldraw").removesuffix(".dat"): [
         float(t.get(k)) for k in "tx ty tz ax ay az angle".split()
     ] for t in mapping.iter("Transformation")}

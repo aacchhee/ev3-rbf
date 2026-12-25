@@ -5,17 +5,17 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 | Collection | Models | Profiles | Guide sections | With pictures | With redraws | Profile and method pairs |
 |---|---:|---:|---:|---:|---:|---:|
 | [LEGO](#lego) | 10 | 14 | 17 | 0 | 0 | 438 |
-| [EV3Lessons](#ev3lessons) | 27 | 31 | 28 | 26 | 12 | 981 |
+| [EV3Lessons](#ev3lessons) | 27 | 31 | 28 | 26 | 16 | 981 |
 | [Robotsquare](#robotsquare) | 18 | 20 | 18 | 0 | 0 | 562 |
 | [FLLCasts](#fllcasts) | 138 | 138 | 138 | 0 | 0 | 3031 |
 | [MindCuber](#mindcuber) | 1 | 2 | 2 | 0 | 0 | 32 |
 | [YouTube](#youtube) | 3 | 3 | 3 | 0 | 0 | 68 |
-| **Total** | 197 | 208 | 206 | 26 | 12 | 5112 |
+| **Total** | 197 | 208 | 206 | 26 | 16 | 5112 |
 
 ## How to read the table
 
 - A profile is a wiring or mechanism variant. The guide count includes the seven Robot Educator modules, the Quadcopter controller and the Education edition of MINDCUB3R.
-- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 154 [new drawings](lessons/DRAWING-AUDIT.md) include 54 reusable part images. All redraws use [CC BY-NC-SA 4.0](lessons/README.md#redrawn-views).
+- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 304 [new drawings](lessons/DRAWING-AUDIT.md) include 71 reusable part images. All redraws use [CC BY-NC-SA 4.0](lessons/README.md#redrawn-views).
 - Companion guides provide setup checks and a link. Books, videos, private manuals and subscriptions may require separate access. A blank picture count means no bundled pictures for that design.
 - Each profile ID is followed by its method count. Across the [Python API](../../ROBOT_API.md) there are 199 distinct names. Every profile has a mission. Try `python -m examples enterprise --api` or `robot_for("enterprise").api()`. These are offline programming options. The [browser hardware path](../../classroom/README.md) accepts only sounds and waits. See [test coverage](../../API_COVERAGE.md) and the [bench plan](../../BENCH_PLAN.md).
 
@@ -38,33 +38,33 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 
 | Model and original source | Guide | Source images | New illustrations | Python profiles and method counts |
 |---|---|---:|---|---|
-| [DroidBot 2.0](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) | Manual with milestones | 138 | Final view | `droidbot-2` (43) |
+| [DroidBot 2.0](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) | Manual with milestones | 138 | 12 details and final view | `droidbot-2` (43) |
 | [COR3](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) | Manual with milestones | 50 |  | `cor3` (22) |
 | [DroidBot Jr](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) | Manual with milestones | 63 |  | `droidbot-jr` (46) |
 | [HOMI3](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) | Manual with milestones | 64 |  | `homi3` (30) |
 | [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | Illustrated steps | 8 | 24 steps and details | `enterprise` (46)<br>`enterprise-range` (46)<br>`enterprise-dual` (46) |
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | Model views | 1 | Final view | `endeavour` (43) |
-| [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | Manual with milestones | 132 |  | `driving-bas3` (23) |
+| [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | Manual with milestones | 132 | 5 details | `driving-bas3` (23) |
 | [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | Illustrated steps | 8 | 20 steps and details | `discovery` (43)<br>`discovery-range` (43)<br>`discovery-dual` (43) |
 | [Compact Bot](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | Model views | 1 | Final view | `compact-bot` (27) |
 | [Cyberbot](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) | Model views | 1 | Robot and sensor module | `cyberbot` (38) |
-| [NXT Rov3r](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | Manual with milestones | 109 |  | `nxt-rov3r` (26) |
+| [NXT Rov3r](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | Manual with milestones | 109 | 7 details | `nxt-rov3r` (26) |
 | [NXTBot](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) | Model views | 1 | Final view | `nxtbot` (35) |
 | [NXT Driving Base](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) | Manual with milestones | 25 |  | `nxt-driving-base` (21) |
 | [NXT Camp Bot](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) | Model views | 1 | Final view | `nxt-camp-bot` (22) |
 | [DomaBot](https://damienkee.com/blog/domabot-classroom-robot-design-damien-kee/) | Companion |  |  | `domabot` (26) |
 | [4WD Sumo Bot](https://ev3lessons.com/RobotDesigns/instructions/4WheelDriveSumoBot.lxf) | Model views | 1 | Final view | `four-wheel-sumo` (34) |
-| [Triple Torque Battlebot](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | Model views | 1 | 6 views | `triple-torque` (39) |
+| [Triple Torque Battlebot](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) | Model views | 1 | 6 overviews and 50 steps | `triple-torque` (39) |
 | [Simple SuGo Bot](https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf) | Manual with milestones | 12 |  | `simple-sugo` (34) |
 | [SamBot](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf) | Manual with milestones | 51 |  | `sambot` (27) |
-| [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | Model views | 1 | 6 views | `flipper-sumo` (37) |
+| [Flipper SumoBot](https://ev3lessons.com/RobotDesigns/instructions/Flipper.lxf) | Model views | 1 | 6 overviews and 48 steps | `flipper-sumo` (37) |
 | [Quadcopter](https://ev3lessons.com/RobotDesigns/instructions/Quadcopter.pdf) | Manual with milestones and controller | 65 |  | `quadcopter` (11) |
-| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | Manual with milestones | 97 | Joint on p. 80 | `wytch3` (29) |
+| [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) | Manual with milestones | 97 | 4 details | `wytch3` (29) |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) | Manual with milestones | 16 |  | `seesaw` (18) |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) | Manual with milestones | 18 |  | `porter` (24) |
 | [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) | Manual with milestones | 60 |  | `im-possible-too` (17) |
-| [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | Manual with milestones | 187 |  | `roost3r` (22) |
-| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | Manual with milestones | 132 |  | `east3r-bunny` (20) |
+| [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) | Manual with milestones | 187 | 4 details | `roost3r` (22) |
+| [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) | Manual with milestones | 132 | 4 details | `east3r-bunny` (20) |
 
 ## Robotsquare
 

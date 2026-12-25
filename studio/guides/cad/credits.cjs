@@ -3,6 +3,7 @@ const path=require('node:path');
 const fs=require('node:fs');
 const assert=require('node:assert/strict');
 const brothers='Sanjay Seshan & Arvind Seshan';
+const sahar='Ahmad Sahar, Tomafuwi Productions';
 const designs={
   enterprise:[brothers,'Enterprise.pdf'],
   discovery:[brothers,'discovery.pdf'],
@@ -15,19 +16,25 @@ const designs={
   'nxt-camp-bot':['Sam Last','campbotNXT.lxf'],
   'four-wheel-sumo':['Sam Last','4WheelDriveSumoBot.lxf'],
   'flipper-sumo':['David Luders','Flipper.lxf'],
-  wytch3:['Ahmad Sahar, Tomafuwi Productions','wytch3.pdf#page=80']
+  wytch3:[sahar,'wytch3.pdf#page=80'],
+  'driving-bas3':[sahar,'DrivingBas3.pdf'],
+  'nxt-rov3r':[sahar,'NXTRov3r.pdf'],
+  'east3r-bunny':[sahar,'EAST3RBUNNY.pdf'],
+  roost3r:[sahar,'ROOST3R.pdf']
 };
 function fields(file){
   const name=path.basename(file,'.png');
   const id=Object.keys(designs).find(key=>name===key||name.startsWith(key+'-'));
-  const part=/^\d+[a-z]?$/.test(name);
+  const loose=/^[0-9a-z]+_\d+$/.test(name);
+  const part=loose||/^\d+[a-z]?$/.test(name);
   assert.ok(id||part,'Missing drawing credit for '+name);
   const source=part?'https://library.ldraw.org/':'https://ev3lessons.com/RobotDesigns/instructions/'+designs[id][1];
-  const credit=part?'Part '+name+' for the Enterprise and Discovery guides by '+brothers:'Original design by '+designs[id][0];
+  const page=name.match(/-p([1-9]\d*)$/)?.[1];
+  const credit=loose?'Part '+name.split('_')[0]+' for David Luders EV3 guides':part?'Part '+name+' for the Enterprise and Discovery guides by '+brothers:'Original design by '+designs[id][0];
   return {
     Copyright:'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
     License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
-    Source:source,
+    Source:page ? source.split('#')[0]+'#page='+page : source,
     Description:credit+'. Redrawn with parts from LDraw.org.'
   };
 }

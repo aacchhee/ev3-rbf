@@ -99,7 +99,8 @@ def offline():
         version.update(asset.read_bytes())
     worker = (SOURCE / "offline.js").read_text(encoding="utf8")
     version.update(worker.encode())
-    assets = [s for s in assets if "ev3lessons" not in s.relative_to(SITE).parts]
+    optional = {"ev3lessons", "sequences"}
+    assets = [s for s in assets if optional.isdisjoint(s.relative_to(SITE).parts)]
     config = "const files=" + json.dumps([s.relative_to(SITE).as_posix() for s in assets]) + ";\n"
     config += "const revision=" + json.dumps(version.hexdigest()[:16]) + ";\n"
     sw = sw.replace(marker, marker + "\n" + config + worker)

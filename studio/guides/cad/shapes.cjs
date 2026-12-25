@@ -8,6 +8,6 @@ for(const id of '32140 32140r 32278 32316 32316g 32523 32523r 32525 32526 32526w
 camera['32184']=[1,-.55,.88];
 camera['95658']=[1,-.8,-.95];
 if(require.main===module)for(const item of (process.argv.length>2?process.argv.slice(2):Object.keys(byPart))){
-  render([[base(item),byPart[item]]],camera[item]||[.57,-.58,1],640,'studio/guides/lessons/cad/'+item+'.png');
+  render([[base(item),byPart[item]]],camera[item]||[.57,-.58,1],640-1e-8,'studio/guides/lessons/cad/'+item+'.png');
 }
 module.exports={base,byPart};
