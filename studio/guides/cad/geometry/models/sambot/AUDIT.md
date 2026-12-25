@@ -18,9 +18,11 @@ Gather the parts on page 51 and **eight orange brick separators** shown on [page
 10. [Pages 41–43](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf#page=41) Make a T from three black weights. Centre it behind the four plates and cover the underside with the 6 × 12 plate.
 11. [Pages 44–45](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf#page=44) Thread the long black axle through two motor hubs and the short grey one through the other. Fit a wheel at each end.
 12. [Pages 46–49](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf#page=46) Build two mirror-image sensor brackets. Mount the ultrasonic sensors with the two eyes stacked vertically and facing forward.
-13. [Page 50](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf#page=50) Place the three-hole beam between the touch sensor and the EV3. Press both long pins into the side beside the screen.
+13. [PDF page 50, printed step 45](https://ev3lessons.com/RobotDesigns/instructions/SamBot.pdf#page=50) Thread two long blue pins through the outer touch-sensor mounting holes and the matching holes in the grey three-hole beam. Press the exposed ends into the EV3 beside the screen. The inset confirms the pin axes and the order of the sensor and spacer. Rotate the sensor about the direction of its button so the mounting holes are coaxial with the pins. The corrected model passes the checker with 140 placements and zero faults.
 
 ## Reading the model
+
+The [guide close-up of the touch sensor](../../../../lessons/cad-tracked/sambot-touch-p50.png) uses just the four placements from stage 13, viewed from `[0.9, -0.8, -0.85]` with the shared CAD renderer. The blue ends shown exposed in the close-up go into the EV3.
 
 The three hubs lie on one straight line, five holes apart. The black bent arms set the screen angle. The wheel centres and the exact insertion depth of the unequal axles are estimated from pages 44–45. The underside of each weight is hard to see, so this drawing uses the plate-bottom version. The ultrasonic rings can appear pale in an opaque renderer. Cables are omitted. Check axle engagement and ground clearance against the original before applying power.
 

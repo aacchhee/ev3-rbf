@@ -206,13 +206,13 @@ Anderson Harayashiki Moreira · [PDF](https://ev3lessons.com/RobotDesigns/instru
 
 ## 13 / 13
 
-**EN** · Place the three-hole beam between the touch sensor and the EV3. Press both long pins into the side beside the screen.
+**EN** · Thread the two long blue pins through the outer mounting holes on the touch sensor and the matching holes in the grey three-hole beam. Fit the beam between the sensor and the EV3, then press the exposed pin ends into the side beside the screen.
 
-**NB** · Sett bjelken med tre hull mellom trykksensoren og EV3. Trykk begge lange pinnene inn på siden ved skjermen.
+**NB** · Før de to lange blå pinnene gjennom de ytterste festehullene på trykksensoren og de tilsvarende hullene i den grå bjelken med tre hull. Sett bjelken mellom sensoren og EV3, og trykk pinneendene som stikker ut, inn på siden ved skjermen.
 
-**RU** · Вставьте балку на три отверстия между датчиком касания и EV3. Закрепите её двумя длинными штифтами сбоку от экрана.
+**RU** · Вставьте два длинных синих штифта в крайние крепёжные отверстия датчика касания и в соответствующие отверстия серой балки на три отверстия. Поместите балку между датчиком и EV3, затем вставьте выступающие концы штифтов сбоку от экрана.
 
-**DE** · Setze den 3er-Balken zwischen den Berührungssensor und den EV3. Drücke beide langen Stifte seitlich neben dem Bildschirm ein.
+**DE** · Stecke die beiden langen blauen Stifte durch die äußeren Befestigungslöcher des Berührungssensors und durch die passenden Löcher im grauen 3er-Balken. Setze den Balken zwischen den Sensor und den EV3 und drücke die überstehenden Stiftenden seitlich neben dem Display ein.
 
 2 × `6558` · 1 × `32523` · 1 × `95648`
 

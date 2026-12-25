@@ -8,6 +8,7 @@ const designs={
   enterprise:[brothers,'Enterprise.pdf'],
   discovery:[brothers,'discovery.pdf'],
   'droidbot-jr':[brothers+' (instructions by Anderson Harayashiki Moreira)','DroidJR.pdf'],
+  sambot:['Anderson Harayashiki Moreira','SamBot.pdf'],
   'nxt-driving-base':['Muhannad Al-Khodari, roboticarena.net','NXTBase.pdf'],
   'simple-sugo':['Phil Malone, GEARS','EV3SuGo.pdf'],
   cor3:['Michael Buss Andersen','COR3.pdf'],
