@@ -22,7 +22,7 @@ INTRO = (
     "Начните с отдельных деталей. Установленные детали показаны бледно. Сверьте предполагаемые крепления до полной вставки штифтов. Сборка физически не проверена.",
     "Beginne mit losen Teilen. Montierte Teile sind blass. Prüfe vermutete Verbindungen vor dem vollständigen Eindrücken der Stifte. Kein Praxistest.",
 )
-MODELS = ("mindcub3r", "mindcub3r/45544", "sh3ll-game", "el3ctric-guitar",
+MODELS = ("sh3ll-game", "el3ctric-guitar",
           "egg-decorator", "explor3r", "balanc3r", "domabot", "fll-3", "telegraph", "luuma")
 
 
@@ -58,12 +58,6 @@ def build(folder, library, check):
     info = next(row for row in catalogue if row["id"] == key)
     author = info["author"]
     title, url = info["profiles"][0]["name"], info["url"]
-    if key == "mindcub3r":
-        if "/" in folder:
-            title += " · Education 45544 + 45560"
-            url = info["modules"]["45544"]
-        else:
-            title += " · Home 31313"
     notes = json.loads((dest / "stages.json").read_text(encoding="utf8"))
     groups = stages(dest / "model.ldr")
     assert len(notes) == len(groups) > 0 and (dest / "AUDIT.md").is_file()

@@ -40,14 +40,11 @@ def snapshot(folder):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", type=Path, help="also rebuild all plates from this local library")
-    parser.add_argument("folders", nargs="*", help="default: all eleven folders")
+    parser.add_argument("folders", nargs="*", help="default: all classroom folders")
     args = parser.parse_args()
     folders = list(dict.fromkeys(args.folders or MODELS))
     if any(d not in MODELS for d in folders):
         parser.error("unknown classroom folder")
-    # The Home generator writes both editions.
-    if "mindcub3r" in folders and "mindcub3r/45544" not in folders:
-        folders.append("mindcub3r/45544")
     initial = {d: snapshot(d) for d in folders}
     for d in folders:
         subprocess.run([sys.executable, "-B", "assemble.py"], cwd=ROOT / d, check=True)
@@ -67,10 +64,6 @@ def main():
         if d == "egg-decorator" and args.render:
             subprocess.run(["node", str(ROOT / "classroom_gears.cjs"),
                             str(args.render.resolve())], check=True)
-        if d.startswith("mindcub3r") and args.render:
-            edition = "45544" if d.endswith("/45544") else "home"
-            subprocess.run(["node", str(ROOT / "mindcub3r" / "check-cube.cjs"),
-                            str(args.render.resolve()), edition, "56"], check=True)
         build(d, None, True)
         print(d, "checked", flush=True)
     for d in folders:
