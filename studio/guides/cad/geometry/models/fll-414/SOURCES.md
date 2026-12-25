@@ -18,3 +18,7 @@ Use the [52 rigid pieces](parts.md) and three flexible leads. Count the EV3 with
 Both 56 mm tyres and both skid tips meet a nominal plane 70 LDraw units below the drive axis. With a 20-unit module, wheel centres are 120 mm apart. Pitch the frame until the rear tips touch. The lowest point on the proposed sensor housing then sits about 3.9 mm above the plane. Check that a flat card can slide underneath without tilting the chassis. Loaded tyre compression, lead bends and moving clearances have not been tested.
 
 From the models directory run `python -B check_fieldguide.py --replay SCRATCH fll-414`. Put the [pinned LDraw archive](../../../prepare.py) in SCRATCH first. The [generator](assemble.py) uses +Z towards the rear and +Y down. [Part credits and licences](credits.json) accompany the rendered views.
+
+## Transverse pin joints
+
+The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint. Compare the [redrawn close-up](../../../../lessons/cad-tracked/fll-414-joint.png). It uses only LDraw placements 13, 15, 22, 23 from this file, from camera `[1, -0.65, 1]`. The exceptions apply only to the two named pairs. The inferred geometry has not been checked against subscriber pages.

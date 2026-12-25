@@ -397,6 +397,8 @@ fll-414:
   chapters:
     - title: *title_sensors
       steps:
+        - plate: fll-414-joint
+          text: ["In this proposed bridge, place one black pin vertically in each grey eye. Both pins point upwards to receive the crossbeam. The public preview leaves the sockets hidden.", "I dette forslaget til bro setter du én svart pinne loddrett i hvert grå øye. Begge pinnene peker opp, slik at tverrbjelken kan settes på. Festehullene er skjult i den åpne forhåndsvisningen.", "В предложенной перемычке вставьте по одному чёрному штифту вертикально в каждое серое ушко. Оба выступающих конца направлены вверх для установки поперечины. На открытом изображении отверстия скрыты.", "Stecke bei dieser vorgeschlagenen Brücke je einen schwarzen Stift senkrecht in jede graue Öse. Beide Stifte zeigen nach oben und nehmen den Querbalken auf. Die öffentliche Vorschau verdeckt die Aufnahmen."]
         - text: ["Centre the front sensor between the drive wheels. The beams act as supports in place of a third wheel.", "Sentrer sensoren foran mellom drivhjulene. Bjelkene støtter roboten i stedet for et tredje hjul.", "Выровняйте передний датчик по центру между ведущими колёсами. Опорой вместо третьего колеса служат балки.", "Richte den vorderen Sensor mittig zwischen den Antriebsrädern aus. Balken übernehmen die Aufgabe des dritten Rades."]
         - text: *check_line
         - text: *check_flat
