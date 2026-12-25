@@ -126,13 +126,19 @@ Rejected syntax and invalid arguments include the source line where available.
   expansion. A drive in either arm, a nested loop or an unknown action
   selects the shorter bound. Every supported VM drive waits for completion
   or issues a stop before continuing. A later wait can have its own limit.
-- Studio chooses 500 for **Repeat until** bodies containing only waits,
-  sensor reads and passive control flow. At 0.1 s per wait this gives
-  about 50 s for classroom input. Other bodies get 100. The compiler
+- Studio chooses 500 for **Repeat until** bodies without motor effects,
+  including lights, beeps and counters. A 0.1 s wait on every pass gives
+  about 50 s for classroom input. Motors, movement, broadcasts and
+  unproven calls keep the 100-round bound. The compiler
   and simulator share the block analysis. It accounts for starts that
   survive a branch or a previous pass, called blocks and concurrent
   stacks. Uncertain motion selects 100. The simulator also checks running
   ports on entry. Continuous starts remain simulator-only.
+- The editor, step preview and simulator warn when an input-reading
+  path can return to a loop test without a positive wait. The simulator
+  schedules a 20 ms tick for an otherwise instantaneous round. The VM
+  makes no such timing guarantee. [The advisory](loop_timing.py) uses the
+  same four translations for Python and both apps. It inserts no delay.
 - Each entry resets its counter. After the last permitted pass a final
   false while test exits normally. A true test releases configured motors,
   reports code 11 on the loop step with port 0 and skips the rest.

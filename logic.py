@@ -9,6 +9,7 @@ from dataclasses import dataclass
 import inspect
 import textwrap
 
+from loop_timing import quick_poll
 from methods import expand_methods
 from sensors import GROUPS, REFLECTION, SOURCES, TOUCH, Sensor
 
@@ -101,6 +102,7 @@ class Block:
     limit: int = 0
     has_else: bool = False
     driving: bool = False
+    quick_poll: bool = False
 
 
 @dataclass(frozen=True)
@@ -433,8 +435,9 @@ class _Recorder:
             self.error(node, f"limit of {MAX_LOOP_DEPTH} nested loops")
         if isinstance(node, ast.While):
             limit = min(self.limit, getattr(node, "brick_limit", self.limit))
+            sensors = SOURCES.keys() | GROUPS.keys() | {"button", "motor_angle"}
             block = Block("while", f"while {ast.unparse(node.test)}",
-                          self.condition(node.test), limit)
+                          self.condition(node.test), limit, quick_poll=quick_poll(node, sensors))
         else:
             call = node.iter
             if not (isinstance(node.target, ast.Name) and node.target.id not in (self.name, "range")

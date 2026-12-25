@@ -8,6 +8,7 @@ import ev3_dc as ev
 
 from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES, SampleGroup,
                    command, condition_sensors, record)
+from loop_timing import advice
 from methods import brick_method
 from motion import Drive as _Drive, Guard, motor_travel
 from outcomes import (FAULT_MS, GLOBAL_BYTES, MAGIC, MOTION_LIMIT, SENSOR_LIMIT, SUCCESS_MS,
@@ -229,7 +230,7 @@ class Robot(PanelCommands):
         """All outputs that the lesson may drive, including conditional attachments."""
         return sum(_outputs(self._actions))
 
-    def steps(self) -> list[str]:
+    def steps(self, *, lang="en") -> list[str]:
         """Preview numbered brick steps, then summarize any commanded motion."""
         lines = []
         depth = 0
@@ -238,6 +239,8 @@ class Robot(PanelCommands):
             if boundary:
                 depth -= 1
             lines.append(f"{i}. {'  ' * depth}{_describe(action)}")
+            if isinstance(action, Block) and action.quick_poll:
+                lines[-1] += " " + advice(lang)
             if isinstance(action, Block) or (boundary and action.kind == "else"):
                 depth += 1
         if any(isinstance(a, _Drive) for a in self._actions):

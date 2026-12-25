@@ -142,6 +142,7 @@ class UntilLimitError(ValueError):
 
     def __init__(self, limit):
         self.limit = limit
+        self.warnings = []
         super().__init__(loop_message(limit))
 
 

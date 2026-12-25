@@ -1,12 +1,17 @@
-"""Select a repeat-until bound once from the validated Studio blocks."""
+"""Select repeat-until bounds and advise on sensor polling in validated Studio blocks."""
 
+import ast
+
+from loop_timing import advice, quick_poll
 from outcomes import MOTION_LIMIT, SENSOR_LIMIT
 
 from .catalog import BLOCKS
+from .language import render
 
 
-_WAITS = {"wait", "wait_until", "wait_color", "wait_touch", "wait_distance",
-          "wait_angle", "wait_button"}
+_INPUTS = {name for name, spec in BLOCKS.items()
+           if spec["group"] == "Sensors" and spec["kind"] in ("value", "bool")
+           and name != "timer"} | {"degrees", "speed"}
 _START_MOTOR = {"motor_start", "motor_start_at", "motor_power"}
 _START_PAIR = {"start_steer", "start_tank", "start_drive"}
 _TIMED = {"motor", "motor_at", "move", "steer", "drive", "tank"}
@@ -20,20 +25,26 @@ def _walk(blocks):
         yield from _walk(b.get("otherwise", ()))
 
 
+def polling_warnings(program, lang):
+    # Render only validated blocks. This also handles simulator-only sensors
+    # and stacks without asking the brick compiler to accept them.
+    if any(b["op"] == "until" for b in _walk(program)):
+        tree = ast.parse("\n".join(map(render, program)))
+        definitions = {n.name: n.body for n in tree.body if isinstance(n, ast.FunctionDef)}
+        if any(isinstance(loop, ast.While) and not isinstance(loop.test, ast.Constant)
+               and quick_poll(loop, _INPUTS, definitions) for loop in ast.walk(tree)):
+            return [advice(lang)]
+    return []
+
+
 def _passive(body, safe_calls):
-    """Only waits, sensor reads and control flow around those operations."""
+    """Permit lights, sounds and bookkeeping. Keep uncertain effects short."""
     for b in _walk(body):
         op = b["op"]
-        if op in _WAITS or op in ("if", "if_else", "repeat", "until"):
-            continue
-        if op == "call" and b["args"][0] in safe_calls:
-            continue
-        if op == "set":
-            value = b["args"][1]
-            if isinstance(value, dict) and (BLOCKS[value["op"]]["group"] == "Sensors"
-                                           or value["op"] in ("degrees", "speed")):
-                continue
-        return False
+        if BLOCKS[op]["group"] in ("Motors", "Movement") or op in ("broadcast", "broadcast_wait"):
+            return False
+        if op == "call" and b["args"][0] not in safe_calls:
+            return False
     return True
 
 
