@@ -1,0 +1,428 @@
+0 EV3MEG | LEGO MINDSTORMS EV3 31313 | static review
+0 Name: model.ldr
+0 // Design by Martijn Boogaarts
+0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3MEG.pdf
+0 // PDF SHA256 81a81534edac4f7a188a52a23859eb6075ae1b386e3fdf5da18938b6e7e0b0a7
+0 // See AUDIT.md for scope and inferences.
+0 // 1 | PDF 2-4 | Lay out the 15L side rail. Pin the short leg of the L against its inner face. Stand the bent beam beside it and insert the red pivot from outside.
+1 0 140 0 140 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 130 0 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 0 160 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 1 120 0 80 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 1 120 0 60 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 0 120 -80 160 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 110 -80 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 100 20 160 0 -1 0 0 0 -1 1 0 0 32271.dat
+1 4 100 -112 176 -1 0 0 0 -1 0 0 0 1 32054.dat
+0 STEP
+0 // 2 | PDF 5-7 | Fit the grey four-pin block and sleeve near the front end. Centre a 6L axle between yellow half bushes. Fit the tyre on its rim, slide it onto the axle and lock it with a red bush.
+1 71 120 0 240 0 0 1 1 0 0 0 1 0 48989.dat
+1 71 90 0 220 1 0 0 0 1 0 0 0 1 75535.dat
+1 0 70 0 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 140 0 240 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 105 0 240 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 155 0 240 0 0 1 1 0 0 0 1 0 32123a.dat
+1 0 180 0 240 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 180 0 240 0 0 -1 0 1 0 1 0 0 44309.dat
+1 4 195 0 240 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // 3 | PDF 8-10 | Start the rear upright on a 4L stop axle. Turn the short L toward the motor. Insert the grey ball below the two red blocks so the link can reach it.
+1 0 160 -140 -60 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 140 0 -60 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 72 130 -20 -60 1 0 0 0 1 0 0 0 1 87083.dat
+1 0 140 -20 -60 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 130 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 180 -120 -20 0 0 1 -1 0 0 0 -1 0 6536.dat
+1 4 180 -120 -40 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 180 -120 -20 0 0 1 1 0 0 0 1 0 32062.dat
+1 71 180 -110 -20 0 0 1 -1 0 0 0 -1 0 2736.dat
+1 0 170 -120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -140 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 4 | PDF 11-14 | Join the two red blocks with a 5L axle. Fit the bent lower rail against the upright, red stop pins pointing inward. Keep the front end level with the wheel rail.
+1 4 120 -20 -60 0 0 -1 0 -1 0 -1 0 0 42003.dat
+1 4 180 -20 -60 0 0 -1 0 -1 0 -1 0 0 42003.dat
+1 71 140 20 -60 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 190 -40 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 -20 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 180 0 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
+1 0 120 0 -60 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 4 100 -40 -60 -1 0 0 0 -1 0 0 0 1 32054.dat
+1 4 100 -80 -60 -1 0 0 0 -1 0 0 0 1 32054.dat
+0 STEP
+0 // 5 | PDF 15-15 | Bridge the two blue pins with a 5L beam and add the second grey block. Keep its free pins facing in.
+1 0 100 0 100 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 80 0 100 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // 6 | PDF 16-19 | Attach a 7L rail to the large motor. Slide the shouldered axle in from the short side and trap the red socket between the motor lugs. Cap the rail with the pinned T-bracket.
+1 15 80 0 0 -1 0 0 0 0 1 0 1 0 95658.dat
+1 0 40 -160 0 0 1 0 0 0 1 1 0 0 32524.dat
+1 1 60 -180 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 72 100 -200 0 1 0 0 0 1 0 0 0 1 32209.dat
+1 4 80 -200 0 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 100 -240 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 120 -240 20 0 1 0 1 0 0 0 0 -1 60484.dat
+1 0 110 -240 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -240 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 100 -220 0 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 4 120 -240 20 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // 7 | PDF 20-22 | Close the outer face with a 9L rail. Push the 36-tooth gear onto the top shaft. Seat the drive upright with the red motor hub low and the socket at the top.
+1 0 120 -140 0 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 140 -200 0 0 0 1 1 0 0 0 1 0 32498.dat
+0 STEP
+0 // 8 | PDF 23-23 | Fit the yellow half bush inside the rim. Pass the stopped 8L axle through the rear wheel and into the red motor hub. Leave space between the tyre and rail.
+1 0 180 0 0 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 180 0 0 0 0 -1 0 1 0 1 0 0 44309.dat
+1 72 120 0 0 1 0 0 0 1 0 0 0 1 55013.dat
+1 14 162 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+0 STEP
+0 // 9 | PDF 24-25 | Join two grey frames end to end with two black pins. Pin the 7L beams along the sides and mount the short white panels above them. Leave the centre open.
+1 71 -50 0 140 1 0 0 0 1 0 0 0 1 64179.dat
+1 71 50 0 140 1 0 0 0 1 0 0 0 1 64179.dat
+1 0 0 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 0 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -80 -20 100 0 1 0 -1 0 0 0 0 1 32524.dat
+1 15 -80 -20 40 1 0 0 0 1 0 0 0 1 64391.dat
+1 0 -80 -10 80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -80 -10 100 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -80 -10 120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -80 -10 140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 80 -20 100 0 1 0 -1 0 0 0 0 1 32524.dat
+1 15 80 -20 40 1 0 0 0 1 0 0 0 1 64683.dat
+1 0 80 -10 80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 80 -10 100 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 80 -10 120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 80 -10 140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -100 0 100 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 -80 0 100 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // 10 | PDF 26-29 | Stand the H-frame on edge and pin on the L. Put a knob wheel on the 7L shaft. Align the two 24-tooth gears in the gap between the beams.
+1 71 0 -40 -60 0 0 -1 1 0 0 0 -1 0 64178.dat
+1 0 0 -40 -50 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -80 -60 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 71 0 -90 -40 0 0 1 1 0 0 0 1 0 44294.dat
+1 72 0 -80 -40 0 1 0 0 0 1 1 0 0 3648b.dat
+1 0 0 -32 -40 0 1 0 0 0 1 1 0 0 32072.dat
+1 0 0 -100 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 71 0 -100 20 0 0 1 1 0 0 0 1 0 32073.dat
+1 72 0 -80 20 0 1 0 0 0 1 1 0 0 3648b.dat
+0 STEP
+0 // 11 | PDF 30-32 | Place the five red cross blocks along the 7L beam. Cap them with the 5L beam and two blue axle pins. Keep the vertical gear shafts parallel.
+1 1 -20 -80 -60 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 0 0 -110 0 0 0 1 1 0 0 0 1 0 2780.dat
+1 1 20 -80 -60 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 0 0 -110 40 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 0 -120 -40 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 0 -120 -20 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 0 -120 0 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 0 -120 20 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 0 -120 40 0 1 0 1 0 0 0 0 -1 32184.dat
+1 0 0 -120 60 0 0 1 1 0 0 0 1 0 32316.dat
+1 1 -40 -120 50 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 40 -120 50 0 1 0 0 0 1 1 0 0 43093.dat
+0 STEP
+0 // 12 | PDF 33-36 | Insert both stopped axles through the T-bracket and the red blocks. Add the upper knob gear and the two red guides. Fit the transmission between the motor and front frames.
+1 0 0 -140 -100 1 0 0 0 1 0 0 0 1 60484.dat
+1 72 -20 -120 -10 0 -1 0 0 0 1 -1 0 0 55013.dat
+1 72 20 -120 -10 0 -1 0 0 0 1 -1 0 0 55013.dat
+1 0 0 -140 20 0 1 0 0 0 1 1 0 0 32072.dat
+1 4 -20 -140 0 1 0 0 0 1 0 0 0 1 42003.dat
+1 4 20 -140 0 1 0 0 0 1 0 0 0 1 42003.dat
+0 STEP
+0 // 13 | PDF 37-37 | Slide the 12-tooth pinion onto the long stop axle. Feed it across the motor support, through the red sleeve and the knob wheel. Mesh it below the 36-tooth gear.
+1 72 80 -140 0 1 0 0 0 1 0 0 0 1 55013.dat
+1 0 140 -140 0 0 0 1 1 0 0 0 1 0 32270.dat
+1 4 40 -140 0 0 0 1 1 0 0 0 1 0 59443.dat
+1 0 0 -140 0 0 0 1 1 0 0 0 1 0 32072.dat
+0 STEP
+0 // 14 | PDF 38-41 | Attach a 7L rail to the large motor. Slide the shouldered axle in from the short side and trap the red socket between the motor lugs. Cap the rail with the pinned T-bracket.
+1 15 -80 0 0 -1 0 0 0 0 1 0 1 0 95658.dat
+1 0 -40 -160 0 0 1 0 0 0 1 1 0 0 32524.dat
+1 1 -60 -180 0 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 72 -100 -200 0 -1 0 0 0 -1 0 0 0 1 32209.dat
+1 4 -80 -200 0 -1 0 0 0 -1 0 0 0 1 6536.dat
+1 0 -100 -240 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -120 -240 20 0 1 0 1 0 0 0 0 -1 60484.dat
+1 0 -110 -240 -20 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -110 -240 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 -100 -220 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -120 -240 20 -1 0 0 0 -1 0 0 0 1 32054.dat
+0 STEP
+0 // 15 | PDF 42-44 | Close the outer face with a 9L rail. Push the 36-tooth gear onto the top shaft. Seat the drive upright with the red motor hub low and the socket at the top.
+1 0 -120 -140 0 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -140 -200 0 0 0 -1 -1 0 0 0 1 0 32498.dat
+0 STEP
+0 // 16 | PDF 45-45 | Mount the other 12-tooth pinion with the red bush at its outer end. Align both pinions with the large gears before closing the second side.
+1 72 -80 -140 0 -1 0 0 0 -1 0 0 0 1 55013.dat
+1 0 -140 -140 0 0 0 1 1 0 0 0 1 0 32270.dat
+1 4 -157 -140 0 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // 17 | PDF 46-48 | Start the rear upright on a 4L stop axle. Turn the short L toward the motor. Insert the grey ball below the two red blocks so the link can reach it.
+1 0 -160 -140 -60 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 1 -140 0 -60 1 0 0 0 1 0 0 0 1 6558.dat
+1 72 -130 -20 -60 -1 0 0 0 -1 0 0 0 1 87083.dat
+1 0 -140 -20 -60 0 1 0 -1 0 0 0 0 1 32140.dat
+1 0 -130 -20 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -130 -40 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 4 -180 -120 -20 0 0 -1 -1 0 0 0 1 0 6536.dat
+1 4 -180 -120 -40 0 1 0 1 0 0 0 0 -1 32184.dat
+1 4 -180 -120 -20 0 0 -1 1 0 0 0 -1 0 32062.dat
+1 71 -180 -110 -20 0 0 -1 -1 0 0 0 1 0 2736.dat
+1 0 -170 -120 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -170 -140 -40 -1 0 0 0 -1 0 0 0 1 2780.dat
+0 STEP
+0 // 18 | PDF 49-52 | Join the two red blocks with a 5L axle. Fit the bent lower rail against the upright, red stop pins pointing inward. Keep the front end level with the wheel rail.
+1 4 -120 -20 -60 0 0 1 0 1 0 -1 0 0 42003.dat
+1 4 -180 -20 -60 0 0 1 0 1 0 -1 0 0 42003.dat
+1 71 -140 20 -60 -1 0 0 0 -1 0 0 0 1 32073.dat
+1 0 -190 -40 -60 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -190 -20 -60 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 -180 0 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
+1 0 -120 0 -60 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 4 -100 -40 -60 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 -80 -60 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // 19 | PDF 53-53 | Turn the frame over. Pin the two bent braces under the motors with their bends facing outward. Confirm that the blue pins are at the two ends of the rear bridge.
+1 0 -180 0 -80 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 0 -80 0 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 -20 0 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
+1 0 180 0 -80 0 0 1 -1 0 0 0 -1 0 32009.dat
+1 0 80 0 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 20 0 -70 0 -1 0 0 0 1 -1 0 0 43093.dat
+0 STEP
+0 // 20 | PDF 54-56 | Lay out the 15L side rail. Pin the short leg of the L against its inner face. Stand the bent beam beside it and insert the red pivot from outside.
+1 0 -140 0 140 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -130 0 200 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -130 0 0 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 1 -120 0 160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -120 0 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -120 0 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -120 -80 160 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 -110 -80 160 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -100 20 160 0 -1 0 0 0 -1 1 0 0 32271.dat
+1 4 -100 -112 176 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // 21 | PDF 57-60 | Fit the grey four-pin block and sleeve near the front end. Centre a 6L axle between yellow half bushes. Fit the tyre on its rim, slide it onto the axle and lock it with a red bush.
+1 71 -120 0 240 0 0 -1 -1 0 0 0 1 0 48989.dat
+1 71 -90 0 220 -1 0 0 0 -1 0 0 0 1 75535.dat
+1 0 -70 0 220 -1 0 0 0 -1 0 0 0 1 2780.dat
+1 0 -140 0 240 -1 0 0 0 -1 0 0 0 1 3706.dat
+1 14 -105 0 240 0 0 -1 -1 0 0 0 1 0 32123a.dat
+1 14 -155 0 240 0 0 -1 -1 0 0 0 1 0 32123a.dat
+1 0 -180 0 240 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -180 0 240 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -195 0 240 0 0 -1 -1 0 0 0 1 0 3713.dat
+0 STEP
+0 // 22 | PDF 61-61 | Fit the yellow half bush inside the rim. Pass the stopped 8L axle through the rear wheel and into the red motor hub. Leave space between the tyre and rail.
+1 0 -180 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 -180 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 72 -120 0 0 -1 0 0 0 -1 0 0 0 1 55013.dat
+1 14 -162 0 0 0 0 -1 -1 0 0 0 1 0 32123a.dat
+0 STEP
+0 // 23 | PDF 62-63 | Pin red blocks in pairs near both ends of the 11L bumper. Centre the grey connector. Fit the colour sensor on a 3L axle with its lens down and plug a 25 cm lead into the sensor.
+1 4 0 -20 260 0 0 1 1 0 0 0 1 0 32525.dat
+1 1 -60 -20 260 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -60 -10 200 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 1 -100 -20 260 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -100 -10 220 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 4 -80 -20 240 0 1 0 1 0 0 0 0 -1 42003.dat
+1 4 -80 -20 280 0 1 0 1 0 0 0 0 -1 42003.dat
+1 1 60 -20 260 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 60 -10 200 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 1 100 -20 260 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 100 -10 220 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 4 80 -20 240 0 1 0 1 0 0 0 0 -1 42003.dat
+1 4 80 -20 280 0 1 0 1 0 0 0 0 -1 42003.dat
+1 71 0 -20 280 0 1 0 1 0 0 0 0 -1 48989.dat
+1 0 -20 -10 260 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 20 -10 260 0 0 1 1 0 0 0 1 0 2780.dat
+1 15 0 -20 300 1 0 0 0 0 -1 0 1 0 95650.dat
+1 71 0 -20 300 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -20 -20 280 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 20 -20 280 1 0 0 0 0 1 0 -1 0 32184.dat
+0 STEP
+0 // 24 | PDF 64-68 | Slide the red connector between the forked tabs of the medium motor. Centre two 3L axles through the side supports. Join the grey cross pins to the 13L rail and add its end pins.
+1 15 0 -130 -40 1 0 0 0 0 -1 0 1 0 99455.dat
+1 4 0 -180 -80 1 0 0 0 1 0 0 0 1 32184.dat
+1 71 -30 -180 -80 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 -40 -180 -80 0 1 0 0 0 -1 -1 0 0 60483.dat
+1 71 -40 -220 -80 0 1 0 1 0 0 0 0 -1 87082.dat
+1 71 -60 -220 -80 0 1 0 1 0 0 0 0 -1 87082.dat
+1 0 -60 -230 -80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -80 -230 -80 0 0 1 1 0 0 0 1 0 2780.dat
+1 1 -100 -220 -80 0 0 1 1 0 0 0 1 0 6558.dat
+1 71 30 -180 -80 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 40 -180 -80 0 1 0 0 0 -1 -1 0 0 60483.dat
+1 71 40 -220 -80 0 1 0 1 0 0 0 0 -1 87082.dat
+1 71 60 -220 -80 0 1 0 1 0 0 0 0 -1 87082.dat
+1 0 60 -230 -80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 80 -230 -80 0 0 1 1 0 0 0 1 0 2780.dat
+1 1 100 -220 -80 0 0 1 1 0 0 0 1 0 6558.dat
+1 0 0 -240 -80 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // 25 | PDF 69-72 | Add the two curved panels. Lower the motor vertically, socket up. Build the rear cover on three 9L rails, then fit it between the curved panels. Insert the 25 cm motor cable.
+1 15 100 -220 -80 0 0 -1 -1 0 0 0 1 0 61070.dat
+1 15 -100 -220 -80 0 0 1 1 0 0 0 1 0 61071.dat
+1 0 -40 -100 -120 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 0 -100 -120 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 40 -100 -120 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 -20 -120 -120 0 0 -1 0 -1 0 -1 0 0 48989.dat
+1 0 -40 -20 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 -60 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 -100 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 -140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 -180 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 20 -120 -120 0 0 -1 0 -1 0 -1 0 0 48989.dat
+1 0 40 -20 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -60 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -100 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -180 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -180 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 -60 -220 -120 0 1 0 0 0 1 1 0 0 64393.dat
+1 15 60 -220 -120 0 -1 0 0 0 1 -1 0 0 64681.dat
+0 STEP
+0 // 26 | PDF 73-77 | Build the first side of the neck. Put red sockets on both ends of the long blue pin. Aim the paired bent beams upward and forward. Add the 3L axle for the sensor.
+1 0 0 -300 -80 0 -1 0 0.8 0 -0.6 0.6 0 0.8 32271.dat
+1 1 0 -312 -64 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -348 -16 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -40 -300 -80 1 0 0 0 0 -1 0 1 0 32013.dat
+1 1 -40 -270 -80 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 4 40 -300 -80 1 0 0 0 0 -1 0 1 0 32013.dat
+1 1 40 -270 -80 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 0 20 -300 -80 0 -1 0 0.8 0 -0.6 0.6 0 0.8 32271.dat
+1 0 40 -240 0 0 -1 0 0 0 -1 1 0 0 32271.dat
+1 0 30 -340 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 40 -360 0 -1 0 0 0 -1 0 0 0 1 6558.dat
+1 71 40 -240 0 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 60 -240 0 1 0 0 0 0 -1 0 1 0 32013.dat
+1 1 60 -230 20 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 71 0 -360.8 54.4 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -366.4 35.2 -1 0 0 0 -1 0 0 0 1 6558.dat
+0 STEP
+0 // 27 | PDF 78-82 | Connect the 35 cm IR lead before closing the neck. Fit the second side, secure it to the 13L shoulder beam and lower both red stop pins. Both black windows must face ahead.
+1 15 0 -360.8 54.4 -1 0 0 0 0.960001 -0.279997 0 -0.279997 -0.960001 95654.dat
+1 0 -20 -300 -80 0 -1 0 0.8 0 -0.6 0.6 0 0.8 32271.dat
+1 0 -40 -240 0 0 -1 0 0 0 -1 1 0 0 32271.dat
+1 0 -30 -340 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -320 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -40 -360 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -40 -240 0 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -60 -240 0 1 0 0 0 0 -1 0 1 0 32013.dat
+1 1 -60 -230 20 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 4 0 -240 0 0 0 1 1 0 0 0 1 0 32034.dat
+1 0 0 -240 20 0 0 1 1 0 0 0 1 0 41239.dat
+1 4 -80 -240 20 0 -1 0 0 0 1 -1 0 0 32054.dat
+1 4 80 -240 20 0 -1 0 0 0 1 -1 0 0 32054.dat
+0 STEP
+0 // 28 | PDF 83-84 | Join each pair of shoulder panels with two pins. Clip the pairs to the brick beside the screen. Fit the battery lid. Connect colour to 3 and infrared to 4, then set the brick between the two red pivots on each side.
+1 15 0 -198 152 -1 0 0 0 0.624698 -0.780867 0 -0.780867 -0.624698 95646.dat
+1 15 -100 -260.469338 102.024187 0 0 -1 -0.624698 0.780867 0 0.780867 0.624698 0 64683.dat
+1 15 -100 -244.852003 114.51814 0 0 -1 0.624698 -0.780867 0 -0.780867 -0.624698 0 64391.dat
+1 0 -140 -252.66067 108.271164 0 0 1 0.780867 -0.624698 0 0.624698 0.780867 0 2780.dat
+1 0 -180 -252.66067 108.271164 0 0 1 0.780867 -0.624698 0 0.624698 0.780867 0 2780.dat
+1 0 -90 -260.469338 102.024187 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -244.852003 114.51814 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 -244.852003 114.51814 0 0 1 -0.624698 -0.780867 0 0.780867 -0.624698 0 64683.dat
+1 15 100 -260.469338 102.024187 0 0 1 0.624698 0.780867 0 -0.780867 0.624698 0 64391.dat
+1 0 140 -252.66067 108.271164 0 0 1 0.780867 -0.624698 0 0.624698 0.780867 0 2780.dat
+1 0 180 -252.66067 108.271164 0 0 1 0.780867 -0.624698 0 0.624698 0.780867 0 2780.dat
+1 0 90 -260.469338 102.024187 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -244.852003 114.51814 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // 29 | PDF 85-88 | Use the two 25 cm leads for drives B and C as drawn on pages 85–86. Keep them above the gears. Join a straight red socket and a 135° connector with a 2L axle to begin the first shoulder.
+1 1 150 -160 20 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 180 -160 20 0 0 1 1 0 0 0 1 0 32034.dat
+1 4 210 -160 20 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 240 -160 20 0 0 -1 1 0 0 0 -1 0 32192.dat
+1 0 240 -170 20 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // 30 | PDF 89-92 | Stack the two short bent beams at the elbow. Insert the 3L axle, grey connector and two blue axle pins. Fit the split block below the joint.
+1 0 180 -180 20 0 0 1 0 -1 0 1 0 0 32348.dat
+1 71 180 -180 20 0 0 1 1 0 0 0 1 0 4519.dat
+1 71 180 -200 20 0 0 1 1 0 0 0 1 0 32039.dat
+1 1 150 -200 20 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 276 -170 68 0 0 1 -1 0 0 0 -1 0 43093.dat
+1 0 252 -160 36 -0.8 0 0.6 0 -1 0 0.6 0 0.8 32348.dat
+1 0 264 -170 52 0 0 1 1 0 0 0 1 0 2780.dat
+1 1 252 -170 36 0 0 1 1 0 0 0 1 0 43093.dat
+1 71 288 -160 84 1 0 0 0 1 0 0 0 1 92907.dat
+0 STEP
+0 // 31 | PDF 93-95 | Use the red blocks to carry the two ball ends on opposite faces. Snap the short link onto the upper ball. Pin a small L-beam beneath the wrist.
+1 4 271.2 -140 111.463151 0 0 1 1 0 0 0 1 0 32184.dat
+1 4 291.2 -140 111.463151 0 0 1 1 0 0 0 1 0 32184.dat
+1 71 271.2 -110 111.463151 0 0 1 -1 0 0 0 -1 0 2736.dat
+1 71 291.2 -170 111.463151 0 0 1 1 0 0 0 1 0 2736.dat
+1 71 281.2 -140 111.463151 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 291.2 -180 111.463151 1 0 0 0 1 0 0 0 1 32005.dat
+1 0 291.2 -170 211.463151 0 0 1 1 0 0 0 1 0 6628.dat
+1 0 271.2 -140 141.6 1 0 0 0 1 0 0 0 1 32140.dat
+1 71 271.2 -140 141.6 0 0 1 1 0 0 0 1 0 4519.dat
+1 71 291.2 -140 201.6 0 0 1 1 0 0 0 1 0 4519.dat
+1 1 271.2 -140 181.6 0 0 1 1 0 0 0 1 0 6558.dat
+0 STEP
+0 // 32 | PDF 96-98 | Build a fork from the two long bent beams. Trap the end of the short link between the small L and the upper beam. Slide a 3L axle through the inside jaw.
+1 0 291.2 -140 211.463151 1 0 0 0 1 0 0 0 1 32140.dat
+1 0 291.2 -150 231.463151 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 291.2 -150 251.463151 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 291.2 -160 201.6 1 0 0 0 1 0 0 0 1 32271.dat
+1 0 271.2 -160 201.6 -1 0 0 0 -1 0 0 0 1 32271.dat
+1 71 271.2 -160 201.6 0 0 1 1 0 0 0 1 0 4519.dat
+0 STEP
+0 // 33 | PDF 99-101 | Fit the red teeth above and below the inside jaw. Press the studded axle through the wrist. Connect the shoulder pins beside the large gear, then snap the long link onto the low ball at the rear post.
+1 0 271.2 -180 201.6 1 0 0 0 1 0 0 0 1 32140.dat
+1 28 271.2 -160 241.6 0 0 1 -1 0 0 0 -1 0 6587.dat
+1 71 239.2 -160 345.6 0 0 1 1 0 0 0 1 0 4519.dat
+1 4 239.2 -140 345.6 0 0 1 0 -1 0 1 0 0 41669.dat
+1 4 239.2 -180 345.6 0 0 1 0 -1 0 1 0 0 41669.dat
+1 0 180 -100 -20 0.821645 0 0.57 0 1 0 -0.57 0 0.821645 32293.dat
+0 STEP
+0 // 34 | PDF 102-103 | Start the second shoulder as a mirror image. Put the pin through the angled red connector from above.
+1 1 -150 -160 20 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 4 -180 -160 20 0 0 -1 1 0 0 0 -1 0 32034.dat
+1 4 -210 -160 20 -1 0 0 0 -1 0 0 0 1 32062.dat
+1 4 -240 -160 20 0 0 1 1 0 0 0 1 0 32192.dat
+1 0 -240 -170 20 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // 35 | PDF 104-107 | Stack the two short bent beams at the elbow. Insert the 3L axle, grey connector and two blue axle pins. Fit the split block below the joint.
+1 0 -180 -180 20 0 0 -1 0 1 0 1 0 0 32348.dat
+1 71 -180 -180 20 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 71 -180 -200 20 0 0 -1 1 0 0 0 -1 0 32039.dat
+1 1 -150 -200 20 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 1 -276 -170 68 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 0 -252 -160 36 0.8 0 -0.6 0 1 0 0.6 0 0.8 32348.dat
+1 0 -264 -170 52 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 1 -252 -170 36 0 0 -1 1 0 0 0 -1 0 43093.dat
+1 71 -288 -160 84 -1 0 0 0 -1 0 0 0 1 92907.dat
+0 STEP
+0 // 36 | PDF 108-110 | Use the red blocks to carry the two ball ends on opposite faces. Snap the short link onto the upper ball. Pin a small L-beam beneath the wrist.
+1 4 -271.2 -140 111.463151 0 0 -1 1 0 0 0 -1 0 32184.dat
+1 4 -291.2 -140 111.463151 0 0 -1 1 0 0 0 -1 0 32184.dat
+1 71 -271.2 -110 111.463151 0 0 -1 -1 0 0 0 1 0 2736.dat
+1 71 -291.2 -170 111.463151 0 0 -1 1 0 0 0 -1 0 2736.dat
+1 71 -281.2 -140 111.463151 -1 0 0 0 -1 0 0 0 1 4519.dat
+1 0 -291.2 -180 111.463151 -1 0 0 0 -1 0 0 0 1 32005.dat
+1 0 -291.2 -170 211.463151 0 0 -1 1 0 0 0 -1 0 6628.dat
+1 0 -271.2 -140 141.6 -1 0 0 0 -1 0 0 0 1 32140.dat
+1 71 -271.2 -140 141.6 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 71 -291.2 -140 201.6 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 1 -271.2 -140 181.6 0 0 -1 1 0 0 0 -1 0 6558.dat
+0 STEP
+0 // 37 | PDF 111-113 | Build a fork from the two long bent beams. Trap the end of the short link between the small L and the upper beam. Slide a 3L axle through the inside jaw.
+1 0 -291.2 -140 211.463151 -1 0 0 0 -1 0 0 0 1 32140.dat
+1 0 -291.2 -150 231.463151 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -291.2 -150 251.463151 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -291.2 -160 201.6 -1 0 0 0 -1 0 0 0 1 32271.dat
+1 0 -271.2 -160 201.6 1 0 0 0 1 0 0 0 1 32271.dat
+1 71 -271.2 -160 201.6 0 0 -1 1 0 0 0 -1 0 4519.dat
+0 STEP
+0 // 38 | PDF 114-118 | Fit the red teeth above and below the inside jaw. Press the studded axle through the wrist. Connect the shoulder pins beside the large gear, then snap the long link onto the low ball at the rear post.
+1 0 -271.2 -180 201.6 -1 0 0 0 -1 0 0 0 1 32140.dat
+1 28 -271.2 -160 241.6 0 0 -1 -1 0 0 0 1 0 6587.dat
+1 71 -239.2 -160 345.6 0 0 -1 1 0 0 0 -1 0 4519.dat
+1 4 -239.2 -140 345.6 0 0 -1 0 1 0 1 0 0 41669.dat
+1 4 -239.2 -180 345.6 0 0 -1 0 1 0 1 0 0 41669.dat
+1 0 -180 -100 -20 0.821645 0 -0.57 0 1 0 0.57 0 0.821645 32293.dat
