@@ -12,11 +12,11 @@ Start with loose parts from 45544. Follow the 29 stages in order. New parts are 
 
 ### 1
 
-Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat.
+Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat. Keep the stud on top.
 
 [LEGO pp. 3](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=3) · 2 × dark tan `6587` · 4 × black `57519`
 
-![Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat.](steps/robot-arm-01.png)
+![Make two loose loads. Slide two black sprockets onto each tan shaft with a space between them. Set both aside. Both loads should stand flat. Keep the stud on top.](steps/robot-arm-01.png)
 
 ### 2
 
@@ -48,7 +48,7 @@ Turn upright. Insert long blue pins in the two side sockets, then slide on the g
 
 Start motor C separately with the grey double connector. Push the 6L axle and bush through the hub. Add the black 12-tooth gear. The small gear must face up in the base.
 
-[LEGO pp. 11-12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11) · 1 × white `95658` · 1 × grey `48989` · 1 × black `3706` · 1 × grey `3713` · 1 × black `32270`
+[LEGO pp. 11-12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=11) · 1 × white `99550c01` · 1 × red `99617c01` · 1 × grey `48989` · 1 × black `3706` · 1 × grey `3713` · 1 × black `32270`
 
 ![Start motor C separately with the grey double connector. Push the 6L axle and bush through the hub. Add the black 12-tooth gear. The small gear must face up in the base.](steps/robot-arm-05.png)
 
@@ -132,7 +132,7 @@ Build the top yoke with paired seven-hole beams, T supports and a black stop. Ro
 
 Slide the black 10L axle through motor B. Put a 7L axle and a 3L axle through the rear mounting ears. Extend the short one with red sleeves and grey axles. Centre the long axle. Its ends should protrude equally.
 
-[LEGO pp. 52-54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52) · 1 × white `95658` · 1 × black `3737` · 1 × grey `44294` · 3 × grey `4519` · 1 × black `32184` · 2 × red `59443`
+[LEGO pp. 52-54](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=52) · 1 × white `99550c01` · 1 × red `99617c01` · 1 × black `3737` · 1 × grey `44294` · 3 × grey `4519` · 1 × black `32184` · 2 × red `59443`
 
 ![Slide the black 10L axle through motor B. Put a 7L axle and a 3L axle through the rear mounting ears. Extend the short one with red sleeves and grey axles. Centre the long axle. Its ends should protrude equally.](steps/robot-arm-15.png)
 
@@ -146,11 +146,11 @@ Brace the housing with two nine-hole rails. Pin on the two bent side beams and p
 
 ### 17
 
-Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. The covered pins are inferred. Check that the elbow clears the hub on both sides.
+Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. Point the short leg of the elbow up. The two adjacent pins sit above the hub. Check that the elbow clears the hub on both sides.
 
 [LEGO pp. 58-61](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=58) · 1 × grey `32271` · 1 × grey `4519` · 1 × red `32140` · 1 × blue `43093` · 3 × black `2780` · 1 × dark grey `10928` · 1 × black `32034` · 2 × red `32062`
 
-![Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. The covered pins are inferred. Check that the elbow clears the hub on both sides.](steps/robot-arm-17.png)
+![Build the first tall cheek with three black pins and a blue axle pin. Attach the red elbow, slide on the 8-tooth gear and fit the straight black joiner at the top. Point the short leg of the elbow up. The two adjacent pins sit above the hub. Check that the elbow clears the hub on both sides.](steps/robot-arm-17.png)
 
 ### 18
 
@@ -206,19 +206,19 @@ Fit the green beam to motor A with black pins. Insert a 3L axle and bevel pinion
 
 ### 24
 
-Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. The bevel position is approximate. Confirm free mesh before adding fingers.
+Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. Seat the flat back of the tan bevel against the first triangle. Confirm free mesh before adding fingers.
 
 [LEGO pp. 82-87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=82) · 3 × grey `32073` · 1 × grey `99773` · 2 × yellow `32123a` · 4 × grey `3713` · 1 × dark grey `3648b`
 
-![Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. The bevel position is approximate. Confirm free mesh before adding fingers.](steps/robot-arm-24.png)
+![Seat the motor on the upright. Slide the second cross axle through the brackets. Add the second triangle, remaining yellow bushes, two 5L shafts with bushes and the second 24-tooth wheel. Seat the flat back of the tan bevel against the first triangle. Confirm free mesh before adding fingers.](steps/robot-arm-24.png)
 
 ### 25
 
-Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. Leave the jaws slightly open. The crank angle is inferred. Use the hole beside each finger pivot and check equal tip gaps.
+Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. For the open pose, align the two crank pins on each wheel horizontally. Use the hole beside each finger pivot and check equal tip gaps.
 
 [LEGO pp. 88-93](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=88) · 4 × white `32348` · 8 × grey `3673` · 4 × red `32523`
 
-![Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. Leave the jaws slightly open. The crank angle is inferred. Use the hole beside each finger pivot and check equal tip gaps.](steps/robot-arm-25.png)
+![Build the four white fingers as opposing pairs on the outer shafts. Put the four red beams between the wheel and finger pins. For the open pose, align the two crank pins on each wheel horizontally. Use the hole beside each finger pivot and check equal tip gaps.](steps/robot-arm-25.png)
 
 ### 26
 
@@ -248,8 +248,8 @@ Close the upper linkage on both pivots. Mirror the bent cheek, red elbow and 8-t
 
 ### 29
 
-Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. The panel angles are estimated. Check both panels and all leads clear the arm as it moves.
+Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. Use the two holes nearest the broad end of each three-hole row. Check both panels and all leads clear the arm as it moves.
 
 [LEGO pp. 105-109](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt1462fd6a67d57cc5/5f8801e9722f2a15c7ba2511/ev3-model-core-set-robot-arm-h25.pdf?locale=en-us#page=105) · 1 × black `64682` · 4 × black `2780` · 1 × black `64392`
 
-![Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. The panel angles are estimated. Check both panels and all leads clear the arm as it moves.](steps/robot-arm-29.png)
+![Run a 35 cm lead to B. Pin the two black fairings to the sides. Run the other 35 cm lead from the colour sensor to input 3. Leave the turntable free. Place both loads beside the arm. Use the two holes nearest the broad end of each three-hole row. Check both panels and all leads clear the arm as it moves.](steps/robot-arm-29.png)
