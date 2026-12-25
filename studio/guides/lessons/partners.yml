@@ -44,6 +44,8 @@ fll-337:
   chapters:
     - title: *title_base
       steps:
+        - plate: fll-337-joint
+          text: ["In this proposed caster support, turn both grey eyes towards the rear. Seat one short blue pin end in each eye. The public preview leaves these joints hidden.", "I dette forslaget til kulestøtte vender begge de grå øynene bakover. Sett den korte enden av én blå pinne i hvert øye. Festene er skjult i den åpne forhåndsvisningen.", "В предложенной опоре направьте оба серых ушка назад. Вставьте в каждое короткий конец синего штифта. На открытом изображении эти соединения скрыты.", "Richte bei der vorgeschlagenen Rollenstütze beide grauen Ösen nach hinten. Stecke je ein kurzes blaues Stiftende in jede Öse. In der öffentlichen Vorschau sind diese Verbindungen verdeckt."]
         - text: ["Use the v2 drawing throughout. Compare the motor positions relative to the screen before joining the two sides.", "Bruk v2-tegningen hele veien. Sjekk hvor motorene sitter i forhold til skjermen før du setter sidene sammen.", "Следуйте рисункам версии v2. Перед соединением сторон сверьте положение моторов относительно экрана.", "Bleib bei der Zeichnung für v2. Prüfe die Lage der Motoren zum Display, bevor du beide Seiten verbindest."]
         - text: &check_holes ["Count holes from the same end on each side. A difference of one hole can twist the frame.", "Tell hull fra samme ende på begge sider. Ett hull feil kan gjøre rammen skjev.", "Считайте отверстия с одного и того же конца с обеих сторон. Смещение на одно отверстие может перекосить раму.", "Zähle auf beiden Seiten die Löcher vom selben Ende aus. Ein Loch Versatz kann den Rahmen verdrehen."]
         - text: *check_sides

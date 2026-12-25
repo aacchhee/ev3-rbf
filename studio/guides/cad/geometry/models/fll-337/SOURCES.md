@@ -9,3 +9,7 @@
 - **Steps 9–10** leave the drive shafts visible beyond the rims. Both wheel centres are 20 pitches apart. The frame tilts about 1.74° from level so the nominal tyres and ball meet a common plane. Check all three contacts and keep leads out of the wheels.
 
 Rebuild from this directory with `python -B assemble.py PATH_TO_LIBRARY_FOLDER` using the [pinned archive](../../../prepare.py). These independent drawings reference LDraw parts. [Part authors and notices](credits.json) · FLLCasts retains rights to its materials.
+
+## Transverse pin joints
+
+The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint. Compare the [redrawn close-up](../../../../lessons/cad-tracked/fll-337-joint.png). It uses only LDraw placements 24, 25, 26, 27 from this file, from camera `[1, -0.8, -1]`. The exceptions apply only to the two named pairs. The inferred geometry has not been checked against subscriber pages.

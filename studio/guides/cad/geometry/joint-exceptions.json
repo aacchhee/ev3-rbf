@@ -10,5 +10,17 @@
     "finding": "solid-plastic",
     "placements": [22, 26],
     "reason": "The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
+  },
+  {
+    "model": "fll-337/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [24, 25],
+    "reason": "The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
+  },
+  {
+    "model": "fll-337/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [26, 27],
+    "reason": "The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
   }
 ]
