@@ -10,8 +10,43 @@ sides = (-1, 1)
 beam = {2: 60483, 3: 32523, 5: 32316, 7: 32524, 9: 40490, 11: 32525, 13: 41239, 15: 32278}
 tan = 19
 
+rim_check = (
+    "Spacer depth is estimated. Spin both rims and check for rubbing on the outer rail.",
+    "Avstanden er anslått. Drei begge felgene og sjekk at de går fri av den ytre bjelken.",
+    "Глубина установки втулок примерная. Прокрутите оба обода и проверьте зазор у наружной балки.",
+    "Die Einstecktiefe ist geschätzt. Drehe beide Felgen und achte auf Abstand zum äußeren Träger.")
+tower_check = (
+    "The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.",
+    "Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.",
+    "Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.",
+    "Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.")
+checks = {
+    6: rim_check, 15: rim_check,
+    21: ("The belt path is approximate. Roll each track by hand and check that the teeth stay centred on both rims.",
+         "Beltebanen er omtrentlig. Rull hvert belte for hånd og se at tennene holder seg midt på begge felgene.",
+         "Положение ленты приблизительное. Прокрутите каждую гусеницу рукой. Зубцы должны оставаться по центру обоих ободов.",
+         "Der Kettenverlauf ist geschätzt. Bewege beide Ketten von Hand und prüfe, ob die Zähne auf beiden Felgen mittig bleiben."),
+    22: tower_check, 28: tower_check,
+    41: ("The bevel depth is inferred. Turn the long axle gently and check that the small gear follows without skipping.",
+         "Dybden på vinkelhjulet er anslått. Drei den lange akselen forsiktig og se at det lille hjulet følger uten å hoppe.",
+         "Посадка конической шестерни примерная. Слегка поверните длинную ось. Малая шестерня должна вращаться без проскальзывания.",
+         "Die Tiefe des Kegelrads ist geschätzt. Drehe die lange Achse vorsichtig und prüfe, ob das kleine Rad ohne Überspringen mitläuft."),
+    56: ("The bed angle is approximate. Both supports should line up without twisting the towers. Leave slack in the A and 4 leads.",
+         "Vinkelen på rammen er anslått. Begge støttene skal passe uten å vri stolpene. La kablene til A og 4 ha litt slakk.",
+         "Наклон рамы примерный. Обе опоры должны совместиться без перекоса стоек. Оставьте запас длины у кабелей A и 4.",
+         "Die Neigung des Rahmens ist geschätzt. Beide Stützen sollen passen, ohne die Türme zu verdrehen. Lass den Kabeln A und 4 etwas Spiel."),
+    70: ("The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.",
+         "Tegningen viser én stilling. Endestillingene er ukjente. Løft den tomme gaffelen litt for hånd. Begge tennene skal stige sammen og gå fri av beltene.",
+         "Показано одно положение. Пределы хода неизвестны. Слегка приподнимите пустые вилы рукой. Оба зубца должны подниматься вместе, не задевая гусеницы.",
+         "Die Zeichnung zeigt eine Stellung. Die Endlagen sind unbekannt. Hebe die leere Gabel von Hand etwas an. Beide Zinken sollen zusammen steigen und die Ketten freilassen."),
+}
+
+
 def stage(start, stop, en, nb, ru, de, eye=None):
-    STEPS.append((start, stop, [en, nb, ru, de], rows.copy(), eye or EYE))
+    words = [en, nb, ru, de]
+    if start in checks:
+        words = [a + " " + b for a, b in zip(words, checks[start])]
+    STEPS.append((start, stop, words, rows.copy(), eye or EYE))
     rows.clear()
 
 
@@ -127,14 +162,14 @@ def track(s, start, label):
 
 
 track(-1, 4, ("right", "høyre", "правую", "rechte"))
-for z in (-240, -280):
+for z in (-260, -300):
     put(32034, red, 0, 0, z, 'zyX')
     for s in sides:
         put(4519, grey, 40*s, 0, z)
         pin(80*s, 0, z, across(s), 32054)
 for s in sides:
-    put(32184, red, 40*s, 0, -260, 'xZy')
-    put(32526, black, 80*s, -80, -280, 'zxy')
+    put(32184, red, 40*s, 0, -280, 'xZy')
+    put(32526, black, 80*s, -80, -300, 'zxy')
 stage(12, 12,
       "Build the red rear ladder on four short axles. Add the L supports with their tall arms up and pin the ladder into the first rail.",
       "Bygg den røde stigen bak på fire korte aksler. Sett L-støttene med den lange armen opp og fest stigen til den første skinnen.",
@@ -232,8 +267,8 @@ bed(99008, tan, 0, 0, 80, 'zyX')
 for s in sides:
     bed(59443, red, 70*s, 0, 0, hub(s))
     bed(2780, black, 50*s, 0, 40)
-    bed(2780, black, 30*s, 0, 80)
-    bed(6558, blue, 40*s, 0, 100, across(s))
+    bed(2780, black, 20*s, 0, 90, 'zyX')
+    bed(6558, blue, 60*s, 0, 100, across(s))
 stage(41, 43,
       "In the long frame, slide the 7L axle through the sleeve and 36-tooth gear. Leave the red joiners outboard. Mesh the small tan bevel at right angles.",
       "Skyv 7L-akselen gjennom hylsen og 36-tannshjulet i den lange rammen. La de røde skjøtene sitte utenpå. Sett det lille beige vinkelhjulet vinkelrett i inngrep.",
@@ -241,9 +276,9 @@ stage(41, 43,
       "Schiebe im langen Rahmen die 7L-Achse durch die Hülse und das 36er-Zahnrad. Die roten Verbinder bleiben außen. Setze das kleine beige Kegelrad im rechten Winkel ein.", [-0.95, -1.2, 0.45])
 bed(99455, white, 0, 0, 90, 'XYz')
 for s in sides:
-    bed(6536, red, 40*s, -20, 80, 'yxZ')
+    bed(6536, red, 40*s, -20, 80, 'yzx')
     bed(43093, blue, 40*s, -10, 80, 'Yxz')
-    bed(32054, red, 40*s, 0, 80, across(-s))
+    bed(32054, red, 40*s, -20, 100, across(-s))
     bed(32184, red, 40*s, 0, 140)
     bed(43093, blue, 30*s, -20, 140, across(s))
     bed(43093, blue, 50*s, 20, 140, across(-s))
@@ -302,11 +337,11 @@ stage(56, 61,
       "Закрепите ИК-датчик между изогнутыми балками линзами вперёд. Проденьте две оси 5L через красные втулки. Вставьте узел между стойками и подключите синий кабель к 4, зелёный к A.",
       "Setze den IR-Sensor mit den Linsen nach vorn zwischen die Winkelträger. Führe zwei 5L-Achsen durch die roten Buchsen. Setze die Einheit zwischen die Türme und verbinde Blau mit 4, Grün mit A.")
 for s in sides:
-    bed(63869, grey, 40*s, -180, -96, 'zyX')
-    bed(61071 if s<0 else 61070, white, 40*s, -200, -96, 'Yxz' if s>0 else 'yXz')
+    bed(63869, grey, 40*s, -180, -96, 'zxy' if s>0 else 'ZXy')
+    bed(61071 if s<0 else 61070, white, 60*s, -200, -96, 'Yxz' if s>0 else 'yXz')
     bed(43093, blue, 40*s, -180, -106, 'zyX')
     for z in (-116, -76):
-        bed(2780, black, 40*s, -190, z, 'yxZ')
+        bed(2780, black, 60*s, -190, z, 'yxZ')
 stage(62, 63,
       "Fit the two small mirrored fairings over the sensor. Keep both lenses clear.",
       "Monter de to små speilvendte panelene over sensoren. Hold begge linsene frie.",

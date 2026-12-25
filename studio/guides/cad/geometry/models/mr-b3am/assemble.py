@@ -153,7 +153,7 @@ stage(18, 19,
 
 # Sloping feed tray. The panel pair is shown in the lowered pose of p. 27.
 put(32526, black, 40, -20, -100, 'XyZ')
-for z in (-100,-140,-180):
+for z in (-100,-120,-160):
     pin(40, -30, z, 'yxZ')
 pin(20, -30, -180, 'yxZ')
 put(32140, black, 20, -40, -180, 'zyX')
@@ -210,7 +210,7 @@ put(32009, black, 140, 0, -80, 'zxy')
 pin(160, -160, -80, 'xyz', 6558)
 pin(130, -20, -40)
 for x in (120, 140):
-    pin(x, 0, -20, 'zyX', 6558)
+    pin(120, 0, -20 if x == 120 else -40, 'xyz', 6558)
     pin(x, -10, 0, 'Yxz', 43093)
     put(42003, red, x, 0, -20, 'yZX')
 stage(28, 33,
@@ -224,7 +224,7 @@ for y in (-60, -80):
 for z in (-20,20):
     pin(60, -90, z, 'yxZ')
     put(75535, grey, 90, -60, z)
-pin(70, -80, 0)
+pin(70, -60, 0)
 put(60484, black, 80, -40, 0, 'ZxY')
 pin(110, -40, 0)
 pin(100, -80, 0, 'xyz', 6558)
@@ -237,26 +237,26 @@ stage(34, 37,
       "Legg to grå pinneklosser mot den svarte T-en. Sett på hylsene. Lag to like tverrstenger av rette røde skjøter og fire 3L-aksler.",
       "Сложите два серых блока у чёрной Т-образной детали. Установите цилиндрические муфты. Сделайте две поперечины из прямых красных соединителей и четырёх осей 3L.",
       "Staple zwei graue Stiftblöcke am schwarzen T-Träger. Setze die Hülsen auf. Baue zwei gleiche Querstreben aus geraden roten Verbindern und vier 3L-Achsen.", sensor)
-put(32009, black, 120, 0, 40, 'xZy')
+put(32009, black, 120, -20, 40, 'xZy')
 put(32184, red, 120, -60, 60, 'zyX')
-put(32034, red, 200, 0, 0, 'yxZ')
+put(32034, red, 200, -20, 0, 'yxZ')
 for s in sides:
-    put(32062, red, 200, 0, 30*s, 'zyX')
+    put(32062, red, 200, -20, 30*s, 'zyX')
 stage(38, 38,
       "Slide the first bent leg onto both shafts. Lock it with a red block. Fit a short red axle into each end of the straight joiner at the toe.",
       "Skyv det første bøyde benet på begge akslene. Lås det med en rød kloss. Sett en kort rød aksel i hver ende av den rette skjøten ved foten.",
       "Наденьте первую изогнутую ногу на обе оси. Зафиксируйте красным блоком. Вставьте короткие красные оси в концы прямого соединителя на носке.",
       "Schiebe das erste gebogene Bein über beide Achsen. Sichere es mit einem roten Block. Setze je eine kurze rote Achse in die Enden des Verbinders an der Fußspitze.", rear)
-put(95650, white, 100, -160, 0, 'zYx')
+put(95650, white, 100, -180, 0, 'zYx')
 for x in (80,120):
-    put(32073, grey, x, -160, 0, 'zyX')
-put(3713,red,80,-160,0,'Zyx')
+    put(32073, grey, x, -180, 0, 'zyX')
+put(3713,red,80,-180,0,'Zyx')
 for s in sides:
-    put(32184, red, 100, -160, 20*s, 'zxy')
-    pin(100, -170, 20*s, 'yxZ')
-    put(32013, red, 80, -160, 60*s, across(s))
-    pin(50, -160, 60*s)
-put(32009, black, 120, 0, -40, 'xZy')
+    put(32184, red, 100, -180, 20*s, 'zxy')
+    pin(100, -190, 20*s, 'yxZ')
+    put(32013, red, 80, -180, 60*s, across(s))
+    pin(50, -180, 60*s)
+put(32009, black, 120, -20, -40, 'xZy')
 put(32184, red, 120, -60, -60, 'zyX')
 for z in (-60,-20,20,60):
     pin(150, -80, z)
@@ -266,12 +266,12 @@ stage(39, 42,
       "Направьте линзу датчика цвета сквозь раму к зазору между шинами. Установите обе верхние оси и вторую ногу. Закрепите узел на стенке.",
       "Richte die Linse des Farbsensors durch den Rahmen auf den Spalt zwischen den Reifen. Setze das obere Achsenpaar und das zweite Bein ein. Stecke die Baugruppe an die Wand.", sensor)
 bar(9, 160, -80, -20)
-put(60484, black, 60, -180, 0, 'Zyx')
-bar(3, 80, -200, 0, 'zyX')
+put(60484, black, 60, -200, 0, 'Zyx')
+bar(3, 80, -220, 0, 'zyX')
 for x in (60,80):
-    pin(x,-200,0,'Yxz',6558)
-pin(100,-190,0,'yxZ')
-bar(7, 20, -220, 0, 'zyX')
+    pin(x,-220,0,'Yxz',6558)
+pin(100,-210,0,'yxZ')
+bar(7, 20, -240, 0, 'zyX')
 stage(43, 44,
       "Pin the 9-hole beam across the legs. Stack the T brace and short beam above the sensor, then bridge to the opposite wall with the 7-hole beam.",
       "Fest 9-hullsbjelken over bena. Legg T-støtten og den korte bjelken over sensoren og forbind med motsatt vegg med 7-hullsbjelken.",
@@ -322,14 +322,14 @@ for s in sides:
     pin(-160,-220,s*20,'XyZ',43093)
 put(4519,grey,-130,-260,0)
 put(6589,tan,-150,-260,0,'zyX')
-pin(-150,-280,0)
+pin(-150,-300,0)
 stage(50, 52,
       "Pair each 12-tooth pinion with a knob wheel on the opposite end of its 5L axle. Add both black elbows and fit the small tan bevel gear to the motor.",
       "Sett et 12-tanns hjul og et knasthjul på hver sin ende av hver 5L-aksel. Monter begge svarte vinkler og det lille beige vinkelhjulet på motoren.",
       "На каждый вал 5L поставьте шестерню с 12 зубьями и кулачковое колесо с разных концов. Установите два чёрных уголка и малую бежевую коническую шестерню мотора.",
       "Setze auf die Enden jeder 5L-Achse ein 12er-Ritzel und ein Knopfrad. Montiere beide schwarzen Winkel und das kleine beige Kegelrad am Motor.", drive)
 
-put(3706,black,-170,-140,0,'yxZ')
+put(3706,black,-170,-130,0,'yxZ')
 put(3713,red,-170,-140,0,'xZy')
 for y in (-160,-120):
     put(32034,red,-170,y,0,'yzx')
@@ -342,8 +342,8 @@ stage(53, 53,
       "Beginne die senkrechte Welle mit einer roten Buchse zwischen zwei geraden roten Verbindern. Stecke blaue Achsstifte in beide Enden der Verbinder.", drive)
 for y in (-180,-100):
     put(32072,black,-170,y,0,'xZy')
-put(59443,red,-170,-205,0,'xZy')
-put(99008,tan,-170,-220,0,'yxZ')
+put(59443,red,-170,-190,0,'xZy')
+put(99008,tan,-170,-230,0,'yxZ')
 put(32034,red,-170,-220,0,'yzx')
 for s in sides:
     pin(-170+s*30,-220,0,across(-s),43093)
@@ -360,7 +360,7 @@ for s in sides:
 put(87082,grey,-190,-240,0,'zyX')
 pin(-200,-240,0)
 put(48989,grey,-190,-280,0,'Xzy')
-pin(-200,-280,0)
+pin(-220,-280,0)
 bar(3,-210,-280,0)
 bar(5,-170,-280,0)
 stage(57, 60,
@@ -395,25 +395,25 @@ stage(65, 65,
 # The two diagonal supports are handed. The long tip meets the next-to-last hole in the shorter arm.
 for s in sides:
     z = 120*s
-    put(87082,grey,-40,-100,z,'xzY')
-    put(4519,grey,-40,-100,100*s,'zyX')
-    put(99008,tan,0,-100,z,'xyz')
-    put(32140,black,-40,-100,100*s,'YZx')
+    put(87082,grey,-60,-100,z,'xzY')
+    put(4519,grey,-60,-100,100*s,'zyX')
+    put(99008,tan,-20,-100,z,'xyz')
+    put(32140,black,-60,-100,100*s,'YZx')
     for h in (-100,-120):
-        pin(20,h,90*s,'zyX')
-    pin(-40,-100,60*s,'Zyx' if s>0 else 'zyX',32054)
+        pin(0,h,90*s,'zyX')
+    pin(-60,-100,60*s,'Zyx' if s>0 else 'zyX',32054)
     stage(66 if s<0 else 71, 67 if s<0 else 72,
           "Start the tray-side brace with a grey pin bearing and two perpendicular axles. Add a short elbow and point the red pin towards the gears." if s<0 else "Mirror the pin bearing behind the rollers. Reverse the elbow so the red pin points inwards again.",
           "Bygg støtten ved rampen med et grått pinnelager og to vinkelrette aksler. Monter en kort vinkel og rett den røde pinnen mot tannhjulene." if s<0 else "Speil pinnelageret bak rullene. Snu vinkelen så den røde pinnen peker innover igjen.",
           "Соберите опору у лотка из серого держателя и двух перпендикулярных осей. Добавьте короткий уголок и направьте красный штифт к шестерням." if s<0 else "Зеркально повторите опору за роликами. Разверните уголок так, чтобы красный штифт снова смотрел внутрь.",
           "Baue die Stütze an der Rutsche mit einem grauen Stiftlager und zwei rechtwinkligen Achsen. Setze den kurzen Winkel mit dem roten Stift zu den Zahnrädern ein." if s<0 else "Spiegele das Stiftlager hinter den Walzen. Drehe den Winkel so um, dass der rote Stift wieder nach innen zeigt.", rear if s>0 else EYE)
-    put(32184,red,20,-80,z,'xyz')
-    put(32062,red,10,-60,z)
-    put(32271,black,0,-60,z,'zXY' if s<0 else 'ZxY')
-    pin(10,-204,88*s,'XyZ',43093)
-    put(32348,black,20,-120,z,'zXY' if s<0 else 'ZxY')
-    bar(2,40,-100,z,'Yxz' if s<0 else 'yxZ')
-    pin(10,-120,z,'xyz',43093)
+    put(32184,red,0,-80,z,'xyz')
+    put(32062,red,-10,-60,z)
+    put(32271,black,-20,-60,z,'zXY' if s<0 else 'ZxY')
+    pin(-10,-204,88*s,'XyZ',43093)
+    put(32348,black,0,-120,z,'zXY' if s<0 else 'ZxY')
+    bar(2,20,-100,z,'Yxz' if s<0 else 'yxZ')
+    pin(-10,-120,z,'xyz',43093)
     stage(68 if s<0 else 73, 70 if s<0 else 75,
           "Pair a long and short angled arm. Pin the top edges together, then secure the brace over the tray between the two frames." if s<0 else "Close the second pair of angled arms. Fit it on the opposite edge, with the short arm facing the sensor.",
           "Sett sammen en lang og en kort vinkelarm. Fest de øvre endene og monter støtten over rampen mellom rammene." if s<0 else "Koble det andre vinkelarmparet. Monter det på motsatt kant med den korte armen mot sensoren.",
@@ -453,7 +453,7 @@ put(32184,red,360,0,0,'xZy')
 pin(390,-160,-60,'xyz',43093)
 for y,z in ((-40,-60),(-80,-60),(-40,-80),(-80,-80)):
     pin(390,y,z)
-pin(390,-60,-60)
+pin(410,-60,-80)
 put(32184,red,440,0,0,'xZy')
 put(32291,red,380,-60,-70,'zYx')
 put(41678,red,380,-60,-70,'zXY')

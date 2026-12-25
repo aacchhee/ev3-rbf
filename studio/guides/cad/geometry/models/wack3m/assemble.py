@@ -108,11 +108,11 @@ def side(sign):
     beam(3,-3,-2,0,'y')
     put(32348,black,-3,0,0,'zxy')
     beam(9,-2,1,0,'y')
-    for y in (-2,3):
+    for y in (-3,3):
         pin(-1.5,y,0)
     beam(2,-1,-3,0,'y')
     pin(-2,5,0,'x',32054)
-    pin(-3.5,5,0,'X',43093)
+    pin(-3.5,4.8,2.4,'X',43093)
 
     next_step(7, 10, 'Put two long pins through the L-beam and the lower motor lug. Trap the lug with the short L. Pivot the grey H-frame on a 7L axle.|Sett to lange pinner gjennom L-bjelken og det nedre motorfestet. Lås med den korte L-en. Heng H-rammen på en 7L-aksel.|Двумя длинными штифтами соедините уголок и нижнюю проушину мотора. Замкните коротким уголком. Установите Н-раму на ось 7L.|Verbinde den L-Träger und die untere Motorlasche mit zwei langen Stiften. Schließe mit dem kurzen L. Lagere den H-Rahmen auf einer 7L-Achse.')
     put(32526,black,-1,3,-4,'yXz')
@@ -124,7 +124,7 @@ def side(sign):
     for y in (-2,-1):
         pin(-.5,y,0)
     put(64178,grey,-1,-3,4,'xyz',0)
-    pin(1.5,-3,8)
+    pin(1.5,-3,7)
     axle(7,0,-3,0)
     pin(-4,-3,0,'X',6558)
 
@@ -132,7 +132,7 @@ def side(sign):
     beam(9,2,-3,5)
     put(32009,black,2,-3,-4,'zXY')
     pin(1.5,-3,0,'x',43093)
-    pin(2,4,-4,'X',32054)
+    pin(2,5,-4,'X',32054)
     put(41669,white,3,0,0,'yXz')
     rocker(-1)
 
@@ -227,7 +227,7 @@ put(32526,black,-3,0,.5,'YXZ')
 for z in (-1.5,.5):
     pin(-4,0,z,'X',6558)
 beam(7,-4,2,-3.5,'y')
-pin(-3,0,-1.5,'x',6558)
+pin(-3,0,-3.5,'x',6558)
 for y in (4,5):
     pin(-3.5,y,-3.5)
 
@@ -241,7 +241,8 @@ beam(13,-3,4,2.5)
 put(32009,black,-4,-3,-2.5,'zXY')
 pin(-4,4,-2.5,'x',32054)
 pin(-3.5,5,-2.5,'X',43093)
-axle(3,-5,4,-2.5)
+# The outermost unit of each 32054 is a bush. The 3L axle seats in it.
+axle(3,-6,4,-2.5)
 
 stage(42, 44, 'Seat the 36-tooth wheel on a 5L shaft through the bent crank. Fit its upper bearing. Thread two 6L axles into the second frame before lowering it.|Sett tannhjulet med 36 tenner på en 5L-aksel gjennom sveiven. Fest øvre lager. Tre to 6L-aksler i den andre rammen før den settes på.|Наденьте шестерню с 36 зубьями на ось 5L в кривошипе. Закрепите опору. Вставьте две оси 6L во вторую раму до её установки.|Setze das Rad mit 36 Zähnen auf eine 5L-Welle durch die Kurbel. Füge das Lager hinzu. Führe zwei 6L-Achsen durch den zweiten Rahmen, bevor du ihn aufsetzt.')
 axle(5,0,0,1)
@@ -263,8 +264,8 @@ bush(1,-3,3)
 
 stage(45, 49, 'Sandwich the centre rocker between the red blocks. Build the first double guard rail. Lower the second disc through the frame and secure it below with a bush.|Legg den midtre vippen mellom de røde festene. Bygg den første doble sideskinnen. Før den andre skiven ned gjennom rammen og lås med en hylse.|Зажмите центральный рычаг между красными блоками. Соберите первую двойную ограду. Вставьте вторую мишень сверху и закрепите снизу втулкой.|Fasse die mittlere Wippe zwischen den roten Blöcken ein. Baue die erste Doppelschiene. Senke die zweite Scheibe durch den Rahmen und sichere sie unten mit einer Buchse.')
 rocker(0,True)
-pin(-2.5,-3,7)
-pin(2.5,-3,7)
+pin(-2.5,-3,6)
+pin(2.5,-3,6)
 put(32009,black,-3,-3,9,'ZxY')
 
 
@@ -294,12 +295,12 @@ beam(3,0,4,8,'x','z')
 beam(13,3,4,2.5)
 beam(7,4,2,-3.5,'y')
 for z in (-3.5,8.5):
-    pin(3.5,4,z)
+    pin(3.5,5,z)
 put(32009,black,3,-3,9,'ZxY')
 put(32009,black,4,-3,-2.5,'zXY')
 pin(4,4,-2.5,'X',32054)
 pin(3.5,5,-2.5,'x',43093)
-axle(3,5,4,-2.5)
+axle(3,6,4,-2.5)
 guard(1)
 
 stage(55, 59, 'Place both ball pins upward at the rear, then snap the long link onto them. Turn the frame over and bridge the underside with two 15L beams and the short splice.|Vend kulepinnene opp bak. Trykk den lange stangen på kulene. Snu rammen og bind sammen undersiden med to 15L-bjelker og en kort skjøt.|Направьте шаровые пальцы вверх и защёлкните на них длинную тягу. Переверните раму и соедините снизу две балки 15L короткой накладкой.|Richte beide Kugelzapfen hinten nach oben. Drücke die lange Stange darauf. Drehe den Rahmen um und verbinde die beiden 15L-Träger unten mit der kurzen Lasche.',[-.9,1.2,-1])
@@ -328,7 +329,7 @@ for s in (-1,1):
     axle(2,2*s,1,-10,'y')
     bush(3*s,2,-10,'x',True)
     for x in (3,4):
-        pin(s*x,2,-11,'Z',6558)
+        pin(s*x,1,-11,'Z',6558)
     for x in (2,3):
         for y in (0,3):
             pin(s*x,y,-10.5,'z')
@@ -344,7 +345,7 @@ for s in (-1,1):
     put(41678,red,s*10,-1,-11,'xzY')
     axle(2,s*10,-1,-10.5,'z')
     pin(s*9,1,-11,'z',6558)
-    for x in (5,6,7,8,9,11):
+    for x in (5,6,7,8,10,11):
         pin(s*x,1,-10.5,'z')
 for x in (-10,0,10):
     put(64681,white,x-.5,-1.7,-11,'Yxz')
@@ -385,7 +386,7 @@ put(61070,white,-22.5,-10.6,-.5,'XyZ')
 stage(111, 113, 'Pin the 7L foot to the side of the brick. Loop the 25 cm IR cable down the arm and plug it into input 4.|Fest 7L-foten på siden av klossen. Legg IR-kabelen på 25 cm langs armen til inngang 4.|Закрепите опору 7L сбоку блока. Проведите кабель ИК-датчика длиной 25 см вдоль стойки ко входу 4.|Befestige den 7L-Fuß seitlich am Stein. Führe das 25-cm-Kabel am Arm entlang zum Eingang 4.')
 beam(7,-27,0,1)
 put(32526,black,-28,0,2,'Yxz')
-for z in (-2,-1,0,2,4):
+for z in (-2,0,2,3,4):
     pin(-27.5,0,z)
 
 stage(114, 119, 'Cross the two bent arms at the two short axles. Stand the long beam upright. Join the medium panels, push the two white teeth onto the blue axle pins and fit the panel pair to the upright.|Kryss de bøyde armene ved de korte akslene. Reis den lange bjelken. Sett sammen panelene, skyv de hvite tennene på de blå akselpinnene og fest panelparet på stolpen.|Соедините изогнутые рычаги короткими осями. Поставьте длинную балку вертикально. Соедините панели, наденьте белые зубья на синие полуоси и закрепите панели на стойке.|Kreuze die Arme an den kurzen Achsen und richte den langen Träger auf. Verbinde die mittleren Verkleidungen, stecke die weißen Zähne auf die blauen Achsstifte und befestige das Paar an der Stütze.')
@@ -406,7 +407,7 @@ for s in (-1,1):
     pin(x,-8,4,'Z','32556a')
     pin(x,-7,4,'z')
     put(32291,red,x,-9,4,'zxy')
-    axle(3,x,-8,3,'z')
+    axle(3,-28,-8+s,3,'x')
 put(32271,black,-29,-9,3,'zxy')
 
 stage(120, 123, 'Fit the touch switch at the lower front, button exposed. Route a 25 cm cable to input 1. Close the foot with three 5L beams. Seat the assembly beside the brick and keep all three targets clear.|Fest trykksensoren lavt foran med knappen fri. Koble en 25 cm kabel til inngang 1. Lukk foten med tre 5L-bjelker. Sett enheten ved klossen og hold alle tre mål frie.|Установите датчик касания внизу спереди, оставив кнопку открытой. Подключите кабель 25 см ко входу 1. Замкните опору тремя балками 5L. Установите узел рядом с блоком. Не перекрывайте мишени.|Setze den Berührungssensor unten vorn mit freiem Taster ein. Schließe ihn mit 25 cm Kabel an Eingang 1 an. Schließe den Fuß mit drei 5L-Trägern. Montiere die Einheit neben dem Stein und halte alle drei Ziele frei.')
@@ -414,6 +415,6 @@ put(95648,white,-28,2,6,(-1,0,0,0,.8,.6,0,.6,-.8),0)
 put(32271,black,-29,2,-1,'Yxz')
 for z in (0,4):
     pin(-30,3,z,'Y',6558)
-    pin(-29.5,2,z)
+    pin(-29.5,2,1 if z==0 else 3)
 for y in (3,4,5):
     beam(5,-30,y,2,'z','y')

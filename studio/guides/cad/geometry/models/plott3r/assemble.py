@@ -10,8 +10,43 @@ sides = (-1, 1)
 beam = {2: 60483, 3: 32523, 5: 32316, 7: 32524, 9: 40490, 11: 32525, 13: 41239, 15: 32278}
 tan = 19
 
+checks = {
+    5: ("Bush depth is estimated. Look along the shafts. Both pairs of tyres should line up without touching the side rails.",
+        "Bøssingdybden er anslått. Se langs akslene. Begge dekkparene skal stå på linje uten å berøre sidebjelkene.",
+        "Глубина втулок приблизительна. Посмотрите вдоль осей. Обе пары шин должны стоять ровно и не задевать боковые балки.",
+        "Die Buchsentiefe ist geschätzt. Peile entlang der Achsen. Beide Reifenpaare sollen fluchten und die Seitenträger freilassen."),
+    8: ("Turn the middle gear gently. Both rollers should advance in the same direction. Check the inferred gear spacing if either roller binds.",
+        "Drei midtre tannhjul forsiktig. Begge rullene skal gå samme vei. Kontroller den anslåtte avstanden mellom hjulene hvis en rull går tregt.",
+        "Слегка поверните среднюю шестерню. Оба валика должны крутиться в одну сторону. При заедании проверьте расчётное расстояние между шестернями.",
+        "Drehe das mittlere Rad vorsichtig. Beide Walzen sollen gleichsinnig laufen. Prüfe den geschätzten Zahnradabstand, falls eine Walze klemmt."),
+    18: ("The lower pin positions are inferred. Check that the links clear the tyres. Gather six ball pins for the full build, including two for the carriage mechanism.",
+         "Plasseringen av de nedre pinnene er anslått. Sjekk at stagene går fri av dekkene. Finn fram seks kulepinner i alt, to av dem til vognmekanismen.",
+         "Положение нижних штифтов примерное. Убедитесь, что тяги не касаются шин. Для всей сборки нужно шесть шаровых штифтов, включая два для механизма каретки.",
+         "Die Lage der unteren Stifte ist geschätzt. Prüfe den Abstand der Stangen zu den Reifen. Lege insgesamt sechs Kugelstifte bereit, davon zwei für den Schlittenmechanismus."),
+    32: ("The outer gear depth is estimated. Align the teeth across their full width and keep the shaft clear of the leg.",
+         "Dybden på det ytre hjulet er anslått. Rett inn tennene over hele bredden og pass på at akselen går fri av benet.",
+         "Посадка наружной шестерни примерная. Совместите зубья по всей ширине и проверьте зазор между валом и ногой.",
+         "Die Tiefe des äußeren Rads ist geschätzt. Richte die Zähne über die ganze Breite aus und halte die Welle vom Bein frei."),
+    39: ("The crank angle is inferred. Before attaching the link, check that the crank can turn clear of the motor housing.",
+         "Vinkelen på sveiven er anslått. Før du fester staget, sjekk at sveiven kan rotere uten å berøre motorhuset.",
+         "Угол кривошипа примерный. Перед креплением тяги проверьте, что кривошип вращается, не касаясь корпуса мотора.",
+         "Die Kurbelstellung ist geschätzt. Prüfe vor dem Anbringen der Stange, ob die Kurbel am Motorgehäuse vorbeiläuft."),
+    46: ("The pivot spacing is estimated. Move both arms together and check that the guide stays square to the paper path.",
+         "Avstanden mellom leddene er anslått. Beveg armene sammen og se at føringen står vinkelrett på papirbanen.",
+         "Расстояние между шарнирами приблизительное. Переместите оба рычага вместе. Направляющая должна оставаться поперёк пути бумаги.",
+         "Der Gelenkabstand ist geschätzt. Bewege beide Arme zusammen und prüfe, ob die Führung quer zur Papierrichtung bleibt."),
+    50: ("The pen height is adjustable. With power off, pass a sheet over both rollers. Set the tip just against the paper. Check that the clamp clears the rails at both ends of travel.",
+         "Pennens høyde kan justeres. Slå av strømmen og før et ark over begge rullene. La spissen så vidt berøre papiret. Sjekk at klemmen går fri av skinnene i begge ender.",
+         "Высота маркера регулируется. При отключённом питании проведите лист поверх обоих валиков. Наконечник должен едва касаться бумаги. Проверьте зазоры зажима у обоих концов направляющих.",
+         "Die Stifthöhe ist einstellbar. Schiebe bei ausgeschaltetem Gerät Papier über beide Walzen. Die Spitze soll es gerade berühren. Prüfe an beiden Enden des Wegs den Abstand der Klemme zu den Schienen."),
+}
+
+
 def stage(start, stop, en, nb, ru, de, eye=None):
-    STEPS.append((start, stop, [en, nb, ru, de], rows.copy(), eye or EYE))
+    words = [en, nb, ru, de]
+    if start in checks:
+        words = [a + " " + b for a, b in zip(words, checks[start])]
+    STEPS.append((start, stop, words, rows.copy(), eye or EYE))
     rows.clear()
 
 
@@ -260,7 +295,7 @@ put(48989, grey, 240, -60, 40, 'yzx')
 pin(240, -70, 40, 'yxZ')
 bar(5, 260, -60, 40)
 for z in (0, 80):
-    pin(230, -60, z)
+    pin(270, -60, z)
 put(87083, dark, 180, -70, 0, 'Yxz')
 put(32498, black, 180, -40, 0, 'xZy')
 put(32269, black, 180, -80, 0, 'xZy')

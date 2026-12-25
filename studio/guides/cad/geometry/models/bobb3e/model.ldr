@@ -47,7 +47,7 @@
 1 0 -100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 1 -110 0 -200 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 5 | PDF 6-10 | Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub.
+0 // 5 | PDF 6-10 | Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub. Spacer depth is estimated. Spin both rims and check for rubbing on the outer rail.
 1 0 -100 0 -40 0 0 -1 0 1 0 1 0 0 32269.dat
 1 72 -145 0 -40 -1 0 0 0 1 0 0 0 -1 32209.dat
 1 0 -170 0 -40 0 0 -1 0 1 0 1 0 0 56145.dat
@@ -77,20 +77,20 @@
 1 0 -60 10 -220 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
 0 // 7 | PDF 12-12 | Build the red rear ladder on four short axles. Add the L supports with their tall arms up and pin the ladder into the first rail.
-1 4 0 0 -240 0 0 -1 0 1 0 1 0 0 32034.dat
-1 71 -40 0 -240 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 -80 0 -240 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 71 40 0 -240 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 80 0 -240 1 0 0 0 1 0 0 0 1 32054.dat
-1 4 0 0 -280 0 0 -1 0 1 0 1 0 0 32034.dat
-1 71 -40 0 -280 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 -80 0 -280 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 71 40 0 -280 1 0 0 0 1 0 0 0 1 4519.dat
-1 4 80 0 -280 1 0 0 0 1 0 0 0 1 32054.dat
-1 4 -40 0 -260 1 0 0 0 0 1 0 -1 0 32184.dat
-1 0 -80 -80 -280 0 1 0 0 0 1 1 0 0 32526.dat
-1 4 40 0 -260 1 0 0 0 0 1 0 -1 0 32184.dat
-1 0 80 -80 -280 0 1 0 0 0 1 1 0 0 32526.dat
+1 4 0 0 -260 0 0 -1 0 1 0 1 0 0 32034.dat
+1 71 -40 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -80 0 -260 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 71 40 0 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 80 0 -260 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 0 0 -300 0 0 -1 0 1 0 1 0 0 32034.dat
+1 71 -40 0 -300 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 -80 0 -300 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 71 40 0 -300 1 0 0 0 1 0 0 0 1 4519.dat
+1 4 80 0 -300 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -40 0 -280 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 -80 -80 -300 0 1 0 0 0 1 1 0 0 32526.dat
+1 4 40 0 -280 1 0 0 0 0 1 0 -1 0 32184.dat
+1 0 80 -80 -300 0 1 0 0 0 1 1 0 0 32526.dat
 0 STEP
 0 // 8 | PDF 13-13 | Start the left track with a 15-hole beam. Fit the stop axle and the 12-tooth gear at the front, teeth inboard.
 1 0 120 0 -140 0 1 0 -1 0 0 0 0 1 32278.dat
@@ -114,7 +114,7 @@
 1 0 100 0 -360 0 -1 0 -1 0 0 0 0 -1 32009.dat
 1 1 110 0 -200 -1 0 0 0 1 0 0 0 -1 43093.dat
 0 STEP
-0 // 10 | PDF 15-19 | Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub.
+0 // 10 | PDF 15-19 | Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub. Spacer depth is estimated. Spin both rims and check for rubbing on the outer rail.
 1 0 100 0 -40 0 0 1 0 1 0 -1 0 0 32269.dat
 1 72 145 0 -40 1 0 0 0 1 0 0 0 1 32209.dat
 1 0 170 0 -40 0 0 1 0 1 0 -1 0 0 56145.dat
@@ -143,7 +143,7 @@
 1 0 20 10 -220 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 60 10 -220 0 1 0 1 0 0 0 0 -1 2780.dat
 0 STEP
-0 // 12 | PDF 21-21 | Stretch one continuous belt over each pair of rims. Centre both runs between the rails.
+0 // 12 | PDF 21-21 | Stretch one continuous belt over each pair of rims. Centre both runs between the rails. The belt path is approximate. Roll each track by hand and check that the teeth stay centred on both rims.
 1 256 -175 0 -50 0 0 -1 0 1 0 1 0 0 53992k01.dat
 1 256 -175 0 -70 0 0 -1 0 1 0 1 0 0 53992k01.dat
 1 256 -175 0 -90 0 0 -1 0 1 0 1 0 0 53992k01.dat
@@ -217,7 +217,7 @@
 1 256 175 0 -40 0 0 -1 -0.866025 0.5 0 0.5 0.866025 0 53992k02.dat
 1 256 175 0 -40 0 0 -1 -0.5 0.866025 0 0.866025 0.5 0 53992k02.dat
 0 STEP
-0 // 13 | PDF 22-24 | Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright.
+0 // 13 | PDF 22-24 | Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
 1 0 -40 -120 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 -40 -180 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
 1 1 -40 -140 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
@@ -246,7 +246,7 @@
 1 0 -70 -100 -220 1 0 0 0 1 0 0 0 1 2780.dat
 1 28 -80 -120 -220 -1 0 0 0 1 0 0 0 -1 6587.dat
 0 STEP
-0 // 15 | PDF 28-30 | Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright.
+0 // 15 | PDF 28-30 | Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
 1 0 40 -120 -220 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 1 40 -180 -220 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 40 -140 -220 1 0 0 0 1 0 0 0 1 6558.dat
@@ -296,7 +296,7 @@
 1 71 140 -80 -280 0 0 -1 0 1 0 1 0 0 48989.dat
 1 15 160 -20 -280 0 1 0 0 0 -1 -1 0 0 64681.dat
 0 STEP
-0 // 19 | PDF 41-43 | In the long frame, slide the 7L axle through the sleeve and 36-tooth gear. Leave the red joiners outboard. Mesh the small tan bevel at right angles.
+0 // 19 | PDF 41-43 | In the long frame, slide the 7L axle through the sleeve and 36-tooth gear. Leave the red joiners outboard. Mesh the small tan bevel at right angles. The bevel depth is inferred. Turn the long axle gently and check that the small gear follows without skipping.
 1 71 0 -180 -220 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 64178.dat
 1 0 20 -180 -220 0 0 1 -0.447214 0.894427 0 -0.894427 -0.447214 0 32498.dat
 1 71 -10 -180 -220 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 75535.dat
@@ -305,18 +305,18 @@
 1 19 0 -144.222912 -148.445825 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 99008.dat
 1 4 -70 -180 -220 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 59443.dat
 1 0 -50 -162.111456 -184.222912 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 2780.dat
-1 0 -30 -144.222912 -148.445825 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 2780.dat
-1 1 -40 -135.27864 -130.557281 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 6558.dat
+1 0 -20 -139.750776 -139.501553 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 2780.dat
+1 1 -60 -135.27864 -130.557281 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 6558.dat
 1 4 70 -180 -220 0 0 1 -0.447214 0.894427 0 -0.894427 -0.447214 0 59443.dat
 1 0 50 -162.111456 -184.222912 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 2780.dat
-1 0 30 -144.222912 -148.445825 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 2780.dat
-1 1 40 -135.27864 -130.557281 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 6558.dat
+1 0 20 -139.750776 -139.501553 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 2780.dat
+1 1 60 -135.27864 -130.557281 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 6558.dat
 0 STEP
 0 // 20 | PDF 44-48 | Couple the medium motor to the tan axle. Secure it between two red 11-hole beams. Leave the paired blue panel pins pointing up.
 1 15 0 -139.750776 -139.501553 -1 0 0 0 -0.894427 0.447214 0 0.447214 0.894427 99455.dat
-1 4 -40 -162.111456 -139.501553 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 6536.dat
+1 4 -40 -162.111456 -139.501553 0 0 1 0.894427 0.447214 0 -0.447214 0.894427 0 6536.dat
 1 1 -40 -153.167184 -143.973689 0 1 0 -0.894427 0 0.447214 0.447214 0 0.894427 43093.dat
-1 4 -40 -144.222912 -148.445825 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 32054.dat
+1 4 -40 -153.167184 -121.613009 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 32054.dat
 1 4 -40 -117.390097 -94.780193 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 32184.dat
 1 1 -30 -135.27864 -85.835921 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 43093.dat
 1 1 -50 -99.501553 -103.724465 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 43093.dat
@@ -327,9 +327,9 @@
 1 1 -80 -126.334369 -90.308057 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 43093.dat
 1 4 -80 -99.501553 -59.003106 0 0 1 0.894427 0.447214 0 -0.447214 0.894427 0 6536.dat
 1 1 -80 -108.445825 -54.53097 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 43093.dat
-1 4 40 -162.111456 -139.501553 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 6536.dat
+1 4 40 -162.111456 -139.501553 0 0 1 0.894427 0.447214 0 -0.447214 0.894427 0 6536.dat
 1 1 40 -153.167184 -143.973689 0 1 0 -0.894427 0 0.447214 0.447214 0 0.894427 43093.dat
-1 4 40 -144.222912 -148.445825 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 32054.dat
+1 4 40 -153.167184 -121.613009 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 32054.dat
 1 4 40 -117.390097 -94.780193 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 32184.dat
 1 1 30 -135.27864 -85.835921 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 43093.dat
 1 1 50 -99.501553 -103.724465 -1 0 0 0 0.894427 -0.447214 0 -0.447214 -0.894427 43093.dat
@@ -369,7 +369,7 @@
 1 1 80 -86.085145 12.55107 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 43093.dat
 1 15 80 -81.613009 21.495342 0 1 0 0.447214 0 0.894427 0.894427 0 -0.447214 41669.dat
 0 STEP
-0 // 22 | PDF 56-61 | Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A.
+0 // 22 | PDF 56-61 | Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A. The bed angle is approximate. Both supports should line up without twisting the towers. Leave slack in the A and 4 leads.
 1 0 0 -278.386991 -282.609903 0 1 0 0.447214 0 0.894427 0.894427 0 -0.447214 32140.dat
 1 71 0 -278.386991 -282.609903 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 4519.dat
 1 1 0 -242.609903 -300.498447 1 0 0 0 0.894427 0.447214 0 -0.447214 0.894427 6558.dat
@@ -390,16 +390,16 @@
 1 0 100 -100 -60 0 1 0 0 0 1 1 0 0 60484.dat
 0 STEP
 0 // 23 | PDF 62-63 | Fit the two small mirrored fairings over the sensor. Keep both lenses clear.
-1 71 -40 -383.9294 -225.366563 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 63869.dat
-1 15 -40 -401.817943 -216.422291 0 -1 0 0.894427 0 0.447214 -0.447214 0 0.894427 61071.dat
+1 71 -40 -383.9294 -225.366563 0 -1 0 -0.447214 0 0.894427 -0.894427 0 -0.447214 63869.dat
+1 15 -60 -401.817943 -216.422291 0 -1 0 0.894427 0 0.447214 -0.447214 0 0.894427 61071.dat
 1 1 -40 -388.401536 -234.310835 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 43093.dat
-1 0 -40 -401.817943 -238.782971 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
-1 0 -40 -383.9294 -203.005883 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
-1 71 40 -383.9294 -225.366563 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 63869.dat
-1 15 40 -401.817943 -216.422291 0 1 0 -0.894427 0 0.447214 0.447214 0 0.894427 61070.dat
+1 0 -60 -401.817943 -238.782971 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
+1 0 -60 -383.9294 -203.005883 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
+1 71 40 -383.9294 -225.366563 0 1 0 0.447214 0 0.894427 0.894427 0 -0.447214 63869.dat
+1 15 60 -401.817943 -216.422291 0 1 0 -0.894427 0 0.447214 0.447214 0 0.894427 61070.dat
 1 1 40 -388.401536 -234.310835 0 0 -1 0.447214 0.894427 0 0.894427 -0.447214 0 43093.dat
-1 0 40 -401.817943 -238.782971 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
-1 0 40 -383.9294 -203.005883 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
+1 0 60 -401.817943 -238.782971 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
+1 0 60 -383.9294 -203.005883 0 1 0 0.894427 0 -0.447214 -0.447214 0 -0.894427 2780.dat
 0 STEP
 0 // 24 | PDF 64-65 | Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.
 1 0 100 -140 -60 0 1 0 -1 0 0 0 0 1 41239.dat
@@ -454,7 +454,7 @@
 1 0 70 -80 200 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 70 -80 220 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // 27 | PDF 70-72 | Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.
+0 // 27 | PDF 70-72 | Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints. The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.
 1 0 -100 -140 -60 0 1 0 -1 0 0 0 0 1 41239.dat
 1 0 -120 -140 -180 0 1 0 -1 0 0 0 0 1 32316.dat
 1 0 -110 -140 -180 1 0 0 0 1 0 0 0 1 2780.dat

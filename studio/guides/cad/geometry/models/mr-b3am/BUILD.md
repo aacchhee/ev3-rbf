@@ -380,6 +380,8 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 ![MR. B3AM · 25](steps/mr-b3am-25.png)
 
+![+ 25](steps/mr-b3am-25-detail.png)
+
 ## 26 / 31
 
 [PDF 76–77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_MR%20B3AM.pdf#page=76) · 1 × `32524:0` · 1 × `40490:0` · 1 × `41239:0` · 8 × `6558:1`

@@ -50,13 +50,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 5–7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=5) · 2 × `2780:0` · 1 × `32073:71` · 3 × `32184:4` · 1 × `32278:0` · 3 × `3713:4` · 6 × `43093:1` · 1 × `44294:71` · 2 × `44309:0` · 2 × `56145:0` · 1 × `59443:4`
 
-**EN** · Build the other rail without a gear. Fit the second twin roller in the far bearings. Leave the three drive ends on the same side.
+**EN** · Build the other rail without a gear. Fit the second twin roller in the far bearings. Leave the three drive ends on the same side. Bush depth is estimated. Look along the shafts. Both pairs of tyres should line up without touching the side rails.
 
-**NB** · Bygg den andre skinnen uten tannhjul. Monter det andre rulleparet i de siste lagrene. La de tre drivendene stikke ut på samme side.
+**NB** · Bygg den andre skinnen uten tannhjul. Monter det andre rulleparet i de siste lagrene. La de tre drivendene stikke ut på samme side. Bøssingdybden er anslått. Se langs akslene. Begge dekkparene skal stå på linje uten å berøre sidebjelkene.
 
-**RU** · Соберите вторую балку без шестерни. Установите вторую пару роликов в оставшиеся опоры. Все три приводных конца должны выходить с одной стороны.
+**RU** · Соберите вторую балку без шестерни. Установите вторую пару роликов в оставшиеся опоры. Все три приводных конца должны выходить с одной стороны. Глубина втулок приблизительна. Посмотрите вдоль осей. Обе пары шин должны стоять ровно и не задевать боковые балки.
 
-**DE** · Baue die zweite Schiene ohne Zahnrad. Setze die zweite Doppelwalze in die freien Lager. Alle drei Antriebsenden müssen auf derselben Seite liegen.
+**DE** · Baue die zweite Schiene ohne Zahnrad. Setze die zweite Doppelwalze in die freien Lager. Alle drei Antriebsenden müssen auf derselben Seite liegen. Die Buchsentiefe ist geschätzt. Peile entlang der Achsen. Beide Reifenpaare sollen fluchten und die Seitenträger freilassen.
 
 ![PLOTT3R · 3](steps/plott3r-03.png)
 
@@ -66,13 +66,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 8–10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=8) · 1 × `2780:0` · 3 × `32054:4` · 1 × `32316:0` · 2 × `32498:0` · 1 × `41239:0` · 2 × `64178:71`
 
-**EN** · Stand a long frame across each end. Mesh both 36-tooth gears with the centre pinion, then close the three axle ends with a 13-hole rail and add the short rear bracket.
+**EN** · Stand a long frame across each end. Mesh both 36-tooth gears with the centre pinion, then close the three axle ends with a 13-hole rail and add the short rear bracket. Turn the middle gear gently. Both rollers should advance in the same direction. Check the inferred gear spacing if either roller binds.
 
-**NB** · Sett en lang ramme på tvers i hver ende. La begge 36-tannshjulene gripe i midten. Lukk de tre akselendene med en 13-hullsskinne og fest den korte støtten bak.
+**NB** · Sett en lang ramme på tvers i hver ende. La begge 36-tannshjulene gripe i midten. Lukk de tre akselendene med en 13-hullsskinne og fest den korte støtten bak. Drei midtre tannhjul forsiktig. Begge rullene skal gå samme vei. Kontroller den anslåtte avstanden mellom hjulene hvis en rull går tregt.
 
-**RU** · Установите по длинной раме с обоих торцов. Введите обе шестерни на 36 зубьев в зацепление с центральной. Соедините концы осей балкой на 13 отверстий и установите заднюю опору.
+**RU** · Установите по длинной раме с обоих торцов. Введите обе шестерни на 36 зубьев в зацепление с центральной. Соедините концы осей балкой на 13 отверстий и установите заднюю опору. Слегка поверните среднюю шестерню. Оба валика должны крутиться в одну сторону. При заедании проверьте расчётное расстояние между шестернями.
 
-**DE** · Stelle an jedes Ende einen langen Querrahmen. Bringe beide 36er-Räder mit dem Mittelritzel in Eingriff. Verbinde die drei Achsenden mit einer 13er-Schiene und füge die kurze Stütze hinten an.
+**DE** · Stelle an jedes Ende einen langen Querrahmen. Bringe beide 36er-Räder mit dem Mittelritzel in Eingriff. Verbinde die drei Achsenden mit einer 13er-Schiene und füge die kurze Stütze hinten an. Drehe das mittlere Rad vorsichtig. Beide Walzen sollen gleichsinnig laufen. Prüfe den geschätzten Zahnradabstand, falls eine Walze klemmt.
 
 ![PLOTT3R · 4](steps/plott3r-04.png)
 
@@ -112,13 +112,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 18–21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=18) · 4 × `2780:0` · 2 × `32278:0` · 2 × `32293:0` · 4 × `6628:0`
 
-**EN** · Pin the two long rails across the top. Invert the bed and snap both links over the four ball studs beneath the roller shafts.
+**EN** · Pin the two long rails across the top. Invert the bed and snap both links over the four ball studs beneath the roller shafts. The lower pin positions are inferred. Check that the links clear the tyres. Gather six ball pins for the full build, including two for the carriage mechanism.
 
-**NB** · Fest de to lange skinnene øverst. Snu understellet og klikk de to stagene på de fire kulene under rulleakslene.
+**NB** · Fest de to lange skinnene øverst. Snu understellet og klikk de to stagene på de fire kulene under rulleakslene. Plasseringen av de nedre pinnene er anslått. Sjekk at stagene går fri av dekkene. Finn fram seks kulepinner i alt, to av dem til vognmekanismen.
 
-**RU** · Закрепите сверху две длинные направляющие. Переверните основание и защёлкните обе тяги на четырёх шаровых пальцах под осями роликов.
+**RU** · Закрепите сверху две длинные направляющие. Переверните основание и защёлкните обе тяги на четырёх шаровых пальцах под осями роликов. Положение нижних штифтов примерное. Убедитесь, что тяги не касаются шин. Для всей сборки нужно шесть шаровых штифтов, включая два для механизма каретки.
 
-**DE** · Befestige oben beide langen Schienen. Drehe das Gestell um und drücke beide Stangen auf die vier Kugelzapfen unter den Walzenachsen.
+**DE** · Befestige oben beide langen Schienen. Drehe das Gestell um und drücke beide Stangen auf die vier Kugelzapfen unter den Walzenachsen. Die Lage der unteren Stifte ist geschätzt. Prüfe den Abstand der Stangen zu den Reifen. Lege insgesamt sechs Kugelstifte bereit, davon zwei für den Schlittenmechanismus.
 
 ![PLOTT3R · 7](steps/plott3r-07.png)
 
@@ -188,13 +188,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 32–35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=32) · 4 × `2780:0` · 1 × `32034:4` · 1 × `32269:0` · 1 × `3673:71` · 1 × `40490:0` · 1 × `4519:71` · 2 × `48989:71` · 1 × `75535:71` · 2 × `87082:71` · 1 × `95658:15`
 
-**EN** · Assemble the other drive with its offset pin, sleeve and upright linkage. Fit the outer gear. Match both grey blocks to the opposite guide and close the drive side.
+**EN** · Assemble the other drive with its offset pin, sleeve and upright linkage. Fit the outer gear. Match both grey blocks to the opposite guide and close the drive side. The outer gear depth is estimated. Align the teeth across their full width and keep the shaft clear of the leg.
 
-**NB** · Bygg det andre drevet med forskjøvet pinne, hylse og loddrett stag. Sett på det ytre tannhjulet. Tilpass begge grå klossene til føringen på motsatt side.
+**NB** · Bygg det andre drevet med forskjøvet pinne, hylse og loddrett stag. Sett på det ytre tannhjulet. Tilpass begge grå klossene til føringen på motsatt side. Dybden på det ytre hjulet er anslått. Rett inn tennene over hele bredden og pass på at akselen går fri av benet.
 
-**RU** · Соберите второй привод со смещённым штифтом, втулкой и вертикальной тягой. Поставьте наружную шестерню. Совместите два серых блока с противоположной направляющей.
+**RU** · Соберите второй привод со смещённым штифтом, втулкой и вертикальной тягой. Поставьте наружную шестерню. Совместите два серых блока с противоположной направляющей. Посадка наружной шестерни примерная. Совместите зубья по всей ширине и проверьте зазор между валом и ногой.
 
-**DE** · Baue den anderen Antrieb mit versetztem Stift, Hülse und senkrechtem Gestänge. Montiere das äußere Zahnrad. Richte beide grauen Verbinder an der gegenüberliegenden Führung aus.
+**DE** · Baue den anderen Antrieb mit versetztem Stift, Hülse und senkrechtem Gestänge. Montiere das äußere Zahnrad. Richte beide grauen Verbinder an der gegenüberliegenden Führung aus. Die Tiefe des äußeren Rads ist geschätzt. Richte die Zähne über die ganze Breite aus und halte die Welle vom Bein frei.
 
 ![PLOTT3R · 12](steps/plott3r-12.png)
 
@@ -248,13 +248,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 39–42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=39) · 3 × `2780:0` · 1 × `32140:0` · 1 × `32269:0` · 1 × `32316:0` · 1 × `32498:0` · 1 × `48989:71` · 1 × `64179:71` · 1 × `6628:0` · 2 × `87083:72`
 
-**EN** · Stack the large and small gears on the upright stop axle with the crank on top. Fit the small frame below the motor and seat this unit between the red locking pins.
+**EN** · Stack the large and small gears on the upright stop axle with the crank on top. Fit the small frame below the motor and seat this unit between the red locking pins. The crank angle is inferred. Before attaching the link, check that the crank can turn clear of the motor housing.
 
-**NB** · Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene.
+**NB** · Tre stort og lite tannhjul på den loddrette stoppakselen med sveiven øverst. Fest den lille rammen under motoren og sett enheten mellom de røde låsepinnene. Vinkelen på sveiven er anslått. Før du fester staget, sjekk at sveiven kan rotere uten å berøre motorhuset.
 
-**RU** · Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами.
+**RU** · Наденьте большую и малую шестерни на вертикальную ось с упором, сверху поставьте кривошип. Установите малую раму снизу мотора и закрепите узел между красными фиксаторами. Угол кривошипа примерный. Перед креплением тяги проверьте, что кривошип вращается, не касаясь корпуса мотора.
 
-**DE** · Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte.
+**DE** · Setze das große und kleine Rad auf die senkrechte Anschlagachse und die Kurbel darüber. Füge den kleinen Rahmen unter dem Motor an und setze das Modul zwischen die roten Sicherungsstifte. Die Kurbelstellung ist geschätzt. Prüfe vor dem Anbringen der Stange, ob die Kurbel am Motorgehäuse vorbeiläuft.
 
 ![PLOTT3R · 16](steps/plott3r-16.png)
 
@@ -276,13 +276,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 46–48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=46) · 2 × `32009:0` · 2 × `32034:4` · 4 × `32073:71` · 2 × `3713:4` · 2 × `6536:4`
 
-**EN** · Join two pairs of 5L axles with straight red connectors. Keep the bent arms parallel and lock the lower pivot between the red bushes and end blocks.
+**EN** · Join two pairs of 5L axles with straight red connectors. Keep the bent arms parallel and lock the lower pivot between the red bushes and end blocks. The pivot spacing is estimated. Move both arms together and check that the guide stays square to the paper path.
 
-**NB** · Skjøt to par 5L-aksler med rette røde koblinger. Hold de bøyde armene parallelle og lås den nedre akselen mellom røde bøssinger og endestykker.
+**NB** · Skjøt to par 5L-aksler med rette røde koblinger. Hold de bøyde armene parallelle og lås den nedre akselen mellom røde bøssinger og endestykker. Avstanden mellom leddene er anslått. Beveg armene sammen og se at føringen står vinkelrett på papirbanen.
 
-**RU** · Соедините две пары осей 5L прямыми красными муфтами. Выставьте изогнутые рычаги параллельно и зафиксируйте нижнюю ось между красными втулками и концевыми блоками.
+**RU** · Соедините две пары осей 5L прямыми красными муфтами. Выставьте изогнутые рычаги параллельно и зафиксируйте нижнюю ось между красными втулками и концевыми блоками. Расстояние между шарнирами приблизительное. Переместите оба рычага вместе. Направляющая должна оставаться поперёк пути бумаги.
 
-**DE** · Verbinde zwei Paare von 5L-Achsen mit geraden roten Verbindern. Richte die Winkelarme parallel aus und sichere die untere Achse zwischen roten Buchsen und Endstücken.
+**DE** · Verbinde zwei Paare von 5L-Achsen mit geraden roten Verbindern. Richte die Winkelarme parallel aus und sichere die untere Achse zwischen roten Buchsen und Endstücken. Der Gelenkabstand ist geschätzt. Bewege beide Arme zusammen und prüfe, ob die Führung quer zur Papierrichtung bleibt.
 
 ![PLOTT3R · 18](steps/plott3r-18.png)
 
@@ -306,13 +306,13 @@ LEGO MINDSTORMS EV3 · 31313 · Ralph Hempel · [PDF](https://www.lego.com/cdn/p
 
 [PDF 50–52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BANNER%20PRINT3R.pdf#page=50) · 1 × `32005:0` · 2 × `32073:71` · 4 × `32184:4` · 4 × `41678:4` · 2 × `55013:72` · 1 × `6628:0` · 2 × `92907:71`
 
-**EN** · Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Insert a marker point down, place the carriage on the guides and clip its link to the crank.
+**EN** · Slide both stop axles through the split blocks. Close the upper clamp on its two short shafts. Insert a marker point down, place the carriage on the guides and clip its link to the crank. The pen height is adjustable. With power off, pass a sheet over both rollers. Set the tip just against the paper. Check that the clamp clears the rails at both ends of travel.
 
-**NB** · Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven.
+**NB** · Skyv begge stoppakslene gjennom de delte klossene. Lukk den øvre klemmen på de to korte akslene. Sett en tusj med spissen ned, plasser vognen på skinnene og klikk staget på sveiven. Pennens høyde kan justeres. Slå av strømmen og før et ark over begge rullene. La spissen så vidt berøre papiret. Sjekk at klemmen går fri av skinnene i begge ender.
 
-**RU** · Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе.
+**RU** · Вставьте обе оси с упором в разрезные блоки. Замкните верхний зажим на двух коротких осях. Вставьте маркер остриём вниз, поставьте каретку на направляющие и защёлкните тягу на кривошипе. Высота маркера регулируется. При отключённом питании проведите лист поверх обоих валиков. Наконечник должен едва касаться бумаги. Проверьте зазоры зажима у обоих концов направляющих.
 
-**DE** · Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel.
+**DE** · Schiebe beide Anschlagachsen durch die geteilten Blöcke. Schließe die obere Klemme auf den kurzen Achsen. Setze den Stift mit der Spitze nach unten ein, lege den Schlitten auf die Führungen und verbinde ihn mit der Kurbel. Die Stifthöhe ist einstellbar. Schiebe bei ausgeschaltetem Gerät Papier über beide Walzen. Die Spitze soll es gerade berühren. Prüfe an beiden Enden des Wegs den Abstand der Klemme zu den Schienen.
 
 ![PLOTT3R · 20](steps/plott3r-20.png)
 

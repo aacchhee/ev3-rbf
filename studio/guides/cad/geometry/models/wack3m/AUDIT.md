@@ -25,6 +25,8 @@ Use [the front](wack3m-reference.png), [rear](wack3m-rear.png) and [underside](w
 
 One parts discrepancy remains. The red straight No. 2 connector appears in the callouts on pp. 15, 18, 38, 47, 54, 79 and 82. The model includes seven. [BrickLink’s inventory for 31313-1](https://v2.bricklink.com/en-us/catalog/set/31313-1/inventory) lists six of 32034. Check the part variant and stock before building. The LDraw bill counts the brick and lid as one.
 
+The 3L axles on the two centre supports enter the bush ends of the red 32054 pins. See the inset on p. 41. A coarse check that treats a pin and its bush as three solid studs will report a shared cell at each of these two connections.
+
 ## Reproduce offline
 
 From the parent `models` directory, use the [pinned library and renderer instructions](../BONUS.md). Edit [assemble.py](assemble.py) to change the placements, captions and viewpoints.

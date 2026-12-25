@@ -80,13 +80,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 6–10](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=6) · 2 × `2780:0` · 2 × `32123b:14` · 1 × `32138:71` · 1 × `32209:72` · 1 × `32269:0` · 1 × `32278:0` · 1 × `32524:0` · 1 × `3706:0` · 1 × `48989:71` · 2 × `56145:0` · 1 × `6558:1`
 
-**EN** · Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub.
+**EN** · Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub. Spacer depth is estimated. Spin both rims and check for rubbing on the outer rail.
 
-**NB** · La 20-tannshjulet gripe inn to hull bak det lille hjulet. Monter felgene med gule halvbøssinger, grå avstandsstykker og ytre bjelke. Skyv inn på drivnavet.
+**NB** · La 20-tannshjulet gripe inn to hull bak det lille hjulet. Monter felgene med gule halvbøssinger, grå avstandsstykker og ytre bjelke. Skyv inn på drivnavet. Avstanden er anslått. Drei begge felgene og sjekk at de går fri av den ytre bjelken.
 
-**RU** · Установите шестерню на 20 зубьев через два шага от малой. Поставьте обода с жёлтыми полувтулками, серые распорки и наружную балку. Соедините с приводом.
+**RU** · Установите шестерню на 20 зубьев через два шага от малой. Поставьте обода с жёлтыми полувтулками, серые распорки и наружную балку. Соедините с приводом. Глубина установки втулок примерная. Прокрутите оба обода и проверьте зазор у наружной балки.
 
-**DE** · Setze das 20er-Zahnrad zwei Löcher hinter das Ritzel. Montiere beide Felgen mit gelben Halbbuchsen, graue Abstandhalter und den Außenträger. Schiebe die Einheit auf die Antriebsnabe.
+**DE** · Setze das 20er-Zahnrad zwei Löcher hinter das Ritzel. Montiere beide Felgen mit gelben Halbbuchsen, graue Abstandhalter und den Außenträger. Schiebe die Einheit auf die Antriebsnabe. Die Einstecktiefe ist geschätzt. Drehe beide Felgen und achte auf Abstand zum äußeren Träger.
 
 ![BOBB3E · 5](steps/bobb3e-05.png)
 
@@ -154,13 +154,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 15–19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=15) · 2 × `2780:0` · 2 × `32123b:14` · 1 × `32138:71` · 1 × `32209:72` · 1 × `32269:0` · 1 × `32278:0` · 1 × `32524:0` · 1 × `3706:0` · 1 × `48989:71` · 2 × `56145:0` · 1 × `6558:1`
 
-**EN** · Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub.
+**EN** · Mesh the 20-tooth gear two holes behind the pinion. Fit both rims with yellow half bushes, the grey spacers and outer rail. Slide onto the drive hub. Spacer depth is estimated. Spin both rims and check for rubbing on the outer rail.
 
-**NB** · La 20-tannshjulet gripe inn to hull bak det lille hjulet. Monter felgene med gule halvbøssinger, grå avstandsstykker og ytre bjelke. Skyv inn på drivnavet.
+**NB** · La 20-tannshjulet gripe inn to hull bak det lille hjulet. Monter felgene med gule halvbøssinger, grå avstandsstykker og ytre bjelke. Skyv inn på drivnavet. Avstanden er anslått. Drei begge felgene og sjekk at de går fri av den ytre bjelken.
 
-**RU** · Установите шестерню на 20 зубьев через два шага от малой. Поставьте обода с жёлтыми полувтулками, серые распорки и наружную балку. Соедините с приводом.
+**RU** · Установите шестерню на 20 зубьев через два шага от малой. Поставьте обода с жёлтыми полувтулками, серые распорки и наружную балку. Соедините с приводом. Глубина установки втулок примерная. Прокрутите оба обода и проверьте зазор у наружной балки.
 
-**DE** · Setze das 20er-Zahnrad zwei Löcher hinter das Ritzel. Montiere beide Felgen mit gelben Halbbuchsen, graue Abstandhalter und den Außenträger. Schiebe die Einheit auf die Antriebsnabe.
+**DE** · Setze das 20er-Zahnrad zwei Löcher hinter das Ritzel. Montiere beide Felgen mit gelben Halbbuchsen, graue Abstandhalter und den Außenträger. Schiebe die Einheit auf die Antriebsnabe. Die Einstecktiefe ist geschätzt. Drehe beide Felgen und achte auf Abstand zum äußeren Träger.
 
 ![BOBB3E · 10](steps/bobb3e-10.png)
 
@@ -182,13 +182,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 21](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=21) · 48 × `53992k01:256` · 24 × `53992k02:256`
 
-**EN** · Stretch one continuous belt over each pair of rims. Centre both runs between the rails.
+**EN** · Stretch one continuous belt over each pair of rims. Centre both runs between the rails. The belt path is approximate. Roll each track by hand and check that the teeth stay centred on both rims.
 
-**NB** · Tre ett sammenhengende belte rundt hvert felgpar. Sentrer beltene mellom skinnene.
+**NB** · Tre ett sammenhengende belte rundt hvert felgpar. Sentrer beltene mellom skinnene. Beltebanen er omtrentlig. Rull hvert belte for hånd og se at tennene holder seg midt på begge felgene.
 
-**RU** · Натяните на каждую пару ободов по одной цельной гусенице. Расположите их по центру между балками.
+**RU** · Натяните на каждую пару ободов по одной цельной гусенице. Расположите их по центру между балками. Положение ленты приблизительное. Прокрутите каждую гусеницу рукой. Зубцы должны оставаться по центру обоих ободов.
 
-**DE** · Ziehe je ein durchgehendes Band um jedes Felgenpaar. Richte beide Bänder mittig zwischen den Trägern aus.
+**DE** · Ziehe je ein durchgehendes Band um jedes Felgenpaar. Richte beide Bänder mittig zwischen den Trägern aus. Der Kettenverlauf ist geschätzt. Bewege beide Ketten von Hand und prüfe, ob die Zähne auf beiden Felgen mittig bleiben.
 
 ![BOBB3E · 12](steps/bobb3e-12.png)
 
@@ -198,13 +198,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 22–24](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=22) · 5 × `2780:0` · 1 × `32140:0` · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71` · 1 × `40490:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright.
+**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
 
-**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen.
+**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen. Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.
 
-**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями.
+**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями. Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.
 
-**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten.
+**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten. Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.
 
 ![BOBB3E · 13](steps/bobb3e-13.png)
 
@@ -226,13 +226,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 28–30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=28) · 5 × `2780:0` · 1 × `32140:0` · 2 × `32316:0` · 1 × `32526:0` · 1 × `3673:71` · 1 × `40490:0` · 1 × `43093:1` · 2 × `6558:1`
 
-**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright.
+**EN** · Build a tower around the 4 × 2 elbow. Fit a grey free pin at the middle of the vertical 5-hole beam and join both crosspieces to the 9-hole upright. The inner pin depth is inferred. Check that the grey pivot still turns after you press the beams together.
 
-**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen.
+**NB** · Bygg et tårn rundt 4 × 2-vinkelen. Sett en grå friksjonsfri pinne midt i den loddrette 5-hullsbjelken og fest tverrstykkene til 9-hullsstolpen. Dybden på den indre pinnen er anslått. Sjekk at den grå tappen fortsatt går rundt når bjelkene er klemt sammen.
 
-**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями.
+**RU** · Соберите стойку вокруг уголка 4 × 2. Вставьте серый гладкий штифт в середину вертикальной балки на 5 отверстий и закрепите обе поперечины на стойке с 9 отверстиями. Глубина внутреннего штифта приблизительна. Сжав балки, проверьте, что серый шарнир свободно вращается.
 
-**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten.
+**DE** · Baue einen Turm um den 4 × 2-Winkel. Setze den grauen leichtgängigen Stift mittig in den senkrechten 5er-Träger. Verbinde beide Querträger mit dem 9er-Pfosten. Die Tiefe des inneren Stifts ist geschätzt. Prüfe nach dem Zusammendrücken der Träger, ob sich der graue Drehstift noch bewegt.
 
 ![BOBB3E · 15](steps/bobb3e-15.png)
 
@@ -284,13 +284,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 41–43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=41) · 4 × `2780:0` · 1 × `32498:0` · 1 × `44294:71` · 2 × `59443:4` · 1 × `64178:71` · 2 × `6558:1` · 1 × `6589:19` · 1 × `75535:71` · 1 × `99008:19`
 
-**EN** · In the long frame, slide the 7L axle through the sleeve and 36-tooth gear. Leave the red joiners outboard. Mesh the small tan bevel at right angles.
+**EN** · In the long frame, slide the 7L axle through the sleeve and 36-tooth gear. Leave the red joiners outboard. Mesh the small tan bevel at right angles. The bevel depth is inferred. Turn the long axle gently and check that the small gear follows without skipping.
 
-**NB** · Skyv 7L-akselen gjennom hylsen og 36-tannshjulet i den lange rammen. La de røde skjøtene sitte utenpå. Sett det lille beige vinkelhjulet vinkelrett i inngrep.
+**NB** · Skyv 7L-akselen gjennom hylsen og 36-tannshjulet i den lange rammen. La de røde skjøtene sitte utenpå. Sett det lille beige vinkelhjulet vinkelrett i inngrep. Dybden på vinkelhjulet er anslått. Drei den lange akselen forsiktig og se at det lille hjulet følger uten å hoppe.
 
-**RU** · В длинной раме проденьте ось 7L через втулку и шестерню на 36 зубьев. Поставьте красные муфты снаружи. Введите малую бежевую шестерню в зацепление под прямым углом.
+**RU** · В длинной раме проденьте ось 7L через втулку и шестерню на 36 зубьев. Поставьте красные муфты снаружи. Введите малую бежевую шестерню в зацепление под прямым углом. Посадка конической шестерни примерная. Слегка поверните длинную ось. Малая шестерня должна вращаться без проскальзывания.
 
-**DE** · Schiebe im langen Rahmen die 7L-Achse durch die Hülse und das 36er-Zahnrad. Die roten Verbinder bleiben außen. Setze das kleine beige Kegelrad im rechten Winkel ein.
+**DE** · Schiebe im langen Rahmen die 7L-Achse durch die Hülse und das 36er-Zahnrad. Die roten Verbinder bleiben außen. Setze das kleine beige Kegelrad im rechten Winkel ein. Die Tiefe des Kegelrads ist geschätzt. Drehe die lange Achse vorsichtig und prüfe, ob das kleine Rad ohne Überspringen mitläuft.
 
 ![BOBB3E · 19](steps/bobb3e-19.png)
 
@@ -332,13 +332,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 56–61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=56) · 2 × `32073:71` · 1 × `32140:0` · 2 × `32271:0` · 2 × `3713:4` · 4 × `4519:71` · 2 × `60484:0` · 4 × `6558:1` · 1 × `95654:15`
 
-**EN** · Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A.
+**EN** · Trap the IR sensor between the bent arms, lenses forward. Pass two 5L axles through the red bushes. Set the bed between the towers and connect blue to 4, green to A. The bed angle is approximate. Both supports should line up without twisting the towers. Leave slack in the A and 4 leads.
 
-**NB** · Fest IR-sensoren mellom de bøyde armene med linsene fremover. Før to 5L-aksler gjennom de røde bøssingene. Legg enheten mellom tårnene og koble blå til 4, grønn til A.
+**NB** · Fest IR-sensoren mellom de bøyde armene med linsene fremover. Før to 5L-aksler gjennom de røde bøssingene. Legg enheten mellom tårnene og koble blå til 4, grønn til A. Vinkelen på rammen er anslått. Begge støttene skal passe uten å vri stolpene. La kablene til A og 4 ha litt slakk.
 
-**RU** · Закрепите ИК-датчик между изогнутыми балками линзами вперёд. Проденьте две оси 5L через красные втулки. Вставьте узел между стойками и подключите синий кабель к 4, зелёный к A.
+**RU** · Закрепите ИК-датчик между изогнутыми балками линзами вперёд. Проденьте две оси 5L через красные втулки. Вставьте узел между стойками и подключите синий кабель к 4, зелёный к A. Наклон рамы примерный. Обе опоры должны совместиться без перекоса стоек. Оставьте запас длины у кабелей A и 4.
 
-**DE** · Setze den IR-Sensor mit den Linsen nach vorn zwischen die Winkelträger. Führe zwei 5L-Achsen durch die roten Buchsen. Setze die Einheit zwischen die Türme und verbinde Blau mit 4, Grün mit A.
+**DE** · Setze den IR-Sensor mit den Linsen nach vorn zwischen die Winkelträger. Führe zwei 5L-Achsen durch die roten Buchsen. Setze die Einheit zwischen die Türme und verbinde Blau mit 4, Grün mit A. Die Neigung des Rahmens ist geschätzt. Beide Stützen sollen passen, ohne die Türme zu verdrehen. Lass den Kabeln A und 4 etwas Spiel.
 
 ![BOBB3E · 22](steps/bobb3e-22.png)
 
@@ -408,13 +408,13 @@ LEGO MINDSTORMS EV3 · 31313 · Kenneth Madsen · [PDF](https://www.lego.com/cdn
 
 [PDF 70–72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_BOBB3E.pdf#page=70) · 4 × `2780:0` · 1 × `32271:0` · 1 × `32316:0` · 2 × `41239:0`
 
-**EN** · Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints.
+**EN** · Set the lower 13-hole link on its free pin and the upper on the lift axle. Keep them parallel and fit the fork pivots without clamping the joints. The drawing shows one position. The travel limits are unknown. Move the empty forks slightly by hand. Both tines should rise together and stay clear of the tracks.
 
-**NB** · Sett det nedre 13-hullsstaget på den frie pinnen og det øvre på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem.
+**NB** · Sett det nedre 13-hullsstaget på den frie pinnen og det øvre på løfteakselen. Hold stagene parallelle og monter gaffelleddene uten å klemme dem. Tegningen viser én stilling. Endestillingene er ukjente. Løft den tomme gaffelen litt for hånd. Begge tennene skal stige sammen og gå fri av beltene.
 
-**RU** · Наденьте нижнюю тягу на 13 отверстий на гладкий штифт, верхнюю на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима.
+**RU** · Наденьте нижнюю тягу на 13 отверстий на гладкий штифт, верхнюю на ось подъёма. Сохраните параллельность и установите шарниры вил без зажима. Показано одно положение. Пределы хода неизвестны. Слегка приподнимите пустые вилы рукой. Оба зубца должны подниматься вместе, не задевая гусеницы.
 
-**DE** · Setze die untere 13er-Stange auf den freien Stift und die obere auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen.
+**DE** · Setze die untere 13er-Stange auf den freien Stift und die obere auf die Hubachse. Halte sie parallel und setze die Gabelgelenke ein, ohne sie einzuklemmen. Die Zeichnung zeigt eine Stellung. Die Endlagen sind unbekannt. Hebe die leere Gabel von Hand etwas an. Beide Zinken sollen zusammen steigen und die Ketten freilassen.
 
 ![BOBB3E · 27](steps/bobb3e-27.png)
 
