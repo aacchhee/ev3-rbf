@@ -12,6 +12,16 @@ A student can start with blocks on an Android tablet, convert the lesson to Pyth
 4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
 5. Use **Save .py** before switching lessons. **Open .py** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
 
+### Work across languages
+
+Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the toolbar or the compact Menu. The choice stays on the device. The left categories, block labels, menus, examples menu, simulation controls, warnings and app prompts change language. The program, variable names, student text, comments and Python keywords stay as written. File and permission dialogs use the operating system language. Low-level Python diagnostics can appear in English.
+
+For example, start with English blocks. Convert to Python, put `# min første lyd` above the first beep, select Русский and convert back to blocks. The start block should now read “когда программа запущена”. Save the file from Blocks, switch back to Python, select Deutsch and save again. The two files should match exactly.
+
+Studio writes a shared Python format in UTF-8 with LF line endings. Supported code is normalized on export. Comment text stays in the source. A comment can move if a statement is rewritten, removed or split across lines. An orphaned comment goes before the next surviving statement or at file end. Comments are visible in Python and need no extra project file.
+
+Try writing `import math`. A warning appears as you type, and conversion leaves your last valid workspace intact. Syntax mistakes and unsupported constructs have different warnings. You can still edit or save the source directly. Studio does not execute that text. Use VS Code for unrestricted Python and run only trusted files.
+
 ### Make things larger
 
 Use the **− 100% +** control for the whole editor. Tap the percentage to reset. The app remembers 100, 125, 150, 175, 200, 250 or 300 percent on this device. On a keyboard use **Ctrl +**, **Ctrl −**, or **Ctrl 0**. System file pickers and Bluetooth dialogs follow device accessibility settings.
@@ -85,7 +95,7 @@ The reference is the 2020 [EV3 Classroom Coding Blocks Visual Overview](https://
 
 Each program starts with one or more event stacks. Use **Events → when program starts** to anchor a new stack. Snap a rounded reporter into a value field. A loose block produces an error instead of disappearing. In My Blocks, separate input names with commas and use the corresponding variable reporter inside the definition. Names must be Python identifiers.
 
-Both views serialize to the same lesson. Use assignments, `+=`, `if`, `else`, `for _ in range(n)`, `while not` or `while True`. Multiple stacks use `with robot.start():` and other event methods. Calls to custom blocks use `robot.call`. The parser accepts the classroom subset and rejects other imports and unrelated statements. Formatting and comments can change after structural edits. Keep a copy of hand-written code. Advanced `@brick_lesson` and model programs still use the original library directly.
+Both views serialize to the same lesson. Use assignments, `+=`, `if`, `else`, `for _ in range(n)`, `while not` or `while True`. Multiple stacks use `with robot.start():` and other event methods. Calls to custom blocks use `robot.call`. The parser accepts the classroom subset and rejects other imports and unrelated statements. Advanced `@brick_lesson` and model programs still use the original library directly.
 
 The classroom steering block uses −100 for a left spin and +100 for a right spin. The existing Python method uses the opposite sign and twice the magnitude. A block with steering −25, speed 30 and two seconds exports as `robot.drive(2, speed=30, turn=50)`. Tests compare the compiled bytes against the original library.
 
@@ -98,6 +108,8 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 Events, open-ended motion, full display, lists, text, custom blocks, unbounded loops and other host-only behavior require the simulator in this draft. A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 400 blocks, 24 nested levels, 64 simultaneous stacks, 20,000 scheduled operations, 1,000 list entries and 500 displayed trace events. Do not retire Classroom on the basis of these offline checks.
 
 ## Building and reviewing
+
+The four [YAML files](studio/locales) share the sections `groups`, `blocks`, `choices` and `ui`. Keys are stable identifiers. Each block input appears once as `%1`, `%2`, etc. Translators may reorder these placeholders. The [build validator](studio/localize.cjs) checks the key sets and placeholder signatures against [catalog.py](studio/catalog.py) and the English interface strings, then packages local translations and Blockly's messages. To add another language, register its locale in the validator, supply the matching Blockly messages and YAML file, and extend the language tests.
 
 The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
 

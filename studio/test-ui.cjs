@@ -29,7 +29,7 @@ let browser, page, file;
     const req = JSON.parse(raw);
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
-    assert.ok(['init','convert','compile','simulate'].includes(req.method));
+    assert.ok(['init','check','convert','compile','simulate'].includes(req.method));
     return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
@@ -103,7 +103,7 @@ let browser, page, file;
   await page.fill('#code','import os');
   await click('convert');
   assert.equal(await page.inputValue('#code'),'import os');
-  assert.match(await status(),/no matching block/);
+  assert.match(await page.textContent('#warning'),/no matching block/);
   await page.fill('#code',initial.replace('523','600'));
   await click('convert');
   await click('simulate');
@@ -137,7 +137,55 @@ let browser, page, file;
   assert.match(await page.textContent('#events'),/smile/);
   await click('close');
   await page.screenshot({path:'phone.png'});
-  const count = await page.evaluate(async () => {
+  await page.setViewportSize({width:1360,height:840});
+  const language = async id => {
+    await reveal('language');
+    await page.selectOption('#language',id);
+    await done();
+    assert.equal(await page.getAttribute('html','lang'),id);
+  };
+  const asPython = async () => page.inputValue('#code');
+  await click('python');
+  const edited = '# Føler · Датчик · Gerät\n'+initial.replace('523, 0.15)','523, 0.15)  # пуск');
+  await page.fill('#code',edited);
+  await click('save');
+  assert.equal(file,edited);
+  await language('ru');
+  assert.equal(await asPython(),edited);
+  await click('blocks');
+  assert.match((await page.textContent('#canvas')).replaceAll('\u00a0',' '),/когда программа запущена/);
+  await click('save');
+  assert.equal(file,edited);
+  await page.screenshot({path:'russian.png'});
+  const target = {nb:'når programmet starter',de:'wenn das Programm startet',en:'when program starts'};
+  for (const id of ['nb','de','en']) {
+    await language(id);
+    assert.ok(((await page.textContent('#canvas')).replaceAll('\u00a0',' ')).includes(target[id]));
+    await click('save');
+    assert.equal(file,edited);
+  }
+  await page.evaluate(() => {
+    const volume = editor.workspace.getTopBlocks()[0].getNextBlock();
+    volume.getNextBlock().getInputTargetBlock('A0').setFieldValue(629,'VALUE');
+    volume.dispose(true);
+  });
+  await click('python');
+  assert.equal(await asPython(),edited.replace('523','629').replace('    robot.volume(20)\n',''));
+  const beforeError = await page.evaluate(() => editor.read());
+  const complex = '# keep\nimport math\nx = math.pi\n';
+  await page.fill('#code',complex);
+  await page.waitForSelector('#warning:not([hidden])');
+  await language('de');
+  await click('blocks');
+  assert.match(await page.textContent('#warning'),/nicht als Blöcke/);
+  assert.equal(await asPython(),complex);
+  assert.deepEqual(await page.evaluate(() => editor.read()),beforeError);
+  await click('save');
+  assert.equal(file,complex);
+  await page.fill('#code',initial);
+  await click('blocks');
+  assert.equal(await page.isVisible('#warning'),false);
+  const sweep = () => page.evaluate(async () => {
     const {blocks} = await send('init');
     const start = body => [{op:'start', args:[], body}];
     for (const [op, {kind,args}] of Object.entries(blocks)) {
@@ -155,7 +203,12 @@ let browser, page, file;
     for (const item of toolbox.getToolboxItems()) toolbox.setSelectedItem(item);
     return Object.keys(blocks).length;
   });
-  assert.ok(count >= 108);
+  let count = 0;
+  for (const id of ['nb','ru','de','en']) {
+    await language(id);
+    count += await sweep();
+  }
+  assert.equal(count,432);
   assert.deepEqual(errors,[]);
   console.log(count+' blocks round-tripped. Desktop, tablet and phone passed offline.');
 })().catch(async error => {

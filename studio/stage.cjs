@@ -14,7 +14,8 @@ if (!apache.includes('Apache License') || !apache.includes('END OF TERMS AND CON
   throw Error('Missing Apache licence');
 fs.writeFileSync(dist+'/Blockly-LICENSE.txt',
   'Blockly 12.3.1, https://github.com/google/blockly\n\n'+apache);
-for (const file of ['blockly_compressed.js', 'msg/en.js']) {
+require('./localize.cjs')(dist);
+for (const file of ['blockly_compressed.js']) {
   fs.copyFileSync(base + file, path.join(dist, path.basename(file)));
 }
 fs.cpSync(base+'media', dist+'/media', {recursive: true,

@@ -42,6 +42,15 @@ public final class OfflineTest {
             until(app, "document.getElementById('events').textContent.includes('784 Hz')");
             eval(app, "document.getElementById('compile').click()");
             until(app, "document.querySelector('footer').textContent.includes('84 bytes')");
+            String python = eval(app, "document.getElementById('code').value");
+            eval(app, "document.getElementById('language').value='ru';" +
+                    "document.getElementById('language').dispatchEvent(new Event('change'))");
+            until(app, "document.documentElement.lang === 'ru' && !busy");
+            eval(app, "document.getElementById('blocks').click()");
+            until(app, "document.getElementById('canvas').textContent.includes('запущена') && !busy");
+            eval(app, "document.getElementById('python').click()");
+            until(app, "!document.getElementById('code').hidden && !busy");
+            assertEquals(python, eval(app, "document.getElementById('code').value"));
         }
     }
 }

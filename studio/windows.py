@@ -12,7 +12,7 @@ from .api import respond
 def address(value):
     value = value.replace(":", "").replace("-", "").strip().upper()
     if not re.fullmatch(r"[0-9A-F]{12}", value):
-        raise ValueError("Use the 12 digits from Brick Info > ID")
+        raise ValueError("idHint")
     return ":".join(value[i:i + 2] for i in range(0, 12, 2))
 
 
@@ -24,7 +24,7 @@ class Bridge:
     def request(self, raw):
         try:
             if len(raw) > 120000:
-                raise ValueError("This lesson is too large")
+                raise ValueError("tooLarge")
             with self._lock:
                 return json.dumps(self._handle(json.loads(raw)), allow_nan=False)
         except Exception as error:
@@ -36,7 +36,7 @@ class Bridge:
             import webview
             paths = self._window.create_file_dialog(webview.FileDialog.OPEN, file_types=("Python (*.py)",))
             if not paths:
-                raise ValueError("Open cancelled")
+                raise ValueError("cancelled")
             with Path(paths[0]).open(encoding="utf-8-sig") as file:
                 return {"source": file.read(40001)}
         if method == "export":
@@ -44,11 +44,11 @@ class Bridge:
             path = self._window.create_file_dialog(
                 webview.FileDialog.SAVE, save_filename="my_lesson.py", file_types=("Python (*.py)",))
             if not path:
-                raise ValueError("Export cancelled")
+                raise ValueError("cancelled")
             path = Path(path if isinstance(path, str) else path[0])
             if path.suffix.lower() != ".py":
-                raise ValueError("Save your lesson with the .py extension")
-            path.write_text(req["source"], encoding="utf-8")
+                raise ValueError("file")
+            path.write_text(req["source"], encoding="utf-8", newline="\n")
             return {}
         if method not in ("connect", "play"):
             return respond(req)
@@ -58,9 +58,13 @@ class Bridge:
             req = {"method": "battery"}
         else:
             mac = self._device
-            if not mac or not self._window.create_confirmation_dialog(
-                    "Play on EV3?", f"Replace PyRBF/Lesson.rbf on {mac} and start it once?"):
-                raise ValueError("Playback cancelled")
+            if not mac:
+                raise ValueError("chooseFirst")
+            data = Path(__file__).resolve().parent / "dist" / "editor" / "ui.json"
+            labels = json.loads(data.read_text(encoding="utf-8"))[req.get("lang", "en")]
+            if not self._window.create_confirmation_dialog(
+                    labels["confirmPlay"].replace("{device}", mac), labels["overwrite"]):
+                raise ValueError("cancelled")
         with ev.FileSystem(protocol=ev.BLUETOOTH, host=mac) as brick:
             result = respond(req, brick)
         if method == "connect":

@@ -6,6 +6,7 @@ import math
 from textwrap import indent
 
 from .catalog import BLOCKS
+from .comments import preserve
 
 OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
        "less": "<", "equal": "==", "greater": ">", "and": "and", "or": "or"}
@@ -99,6 +100,9 @@ def validate(program):
 
 def render(b):
     if not isinstance(b, dict):
+        # Blockly serializes 1.0 as 1. Use the same spelling for a Python-first lesson.
+        if type(b) is float and b.is_integer():
+            return str(int(b))
         return repr(b)
     op = b["op"]
     a = [render(v) for v in b["args"]]
@@ -141,10 +145,18 @@ def suite(body):
     return indent("\n".join(map(render, body)) or "pass", "    ")
 
 
-def to_python(program):
+class SourceProgram(list):
+    """Keep source for comment transfer without adding it to the block payload."""
+    def __init__(self, stacks, source):
+        super().__init__(stacks)
+        self.source = source
+
+
+def to_python(program, previous=None):
     validate(program)
     body = program[0]["body"] if len(program) == 1 and program[0]["op"] == "start" else program
-    return HEAD + suite(body) + TAIL
+    generated = HEAD + suite(body) + TAIL
+    return preserve(previous if previous is not None else getattr(program, "source", ""), generated)
 
 
 def fail(n, reason):
@@ -302,4 +314,4 @@ def from_python(source):
             flat.append(n)
     if flat or not stacks:
         stacks.insert(0, node("start", body=statements(flat)))
-    return validate(stacks)
+    return SourceProgram(validate(stacks), source)

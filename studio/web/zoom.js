@@ -5,6 +5,7 @@ function installZoom(editor) {
   const workspace = editor.workspace, toolbox = workspace.getToolbox();
   let scale = 1, visible = true;
   const root = document.documentElement;
+  const listeners = new AbortController();
   function menu(open) {
     root.classList.toggle('expanded',open);
     $('menu').setAttribute('aria-expanded',String(open));
@@ -13,8 +14,8 @@ function installZoom(editor) {
   $('menu').onclick = () => menu(!root.classList.contains('expanded'));
   $('tools').addEventListener('click', e => {
     if (e.target.closest('button')) menu(false);
-  });
-  $('tools').addEventListener('change', () => menu(false));
+  }, listeners);
+  $('tools').addEventListener('change', () => menu(false), listeners);
   $('fewer').onclick = () => workspace.zoomCenter(-1);
   $('more').onclick = () => workspace.zoomCenter(1);
   $('fit').onclick = () => workspace.zoomToFit();
@@ -22,7 +23,7 @@ function installZoom(editor) {
   pan.oninput = () => { surface.scrollLeft = Number(pan.value); };
   surface.onscroll = () => { pan.value = String(surface.scrollLeft); };
   function sizeDrawer() {
-    if ($('canvas').hidden) return;
+    if (listeners.signal.aborted || $('canvas').hidden) return;
     const drawer = workspace.getFlyout();
     // A long block can be wider than the tablet. Keep its entire row reachable.
     const needed = drawer?.isVisible() ? toolbox.getWidth()+drawer.getWidth()+75 : 0;
@@ -57,7 +58,7 @@ function installZoom(editor) {
     $('smaller').disabled = scale === levels[0];
     $('larger').disabled = scale === levels.at(-1);
     $('scale').textContent = Math.round(scale*100)+'%';
-    $('scale').setAttribute('aria-label','App zoom '+$('scale').textContent+'. Reset to 100 percent');
+    $('scale').setAttribute('aria-label',t('appZoom')+' '+$('scale').textContent+'. '+t('resetZoom'));
     layout();
     const x = workspace.scrollX, y = workspace.scrollY;
     workspace.setScale(workspace.scale*factor);
@@ -86,8 +87,8 @@ function installZoom(editor) {
       if (event.key === '0') set(1);
       else step(event.key === '-' ? -1 : 1);
     }
-  });
-  window.addEventListener('resize',layout);
+  }, listeners);
+  window.addEventListener('resize',layout,listeners);
   workspace.addChangeListener(event => {
     if (event.type === Blockly.Events.TOOLBOX_ITEM_SELECT || event.type === Blockly.Events.VIEWPORT_CHANGE)
       requestAnimationFrame(sizeDrawer);
@@ -95,4 +96,5 @@ function installZoom(editor) {
   let saved;
   try { saved = Number(localStorage.getItem('app-zoom')); } catch {}
   set(levels.includes(saved) ? saved : 1);
+  return () => listeners.abort();
 }

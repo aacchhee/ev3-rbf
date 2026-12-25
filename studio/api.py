@@ -1,11 +1,13 @@
 """Small JSON boundary shared by both local views. Never interpret arbitrary Python."""
 
+import ast
 import json
+import re
 from hashlib import sha256
 
 from . import Lesson
 from .catalog import BLOCKS, GROUPS
-from .language import from_python, node
+from .language import from_python, node, to_python
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
                              node("wait", .1), node("beep", 784, .25)])]
@@ -21,6 +23,20 @@ def respond(request, brick=None):
     method = request["method"]
     if method == "init":
         return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS)
+    if method == "check":
+        try:
+            text = request["source"]
+            if len(text) > 40000:
+                raise ValueError("The editor accepts up to 40,000 characters")
+            ast.parse(text)
+            from_python(text)
+            return {"issue": None}
+        except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
+            syntax = isinstance(exc, SyntaxError)
+            line = re.match(r"Line (\d+)", str(exc))
+            return {"issue": dict(kind="syntax" if syntax else "unsupported",
+                                  line=exc.lineno if syntax else int(line[1]) if line else None,
+                                  message=str(exc))}
     if method == "battery":
         level = brick.battery.percentage
         if not 0 <= level <= 100:
@@ -28,7 +44,10 @@ def respond(request, brick=None):
         return {"battery": level}
     project = lesson(request)
     if method == "convert":
-        return dict(program=project.program, source=project.python())
+        previous = request.get("previous")
+        if previous:
+            from_python(previous)
+        return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
         return project.simulate(request.get("inputs"), request.get("seconds", 10))
     if method in ("compile", "play"):

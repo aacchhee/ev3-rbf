@@ -6,7 +6,8 @@
   <title>Brick Studio</title>
   <link rel="stylesheet" href="style.css">
   <script defer src="blockly_compressed.js"></script>
-  <script defer src="en.js"></script>
+  <script defer src="languages.js"></script>
+  <script defer src="locale.js"></script>
   <script defer src="blocks.js"></script>
   <script defer src="zoom.js"></script>
   <script defer src="editor.js"></script>
@@ -29,6 +30,7 @@
     <button id="simulate" aria-label="Simulate" class="go" disabled>▶<span> &nbsp; Simulate</span></button>
   </header>
   <nav id="tools" aria-label="Lesson tools">
+    <select id="language" aria-label="Language"></select>
     <div class="mode">
       <button id="blocks" aria-pressed="true">Blocks</button>
       <button id="python" aria-pressed="false">Python</button>
@@ -52,6 +54,7 @@
       <button id="more" aria-label="Zoom in blocks">+</button>
     </div>
   </nav>
+  <div id="warning" role="alert" hidden></div>
   <main>
     <section id="workbench">
       <div id="surface"><div id="canvas"></div></div>
@@ -73,7 +76,7 @@
         <label>Brick button <select id="button"></select></label>
         <label>Preview length (s) <input id="limit" type="number" value="10" min="1" max="60"></label>
       </details>
-      <div class="title"><h2>Run log</h2><span id="elapsed"></span></div>
+      <div class="title"><h2 id="logHeading">Run log</h2><span id="elapsed"></span></div>
       <div id="events">Press Simulate to try your lesson.</div>
       <div class="actions">
         <button id="compile">Check .rbf</button>

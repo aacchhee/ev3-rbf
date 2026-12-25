@@ -3,14 +3,14 @@ function createEditor(blocks, groups) {
   const B = Blockly;
   const isName = x => typeof x === 'string' && x.startsWith('@');
   const field = (x, name) => {
-    if (Array.isArray(x)) return {type:'field_dropdown', name, options:x.map(v => [v,v])};
+    if (Array.isArray(x)) return {type:'field_dropdown', name, options:x.map(v => [choice(v),v])};
     if (isName(x)) return {type:'field_input', name, text:x.slice(1)};
     return {type:'input_value', name};
   };
   const literal = {
     number: {type:'field_number', value:1},
     string: {type:'field_input', text:'Hello'},
-    boolean: {type:'field_dropdown', options:[['true','true'],['false','false']]}
+    boolean: {type:'field_dropdown', options:['true','false'].map(v => [choice(v),v])}
   };
   const definitions = Object.entries(literal).map(([type, spec]) => ({
     type:'lit_'+type, message0:'%1', args0:[{...spec, name:'VALUE'}],
@@ -20,7 +20,7 @@ function createEditor(blocks, groups) {
     kind:'category', name, colour, contents:[]
   }));
   for (const [op, spec] of Object.entries(blocks)) {
-    const {group, label, args, kind} = spec;
+    const {group, args, kind} = spec, label = pack().blocks[op];
     const def = {type:'ev_'+op, message0:label.replace(/%(?!\d)/g,'%%'),
       args0:Object.values(args).map((d,i) => field(d,'A'+i)), inputsInline:true, colour:groups[group]};
     if (['bool','value'].includes(kind)) def.output = kind === 'bool' ? 'Boolean' : null;
@@ -31,7 +31,7 @@ function createEditor(blocks, groups) {
         def.message1 = '%1';
         def.args1 = [{type:'input_statement', name:'BODY'}];
         if (kind === 'branch') {
-          def.message2 = 'else %1';
+          def.message2 = t('else')+' %1';
           def.args2 = [{type:'input_statement', name:'OTHER'}];
         }
       }
@@ -44,6 +44,8 @@ function createEditor(blocks, groups) {
   for (const key of Object.keys(literal)) {
     categories.find(c => c.name === 'Operators').contents.push({kind:'block', type:'lit_'+key});
   }
+  for (const group of categories) group.name = pack().groups[group.name];
+  for (const d of definitions) delete B.Blocks[d.type];
   B.defineBlocksWithJsonArray(definitions);
   const workspace = B.inject('canvas', {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
@@ -79,7 +81,7 @@ function createEditor(blocks, groups) {
     return out;
   }
   function decode(b) {
-    if (!b) throw Error('Fill the empty socket before continuing.');
+    if (!b) throw Error(t('socket'));
     if (b.type.startsWith('lit_')) {
       const v = b.getFieldValue('VALUE');
       if (b.type === 'lit_number') return Number(v);
@@ -118,7 +120,7 @@ function createEditor(blocks, groups) {
     read() {
       return workspace.getTopBlocks(true).map(b => {
         if (blocks[b.type.slice(3)]?.kind !== 'hat')
-          throw Error('Snap each loose block onto an event or a My Block definition.');
+          throw Error(t('loose'));
         return decode(b);
       });
     }

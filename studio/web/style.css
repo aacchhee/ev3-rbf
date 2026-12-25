@@ -122,3 +122,11 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .tiny footer { max-height:calc(16vh / var(--size)) }
 dialog { max-width:calc(94vw / var(--size)) }
 footer { max-height:calc(20vh / var(--size)) }
+#language { max-width:140px }
+#warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
+#warning details { margin:0; padding:3px 0; border:0 }
+#warning summary { font-size:inherit; color:inherit }
+aside .title,.actions,aside label { flex-wrap:wrap }
+aside label select { width:auto; max-width:100% }
+aside .actions button { white-space:normal; padding:6px; min-width:95px }
+html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }

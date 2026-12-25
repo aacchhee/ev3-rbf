@@ -37,10 +37,21 @@ public final class StudioActivity extends Activity {
     private volatile boolean closed;
     private int pending;
     private String exportText;
+    private JSONObject languages, labels;
 
     @Override @SuppressLint("SetJavaScriptEnabled")
     protected void onCreate(Bundle state) {
         super.onCreate(state);
+        try (var input = getAssets().open("ui.json")) {
+            var reader = new java.io.InputStreamReader(input, StandardCharsets.UTF_8);
+            StringBuilder json = new StringBuilder();
+            char[] buffer = new char[4096];
+            for (int n; (n = reader.read(buffer)) != -1;) json.append(buffer, 0, n);
+            languages = new JSONObject(json.toString());
+            labels = languages.getJSONObject("en");
+        } catch (Exception e) {
+            throw new IllegalStateException("Missing bundled languages", e);
+        }
         view = new WebView(this);
         view.setOnApplyWindowInsetsListener((v, insets) -> {
             v.setPadding(insets.getSystemWindowInsetLeft(), insets.getSystemWindowInsetTop(),
@@ -81,6 +92,7 @@ public final class StudioActivity extends Activity {
                 if (closed) return;
                 try {
                     JSONObject req = new JSONObject(raw);
+                    labels = languages.getJSONObject(req.optString("lang", "en"));
                     switch (req.getString("method")) {
                         case "connect":
                             if (Build.VERSION.SDK_INT >= 31 && checkSelfPermission(
@@ -91,16 +103,16 @@ public final class StudioActivity extends Activity {
                             break;
                         case "play":
                             if (selected == null) {
-                                fail(id, "Choose a paired brick first");
+                                fail(id, "chooseFirst");
                                 return;
                             }
                             BluetoothDevice device = selected;
                             new AlertDialog.Builder(StudioActivity.this)
-                                .setTitle("Play on " + device.getName() + "?")
-                                .setMessage("This replaces PyRBF/Lesson.rbf on the brick and starts it once.")
-                                .setNegativeButton("Cancel", (d, button) -> fail(id, "Cancelled"))
-                                .setOnCancelListener(d -> fail(id, "Cancelled"))
-                                .setPositiveButton("Play", (d, button) -> submit(id, raw, device)).show();
+                                .setTitle(labels.getString("confirmPlay").replace("{device}", String.valueOf(device.getName())))
+                                .setMessage(labels.getString("overwrite"))
+                                .setNegativeButton(labels.getString("cancel"), (d, button) -> fail(id, "cancelled"))
+                                .setOnCancelListener(d -> fail(id, "cancelled"))
+                                .setPositiveButton(labels.getString("play"), (d, button) -> submit(id, raw, device)).show();
                             break;
                         case "open":
                             pending = id;
@@ -116,7 +128,7 @@ public final class StudioActivity extends Activity {
                             break;
                         default: submit(id, raw, null);
                     }
-                } catch (Exception error) { fail(id, "Check Bluetooth access and the lesson"); }
+                } catch (Exception error) { fail(id, "problem"); }
             });
         }
     }
@@ -127,13 +139,13 @@ public final class StudioActivity extends Activity {
             var manager = getSystemService(BluetoothManager.class);
             var bt = manager == null ? null : manager.getAdapter();
             if (bt == null || !bt.isEnabled()) {
-                fail(id, "Enable Bluetooth, then pair the EV3 in Android Settings");
+                fail(id, "pairFirst");
                 return;
             }
             var devices = new ArrayList<>(bt.getBondedDevices());
             devices.removeIf(d -> d.getType() == BluetoothDevice.DEVICE_TYPE_LE);
             if (devices.isEmpty()) {
-                fail(id, "Pair your EV3 in Android Settings first");
+                fail(id, "pairFirst");
                 return;
             }
             String[] labels = new String[devices.size()];
@@ -141,24 +153,24 @@ public final class StudioActivity extends Activity {
                 var d = devices.get(i);
                 labels[i] = d.getName() + "   ·   " + d.getAddress().substring(12);
             }
-            new AlertDialog.Builder(this).setTitle("Choose your paired EV3")
+            new AlertDialog.Builder(this).setTitle(this.labels.optString("pair"))
                 .setItems(labels, (dialog, index) ->
                     submit(id, "{\"method\":\"battery\"}", devices.get(index)))
-                .setOnCancelListener(dialog -> fail(id, "Cancelled")).show();
-        } catch (SecurityException e) { fail(id, "Allow Nearby devices to connect"); }
+                .setOnCancelListener(dialog -> fail(id, "cancelled")).show();
+        } catch (SecurityException e) { fail(id, "allow"); }
     }
 
     @Override public void onRequestPermissionsResult(int code, String[] names, int[] grants) {
         super.onRequestPermissionsResult(code, names, grants);
         if (code == CONNECT && grants.length > 0 && grants[0] == PackageManager.PERMISSION_GRANTED) choose(pending);
-        else fail(pending, "Bluetooth permission declined. You can still simulate.");
+        else fail(pending, "allow");
     }
 
     @Override protected void onActivityResult(int code, int result, Intent data) {
         super.onActivityResult(code, result, data);
         if (code == OPEN) {
             if (result != RESULT_OK || data == null || data.getData() == null) {
-                fail(pending, "Open cancelled");
+                fail(pending, "cancelled");
                 return;
             }
             int id = pending;
@@ -173,20 +185,20 @@ public final class StudioActivity extends Activity {
                         if (source.length() > 40000) throw new IOException();
                     }
                     reply(id, "{\"source\":" + JSONObject.quote(source.toString()) + "}");
-                } catch (IOException | SecurityException e) { fail(id, "Choose a small Python lesson"); }
+                } catch (IOException | SecurityException e) { fail(id, "file"); }
             });
             return;
         }
         if (code != EXPORT) return;
         if (result != RESULT_OK || data == null || data.getData() == null || exportText == null) {
-            fail(pending, "Export cancelled");
+            fail(pending, "cancelled");
             return;
         }
         try (var stream = getContentResolver().openOutputStream(data.getData(), "wt")) {
             if (stream == null) throw new IOException();
             stream.write(exportText.getBytes(StandardCharsets.UTF_8));
             reply(pending, "{}");
-        } catch (IOException | SecurityException e) { fail(pending, "Could not save file"); }
+        } catch (IOException | SecurityException e) { fail(pending, "saveError"); }
         exportText = null;
     }
 
@@ -217,7 +229,7 @@ public final class StudioActivity extends Activity {
                 } finally { active = null; }
             } catch (Exception error) {
                 fail(id, device == null ? "Editor could not start: " + error.getMessage()
-                    : "Connection interrupted. Check the brick before trying again.");
+                    : "interrupted");
             }
         });
     }
