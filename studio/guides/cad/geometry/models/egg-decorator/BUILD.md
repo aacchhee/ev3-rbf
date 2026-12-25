@@ -1,6 +1,6 @@
 # Egg Decorator
 
-Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LDraw](model.ldr) · [× 164](INVENTORY.md) · [Notes](AUDIT.md)
+Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LDraw](model.ldr) · [× 184](INVENTORY.md) · [Notes](AUDIT.md)
 
 **EN** · Start with loose parts. Pale parts are already fitted. Check inferred joints before pressing pins home. No physical test.
 
@@ -14,7 +14,7 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 [↶ 180°](egg-decorator-rear-reference.png) · [↑](egg-decorator-underside-reference.png)
 
-## 1 / 18
+## 1 / 19
 
 [00:14–00:29](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=14s)
 
@@ -30,7 +30,7 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 ![Egg Decorator · 1](steps/egg-decorator-reference-01.png)
 
-## 2 / 18
+## 2 / 19
 
 [01:30](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=90s)
 
@@ -46,41 +46,41 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 ![Egg Decorator · 2](steps/egg-decorator-reference-02.png)
 
-## 3 / 18
+## 3 / 19
 
 [02:14–03:00](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=134s)
 
-**EN** · Press a 5L axle into the red hub. Slide on the black 36-tooth wheel, leaving two holes of space to the housing. Cap with a yellow half bush. Bring the rear pin into the right angle on EV3 and tie the left end to the other angle.
+**EN** · Put the black 36-tooth wheel on the upper 10L axle between the two white tips. Fit a rear bush. Pin the short black crank to a spoke one hole off centre and push its cross onto the same axle. Fit the frame to the two EV3 angles.
 
-**NB** · Sett en 5L-aksel i det røde navet. Skyv på svart tannhjul med 36 tenner med to hulls avstand til huset. Lås med gul halvbøssing. Fest bakre pinne i høyre vinkel på EV3 og fest venstre ende til den andre vinkelen.
+**NB** · Sett svart hjul med 36 tenner på øvre 10L-aksel mellom de hvite tuppene. Sett en bøssing bak. Fest kort svart sveiv til et eikehull ett hakk fra midten. Skyv krysset på samme aksel. Fest rammen til vinklene på EV3.
 
-**RU** · Вставьте ось 5L в красную ступицу. Наденьте чёрную шестерню на 36 зубьев с зазором в два отверстия до корпуса. Закрепите жёлтой полувтулкой. Задний штифт соедините с правым уголком EV3, левый край со вторым уголком.
+**RU** · Поставьте чёрное колесо на 36 зубьев на верхнюю ось 10L между белыми стойками. Сзади поставьте втулку. Закрепите короткий чёрный кривошип штифтом на спице в одном отверстии от центра. Наденьте крест на ту же ось. Соедините раму с уголками EV3.
 
-**DE** · 5L-Achse in die rote Nabe stecken. Schwarzes 36er-Rad mit zwei Löchern Abstand zum Gehäuse aufsetzen. Mit gelber Halbbuchse sichern. Hinteren Stift in den rechten EV3-Winkel stecken und linkes Ende am anderen Winkel befestigen.
+**DE** · Schwarzes 36er-Rad oben auf die 10L-Achse zwischen den weißen Spitzen stecken. Hinten Buchse ansetzen. Kurze schwarze Kurbel ein Loch neben der Nabe an die Speiche stecken und ihr Kreuz auf dieselbe Achse schieben. Rahmen mit beiden EV3-Winkeln verbinden.
 
-1 × `32073` (71) · 1 × `32498` (0) · 1 × `32123b` (14) · 1 × `2780` (0)
+1 × `3737` (0) · 1 × `32498` (0) · 1 × `3713` (4) · 1 × `60483` (0) · 2 × `2780` (0)
 
 ![Egg Decorator · 3](steps/egg-decorator-reference-03.png)
 
 ![Egg Decorator · 3 +](steps/egg-decorator-reference-03-detail.png)
 
-## 4 / 18
+## 4 / 19
 
-[03:25–04:30](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=205s)
+[03:31–04:30](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=211s)
 
-**EN** · Align the two upright tips above the hub. Pass the 10L axle from the rear through both middle round holes. Add a 12-tooth double bevel in line with the 36. Leave the front end for the arm. Roll the pair slowly to test the three-stud pitch.
+**EN** · Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the small gear gently. Three input teeth should move three large-wheel teeth, one third the angle.
 
-**NB** · Still de to tuppene rett over navet. Før 10L bakfra gjennom de to midtre runde hullene. Sett dobbelt konisk hjul med 12 tenner på linje med 36. La tuppen være fri for armen. Prøv tre hulls senteravstand sakte.
+**NB** · Tre grå 5L gjennom det svarte doble 12-tenners hjulet inn i det røde navet under. Sett på gul halvbøssing. Bruk tre hulls senteravstand. Drei det lille hjulet forsiktig. Tre tenner flytter også det store tre tenner, en tredel av vinkelen.
 
-**RU** · Выровняйте стойки над ступицей. Вставьте ось 10L сзади через средние круглые отверстия. Совместите двойную коническую шестерню на 12 зубьев с большой. Оставьте спереди место для рычага. Проверьте межосевое расстояние в три модуля.
+**RU** · Вставьте серую 5L через двойную шестерню на 12 зубьев в нижнюю красную ступицу. Добавьте жёлтую полувтулку. Между осями три модуля. Осторожно поверните малую шестерню на три зуба. Большая пройдёт три зуба, то есть втрое меньший угол.
 
-**DE** · Beide Spitzen über der Nabe ausrichten. 10L von hinten durch die mittleren Rundlöcher führen. 12er-Doppelkegelrad mit dem 36er bündig setzen. Vorn Platz für den Arm lassen. Drei Noppen Achsabstand langsam prüfen.
+**DE** · Grauen 5L durch das schwarze 12er-Doppelkegelrad unten in die rote Nabe stecken. Gelbe Halbbuchse aufsetzen. Drei Noppen Achsabstand prüfen. Das kleine Rad vorsichtig um drei Zähne drehen. Das große folgt um drei Zähne mit einem Drittel des Winkels.
 
-1 × `3737` (0) · 1 × `32270` (0) · 1 × `3713` (4)
+1 × `32073` (71) · 1 × `32270` (0) · 1 × `32123b` (14)
 
 ![Egg Decorator · 4](steps/egg-decorator-reference-04.png)
 
-## 5 / 18
+## 5 / 19
 
 [04:30–06:01](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=270s)
 
@@ -96,107 +96,121 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 ![Egg Decorator · 5](steps/egg-decorator-reference-05.png)
 
-## 6 / 18
+## 6 / 19
 
 [06:01](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=361s)
 
-**EN** · Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Add the lower crosspiece to the end of the sweep axle. Check both axes with the motors off.
+**EN** · Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
 
-**NB** · Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Sett tannsidene mot hverandre. Fest nedre tverrbjelke til svingakselen. Prøv begge aksler med motorene av.
+**NB** · Sett 3L-aksel og lyst konisk hjul på middels motor. Før en 5L på tvers med et tilsvarende hjul i rett vinkel. Sett tannsidene mot hverandre. Fest to svarte kryssblokker på nedre tverrbjelke. Koble de øvre kryssene til stolpene med blå akselpinner. Lås bjelken på svingakselen. Prøv begge aksler med motorene av.
 
-**RU** · На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Сведите зубцы. Соедините нижнюю поперечину с осью поворота. Проверьте обе оси без питания.
+**RU** · На средний мотор поставьте ось 3L и бежевую коническую шестерню. Спереди поперёк вставьте ось 5L со второй шестернёй под прямым углом. Сведите зубцы. На нижней поперечине закрепите два чёрных блока. Верхние кресты соедините со стойками синими штифтами. Зафиксируйте поперечину на оси поворота. Проверьте обе оси без питания.
 
-**DE** · 3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Zähne zueinander richten. Unteren Querbalken am Ende der Schwenkachse befestigen. Beide Achsen stromlos prüfen.
+**DE** · 3L-Achse und helles Kegelrad auf den mittleren Motor stecken. Vorn 5L quer mit dem zweiten Kegelrad im rechten Winkel einsetzen. Zähne zueinander richten. Zwei schwarze Kreuzverbinder an den unteren Querbalken stecken. Obere Kreuze mit blauen Achsstiften an den Pfosten befestigen. Querbalken mit der Schwenkachse verbinden. Beide Achsen stromlos prüfen.
 
-1 × `4519` (71) · 2 × `6589` (19) · 1 × `32073` (71) · 1 × `32524` (71) · 3 × `2780` (0) · 1 × `60483` (0)
+1 × `4519` (71) · 2 × `6589` (19) · 1 × `32073` (71) · 1 × `32524` (71) · 2 × `42003` (0) · 2 × `43093` (1) · 3 × `2780` (0) · 1 × `60483` (0)
 
 ![Egg Decorator · 6](steps/egg-decorator-reference-06.png)
 
-## 7 / 18
+## 7 / 19
 
 [06:48](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=408s)
 
-**EN** · Prepare the second large motor with its red hub facing right. At the upper tab insert two black pins, blue axle pin between them. Fit the black strip and outer 9L with the red foot. Build a white leg down from the lower row and bend its foot toward the hub.
+**EN** · Prepare the second large motor with its red hub facing right. At the upper tab insert a black pin and a long blue pin, blue axle pin between them. Fit the black strip and outer 9L with the red foot. Build a white leg down from the lower row and bend its foot toward the hub.
 
-**NB** · Vend det røde navet på den andre store motoren mot høyre. Sett to svarte pinner og blå akselpinne mellom dem i øvre flik. Fest den svarte listen og ytre 9L med rød fot. Bygg et hvitt ben fra nedre rad med foten mot navet.
+**NB** · Vend det røde navet på den andre store motoren mot høyre. Sett en svart og en lang blå pinne med blå akselpinne mellom dem i øvre flik. Fest den svarte listen og ytre 9L med rød fot. Bygg et hvitt ben fra nedre rad med foten mot navet.
 
-**RU** · Поверните ступицу второго большого мотора вправо. В верхнюю лапку вставьте два чёрных штифта и синий осевой между ними. Добавьте чёрную планку и наружную 9L с красной опорой. От нижнего ряда опустите белую ножку носком к ступице.
+**RU** · Поверните ступицу второго большого мотора вправо. В верхнюю лапку вставьте чёрный и длинный синий штифты, синий осевой между ними. Добавьте чёрную планку и наружную 9L с красной опорой. От нижнего ряда опустите белую ножку носком к ступице.
 
-**DE** · Zweite große Motornabe rechts ausrichten. In die obere Lasche zwei schwarze Stifte mit blauem Achsstift dazwischen stecken. Schwarze Leiste und äußeren 9L mit rotem Fuß ansetzen. Weißes Bein unten ansetzen, Fuß zur Nabe richten.
+**DE** · Zweite große Motornabe rechts ausrichten. In die obere Lasche einen schwarzen und einen langen blauen Stift mit blauem Achsstift dazwischen stecken. Schwarze Leiste und äußeren 9L mit rotem Fuß ansetzen. Weißes Bein unten ansetzen, Fuß zur Nabe richten.
 
 1 × `95658` (15) · 5 × `2780` (0) · 1 × `6558` (1) · 1 × `60483` (0) · 2 × `43093` (1) · 1 × `40490` (71) · 1 × `32140` (4) · 1 × `32523` (0) · 1 × `32526` (15)
 
 ![Egg Decorator · 7](steps/egg-decorator-reference-07.png)
 
-## 8 / 18
+## 8 / 19
 
 [07:31](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=451s)
 
-**EN** · Lay the two 15L rails parallel, holes up and three empty rows between. Put a flat 5×7 frame across the left end. Pin both edges into holes 1, 3, 5 and 7 from the left. Lay a third white rail back from the motor foot and tie it to the frame.
+**EN** · Lay the white 15L rails parallel with one empty row between them. Pin the flat 5×7 frame into holes 1 and 5 from the left. Set the third rail on edge beside the motor foot. Join it to the frame with two 7L axles, spacing each shaft with three bushes.
 
-**NB** · Legg to 15L parallelt med hullene opp og tre tomme rader mellom. Sett en flat 5×7-ramme til venstre. Fest begge sider i hull 1, 3, 5 og 7 fra venstre. Legg en tredje hvit skinne bakover fra motorfoten og fest den til rammen.
+**NB** · Legg hvite 15L parallelt med én tom rad imellom. Fest en flat 5×7-ramme i hull 1 og 5 fra venstre. Reis den tredje skinnen på kant ved motorfoten. Fest den til rammen med to 7L-aksler og tre bøssinger mellom delene på hver aksel.
 
-**RU** · Положите две 15L отверстиями вверх с тремя свободными рядами между ними. Слева положите раму 5×7. Закрепите края в отверстиях 1, 3, 5 и 7 слева. От ножки мотора пустите назад третью белую балку и соедините с рамой.
+**RU** · Положите белые 15L параллельно с зазором в один ряд. Плашмя прикрепите раму 5×7 в первое и пятое отверстия слева. Рядом с ножкой мотора поставьте третью рейку на ребро. Соедините её с рамой двумя осями 7L с тремя втулками на каждой.
 
-**DE** · Zwei 15L mit Löchern nach oben parallel legen, drei Reihen frei lassen. Links flachen 5×7-Rahmen auflegen. Beide Seiten in Loch 1, 3, 5 und 7 von links befestigen. Dritte weiße Schiene vom Motorfuß nach hinten führen und am Rahmen befestigen.
+**DE** · Weiße 15L parallel mit einer freien Reihe dazwischen auslegen. Flachen 5×7-Rahmen in Loch 1 und 5 von links anstecken. Dritte Schiene hochkant an den Motorfuß stellen. Zwei 7L-Achsen mit je drei Buchsen Abstand zum Rahmen durchstecken.
 
-1 × `64179` (71) · 3 × `32278` (15) · 10 × `2780` (0) · 1 × `60483` (0) · 1 × `43093` (1)
+1 × `64179` (71) · 3 × `32278` (15) · 5 × `2780` (0) · 2 × `44294` (71) · 10 × `3713` (4)
 
 ![Egg Decorator · 8](steps/egg-decorator-reference-08.png)
 
-![Egg Decorator · 8 +](steps/egg-decorator-reference-08-detail.png)
-
-## 9 / 18
+## 9 / 19
 
 [08:24](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=504s)
 
-**EN** · Stand another 5×7 frame on its short edge. Fit a grey T halfway up, tail toward the centre. Stand a yellow 3L inside the rear edge. Keep the middle hole open for the spindle.
+**EN** · Stand the two 5×7 frames seven holes high with a one-stud gap. Face the vertical rows toward you. Test a straight axle through both front rows at the third hole from the top. Remove it. Reserve the next-to-bottom hole in the right frame for the gear shaft.
 
-**NB** · Reis neste 5×7 på kortsiden. Sett en grå T midt på med skaftet innover. Sett gul 3L loddrett ved bakkanten. Hold midthullet åpent for spindelen.
+**NB** · Sett to 5×7-rammer sju hull høyt med ett hulls mellomrom. Vend de loddrette radene mot deg. Prøv en rett aksel gjennom begge fremre rader i tredje hull ovenfra. Ta den ut. Hold nest nederste hull i høyre ramme ledig til tannhjulsakselen.
 
-**RU** · Поставьте следующую 5×7 на узкий край. Посередине поставьте серую Т-балку ножкой внутрь. У заднего края вертикально поставьте жёлтую 3L. Оставьте центральное отверстие для шпинделя.
+**RU** · Поставьте две рамы 5×7 высотой в семь отверстий с зазором в один модуль. Выведите вертикальные ряды вперёд. Проверьте прямой осью третье отверстие сверху в обоих передних рядах. Выньте её. Предпоследнее отверстие снизу справа оставьте для вала шестерни.
 
-**DE** · Nächsten 5×7 auf seine kurze Seite stellen. Graues T auf halber Höhe mit Fuß nach innen einsetzen. Gelben 3L hinten hochkant stellen. Mittelloch für die Spindel frei halten.
+**DE** · Zwei 5×7-Rahmen sieben Löcher hoch mit einer Noppe Abstand aufstellen. Senkrechte Reihen nach vorn richten. Eine gerade Achse probeweise durchs dritte Loch von oben in beiden vorderen Reihen schieben. Entfernen und rechts das zweite Loch von unten für die Zahnradachse freihalten.
 
-1 × `64179` (71) · 1 × `60484` (71) · 1 × `32523` (14) · 4 × `6558` (1)
+2 × `64179` (71)
 
 ![Egg Decorator · 9](steps/egg-decorator-reference-09.png)
 
-## 10 / 18
+## 10 / 19
 
 [09:01](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=541s)
 
-**EN** · Close the sandwich with the other frame. Bridge the tops and bottoms with red 3L ties in the first holes either side of centre. Press the four short pins in from each side. Test that the two frames stand parallel.
+**EN** · Bridge the frames with two red 3L bars on top, a hole in from each edge. Pin the grey 5L crosspiece between the feet from below. Join the black block at the front, its cross on the left. Leave the four outer foot holes free for the rails.
 
-**NB** · Lukk med siste ramme. Forbind oppe og nede med røde 3L i første hull på hver side av midten. Trykk inn fire korte pinner fra hver side. Kontroller at rammene står parallelt.
+**NB** · Forbind rammene med to røde 3L oppe, ett hull innenfor hver kant. Fest grå 5L mellom føttene nedenfra. Koble på den svarte blokken foran med krysset til venstre. La fire ytre hull i føttene stå åpne til skinnene.
 
-**RU** · Закройте второй рамой. Соедините верх и низ красными 3L по обе стороны от центра. Вставьте по четыре коротких штифта с каждой стороны. Проверьте параллельность рам.
+**RU** · Соедините рамы сверху двумя красными 3L, отступив по отверстию от каждого края. Снизу между опорами поставьте серую 5L поперёк. Спереди присоедините чёрный блок крестом влево. Оставьте четыре крайних отверстия опор под рейки.
 
-**DE** · Zweiten Rahmen aufsetzen. Oben und unten rote 3L im ersten Loch beiderseits der Mitte ansetzen. Je vier kurze Stifte eindrücken. Rahmen auf parallelen Stand prüfen.
+**DE** · Rahmen oben mit zwei roten 3L eine Reihe vom jeweiligen Rand verbinden. Grauen 5L quer zwischen den Füßen von unten ansetzen. Schwarzen Block vorne mit Kreuz links anstecken. Vier äußere Fußlöcher für die Schienen freihalten.
 
-1 × `64179` (71) · 4 × `32523` (4) · 8 × `2780` (0)
+2 × `32523` (4) · 5 × `2780` (0) · 1 × `32316` (71) · 1 × `42003` (0)
 
 ![Egg Decorator · 10](steps/egg-decorator-reference-10.png)
 
-![Egg Decorator · 10 +](steps/egg-decorator-reference-10-detail.png)
+## 11 / 19
 
-## 11 / 18
+[09:24–10:08](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=564s)
 
-[10:32](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=632s)
+**EN** · Anchor the upper grey elbow with a blue axle pin and the lower with a red 2L axle. Thread a 7L vertically through upper eye, half bush, worm, half bush and lower eye. Seat the black knob. Pass an 8L through the 24-tooth gear, bush and right frame. Leave its rear end open.
 
-**EN** · Build the adjuster at the front. Thread a yellow half bush, worm and half bush between two supports on the 7L vertical axle. Top with a black knob. Put the 24-tooth wheel on the transverse axle two studs to its right. Turn the knob gently.
+**NB** · Fest øvre grå vinkel med blå akselpinne, nedre med rød 2L. Før en 7L loddrett gjennom øvre øye, halvbøssing, snekkeskrue, halvbøssing og nedre øye. Sett på svart ratt. Tre 8L gjennom 24-tenners hjul, bøssing og høyre ramme. La bakenden stå fri.
 
-**NB** · Bygg justeringen foran. Tre gul halvbøssing, snekkeskrue og halvbøssing mellom to støtter på en loddrett 7L. Sett svart ratt øverst. Sett hjul med 24 tenner på tverrakselen to hull mot høyre. Drei forsiktig.
+**RU** · Верхний уголок закрепите синим осевым штифтом, нижний красной осью 2L. Сверху на 7L наденьте верхнюю опору, полувтулку, червяк, полувтулку и нижнюю опору. Поставьте ручку. Пропустите 8L через колесо на 24 зуба, втулку и правую раму. Сзади оставьте место.
 
-**RU** · Спереди соберите регулятор. На вертикальную ось 7L между опорами наденьте жёлтую полувтулку, червяк и полувтулку. Сверху закрепите чёрную ручку. Два модуля правее поставьте колесо на 24 зуба. Осторожно поверните ручку.
+**DE** · Oberen Winkel mit blauem Achsstift, unteren mit roter 2L-Achse befestigen. Auf 7L von oben Auge, Halbbuchse, Schnecke, Halbbuchse und unteres Auge auffädeln. Knopf aufsetzen. 8L durch 24er-Rad, Buchse und rechten Rahmen führen. Hinteres Ende frei lassen.
 
-**DE** · Versteller vorne bauen. Gelbe Halbbuchse, Schnecke und Halbbuchse auf senkrechter 7L zwischen zwei Stützen einfädeln. Schwarzen Knopf oben aufsetzen. 24er-Rad zwei Noppen rechts auf die Querachse setzen. Vorsichtig drehen.
-
-2 × `60483` (0) · 2 × `43093` (1) · 1 × `44294` (71) · 1 × `4716` (71) · 2 × `32123b` (14) · 1 × `32072` (0) · 1 × `3648b` (72) · 1 × `4519` (71)
+2 × `32013` (71) · 1 × `43093` (1) · 1 × `32062` (4) · 1 × `44294` (71) · 1 × `4716` (71) · 2 × `32123b` (14) · 1 × `32072` (0) · 1 × `3648b` (72) · 1 × `3707` (0) · 1 × `3713` (4)
 
 ![Egg Decorator · 11](steps/egg-decorator-reference-11.png)
 
-## 12 / 18
+![Egg Decorator · 11 +](steps/egg-decorator-reference-11-detail.png)
+
+## 12 / 19
+
+[10:28–11:18](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=628s)
+
+**EN** · Fit the white 3×5 arm behind the front wall. Key a black 2L to the shaft and pin its other hole to the white arm. Add the red upright on the front face with pins at its ends. Put a bush on either side of the rear wall. Turn the knob one turn toward opening. Keep the arm free.
+
+**NB** · Sett hvit 3×5 bak frontveggen. Tre svart 2L på akselen og fest det andre hullet til den hvite armen. Fest rød stolpe foran med pinner i endene. Sett bøssinger på hver side av bakveggen. Drei rattet én omdreining i åpningsretningen. Armen skal gå fritt.
+
+**RU** · Поставьте белый рычаг 3×5 за передней стенкой. Наденьте чёрную 2L крестом на вал, второе отверстие соедините с рычагом. Спереди закрепите красную стойку штифтами по концам. Поставьте втулки по обе стороны задней стенки. Откройте на оборот ручки и проверьте ход.
+
+**DE** · Weißen 3×5-Arm hinter die Vorderwand setzen. Schwarzen 2L mit Kreuz auf die Welle stecken und das zweite Loch mit dem Arm verbinden. Rote Strebe vorne an beiden Enden anstecken. Hinterwand beidseitig mit Buchsen sichern. Zum Öffnen den Knopf einmal drehen. Freigang prüfen.
+
+1 × `32526` (15) · 1 × `60483` (0) · 3 × `2780` (0) · 1 × `32523` (4) · 2 × `3713` (4)
+
+![Egg Decorator · 12](steps/egg-decorator-reference-12.png)
+
+## 13 / 19
 
 [11:33](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=693s)
 
@@ -210,9 +224,9 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 1 × `3649` (71) · 1 × `3706` (0) · 8 × `43093` (1)
 
-![Egg Decorator · 12](steps/egg-decorator-reference-12.png)
+![Egg Decorator · 13](steps/egg-decorator-reference-13.png)
 
-## 13 / 18
+## 14 / 19
 
 [12:02](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=722s)
 
@@ -226,86 +240,86 @@ Filipp Sudanov · [Original](https://www.youtube.com/watch?v=1yc62Ku6-4I) · [LD
 
 8 × `32123b` (14) · 4 × `45590` (0)
 
-![Egg Decorator · 13](steps/egg-decorator-reference-13.png)
-
-## 14 / 18
-
-[12:59](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=779s)
-
-**EN** · On the other 40-tooth wheel place four tan pins a quarter turn apart, their crosses toward the cup. Run the long axle through the centre. Fit the grey sleeve and red joiner behind the wheel. Leave the right end free to enter the tower.
-
-**NB** · Sett fire lyse pinner en kvart omdreining fra hverandre på det andre hjulet med 40 tenner. Vend kryssene mot skålen. Før lang aksel gjennom midten. Sett grå hylse og rød skjøt bak. La høyre ende være fri til tårnet.
-
-**RU** · На второе колесо поставьте четыре бежевых штифта через четверть оборота крестами к чашке. Вставьте длинную ось. Сзади наденьте серую втулку и красную муфту. Оставьте правый конец свободным для установки в башню.
-
-**DE** · Auf dem anderen 40er-Rad vier beige Stifte im Viertelkreisabstand setzen, Kreuze zur Schale. Lange Achse durch die Mitte führen. Graue Hülse und roten Verbinder dahinter setzen. Rechtes Ende für den Turm frei lassen.
-
-1 × `3649` (71) · 4 × `3749` (19) · 1 × `3705` (0) · 1 × `62462` (71) · 1 × `59443` (4)
-
 ![Egg Decorator · 14](steps/egg-decorator-reference-14.png)
 
-## 15 / 18
+## 15 / 19
 
-[13:20](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=800s)
+[12:52–12:59](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=772s)
 
-**EN** · Slide the tower onto the ends of the rails. Insert the right spindle through the bearing and couple it to the red sleeve. Fit a stop outside. Push the left jaw into the large motor. Join the bed behind the jaws to the EV3 base. Sight along both centres.
+**EN** · Set four tan axle pins a quarter turn apart with crosses to the egg. Fit the blue cross into the central axle hole. Join its round end and the round end of a fifth tan pin in the grey sleeve. Couple the exposed cross to the grey 7L with the red joiner.
 
-**NB** · Skyv tårnet på skinneendene. Før høyre spindel gjennom lageret inn i den røde skjøten. Sett en stopp ytterst. Fest venstre skål i stor motor. Koble rammen bak skålene til EV3-foten. Sikt langs de to sentrene.
+**NB** · Sett fire lyse akselpinner en kvart omdreining fra hverandre med kryssene mot egget. Sett det blå krysset i midthullet. Skjøt den runde enden og den runde enden av en femte lys pinne i grå hylse. Koble det frie krysset til grå 7L med rød skjøt.
 
-**RU** · Сдвиньте башню на концы направляющих. Вставьте правую ось через опору в красную муфту. Снаружи поставьте стопор. Соедините левую чашку с мотором. За чашками соедините основание с EV3. Проверьте соосность.
+**RU** · Поставьте четыре бежевых осевых штифта через четверть оборота крестами к яйцу. Вставьте синий крест в центр. Круглые концы синего и пятого бежевого штифтов соедините серой муфтой. Свободный крест соедините красной муфтой с серой осью 7L.
 
-**DE** · Turm auf die Schienenenden schieben. Rechte Spindel durchs Lager in die rote Hülse führen und außen sichern. Linke Schale in den Motor schieben. Bett hinter den Schalen mit der EV3-Basis verbinden. Flucht prüfen.
+**DE** · Vier beige Achsstifte im Viertelkreisabstand mit Kreuzen zum Ei setzen. Blaues Kreuz mittig einstecken. Runde Enden des blauen und eines fünften beigen Stifts in der grauen Hülse verbinden. Freies Kreuz durch roten Verbinder mit der grauen 7L-Achse verbinden.
 
-1 × `32073` (71) · 1 × `3713` (4) · 1 × `32140` (4) · 1 × `41239` (71) · 1 × `32316` (71) · 1 × `32523` (0) · 2 × `42003` (0) · 2 × `43093` (1) · 2 × `6558` (1) · 2 × `2780` (0)
+1 × `3649` (71) · 5 × `3749` (19) · 1 × `43093` (1) · 1 × `62462` (71) · 1 × `59443` (4) · 1 × `44294` (71)
 
 ![Egg Decorator · 15](steps/egg-decorator-reference-15.png)
 
-![Egg Decorator · 15 +](steps/egg-decorator-reference-15-detail.png)
+## 16 / 19
 
-## 16 / 18
+[13:12–13:20](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=792s)
 
-[13:32–14:02](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=812s)
+**EN** · Pin both feet and the crosspiece to the rails. Slide the 7L through both aligned holes to the red face. Return the white arm upright. Turning the knob inward should push the spindle. To reopen, follow the retreating arm by hand. Fit the left cup and attach the rear rail to the EV3 brackets.
 
-**EN** · Make the marker fork separately. Stand the two grey 9L bars parallel. Separate them with yellow 3L bars at holes 2 and 7 from the top. Use long pins through the centres. Pin a white angle alongside the lower bar with the foot pointing forward.
+**NB** · Fest føttene og tverrbjelken på skinnene. Tre 7L gjennom begge hullene frem til rød flate. Reis den hvite armen igjen. Rattet skal skyve spindelen innover. Før den tilbake for hånd når armen går ut. Monter venstre skål og koble bakre skinne til EV3-festene.
 
-**NB** · Lag pennegaffelen separat. Sett to grå 9L parallelt. Legg gule 3L mellom dem i hull 2 og 7 ovenfra. Bruk lange pinner i midten. Sett en hvit vinkel på siden nederst med foten fremover.
+**RU** · Закрепите обе опоры и перемычку на рейках. Введите 7L через оба отверстия до красного упора. Верните рычаг в вертикальное положение. При закрытии рычаг толкает ось. При открытии отведите её рукой вслед за рычагом. Установите левую чашку и соедините заднюю рейку с EV3.
 
-**RU** · Отдельно соберите вилку для фломастера. Параллельно поставьте серые 9L. Между ними поставьте жёлтые 3L во второе и седьмое отверстия сверху. Пропустите длинные штифты по центру. Внизу сбоку закрепите белый уголок носком вперёд.
+**DE** · Füße und Querstrebe auf Schienen stecken. 7L durch beide Löcher zur roten Fläche schieben. Weißen Hebel wieder aufrichten. Beim Schließen schiebt er die Spindel. Beim Öffnen Spindel von Hand nachführen. Linke Schale aufsetzen und hintere Schiene mit EV3 verbinden.
 
-**DE** · Stifthalter separat bauen. Zwei graue 9L parallel stellen. Gelbe 3L bei Loch 2 und 7 von oben dazwischen legen. Lange Stifte durch die Mitte stecken. Weißen Winkel unten seitlich befestigen, Fuß nach vorn.
-
-2 × `40490` (71) · 2 × `32523` (14) · 2 × `6558` (1) · 1 × `32526` (15) · 2 × `2780` (0)
+9 × `2780` (0) · 1 × `41239` (71) · 1 × `32316` (71) · 1 × `32523` (0) · 2 × `42003` (0) · 2 × `43093` (1) · 2 × `6558` (1)
 
 ![Egg Decorator · 16](steps/egg-decorator-reference-16.png)
 
-## 17 / 18
+![Egg Decorator · 16 +](steps/egg-decorator-reference-16-detail.png)
 
-[14:12–14:42](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=852s)
+## 17 / 19
 
-**EN** · Bring the fork to the bevel shaft. Fit the 12-tooth wheel to the outer end and the 20-tooth wheel to the parallel fork axle two holes forward. Hold a light marker vertically against the yellow bridges. Loop an elastic over each end and around the barrel.
+[13:32–14:02](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=812s)
 
-**NB** · Sett gaffelen ved vinkelakselen. Fest 12-tenners hjul ytterst og 20-tenners hjul på parallell aksel to hull foran. Hold en lett tusj loddrett mot de gule broene. Legg strikk over hver ende rundt tusjen.
+**EN** · Make the marker fork separately. Stand the two grey 9L bars parallel. Separate them with yellow 3L bars at holes 2 and 7 from the top. Set the yellow bars upright. Use long pins through their middle and upper holes. Pin a white angle alongside the lower bar with the foot pointing forward.
 
-**RU** · Подведите вилку к конической передаче. Снаружи насадите шестерню на 12 зубьев, двумя отверстиями ближе на параллельную ось вилки поставьте колесо на 20 зубьев. Прижмите фломастер к жёлтым перемычкам и закрепите резинками сверху и снизу.
+**NB** · Lag pennegaffelen separat. Sett to grå 9L parallelt. Legg gule 3L mellom dem i hull 2 og 7 ovenfra. Reis de gule bjelkene. Bruk lange pinner i midtre og øvre hull. Sett en hvit vinkel på siden nederst med foten fremover.
 
-**DE** · Gabel an die Kegelradachse halten. Außen 12er-Rad aufsetzen, zwei Löcher weiter vorn 20er auf die parallele Gabelachse. Leichten Filzstift senkrecht an die gelben Brücken legen. Oben und unten je ein Gummiband um den Schaft legen.
+**RU** · Отдельно соберите вилку для фломастера. Параллельно поставьте серые 9L. Между ними поставьте жёлтые 3L во второе и седьмое отверстия сверху. Поставьте жёлтые балки вертикально, длинные штифты в среднее и верхнее отверстия. Внизу сбоку закрепите белый уголок носком вперёд.
 
-1 × `32270` (0) · 1 × `18575` (0) · 1 × `32073` (71) · 1 × `32316` (71) · 1 × `2780` (0)
+**DE** · Stifthalter separat bauen. Zwei graue 9L parallel stellen. Gelbe 3L bei Loch 2 und 7 von oben dazwischen legen. Gelbe Balken hochkant stellen. Lange Stifte in die mittleren und oberen Löcher stecken. Weißen Winkel unten seitlich befestigen, Fuß nach vorn.
+
+2 × `40490` (71) · 2 × `32523` (14) · 4 × `6558` (1) · 1 × `32526` (15) · 2 × `2780` (0)
 
 ![Egg Decorator · 17](steps/egg-decorator-reference-17.png)
 
-## 18 / 18
+## 18 / 19
+
+[14:12–14:42](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=852s)
+
+**EN** · Bring the fork to the bevel shaft. Fit the 12-tooth wheel to the outer end and the 20-tooth wheel to the parallel fork axle two holes forward. Seat the pen on the rear faces of the yellow bars, between the greys. Loop an elastic over each end and around the barrel.
+
+**NB** · Sett gaffelen ved vinkelakselen. Fest 12-tenners hjul ytterst og 20-tenners hjul på parallell aksel to hull foran. Plasser tusjen bak de gule bjelkene, mellom de grå. Legg strikk over hver ende rundt tusjen.
+
+**RU** · Подведите вилку к конической передаче. Снаружи насадите шестерню на 12 зубьев, двумя отверстиями ближе на параллельную ось вилки поставьте колесо на 20 зубьев. Прижмите фломастер сзади к жёлтым балкам между серыми и закрепите резинками сверху и снизу.
+
+**DE** · Gabel an die Kegelradachse halten. Außen 12er-Rad aufsetzen, zwei Löcher weiter vorn 20er auf die parallele Gabelachse. Stift hinten an die gelben Balken zwischen den grauen anlegen. Oben und unten je ein Gummiband um den Schaft legen.
+
+1 × `32270` (0) · 1 × `18575` (0) · 1 × `3706` (0) · 1 × `32524` (71) · 1 × `2780` (0)
+
+![Egg Decorator · 18](steps/egg-decorator-reference-18.png)
+
+## 19 / 19
 
 [14:52–14:57](https://www.youtube.com/watch?v=1yc62Ku6-4I&t=892s)
 
-**EN** · Fit the outside spacer. With power off and pen raised, put a practice egg between the jaws. Slide the right spindle in until both ends just touch. Turn by hand and check pen clearance. Sudanov uses A spin, B sweep, C lift. The classroom profile uses A for lift. Check the program before wiring.
+**EN** · Key a black 2L to the 6L axle and pin its round end one hole higher on the fork. With power off and pen raised, put a practice egg between the jaws. Slide the right spindle in until both ends just touch. Turn by hand and check pen clearance. Sudanov uses A spin, B sweep, C lift. The classroom profile uses A for lift. Check the program before wiring.
 
-**NB** · Sett på ytre avstandsstykke. Slå av, hev tusjen og sett inn et øvingsegg. Skyv høyre spindel til lett kontakt. Drei for hånd og sjekk klaring til tusjen. Sudanov bruker A rotasjon, B sving og C løft. Skoleprofilen bruker A til løft. Sjekk programmet før tilkobling.
+**NB** · Sett svart 2L på 6L-akselen og fest det runde hullet ett hakk lenger opp på gaffelen. Slå av, hev tusjen og sett inn et øvingsegg. Skyv høyre spindel til lett kontakt. Drei for hånd og sjekk klaring til tusjen. Sudanov bruker A rotasjon, B sving og C løft. Skoleprofilen bruker A til løft. Sjekk programmet før tilkobling.
 
-**RU** · Добавьте наружную втулку. Отключите питание и поднимите фломастер. Вставьте макет яйца и подвиньте правую ось до лёгкого касания. Вручную проверьте вращение и зазор. У Суданова A вращает яйцо, B перемещает, C поднимает фломастер. В учебном профиле подъём на A. Сверьтесь с программой.
+**RU** · Наденьте чёрную 2L на ось 6L и закрепите второе отверстие на одно выше на вилке. Отключите питание и поднимите фломастер. Вставьте макет яйца и подвиньте правую ось до лёгкого касания. Вручную проверьте вращение и зазор. У Суданова A вращает яйцо, B перемещает, C поднимает фломастер. В учебном профиле подъём на A. Сверьтесь с программой.
 
-**DE** · Äußere Hülse aufsetzen. Strom aus, Stift anheben und ein Übungsei einlegen. Rechte Spindel bis zur leichten Berührung einschieben. Von Hand drehen und Abstand zur Spitze prüfen. Sudanov nutzt A zum Drehen, B zum Schwenken und C zum Heben. Im Schulprofil hebt A. Vor dem Anschluss Programm prüfen.
+**DE** · Schwarzen 2L mit Kreuz auf die 6L-Achse stecken und Rundloch ein Loch höher an der Gabel befestigen. Strom aus, Stift anheben und ein Übungsei einlegen. Rechte Spindel bis zur leichten Berührung einschieben. Von Hand drehen und Abstand zur Spitze prüfen. Sudanov nutzt A zum Drehen, B zum Schwenken und C zum Heben. Im Schulprofil hebt A. Vor dem Anschluss Programm prüfen.
 
-1 × `32123b` (14)
+1 × `60483` (0) · 1 × `2780` (0)
 
-![Egg Decorator · 18](steps/egg-decorator-reference-18.png)
+![Egg Decorator · 19](steps/egg-decorator-reference-19.png)

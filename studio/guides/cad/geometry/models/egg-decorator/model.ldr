@@ -22,16 +22,18 @@
 1 0 20 0 170 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 80 0 170 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Press a 5L axle into the red hub. Slide on the black 36-tooth wheel, leaving two holes of space to the housing. Cap with a yellow half bush. Bring the rear pin into the right angle on EV3 and tie the left end to the other angle.
-1 71 -40 0 170 0 1 0 0 0 1 1 0 0 32073.dat
-1 0 -40 0 140 1 0 0 0 1 0 0 0 1 32498.dat
-1 14 -40 0 125 1 0 0 0 1 0 0 0 1 32123b.dat
+0 // Put the black 36-tooth wheel on the upper 10L axle between the two white tips. Fit a rear bush. Pin the short black crank to a spoke one hole off centre and push its cross onto the same axle. Fit the frame to the two EV3 angles.
+1 0 -40 -60 170 0 1 0 0 0 1 1 0 0 3737.dat
+1 0 -40 -60 140 1 0 0 0 1 0 0 0 1 32498.dat
+1 4 -40 -60 160 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -40 -60 120 0 0 1 1 0 0 0 1 0 60483.dat
+1 0 -20 -60 130 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 20 0 270 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Align the two upright tips above the hub. Pass the 10L axle from the rear through both middle round holes. Add a 12-tooth double bevel in line with the 36. Leave the front end for the arm. Roll the pair slowly to test the three-stud pitch.
-1 0 -40 -60 170 0 1 0 0 0 1 1 0 0 3737.dat
-1 0 -40 -60 140 1 0 0 0 1 0 0 0 1 32270.dat
-1 4 -40 -60 160 1 0 0 0 1 0 0 0 1 3713.dat
+0 // Feed the grey 5L through the black 12-tooth double bevel into the red hub below. Add the yellow half bush. Leave three studs between shaft centres. Turn the small gear gently. Three input teeth should move three large-wheel teeth, one third the angle.
+1 71 -40 0 170 0 1 0 0 0 1 1 0 0 32073.dat
+1 0 -40 0 140 1 0 0 0 1 0 0 0 1 32270.dat
+1 14 -40 0 125 1 0 0 0 1 0 0 0 1 32123b.dat
 0 STEP
 0 // Build the lift separately. Seat the medium motor between two grey 5L side bars. Pin each bar to both round holes in the bottom tab and add a vertical 7L at the front. Hold its output facing you. Keep the cable hole at the rear clear.
 1 71 -40 -160 70 1 0 0 0 1 0 0 0 1 99455.dat
@@ -48,157 +50,177 @@
 1 0 10 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
 1 1 0 -140 80 -1 0 0 0 -1 0 0 0 1 6558.dat
 0 STEP
-0 // Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Add the lower crosspiece to the end of the sweep axle. Check both axes with the motors off.
+0 // Fit a 3L axle and tan bevel to the medium motor. Run a second 5L axle across the front, with the other tan bevel at a right angle. Mesh the toothed faces. Pin two black cross blocks to the lower bar and join their upper crosses to the uprights with blue axle pins. Key the bar to the sweep axle. Check both axes with the motors off.
 1 71 -40 -160 65 0 1 0 0 0 1 1 0 0 4519.dat
 1 19 -40 -160 35 -1 0 0 0 1 0 0 0 -1 6589.dat
 1 71 -60 -160 20 1 0 0 0 1 0 0 0 1 32073.dat
 1 19 -55 -160 20 0 0 1 0 1 0 -1 0 0 6589.dat
 1 71 -40 -60 100 0 0 1 1 0 0 0 1 0 32524.dat
-1 0 -100 -60 90 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 20 -60 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 -60 80 1 0 0 0 1 0 0 0 1 42003.dat
+1 1 -90 -80 80 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 -80 -60 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -60 80 1 0 0 0 1 0 0 0 1 42003.dat
+1 1 10 -80 80 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 0 0 -60 90 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 -40 -60 80 0 0 1 1 0 0 0 1 0 60483.dat
 1 0 -20 -60 90 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Prepare the second large motor with its red hub facing right. At the upper tab insert two black pins, blue axle pin between them. Fit the black strip and outer 9L with the red foot. Build a white leg down from the lower row and bend its foot toward the hub.
-1 15 -180 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
-1 0 -170 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -180 -60 80 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 -200 -60 60 0 1 0 -1 0 0 0 0 1 60483.dat
-1 1 -210 -60 60 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 71 -220 0 60 0 1 0 0 0 1 1 0 0 40490.dat
+0 // Prepare the second large motor with its red hub facing right. At the upper tab insert a black pin and a long blue pin, blue axle pin between them. Fit the black strip and outer 9L with the red foot. Build a white leg down from the lower row and bend its foot toward the hub.
+1 15 -180 -20 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 0 -170 -80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -180 -80 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -200 -80 60 0 1 0 -1 0 0 0 0 1 60483.dat
+1 1 -210 -80 60 1 0 0 0 1 0 0 0 1 43093.dat
+1 71 -220 -20 60 0 1 0 0 0 1 1 0 0 40490.dat
 1 4 -200 20 60 0 1 0 0 0 1 1 0 0 32140.dat
 1 0 -210 40 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -210 80 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -170 -60 60 1 0 0 0 1 0 0 0 1 43093.dat
-1 0 -160 -60 60 0 1 0 -1 0 0 0 0 1 32523.dat
-1 15 -140 80 140 0 -1 0 0 0 -1 1 0 0 32526.dat
-1 0 -150 0 140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -150 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -210 60 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -170 -80 60 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 0 -160 -80 60 0 1 0 -1 0 0 0 0 1 32523.dat
+1 15 -140 60 140 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 -150 -20 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Lay the two 15L rails parallel, holes up and three empty rows between. Put a flat 5×7 frame across the left end. Pin both edges into holes 1, 3, 5 and 7 from the left. Lay a third white rail back from the motor foot and tie it to the frame.
-1 71 -20 60 0 0 0 1 0 1 0 -1 0 0 64179.dat
-1 15 60 80 -40 0 0 -1 0 1 0 1 0 0 32278.dat
-1 0 -80 70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 0 70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 60 80 40 0 0 -1 0 1 0 1 0 0 32278.dat
-1 0 -80 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -40 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 0 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 40 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -120 80 100 0 1 0 -1 0 0 0 0 1 32278.dat
-1 0 -130 80 140 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -100 80 0 0 -1 0 0 0 -1 1 0 0 60483.dat
-1 1 -110 80 0 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 0 -90 60 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Lay the white 15L rails parallel with one empty row between them. Pin the flat 5×7 frame into holes 1 and 5 from the left. Set the third rail on edge beside the motor foot. Join it to the frame with two 7L axles, spacing each shaft with three bushes.
+1 71 0 60 40 1 0 0 0 1 0 0 0 1 64179.dat
+1 15 100 80 20 0 0 -1 0 1 0 1 0 0 32278.dat
+1 0 -40 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 100 80 60 0 0 -1 0 1 0 1 0 0 32278.dat
+1 0 -40 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -120 60 100 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -130 60 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 60 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 4 -140 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -100 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -80 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -60 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -20 60 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -80 60 80 1 0 0 0 1 0 0 0 1 44294.dat
+1 4 -140 60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -100 60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -80 60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -60 60 80 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 -20 60 80 0 0 1 0 1 0 -1 0 0 3713.dat
 0 STEP
-0 // Stand another 5×7 frame on its short edge. Fit a grey T halfway up, tail toward the centre. Stand a yellow 3L inside the rear edge. Keep the middle hole open for the spindle.
-1 71 160 0 0 0 1 0 0 0 1 1 0 0 64179.dat
-1 71 180 0 0 0 1 0 1 0 0 0 0 -1 60484.dat
-1 14 180 0 40 0 1 0 0 0 1 1 0 0 32523.dat
-1 1 180 -20 -40 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 180 -20 40 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 180 20 -40 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 180 20 40 1 0 0 0 1 0 0 0 1 6558.dat
+0 // Stand the two 5×7 frames seven holes high with a one-stud gap. Face the vertical rows toward you. Test a straight axle through both front rows at the third hole from the top. Remove it. Reserve the next-to-bottom hole in the right frame for the gear shaft.
+1 71 200 0 40 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 240 0 40 0 1 0 0 0 1 1 0 0 64179.dat
 0 STEP
-0 // Close the sandwich with the other frame. Bridge the tops and bottoms with red 3L ties in the first holes either side of centre. Press the four short pins in from each side. Test that the two frames stand parallel.
-1 71 200 0 0 0 1 0 0 0 1 1 0 0 64179.dat
-1 4 180 -80 -20 0 0 -1 0 1 0 1 0 0 32523.dat
-1 0 160 -70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 200 -70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 4 180 -80 20 0 0 -1 0 1 0 1 0 0 32523.dat
-1 0 160 -70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 // Bridge the frames with two red 3L bars on top, a hole in from each edge. Pin the grey 5L crosspiece between the feet from below. Join the black block at the front, its cross on the left. Leave the four outer foot holes free for the rails.
+1 4 220 -80 20 0 0 -1 0 1 0 1 0 0 32523.dat
 1 0 200 -70 20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 4 180 80 -20 0 0 -1 0 1 0 1 0 0 32523.dat
-1 0 160 70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 200 70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 4 180 80 20 0 0 -1 0 1 0 1 0 0 32523.dat
-1 0 160 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 200 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 240 -70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 220 -80 60 0 0 -1 0 1 0 1 0 0 32523.dat
+1 0 200 -70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 240 -70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 220 60 40 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 220 80 0 0 1 0 0 0 1 1 0 0 42003.dat
+1 0 220 70 0 0 -1 0 1 0 0 0 0 1 2780.dat
 0 STEP
-0 // Build the adjuster at the front. Thread a yellow half bush, worm and half bush between two supports on the 7L vertical axle. Top with a black knob. Put the 24-tooth wheel on the transverse axle two studs to its right. Turn the knob gently.
-1 0 160 -40 -60 -1 0 0 0 1 0 0 0 -1 60483.dat
-1 1 160 -40 -50 0 1 0 0 0 1 1 0 0 43093.dat
-1 0 160 40 -60 -1 0 0 0 1 0 0 0 -1 60483.dat
-1 1 160 40 -50 0 1 0 0 0 1 1 0 0 43093.dat
-1 71 160 -20 -80 0 -1 0 1 0 0 0 0 1 44294.dat
-1 71 160 0 -80 1 0 0 0 0 1 0 -1 0 4716.dat
-1 14 160 -25 -80 1 0 0 0 0 1 0 -1 0 32123b.dat
-1 14 160 25 -80 1 0 0 0 0 1 0 -1 0 32123b.dat
-1 0 160 -70 -80 1 0 0 0 0 1 0 -1 0 32072.dat
-1 72 200 0 -80 1 0 0 0 1 0 0 0 1 3648b.dat
-1 71 200 0 -60 0 1 0 0 0 1 1 0 0 4519.dat
+0 // Anchor the upper grey elbow with a blue axle pin and the lower with a red 2L axle. Thread a 7L vertically through upper eye, half bush, worm, half bush and lower eye. Seat the black knob. Pass an 8L through the 24-tooth gear, bush and right frame. Leave its rear end open.
+1 71 200 0 -40 0 1 0 1 0 0 0 0 -1 32013.dat
+1 71 200 80 -40 0 1 0 1 0 0 0 0 -1 32013.dat
+1 1 200 0 -10 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 200 80 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 71 200 20 -40 0 -1 0 1 0 0 0 0 1 44294.dat
+1 71 200 40 -40 1 0 0 0 0 1 0 -1 0 4716.dat
+1 14 200 15 -40 1 0 0 0 0 1 0 -1 0 32123b.dat
+1 14 200 65 -40 1 0 0 0 0 1 0 -1 0 32123b.dat
+1 0 200 -30 -40 1 0 0 0 0 1 0 -1 0 32072.dat
+1 72 240 40 -40 1 0 0 0 1 0 0 0 1 3648b.dat
+1 0 240 40 30 0 1 0 0 0 1 1 0 0 3707.dat
+1 4 240 40 -20 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Fit the white 3×5 arm behind the front wall. Key a black 2L to the shaft and pin its other hole to the white arm. Add the red upright on the front face with pins at its ends. Put a bush on either side of the rear wall. Turn the knob one turn toward opening. Keep the arm free.
+1 15 280 -40 20 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 240 40 40 0 0 1 1 0 0 0 1 0 60483.dat
+1 0 260 40 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 280 -20 0 1 0 0 0 0 1 0 -1 0 32523.dat
+1 0 280 -40 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 280 0 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 240 40 60 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 240 40 100 1 0 0 0 1 0 0 0 1 3713.dat
 0 STEP
 0 // Start the driven jaw separately. Press the round ends of eight blue axle pins into the 40-tooth wheel, in four adjacent pairs. All crosses face the egg. Pass a black 6L axle into the centre with its end flush on the pin side.
-1 71 -140 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
-1 0 -190 0 0 1 0 0 0 1 0 0 0 1 3706.dat
-1 1 -130 -10 -30 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 -10 30 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 10 -30 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 10 30 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 -30 -10 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 30 -10 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 -30 10 -1 0 0 0 -1 0 0 0 1 43093.dat
-1 1 -130 30 10 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 71 -140 -20 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 0 -190 -20 0 1 0 0 0 1 0 0 0 1 3706.dat
+1 1 -130 -30 -30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 -30 30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 -10 -30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 -10 30 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 -50 -10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 10 -10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 -50 10 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -130 10 10 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
 0 // Slide a yellow half bush onto each blue cross. Bridge each pair with one black flexible connector. The four soft faces form a shallow cup. Check that every corner holds equally.
+1 14 -125 -30 -30 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -125 -30 30 0 0 1 0 1 0 -1 0 0 32123b.dat
 1 14 -125 -10 -30 0 0 1 0 1 0 -1 0 0 32123b.dat
 1 14 -125 -10 30 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 10 -30 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 10 30 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 -30 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 30 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 -30 10 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 14 -125 30 10 0 0 1 0 1 0 -1 0 0 32123b.dat
-1 0 -110 -10 -30 0 0 1 1 0 0 0 1 0 45590.dat
-1 0 -110 -30 -10 0 0 1 0 -1 0 1 0 0 45590.dat
-1 0 -110 -10 30 0 0 1 1 0 0 0 1 0 45590.dat
-1 0 -110 30 -10 0 0 1 0 -1 0 1 0 0 45590.dat
+1 14 -125 -50 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -125 10 -10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -125 -50 10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 -125 10 10 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 0 -110 -30 -30 0 0 1 1 0 0 0 1 0 45590.dat
+1 0 -110 -50 -10 0 0 1 0 -1 0 1 0 0 45590.dat
+1 0 -110 -30 30 0 0 1 1 0 0 0 1 0 45590.dat
+1 0 -110 10 -10 0 0 1 0 -1 0 1 0 0 45590.dat
 0 STEP
-0 // On the other 40-tooth wheel place four tan pins a quarter turn apart, their crosses toward the cup. Run the long axle through the centre. Fit the grey sleeve and red joiner behind the wheel. Leave the right end free to enter the tower.
-1 71 80 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
-1 19 70 -10 -30 1 0 0 0 1 0 0 0 1 3749.dat
-1 19 70 30 -10 1 0 0 0 1 0 0 0 1 3749.dat
-1 19 70 10 30 1 0 0 0 1 0 0 0 1 3749.dat
-1 19 70 -30 10 1 0 0 0 1 0 0 0 1 3749.dat
-1 0 110 0 0 1 0 0 0 1 0 0 0 1 3705.dat
-1 71 110 0 0 1 0 0 0 1 0 0 0 1 62462.dat
-1 4 150 0 0 0 0 1 0 1 0 -1 0 0 59443.dat
+0 // Set four tan axle pins a quarter turn apart with crosses to the egg. Fit the blue cross into the central axle hole. Join its round end and the round end of a fifth tan pin in the grey sleeve. Couple the exposed cross to the grey 7L with the red joiner.
+1 71 61 -20 0 0 0 1 0 1 0 -1 0 0 3649.dat
+1 19 51 -30 -30 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 51 10 -10 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 51 -10 30 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 19 51 -50 10 -1 0 0 0 -1 0 0 0 1 3749.dat
+1 1 71 -20 0 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 71 91 -20 0 1 0 0 0 1 0 0 0 1 62462.dat
+1 19 111 -20 0 1 0 0 0 1 0 0 0 1 3749.dat
+1 4 131 -20 0 0 0 1 0 1 0 -1 0 0 59443.dat
+1 71 201 -20 0 1 0 0 0 1 0 0 0 1 44294.dat
 0 STEP
-0 // Slide the tower onto the ends of the rails. Insert the right spindle through the bearing and couple it to the red sleeve. Fit a stop outside. Push the left jaw into the large motor. Join the bed behind the jaws to the EV3 base. Sight along both centres.
-1 71 200 0 0 1 0 0 0 1 0 0 0 1 32073.dat
-1 4 220 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
-1 4 240 0 0 0 1 0 0 0 1 1 0 0 32140.dat
+0 // Pin both feet and the crosspiece to the rails. Slide the 7L through both aligned holes to the red face. Return the white arm upright. Turning the knob inward should push the spindle. To reopen, follow the retreating arm by hand. Fit the left cup and attach the rear rail to the EV3 brackets.
+1 0 200 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 200 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 220 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 220 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 240 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 240 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
 1 71 100 60 140 1 0 0 0 1 0 0 0 1 41239.dat
 1 71 60 40 260 0 0 -1 0 1 0 1 0 0 32316.dat
 1 0 0 60 260 0 0 -1 0 1 0 1 0 0 32523.dat
 1 0 0 80 260 0 1 0 0 0 1 1 0 0 42003.dat
-1 1 -20 80 270 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 -20 80 270 0 0 1 0 1 0 -1 0 0 43093.dat
 1 0 120 80 260 0 -1 0 0 0 1 -1 0 0 42003.dat
-1 1 140 80 270 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 140 80 270 0 0 1 0 1 0 -1 0 0 43093.dat
 1 1 20 60 260 0 -1 0 1 0 0 0 0 1 6558.dat
 1 1 100 60 260 0 -1 0 1 0 0 0 0 1 6558.dat
 1 0 0 70 260 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 100 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 70 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
 0 STEP
-0 // Make the marker fork separately. Stand the two grey 9L bars parallel. Separate them with yellow 3L bars at holes 2 and 7 from the top. Use long pins through the centres. Pin a white angle alongside the lower bar with the foot pointing forward.
+0 // Make the marker fork separately. Stand the two grey 9L bars parallel. Separate them with yellow 3L bars at holes 2 and 7 from the top. Set the yellow bars upright. Use long pins through their middle and upper holes. Pin a white angle alongside the lower bar with the foot pointing forward.
 1 71 -60 -160 -20 0 1 0 0 0 1 1 0 0 40490.dat
 1 71 -20 -160 -20 0 1 0 0 0 1 1 0 0 40490.dat
-1 14 -40 -220 -20 0 1 0 -1 0 0 0 0 1 32523.dat
+1 14 -40 -220 -20 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -40 -240 -20 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -40 -220 -20 1 0 0 0 1 0 0 0 1 6558.dat
-1 14 -40 -120 -20 0 1 0 -1 0 0 0 0 1 32523.dat
+1 14 -40 -120 -20 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -40 -140 -20 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -40 -120 -20 1 0 0 0 1 0 0 0 1 6558.dat
-1 15 -80 -160 -20 0 -1 0 0 0 1 -1 0 0 32526.dat
-1 0 -70 -140 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -80 -140 -20 0 -1 0 0 0 1 -1 0 0 32526.dat
 1 0 -70 -100 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Bring the fork to the bevel shaft. Fit the 12-tooth wheel to the outer end and the 20-tooth wheel to the parallel fork axle two holes forward. Hold a light marker vertically against the yellow bridges. Loop an elastic over each end and around the barrel.
+0 // Bring the fork to the bevel shaft. Fit the 12-tooth wheel to the outer end and the 20-tooth wheel to the parallel fork axle two holes forward. Seat the pen on the rear faces of the yellow bars, between the greys. Loop an elastic over each end and around the barrel.
 1 0 -100 -160 20 0 0 1 0 1 0 -1 0 0 32270.dat
 1 0 -100 -160 -20 0 0 1 0 1 0 -1 0 0 18575.dat
-1 71 -60 -160 -20 1 0 0 0 1 0 0 0 1 32073.dat
-1 71 -80 -160 40 0 1 0 -1 0 0 0 0 1 32316.dat
+1 0 -50 -160 -20 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 -80 -160 40 0 1 0 -1 0 0 0 0 1 32524.dat
 1 0 -90 -160 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Fit the outside spacer. With power off and pen raised, put a practice egg between the jaws. Slide the right spindle in until both ends just touch. Turn by hand and check pen clearance. Sudanov uses A spin, B sweep, C lift. The classroom profile uses A for lift. Check the program before wiring.
-1 14 -5 -160 -20 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 // Key a black 2L to the 6L axle and pin its round end one hole higher on the fork. With power off and pen raised, put a practice egg between the jaws. Slide the right spindle in until both ends just touch. Turn by hand and check pen clearance. Sudanov uses A spin, B sweep, C lift. The classroom profile uses A for lift. Check the program before wiring.
+1 0 0 -160 -20 0 1 0 0 0 -1 -1 0 0 60483.dat
+1 0 -10 -180 -20 1 0 0 0 1 0 0 0 1 2780.dat
