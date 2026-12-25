@@ -11,9 +11,16 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: classroom-pages
+  queue: max
+
 jobs:
   offline-browser:
     if: github.ref == 'refs/heads/main'
+    permissions:
+      actions: read
+      contents: read
     env:
       REVISION: ${{ inputs.revision }}
     # The pinned Playwright release provides Chromium for Ubuntu 24.04.
@@ -22,6 +29,26 @@ jobs:
     steps:
       - name: Require an exact revision
         run: '[[ "$REVISION" =~ ^[0-9a-f]{40}$ ]]'
+      - name: Require successful CI on the requested commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          runs=$(gh api --method GET --paginate "repos/$GITHUB_REPOSITORY/actions/runs" \
+            -f head_sha="$REVISION" -f per_page=100)
+          for workflow in ci.yml studio.yml classroom.yml cad.yml; do
+            latest=$(jq -cs --arg path ".github/workflows/$workflow" \
+              --arg sha "$REVISION" \
+              '[.[].workflow_runs[] | select(.head_sha == $sha and (.path | split("@")[0]) == $path)]
+               | max_by(.id) // empty' <<<"$runs")
+            if [[ "$workflow" == cad.yml && -z "$latest" ]]; then
+              continue
+            fi
+            if [[ -z "$latest" ]] || ! jq -e '.status == "completed" and .conclusion == "success"' <<<"$latest" >/dev/null; then
+              echo "::error::$workflow has no successful latest run for $REVISION"
+              exit 1
+            fi
+          done
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
@@ -55,9 +82,6 @@ jobs:
     permissions:
       pages: write
       id-token: write
-    concurrency:
-      group: classroom-pages
-      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
