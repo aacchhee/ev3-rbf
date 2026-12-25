@@ -1,0 +1,736 @@
+# Each list of translations is ordered en, nb, ru, de. Page numbers include PDF covers.
+# See ev3lessons/CREDITS.md for source links, authors and terms.
+
+droidbot-2:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by XCode Monks · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av XCode Monks · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — XCode Monks · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von XCode Monks · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 138
+  chapters:
+    - title: ["Motor cradle", "Motorfeste", "Рама моторов", "Motorrahmen"]
+      steps:
+        - page: 3
+          text: ["Fasten both motors to the frame with the red pins. Turn the assembly over.", "Fest begge motorene til rammen med de røde pinnene. Snu enheten.", "Закрепите оба мотора на раме красными штифтами. Переверните раму.", "Befestige beide Motoren mit den roten Stiften am Rahmen. Drehe die Baugruppe um."]
+        - page: 6
+          text: ["Fit the medium motor between the sensors. Use a gyro in the marked position if available.", "Sett den mellomstore motoren mellom sensorene. Bruk en gyrosensor på den merkede plassen hvis du har en.", "Поставьте средний мотор между датчиками. На отмеченное место по возможности установите гироскоп.", "Setze den mittleren Motor zwischen die Sensoren. Verwende an der markierten Stelle möglichst einen Gyrosensor."]
+        - page: 13
+          text: ["Join the two frames and lock the sides with grey beams above the hubs.", "Sett rammene sammen og lås sidene med grå bjelker over navene.", "Соедините рамы и закрепите их серыми балками над ступицами.", "Verbinde die Rahmen und sichere die Seiten mit grauen Balken über den Naben."]
+    - title: ["Brick and cables", "Kloss og kabler", "Блок и кабели", "Stein und Kabel"]
+      steps:
+        - page: 22
+          text: ["Fit the rear crossbar. Leave both black corner connectors accessible.", "Monter den bakre tverrbjelken. La begge de svarte hjørnefestene være tilgjengelige.", "Закрепите заднюю поперечину. Оставьте доступ к обоим чёрным уголкам.", "Setze den hinteren Querbalken ein. Halte beide schwarzen Eckverbinder zugänglich."]
+        - page: 27
+          text: ["Route the leads between the motors before closing the cable guide.", "Legg kablene mellom motorene før du lukker kabelføringen.", "Проведите кабели между моторами и закройте держатель.", "Führe die Kabel zwischen den Motoren hindurch und schließe die Kabelführung."]
+        - page: 44
+          text: ["Plug in the leads before fitting the second white brace to the EV3.", "Koble til kablene før du fester den andre hvite støtten til EV3-klossen.", "Подключите кабели до установки второй белой распорки на блок EV3.", "Stecke die Kabel ein, bevor du die zweite weiße Strebe am EV3 anbringst."]
+    - title: ["Undercarriage", "Understell", "Ходовая часть", "Fahrwerk"]
+      steps:
+        - page: 56
+          text: ["Turn the base over. Pin the red and grey crosspiece across the underside.", "Snu understellet. Fest den røde og grå tverrbjelken på undersiden.", "Переверните основание и закрепите снизу красно-серую поперечину.", "Drehe das Fahrgestell um und befestige die rotgraue Querstrebe an der Unterseite."]
+        - page: 75
+          text: ["Wire the ultrasonic sensor first. Slide its red bracket between the hubs.", "Koble først til ultralydsensoren. Skyv den røde braketten inn mellom navene.", "Подключите кабель ультразвукового датчика. Вставьте его красный кронштейн между ступицами.", "Schließe zuerst den Ultraschallsensor an. Schiebe seine rote Halterung zwischen die Naben."]
+        - page: 90
+          text: ["Brace the sensor on both sides and fit the drive wheels with their outer supports.", "Støtt sensoren på begge sider og monter drivhjulene med de ytre støttene.", "Закрепите датчик с обеих сторон и поставьте ведущие колёса с наружными опорами.", "Stütze den Sensor beidseitig ab und montiere die Antriebsräder samt Außenstützen."]
+    - title: ["Outer frame", "Ytre ramme", "Наружная рама", "Außenrahmen"]
+      steps:
+        - page: 108
+          text: ["Fit the corner rollers and side beams. Centre the ball caster on the rear bar.", "Monter hjørnerullene og sidebjelkene. Sett kulehjulet midt på bakbjelken.", "Установите угловые ролики и боковые балки. Поместите шаровую опору по центру задней балки.", "Montiere Eckrollen und Seitenbalken. Setze die Kugelrolle mittig auf den hinteren Balken."]
+        - page: 124
+          text: ["Build two colour sensor mounts for the front bar. The second sensor is extra.", "Bygg to fester for fargesensorene på frontbjelken. Du trenger en ekstra sensor.", "Соберите два крепления датчиков цвета на передней балке. Второй датчик нужен дополнительно.", "Baue zwei Farbsensorhalter für den vorderen Balken. Du brauchst einen zusätzlichen Sensor."]
+        - page: 132
+          text: ["Join the side beams outside the wheels. Check for clearance on both sides.", "Koble sammen sidebjelkene utenfor hjulene. Sjekk klaringen på begge sider.", "Соедините боковые балки снаружи колёс. Проверьте зазоры с обеих сторон.", "Verbinde die Seitenbalken außen an den Rädern. Prüfe das Spiel auf beiden Seiten."]
+        - page: 138
+          text: ["Add the green centre marker. For this setup connect left colour to 1 and right to 3.", "Sett på det grønne midtmerket. Her kobles venstre fargesensor til 1 og høyre til 3.", "Добавьте зелёную метку по центру. Здесь левый датчик цвета подключается к 1, правый к 3.", "Setze die grüne Mittenmarkierung ein. Verbinde hier den linken Farbsensor mit 1 und den rechten mit 3."]
+
+cor3:
+  credit: ["Design by Michael Buss Andersen · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Michael Buss Andersen · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Michael Buss Andersen · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Michael Buss Andersen · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 50
+  chapters:
+    - title: ["Three motors", "Tre motorer", "Три мотора", "Drei Motoren"]
+      steps:
+        - page: 5
+          text: ["Build the upright beside the first red hub. Pin the medium motor against it.", "Bygg støtten ved det første røde navet. Fest den mellomstore motoren til støtten.", "Соберите стойку рядом с первой красной ступицей. Прикрепите к ней средний мотор.", "Baue die Stütze neben der ersten roten Nabe. Befestige daran den mittleren Motor."]
+        - page: 10
+          text: ["Fit the two front sensors. One button points forward and one lens faces down.", "Monter de to sensorene foran. Knappen peker fremover og linsen ned.", "Установите два передних датчика. Кнопка направлена вперёд, а линза вниз.", "Montiere die beiden vorderen Sensoren. Die Taste zeigt nach vorne und die Linse nach unten."]
+        - page: 13
+          text: ["Brace the sensor mounts before adding the second large motor.", "Avstiv sensorfestene før du monterer den andre store motoren.", "Укрепите крепления датчиков перед установкой второго большого мотора.", "Versteife die Sensorhalter, bevor du den zweiten großen Motor einsetzt."]
+    - title: ["Gears and wheels", "Tannhjul og hjul", "Шестерни и колёса", "Zahnräder und Räder"]
+      steps:
+        - page: 19
+          text: ["Fasten one large gear to each red drive hub with two pins. The wheel axles will pass through the centres.", "Fest ett stort tannhjul til hvert røde drivnav med to pinner. Hjulakslene skal gå gjennom midten.", "Закрепите на каждой красной ступице большую шестерню двумя штифтами. Оси колёс будут проходить через центры шестерён.", "Befestige je ein großes Zahnrad mit zwei Stiften an jeder roten Antriebsnabe. Die Radachsen laufen später durch die Mitte."]
+        - page: 22
+          text: ["Extend the rear frame and fit the ball caster underneath.", "Forleng rammen bakover og fest kulehjulet under.", "Удлините раму сзади и установите снизу шаровую опору.", "Verlängere den Rahmen nach hinten und befestige die Kugelrolle darunter."]
+        - page: 31
+          text: ["Run the white beams around the gears. Insert each wheel axle from outside.", "Legg de hvite bjelkene rundt tannhjulene. Sett inn hjulakslene utenfra.", "Поставьте белые балки вокруг шестерён. Вставьте оси колёс снаружи.", "Führe die weißen Balken um die Zahnräder. Stecke die Radachsen von außen ein."]
+        - page: 36
+          text: ["Mount the EV3 above the motors and lock it with the curved braces.", "Fest EV3-klossen over motorene og lås den med de bøyde støttene.", "Установите EV3 над моторами и закрепите изогнутыми распорками.", "Setze den EV3 über die Motoren und sichere ihn mit den gebogenen Streben."]
+    - title: ["Interchangeable tools", "Utskiftbare verktøy", "Сменные насадки", "Wechselwerkzeuge"]
+      steps:
+        - page: 41
+          text: ["For the collector, close the square frame and add two upright arms with yellow bushes.", "Til oppsamleren lukker du den firkantede rammen og setter på to armer med gule bøssinger.", "Для захвата замкните квадратную раму и установите две стойки с жёлтыми втулками.", "Schließe für den Sammler den quadratischen Rahmen und ergänze zwei Stützen mit gelben Buchsen."]
+        - page: 47
+          text: ["For the fork, pin the two white sides to the black mount and add red tips.", "Til gaffelen fester du de to hvite sidene til det svarte festet og setter på røde spisser.", "Для вилки закрепите две белые боковины на чёрном держателе и добавьте красные наконечники.", "Befestige für die Gabel beide weißen Seiten am schwarzen Halter und setze die roten Spitzen auf."]
+        - page: 49
+          text: ["Alternatively, fit the short black arm with the yellow bush.", "Som alternativ kan du montere den korte svarte armen med gul bøssing.", "Другой вариант — короткий чёрный рычаг с жёлтой втулкой.", "Alternativ kannst du den kurzen schwarzen Arm mit der gelben Buchse montieren."]
+
+droidbot-jr:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · Instructions by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · Byggeveiledning av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · Инструкция — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · Anleitung von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 63
+  chapters:
+    - title: ["Drive unit", "Drivenhet", "Привод", "Antrieb"]
+      steps:
+        - page: 6
+          text: ["Pin the large motors to the rectangular frame with the red hubs facing out.", "Fest de store motorene til den rektangulære rammen med de røde navene utover.", "Закрепите большие моторы на прямоугольной раме красными ступицами наружу.", "Befestige die großen Motoren mit den roten Naben nach außen am Rechteckrahmen."]
+        - page: 14
+          text: ["Build the two side rails in layers. Match the red end connectors on both sides.", "Bygg sideskinnene lagvis. Plasser de røde endefestene likt på begge sider.", "Соберите боковые балки послойно. Совместите красные концевые крепления с обеих сторон.", "Baue die Seitenholme schichtweise auf. Richte die roten Endverbinder auf beiden Seiten gleich aus."]
+        - page: 21
+          text: ["Turn the base over, fit the second frame and centre the medium motor.", "Snu understellet, monter den andre rammen og sett den mellomstore motoren i midten.", "Переверните основание, добавьте вторую раму и установите средний мотор по центру.", "Drehe das Fahrgestell um, montiere den zweiten Rahmen und setze den mittleren Motor mittig ein."]
+    - title: ["Sensors and support wheels", "Sensorer og støttehjul", "Датчики и опорные колёса", "Sensoren und Stützräder"]
+      steps:
+        - page: 26
+          text: ["Brace the motor and mount the touch sensor with its red button exposed.", "Avstiv motoren og monter trykksensoren med den røde knappen fri.", "Укрепите мотор и установите датчик касания так, чтобы красная кнопка оставалась открытой.", "Stütze den Motor ab und montiere den Berührungssensor mit frei zugänglicher roter Taste."]
+        - page: 35
+          text: ["Build the colour sensor bracket on the yellow pages. Clip it underneath with the lens down.", "Bygg fargesensorfestet på de gule sidene. Fest det under med linsen ned.", "Соберите крепление датчика цвета по жёлтым страницам. Закрепите его снизу линзой вниз.", "Baue die Farbsensorhalterung auf den gelben Seiten. Befestige sie unten mit der Linse zum Boden."]
+        - page: 42
+          text: ["Install both small rear wheels. Check the bush positions before turning the base upright.", "Monter begge små bakhjul. Kontroller bøssingene før du snur understellet riktig vei.", "Поставьте оба малых задних колеса. Проверьте втулки, прежде чем перевернуть основание.", "Montiere beide kleinen Hinterräder. Prüfe die Buchsen, bevor du das Fahrgestell umdrehst."]
+    - title: ["Handle and wheels", "Håndtak og hjul", "Ручка и колёса", "Griff und Räder"]
+      steps:
+        - page: 53
+          text: ["Fit the red supports under the EV3. Join the uprights above the screen for the optional handle.", "Fest de røde støttene under EV3-klossen. Koble sammen støttene over skjermen for å lage håndtaket hvis ønskelig.", "Установите красные опоры под EV3. Для дополнительной ручки соедините стойки над экраном.", "Montiere die roten Stützen unter dem EV3. Verbinde für den optionalen Griff die Streben über dem Display."]
+        - page: 58
+          text: ["Lower the brick onto the base. Fit a white angled brace on each side.", "Senk klossen ned på understellet. Fest en hvit vinkelstøtte på hver side.", "Опустите блок на основание. Закрепите по белой угловой распорке с каждой стороны.", "Setze den Stein auf das Fahrgestell. Befestige auf jeder Seite eine weiße Winkelstrebe."]
+        - page: 62
+          text: ["Fit both drive wheels. The PDF omits the infrared sensor. For this setup add it facing forward on port 4.", "Monter begge drivhjulene. IR-sensoren mangler i PDF-en. Her skal den vende fremover og kobles til port 4.", "Поставьте ведущие колёса. В PDF нет ИК-датчика. Для этой сборки направьте его вперёд и подключите к порту 4.", "Montiere beide Antriebsräder. Im PDF fehlt der Infrarotsensor. Richte ihn hier nach vorne und verbinde ihn mit Anschluss 4."]
+
+homi3:
+  credit: ["Design by Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Markus Böge, Team SAPfinity · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 64
+  chapters:
+    - title: ["Low chassis", "Lavt understell", "Низкое шасси", "Flaches Fahrgestell"]
+      steps:
+        - page: 3
+          text: ["Slide the axles into both large motors and pin the motors to the frame.", "Skyv akslene inn i begge de store motorene og fest motorene til rammen.", "Вставьте оси в оба больших мотора и закрепите моторы на раме.", "Stecke die Achsen in beide großen Motoren und befestige die Motoren am Rahmen."]
+        - page: 14
+          text: ["Join the two red beams with the cross axle and fit the completed support behind the motors.", "Koble de røde bjelkene med kryssakselen og fest støtten bak motorene.", "Соедините красные балки крестовой осью и закрепите опору за моторами.", "Verbinde die roten Balken mit der Kreuzachse und befestige die Stütze hinter den Motoren."]
+        - page: 18
+          text: ["Fit the wheels before closing the outer rails.", "Monter hjulene før du lukker ytterrammen.", "Поставьте колёса перед сборкой наружной рамы.", "Montiere die Räder, bevor du den Außenrahmen schließt."]
+        - page: 24
+          text: ["Build two black and red rails. Curve the front corners around the wheels.", "Bygg to svarte og røde sideskinner. Før de vinklede hjørnene rundt hjulene foran.", "Соберите две чёрно-красные боковины. Обведите колёса спереди угловыми балками.", "Baue zwei schwarzrote Seitenholme. Führe die vorderen Winkel um die Räder."]
+        - page: 36
+          text: ["Fit both crossbars and check that neither tyre touches the frame.", "Fest begge tverrbjelkene og kontroller at dekkene går klar av rammen.", "Закрепите обе поперечины и проверьте, что шины не касаются рамы.", "Befestige beide Querbalken und prüfe, ob die Reifen frei laufen."]
+    - title: ["Upper frame", "Øvre ramme", "Верхняя рама", "Oberer Rahmen"]
+      steps:
+        - page: 48
+          text: ["Assemble the geared medium motor between the black uprights. Lower it onto the base.", "Bygg den mellomstore motoren med tannhjul mellom de svarte støttene. Sett den på understellet.", "Соберите узел среднего мотора с шестернями между чёрными стойками. Поставьте его на основание.", "Montiere den mittleren Motor mit Zahnrädern zwischen den schwarzen Stützen. Setze ihn aufs Fahrgestell."]
+        - page: 52
+          text: ["Fit the EV3 on top and lock the side braces before adding the panels.", "Sett EV3-klossen øverst og lås sidestøttene før du monterer panelene.", "Поставьте EV3 сверху и закрепите боковые распорки перед установкой панелей.", "Setze den EV3 oben auf und sichere die Seitenstreben vor der Montage der Verkleidung."]
+        - page: 62
+          text: ["Fit the floor sensor and connect it to 1. The central motor goes to A.", "Monter den nedovervendte fargesensoren og koble den til 1. Motoren i midten kobles til A.", "Направьте датчик цвета вниз и подключите его к 1. Центральный мотор подключите к A.", "Richte den Farbsensor nach unten und schließe ihn an 1 an. Der mittlere Motor kommt an A."]
+        - page: 63
+          text: ["Route B and C over the rear frame, clear of the wheels.", "Før kablene til B og C over bakrammen og unna hjulene.", "Проведите кабели B и C над задней рамой в стороне от колёс.", "Führe die Kabel für B und C über den hinteren Rahmen und von den Rädern weg."]
+
+endeavour:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Frame and drive", "Ramme og drift", "Рама и привод", "Rahmen und Antrieb"]
+      steps:
+        - page: 1
+          text: ["The LXF contains the assembled model without numbered steps. Rotate it to see the frames under the EV3.", "LXF-filen viser en ferdig modell uten nummererte trinn. Drei den for å se rammene under EV3-klossen.", "В LXF показана собранная модель без нумерованных шагов. Поверните её, чтобы увидеть рамы под EV3.", "Die LXF-Datei zeigt das fertige Modell ohne nummerierte Schritte. Drehe es, um die Rahmen unter dem EV3 zu sehen."]
+        - page: 1
+          text: ["Align the two large motors under the brick. Fit the wheels on the outside and the ball caster at the rear.", "Rett inn begge store motorer under klossen. Monter hjulene utvendig og kulehjulet bak.", "Выровняйте большие моторы под блоком. Поставьте колёса снаружи, шаровую опору сзади.", "Richte die großen Motoren unter dem Stein aus. Setze die Räder außen und die Kugelrolle hinten ein."]
+        - page: 1
+          text: ["Set the EV3 above the frames with its numbered sockets facing the sensors.", "Sett EV3-klossen over rammene med de nummererte portene mot sensorene.", "Установите EV3 над рамами пронумерованными портами к датчикам.", "Setze den EV3 über die Rahmen. Die nummerierten Anschlüsse zeigen zu den Sensoren."]
+    - title: ["Front modules", "Frontmoduler", "Передние модули", "Frontmodule"]
+      steps:
+        - page: 1
+          text: ["Keep the touch button and ultrasonic openings clear. In this setup use 1 for touch and 4 for distance.", "Hold trykknappen og åpningene til ultralydsensoren fri. Her brukes 1 til trykk og 4 til avstand.", "Не закрывайте кнопку и отверстия ультразвукового датчика. Здесь датчик касания подключается к 1, расстояния к 4.", "Halte die Taste und die Ultraschallöffnungen frei. Verwende hier 1 für Berührung und 4 für Abstand."]
+        - page: 1
+          text: ["For the full model, fit the colour sensor facing down, the gyro on one side and the medium motor opposite.", "På hele modellen vender fargesensoren ned. Sett gyrosensoren på den ene siden og den mellomstore motoren på den andre.", "В полной версии направьте датчик цвета вниз, поставьте гироскоп с одной стороны, а средний мотор с другой.", "Richte beim vollständigen Modell den Farbsensor nach unten. Montiere den Gyrosensor auf einer Seite und den mittleren Motor gegenüber."]
+
+driving-bas3:
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 132
+  chapters:
+    - title: ["Matching motor mounts", "Speilvendte motorfester", "Парные крепления моторов", "Spiegelbildliche Motorhalter"]
+      steps:
+        - page: 7
+          text: ["Pin the bent black beam above the first hub. Slide the grey axle through the red sleeve.", "Fest den bøyde svarte bjelken over det første navet. Skyv den grå akselen gjennom den røde hylsen.", "Прикрепите чёрную изогнутую балку над первой ступицей. Проденьте серую ось через красную муфту.", "Befestige den schwarzen Winkelbalken über der ersten Nabe. Schiebe die graue Achse durch die rote Hülse."]
+        - page: 18
+          text: ["Add the outer bracket and axle. Point the bent arm forward.", "Monter ytre brakett og aksel. Rett den bøyde armen fremover.", "Установите наружный кронштейн и ось. Направьте изогнутый рычаг вперёд.", "Montiere den äußeren Halter und die Achse. Richte den gebogenen Arm nach vorne."]
+        - page: 27
+          text: ["Pin the red connectors to the small frame. Stand the frame upright on the first motor assembly.", "Fest de røde koblingene på den lille rammen. Sett rammen oppreist på den første motorenheten.", "Прикрепите красные соединители к малой раме. Установите раму вертикально на первый узел мотора.", "Stecke die roten Verbinder an den kleinen Rahmen. Stelle ihn senkrecht an die erste Motorbaugruppe."]
+        - page: 44
+          text: ["Mirror the first motor assembly. Join the halves with the wheel axles pointing out.", "Speilvend den første motorenheten. Sett halvdelene sammen med hjulakslene utover.", "Соберите второй узел зеркально. Соедините половины осями колёс наружу.", "Baue die zweite Motorgruppe spiegelbildlich. Verbinde beide Hälften mit den Radachsen nach außen."]
+    - title: ["Chassis and brick", "Understell og kloss", "Шасси и блок", "Fahrgestell und Stein"]
+      steps:
+        - page: 48
+          text: ["Turn the motors upside down. Lock the lower frame with four red pins.", "Snu motorene opp ned. Lås den nedre rammen med fire røde pinner.", "Переверните моторы. Закрепите нижнюю раму четырьмя красными штифтами.", "Drehe die Motoren um. Sichere den unteren Rahmen mit vier roten Stiften."]
+        - page: 57
+          text: ["Mount both small rollers on the black beam and attach it across the rear.", "Monter begge små ruller på den svarte bjelken og fest den på tvers bak.", "Установите оба малых ролика на чёрной балке и закрепите её поперёк задней части.", "Setze beide kleinen Rollen auf den schwarzen Balken und befestige ihn quer am Heck."]
+        - page: 70
+          text: ["Add the rear supports, fit the batteries and secure the EV3 with the first side brace.", "Sett på bakstøttene, sett inn batteriene og fest EV3-klossen med den første sidestøtten.", "Закрепите задние опоры, вставьте батарейки и зафиксируйте EV3 первой боковой распоркой.", "Montiere die hinteren Stützen, lege die Batterien ein und sichere den EV3 mit der ersten Seitenstrebe."]
+        - page: 83
+          text: ["Fit a wheel on each side after its upright brace. Secure the axles without pinching the tyres.", "Monter først sidestøtten og så hjulet på hver side. Lås akslene uten å klemme dekkene.", "С каждой стороны сначала установите стойку, затем колесо. Закрепите оси, не зажимая шины.", "Montiere auf jeder Seite zuerst die Strebe, dann das Rad. Sichere die Achsen ohne die Reifen einzuklemmen."]
+    - title: ["Lifting fork", "Løftegaffel", "Подъёмная вилка", "Hubgabel"]
+      steps:
+        - page: 89
+          text: ["Connect the two drive motors before filling the gap at the front.", "Koble til begge drivmotorene før du fyller åpningen foran.", "Подключите оба приводных мотора, пока спереди есть доступ.", "Schließe die beiden Antriebsmotoren an, solange die Öffnung vorne frei ist."]
+        - page: 102
+          text: ["Fit the short axle, red side beams and first pivot to the medium motor.", "Monter den korte akselen, de røde sidebjelkene og det første leddet på den mellomstore motoren.", "Установите на средний мотор короткую ось, красные боковые балки и первый шарнир.", "Montiere die kurze Achse, die roten Seitenbalken und das erste Gelenk am mittleren Motor."]
+        - page: 120
+          text: ["Build the two side links around the transverse axles. Keep the yellow bushes outside.", "Bygg begge sideleddene rundt tverrakslene. Hold de gule bøssingene på utsiden.", "Соберите боковые тяги на поперечных осях. Оставьте жёлтые втулки снаружи.", "Setze die beiden seitlichen Hebel auf die Querachsen. Die gelben Buchsen bleiben außen."]
+        - page: 126
+          text: ["Join the long bent arms with the grey axles and red centre sleeve.", "Koble de lange vinkelarmene med de grå akslene og den røde midthylsen.", "Соедините длинные изогнутые рычаги серыми осями и красной муфтой по центру.", "Verbinde die langen Winkelarme mit den grauen Achsen und der roten Mittelhülse."]
+        - page: 132
+          text: ["Plug the fork motor into A and secure the unit with the two red pins. Keep the cable above the linkage.", "Koble gaffelmotoren til A og lås enheten med de to røde pinnene. Hold kabelen over leddene.", "Подключите мотор вилки к A и закрепите узел двумя красными штифтами. Проведите кабель над тягами.", "Schließe den Gabelmotor an A an und sichere ihn mit beiden roten Stiften. Führe das Kabel über das Gestänge."]
+
+compact-bot:
+  credit: ["Design by Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Brian Wheeler, Hoosier Girlz · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Three large motors", "Tre store motorer", "Три больших мотора", "Drei große Motoren"]
+      steps:
+        - page: 1
+          text: ["This LXF shows the finished ball-caster variant without steps. The third large motor is extra.", "LXF-filen viser den ferdige varianten med kulehjul uten byggetrinn. Du trenger en ekstra stor motor.", "В LXF представлена готовая версия с шаровой опорой без шагов сборки. Третий большой мотор нужен дополнительно.", "Die LXF-Datei zeigt die fertige Kugelrollenvariante ohne Bauschritte. Ein dritter großer Motor wird zusätzlich benötigt."]
+        - page: 1
+          text: ["Group the two drive motors around the centre motor. Its red output projects beyond the front crossbar.", "Plasser de to drivmotorene rundt midtmotoren. Det røde navet på midtmotoren stikker ut foran tverrbjelken.", "Разместите два приводных мотора по бокам центрального. Его красная ступица выступает за переднюю поперечину.", "Ordne die beiden Antriebsmotoren um den mittleren Motor an. Dessen rote Nabe ragt über den vorderen Querbalken hinaus."]
+        - page: 1
+          text: ["Fit a tyre on each outer hub. Leave room above both wheels for the horizontal side beams.", "Sett hjul på begge ytre nav. La det være plass til de vannrette sidebjelkene over hjulene.", "Установите колёса на внешние ступицы. Оставьте сверху место для горизонтальных боковых балок.", "Setze die Räder auf die äußeren Naben. Lasse darüber Platz für die waagerechten Seitenbalken."]
+    - title: ["Rear bumper", "Støtfanger bak", "Задний бампер", "Heckstoßfänger"]
+      steps:
+        - page: 1
+          text: ["Use the caster socket under the rear of this chassis. Keep the rear bumper straight and clear of the ball.", "Bruk kuleholderen under bakenden av understellet. Hold støtfangeren rett og unna kulen.", "Поставьте гнездо шаровой опоры снизу сзади. Задний бампер должен быть прямым и не задевать шар.", "Montiere die Kugelaufnahme hinten unter dem Fahrgestell. Halte den Heckstoßfänger gerade und von der Kugel frei."]
+        - page: 1
+          text: ["Support the EV3 on the angled side beams. Connect the centre motor to A and the drive pair to B and C.", "Støtt EV3-klossen på de vinklede sidebjelkene. Koble midtmotoren til A og drivmotorene til B og C.", "Закрепите EV3 на угловых боковинах. Центральный мотор подключите к A, приводные к B и C.", "Stütze den EV3 mit den seitlichen Winkelbalken ab. Verbinde den mittleren Motor mit A und die Fahrmotoren mit B und C."]
+
+cyberbot:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["NXT frame", "NXT-ramme", "Рама NXT", "NXT-Rahmen"]
+      steps:
+        - page: 1
+          text: ["The LXF has no numbered sequence. Use the tall handle to orient the model and find the two drive motors underneath.", "LXF-filen har ingen nummererte trinn. Bruk det høye håndtaket som holdepunkt og finn de to drivmotorene under.", "В LXF нет нумерованных шагов. Ориентируйтесь по высокой ручке и найдите два приводных мотора внизу.", "Die LXF-Datei enthält keine nummerierte Folge. Orientiere dich am hohen Griff und suche die beiden Fahrmotoren darunter."]
+        - page: 1
+          text: ["Keep the drive wheels outside the frame. Face the orange touch button and ultrasonic sensor forward.", "Plasser drivhjulene utenfor rammen. Rett den oransje trykknappen og ultralydsensoren fremover.", "Поставьте ведущие колёса снаружи рамы. Направьте оранжевую кнопку и ультразвуковой датчик вперёд.", "Ordne die Antriebsräder außen am Rahmen an. Richte die orange Taste und den Ultraschallsensor nach vorne."]
+        - page: 1
+          text: ["The upright third NXT motor is a separate module. Its orange hub sits above the front sensors.", "Den tredje NXT-motoren står loddrett som en egen modul. Det oransje navet sitter over sensorene foran.", "Третий мотор NXT образует отдельный вертикальный модуль. Его оранжевая ступица находится над передними датчиками.", "Der dritte NXT-Motor steht als eigenes Modul aufrecht. Seine orange Nabe sitzt über den vorderen Sensoren."]
+    - title: ["EV3 adaptation", "Tilpasning til EV3", "Адаптация для EV3", "Umbau auf EV3"]
+      steps:
+        - page: 1
+          text: ["Adapt the two side supports to the EV3. Leave enough space under the handle for the cables.", "Tilpass sidestøttene til EV3-klossen. La det være plass til kablene under håndtaket.", "Подгоните боковые опоры под блок EV3. Оставьте место под ручкой для кабелей.", "Passe die Seitenstützen an den EV3 an. Lasse Platz unter dem Griff für die Kabel."]
+        - page: 1
+          text: ["For this setup mount an EV3 colour sensor under a light shield, lens down on 3. Connect touch to 1.", "Her monteres en EV3-fargesensor under en lysskjerm, med linsen ned, på 3. Koble trykksensoren til 1.", "Здесь поставьте датчик цвета EV3 под светозащитный кожух линзой вниз и подключите к 3. Датчик касания подключите к 1.", "Setze hier einen EV3-Farbsensor mit der Linse nach unten unter einen Lichtschutz. Verbinde ihn mit 3 und den Berührungssensor mit 1."]
+
+nxt-rov3r:
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 109
+  chapters:
+    - title: ["NXT drive frame", "NXT-motorramme", "Привод NXT", "NXT-Antriebsrahmen"]
+      steps:
+        - page: 12
+          text: ["Slide the axle through the first orange hub and build the angled support around it.", "Skyv akselen gjennom det første oransje navet og bygg vinkelstøtten rundt det.", "Вставьте ось в первую оранжевую ступицу и соберите вокруг неё угловую опору.", "Stecke die Achse durch die erste orange Nabe und baue die Winkelstütze darum."]
+        - page: 24
+          text: ["Build the opposite motor assembly. Both long wheel axles must point out.", "Bygg motorenheten på motsatt side. Begge lange hjulaksler skal peke utover.", "Соберите второй моторный узел зеркально. Обе длинные оси колёс направьте наружу.", "Baue die gegenüberliegende Motorgruppe. Beide langen Radachsen zeigen nach außen."]
+        - page: 32
+          text: ["Join the motors with the transverse axle and light grey beam.", "Koble sammen motorene med tverrakselen og den lysegrå bjelken.", "Соедините моторы поперечной осью и светло-серой балкой.", "Verbinde die Motoren mit der Querachse und dem hellgrauen Balken."]
+        - page: 40
+          text: ["Fit the third motor between the side supports. Close the front fork with its cross axle.", "Fest den tredje motoren mellom sidestøttene. Lukk gaffelen foran med tverrakselen.", "Установите третий мотор между боковыми опорами. Замкните переднюю вилку поперечной осью.", "Setze den dritten Motor zwischen die Seitenstützen und schließe die vordere Gabel mit der Querachse."]
+    - title: ["Wheels and brick", "Hjul og kloss", "Колёса и блок", "Räder und Stein"]
+      steps:
+        - page: 50
+          text: ["Brace the fork motor from above and secure both wheels with orange stops.", "Støtt gaffelmotoren ovenfra og fest hjulene med oransje stoppere.", "Укрепите мотор вилки сверху и закрепите оба колеса оранжевыми стопорами.", "Stütze den Gabelmotor von oben ab und sichere beide Räder mit den orangefarbenen Anschlägen."]
+        - page: 59
+          text: ["Connect the rear uprights. Build the swivel fork around the small bare rim.", "Koble sammen bakstøttene. Bygg svinggaffelen rundt den lille felgen uten dekk.", "Соедините задние стойки. Соберите поворотную вилку вокруг малого обода без шины.", "Verbinde die hinteren Stützen. Baue die Schwenkgabel um die kleine Felge ohne Reifen."]
+        - page: 68
+          text: ["Attach the swivel at the centre of the rear frame. Check that it turns freely.", "Fest svinghjulet midt på bakrammen. Sjekk at det kan svinge fritt.", "Закрепите поворотное колесо по центру задней рамы. Проверьте свободу поворота.", "Befestige die Lenkrolle mittig am hinteren Rahmen. Sie muss frei schwenken können."]
+        - page: 75
+          text: ["Close the rear crossbar. The drawing shows an NXT. Adapt the supports for the EV3 before wiring.", "Fest bakre tverrbjelke. Bildet viser en NXT-kloss. Tilpass støttene til EV3 før du kobler til kablene.", "Закрепите заднюю поперечину. На фото блок NXT. До подключения кабелей подгоните опоры под EV3.", "Montiere die hintere Querstrebe. Das Bild zeigt einen NXT. Passe die Halter vor dem Verkabeln an den EV3 an."]
+    - title: ["Front sensors", "Sensorer foran", "Передние датчики", "Vordere Sensoren"]
+      steps:
+        - page: 92
+          text: ["On the original NXT, the ultrasonic sensor sits under the fork motor. Keep the fork clear.", "På den opprinnelige NXT-modellen sitter ultralydsensoren under gaffelmotoren. La gaffelen bevege seg fritt.", "На исходной модели NXT ультразвуковой датчик стоит под мотором вилки. Оставьте место для хода вилки.", "Beim NXT sitzt der Ultraschallsensor unter dem Gabelmotor. Halte den Weg der Gabel frei."]
+        - page: 109
+          text: ["The photos show two different side sensors. Our EV3 version uses two forward-facing touch sensors on 1 and 2.", "Bildene viser to ulike sidesensorer. EV3-versjonen vår bruker to fremovervendte trykksensorer på 1 og 2.", "На фото по бокам разные датчики. В нашей версии EV3 установите два датчика касания вперёд и подключите к 1 и 2.", "Die Fotos zeigen zwei verschiedene Seitensensoren. Unsere EV3-Version nutzt zwei nach vorn gerichtete Berührungssensoren an 1 und 2."]
+
+nxtbot:
+  credit: ["Design by Tim, Team Cassapeia · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Tim, Team Cassapeia · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Tim, Team Cassapeia · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Tim, Team Cassapeia · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Protective frame", "Beskyttelsesramme", "Защитная рама", "Schutzrahmen"]
+      steps:
+        - page: 1
+          text: ["The LXF shows a complete NXT model without numbered steps. Follow the low outer wall around the wheels.", "LXF-filen viser en ferdig NXT-modell uten nummererte trinn. Følg den lave ytterrammen rundt hjulene.", "В LXF показана готовая модель NXT без шагов сборки. Проследите, как низкая рама огибает колёса.", "Die LXF-Datei zeigt ein fertiges NXT-Modell ohne nummerierte Schritte. Folge dem niedrigen Außenrahmen um die Räder."]
+        - page: 1
+          text: ["Align the two motors beneath the brick. Keep the side rails outside the tyres and check the corner gaps.", "Rett inn motorene under klossen. Hold sideskinnene utenfor dekkene og sjekk klaringen i hjørnene.", "Выровняйте моторы под блоком. Проведите боковые балки снаружи шин и проверьте зазоры по углам.", "Richte die Motoren unter dem Stein aus. Führe die Seitenholme außen um die Reifen und prüfe die Abstände an den Ecken."]
+        - page: 1
+          text: ["Brace the upper brick with vertical beams. Adapt their mounting holes for the EV3 version.", "Fest klossen øverst med loddrette bjelker. Tilpass festehullene til EV3-versjonen.", "Зафиксируйте блок сверху вертикальными балками. Для EV3 подберите подходящие крепёжные отверстия.", "Sichere den oberen Stein mit senkrechten Balken. Passe die Befestigungspunkte für den EV3 an."]
+    - title: ["Two bumpers", "To støtfangere", "Два бампера", "Zwei Stoßfänger"]
+      steps:
+        - page: 1
+          text: ["Locate both touch sensors in the model. Check each button reaches the bumper and springs back independently.", "Finn begge trykksensorene i modellen. Kontroller at hver knapp når støtfangeren og fjærer tilbake uavhengig av den andre.", "Найдите оба датчика касания. Проверьте, что каждая кнопка достаёт до бампера и возвращается независимо от другой.", "Suche beide Berührungssensoren im Modell. Prüfe, ob jede Taste den Stoßfänger erreicht und einzeln zurückfedert."]
+        - page: 1
+          text: ["Use ports 1 and 2 for the two switches. For line sensing leave a clear opening below the colour sensor on 3.", "Bruk port 1 og 2 til bryterne. For linjelesing lar du det være fri sikt under fargesensoren på 3.", "Подключите кнопки к портам 1 и 2. Для распознавания линии оставьте просвет под датчиком цвета на 3.", "Verbinde die Taster mit 1 und 2. Für die Linienerkennung braucht der Farbsensor an 3 freie Sicht nach unten."]
+
+nxt-driving-base:
+  credit: ["Design by Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Muhannad Al-Khodari, roboticarena.net · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 25
+  chapters:
+    - title: ["Left and right sides", "Venstre og høyre side", "Левая и правая стороны", "Linke und rechte Seite"]
+      steps:
+        - page: 2
+          text: ["Fit the axle through the orange hub. Pin the angled beams on opposite faces.", "Tre akselen gjennom det oransje navet. Fest vinkelbjelkene på hver sin side.", "Вставьте ось в оранжевую ступицу. Закрепите угловые балки с противоположных сторон.", "Schiebe die Achse durch die orange Nabe und befestige die Winkelbalken auf gegenüberliegenden Seiten."]
+        - page: 6
+          text: ["Fit the short bracket and bent front arm. Its short axle points sideways.", "Monter den korte braketten og den bøyde armen foran. Den korte akselen peker til siden.", "Поставьте короткий кронштейн и изогнутый передний рычаг. Короткая ось направлена вбок.", "Montiere den kurzen Halter und den gebogenen Vorderarm. Seine kurze Achse zeigt zur Seite."]
+        - page: 9
+          text: ["Turn the assembly over to insert the long cross axle with the blue connector.", "Snu enheten for å sette inn den lange tverrakselen med blå kobling.", "Переверните узел и вставьте длинную поперечную ось с синим соединителем.", "Drehe die Baugruppe um und setze die lange Querachse mit dem blauen Verbinder ein."]
+        - page: 16
+          text: ["Mirror the first side and join the two motors with both arms facing forward.", "Speilvend den første siden og sett motorene sammen med begge armene fremover.", "Соберите вторую сторону зеркально. Соедините моторы, направив оба рычага вперёд.", "Baue die zweite Seite spiegelbildlich. Verbinde die Motoren mit beiden Armen nach vorne."]
+    - title: ["Wheel supports", "Hjulfester", "Опоры колёс", "Radhalter"]
+      steps:
+        - page: 19
+          text: ["Add the rear beam and fit the two large tyres to the outer axles.", "Monter bakbjelken og sett de to store hjulene på de ytre akslene.", "Добавьте заднюю балку и поставьте два больших колеса на внешние оси.", "Montiere den hinteren Balken und stecke beide großen Räder auf die äußeren Achsen."]
+        - page: 20
+          text: ["Fit the brick between the uprights. For EV3, adapt these NXT mounts and connect the drive motors to B and C.", "Sett klossen mellom støttene. For EV3 tilpasser du NXT-festene og kobler drivmotorene til B og C.", "Поставьте блок между стойками. Для EV3 подгоните крепления NXT и подключите привод к B и C.", "Setze den Stein zwischen die Stützen. Passe für den EV3 die NXT-Halter an und verbinde die Antriebsmotoren mit B und C."]
+        - page: 24
+          text: ["Fit a small wheel under each rear corner. Check that all four wheels touch the table.", "Monter et lite hjul under hvert bakhjørne. Kontroller at alle fire hjul berører bordet.", "Закрепите по маленькому колесу под каждым задним углом. Все четыре колеса должны касаться стола.", "Setze unter jede hintere Ecke ein kleines Rad. Alle vier Räder sollen den Tisch berühren."]
+
+nxt-camp-bot:
+  credit: ["Design by Sam Last · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Sam Last · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sam Last · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sam Last · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Compact chassis", "Kompakt understell", "Компактное шасси", "Kompaktes Fahrgestell"]
+      steps:
+        - page: 1
+          text: ["The LXF contains a finished NXT model without steps. Locate both rectangular frames between the motors.", "LXF-filen inneholder en ferdig NXT-modell uten trinn. Finn de to rektangulære rammene mellom motorene.", "В LXF сохранена готовая модель NXT без шагов сборки. Найдите две прямоугольные рамы между моторами.", "Die LXF-Datei enthält das fertige NXT-Modell ohne Bauschritte. Suche die beiden Rechteckrahmen zwischen den Motoren."]
+        - page: 1
+          text: ["Keep both motor sockets facing the same end. Fit the tyres outside the drive hubs.", "La begge motorkontaktene vende samme vei. Monter hjulene utenpå drivnavene.", "Направьте разъёмы моторов в одну сторону. Поставьте колёса на ступицы снаружи.", "Richte beide Motorbuchsen zum selben Ende aus. Setze die Räder außen auf die Antriebsnaben."]
+        - page: 1
+          text: ["Join the motor ends with the light grey beam below the sockets.", "Koble sammen motorendene med den lysegrå bjelken under kontaktene.", "Соедините концы моторов светло-серой балкой под разъёмами.", "Verbinde die Motorenden mit dem hellgrauen Balken unter den Buchsen."]
+    - title: ["Sliding supports", "Glidestøtter", "Скользящие опоры", "Gleitstützen"]
+      steps:
+        - page: 1
+          text: ["Match the height of the two small round skids under the beam. Both should rest on the table.", "Monter de to små runde glidestøttene like høyt under bjelken. Begge skal hvile på bordet.", "Установите два круглых полоза под балкой на одной высоте. Оба должны касаться стола.", "Setze die beiden runden Gleiter unter dem Balken auf gleiche Höhe. Beide sollen auf dem Tisch aufliegen."]
+        - page: 1
+          text: ["Adapt the upper supports for EV3. Route the B and C cables above the skids and away from the tyres.", "Tilpass de øvre støttene til EV3. Før kablene til B og C over glidestøttene og unna dekkene.", "Подгоните верхние опоры под EV3. Проведите кабели B и C над полозьями в стороне от шин.", "Passe die oberen Stützen an den EV3 an. Führe die Kabel für B und C oberhalb der Gleiter und von den Reifen weg."]
+
+domabot:
+  credit: ["Design by Damien Kee · Original NXT drawings on the author’s site", "Design av Damien Kee · Originale NXT-tegninger på forfatterens nettsted", "Модель — Damien Kee · Оригинальные схемы NXT на сайте автора", "Entwurf von Damien Kee · Originale NXT-Bilder auf der Website des Autors"]
+  chapters:
+    - title: ["Low motor mounts", "Lave motorfester", "Низкие крепления моторов", "Tiefe Motorhalter"]
+      steps:
+        - page: 2
+          text: ["Insert four pins into the brick and fit one angled bracket on each side.", "Sett fire pinner i klossen og fest en vinkelbrakett på hver side.", "Вставьте в блок четыре штифта и закрепите по уголку с каждой стороны.", "Setze vier Stifte in den Stein und befestige auf jeder Seite einen Winkelhalter."]
+        - page: 3
+          text: ["Mount the motors alongside the brick, hubs toward the sensor ports. Adapt the NXT mounts if using EV3.", "Monter motorene langs klossen med navene mot sensorportene. Tilpass NXT-festene ved bruk av EV3.", "Установите моторы по бокам блока ступицами к портам датчиков. Для EV3 подгоните крепления NXT.", "Befestige die Motoren seitlich am Stein mit den Naben zu den Sensoranschlüssen. Passe für den EV3 die NXT-Halter an."]
+        - page: 6
+          text: ["Turn the chassis over and join the motors with the long black beam.", "Snu understellet og koble sammen motorene med den lange svarte bjelken.", "Переверните шасси и соедините моторы длинной чёрной балкой.", "Drehe das Fahrgestell um und verbinde die Motoren mit dem langen schwarzen Balken."]
+        - page: 9
+          text: ["Space the small rear rollers with the bushes in the inset. Check that both turn freely.", "Plasser bøssingene mellom bakrullene som på detaljbildet. Sjekk at begge ruller går fritt.", "Расположите втулки задних роликов как на вставке. Оба ролика должны свободно вращаться.", "Setze die Buchsen der hinteren Rollen wie im Detailbild ein. Prüfe den freien Lauf beider Rollen."]
+    - title: ["Front of the robot", "Fronten på roboten", "Передняя часть", "Roboterfront"]
+      steps:
+        - page: 12
+          text: ["Stand the robot upright. Fit both drive axles, bushes and wheels.", "Snu roboten riktig vei. Monter begge drivakslene, bøssingene og hjulene.", "Переверните робота колёсами вниз. Установите обе ведущие оси, втулки и колёса.", "Stelle den Roboter aufrecht hin. Montiere beide Antriebsachsen, Buchsen und Räder."]
+        - page: 14
+          text: ["The NXT version has two upper sensors. Leave access to the sockets between them.", "NXT-versjonen har to sensorer oppe. La kontaktene mellom dem være tilgjengelige.", "У версии NXT два верхних датчика. Оставьте доступ к разъёмам между ними.", "Die NXT-Version hat zwei obere Sensoren. Halte die Buchsen dazwischen zugänglich."]
+        - page: 19
+          text: ["Mount the lower sensor on its drop bracket. For our EV3 setup fit the touch sensor facing forward on 1.", "Fest den nedre sensoren på den hengende braketten. Til vår EV3-versjon monterer du trykksensoren fremover på 1.", "Установите нижний датчик на подвесной кронштейн. Для нашей версии EV3 направьте датчик касания вперёд и подключите к 1.", "Montiere den unteren Sensor am hängenden Halter. Richte für unsere EV3-Version den Berührungssensor nach vorn und schließe ihn an 1 an."]
+
+four-wheel-sumo:
+  credit: ["Design by Sam Last · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av Sam Last · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sam Last · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sam Last · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Coupled axles", "Sammenkoblede aksler", "Связанные оси", "Gekoppelte Achsen"]
+      steps:
+        - page: 1
+          text: ["The LXF shows the complete NXT robot without steps. Rotate the view behind a wheel to inspect the gears.", "LXF-filen viser den ferdige NXT-roboten uten trinn. Drei visningen for å se tannhjulene bak et hjul.", "В LXF показан собранный робот NXT без шагов сборки. Поверните модель, чтобы увидеть шестерни за колесом.", "Die LXF-Datei zeigt den fertigen NXT-Roboter ohne Bauschritte. Drehe die Ansicht, um die Zahnräder hinter einem Rad zu sehen."]
+        - page: 1
+          text: ["On each side place a 24-tooth gear between two 40-tooth gears. All three must lie in the same plane.", "På hver side sitter et tannhjul med 24 tenner mellom to med 40 tenner. Alle tre skal ligge i samme plan.", "С каждой стороны поставьте шестерню на 24 зуба между двумя на 40. Все три должны лежать в одной плоскости.", "Setze auf jeder Seite ein Zahnrad mit 24 Zähnen zwischen zwei mit 40 Zähnen. Alle drei liegen in einer Ebene."]
+        - page: 1
+          text: ["Fit the four wheels. Turn one gently and check that its partner on the same side turns the same way.", "Monter de fire hjulene. Drei ett forsiktig og sjekk at det andre på samme side går samme vei.", "Установите четыре колеса. Осторожно поверните одно и проверьте, что второе на этой стороне вращается в ту же сторону.", "Montiere die vier Räder. Drehe eines vorsichtig und prüfe, ob das zweite auf derselben Seite gleichsinnig mitläuft."]
+    - title: ["Front sensors", "Sensorer foran", "Передние датчики", "Frontsensoren"]
+      steps:
+        - page: 1
+          text: ["Support the brick above the gears. Place the ultrasonic sensor behind the low front bar with both openings clear.", "Støtt klossen over tannhjulene. Sett ultralydsensoren bak den lave frontbjelken med begge åpninger fri.", "Установите блок над передачей. Поставьте ультразвуковой датчик за низкой передней балкой, оставив оба отверстия открытыми.", "Stütze den Stein über den Zahnrädern ab. Setze den Ultraschallsensor mit freien Öffnungen hinter den niedrigen Frontbalken."]
+        - page: 1
+          text: ["For EV3 adapt the mounts, replace the NXT light sensor with a downward colour sensor on 3 and use ultrasonic on 4.", "Tilpass festene til EV3. Bytt NXT-lyssensoren med en nedovervendt fargesensor på 3 og koble ultralydsensoren til 4.", "Для EV3 подгоните крепления. Вместо датчика света NXT поставьте датчик цвета линзой вниз на 3, ультразвуковой подключите к 4.", "Passe die Halter für den EV3 an. Ersetze den NXT-Lichtsensor durch einen nach unten gerichteten Farbsensor an 3. Ultraschall kommt an 4."]
+
+triple-torque:
+  credit: ["Design by David Luders · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av David Luders · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — David Luders · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von David Luders · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Geared drive", "Drift med gir", "Привод с редуктором", "Getriebeantrieb"]
+      steps:
+        - page: 1
+          text: ["The picture shows the finished robot. In LXF steps 1–5 join the first colour sensor and its bracket to a large motor.", "Bildet viser den ferdige roboten. I LXF-trinn 1–5 festes den første fargesensoren med brakett til en stor motor.", "На рисунке готовый робот. В шагах LXF 1–5 прикрепите первый датчик цвета с кронштейном к большому мотору.", "Das Bild zeigt den fertigen Roboter. Montiere in den LXF-Schritten 1–5 den ersten Farbsensor mit Halter an einem großen Motor."]
+        - page: 1
+          text: ["In steps 6–11 assemble the wheel and 36-tooth gear. Mesh it with the 12-tooth pinion on the motor.", "I trinn 6–11 monterer du hjulet og tannhjulet med 36 tenner. La det gripe inn i motorens 12-tannshjul.", "В шагах 6–11 соберите колесо и шестерню на 36 зубьев. Введите её в зацепление с 12-зубой шестернёй мотора.", "Montiere in den Schritten 6–11 das Rad und das Zahnrad mit 36 Zähnen. Lass es in das Motorritzel mit 12 Zähnen greifen."]
+        - page: 1
+          text: ["In steps 12–18 add the frame, second drive motor and second colour sensor. Leave room for the centre motor.", "I trinn 12–18 monterer du rammen, den andre drivmotoren og den andre fargesensoren. La det være plass til midtmotoren.", "В шагах 12–18 установите раму, второй приводной мотор и второй датчик цвета. Оставьте место для центрального мотора.", "Montiere in den Schritten 12–18 den Rahmen, den zweiten Fahrmotor und den zweiten Farbsensor. Halte Platz für den mittleren Motor frei."]
+    - title: ["Lifting arms", "Løftearmer", "Подъёмные рычаги", "Hubarme"]
+      steps:
+        - page: 1
+          text: ["Step 19 has ten substeps. Fit both bent arms to the third large motor. Align their tips before fitting the red axles.", "Trinn 19 har ti deltrinn. Fest begge vinkelarmene til den tredje store motoren. Rett inn spissene før du monterer de røde akslene.", "В шаге 19 десять подшагов. Поставьте оба изогнутых рычага на третий большой мотор. Выровняйте концы до установки красных осей.", "Schritt 19 hat zehn Teilschritte. Montiere beide Winkelarme am dritten großen Motor. Richte die Spitzen vor dem Einsetzen der roten Achsen aus."]
+        - page: 1
+          text: ["In steps 20–28 brace the chassis and finish the second gear pair and wheel. Check both sides for free movement.", "I trinn 20–28 avstiver du understellet og fullfører det andre tannhjulsparet og hjulet. Sjekk at begge sider går fritt.", "В шагах 20–28 укрепите шасси, соберите вторую зубчатую пару и колесо. Проверьте свободный ход с обеих сторон.", "Versteife in den Schritten 20–28 das Fahrgestell. Ergänze das zweite Zahnradpaar und Rad. Prüfe beide Seiten auf freien Lauf."]
+        - page: 1
+          text: ["Fit the ultrasonic sensor in step 29 and the EV3 in step 35. Here the centre motor uses A and the colour sensors use 1 and 3.", "Monter ultralydsensoren i trinn 29 og EV3-klossen i trinn 35. Her brukes A til midtmotoren og 1 og 3 til fargesensorene.", "Установите ультразвуковой датчик в шаге 29, а блок EV3 в шаге 35. Здесь центральный мотор подключается к A, датчики цвета к 1 и 3.", "Montiere den Ultraschallsensor in Schritt 29 und den EV3 in Schritt 35. Hier kommt der mittlere Motor an A und die Farbsensoren an 1 und 3."]
+
+simple-sugo:
+  credit: ["Design by Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Phil Malone, GEARS · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Phil Malone, GEARS · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 12
+  chapters:
+    - title: ["Motor bridge", "Motorbro", "Перемычка моторов", "Motorbrücke"]
+      steps:
+        - page: 2
+          text: ["Pin both motors to the EV3 with blue pins. Keep the hubs outside.", "Fest begge motorene til EV3-klossen med blå pinner. Navene skal vende utover.", "Закрепите оба мотора на блоке EV3 синими штифтами. Направьте ступицы наружу.", "Befestige beide Motoren mit blauen Stiften am EV3. Die Naben zeigen nach außen."]
+        - page: 3
+          text: ["Join the motor housings with two parallel white beams above the buttons.", "Koble sammen motorhusene med to parallelle hvite bjelker over knappene.", "Соедините корпуса моторов двумя параллельными белыми балками над кнопками.", "Verbinde die Motorgehäuse über den Tasten mit zwei parallelen weißen Balken."]
+        - page: 4
+          text: ["Check the axle and pin positions in the inset before fitting both wheels.", "Sjekk plasseringen av aksel og pinner på detaljbildet før du setter på begge hjulene.", "Перед установкой колёс проверьте положение оси и штифтов на вставке.", "Prüfe vor der Radmontage im Detailbild die Position von Achse und Stiften."]
+        - page: 5
+          text: ["Centre the yellow rear roller between the two black supports.", "Plasser den gule bakrullen midt mellom de svarte støttene.", "Установите жёлтый задний ролик между двумя чёрными опорами.", "Setze die gelbe Heckrolle mittig zwischen die beiden schwarzen Stützen."]
+    - title: ["Edge sensors", "Kantsensorer", "Датчики края", "Randsensoren"]
+      steps:
+        - page: 7
+          text: ["Turn the base over and build mirrored sensor brackets around the wheel hubs.", "Snu understellet og bygg speilvendte sensorfester rundt hjulnavene.", "Переверните основание и соберите зеркальные крепления датчиков у ступиц.", "Drehe das Fahrgestell um und baue spiegelbildliche Sensorhalter um die Radnaben."]
+        - page: 9
+          text: ["Connect the downward colour sensors to 1 and 4. The centre SumoEyes module is separate.", "Koble de nedovervendte fargesensorene til 1 og 4. SumoEyes-modulen i midten er separat.", "Подключите направленные вниз датчики цвета к 1 и 4. В центре предусмотрен отдельный модуль SumoEyes.", "Verbinde die nach unten gerichteten Farbsensoren mit 1 und 4. Das mittlere SumoEyes-Modul ist separat."]
+        - page: 10
+          text: ["Fit the white front bar below the sensors. Keep both lenses clear.", "Monter den hvite frontbjelken under sensorene. Hold begge linsene fri.", "Поставьте белую переднюю балку под датчиками. Не закрывайте линзы.", "Befestige den weißen Frontbalken unter den Sensoren. Halte beide Linsen frei."]
+        - page: 11
+          text: ["Guide the cables down the outside of the motor housings. Use A and D for this build.", "Før kablene ned langs utsiden av motorhusene. Bruk A og D til denne modellen.", "Проведите кабели вниз по наружным сторонам корпусов моторов. Для этой модели используйте A и D.", "Führe die Kabel außen an den Motorgehäusen nach unten. Verwende hier A und D."]
+
+sambot:
+  credit: ["Design by Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Anderson Harayashiki Moreira · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 51
+  chapters:
+    - title: ["Three-motor chassis", "Understell med tre motorer", "Шасси с тремя моторами", "Fahrgestell mit drei Motoren"]
+      steps:
+        - page: 5
+          text: ["Join three large motors with rectangular frames. Line up the three red hubs.", "Koble sammen tre store motorer med rektangulære rammer. Still de tre røde navene på linje.", "Соедините три больших мотора прямоугольными рамами. Выровняйте три красные ступицы.", "Verbinde drei große Motoren mit Rechteckrahmen. Richte die drei roten Naben in einer Reihe aus."]
+        - page: 10
+          text: ["Brace the motor housings with the long white beam and fit the lower frame.", "Stiv av motorhusene med den lange hvite bjelken og sett på den nedre rammen.", "Укрепите корпуса моторов длинной белой балкой и поставьте нижнюю раму.", "Versteife die Motorgehäuse mit dem langen weißen Balken und setze den unteren Rahmen ein."]
+        - page: 20
+          text: ["Extend the two angled supports forward. Bridge them with the long rectangular frame.", "Bygg de to vinkelstøttene fremover. Koble dem sammen med den lange rektangulære rammen.", "Выведите две угловые опоры вперёд и соедините их длинной прямоугольной рамой.", "Verlängere beide Winkelstützen nach vorne. Verbinde sie mit dem langen Rechteckrahmen."]
+        - page: 32
+          text: ["Add the black uprights and secure the EV3 at an angle with its screen facing forward.", "Monter de svarte støttene og fest EV3-klossen på skrå med skjermen fremover.", "Установите чёрные стойки и закрепите блок EV3 под углом экраном вперёд.", "Montiere die schwarzen Stützen und befestige den EV3 schräg mit dem Display nach vorne."]
+    - title: ["Ramp and sensors", "Rampe og sensorer", "Рампа и датчики", "Rampe und Sensoren"]
+      steps:
+        - page: 35
+          text: ["Line up eight orange brick separators between two long beams. Point all the thin ends forward.", "Sett åtte oransje klossdelere på rekke mellom to lange bjelker. Rett alle de tynne endene fremover.", "Установите восемь оранжевых разделителей деталей между двумя длинными балками тонкими концами вперёд.", "Reihe acht orange Teiletrenner zwischen zwei langen Balken auf. Alle dünnen Enden zeigen nach vorne."]
+        - page: 43
+          text: ["Attach the ramp and turn the robot over. Fit the black blocks and grey plate behind the ramp.", "Fest rampen og snu roboten. Monter de svarte klossene og den grå platen bak rampen.", "Закрепите рампу и переверните робота. Установите за рампой чёрные кирпичики и серую пластину.", "Montiere die Rampe und drehe den Roboter um. Setze die schwarzen Steine und die graue Platte hinter die Rampe."]
+        - page: 45
+          text: ["Fit wheels on the two outer motor hubs. The middle hub stays bare.", "Monter hjul på de to ytre motornavene. La det midterste navet stå fritt.", "Поставьте колёса на две крайние ступицы. Центральная ступица остаётся свободной.", "Montiere die Räder auf den beiden äußeren Motornaben. Die mittlere Nabe bleibt frei."]
+        - page: 49
+          text: ["Mount the two ultrasonic sensors vertically on either side of the screen. Use ports 2 and 4 here.", "Fest ultralydsensorene loddrett på hver side av skjermen. Bruk port 2 og 4 her.", "Закрепите ультразвуковые датчики вертикально по бокам экрана. Здесь используются порты 2 и 4.", "Befestige die Ultraschallsensoren senkrecht neben dem Display. Verwende hier die Anschlüsse 2 und 4."]
+        - page: 50
+          text: ["Add the top touch sensor shown in the drawing. Keep the button clear of cables.", "Monter trykksensoren øverst som vist. Hold kablene unna knappen.", "Установите верхний датчик касания по рисунку. Отведите кабели от кнопки.", "Montiere den oberen Berührungssensor wie abgebildet. Halte die Taste von Kabeln frei."]
+
+flipper-sumo:
+  credit: ["Design by David Luders · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av David Luders · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — David Luders · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von David Luders · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 1
+  chapters:
+    - title: ["Four tyres", "Fire dekk", "Четыре шины", "Vier Reifen"]
+      steps:
+        - page: 1
+          text: ["The picture shows the finished build. LXF step 1 is the remote. Set it aside and open step 2 for the robot.", "Bildet viser den ferdige modellen. LXF-trinn 1 er fjernkontrollen. Legg den til side og åpne trinn 2 for roboten.", "На рисунке готовая модель. Шаг 1 в LXF — пульт. Отложите его и откройте шаг 2 для сборки робота.", "Das Bild zeigt das fertige Modell. LXF-Schritt 1 enthält die Fernbedienung. Lege sie beiseite und öffne Schritt 2 für den Roboter."]
+        - page: 1
+          text: ["In substeps 1–7 join the large motors with two rectangular frames and add the medium motor between them.", "I deltrinn 1–7 kobler du de store motorene med to rektangulære rammer og setter den mellomstore motoren mellom dem.", "В подшагах 1–7 соедините большие моторы двумя прямоугольными рамами и поставьте между ними средний мотор.", "Verbinde in den Teilschritten 1–7 die großen Motoren mit zwei Rechteckrahmen und setze den mittleren Motor dazwischen."]
+        - page: 1
+          text: ["Brace the frame and fit the EV3 in substep 17. Mount the downward colour sensor in 20 and the first two tyres in 21–22.", "Avstiv rammen og fest EV3-klossen i deltrinn 17. Monter fargesensoren vendt ned i 20 og de to første dekkene i 21–22.", "Укрепите раму и установите EV3 в подшаге 17. В подшаге 20 направьте датчик цвета вниз, в 21–22 установите первые два колеса.", "Versteife den Rahmen und montiere den EV3 in Teilschritt 17. Setze in 20 den Farbsensor nach unten ein und in 21–22 die ersten beiden Reifen."]
+    - title: ["Front lever", "Frontløfter", "Передний рычаг", "Frontheber"]
+      steps:
+        - page: 1
+          text: ["In substeps 25–30 mesh the 12- and 20-tooth bevel gears. Join the two black arms with the cross axle.", "I deltrinn 25–30 setter du koniske tannhjul med 12 og 20 tenner i inngrep. Koble de svarte armene med tverrakselen.", "В подшагах 25–30 соедините конические шестерни на 12 и 20 зубьев. Свяжите чёрные рычаги поперечной осью.", "Lass in den Teilschritten 25–30 die Kegelräder mit 12 und 20 Zähnen ineinandergreifen. Verbinde die schwarzen Arme mit der Querachse."]
+        - page: 1
+          text: ["Fit the last two tyres in substeps 34–35. Each side has two tyres side by side.", "Monter de siste to dekkene i deltrinn 34–35. På hver side sitter to dekk ved siden av hverandre.", "Установите последние два колеса в подшагах 34–35. На каждой стороне стоят две шины рядом.", "Montiere die letzten beiden Reifen in den Teilschritten 34–35. Auf jeder Seite sitzen zwei Reifen nebeneinander."]
+        - page: 1
+          text: ["Fit the infrared sensor on top in substep 42. The red axles in 43–44 are optional mounts for SumoEyes.", "Monter IR-sensoren øverst i deltrinn 42. De røde akslene i 43–44 er valgfrie fester til SumoEyes.", "Установите ИК-датчик сверху в подшаге 42. Красные оси в 43–44 служат дополнительными креплениями для SumoEyes.", "Montiere in Teilschritt 42 den Infrarotsensor oben. Die roten Achsen in 43–44 sind optionale Halter für SumoEyes."]
+
+quadcopter:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 43
+  chapters:
+    - title: ["Centre frame", "Midtramme", "Центральная рама", "Mittelrahmen"]
+      steps:
+        - page: 6
+          text: ["Build the first side rail in layers. Leave the blue and black pins protruding for the brick.", "Bygg den første sideskinnen lagvis. La de blå og svarte pinnene stikke ut til klossen.", "Соберите первую боковину послойно. Оставьте синие и чёрные штифты выступать для крепления блока.", "Baue die erste Seitenleiste in Schichten auf. Die blauen und schwarzen Stifte für den Stein stehen vor."]
+        - page: 9
+          text: ["Add the corner connectors and fit the EV3 between the two end beams.", "Sett på hjørnekoblingene og fest EV3-klossen mellom de to endebjelkene.", "Добавьте угловые соединители и закрепите EV3 между торцевыми балками.", "Montiere die Eckverbinder und setze den EV3 zwischen die beiden Endbalken."]
+        - page: 15
+          text: ["Mirror the first rail on the opposite side. Check that the display is clear.", "Speilvend den første skinnen på motsatt side. Hold skjermen fri.", "Соберите вторую боковину зеркально. Убедитесь, что экран открыт.", "Baue die zweite Leiste spiegelbildlich an. Das Display bleibt frei."]
+    - title: ["Four rotor arms", "Fire rotorarmer", "Четыре луча", "Vier Rotorarme"]
+      steps:
+        - page: 17
+          text: ["Pin a rectangular frame to the socket end of a large motor. You need four large motors in total.", "Fest en rektangulær ramme ved kabelkontakten på en stor motor. Du trenger fire store motorer i alt.", "Закрепите прямоугольную раму у разъёма большого мотора. Всего нужны четыре больших мотора.", "Befestige einen Rechteckrahmen am Anschlussende eines großen Motors. Insgesamt brauchst du vier große Motoren."]
+        - page: 24
+          text: ["Build the upright beside the red hub and insert the vertical rotor axle.", "Bygg støtten ved det røde navet og sett inn den loddrette rotorakselen.", "Соберите стойку у красной ступицы и вставьте вертикальную ось ротора.", "Baue die Stütze neben der roten Nabe und setze die senkrechte Rotorachse ein."]
+        - page: 29
+          text: ["Point the bent black blades in opposite directions. Fit the two pinions and the large gear as shown.", "Rett de svarte vinkelbladene hver sin vei. Monter de to små tannhjulene og det store som vist.", "Направьте чёрные изогнутые лопасти в разные стороны. Установите две малые шестерни и большую по рисунку.", "Richte die schwarzen Winkelblätter entgegengesetzt aus. Montiere die beiden Ritzel und das große Zahnrad wie gezeigt."]
+        - page: 33
+          text: ["Turn the centre frame over. Mount the first arm, then repeat the assembly on the other three sides.", "Snu midtrammen. Fest den første armen og gjenta byggingen på de tre andre sidene.", "Переверните центральную раму. Закрепите первый луч и повторите сборку на трёх остальных сторонах.", "Drehe den Mittelrahmen um. Montiere den ersten Arm und wiederhole den Aufbau an den drei übrigen Seiten."]
+        - page: 36
+          text: ["Cross-brace the centre with the frame and red pins.", "Stiv av midten med rammen og de røde pinnene.", "Укрепите центр поперечной рамой с красными штифтами.", "Versteife die Mitte mit dem Rahmen und den roten Stiften."]
+        - page: 42
+          text: ["Attach the gyro bracket at the centre. Keep this tabletop model unpowered. The controller has its own guide.", "Fest gyrobraketten i midten. La bordmodellen stå uten strøm. Kontrolleren har en egen veiledning.", "Установите крепление гироскопа по центру. Оставьте настольную модель без питания. Для пульта есть отдельная инструкция.", "Befestige den Gyrohalter in der Mitte. Lass das Tischmodell stromlos. Für die Fernsteuerung gibt es eine eigene Anleitung."]
+
+quadcopter/controller:
+  credit: ["Design by Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Sanjay Seshan & Arvind Seshan · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 22
+  chapters:
+    - title: ["Controller stand", "Stativ til kontrolleren", "Подставка пульта", "Ständer der Fernsteuerung"]
+      steps:
+        - page: 3
+          text: ["Use a separate EV3. Pin the two supports to the side of the brick with their free ends down.", "Bruk en egen EV3-kloss. Fest de to støttene på siden av klossen med de frie endene ned.", "Возьмите отдельный блок EV3. Закрепите на его боковой стороне две опоры свободными концами вниз.", "Verwende einen eigenen EV3. Befestige die beiden Stützen mit den freien Enden nach unten an der Seite."]
+        - page: 6
+          text: ["Join the lower ends with a beam. Turn the brick over and complete the triangular stand.", "Koble de nedre endene med en bjelke. Snu klossen og fullfør trekantstativet.", "Соедините нижние концы балкой. Переверните блок и завершите треугольную подставку.", "Verbinde die unteren Enden mit einem Balken. Drehe den Stein um und vervollständige den dreieckigen Ständer."]
+        - page: 9
+          text: ["Fit the long beam to the medium motor and mount it vertically alongside the EV3.", "Fest den lange bjelken til den mellomstore motoren og monter den loddrett ved siden av EV3-klossen.", "Прикрепите длинную балку к среднему мотору и установите его вертикально сбоку блока EV3.", "Setze den langen Balken an den mittleren Motor und montiere ihn senkrecht neben dem EV3."]
+    - title: ["Controls", "Betjening", "Органы управления", "Bedienelemente"]
+      steps:
+        - page: 13
+          text: ["Fit the rectangular frame on the opposite side. Mark the two ends with red and green pieces.", "Fest den rektangulære rammen på motsatt side. Marker endene med røde og grønne deler.", "Установите прямоугольную раму с другой стороны. Обозначьте концы красной и зелёной деталями.", "Setze den Rechteckrahmen auf die Gegenseite. Markiere seine Enden mit roten und grünen Teilen."]
+        - page: 19
+          text: ["Mount the two touch sensors with their buttons facing each other. Insert the short axles.", "Fest de to trykksensorene med knappene mot hverandre. Sett inn de korte akslene.", "Закрепите два датчика касания кнопками друг к другу. Вставьте короткие оси.", "Montiere die beiden Berührungssensoren mit den Tasten zueinander. Setze die kurzen Achsen ein."]
+        - page: 21
+          text: ["Centre the lever between the sensors and fit the two grey discs. Check that the lever clears the frame.", "Sentrer spaken mellom sensorene og sett på de to grå skivene. Sjekk at spaken går klar av rammen.", "Установите рычаг между датчиками и добавьте два серых диска. Проверьте, что рычаг не задевает раму.", "Zentriere den Hebel zwischen den Sensoren und montiere die beiden grauen Scheiben. Prüfe den Abstand zum Rahmen."]
+
+wytch3:
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 97
+  chapters:
+    - title: ["Tracked base and broom", "Belteunderstell og kost", "Гусеничное шасси и метла", "Kettenfahrwerk und Besen"]
+      steps:
+        - page: 2
+          text: ["Start with the assembled tracked base shown here. The photo sequence begins after the tracks and motors are fitted.", "Start med det ferdige belteunderstellet på bildet. Bildeserien begynner etter at belter og motorer er montert.", "Начните с показанного гусеничного шасси. На первом фото гусеницы и моторы уже установлены.", "Beginne mit dem abgebildeten Kettenfahrwerk. In der Fotoreihe sind Ketten und Motoren bereits montiert."]
+        - page: 4
+          text: ["Fit the grey disc to the medium motor with the red axle.", "Fest den grå skiven til den mellomstore motoren med den røde akselen.", "Установите серый диск на средний мотор с помощью красной оси.", "Befestige die graue Scheibe mit der roten Achse am mittleren Motor."]
+        - page: 10
+          text: ["Assemble the red bristles around the round hub. Join them to the long black broomstick above the EV3.", "Samle de røde bustene rundt navet. Fest dem til det lange svarte kosteskaftet over EV3-klossen.", "Соберите красные прутья вокруг круглой ступицы и соедините их с длинной чёрной ручкой над EV3.", "Ordne die roten Borsten um die runde Nabe an. Verbinde sie mit dem langen schwarzen Besenstiel über dem EV3."]
+        - page: 19
+          text: ["Overlap the black beams to extend the broomstick past the display.", "Legg de svarte bjelkene om hverandre og forleng kosteskaftet forbi skjermen.", "Соедините чёрные балки внахлёст, продлив ручку за край экрана.", "Verlängere den Stiel mit überlappenden schwarzen Balken über das Display hinaus."]
+    - title: ["Rider", "Rytter", "Фигурка", "Figur"]
+      steps:
+        - page: 24
+          text: ["Pin the angled black frame upright above the broomstick.", "Fest den svarte vinkelrammen stående over kosteskaftet.", "Закрепите чёрную угловую раму вертикально над ручкой метлы.", "Befestige den schwarzen Winkelrahmen aufrecht über dem Besenstiel."]
+        - page: 34
+          text: ["Build the two bent legs with red feet. Fit one on each side of the broom.", "Bygg to bøyde ben med røde føtter. Fest ett på hver side av kosten.", "Соберите две согнутые ноги с красными ступнями. Закрепите их по бокам метлы.", "Baue zwei angewinkelte Beine mit roten Füßen. Montiere je eines auf jeder Seite des Besens."]
+        - page: 39
+          text: ["Clip the links between the legs and the chassis. Keep them above the tracks.", "Fest stagene mellom bena og understellet. Hold dem over beltene.", "Соедините ноги с шасси тягами. Тяги должны проходить над гусеницами.", "Klipse die Stangen zwischen Beine und Fahrgestell. Halte sie über den Ketten."]
+        - page: 52
+          text: ["Add the white torso panels. Connect both arms across the broomstick with the grey axle.", "Monter de hvite kroppspanelene. Koble armene sammen over kosteskaftet med den grå akselen.", "Добавьте белые панели туловища. Соедините руки над ручкой метлы серой осью.", "Montiere die weißen Rumpfteile. Verbinde beide Arme mit der grauen Achse über dem Besenstiel."]
+    - title: ["Cloak and hat", "Kappe og hatt", "Плащ и шляпа", "Umhang und Hut"]
+      steps:
+        - page: 61
+          text: ["Layer the long white panels along the red and black beams and pin the cloak to the back.", "Legg de lange hvite panelene langs de røde og svarte bjelkene og fest kappen på ryggen.", "Уложите длинные белые панели вдоль красных и чёрных балок и закрепите плащ на спине.", "Lege die langen weißen Verkleidungen an die roten und schwarzen Balken und befestige den Umhang am Rücken."]
+        - page: 76
+          text: ["Assemble the red face around the grey centre. Add the pointed nose and two yellow eyes.", "Bygg det røde ansiktet rundt den grå midten. Sett på spiss nese og to gule øyne.", "Соберите красное лицо вокруг серой детали. Добавьте острый нос и два жёлтых глаза.", "Baue das rote Gesicht um die graue Mitte. Ergänze die spitze Nase und zwei gelbe Augen."]
+        - page: 88
+          text: ["Join the two white hat panels around the black supports and fit the crown above the eyes.", "Sett sammen de hvite hattepanelene rundt de svarte støttene og fest hatten over øynene.", "Соедините белые панели шляпы вокруг чёрных опор и закрепите верх шляпы над глазами.", "Verbinde die weißen Hutteile um die schwarzen Stützen und setze sie über die Augen."]
+        - page: 94
+          text: ["Close the black brim around the hat. Keep the infrared sensor on the base unobstructed.", "Lukk den svarte bremmen rundt hatten. Hold IR-sensoren på understellet fri.", "Замкните чёрные поля вокруг шляпы. Не закрывайте ИК-датчик на шасси.", "Schließe die schwarze Hutkrempe. Halte die Sicht des Infrarotsensors am Fahrgestell frei."]
+
+seesaw:
+  credit: ["Design by Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, Funers · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 16
+  chapters:
+    - title: ["Two riders", "To figurer", "Две фигурки", "Zwei Figuren"]
+      steps:
+        - page: 2
+          text: ["Gather parts for two matching riders. The cover lists sets 45544 and 45560. Start each rider with a vertical motor.", "Finn frem deler til to like figurer. Forsiden oppgir settene 45544 og 45560. Start hver figur med en loddrett motor.", "Подготовьте детали двух одинаковых фигурок. На обложке указаны наборы 45544 и 45560. Поставьте каждый мотор вертикально.", "Lege Teile für zwei gleiche Figuren bereit. Das Titelblatt nennt 45544 und 45560. Beginne jeweils mit einem senkrechten Motor."]
+        - page: 3
+          text: ["Join the long white beam to the angled support. Fit the dark link to the red motor hub.", "Koble den lange hvite bjelken til vinkelstøtten. Fest det mørke staget til det røde motornavet.", "Соедините длинную белую балку с угловой опорой. Закрепите тёмную тягу на красной ступице мотора.", "Verbinde den langen weißen Balken mit der Winkelstütze. Befestige die dunkle Stange an der roten Motornabe."]
+        - page: 7
+          text: ["Build the bent legs and feet. Join the arms across the front with the red handle.", "Bygg de bøyde bena og føttene. Koble armene sammen foran med det røde håndtaket.", "Соберите согнутые ноги и ступни. Спереди соедините руки красной рукояткой.", "Baue die angewinkelten Beine und Füße. Verbinde die Arme vorne mit dem roten Griff."]
+        - page: 8
+          text: ["Check both riders against the side view. Face them toward each other.", "Sammenlign begge figurene med sidevisningen. Vend dem mot hverandre.", "Сверьте обе фигурки с видом сбоку. Поверните их лицом друг к другу.", "Vergleiche beide Figuren mit der Seitenansicht. Stelle sie einander gegenüber."]
+    - title: ["Beam and pivot", "Vippebjelke og dreiepunkt", "Балка и опора", "Wippe und Drehpunkt"]
+      steps:
+        - page: 9
+          text: ["Join the two beam halves with the centre connectors. Keep both riders upright.", "Koble sammen bjelkehalvdelene med midtfestene. Hold begge figurene oppreist.", "Соедините половины балки центральными соединителями. Обе фигурки должны стоять вертикально.", "Verbinde die Balkenhälften mit den Mittelverbindern. Halte beide Figuren aufrecht."]
+        - page: 11
+          text: ["Fit the EV3 between the short crossbars in the middle of the beam.", "Fest EV3-klossen mellom de korte tverrbjelkene midt på vippen.", "Установите EV3 между короткими поперечинами в центре балки.", "Setze den EV3 zwischen die kurzen Querbalken in der Mitte der Wippe."]
+        - page: 13
+          text: ["Build the stand with two upright supports and a rectangular frame on each side.", "Bygg stativet med to loddrette støtter og en rektangulær ramme på hver side.", "Соберите основание с двумя стойками и прямоугольными рамами по бокам.", "Baue den Ständer mit zwei senkrechten Stützen und je einem Rechteckrahmen auf beiden Seiten."]
+        - page: 14
+          text: ["Pass the 5L axle through the pivot under the brick. Leave both motor cables slack as the beam tilts.", "Skyv 5L-akselen gjennom dreiepunktet under klossen. La begge motorkablene ha slakk når vippen vipper.", "Проденьте ось 5L через шарнир под блоком. Оставьте запас длины обоих кабелей для наклона балки.", "Schiebe die 5L-Achse durch das Gelenk unter dem Stein. Lasse beiden Motorkabeln beim Kippen genügend Spiel."]
+
+porter:
+  credit: ["Design by Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Young-jun Yi, Funers · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Young-jun Yi, Funers · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 18
+  chapters:
+    - title: ["Walking frame", "Gangmekanisme", "Шагающий механизм", "Laufwerk"]
+      steps:
+        - page: 7
+          text: ["Start here with printed steps 1–6. Pin the black brackets to the upright motor and add the lower crank.", "Start her med de trykte trinnene 1–6. Fest de svarte brakettene på den stående motoren og monter sveiven nederst.", "Начните здесь с печатных шагов 1–6. Закрепите чёрные кронштейны на вертикальном моторе и добавьте нижний кривошип.", "Beginne hier mit den gedruckten Schritten 1–6. Befestige die schwarzen Halter am stehenden Motor und montiere die untere Kurbel."]
+        - page: 3
+          text: ["Return to printed step 7. Join the upper and lower beams with the leg link and tan pivot pins.", "Gå tilbake til trykt trinn 7. Koble øvre og nedre bjelke med benstaget og de beige leddpinnene.", "Вернитесь к печатному шагу 7. Соедините верхнюю и нижнюю балки тягой ноги и бежевыми шарнирными штифтами.", "Gehe zum gedruckten Schritt 7 zurück. Verbinde den oberen und unteren Balken mit dem Beingestänge und den beigen Gelenkstiften."]
+        - page: 5
+          text: ["Add the foot, build the arch over the motor and fit the first red handle.", "Monter foten, bygg buen over motoren og fest det første røde håndtaket.", "Установите ступню, соберите дугу над мотором и закрепите первую красную ручку.", "Montiere den Fuß, baue den Bogen über dem Motor und befestige den ersten roten Griff."]
+        - page: 8
+          text: ["Complete the other leg and handle. Mount the infrared sensor as the head facing the cart.", "Fullfør det andre benet og håndtaket. Sett IR-sensoren på som hode vendt mot vognen.", "Завершите вторую ногу и ручку. Установите ИК-датчик вместо головы лицом к тележке.", "Vervollständige das zweite Bein und den Griff. Montiere den Infrarotsensor als Kopf mit Blick zum Wagen."]
+    - title: ["Cart and steering", "Vogn og styring", "Тележка и рулевой механизм", "Wagen und Lenkung"]
+      steps:
+        - page: 10
+          text: ["Build the red and black rails around the EV3 and turn the brick over.", "Bygg røde og svarte skinner rundt EV3-klossen og snu klossen.", "Соберите красно-чёрное ограждение вокруг EV3 и переверните блок.", "Baue die roten und schwarzen Schienen um den EV3 und drehe den Stein um."]
+        - page: 12
+          text: ["Pin the steering beam to the medium motor. Mount this unit under the cart.", "Fest styrebjelken til den mellomstore motoren. Monter enheten under vognen.", "Прикрепите рулевую балку к среднему мотору. Установите узел под тележкой.", "Befestige den Lenkbalken am mittleren Motor und montiere die Einheit unter dem Wagen."]
+        - page: 14
+          text: ["Connect both long handles to the cart. Check the joint circled in printed step 69.", "Fest begge lange håndtak til vognen. Sjekk leddet som er markert i trykt trinn 69.", "Соедините обе длинные ручки с тележкой. Проверьте обведённый шарнир на печатном шаге 69.", "Verbinde beide langen Griffe mit dem Wagen. Prüfe das eingekreiste Gelenk in Schritt 69."]
+        - page: 15
+          text: ["Pin the white side panels to the two grey frames and hinge the tray above the brick.", "Fest de hvite sidepanelene til de to grå rammene og heng brettet på leddene over klossen.", "Закрепите белые боковины на двух серых рамах и установите лоток на шарниры над блоком.", "Befestige die weißen Seiten an den zwei grauen Rahmen und hänge die Ladefläche über dem Stein ein."]
+        - page: 16
+          text: ["Lower the tray and fit both wheels. Move the small tyre to the position marked by the red arrow.", "Senk brettet og monter begge hjulene. Flytt det lille dekket til stedet den røde pilen viser.", "Опустите лоток и поставьте оба колеса. Переместите маленькую шину в положение, отмеченное красной стрелкой.", "Senke die Ladefläche ab und montiere beide Räder. Verschiebe den kleinen Reifen an die mit dem roten Pfeil markierte Stelle."]
+        - page: 17
+          text: ["Connect steering to A, the leg crank to D and the infrared sensor to 4.", "Koble styringen til A, bensveiven til D og IR-sensoren til 4.", "Подключите рулевой мотор к A, привод ног к D, а ИК-датчик к 4.", "Schließe die Lenkung an A, die Beinkurbel an D und den Infrarotsensor an 4 an."]
+
+im-possible-too:
+  credit: ["Design by Stu Nicholls · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Stu Nicholls · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Stu Nicholls · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Stu Nicholls · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 60
+  chapters:
+    - title: ["Single-motor drive", "Drift med én motor", "Привод с одним мотором", "Antrieb mit einem Motor"]
+      steps:
+        - page: 7
+          text: ["Build the front bearing block on the medium motor. Insert the five parallel axles in the order shown.", "Bygg akselstøtten foran på den mellomstore motoren. Sett inn de fem parallelle akslene i vist rekkefølge.", "Соберите опору осей перед средним мотором. Вставьте пять параллельных осей по рисунку.", "Baue den vorderen Lagerblock am mittleren Motor. Setze die fünf parallelen Achsen wie abgebildet ein."]
+        - page: 9
+          text: ["Alternate the small and large gears across the axle row. Check each mesh before closing the frame.", "Veksle mellom små og store tannhjul langs akselrekken. Sjekk hvert inngrep før du lukker rammen.", "Чередуйте малые и большие шестерни на осях. До закрытия рамы проверьте каждую пару.", "Setze abwechselnd kleine und große Zahnräder ein. Prüfe jeden Eingriff, bevor du den Rahmen schließt."]
+        - page: 23
+          text: ["Brace the gear train with the black crossbars and two long white rails.", "Stiv av tannhjulsrekken med svarte tverrbjelker og to lange hvite skinner.", "Укрепите передачу чёрными поперечинами и двумя длинными белыми балками.", "Stütze das Getriebe mit schwarzen Querbalken und zwei langen weißen Leisten ab."]
+        - page: 28
+          text: ["Mount the infrared sensor on the red arms. Hang the first two leg beams from the cross axle.", "Fest IR-sensoren på de røde armene. Heng de to første benbjelkene på tverrakselen.", "Установите ИК-датчик на красные рычаги. Подвесьте первые две балки ног на поперечной оси.", "Montiere den Infrarotsensor an den roten Armen. Hänge die ersten beiden Beinbalken an die Querachse."]
+    - title: ["Turntable feet", "Føtter med dreieskiver", "Стопы с поворотными кругами", "Drehtellerfüße"]
+      steps:
+        - page: 31
+          text: ["Add the other pair of beams. Keep the two vertical shafts between the leg supports.", "Fest det andre bjelkeparet. Hold de to loddrette akslene mellom benstøttene.", "Установите вторую пару балок. Оставьте два вертикальных вала между опорами ног.", "Montiere das zweite Balkenpaar. Die beiden senkrechten Wellen liegen zwischen den Beinstützen."]
+        - page: 35
+          text: ["Fit a type 2 turntable to the small frame. You need two of these extra parts.", "Fest en dreieskive av type 2 til den lille rammen. Du trenger to slike ekstradeler.", "Закрепите поворотный круг типа 2 на малой раме. Понадобятся две такие дополнительные детали.", "Befestige einen Drehteller vom Typ 2 am kleinen Rahmen. Du brauchst zwei dieser Zusatzteile."]
+        - page: 42
+          text: ["Complete both feet with the upper frame and centre gear. Check the gear position from underneath.", "Fullfør begge føttene med den øvre rammen og midttannhjulet. Sjekk tannhjulet nedenfra.", "Добавьте верхнюю раму и центральную шестерню на обе стопы. Проверьте положение шестерни снизу.", "Ergänze an beiden Füßen den oberen Rahmen und das mittlere Zahnrad. Prüfe dessen Lage von unten."]
+        - page: 44
+          text: ["Slide each foot onto its shaft before fastening the leg beams.", "Skyv hver fot inn på akselen før du fester benbjelkene.", "Наденьте каждую стопу на её вал и закрепите балки ног.", "Schiebe jeden Fuß auf seine Welle, bevor du die Beinbalken befestigst."]
+    - title: ["Linkages and brick", "Stag og kloss", "Тяги и блок", "Gestänge und Stein"]
+      steps:
+        - page: 49
+          text: ["Fit the two short black links from the yellow pages to the outer leg beams.", "Fest de to korte svarte stagene fra de gule sidene på de ytre benbjelkene.", "Установите две короткие чёрные тяги с жёлтых страниц на наружные балки ног.", "Befestige die beiden kurzen schwarzen Stangen von den gelben Seiten an den äußeren Beinbalken."]
+        - page: 58
+          text: ["Add the remaining leg braces. Route the cables above the gear train before installing the EV3.", "Sett på resten av benstøttene. Før kablene over tannhjulene før du monterer EV3-klossen.", "Добавьте остальные распорки ног. Проложите кабели над передачей до установки EV3.", "Montiere die übrigen Beinstreben. Führe die Kabel vor dem Einbau des EV3 über das Getriebe."]
+        - page: 59
+          text: ["Centre the brick over both feet. Keep the motor cable on A clear of the moving legs.", "Sentrer klossen over føttene. Hold motorkabelen til A unna bena som beveger seg.", "Установите блок по центру над стопами. Отведите кабель мотора A от подвижных ног.", "Setze den Stein mittig über die Füße. Halte das Motorkabel an A von den beweglichen Beinen fern."]
+
+roost3r:
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 187
+  chapters:
+    - title: ["Gear train", "Tannhjulsrekke", "Зубчатая передача", "Zahnradgetriebe"]
+      steps:
+        - page: 8
+          text: ["Slide the long axle through the red hub. Join the two black arms with the short red spacer.", "Skyv den lange akselen gjennom det røde navet. Koble de svarte armene med det korte røde mellomstykket.", "Проденьте длинную ось через красную ступицу. Соедините чёрные рычаги короткой красной проставкой.", "Schiebe die lange Achse durch die rote Nabe. Verbinde die schwarzen Arme mit dem kurzen roten Abstandhalter."]
+        - page: 19
+          text: ["Brace the motor with parallel black rails. Build a matching pivot bracket on each side.", "Avstiv motoren med parallelle svarte skinner. Bygg et likt leddfeste på hver side.", "Укрепите мотор параллельными чёрными балками. Соберите одинаковые шарнирные опоры с двух сторон.", "Versteife den Motor mit parallelen schwarzen Leisten. Baue auf jeder Seite einen passenden Gelenkhalter."]
+        - page: 34
+          text: ["Join the red tabs with a crossbar. Fit both grey axle supports and slide the axle through them.", "Koble de røde festene med en tverrbjelke. Monter begge grå akselstøtter og skyv akselen gjennom dem.", "Соедините красные крепления поперечиной. Установите две серые опоры и проденьте через них ось.", "Verbinde die roten Laschen mit einem Querbalken. Setze beide grauen Achshalter ein und schiebe die Achse hindurch."]
+        - page: 38
+          text: ["Mesh the small central gear with the two large gears. Match the opposite side to the photo.", "La det lille tannhjulet i midten gripe inn i begge store tannhjul. Sammenlign motsatt side med bildet.", "Соедините малую шестерню в центре с двумя большими. Сверьте противоположную сторону с фото.", "Lass das kleine mittlere Zahnrad in beide großen Zahnräder greifen. Vergleiche die Gegenseite mit dem Foto."]
+    - title: ["Legs and feet", "Ben og føtter", "Ноги и ступни", "Beine und Füße"]
+      steps:
+        - page: 47
+          text: ["Build the first leg around a small grey frame. Attach the flat foot frame at a right angle.", "Bygg det første benet rundt en liten grå ramme. Fest den flate fotrammen i rett vinkel.", "Соберите первую ногу вокруг малой серой рамы. Прикрепите плоскую раму стопы под прямым углом.", "Baue das erste Bein um einen kleinen grauen Rahmen. Befestige den flachen Fußrahmen im rechten Winkel."]
+        - page: 60
+          text: ["Fit the small roller and the black bent beams around the foot. Check the toe orientation.", "Monter den lille rullen og de svarte vinkelbjelkene rundt foten. Kontroller retningen på tærne.", "Установите малый ролик и чёрные угловые балки вокруг стопы. Проверьте направление пальцев.", "Montiere die kleine Rolle und die schwarzen Winkelbalken am Fuß. Prüfe die Ausrichtung der Zehen."]
+        - page: 62
+          text: ["Attach the first leg beside the gears with its long red beam upright.", "Fest det første benet ved tannhjulene med den lange røde bjelken loddrett.", "Прикрепите первую ногу сбоку от шестерён длинной красной балкой вверх.", "Montiere das erste Bein neben den Zahnrädern mit dem langen roten Balken nach oben."]
+        - page: 85
+          text: ["Mirror the second leg and foot. Keep its small roller on the side shown.", "Speilvend det andre benet med foten. Sett den lille rullen på siden som vises.", "Соберите вторую ногу и стопу зеркально. Поставьте малый ролик с указанной стороны.", "Baue das zweite Bein samt Fuß spiegelbildlich. Setze die kleine Rolle auf die abgebildete Seite."]
+        - page: 86
+          text: ["Match the gear positions in this close-up before connecting the second leg. Both feet should clear the frame.", "Sammenlign tannhjulenes stilling med nærbildet før du fester det andre benet. Begge føtter skal gå klar av rammen.", "Перед установкой второй ноги сверьте положение шестерён с крупным планом. Стопы не должны задевать раму.", "Vergleiche vor dem Einbau des zweiten Beins die Zahnradstellung mit dem Detailfoto. Beide Füße müssen am Rahmen vorbeikommen."]
+    - title: ["Body and head", "Kropp og hode", "Туловище и голова", "Körper und Kopf"]
+      steps:
+        - page: 92
+          text: ["Pin the two black brackets under the EV3. Set the brick across the motor frame.", "Fest de to svarte brakettene under EV3-klossen. Sett klossen på motorrammen.", "Закрепите два чёрных уголка снизу блока EV3. Поставьте блок на моторную раму.", "Montiere beide schwarzen Winkel unter dem EV3 und setze ihn auf den Motorrahmen."]
+        - page: 100
+          text: ["Mount the infrared sensor at the front. For our EV3 setup use B for the motor and 4 for the sensor, even if the photo differs.", "Monter IR-sensoren foran. I vårt EV3-oppsett bruker du B til motoren og 4 til sensoren selv om bildet viser noe annet.", "Закрепите ИК-датчик спереди. В нашей версии EV3 подключите мотор к B, датчик к 4, даже если на фото выбраны другие порты.", "Montiere den Infrarotsensor vorne. Verwende in unserer EV3-Konfiguration B für den Motor und 4 für den Sensor, auch wenn das Foto abweicht."]
+        - page: 112
+          text: ["Build the black neck around the white beak and red comb. Fit the two grey eyes on blue pins.", "Bygg den svarte halsen rundt det hvite nebbet og den røde kammen. Fest de grå øynene med blå pinner.", "Соберите чёрную шею вокруг белого клюва и красного гребня. Закрепите серые глаза синими штифтами.", "Baue den schwarzen Hals um den weißen Schnabel und den roten Kamm. Befestige die grauen Augen mit blauen Stiften."]
+        - page: 131
+          text: ["Fit the two neck braces above the sensor. Insert the transverse axle and secure its ends.", "Monter de to halsstøttene over sensoren. Sett inn tverrakselen og lås endene.", "Поставьте две опоры шеи над датчиком. Вставьте поперечную ось и закрепите концы.", "Montiere die beiden Halsstützen über dem Sensor. Schiebe die Querachse ein und sichere ihre Enden."]
+    - title: ["Tail and wings", "Hale og vinger", "Хвост и крылья", "Schwanz und Flügel"]
+      steps:
+        - page: 142
+          text: ["Join the two side rails behind the display to make the tail mount.", "Koble sideskinnene sammen bak skjermen som feste for halen.", "Соедините боковые балки за экраном, чтобы получить крепление хвоста.", "Verbinde die Seitenleisten hinter dem Display zur Schwanzhalterung."]
+        - page: 168
+          text: ["Build four curved black feather supports. Fit one long red feather to each end.", "Bygg fire bøyde svarte fjærstøtter. Fest én lang rød fjær på hver spiss.", "Соберите четыре изогнутые чёрные опоры. Закрепите на каждой по длинному красному перу.", "Baue vier gebogene schwarze Federhalter. Stecke an jedes Ende eine lange rote Feder."]
+        - page: 173
+          text: ["Pin the two red tail brackets behind the screen. Keep the display visible.", "Fest de to røde halefestene bak skjermen. La skjermen være synlig.", "Прикрепите два красных держателя хвоста за экраном. Оставьте экран открытым.", "Befestige die beiden roten Schwanzhalter hinter dem Display. Lasse das Display frei."]
+        - page: 184
+          text: ["Mirror the white wing panels around the red feathers. Fit a wing on each side of the brick.", "Speilvend de hvite vingepanelene rundt de røde fjærene. Monter en vinge på hver side av klossen.", "Соберите белые панели крыльев зеркально вокруг красных перьев. Поставьте по крылу с каждой стороны блока.", "Baue die weißen Flügelteile spiegelbildlich um die roten Federn. Befestige auf jeder Seite des Steins einen Flügel."]
+
+east3r-bunny:
+  credit: ["Design by Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP edition with new captions · CC BY-NC-SA 4.0", "Design av Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-utgave med nye bildetekster · CC BY-NC-SA 4.0", "Модель — Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · Издание WebP с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von Ahmad Sahar, Tomafuwi Productions · © 2020 EV3Lessons.com · WebP-Ausgabe mit neuen Bildtexten · CC BY-NC-SA 4.0"]
+  license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+  pages: 132
+  chapters:
+    - title: ["Head mechanism", "Hodemekanisme", "Механизм головы", "Kopfmechanik"]
+      steps:
+        - page: 5
+          text: ["The PDF cover reads CA3RBANNOG. Fit the medium motor to the grey frame and mesh the two tan gears.", "PDF-forsiden heter CA3RBANNOG. Fest den mellomstore motoren til den grå rammen og sett de to beige tannhjulene i inngrep.", "На обложке PDF написано CA3RBANNOG. Прикрепите средний мотор к серой раме и соедините две бежевые шестерни.", "Auf dem PDF steht CA3RBANNOG. Setze den mittleren Motor an den grauen Rahmen und verzahne die beiden beigen Zahnräder."]
+        - page: 14
+          text: ["Brace the gears with the black angles and add a raised beam on each side.", "Støtt tannhjulene med de svarte vinkelbjelkene og bygg opp en bjelke på hver side.", "Закрепите передачу чёрными уголками и добавьте по приподнятой балке с каждой стороны.", "Stütze das Getriebe mit den schwarzen Winkeln ab und montiere beidseitig einen erhöhten Balken."]
+        - page: 19
+          text: ["Pin the red crosspiece above the gears and attach the white cheek panels.", "Fest den røde tverrbjelken over tannhjulene og sett på de hvite kinnpanelene.", "Закрепите красную поперечину над шестернями и установите белые панели щёк.", "Befestige das rote Querstück über den Zahnrädern und montiere die weißen Wangen."]
+        - page: 27
+          text: ["Join the two sides of the muzzle and pin the black lower frame to the head.", "Sett sammen de to sidene av snuten og fest den svarte underrammen til hodet.", "Соедините половины мордочки и прикрепите нижнюю чёрную раму к голове.", "Verbinde beide Hälften der Schnauze und befestige den schwarzen Unterrahmen am Kopf."]
+    - title: ["Moving ears", "Bevegelige ører", "Подвижные уши", "Bewegliche Ohren"]
+      steps:
+        - page: 35
+          text: ["Assemble each ear from a long red beam and white panels. Attach the short red hinges to the head.", "Bygg hvert øre med en lang rød bjelke og hvite paneler. Fest de korte røde hengslene til hodet.", "Соберите каждое ухо из длинной красной балки и белых панелей. Закрепите короткие красные шарниры на голове.", "Baue jedes Ohr aus einem langen roten Balken und weißen Teilen. Befestige die kurzen roten Gelenke am Kopf."]
+        - page: 38
+          text: ["Clip the two black links onto the ear pivots. Compare both ends with the close-up.", "Klikk de to svarte stagene på øreleddene. Sammenlign begge ender med nærbildet.", "Защёлкните две чёрные тяги на шарнирах ушей. Сверьте оба конца с крупным планом.", "Klipse die beiden schwarzen Stangen an die Ohrgelenke. Vergleiche beide Enden mit dem Detailfoto."]
+        - page: 51
+          text: ["Fit the two black neck brackets and the long side beam. Plug in the medium motor cable now.", "Monter de to svarte halsfestene og den lange sidebjelken. Koble til kabelen for den mellomstore motoren nå.", "Установите два чёрных крепления шеи и длинную боковую балку. Подключите кабель среднего мотора.", "Montiere die beiden schwarzen Halter am Hals und den langen Seitenbalken. Stecke jetzt das Kabel des mittleren Motors ein."]
+    - title: ["Rear legs", "Bakben", "Задние ноги", "Hinterbeine"]
+      steps:
+        - page: 61
+          text: ["Set both large motors behind the head motor. Join them with the red axles and long black beams.", "Plasser begge store motorer bak hodemotoren. Koble dem sammen med røde aksler og lange svarte bjelker.", "Поставьте два больших мотора за мотором головы. Соедините их красными осями и длинными чёрными балками.", "Setze die großen Motoren hinter den Kopfmotor. Verbinde sie mit den roten Achsen und langen schwarzen Balken."]
+        - page: 75
+          text: ["Fit a red linkage outside each motor. Match the axle holes at the hubs on both sides.", "Monter et rødt stag på utsiden av hver motor. Kontroller akselhullene ved begge navene.", "Установите по красной тяге снаружи каждого мотора. Сверьте отверстия осей на обеих ступицах.", "Befestige außen an jedem Motor eine rote Stange. Vergleiche die Achslöcher an beiden Naben."]
+        - page: 86
+          text: ["Lock the motor housings together with the grey frame and two angled supports.", "Lås motorhusene sammen med den grå rammen og de to vinkelstøttene.", "Соедините корпуса моторов серой рамой и двумя угловыми опорами.", "Verbinde die Motorgehäuse mit dem grauen Rahmen und den beiden Winkelstützen."]
+        - page: 95
+          text: ["Close the first black leg loop and attach its foot. Leave the pivot free to move.", "Lukk den første svarte benrammen og fest foten. La leddet bevege seg fritt.", "Замкните первую чёрную раму ноги и закрепите ступню. Оставьте шарнир подвижным.", "Schließe den ersten schwarzen Beinrahmen und montiere den Fuß. Halte das Gelenk beweglich."]
+        - page: 100
+          text: ["Build the other leg as a mirror image. Check the cable between the motors clears both legs.", "Bygg det andre benet speilvendt. Sjekk at kabelen mellom motorene går klar av begge bena.", "Соберите вторую ногу зеркально. Проверьте, что кабель между моторами не задевает ноги.", "Baue das zweite Bein spiegelbildlich. Prüfe, ob das Kabel zwischen den Motoren beide Beine frei lässt."]
+    - title: ["Paws and EV3", "Poter og EV3", "Лапы и EV3", "Pfoten und EV3"]
+      steps:
+        - page: 111
+          text: ["Build the two front paws from parallel black beams. Fit the white tips at the same end.", "Bygg de to forpotene av parallelle svarte bjelker. Fest de hvite spissene i samme ende.", "Соберите передние лапы из параллельных чёрных балок. Закрепите белые кончики с одной стороны.", "Baue die beiden Vorderpfoten aus parallelen schwarzen Balken. Befestige die weißen Spitzen am gleichen Ende."]
+        - page: 121
+          text: ["Add the red mounts and crossbar. Pin both long rails along the back.", "Monter de røde festene og tverrbjelken. Fest de to lange skinnene langs ryggen.", "Поставьте красные крепления и поперечину. Закрепите две длинные балки вдоль спины.", "Montiere die roten Halter und den Querbalken. Befestige die langen Leisten längs am Rücken."]
+        - page: 129
+          text: ["Connect the head motor to A and the leg motors to B and C before seating the brick.", "Koble hodemotoren til A og benmotorene til B og C før du setter klossen på plass.", "Перед установкой блока подключите мотор головы к A, моторы ног к B и C.", "Schließe den Kopfmotor an A und die Beinmotoren an B und C an, bevor du den Stein einsetzt."]
+        - page: 132
+          text: ["Seat the EV3 at an angle behind the ears. Check that the cables clear the ear links and hind legs.", "Fest EV3-klossen på skrå bak ørene. Hold kablene unna ørestagene og bakbena.", "Закрепите блок EV3 под углом за ушами. Проверьте, что кабели не задевают тяги ушей и задние ноги.", "Setze den EV3 schräg hinter die Ohren. Halte die Kabel von den Ohrstangen und Hinterbeinen fern."]

@@ -32,10 +32,10 @@
 [Прикрепите оба чёрных уголка к раме штифтами. Поставьте раму вертикально поперёк передних концов обоих моторов.]{lang="ru"}
 [Befestige beide schwarzen Eckstücke mit Stiften am Rahmen. Stelle den Rahmen vorne quer vor den beiden Motoren auf.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="103 317 220 454" data-detail="667 324 755 492" data-build="495 328 667 463"}
 
-[[Add the three black pins to the side of the motor for the next white bracket.]{lang="en"}
-[Sett de tre svarte pinnene i siden av motoren. De skal holde den neste hvite braketten.]{lang="nb"}
-[Вставьте три чёрных штифта сбоку мотора. На них будет держаться следующий белый кронштейн.]{lang="ru"}
-[Stecke die drei schwarzen Stifte seitlich in den Motor. Sie halten später den nächsten weißen Winkel.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="103 480 137 515" data-build="495 492 671 626"}
+[[Insert one black pin in the motor and two in the front frame for the next white bracket.]{lang="en"}
+[Sett én svart pinne i motoren og to i frontrammen til den neste hvite braketten.]{lang="nb"}
+[Вставьте один чёрный штифт в мотор и два в переднюю раму для второго белого кронштейна.]{lang="ru"}
+[Stecke für den nächsten weißen Winkel einen schwarzen Stift in den Motor und zwei in den vorderen Rahmen.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="103 480 137 515" data-build="495 492 671 626"}
 
 [[Fit the second white angled beam to match the first. Secure it with the two pins.]{lang="en"}
 [Sett den andre hvite vinkelbjelken på samme måte som den første. Fest den med de to pinnene.]{lang="nb"}
