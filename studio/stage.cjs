@@ -8,6 +8,12 @@ for (const dir of [dist, modules]) {
 }
 fs.cpSync('web', dist, {recursive: true});
 const base = 'node_modules/blockly/';
+// Keep the licence with the vendored runtime in both build outputs.
+const apache = fs.readFileSync('node_modules/xml-name-validator/LICENSE.txt','utf8');
+if (!apache.includes('Apache License') || !apache.includes('END OF TERMS AND CONDITIONS'))
+  throw Error('Missing Apache licence');
+fs.writeFileSync(dist+'/Blockly-LICENSE.txt',
+  'Blockly 12.3.1, https://github.com/google/blockly\n\n'+apache);
 for (const file of ['blockly_compressed.js', 'msg/en.js']) {
   fs.copyFileSync(base + file, path.join(dist, path.basename(file)));
 }

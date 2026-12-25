@@ -54,6 +54,7 @@ let browser, page, file;
     return {
       label:rect('.blocklyToolboxCategoryLabel').height,
       row:rect('.blocklyToolboxCategory').height,
+      trash:rect('.blocklyTrash').height,
       button:rect('#simulate').height,
       block:rect('.blocklyBlockCanvas .blocklyDraggable').height,
       scale:editor.workspace.scale
@@ -63,6 +64,10 @@ let browser, page, file;
   for (let i=0; i<4; ++i) await click('larger');
   const enlarged = await dimensions();
   for (const k of Object.keys(base)) assert.ok(enlarged[k] > base[k]*1.8, k+' must enlarge');
+  assert.ok(await page.evaluate(() => {
+    const bin = document.querySelector('.blocklyTrash').getBoundingClientRect();
+    return bin.x < innerWidth && bin.y < innerHeight && bin.y > 0;
+  }));
   await page.screenshot({path:'large.png'});
   await page.locator('.blocklyToolboxCategory').filter({hasText:'My Blocks'}).click();
   await page.waitForSelector('.blocklyFlyout .blocklyBlockCanvas .blocklyDraggable');
@@ -78,6 +83,9 @@ let browser, page, file;
   await page.locator('.blocklyToolboxCategory').filter({hasText:'Movement'}).click();
   await page.waitForFunction(() => $('surface').scrollWidth > $('surface').clientWidth);
   await page.screenshot({path:'largest.png'});
+  await page.locator('#pan').press('End');
+  assert.ok(await page.evaluate(() => $('surface').scrollLeft > 0));
+  await page.locator('#pan').press('Home');
   await click('palette');
   await click('python');
   assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');

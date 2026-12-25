@@ -212,3 +212,15 @@ with robot.start():
             out = project(source).simulate(seconds=.3)
             self.assertEqual(out["seconds"], .3)
             self.assertFalse(out["complete"])
+
+    def test_stopping_current_stacks_still_allows_future_events(self):
+        source = """
+with robot.start():
+    robot.stop('all stacks')
+with robot.when_touch(1, 'pressed'):
+    robot.led('green')
+"""
+        touch = {"touch1": [[.2, 1]]}
+        self.assertEqual(project(source).simulate(touch, seconds=.3)["led"], "green")
+        self.assertEqual(project(source.replace("all stacks", "exit program"))
+                         .simulate(touch, seconds=.3)["led"], "off")

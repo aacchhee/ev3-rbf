@@ -26,10 +26,23 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m pip install ".[windows]" pyinstaller==6.17.0
+      - name: Run an exported VS Code lesson against the installed library
+        shell: python
+        run: |
+          import json, subprocess, sys, tempfile
+          from pathlib import Path
+          from studio.api import Lesson, CHIME
+          with tempfile.TemporaryDirectory() as folder:
+              path = Path(folder) / "student.py"
+              path.write_text(Lesson(CHIME).python(), encoding="utf-8")
+              body = subprocess.check_output([sys.executable, "-I", path], cwd=folder)
+              assert json.loads(body) == Lesson(CHIME).simulate()
+              subprocess.check_call([sys.executable, "-I", "-m", "studio", path, "--save", "demo.rbf"], cwd=folder)
+              assert (Path(folder) / "demo.rbf").read_bytes() == Lesson(CHIME).compile()
       - run: npm --prefix studio ci --ignore-scripts --no-audit
       - run: npm --prefix studio run build
       - run: npm --prefix studio test
-      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
+      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
       - name: Compile the chime in the packaged WebView2 app
         timeout-minutes: 2
         run: |

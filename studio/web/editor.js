@@ -43,6 +43,10 @@ function switchTo(py) {
   python = py;
   $('canvas').hidden = py;
   $('surface').hidden = py;
+  if (py) {
+    editor.workspace.getToolbox().clearSelection();
+    $('pan').hidden = true;
+  }
   $('palette').hidden = py;
   $('code').hidden = !py;
   $('python').setAttribute('aria-pressed',String(py));
@@ -160,12 +164,14 @@ async function start() {
   $('button').onchange = () => inputs.button0 = Number($('button').value);
   $('port').onchange = fields;
   $('code').oninput = persist;
+  let tabNavigates = false;
   $('code').onkeydown = e => {
-    if (e.key === 'Tab') {
+    if (e.key === 'Tab' && !tabNavigates && !e.shiftKey) {
       e.preventDefault();
       e.target.setRangeText('    ',e.target.selectionStart,e.target.selectionEnd,'end');
       persist();
     }
+    tabNavigates = e.key === 'Escape';
   };
   editor.workspace.addChangeListener(e => { if (!e.isUiEvent) persist(); });
   $('undo').onclick = () => editor.workspace.undo(false);

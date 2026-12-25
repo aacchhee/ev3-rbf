@@ -392,9 +392,12 @@ class Machine:
                 while op == "broadcast_wait" and any(t in self.tasks for t in children):
                     yield .02
             elif op == "stop":
-                if a[0] != "this stack":
+                if a[0] == "exit program":
                     self.finished = True
-                self.tasks.pop(self.current, None)
+                if a[0] == "this stack":
+                    self.tasks.pop(self.current, None)
+                else:
+                    self.tasks.clear()
                 return
             elif op == "stop_others":
                 self.tasks = {self.current: self.tasks[self.current]}

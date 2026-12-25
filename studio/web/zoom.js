@@ -18,12 +18,17 @@ function installZoom(editor) {
   $('fewer').onclick = () => workspace.zoomCenter(-1);
   $('more').onclick = () => workspace.zoomCenter(1);
   $('fit').onclick = () => workspace.zoomToFit();
+  const pan = $('pan'), surface = $('surface');
+  pan.oninput = () => { surface.scrollLeft = Number(pan.value); };
+  surface.onscroll = () => { pan.value = String(surface.scrollLeft); };
   function sizeDrawer() {
     if ($('canvas').hidden) return;
     const drawer = workspace.getFlyout();
     // A long block can be wider than the tablet. Keep its entire row reachable.
     const needed = drawer?.isVisible() ? toolbox.getWidth()+drawer.getWidth()+75 : 0;
     const width = needed > $('surface').clientWidth ? Math.ceil(needed)+'px' : '100%';
+    pan.hidden = width === '100%';
+    pan.max = String(Math.max(0, Math.ceil(needed)-surface.clientWidth));
     if ($('canvas').style.width !== width) {
       $('canvas').style.width = width;
       editor.resize();

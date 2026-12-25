@@ -1,0 +1,116 @@
+# Brick Studio
+
+A student can start with blocks on an Android tablet, convert the lesson to Python and carry the same file into VS Code. Windows and Android bundle the editor and Python locally. The Python library also works on its own.
+
+**This draft is for offline evaluation.** Use **Simulate** and **Check .rbf**. Leave **Connect EV3** and **Play on EV3** alone. Neither app has been tested with a real brick.
+
+## First lesson
+
+1. On [draft #22](https://github.com/aacchhee/ev3-rbf/pull/22), download the Windows or Android archive. Extract it. On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
+2. The first lesson plays two tones. Tap **Simulate**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The simulation records tones visually. **Check .rbf** should report 84 bytes without using the brick.
+3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
+4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
+5. Use **Save .py** before switching lessons. **Open .py** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
+
+### Make things larger
+
+Use the **− 100% +** control for the whole editor. Tap the percentage to reset. The app remembers 100, 125, 150, 175, 200, 250 or 300 percent on this device. On a keyboard use **Ctrl +**, **Ctrl −**, or **Ctrl 0**. System file pickers and Bluetooth dialogs follow device accessibility settings.
+
+- The left category labels, their tap areas, block drawer, program, code, simulator, buttons and log all enlarge. Scroll the category column to reach My Blocks. Use the slider below a wide block drawer to scroll sideways.
+- At high zoom or on small screens use **Menu** to reach lesson tools. **Categories** hides or restores the left column. Close the preview with **×** or **Esc**.
+- Pinch the workspace, or use the separate **− Fit +** buttons to adjust only the block view. **Fit** brings a large program back into view.
+- In Python, Tab indents. Press Esc then Tab to leave the editor or Shift+Tab to go back. The status bar announces errors and results. Complete screen reader and keyboard-only block editing have not been established.
+
+## VS Code
+
+Open this checkout in VS Code with the Python extension. In a Windows terminal, create an environment and install the package from the repository root.
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+```
+
+Select `.venv\Scripts\python.exe` with **Python: Select Interpreter**. The installed library includes the original `Robot`, model modules and Studio lesson API. No Node, Android SDK, WebView or desktop app is needed for Python lessons. Open a saved lesson anywhere using this interpreter.
+
+```python
+from studio import classroom, ClassroomRobot
+
+
+@classroom
+def lesson(robot: ClassroomRobot):
+    robot.volume(20)
+    if robot.pressed(1):
+        robot.beep(523, 0.15)
+    else:
+        robot.beep(330, 0.15)
+
+
+if __name__ == "__main__":
+    lesson.run()
+```
+
+**Run Python File** runs an exported, trusted file like any other Python script, including any other code in that file. The generated entry point only simulates. **Simulate the current Studio lesson** in Run and Debug reads a file as a restricted lesson without executing its source. The following equivalent terminal commands use the selected environment.
+
+```powershell
+python -m studio my_lesson.py
+python -m studio my_lesson.py --save my_lesson.rbf
+```
+
+The first command prints a simulation. The second writes a local file for a compatible lesson. Neither opens a connection. The decorator requires source on disk. To try a timeline in a separate Python script, import a trusted lesson and supply a virtual touch at 0.2 s.
+
+```python
+from my_lesson import lesson
+
+print(lesson.simulate({"touch1": [[0, 0], [0.2, 1]]}, seconds=3))
+```
+
+A lesson that reads only once at startup will see the initial value. Use a wait or an event to observe the change. Each input accepts a number or time-ordered pairs of seconds and value. Use `touch1`, `angle2`, `gyro_rate2`, `reflection3`, `ambient3`, `color3`, `distance4` (millimetres) or `button0`. Substitute the actual numbered sensor port. Missing values start at zero.
+
+## Block coverage and boundaries
+
+The reference is the 2020 [EV3 Classroom Coding Blocks Visual Overview](https://uploads-ssl.webflow.com/5d45ab770ae4a12ae3df8293/5fb986e6e5e1d8c99373670d_EV3%20Classroom%20Coding%20Blocks%20Visual%20Overview.pdf). The [catalogue](studio/catalog.py) is the definitive list of 108 operations, including convenience blocks. Studio uses its own labels, image symbols and tone presets. It does not include LEGO's media library or import Classroom project archives.
+
+| Palette | Blocks | Offline behavior |
+| --- | ---: | --- |
+| Motors | 11 | Timed or measured movement, ports, direction, speed, power, stop settings, encoder reset and readings |
+| Movement | 11 | Wheel selection, steering and tank moves, start, stop, speed and braking |
+| Display | 6 | Temporary and persistent images, line or coordinate text, clear and status light |
+| Sound | 7 | Four local effect presets, timed and continuous tones, note number, stop and volume |
+| Events | 11 | Start, sensor and timer edges, conditions, receiving, sending and waiting for messages |
+| Control | 9 | Wait, repeats, forever, until, branches and stopping stacks |
+| Sensors | 23 | Color, reflection and calibration, ambient, touch, distance, gyro, buttons and timer |
+| Operators | 16 | Arithmetic, comparisons, logic, random, strings, rounding and maths |
+| Variables | 11 | Variables and one-based list operations |
+| My Blocks | 3 | Define, call and combine arguments |
+
+Each program starts with one or more event stacks. Use **Events → when program starts** to anchor a new stack. Snap a rounded reporter into a value field. A loose block produces an error instead of disappearing. In My Blocks, separate input names with commas and use the corresponding variable reporter inside the definition. Names must be Python identifiers.
+
+Both views serialize to the same lesson. Use assignments, `+=`, `if`, `else`, `for _ in range(n)`, `while not` or `while True`. Multiple stacks use `with robot.start():` and other event methods. Calls to custom blocks use `robot.call`. The parser accepts the classroom subset and rejects other imports and unrelated statements. Formatting and comments can change after structural edits. Keep a copy of hand-written code. Advanced `@brick_lesson` and model programs still use the original library directly.
+
+The classroom steering block uses −100 for a left spin and +100 for a right spin. The existing Python method uses the opposite sign and twice the magnitude. A block with steering −25, speed 30 and two seconds exports as `robot.drive(2, speed=30, turn=50)`. Tests compare the compiled bytes against the original library.
+
+| Target | What it does |
+| --- | --- |
+| **Simulate** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
+| **Check .rbf** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
+| **Play on EV3** | Future bench work only. One confirmed sound/wait stack. Replaces `../prjs/PyRBF/Lesson.rbf`, reads back and verifies the bytes, then requests one start. There is no app path to start motors. |
+
+Events, open-ended motion, full display, lists, text, custom blocks, unbounded loops and other host-only behavior require the simulator in this draft. A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 400 blocks, 24 nested levels, 64 simultaneous stacks, 20,000 scheduled operations, 1,000 list entries and 500 displayed trace events. Do not retire Classroom on the basis of these offline checks.
+
+## Building and reviewing
+
+The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
+
+```powershell
+python -m pip install -e ".[windows]"
+npm.cmd --prefix studio ci --ignore-scripts
+npm.cmd --prefix studio run build
+npm.cmd --prefix studio test
+python -m unittest discover -s tests
+python -O -m unittest discover -s tests
+python -m studio.windows
+```
+
+Run `gradle -p android testDebugUnitTest assembleDebug` with the Android build tools installed after staging. Do not run a connected Android test task on a classroom device. CI creates an isolated Android emulator and checks that it is virtual before launching the instrumented test. CI also runs the packaged Windows executable with `--offline-check`. Regenerate VS Code signatures after catalogue changes with `python -m studio.typegen`.
+
+Review [conversion](studio/language.py), [simulation](studio/machine.py), [compilation](studio/compiler.py), [transport](studio/mobile.py), [Android host](android/src/main/java/org/pyrbf/studio/StudioActivity.java) and [Windows host](studio/windows.py). The Bluetooth adapter depends on pinned ev3_dc internals. Its offline tests use memory frames, including failed read-back and rejected motion. Real pairing, transfer, playback, device compatibility and assistive technology testing are still open.

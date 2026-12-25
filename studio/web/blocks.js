@@ -49,7 +49,7 @@ function createEditor(blocks, groups) {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
     toolbox:{kind:'categoryToolbox', contents:categories},
     grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
-    zoom:{controls:true, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
+    zoom:{controls:false, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
   function stack(body) {
