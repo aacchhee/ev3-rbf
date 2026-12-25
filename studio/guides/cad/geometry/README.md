@@ -1,5 +1,7 @@
 # Brick Studio geometry archive
 
+**[Open the 17 standalone models, build notes and review pictures](models/README.md)** · [Additional design sources](models/SOURCES.md)
+
 The source branch keeps the inputs for 315 teaching views. The website and apps use the rendered pictures. Recovering a scene needs no network, LDraw installation, conversion map or physical brick.
 
 ## Recover a model
@@ -14,7 +16,7 @@ node studio/guides/cad/geometry/replay.cjs build/recovered cad-covers/droidbot-2
 
 The optional third command uses Node 22.15+ and the [repository renderer](../renderer.cjs). It writes a PNG in the recovery directory and compares it with the checked-in picture. PNG compression can differ between Node versions. It never changes a gallery file.
 
-Open `views.json` and select a key such as `cad-covers/enterprise.png`, `cad-steps/triple-torque-s19.10.png` or `cad-animals/roost3r-p85.png`. Each key gives a complete scene for that view. The 11 keys starting with `cad-covers/` contain whole robots. The other five photographed designs have selected subassemblies only. A part tray or isolated joint does not establish an unseen mounting position.
+Open `views.json` and select a key such as `cad-covers/enterprise.png`, `cad-steps/triple-torque-s19.10.png` or `cad-animals/roost3r-p85.png`. Each key gives a complete scene for that view. The 11 keys starting with `cad-covers/` contain whole robots. For the other five photographed designs, this frozen snapshot contains selected subassemblies. New whole-robot studies are stored separately in [models](models/README.md). A part tray or isolated joint does not establish an unseen mounting position.
 
 * `rows` contains one entry per placed component. Each row gives a mesh ID, LDraw colour, optional three-coordinate origin, optional row-major 3 × 3 rotation and optional source reference number. Missing origins are zero and missing rotations are the identity. Multiply each local vertex by the rotation and add the origin. A stud pitch is 20 LDraw units and positive Y points down.
 * `eye` and `up` define the orthographic view. `size` is the requested long edge, `ss` the samples per axis and `previous` the count of earlier components to dim.

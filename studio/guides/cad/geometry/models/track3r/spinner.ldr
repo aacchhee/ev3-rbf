@@ -1,0 +1,52 @@
+0 TRACK3R spinner attachment and panels by Philippe Hurbain
+0 Name: spinner.ldr
+0 Author: Philippe Hurbain [Philo] and ev3-rbf contributors
+0 !LICENSE CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+0 // https://library.ldraw.org/omr/sets/1018
+0 // Removed the stickers and regrouped the rotor and fairings.
+0 // Pin the first white fairing above a track. Fit its L-beam, blue axle pin and white tooth.
+1 0 50 -100 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -100 160 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 60 -120 120 0 0 1 -1 0 0 0 -1 0 64681.dat
+1 0 140 -120 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 100 -120 110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 140 -120 100 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 1 50 -120 120 -1 0 0 0 -0.156 -0.988 0 -0.988 0.156 43093.dat
+1 15 40 -120 120 0 1 0 0.988 0 -0.156 -0.156 0 -0.988 41669.dat
+0 STEP
+0 // Mirror the fairing and tooth over the other track.
+1 0 50 -100 -120 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 50 -100 -160 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 15 60 -120 -120 0 0 1 1 0 0 0 1 0 64393.dat
+1 0 140 -120 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 100 -120 -110 0 0 1 0 -1 0 1 0 0 2780.dat
+1 0 140 -120 -100 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 1 50 -120 -120 -1 0 0 0 -0.156 0.988 0 0.988 0.156 43093.dat
+1 15 40 -120 -120 0 1 0 -0.988 0 -0.156 -0.156 0 0.988 41669.dat
+0 STEP
+0 // Join the two black bent arms with the red connectors and short grey axles.
+1 4 -275 -128 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 71 -275 -148 -20 0 0 1 1 0 0 0 1 0 4519.dat
+1 71 -275 -148 20 0 0 1 1 0 0 0 1 0 4519.dat
+1 0 -275 -148 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
+1 0 -275 -148 180 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 4 -275 -168 0 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Add the blue axle pins, two black cams and the centre axle.
+1 1 -285 -168 0 -1 0 0 0 0 1 0 1 0 43093.dat
+1 1 -285 -128 0 -1 0 0 0 0 1 0 1 0 43093.dat
+1 0 -290 -148 0 0 0 1 0 -1 0 1 0 0 6575.dat
+1 0 -300 -148 0 0 0 -1 0 1 0 1 0 0 6575.dat
+1 28 -277 -148 0 -1 0 0 0 0 -1 0 -1 0 6587.dat
+0 STEP
+0 // Fit both red axles and the grey end brackets. Pin the white blades in pairs and seat the rotor.
+1 4 -355 -148 180 0 1 0 -1 0 0 0 0 1 32062.dat
+1 4 -355 -148 -180 0 1 0 -1 0 0 0 0 1 32062.dat
+1 71 -335 -148 -160 0 0 1 -1 0 0 0 -1 0 92907.dat
+1 71 -335 -148 160 0 0 1 1 0 0 0 1 0 92907.dat
+1 0 -345 -148 160 -1 0 0 0 0 1 0 1 0 2780.dat
+1 0 -345 -148 -160 -1 0 0 0 0 1 0 1 0 2780.dat
+1 15 -350 -148 160 -1 0 0 0 0.259 0.966 0 0.966 -0.259 98347.dat
+1 15 -360 -148 160 1 0 0 0 -0.259 -0.966 0 0.966 -0.259 98347.dat
+1 15 -360 -148 -160 -1 0 0 0 -0.259 -0.966 0 -0.966 0.259 98347.dat
+1 15 -350 -148 -160 1 0 0 0 0.259 0.966 0 -0.966 0.259 98347.dat

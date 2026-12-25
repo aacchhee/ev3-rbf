@@ -24,6 +24,20 @@ const designs={
 };
 function fields(file){
   const name=path.basename(file,'.png');
+  if(name.startsWith('track3r-')) return {
+    Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Steps adapted by ev3-rbf contributors.',
+    License:'https://creativecommons.org/licenses/by/2.0/',
+    Source:'https://library.ldraw.org/omr/sets/1018',
+    Description:'31313-1. Regrouped assemblies, omitted stickers and cables. Parts from LDraw.org.'
+  };
+  if(name.startsWith('wytch3-reference')) return {
+    Copyright:'Original guide (c) 2020 EV3Lessons.com. Brick Studio adaptation under CC BY-NC-SA 4.0.',
+    License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+    Source:'https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf',
+    Description:'By '+sahar+'. Reconstructed from photos with parts from LDraw.org. '+
+      'Base adapted from Philippe Hurbain, https://library.ldraw.org/omr/sets/1018, '+
+      'https://creativecommons.org/licenses/by/2.0/.'
+  };
   const id=Object.keys(designs).find(key=>name===key||name.startsWith(key+'-'));
   const loose=/^[0-9a-z]+_\d+$/.test(name);
   const part=loose||/^\d+[a-z]?$/.test(name);
