@@ -24,7 +24,7 @@ Stack two thin triangles. Pass a 3L axle through each end. Fit a grey bearing bl
 
 ### 3 · [LEGO pp. 9-12](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=9)
 
-Slide a 12-tooth gear onto the 7L axle, then the 24-tooth gear over the worm. Close with the two remaining triangles and the second 12-tooth gear. Pin the yellow beam between the dark blocks.
+Slide a 12-tooth gear onto the 7L axle, then the 24-tooth gear over the worm. Close with the two remaining triangles and the second 12-tooth gear. Join the dark blocks through the middle hole of the yellow beam. Leave the top hole free.
 
 1 × light grey `44294` · 2 × black `32270` · 1 × dark grey `3648b` · 2 × light grey `99773` · 1 × yellow `32523` · 1 × blue `6558` · 2 × dark grey `42003` · 2 × blue `43093`
 

@@ -45,57 +45,57 @@ for s in sides:
 body = step("4-8", "Stack two thin triangles. Pass a 3L axle through each end. Fit a grey bearing block and the 6L axle carrying a worm between two yellow half bushes. Close with the other block.|Legg to tynne trekanter sammen. Før en 3L-aksling gjennom hver ende. Sett på grå lagerblokk og 6L-aksling med snekke mellom to gule halvbøssinger. Lukk med den andre blokken.|Сложите две тонкие треугольные пластины и вставьте по оси 3L на концах. Установите серую опору и ось 6L с червяком между двумя жёлтыми полувтулками. Добавьте вторую опору.|Lege zwei dünne Dreiecke übereinander. Führe durch jedes Ende eine 3L-Achse. Setze den grauen Lagerblock und die 6L-Achse mit der Schnecke zwischen zwei gelben Halbbuchsen ein. Schließe mit dem zweiten Block.",2,right)
 def cheek(s):
     for n in (.75,1.25):
-        face(99773,G,(n*s,-5,10),-Y,X)
+        face(99773,G,(n*s,-5,11),-Y,X)
 cheek(-1)
-for z in (8,12):
+for z in (9,13):
     axle(3,(0,-5,z),X)
     part(63869,G,(0,-5,z),X,Y)
-axle(6,(0,-4,9.5))
-face(4716,G,(0,-4,10))
+axle(6,(0,-4,10.5))
+face(4716,G,(0,-4,11))
 for s in sides:
-    face("32123a",H,(0,-4,10+1.25*s))
+    face("32123a",H,(0,-4,11+1.25*s))
 
-step("9-12", "Slide a 12-tooth gear onto the 7L axle, then the 24-tooth gear over the worm. Close with the two remaining triangles and the second 12-tooth gear. Pin the yellow beam between the dark blocks.|Tre et 12-tannshjul på 7L-akslingen og sett 24-tannshjulet over snekken. Lukk med to trekanter og det andre 12-tannshjulet. Fest den gule bjelken mellom de mørke blokkene.|Наденьте шестерню на 12 зубьев на ось 7L и поставьте шестерню на 24 зуба над червяком. Установите ещё две пластины и вторую малую шестерню. Закрепите жёлтую балку между тёмными блоками.|Schiebe das 12er-Rad auf die 7L-Achse und das 24er-Rad über die Schnecke. Schließe mit zwei Dreiecken und dem zweiten 12er-Rad ab. Befestige den gelben Balken zwischen den dunklen Blöcken.",body,right)
-axle(7,(0,-6,10),X)
-face(32270,B,(-2,-6,10),X)
-face("3648b",D,(0,-6,10),X)
+step("9-12", "Slide a 12-tooth gear onto the 7L axle, then the 24-tooth gear over the worm. Close with the two remaining triangles and the second 12-tooth gear. Join the dark blocks through the middle hole of the yellow beam. Leave the top hole free.|Tre et 12-tannshjul på 7L-akslingen og sett 24-tannshjulet over snekken. Lukk med to trekanter og det andre 12-tannshjulet. Fest de mørke blokkene gjennom midthullet i den gule bjelken. La øverste hull stå fritt.|Наденьте шестерню на 12 зубьев на ось 7L и поставьте шестерню на 24 зуба над червяком. Установите ещё две пластины и вторую малую шестерню. Соедините тёмные блоки через среднее отверстие жёлтой балки. Оставьте верхнее отверстие свободным.|Schiebe das 12er-Rad auf die 7L-Achse und das 24er-Rad über die Schnecke. Schließe mit zwei Dreiecken und dem zweiten 12er-Rad ab. Verbinde die dunklen Blöcke durch das mittlere Loch des gelben Balkens. Lasse das obere Loch frei.",body,right)
+axle(7,(0,-6,11),X)
+face(32270,B,(-2,-6,11),X)
+face("3648b",D,(0,-6,11),X)
 cheek(1)
-face(32270,B,(2,-6,10),X)
-beam(3,(0,-6,13),Y,X,H)
-rod(6558,U,(0,-6,13),X)
+face(32270,B,(2,-6,11),X)
+beam(3,(0,-5,14),Y,X,H)
+rod(6558,U,(0,-5,14),X)
 for s in sides:
-    part(42003,D,(s,-6,13),Z,-Y)
-    rod(43093,U,(s,-5,12.5),Z)
+    part(42003,D,(s,-5,14),Z,-Y)
+    rod(43093,U,(s,-4,13.5),Z)
 
 step("13-16", "Centre the two 36-tooth gears on the 10L shaft around the yellow support. Align both sets of spokes vertically. Insert two black pins and slide the medium motor onto the worm axle.|Sett de to 36-tannshjulene på 10L-akslingen rundt den gule støtten. Rett eikene på begge hjul loddrett. Sett i to svarte pinner og skyv den mellomstore motoren inn på snekkeakslingen.|Установите две шестерни на 36 зубьев на ось 10L по бокам жёлтой опоры. Совместите спицы вертикально. Вставьте два чёрных штифта и надвиньте средний мотор на ось червяка.|Setze die beiden 36er-Räder auf die 10L-Achse beidseits der gelben Stütze. Richte beide Speichen senkrecht aus. Stecke zwei schwarze Stifte ein und schiebe den mittleren Motor auf die Schneckenachse.",body,right)
-axle(10,(0,-6,13),X)
+axle(10,(0,-6,14),X)
 for s in sides:
-    face(32498,B,(s*2,-6,13),X)
-    rod(2780,B,(s,-4,7.5))
-part(99455,W,(0,-4,7),X,-Y)
+    face(32498,B,(s*2,-6,14),X)
+    rod(2780,B,(s,-4,8.5))
+part(99455,W,(0,-4,8.5),X,-Y)
 
 step("17-18", "Place a bush on the 5L axle, pass it through the raised mount and the touch sensor and add the second bush. Point the button back toward the tail.|Sett en bøssing på 5L-akslingen. Før den gjennom festet og trykksensoren og sett på den andre bøssingen. Knappen skal peke bakover mot halen.|Наденьте втулку на ось 5L. Проведите ось через выступ и датчик касания, наденьте вторую втулку. Направьте кнопку к хвосту.|Stecke eine Buchse auf die 5L-Achse. Führe sie durch die Halterung und den Tastsensor und stecke die zweite Buchse auf. Richte den Taster zum Schwanz.",body,back)
-axle(5,(0,-6,4.5),X)
+axle(5,(0,-6,7),X)
 for s in sides:
-    face(6590,G,(s*2,-6,4.5),X)
-part(95648,G,(0,-6,4.5),X,(2/5**.5)*Y+(1/5**.5)*Z)
+    face(6590,G,(s*2,-6,7),X)
+part(95648,G,(0,-6,7),X,(2/5**.5)*Y+(1/5**.5)*Z)
 
 chapter("Back and tail|Rygg og hale|Спина и хвост|Rücken und Schwanz")
 def rail(s):
-    beam(11,(s*3,-6,8),Z,X)
+    beam(11,(s*3,-6,9),Z,X)
     for z in (4,10,12):
         rod(2780,B,(s*3.5 if z!=4 else s*2.5,-6,z),X)
     # Long arm runs from the front of the motor to the bent tail support.
     face(32009,W,(s*2,-6,-2),-Z,X)
     beam(5,(s,-6,3),Z,X)
     rod(6558,U,(s*2,-6,3),-s*X)
-    for z in (1,5):
+    for z in (1,6):
         face(41669,W,(s*3,-6,z),Z if z==1 else -Z,X)
 
 
 step("19-24", "Pin the 11-hole rail to the long white elbow. Add the short inner beam, two white teeth and cross axles. Link the 5L and 7L axles with the flexible black connector. Seat the rail on the gear shaft.|Fest 11-hullsbjelken til den lange hvite vinkelen. Monter kort innerbjelke, to hvite tenner og tverrakslinger. Koble 5L og 7L med den svarte fleksible koblingen. Sett skinnen på girakslingen.|Прикрепите балку на 11 отверстий к длинному белому уголку. Добавьте короткую балку, два белых зуба и поперечные оси. Соедините оси 5L и 7L гибким чёрным соединителем. Установите рейку на вал шестерни.|Befestige den Elferbalken am langen weißen Winkel. Ergänze kurze Innenschiene, zwei weiße Zähne und Querachsen. Kopple die 5L- und 7L-Achsen mit dem schwarzen flexiblen Verbinder. Setze die Schiene auf die Getriebeachse.",body,left)
 rail(-1)
-axle(9,(0,-6,5),X)
+axle(9,(0,-6,6),X)
 axle(5,(0,-6,2),X)
 axle(7,(0,-6,1),X)
 part(45590,B,(0,-6,2),Z,Y)
@@ -306,7 +306,7 @@ chapter("Head and colour sensor|Hode og fargesensor|Голова и датчик
 # 1.8 holes up the rail and 2.4 back, reaching the neck axle exactly.
 long = .8*Y+.6*Z
 out = -.6*Y+.8*Z
-pivot = V(0,-6,13)
+pivot = V(0,-6,14)
 
 
 def neck(x, d, h=0):
