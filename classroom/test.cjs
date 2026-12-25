@@ -10,6 +10,7 @@ function fakeBluetooth() {
     state.commands.push(frame[4]);
     if (frame[4]===0) {
       const size=frame[5]+256*(frame[6]&3);
+      if (size===9 && state.dropBattery) {state.pending.push(null);return;}
       if (size===9) body=[2,0,0,0,0,0,0,0,0,93];
       else if (size===0 && frame[7]===0x94 && frame[8]===1) {
         state.tones++;
@@ -45,9 +46,12 @@ function fakeBluetooth() {
     async requestPort(opts) {
       if(opts.filters[0].bluetoothServiceClassId!==0x1101)throw Error('wrong service');
       state.poll=0;
-      return {open(){},close(){},
+      return {open(){if (state.refuseOpen) throw new DOMException('Offline test','NetworkError');},close(){},
         writable:{getWriter(){return {write:bytes=>respond(Array.from(bytes)),abort(){},releaseLock(){}};}},
-        readable:{getReader(){return {read:async()=>({value:state.pending.shift()}),cancel(){},releaseLock(){}};}}
+        readable:{getReader(){return {read:async()=>{
+          const value=state.pending.shift();
+          return value===null?{done:true}:{value};
+        },cancel(){},releaseLock(){}};}}
       };
     }
   }});
@@ -64,6 +68,79 @@ const server=http.createServer((req,res)=>{
   res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');
   fs.createReadStream(file).pipe(res);
 });
+
+async function checkFirstMobileConnection(browser,root) {
+  const page = await browser.newPage({viewport:{width:780,height:335},isMobile:true,hasTouch:true});
+  page.setDefaultTimeout(18000);
+  page.on('dialog',dialog=>dialog.accept());
+  try {
+    await page.addInitScript(fakeBluetooth);
+    await page.addInitScript(()=>{
+      if (window!==top || sessionStorage.getItem('setupReleased')) return;
+      const register = navigator.serviceWorker.register.bind(navigator.serviceWorker);
+      const gate = new Promise(resolve=>{
+        window.finishConnectionSetup = ()=>{
+          sessionStorage.setItem('setupReleased','1');
+          resolve();
+        };
+      });
+      navigator.serviceWorker.register = async (...args)=>{
+        await gate;
+        return register(...args);
+      };
+    });
+    await page.goto(root);
+    const editor = page.frameLocator('#studioFrame');
+    await editor.locator('#simulate:enabled').waitFor();
+    assert.equal(await editor.locator('#tools').isVisible(),false);
+    await editor.locator('header #connect').click();
+    assert.match(await editor.locator('#reason').innerText(),/preparing this browser/);
+    assert.equal(await editor.locator('#connectionReload').isVisible(),false);
+    const app = page.frames().find(frame=>frame.url().includes('editor/index.html'));
+    assert.deepEqual(await app.evaluate(()=>link.commands),[]);
+    await editor.locator('#connectionClose').click();
+
+    const source = 'from robot import brick_lesson\n# Mobile setup check\n';
+    await editor.locator('#menu').click();
+    const chooser = page.waitForEvent('filechooser');
+    await editor.locator('#open').click();
+    await (await chooser).setFiles({name:'preserve.py',mimeType:'text/plain',buffer:Buffer.from(source)});
+    await app.waitForFunction(()=>!busy);
+    assert.equal(await editor.locator('#code').inputValue(),source);
+    await editor.locator('header #connect').click();
+    assert.match(await editor.locator('#reason').innerText(),/preparing this browser/);
+    await page.evaluate(()=>finishConnectionSetup());
+    await editor.locator('#connectionReload:visible').waitFor({timeout:60000});
+    assert.match(await editor.locator('#reason').innerText(),/Browser setup is ready/);
+    assert.equal(await editor.locator('#code').inputValue(),source);
+    assert.deepEqual(await app.evaluate(()=>link.commands),[]);
+    await Promise.all([
+      page.waitForEvent('framenavigated',{predicate:frame=>frame===page.mainFrame()}),
+      editor.locator('#connectionReload').click(),
+    ]);
+    await page.waitForFunction(()=>crossOriginIsolated,null,{timeout:60000});
+    await editor.locator('#simulate:enabled').waitFor();
+    assert.equal(await editor.locator('#code').inputValue(),source);
+    const reloadedApp = page.frames().find(frame=>frame.url().includes('editor/index.html'));
+    for (const [flag,reason] of [['refuseOpen',/could not open/],['dropBattery',/valid battery reply/]]) {
+      await reloadedApp.evaluate(key=>{link[key]=true;},flag);
+      await editor.locator('header #connect').click();
+      await editor.locator('#connecting:visible').waitFor();
+      assert.match(await editor.locator('#reason').innerText(),reason);
+      assert.equal(await editor.locator('#play').isDisabled(),true);
+      await editor.locator('#connectionClose').click();
+      await reloadedApp.waitForFunction(()=>!busy);
+      await reloadedApp.evaluate(key=>{link[key]=false;},flag);
+    }
+    await editor.locator('header #connect').click();
+    await editor.locator('#connect').filter({hasText:'93%'}).waitFor();
+    assert.equal(await editor.locator('header #play').isEnabled(),true);
+    assert.equal(await editor.locator('#connecting').isVisible(),false);
+  } finally {
+    await page.context().close();
+  }
+}
+
 (async()=>{
   await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
   const root='http://127.0.0.1:'+server.address().port+prefix;
@@ -110,8 +187,9 @@ const server=http.createServer((req,res)=>{
       Object.defineProperty(window,'crossOriginIsolated',{configurable:true,value:false});
     });
     await click('connect');
-    assert.match(await editor.locator('#reason').innerText(),/reload/);
-    await editor.locator('#connecting button').click();
+    assert.match(await editor.locator('#reason').innerText(),/could not start the browser connection/);
+    assert.equal(await editor.locator('#connectionReload').isVisible(),false);
+    await editor.locator('#connectionClose').click();
     await app.evaluate(()=>Object.defineProperty(window,'crossOriginIsolated',window.isolationDescriptor));
     assert.deepEqual(await app.evaluate(()=>link.commands),[]);
     await click('connect');
@@ -146,7 +224,7 @@ const server=http.createServer((req,res)=>{
     assert.equal(await app.evaluate(()=>link.starts),3);
     assert.match(await status(),/interrupt/i);
     assert.deepEqual(dialogs,[]);
-    await editor.locator('#connecting button').click();
+    await editor.locator('#connectionClose').click();
     await click('convert');
     const lesson=await editor.locator('#code').inputValue();
     assert.match(lesson,/robot.beep/);
@@ -296,6 +374,7 @@ const server=http.createServer((req,res)=>{
     await book.locator('#seePage').click();
     assert.equal(await book.locator('#page').inputValue(),'8');
     assert.deepEqual(unexpected,[]);
+    await checkFirstMobileConnection(browser,root);
     console.log('Offline reload, code files, Studio, WebAssembly, illustrated guides and Web Serial doubles passed');
   } finally {await browser.close();}
 })().catch(e=>{console.error(e);process.exitCode=1;}).finally(()=>server.close());

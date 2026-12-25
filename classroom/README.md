@@ -32,12 +32,24 @@ The two editor views share one Python lesson. VS Code uses the
    Bluetooth and choose your EV3. Confirm the pairing on both devices.
    See [LEGO's pairing instructions](https://www.lego.com/cdn/cs/set/assets/blt21a0c5c5ada89a8e/Bluetooth_Support_for_EV3.pdf).
 3. In desktop Chrome or Edge, open the classroom directly. If the site asks for
-   a reload, save your code and refresh once after the first download. Select
+   browser setup, keep the tab open online until **Reload Brick Studio** appears.
+   It saves the current lesson in the browser before reloading. Select
    **Connect EV3** and choose your paired brick or its outgoing Bluetooth COM port.
    Expect a battery percentage. Stop if the selected brick or result is unexpected.
    The operating system or browser may ask for access.
 
-After connecting, each button performs its action immediately. Only a single stack
+## Connect from Android
+
+1. Use Chrome 138 or later. Enable Bluetooth and Visibility on the EV3 and leave
+   iPhone/iPad mode off. Pair the brick in Android's Bluetooth settings. Disconnect
+   any other app or computer using the brick.
+2. Open the classroom in Chrome. **Connect EV3** stays in the top bar.
+   If browser setup is still preparing, keep the tab open online. When the
+   reload button appears, tap it and then choose **Connect EV3** again.
+3. Select your paired brick and allow access if Chrome asks. Check for the battery
+   percentage. Start with **Examples**, **Two tones**, then **Run on robot**.
+
+After connecting on either platform, each button performs its action immediately. Only a single stack
 of sound and wait commands is accepted on hardware. **Run on robot** checks the
 current program, sends it if missing or different, verifies it and starts it once.
 **Send to robot** leaves it ready to run from File Navigation, PyRBF, Lesson.

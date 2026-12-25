@@ -42,7 +42,11 @@ function active() {
 function persist() {
   try {
     localStorage.setItem('lesson-v1', JSON.stringify({python, code:$('code').value, blocks:editor.snapshot()}));
-  } catch { status(t('local'),true); }
+    return true;
+  } catch {
+    status(t('local'),true);
+    return false;
+  }
 }
 function showPanel(open) {
   if (!open) stopReplay();

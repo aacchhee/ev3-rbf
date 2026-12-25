@@ -103,8 +103,11 @@
   <dialog id="connecting" aria-labelledby="connectionTitle">
     <form method="dialog">
       <h2 id="connectionTitle">Connect EV3</h2>
-      <p id="reason"></p><p id="stepsToConnect"></p>
-      <button>OK</button>
+      <p id="reason" aria-live="polite"></p><p id="stepsToConnect"></p>
+      <div class="actions">
+        <button id="connectionReload" type="button" hidden>Reload Brick Studio</button>
+        <button id="connectionClose">OK</button>
+      </div>
     </form>
   </dialog>
   <dialog id="pair">

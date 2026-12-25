@@ -91,12 +91,12 @@ nav button,nav select { padding-inline:10px }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
 .narrow header #runtime,.narrow header strong,.narrow header svg,.narrow header .spacer { display:none }
-.narrow header { padding:5px 8px; justify-content:space-between }
+.narrow header { padding:5px 8px; justify-content:space-between; flex-wrap:wrap; max-height:50dvh }
+.narrow header>button { flex:none; max-width:100%; white-space:normal }
 .narrow nav { display:none; padding:8px; max-height:calc(56vh / var(--size)) }
 .narrow.expanded nav { display:flex; flex-wrap:wrap; border-bottom:2px solid #7d769f }
 .narrow.expanded nav .mode { flex-wrap:wrap }
 .narrow #menu { display:block; background:#31415c; border-color:#52627b }
-.narrow nav #connect { color:white }
 .narrow nav select { max-width:100% }
 .tiny #simulate span { display:none }
 .tiny #simulate { min-width:40px }
@@ -116,7 +116,6 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .tiny aside #close { position:sticky; top:0; margin-left:auto }
 .tiny .history { position:absolute; right:0; top:auto; bottom:0 }
 .tiny header { gap:4px }
-.tiny header #connect { order:2 }
 .tiny nav,.tiny header { scrollbar-width:thin }
 .tiny #code { white-space:pre-wrap; overflow-wrap:anywhere; padding:10px }
 .tiny footer { max-height:calc(16vh / var(--size)) }
@@ -139,7 +138,10 @@ footer { max-height:calc(20vh / var(--size)) }
 .narrow #robotCommands { flex-wrap:wrap }
 #connecting { width:29rem; max-height:calc(92dvh / var(--size)); color:var(--ink); line-height:1.5; overflow:auto }
 #connecting h2 { margin:0 }
-#connecting button { background:var(--accent); color:white; min-width:6rem; float:right }
+#connecting .actions { flex-wrap:wrap; justify-content:flex-end }
+#connecting button { background:var(--accent); color:white; min-width:6rem; max-width:100%; white-space:normal }
+#connecting button:not([hidden]) { display:inline-block }
+#connecting #connectionClose { background:white; color:var(--ink) }
 #reason { font-weight:600 }
 #cue { max-width:100%; font-size:14px; font-weight:600; text-align:center; color:#163a42; overflow-wrap:anywhere }
 #timeline { accent-color:#147565; height:8px; width:100% }

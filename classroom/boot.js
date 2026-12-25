@@ -48,23 +48,55 @@ window.addEventListener('message',event=>{
   frame.contentWindow.postMessage({studioLanguage:current},location.origin);
 });
 
+function setConnectionSetup(state) {
+  window.studioConnectionSetup = state;
+  window.dispatchEvent(new Event('studio-connection-setup'));
+}
+
 // Pages cannot set the isolation headers needed by the synchronous serial bridge.
 // Let the worker install the offline cache first. Never reload over student edits.
 if ('serviceWorker' in navigator && isSecureContext) {
+  const serviceWorker = navigator.serviceWorker;
   const retry = 'studio-isolation-reload';
-  let touched=false;
-  const mark=()=>{ touched=true; };
-  for (const target of [window,document.getElementById('studioFrame').contentWindow]) {
-    for (const name of ['keydown','pointerdown','input']) target.addEventListener(name,mark,{once:true,capture:true});
+  let touched = false;
+  const mark = () => { touched = true; };
+  for (const name of ['keydown','pointerdown','input','blur','studio-interaction']) {
+    window.addEventListener(name,mark,{once:true,capture:true});
   }
-  window.addEventListener('blur',mark,{once:true});
-  navigator.serviceWorker.register('./coi-serviceworker.js')
-    .then(()=>navigator.serviceWorker.ready)
-    .then(()=>{
-      if (crossOriginIsolated) sessionStorage.removeItem(retry);
-      else if (window===top && !touched && !sessionStorage.getItem(retry)) {
+  setConnectionSetup('preparing');
+  serviceWorker.register('./coi-serviceworker.js').then(registration=>{
+    const watch = () => {
+      const worker = registration.installing;
+      if (!worker) return;
+      worker.addEventListener('statechange',()=>{
+        if (worker.state==='redundant' && !registration.active)
+          setConnectionSetup('blocked');
+      });
+    };
+    watch();
+    registration.addEventListener('updatefound',watch);
+    return serviceWorker.ready;
+  }).then(()=>{
+    if (crossOriginIsolated) {
+      setConnectionSetup('ready');
+      try { sessionStorage.removeItem(retry); } catch {}
+      return;
+    }
+    const failedReload = performance.getEntriesByType('navigation')[0]?.type==='reload';
+    try {
+      if (failedReload && sessionStorage.getItem(retry)) {
+        setConnectionSetup('blocked');
+        return;
+      }
+      setConnectionSetup('reload');
+      if (window===top && !touched && !sessionStorage.getItem(retry)) {
         sessionStorage.setItem(retry,'1');
         location.reload();
       }
-    }).catch(()=>{}); // Connection help also covers disabled service workers.
+    } catch {
+      setConnectionSetup('reload');
+    } // If session storage is unavailable, keep the explicit reload action.
+  }).catch(()=>setConnectionSetup('blocked'));
+} else {
+  setConnectionSetup('blocked');
 }

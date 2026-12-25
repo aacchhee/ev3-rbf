@@ -72,12 +72,50 @@ window.browserStudio = true;
     }
     return old?.close();
   }
-  function connectionHelp(error) {
+  let classroom = window;
+  try {
+    if (parent.location.origin===location.origin) classroom = parent;
+  } catch {} // A standalone editor may be embedded by a different site.
+  for (const name of ['keydown','pointerdown','input']) {
+    window.addEventListener(name,()=>classroom.dispatchEvent(new Event('studio-interaction')),
+      {once:true,capture:true});
+  }
+  function setupMessage() {
+    const state = classroom.studioConnectionSetup;
+    if (state==='preparing') return 'prepareSerial';
+    if (state==='reload') return 'reloadSerial';
+    return 'blockedSerial';
+  }
+  function showConnectionHelp(error) {
     $('reason').textContent=t(error);
-    $('stepsToConnect').hidden=error==='noSerial';
-    $('connecting').showModal();
+    $('stepsToConnect').hidden=!['interrupted','noPort','portOpenFailed','noBatteryReply'].includes(error);
+    $('connectionReload').hidden=error!=='reloadSerial';
+  }
+  function connectionHelp(error,preparing=false) {
+    showConnectionHelp(error);
+    const dialog = $('connecting');
+    if (preparing) {
+      const controller = new AbortController();
+      classroom.addEventListener('studio-connection-setup',()=>{
+        const footer = document.querySelector('footer');
+        const replaceStatus = footer.textContent===$('reason').textContent;
+        const message = setupMessage();
+        showConnectionHelp(message);
+        if (replaceStatus) status(t(message),message!=='prepareSerial');
+      },{signal:controller.signal});
+      dialog.addEventListener('close',()=>controller.abort(),{once:true});
+    }
+    dialog.showModal();
     return JSON.stringify({error});
   }
+  document.getElementById('connectionReload').onclick=()=>{
+    if (!persist()) {
+      showConnectionHelp('saveBeforeReload');
+      return;
+    }
+    try { sessionStorage.setItem('studio-isolation-reload','1'); } catch {}
+    classroom.location.reload();
+  };
   async function request(raw) {
     const req=JSON.parse(raw);
     if (req.method==='open') return JSON.stringify(await open());
@@ -87,13 +125,18 @@ window.browserStudio = true;
     }
     if (['connect','upload','play','direct'].includes(req.method)) {
       if (!navigator.serial?.requestPort || !isSecureContext) return connectionHelp('noSerial');
-      if (!crossOriginIsolated || !window.SharedArrayBuffer) return connectionHelp('reloadSerial');
+      if (!crossOriginIsolated || !window.SharedArrayBuffer) return connectionHelp(setupMessage(),true);
+      let failure = 'interrupted';
       try {
         if (req.method==='connect') {
           const pending=navigator.serial.requestPort({filters:[{bluetoothServiceClassId:0x1101}]});
           const chosen=await pending;
+          status(t('openingPort'));
+          failure = 'portOpenFailed';
           await release();
           serial=await SerialBrick.open(chosen);
+          failure = 'noBatteryReply';
+          status(t('readingBattery'));
           req.method='battery';
         } else {
           if (!serial) return JSON.stringify({error:'chooseFirst'});
@@ -103,10 +146,11 @@ window.browserStudio = true;
         if (req.method==='battery') result.device='EV3';
         return JSON.stringify(result);
       } catch(error) {
-        if (error.name==='NotFoundError') return connectionHelp('cancelled');
-        if (error.name==='SecurityError') return connectionHelp('noSerial');
+        if (failure==='interrupted' && req.method==='connect' && error.name==='NotFoundError')
+          return connectionHelp('noPort');
+        if (['SecurityError','NotAllowedError'].includes(error.name)) return connectionHelp('serialDenied');
         await release();
-        return connectionHelp('interrupted');
+        return connectionHelp(failure);
       }
     }
     if (!['init','check','convert','simulate','compile','practice'].includes(req.method))
@@ -120,5 +164,9 @@ window.browserStudio = true;
   }
   window.pywebview={api:{request}};
   window.addEventListener('pagehide',release);
-  navigator.serial?.addEventListener('disconnect',event=>{if (event.target===serial?.port) release();});
+  navigator.serial?.addEventListener('disconnect',event=>{
+    if (event.target!==serial?.port) return;
+    release();
+    status(t('interrupted'),true);
+  });
 })();
