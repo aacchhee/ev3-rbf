@@ -5,6 +5,7 @@ on:
     paths:
       - "android/**"
       - "studio/**"
+      - "classroom/quarto_build.py"
       - "*.py"
       - "requirements.txt"
       - "pyproject.toml"
@@ -40,6 +41,9 @@ jobs:
               subprocess.check_call([sys.executable, "-I", "-m", "studio", path, "--save", "demo.rbf"], cwd=folder)
               assert (Path(folder) / "demo.rbf").read_bytes() == Lesson(CHIME).compile()
       - run: npm --prefix studio ci --ignore-scripts --no-audit
+      - uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b
+        with:
+          version: "1.9.35"
       - run: npm --prefix studio run build
       - run: npm --prefix studio test
       - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
@@ -72,6 +76,9 @@ jobs:
           gradle-version: "8.11.1"
           cache-disabled: true
       - run: npm --prefix studio ci --ignore-scripts --no-audit
+      - uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b
+        with:
+          version: "1.9.35"
       - run: npm --prefix studio run build
       - run: gradle -p android --no-daemon testDebugUnitTest assembleDebug
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

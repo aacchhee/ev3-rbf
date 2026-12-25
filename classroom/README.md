@@ -2,43 +2,67 @@
 
 Use Windows or Android first. On one device you can build, write a lesson with
 blocks or Python, simulate it, save it as UTF-8 Python and check its EV3 file.
-The browser also downloads a compiled file with **↓ .rbf**. VS Code uses the
+The two editor views share one Python lesson. VS Code uses the
 [Python workflow](../STUDIO.md). Its editor stays Python-only.
 
 ## Student page
 
-1. Open the site over HTTPS in a current Chrome or Edge browser. Wait for the
-   first load and reload once while online. Test a second reload in airplane
-   mode before relying on the cache. A school browser can evict site data.
-2. **Build guides** searches names, lesson IDs, sensors, kit numbers and FLLCasts
-   numbers. **Open picture pack** selects one local `.ev3book` file. Filter by
-   offline pictures. Tap a model and choose any attached modules. Numbers in
-   the reader count pages including the cover. Printed step numbers can differ.
-   Use the arrows, page field, slider or thumbnail grid. The reading view hides
-   distractions. Tap the overview in portrait mode to inspect a small detail
-   on a wide page. Zoom and the large view also work in landscape.
-3. Check the lesson wiring against your own model with the EV3 off.
-   These are classroom port choices. Builds can require extra parts. Return
-   to **Brick Studio** and start with the two-tone example.
-4. **Simulate** uses synthetic inputs. In Preview, **Simulated EV3** rehearses
-   a sound upload in memory, verifies the copy and traces the compiled bytes.
-   It shows the note sequence. No device discovery or physical motion occurs.
-5. Convert between Blocks and Python. Save a `.py` copy before closing.
-   Open that file on another device to continue. The separate **Python** tab
-   runs CTM notebook cells locally with Shift+Enter. Cells share variables
-   and run ordinary Python. They have no Studio device controls.
-6. For a supervised sound check, pair the EV3 in system settings with its
-   iPhone mode disabled. Choose **Connect EV3** and select the intended paired
-   device. Expect a battery reading. **Play on EV3** requires confirmation to
-   replace `PyRBF/Lesson.rbf` and starts the verified copy once. If the battery,
-   selected device or playback is unexpected, stop and check the brick before
-   another attempt. Only simple sound and wait stacks can be sent.
+1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in its own tab.
+   Allow the first online download to finish. Test a reload in airplane mode
+   before relying on the cache. A school browser can evict site data.
+2. Open **Build guides** and choose Enterprise or Discovery. Switch off the EV3
+   before checking the cables. The wiring table describes the classroom profile.
+   Check your own model and its optional attachments.
+3. Return to **Brick Studio** and try **Examples - Two tones**. Choose **Run simulation**.
+   The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
+   The progress bar, light, screen, angles and log follow the simulated timeline.
+   Press the same button to stop a long preview. Sensor inputs are set manually.
+   See the [plan for a later simulation field](SIMULATION_PLAN.md).
+4. Switch between **Blocks** and **Python** inside Brick Studio. **Save** writes a
+   UTF-8 `.py` lesson. **Load** opens it on another device. In Preview, **Check .rbf**
+   checks compilation and **Test transfer** verifies a simulated upload in memory.
+   Both work offline without a brick.
+
+## Connect from Windows
+
+1. Use the wrench tab on the EV3. Under Bluetooth, enable Bluetooth and Visibility.
+   Leave iPhone/iPad mode unchecked. Close EV3 Classroom and other clients.
+2. Open Windows Settings, Bluetooth & devices. If your brick is already paired,
+   "Not connected" between sessions is normal. Otherwise use Add device,
+   Bluetooth and choose your EV3. Confirm the pairing on both devices.
+   See [LEGO's pairing instructions](https://www.lego.com/cdn/cs/set/assets/blt21a0c5c5ada89a8e/Bluetooth_Support_for_EV3.pdf).
+3. In desktop Chrome or Edge, open the classroom directly. If the site asks for
+   a reload, save your code and refresh once after the first download. Select
+   **Connect EV3** and choose your paired brick or its outgoing Bluetooth COM port.
+   Expect a battery percentage. Stop if the selected brick or result is unexpected.
+   The operating system or browser may ask for access.
+
+After connecting, each button performs its action immediately. Only a single stack
+of sound and wait commands is accepted on hardware. **Run on robot** checks the
+current program, sends it if missing or different, verifies it and starts it once.
+**Send to robot** leaves it ready to run from File Navigation, PyRBF, Lesson.
+Both use the same reserved file `PyRBF/Lesson.rbf`. Keep a copy of anything you
+want to keep elsewhere. **Run from PC** sends tones one by one without copying a file.
+Stay connected. After an interruption check the EV3 before trying again.
+
+## Enterprise and Discovery
+
+Use the chapter buttons, step picker or arrows. Tap a parts list, detail or assembly
+to enlarge it. **Full page** opens the original illustrated sheet. Browse with arrows,
+page number, slider or thumbnails. Return to the steps on the selected page.
+All eight pages per robot work offline without a picture pack. Either language
+menu updates the editor, both tabs, chapter titles and step instructions in English,
+Norwegian Bokmål, Russian or German. The original illustrations and Python stay unchanged.
+
+Edit the [Quarto lessons](../studio/guides/lessons) once for Windows, Android and the
+website. The build embeds each drawing once in `editor/build.html`. Each `.course`
+uses a catalogue ID prefixed with `guide-`. Chapters contain numbered steps with
+page and view coordinates. See the [source credits and licence](../studio/guides/lessons/README.md).
 
 ## Offline manuals
 
 The catalogue groups 208 profiles under 197 source entries. All wiring,
-source credits, search and quick help ship in the shared editor. The default
-build includes no third-party manuals. The reader stores an imported pack in
+source credits, search and quick help ship in the shared editor. Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
 this browser profile when storage is available. Keep the file to reopen it.
 The original source opens separately, including PDFs, videos and books.
 Some [FLLCasts materials](https://www.fllcasts.com/materials/554-suv-competition-box-robot-from-lego-mindstorms-ev3)
@@ -76,8 +100,7 @@ editing the profiles or source tables.
 
 Use Quarto 1.9.35, Node 22+ and Python 3.12 with the project requirements.
 The normal build downloads CTM Assessment 0.13.0 once and checks the archive
-digest. A changed release fails closed. The CTM toolchain and its dependencies
-are separate from the Python package and native shells.
+digest. A changed release fails closed. Only the build needs Quarto. The apps include the rendered guides.
 
 ```sh
 npm --prefix studio ci --ignore-scripts
@@ -91,16 +114,16 @@ python -m http.server 8000 --bind 127.0.0.1 --directory build/quarto/_site
 The browser test uses installed Edge on Windows. On Linux install Chromium
 with `node studio/node_modules/playwright/cli.js install chromium`. Visit
 [localhost](http://127.0.0.1:8000/) for local development. The
-[workflow](../.github/workflows/classroom.yml) uploads the site as a private
-artifact. Extract it under a dedicated HTTPS origin for a class. There is no
-server-side Python, deployment job, account or hardware requirement to build it.
+[workflow](../.github/workflows/classroom.yml) tests the site under
+`/ev3-rbf/` with simulated serial I/O and an offline reload. GitHub Pages
+serves the tested `build/quarto/_site` over HTTPS. Only the deploy job can
+publish. Students use the URL directly. They need no GitHub account, local
+Python installation or brick. Student files and imported books stay on
+the device. The information menu links to the deployed source, licences and changes.
 
-[CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment) provides the
-practice cell, choice check and isolation bootstrap. The static build mirrors
-the libraries this page uses, adds a versioned cache and includes CTM's
-licence and component receipt. This is a single lesson page, without a full
-science package distribution. Arbitrary imports may need other packages.
-The Studio iframe runs a separate Pyodide worker with the editor's checked
+The site uses the isolation worker from the pinned
+[CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment) bundle and adds
+a versioned offline cache. The Studio iframe runs one Pyodide worker with the editor's checked
 JSON methods. It parses student lessons as data. Browser serial I/O stays on
 the main thread. Only the dedicated worker waits on shared memory. Its
 in-memory ev3_dc package contains the pinned Python source for byte encoding
@@ -111,7 +134,7 @@ requires a compatible browser, an isolated secure page, local pairing and
 user permission. School policy can block it. Desktop Chrome and Edge and
 Android Chrome 138+ are bench targets. Safari and Chrome on iPad lack the
 required [Web Serial interface](https://github.com/mdn/browser-compat-data/blob/main/api/Serial.json).
-No physical upload is claimed. Compare the battery, checked chime and
+The first web preview played a sound lesson on a user-paired EV3. New actions have only offline coverage. Compare the battery, checked chime and
 disconnect handling in each browser and native app before classroom use.
 Record actual transfer time, tone spacing and the stop result for future
 calibration. The practice brick neither models the radio nor measures motors.

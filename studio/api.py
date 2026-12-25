@@ -61,7 +61,7 @@ def respond(request, brick=None):
         except UntilLimitError as error:
             return {"error": "untilFault", "limit": error.limit,
                     **({"warnings": error.warnings} if error.warnings else {})}
-    if method in ("compile", "play", "download", "practice"):
+    if method in ("compile", "play", "upload", "direct", "download", "practice"):
         robot = project.robot()
         image = robot.compile()
         if method == "download":
@@ -70,13 +70,23 @@ def respond(request, brick=None):
         playable = (not robot.motor_mask and len(project.program) == 1 and
                     all(b["op"] in ("volume", "beep", "wait", "note", "sound")
                         for b in project.program[0]["body"]))
-        if method in ("practice", "play"):
+        if method in ("practice", "play", "upload", "direct"):
             if not playable:
                 raise ValueError("Only a sound and wait stack can be sent in this preview")
             if method == "practice":
                 from .practice import SimulatedBrick
                 return SimulatedBrick().rehearse(image)
-            robot.run_live(brick)
+            if method == "play":
+                robot.run_live(brick)
+            else:
+                from runner import _check_timeout, wait_idle
+                _check_timeout(brick)
+                wait_idle(brick, ())
+                if method == "upload":
+                    from transfer import transfer
+                    transfer(brick, "Lesson", image)
+                else:
+                    _stream_sound(brick, image)
         limits = robot._loop_limits()
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
                     warnings=polling_warnings(project.program, lang),
@@ -84,6 +94,27 @@ def respond(request, brick=None):
                     untilLimit=next(iter(limits.values())) if len(set(limits.values())) == 1 else None,
                     untilLimits=[dict(step=i, limit=n) for i, n in limits.items()])
     raise ValueError("Unknown editor action")
+
+
+def _stream_sound(brick, image):
+    """Send only finite tones from a checked sound program. Never send raw student bytes."""
+    import time
+    import ev3_dc as ev
+    from rbf import Program
+    from runner import _send, wait_idle
+    from .practice import SimulatedBrick
+
+    plan = SimulatedBrick().rehearse(image)
+    elapsed = 0
+    for at, _, hz, length, volume in plan["events"]:
+        time.sleep(max(0, at - elapsed))
+        # The user may have started a different program during the wait.
+        wait_idle(brick, ())
+        command = Program()
+        command.emit(ev.opSound, ev.TONE, volume, hz, round(length * 1000))
+        _send(brick, command, 0)
+        elapsed = at
+    time.sleep(max(0, plan["seconds"] - elapsed))
 
 
 def request_json(text, channel=None):

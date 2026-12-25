@@ -1,0 +1,146 @@
+::::: {#guide-discovery .course}
+
+::: {.sheets}
+
+- ![Discovery by Sanjay and Arvind Seshan](discovery/page-1.webp)
+- ![Education set 45544 and optional second colour sensor](discovery/page-2.webp)
+- ![Steps 1–7. Motor frame and ball caster](discovery/page-3.png)
+- ![Steps 8–12. EV3 brick and supports](discovery/page-4.png)
+- ![Step 13. Drive wheels](discovery/page-5.png)
+- ![Steps 14–16. Medium motor, touch sensor and gyro](discovery/page-6.png)
+- ![Steps 17–19. Ultrasonic and colour sensors](discovery/page-7.png)
+- ![Step 20. Top and underside views](discovery/page-8.png)
+
+:::
+
+:::: {.chapter data-tab="Frame"}
+
+## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#discovery-frame}
+
+[[Pin the two large motors to the frame. Match the red wheel hubs and leave a blue pin projecting at each side.]{lang="en"}
+[Fest de to store motorene til rammen med pinner. Plasser de røde hjulnavene rett overfor hverandre. La en blå pinne stikke ut på hver side.]{lang="nb"}
+[Закрепите два больших мотора на раме. Выровняйте красные ступицы колёс. С каждой стороны должен выступать один синий штифт.]{lang="ru"}
+[Befestige die beiden großen Motoren am Rahmen. Richte die roten Radnaben aufeinander aus. Auf jeder Seite steht ein blauer Stift heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="103 60 496 186" data-build="511 66 656 191"}
+
+[[Add the long axle and one white angled beam beside the motor. Keep the other end of the axle clear.]{lang="en"}
+[Sett inn den lange akslingen og en hvit vinkelbjelke ved motoren. La den andre enden av akslingen være fri.]{lang="nb"}
+[Установите длинную ось и одну белую угловую балку рядом с мотором. Оставьте другой конец оси свободным.]{lang="ru"}
+[Setze die lange Achse und einen weißen Winkelbalken neben dem Motor ein. Lass das andere Ende der Achse frei.]{lang="de"}]{.step data-step="2" data-page="3" data-parts="103 186 187 317" data-build="497 190 667 328"}
+
+[[Pin both black corner pieces to the frame. Stand it upright across the front of the two motors.]{lang="en"}
+[Fest begge de svarte hjørnestykkene til rammen med pinner. Sett rammen loddrett på tvers foran de to motorene.]{lang="nb"}
+[Прикрепите оба чёрных уголка к раме штифтами. Поставьте раму вертикально поперёк передних концов обоих моторов.]{lang="ru"}
+[Befestige beide schwarzen Eckstücke mit Stiften am Rahmen. Stelle den Rahmen vorne quer vor den beiden Motoren auf.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="103 317 220 454" data-detail="667 324 755 492" data-build="495 328 667 463"}
+
+[[Add the three black pins to the side of the motor for the next white bracket.]{lang="en"}
+[Sett de tre svarte pinnene i siden av motoren. De skal holde den neste hvite braketten.]{lang="nb"}
+[Вставьте три чёрных штифта сбоку мотора. На них будет держаться следующий белый кронштейн.]{lang="ru"}
+[Stecke die drei schwarzen Stifte seitlich in den Motor. Sie halten später den nächsten weißen Winkel.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="103 480 137 515" data-build="495 492 671 626"}
+
+[[Fit the second white angled beam to match the first. Secure it with the two pins.]{lang="en"}
+[Sett den andre hvite vinkelbjelken på samme måte som den første. Fest den med de to pinnene.]{lang="nb"}
+[Установите вторую белую угловую балку так же, как первую. Закрепите её двумя штифтами.]{lang="ru"}
+[Setze den zweiten weißen Winkelbalken wie den ersten ein. Sichere ihn mit den beiden Stiften.]{lang="de"}]{.step data-step="5" data-page="3" data-parts="103 614 161 701" data-build="495 626 667 759"}
+
+[[Turn the chassis over. Fit the two short black connectors at the ends of the motors.]{lang="en"}
+[Snu understellet opp ned. Fest de to korte svarte koblingene i endene av motorene.]{lang="nb"}
+[Переверните шасси. Установите два коротких чёрных соединителя на концах моторов.]{lang="ru"}
+[Drehe das Fahrgestell um. Befestige die beiden kurzen schwarzen Verbinder an den Enden der Motoren.]{lang="de"}]{.step data-step="6" data-page="3" data-parts="103 747 146 831" data-detail="667 755 753 819" data-build="495 759 667 894"}
+
+[[Assemble the ball caster in the order shown. Attach it at the rear and check that the ball rolls.]{lang="en"}
+[Sett sammen kulehjulet i rekkefølgen på tegningen. Fest det bak og sjekk at kulen ruller.]{lang="nb"}
+[Соберите шаровую опору в указанном порядке. Закрепите её сзади и убедитесь, что шар свободно катается.]{lang="ru"}
+[Baue die Kugelrolle in der gezeigten Reihenfolge zusammen. Befestige sie hinten und prüfe, ob die Kugel rollt.]{lang="de"}]{.step data-step="7" data-page="3" data-parts="103 882 189 1041" data-detail="667 890 763 1023" data-build="494 894 667 1066"}
+
+::::
+
+:::: {.chapter data-tab="Wheels"}
+
+## [Mount the brick and wheels]{lang="en"} [Monter EV3-klossen og hjulene]{lang="nb"} [Установите блок EV3 и колёса]{lang="ru"} [EV3-Stein und Räder montieren]{lang="de"} {#discovery-wheels}
+
+[[Pin the two short beams above the motor cable sockets.]{lang="en"}
+[Fest de to korte bjelkene over motorenes kabelkontakter.]{lang="nb"}
+[Закрепите две короткие балки над кабельными разъёмами моторов.]{lang="ru"}
+[Befestige die beiden kurzen Balken oberhalb der Kabelbuchsen der Motoren.]{lang="de"}]{.step data-step="8" data-page="4" data-parts="139 95 183 157" data-build="453 82 626 254"}
+
+[[Join the two long beams and add the upright pins. Fit the pair across the motors at the rear.]{lang="en"}
+[Sett sammen de to lange bjelkene og sett inn pinnene som skal peke opp. Fest bjelkene på tvers bak på motorene.]{lang="nb"}
+[Соедините две длинные балки и вставьте вертикальные штифты. Закрепите обе балки поперёк задних концов моторов.]{lang="ru"}
+[Verbinde die beiden langen Balken und stecke die senkrechten Stifte ein. Befestige beide Balken hinten quer über den Motoren.]{lang="de"}]{.step data-step="9" data-page="4" data-parts="139 263 227 347" data-detail="626 250 711 382" data-build="453 254 626 414"}
+
+[[Fit the red connectors to the EV3 and press the brick onto the supports with the display facing up.]{lang="en"}
+[Sett de røde koblingene på EV3-klossen. Trykk klossen ned på støttene med skjermen opp.]{lang="nb"}
+[Закрепите красные соединители на блоке EV3. Установите блок на опоры экраном вверх и прижмите.]{lang="ru"}
+[Bringe die roten Verbinder am EV3-Stein an. Drücke den Stein mit dem Bildschirm nach oben auf die Stützen.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="139 423 314 619" data-build="453 414 631 614"}
+
+[[Secure the brick with the four vertical beams. Match the beam lengths on the two sides.]{lang="en"}
+[Fest klossen med de fire loddrette bjelkene. Bruk like lange bjelker på hver side av klossen.]{lang="nb"}
+[Закрепите блок четырьмя вертикальными балками. Длины соответствующих балок с обеих сторон должны совпадать.]{lang="ru"}
+[Sichere den Stein mit den vier senkrechten Balken. Verwende auf beiden Seiten jeweils gleich lange Balken.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="139 623 256 778" data-build="453 614 631 813"}
+
+[[Attach the long white crossbeam to the two blue pins at the front.]{lang="en"}
+[Fest den lange hvite tverrbjelken til de to blå pinnene foran.]{lang="nb"}
+[Установите длинную белую поперечную балку на два синих штифта спереди.]{lang="ru"}
+[Stecke den langen weißen Querbalken vorne auf die beiden blauen Stifte.]{lang="de"}]{.step data-step="12" data-page="4" data-parts="139 822 270 906" data-build="438 813 646 1017"}
+
+[[Fit both tyres to their rims. Follow the axle and spacer details, then press the wheels into the red hubs.]{lang="en"}
+[Tre begge dekkene på felgene. Følg detaljbildet for akslinger og avstandsstykker. Trykk deretter hjulene inn i de røde navene.]{lang="nb"}
+[Наденьте обе шины на обода. Соберите оси с проставками по маленькому рисунку, затем вставьте колёса в красные ступицы.]{lang="ru"}
+[Ziehe beide Reifen auf die Felgen. Setze Achsen und Abstandshalter wie im Detailbild ein. Drücke dann die Räder in die roten Naben.]{lang="de"}]{.step data-step="13" data-page="5" data-parts="101 113 254 312" data-detail="315 113 510 325" data-build="302 352 520 598"}
+
+::::
+
+:::: {.chapter data-tab="Front"}
+
+## [Build the front module]{lang="en"} [Bygg frontmodulen]{lang="nb"} [Соберите передний модуль]{lang="ru"} [Frontmodul bauen]{lang="de"} {#discovery-front}
+
+[[Build the medium motor module in the six small views. Attach the frame above the white crossbeam.]{lang="en"}
+[Bygg modulen med den mellomstore motoren ved å følge de seks små tegningene. Fest rammen over den hvite tverrbjelken.]{lang="nb"}
+[Соберите модуль со средним мотором по шести маленьким рисункам. Закрепите раму над белой поперечной балкой.]{lang="ru"}
+[Baue das Modul mit dem mittleren Motor anhand der sechs kleinen Zeichnungen. Befestige den Rahmen über dem weißen Querbalken.]{lang="de"}]{.step data-step="14" data-page="6" data-parts="125 54 295 299" data-detail="577 55 712 484" data-build="360 54 577 299"}
+
+[[Pin the touch sensor on top of the motor module. Leave the red button facing forward.]{lang="en"}
+[Fest trykksensoren oppå motormodulen. Den røde knappen skal peke fremover.]{lang="nb"}
+[Закрепите датчик касания сверху на моторном модуле. Красная кнопка должна смотреть вперёд.]{lang="ru"}
+[Befestige den Berührungssensor oben auf dem Motormodul. Der rote Knopf zeigt nach vorne.]{lang="de"}]{.step data-step="15" data-page="6" data-parts="125 480 196 661" data-detail="577 483 650 560" data-build="360 484 577 720"}
+
+[[Attach the gyro firmly at the rear of the brick. Match the orientation of the red markings.]{lang="en"}
+[Fest gyrosensoren godt bak på EV3-klossen. De røde merkene skal vende som på bildet.]{lang="nb"}
+[Прочно закрепите гироскоп сзади блока EV3. Сверьте направление красных меток с рисунком.]{lang="ru"}
+[Befestige den Gyrosensor fest an der Rückseite des EV3-Steins. Richte die roten Markierungen wie im Bild aus.]{lang="de"}]{.step data-step="16" data-page="6" data-parts="125 716 196 869" data-detail="577 716 665 779" data-build="360 720 577 960"}
+
+::::
+
+:::: {.chapter data-tab="Sensors"}
+
+## [Add the sensors]{lang="en"} [Monter sensorene]{lang="nb"} [Установите датчики]{lang="ru"} [Sensoren anbringen]{lang="de"} {#discovery-sensors}
+
+[[Fit the ultrasonic sensor under the front module. Both round openings should face forward.]{lang="en"}
+[Monter ultralydsensoren under frontmodulen. Begge de runde åpningene skal peke fremover.]{lang="nb"}
+[Установите ультразвуковой датчик под передним модулем. Оба круглых отверстия должны смотреть вперёд.]{lang="ru"}
+[Bringe den Ultraschallsensor unter dem Frontmodul an. Beide runden Öffnungen zeigen nach vorne.]{lang="de"}]{.step data-step="17" data-page="7" data-parts="166 89 255 278" data-detail="587 72 679 161" data-build="371 72 587 317"}
+
+[[Attach the first colour sensor to the end of the white beam. Aim the lens at the floor.]{lang="en"}
+[Fest den første fargesensoren i enden av den hvite bjelken. Linsen skal peke mot gulvet.]{lang="nb"}
+[Установите первый датчик цвета на конце белой балки. Направьте линзу к полу.]{lang="ru"}
+[Befestige den ersten Farbsensor am Ende des weißen Balkens. Richte die Linse auf den Boden.]{lang="de"}]{.step data-step="18" data-page="7" data-parts="165 372 235 557" data-detail="593 341 665 432" data-build="376 341 593 595"}
+
+[[For the dual version, add a second colour sensor on the opposite side. Connect the pair to 1 and 3 instead of using 1 for touch.]{lang="en"}
+[På modellen med to fargesensorer monterer du den andre på motsatt side. Bruk port 1 og 3 til fargesensorene. Da er port 1 opptatt og kan ikke brukes til trykksensoren.]{lang="nb"}
+[В версии с двумя датчиками цвета установите второй с противоположной стороны. Подключите их к портам 1 и 3. Датчик касания к порту 1 в этой версии не подключают.]{lang="ru"}
+[Montiere bei der Variante mit zwei Farbsensoren den zweiten auf der gegenüberliegenden Seite. Schließe die Farbsensoren an 1 und 3 an. Der Berührungssensor entfällt an Anschluss 1.]{lang="de"}]{.step data-step="19" data-page="7" data-parts="168 672 239 857" data-detail="608 621 680 712" data-build="377 621 608 875"}
+
+::::
+
+:::: {.chapter data-tab="Finish"}
+
+## [Inspect the finished build]{lang="en"} [Sjekk den ferdige roboten]{lang="nb"} [Проверьте готовую модель]{lang="ru"} [Fertigen Roboter prüfen]{lang="de"} {#discovery-finish}
+
+[[Compare the finished robot from above and below. Check the sensor clearance, both tyres and the rear caster.]{lang="en"}
+[Sammenlign roboten med tegningene ovenfra og nedenfra. Sjekk klaringen rundt sensorene, begge dekkene og kulehjulet bak.]{lang="nb"}
+[Сравните робота с видами сверху и снизу. Проверьте зазоры у датчиков, обе шины и заднюю шаровую опору.]{lang="ru"}
+[Vergleiche den Roboter mit der Ansicht von oben und unten. Prüfe den Abstand der Sensoren, beide Reifen und die hintere Kugelrolle.]{lang="de"}]{.step data-step="20" data-page="8" data-detail="315 519 584 808" data-build="315 187 556 468"}
+
+::::
+
+:::::

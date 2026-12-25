@@ -2,12 +2,16 @@
 const el = id => document.getElementById(id);
 const args = new URLSearchParams(location.search);
 const languages = {en:'English', nb:'Norsk bokmål', ru:'Русский', de:'Deutsch'};
-let locale = Object.keys(languages).indexOf(args.get('lang') || navigator.language.split('-')[0]);
+let savedLanguage;
+try { savedLanguage=localStorage.getItem('lesson-language'); } catch {}
+let locale = Object.keys(languages).indexOf(args.get('lang') || savedLanguage || (parent===window?navigator.language.split('-')[0]:'en'));
 if (locale < 0) locale = 0;
 const t = key => labels[key]?.[locale] || key;
+const profileName = profile => labels[profile.id] ? t(profile.id) : profile.name;
 const embedded = parent !== window && args.has('app');
 let book, selected, section, current = 1, image, scale = 100;
 function sourceFor(key,index) {
+  if (sheets.has(key)) return sheets.get(key)[index].src;
   if (!book.file) return 'pictures/'+key+'/'+(index+1)+'.webp';
   return URL.createObjectURL(book.file.slice(...book.sections.get(key)[index],'image/webp'));
 }
@@ -33,34 +37,148 @@ function options(id,pairs,initial) {
   select.replaceChildren(...pairs.map(([key,text])=>new Option(text,key)));
   if (pairs.some(([key])=>key === initial)) select.value = initial;
 }
+// Quarto embeds the original sheets once. Step views frame the relevant regions
+// of the same drawings. Only the authored guide can define captions or views.
+const courses = new Map(Array.from(document.querySelectorAll('#guideContent .course'),
+  course=>[course.id.slice('guide-'.length),course]));
+const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]));
+const pagesFor = key=>sheets.get(key) || book?.sections.get(key);
+const hasPictures = key=>book?.keys.has(key) || sheets.has(key);
+const catalogue = items.slice().sort((a,b)=>Number(courses.has(b.id))-Number(courses.has(a.id)));
+const progress = new Map();
+function drawing(sheet,region,label,step) {
+  // Corners on an 850 x 1100 reference grid. Keep the printed proportions.
+  const [x,y,right,bottom] = region.split(' ').map(Number);
+  const w=right-x, h=bottom-y;
+  const area=node('span','');
+  area.className='cutout';
+  area.style.aspectRatio=w+' / '+h;
+  area.style.setProperty('--ratio',w/h);
+  const img=sheet.cloneNode();
+  img.alt='';
+  img.style.width=85000/w+'%';
+  img.style.left=-100*x/w+'%';
+  img.style.top=-100*y/h+'%';
+  area.append(img);
+  const button=node('button','');
+  button.className='drawing';
+  button.dataset.kind=label;
+  const name=t(label)+' · '+t('step')+' '+step;
+  button.setAttribute('aria-label',t('magnify')+' · '+name);
+  button.setAttribute('aria-haspopup','dialog');
+  button.append(node('b',t(label)),area);
+  button.onclick=()=>{
+    el('drawingTitle').textContent=name;
+    el('detailScroll').replaceChildren(area.cloneNode(true));
+    setDetailZoom(false);
+    el('largeDrawing').showModal();
+  };
+  return button;
+}
+function setDetailZoom(big) {
+  el('detailScroll').classList.toggle('big',big);
+  el('fitDetail').textContent=t(big?'fit':'magnify');
+  el('detailScroll').scrollTo(0,0);
+}
+el('fitDetail').onclick=()=>setDetailZoom(!el('detailScroll').classList.contains('big'));
+el('closeDetail').onclick=()=>el('largeDrawing').close();
+function showCourse() {
+  const course = courses.get(section);
+  el('workshop').hidden = !course;
+  el('toSteps').hidden = el('attribution').hidden = !course;
+  if (!course) return;
+  for (const item of courses.values()) item.hidden = item!==course;
+  const chapters = [...course.querySelectorAll('.chapter')];
+  const steps = [...course.querySelectorAll('.step')];
+  const buttons = chapters.map((chapter,i)=>{
+    const button=node('button',(i+1)+' · '+t(chapter.dataset.tab));
+    button.onclick=()=>choose(steps.indexOf(chapter.querySelector('.step')),true);
+    return button;
+  });
+  el('chapters').replaceChildren(...buttons);
+  el('chapters').setAttribute('aria-label',el('title').textContent);
+  options('stepNumber',steps.map((s,i)=>[String(i),t('step')+' '+s.dataset.step+' / '+steps.length]));
+  el('stepNumber').onchange=()=>choose(el('stepNumber').selectedIndex);
+  el('stepPrev').onclick=()=>choose(el('stepNumber').selectedIndex-1);
+  el('stepNext').onclick=()=>choose(el('stepNumber').selectedIndex+1);
+  function choose(index,focus=false) {
+    const step=steps[index];
+    if (!step) return;
+    progress.set(section,index);
+    const active=step.closest('.chapter');
+    chapters.forEach((chapter,i)=>{
+      chapter.hidden=chapter!==active;
+      if (!chapter.hidden) buttons[i].setAttribute('aria-current','step');
+      else buttons[i].removeAttribute('aria-current');
+    });
+    for (const s of steps) s.parentElement.hidden=s!==step;
+    el('stepNumber').selectedIndex=index;
+    el('stepPrev').disabled=index===0;
+    el('stepNext').disabled=index===steps.length-1;
+    const page=Number(step.dataset.page);
+    const sheet=sheets.get(section)[page-1];
+    el('drawings').replaceChildren(...['parts','detail','build'].filter(key=>step.dataset[key])
+      .map(key=>drawing(sheet,step.dataset[key],key,step.dataset.step)));
+    el('seePage').textContent=t('fullPage')+' '+page;
+    el('seePage').onclick=()=>{
+      el('workshop').hidden=true;
+      el('reader').hidden=false;
+      magnify(false);
+      turn(page);
+      el('reader').scrollIntoView();
+      el('toSteps').focus({preventScroll:true});
+    };
+    el('toSteps').onclick=()=>{
+      closeOverview();
+      el('reader').hidden=true;
+      el('workshop').hidden=false;
+      const start=steps.findIndex(s=>Number(s.dataset.page)===current);
+      choose(page===current ? index : Math.max(start,0),true);
+    };
+    if (!args.has('native')) el('link').href=guides.get(section)+'#page='+page;
+    const next=steps[index+1];
+    el('continue').textContent=(next ? t('nextStep') : t('wiring'))+' →';
+    el('continue').onclick=()=>next ? choose(index+1,true) : el('wiring').focus();
+    if (focus) {
+      const heading=active.querySelector('h2');
+      heading.tabIndex=-1;
+      heading.focus({preventScroll:true});
+      el('workshop').scrollIntoView();
+    }
+  }
+  choose(progress.get(section)||0);
+}
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
   const cards = [];
-  for (const item of items) {
+  for (const item of catalogue) {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
     if (el('kit').value && String(profile.kit) !== el('kit').value) continue;
-    if (el('local').checked && !book?.keys.has(item.id)) continue;
+    if (el('local').checked && !hasPictures(item.id)) continue;
     const words = [item.group,item.author,...item.profiles.flatMap(p=>
-      [p.name,p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
+      [p.name,profileName(p),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
     if (!term.every(w=>words.includes(w))) continue;
     const button = document.createElement('button');
-    const ready = book?.keys.has(item.id);
-    const chip = node('span',ready ? t('ready') : t(item.kind));
+    const ready = hasPictures(item.id);
+    const course = courses.has(item.id);
+    const chip = node('span',[course && t('guided'), ready && t('ready'),
+      !ready && !course && t(item.kind)].filter(Boolean).join(' · '));
+    if (course) button.classList.add('guided');
     if (ready) chip.className = 'ready';
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
-    if (ready && book.sections.has(item.id)) {
+    if (pagesFor(item.id)) {
       const cover=document.createElement('img');
       cover.loading='lazy';
       cover.alt='';
       cover.src=sourceFor(item.id,0);
       button.append(cover);
     }
-    button.append(node('small',item.group+' · '+profile.kit),node('b',prefix+profile.name),chip);
+    button.append(node('small',item.group+' · '+profile.kit),node('b',prefix+profileName(profile)),chip);
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
-      options('variant',item.profiles.map(p=>[p.id,p.name]),item.id);
+      options('variant',item.profiles.map(p=>[p.id,profileName(p)]),item.id);
       options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
       el('variant').hidden = item.profiles.length === 1;
       el('module').hidden = !item.modules;
@@ -79,8 +197,8 @@ function drawCards() {
 function show() {
   const p = selected.profiles.find(p=>p.id===el('variant').value);
   section = el('module').value;
-  el('title').textContent = p.name;
-  el('credit').textContent = [...new Set([selected.group,selected.author,p.kit,p.id])].join(' · ');
+  el('title').textContent = profileName(p);
+  el('credit').textContent = [...new Set([selected.group,courses.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,p.id])].join(' · ');
   el('link').href = guides.get(section);
   el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');
   el('access').textContent = t(selected.kind);
@@ -93,7 +211,8 @@ function show() {
     el('ports').append(box);
   }
   el('lesson').textContent = p.lesson;
-  el('reader').hidden = !book?.sections.has(section);
+  showCourse();
+  el('reader').hidden = courses.has(section) || !pagesFor(section);
   if (!el('reader').hidden) el('access').textContent=t('ready')+' · '+t('pages');
   el('sheet').classList.remove('big');
   magnify(false);
@@ -104,9 +223,10 @@ function show() {
   }
 }
 function turn(n) {
-  const pages = book.sections.get(section);
+  const pages = pagesFor(section);
   current = Math.min(pages.length,Math.max(1,Math.round(n)||1));
   closeOverview();
+  if (courses.has(section) && !args.has('native')) el('link').href=guides.get(section)+'#page='+current;
   if (image) URL.revokeObjectURL(image);
   image = sourceFor(section,current-1);
   el('lens').classList.remove('wide');
@@ -121,15 +241,21 @@ function turn(n) {
   try {localStorage.setItem('guide-page-'+section,current);} catch {}
 }
 function translate() {
-  document.documentElement.lang = Object.keys(languages)[locale];
+  const id=Object.keys(languages)[locale];
+  document.documentElement.lang = el('lang').value = id;
+  for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   document.title = 'Brick Studio · '+t('heading');
-  for (const id of ['heading','load','only','link','wiring','note','quick','steps']) el(id).textContent=t(id);
+  for (const id of ['heading','load','only','link','wiring','note','quick','steps','credits']) el(id).textContent=t(id);
   for (const id of ['back','list']) el(id).textContent='← '+t(id);
   for (const id of ['prev','next','focus','overview']) {
     el(id).title=t(id);
     el(id).setAttribute('aria-label',t(id));
   }
   el('overview').textContent=t('overview');
+  el('toSteps').textContent=t('toSteps');
+  el('stepNumber').setAttribute('aria-label',t('step'));
+  for (const [id,key] of [['stepNext','nextStep'],['stepPrev','prevStep'],['closeDetail','close']])
+    el(id).setAttribute('aria-label',t(key));
   el('jump').setAttribute('aria-label',t('page'));
   el('lens').querySelector('p').textContent=t('lens');
   el('lens').querySelector('div').setAttribute('aria-label',t('magnify'));
@@ -143,8 +269,16 @@ function translate() {
   }
   drawCards();
   if (selected) {
+    const reading=!el('reader').hidden && courses.has(section);
+    const page=current;
+    options('variant',selected.profiles.map(p=>[p.id,profileName(p)]),el('variant').value);
     options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],section);
     show();
+    if (reading) {
+      el('workshop').hidden=true;
+      el('reader').hidden=false;
+      turn(page);
+    }
   }
 }
 // The pack is data only. Never insert its strings into HTML or use its keys as URLs.
@@ -193,7 +327,7 @@ function closeOverview() {
 }
 function overview(start) {
   closeOverview();
-  const box=el('thumbs'), pages=book.sections.get(section);
+  const box=el('thumbs'), pages=pagesFor(section);
   box.hidden=false;
   el('overview').setAttribute('aria-expanded','true');
   const group=(symbol,to)=>{
@@ -272,7 +406,20 @@ el('picture').onclick=event=>{
 };
 el('find').oninput=el('kit').onchange=el('group').onchange=el('local').onchange=drawCards;
 el('module').onchange=el('variant').onchange=show;
-el('lang').onchange=()=>{locale=el('lang').selectedIndex;translate();};
+el('lang').onchange=()=>{
+  locale=el('lang').selectedIndex;
+  translate();
+  const studioLanguage=el('lang').value;
+  try { localStorage.setItem('lesson-language',studioLanguage); } catch {}
+  if (window!==parent) parent.postMessage({studioLanguage},'*');
+};
+window.addEventListener('message',event=>{
+  if (parent===window || event.source!==parent) return;
+  const next=Object.keys(languages).indexOf(event.data?.studioLanguage);
+  if (next<0 || next===locale) return;
+  locale=next;
+  translate();
+});
 el('picture').onerror=()=>{el('picture').alt=t('error');};
 el('load').onclick=()=>el('pack').click();
 el('pack').onchange=async()=>{
@@ -294,7 +441,7 @@ if (typeof includedPages !== 'undefined') {
   el('load').hidden=true;
 }
 translate();
-if (embedded) parent.postMessage({guide:'ready'},'*');
+if (window!==parent) parent.postMessage({guide:'ready'},'*');
 storePack().then(async file=>{
   if (file && !book) {
     const saved=await readPack(file);
@@ -302,13 +449,17 @@ storePack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
+  if (el('largeDrawing').open) return;
   if (event.key==='Escape') {
     if (!el('thumbs').hidden) closeOverview();
     else if (document.body.classList.contains('reading')) el('focus').click();
+    else if (selected && !el('reader').hidden && courses.has(section)) el('toSteps').click();
     else if (selected) el('list').click();
     else if (embedded) el('back').click();
   }
-  if (!selected || el('reader').hidden || /INPUT|SELECT/.test(event.target.tagName)) return;
-  if (event.key==='ArrowRight') el('next').click();
-  if (event.key==='ArrowLeft') el('prev').click();
+  if (!selected || /INPUT|SELECT/.test(event.target.tagName)) return;
+  const stepMode=!el('workshop').hidden;
+  if (!stepMode && el('reader').hidden) return;
+  if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
+  if (event.key==='ArrowLeft') el(stepMode?'stepPrev':'prev').click();
 });

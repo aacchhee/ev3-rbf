@@ -1,0 +1,8 @@
+---
+pagetitle: "Brick Studio · Build guides"
+engine: markdown
+---
+
+{{< include _enterprise.qmd >}}
+
+{{< include _discovery.qmd >}}

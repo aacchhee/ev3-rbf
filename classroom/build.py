@@ -1,42 +1,29 @@
-"""Build a private static site from the shared Studio bundle and CTM Assessment."""
+"""Build the GitHub Pages site from the shared Studio bundle and CTM Assessment."""
 
 from hashlib import sha256
 from importlib.metadata import distribution
 import json
+import os
+import re
 from pathlib import Path
 import shutil
-import subprocess
-from urllib.request import urlopen
 from zipfile import ZipFile, ZIP_DEFLATED
 
-ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "classroom"
-BUILD = ROOT / "build"
+from quarto_build import BUILD, ROOT, SOURCE, render
+
 PROJECT = BUILD / "quarto"
 SITE = PROJECT / "_site"
-CTM = "https://erasmus-ctm.github.io/ctm-assessment/ctm-assessment.zip"
-CTM_SHA = "47c37300ea7021cc17c7f79947eb13501f02e4b184ffd407a4528c33096edfed"
 
 
 def setup():
-    PROJECT.mkdir(exist_ok=True, parents=True)
-    archive = BUILD / "ctm-assessment.zip"
-    if not archive.exists():
-        with urlopen(CTM, timeout=90) as response:
-            data = response.read()
-        if sha256(data).hexdigest() != CTM_SHA:
-            raise ValueError("CTM release changed. Review the new archive before updating the pin.")
-        archive.write_bytes(data)
-    if sha256(archive.read_bytes()).hexdigest() != CTM_SHA:
-        raise ValueError("Unexpected CTM archive")
-    with ZipFile(archive) as bundle:
-        bundle.extractall(PROJECT)
-    for name in ("index.qmd", "_quarto.yml", "classroom.css", "boot.js"):
-        shutil.copyfile(SOURCE / name, PROJECT / name)
-    quarto = shutil.which("quarto")
-    if not quarto:
-        raise RuntimeError("Install Quarto first")
-    subprocess.run([quarto, "render"], cwd=PROJECT, check=True)
+    render(PROJECT, SOURCE, ("index.qmd", "_quarto.yml", "classroom.css", "boot.js"))
+    shutil.copyfile(ROOT / "LICENSE", SITE / "GPL-3.0.txt")
+    revision = os.getenv("GITHUB_SHA")
+    if revision and re.fullmatch(r"[0-9a-f]{40}", revision):
+        page = SITE / "index.html"
+        link = "https://github.com/aacchhee/ev3-rbf"
+        html = page.read_text(encoding="utf8").replace(f'href="{link}"', f'href="{link}/tree/{revision}"')
+        page.write_text(html, encoding="utf8")
 
 
 def compiler(folder):
@@ -62,8 +49,10 @@ def compiler(folder):
                 code = code.replace("    import usb.util", "    usb = None  # Brick Studio web build, no USB")
             output.writestr(relative, code)
         output.writestr("ev3_dc/LICENSE", package.read_text("LICENSE"))
-        output.writestr("ev3_dc/NOTICE", "ev3_dc 0.9.10.2, Christoph Gaukel. GPL-3.0-or-later.\n"
-                        "Brick Studio uses a reduced __init__.py and omits USB loading in ev3.py.\n")
+        notice = ("ev3_dc 0.9.10.2, Christoph Gaukel. GPL-3.0-or-later.\n"
+                  "Brick Studio uses a reduced __init__.py and omits USB loading in ev3.py.\n")
+        output.writestr("ev3_dc/NOTICE", notice)
+        (SITE / "ev3-dc-notice.txt").write_text(notice + "\n" + package.read_text("LICENSE"), encoding="utf8")
 
 
 def web_editor():
@@ -73,7 +62,7 @@ def web_editor():
         shutil.copyfile(SOURCE / name, editor / name)
     path = editor / "index.html"
     body = path.read_text(encoding="utf-8")
-    body = body.replace('id="download" hidden', 'id="download"').replace(
+    body = body.replace(
         '<script defer src="editor.js">',
         '<script defer src="serial.js"></script><script defer src="browser.js"></script>'
         '<script defer src="editor.js">')
@@ -87,34 +76,10 @@ def vendor():
     runtime.mkdir(exist_ok=True, parents=True)
     for name in ("pyodide.js", "pyodide.mjs", "pyodide.asm.js", "pyodide.asm.wasm", "pyodide-lock.json", "python_stdlib.zip"):
         shutil.copyfile(modules / "pyodide" / name, runtime / name)
-    # Mirror the dependencies used by this particular page. No dynamic package installs.
-    page = SITE / "index.html"
-    html = page.read_text(encoding="utf8")
-    for package, parts in {
-        "monaco-editor": ["min/vs/loader.js", "min/vs/editor", "min/vs/base",
-                          "min/vs/basic-languages/python"],
-        "@fortawesome/fontawesome-free": ["js/all.min.js"],
-        "mathjax": ["es5/tex-chtml-full.js", "es5/output/chtml/fonts/woff-v2"],
-    }.items():
-        src = modules / package
-        version = json.loads((src / "package.json").read_text(encoding="utf8"))["version"]
-        url = f"https://cdn.jsdelivr.net/npm/{package}@{version}/"
-        if url not in html:
-            raise ValueError(f"Review CTM dependency {package}")
-        base = "vendor/" + package + "/"
-        html = html.replace(url, "./" + base)
-        for part in parts:
-            dest = SITE / base / part
-            dest.parent.mkdir(exist_ok=True, parents=True)
-            if (src / part).is_dir():
-                shutil.copytree(src / part, dest, dirs_exist_ok=True)
-            else:
-                shutil.copyfile(src / part, dest)
-        for licence in src.glob("LICENSE*"):
-            shutil.copyfile(licence, SITE / base / licence.name)
-    html = html.replace("https://cdn.jsdelivr.net/pyodide/v0.28.3/full/", "./runtime/full/")
-    html = html.replace('"indexURL": "./runtime/full/"', '"indexURL": new URL("./runtime/full/",document.baseURI).href')
-    page.write_text(html, encoding="utf8")
+    # Use CTM's isolation worker without loading a second Python editor.
+    libs = PROJECT / "_extensions/ctm-libs"
+    shutil.copyfile(libs / "runtime/coi-serviceworker.js", SITE / "coi-serviceworker.js")
+    shutil.copyfile(libs / "LICENSES/coi-serviceworker-MIT.txt", SITE / "coi-MIT.txt")
     shutil.copyfile(PROJECT / "LICENSE", SITE / "ctm-LICENSE.txt")
     shutil.copyfile(PROJECT / "resolved-repos.json", SITE / "ctm-sources.json")
 

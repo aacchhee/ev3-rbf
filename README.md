@@ -1,8 +1,9 @@
 # One Python lesson, two ways to run it on the EV3
 
-**Teaching with tablets or VS Code?** See [Brick Studio](STUDIO.md) for
-the Android and Windows draft, two-way Blocks and Python editing, zoom
-controls and the offline simulator. The original Python API below remains available.
+**[Open Brick Studio in your browser](https://aacchhee.github.io/ev3-rbf/)**.
+Choose **Build guides** for Enterprise and Discovery. Both include offline
+step-by-step drawings and wiring tables. See the [classroom guide](classroom/README.md) for
+first use and [Brick Studio](STUDIO.md) for Android, Windows and VS Code.
 
 Edit the decorated function in [lesson.py](lesson.py). The PC compiles it
 into a program. The EV3 reads the sensors, makes decisions and repeats
@@ -481,3 +482,10 @@ Arbitrary Python source and libraries cannot run inside this VM.
   and [starting programs](https://ev3-dc.readthedocs.io/en/latest/examples_ev3.html)
   document the transfer and launch interfaces. The dependency is
   [GPL-3.0-or-later](https://github.com/ChristophGaukel/ev3-python3/blob/master/LICENSE).
+
+## License
+
+Original ev3-rbf code is available under the [GNU General Public License,
+version 3](LICENSE) or, at your option, any later version (GPL-3.0-or-later).
+Third-party components and linked building instructions retain their own
+licenses. See the [classroom credits](classroom/README.md).

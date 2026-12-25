@@ -122,18 +122,14 @@ public final class StudioActivity extends Activity {
                                 requestPermissions(new String[]{Manifest.permission.BLUETOOTH_CONNECT}, CONNECT);
                             } else choose(id);
                             break;
+                        case "upload":
+                        case "direct":
                         case "play":
                             if (selected == null) {
                                 fail(id, "chooseFirst");
                                 return;
                             }
-                            BluetoothDevice device = selected;
-                            new AlertDialog.Builder(StudioActivity.this)
-                                .setTitle(labels.getString("confirmPlay").replace("{device}", String.valueOf(device.getName())))
-                                .setMessage(labels.getString("overwrite"))
-                                .setNegativeButton(labels.getString("cancel"), (d, button) -> fail(id, "cancelled"))
-                                .setOnCancelListener(d -> fail(id, "cancelled"))
-                                .setPositiveButton(labels.getString("play"), (d, button) -> submit(id, raw, device)).show();
+                            submit(id, raw, selected);
                             break;
                         case "guide":
                             try (var input = getAssets().open("sources.json");

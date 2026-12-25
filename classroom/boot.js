@@ -3,6 +3,59 @@ window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
-  }).observe(document.body);
-  // CTM registers the service worker that also caches the editor.
+  }).observe(tabs);
+  const credits = document.getElementById('credits');
+  document.addEventListener('keydown', e => { if (e.key==='Escape') credits.open=false; });
+  document.addEventListener('click', e => { if (!credits.contains(e.target)) credits.open=false; });
 });
+
+// Only these two same-origin frames can synchronize a language choice.
+const editorFrame=document.getElementById('studioFrame'),guideFrame=document.getElementById('buildFrame');
+const labels={
+  en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Illustrated manuals by'],
+  nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Illustrerte byggeveiledninger av'],
+  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Авторы инструкций с рисунками'],
+  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Illustrierte Anleitungen von']
+};
+let current='en';
+function setLanguage(id) {
+  if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
+  current=document.documentElement.lang=id;
+  const [guides,about,...links]=labels[id];
+  document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
+  document.querySelector('#credits summary').setAttribute('aria-label',about);
+  guideFrame.title='EV3 · '+guides;
+  ['sourceLabel','changesLabel','workerLabel','manualLabel'].forEach((key,i)=>{
+    document.getElementById(key).textContent=links[i];
+  });
+}
+try { setLanguage(localStorage.getItem('lesson-language')); } catch {}
+window.addEventListener('message',event=>{
+  if (event.origin!==location.origin) return;
+  const fromEditor=event.source===editorFrame.contentWindow;
+  if (!fromEditor && event.source!==guideFrame.contentWindow) return;
+  if (event.data?.guide!=='ready') setLanguage(event.data?.studioLanguage);
+  const frame=event.data?.guide==='ready'||fromEditor ? guideFrame : editorFrame;
+  frame.contentWindow.postMessage({studioLanguage:current},location.origin);
+});
+
+// Pages cannot set the isolation headers needed by the synchronous serial bridge.
+// Let the worker install the offline cache first. Never reload over student edits.
+if ('serviceWorker' in navigator && isSecureContext) {
+  const retry = 'studio-isolation-reload';
+  let touched=false;
+  const mark=()=>{ touched=true; };
+  for (const target of [window,document.getElementById('studioFrame').contentWindow]) {
+    for (const name of ['keydown','pointerdown','input']) target.addEventListener(name,mark,{once:true,capture:true});
+  }
+  window.addEventListener('blur',mark,{once:true});
+  navigator.serviceWorker.register('./coi-serviceworker.js')
+    .then(()=>navigator.serviceWorker.ready)
+    .then(()=>{
+      if (crossOriginIsolated) sessionStorage.removeItem(retry);
+      else if (window===top && !touched && !sessionStorage.getItem(retry)) {
+        sessionStorage.setItem(retry,'1');
+        location.reload();
+      }
+    }).catch(()=>{}); // Connection help also covers disabled service workers.
+}

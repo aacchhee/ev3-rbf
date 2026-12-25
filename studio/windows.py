@@ -61,7 +61,7 @@ class Bridge:
                 raise ValueError("file")
             path.write_text(req["source"], encoding="utf-8", newline="\n")
             return {}
-        if method not in ("connect", "play"):
+        if method not in ("connect", "play", "upload", "direct"):
             return respond(req)
         import ev3_dc as ev
         if method == "connect":
@@ -71,11 +71,6 @@ class Bridge:
             mac = self._device
             if not mac:
                 raise ValueError("chooseFirst")
-            data = Path(__file__).resolve().parent / "dist" / "editor" / "ui.json"
-            labels = json.loads(data.read_text(encoding="utf-8"))[req.get("lang", "en")]
-            if not self._window.create_confirmation_dialog(
-                    labels["confirmPlay"].replace("{device}", mac), labels["overwrite"]):
-                raise ValueError("cancelled")
         with ev.FileSystem(protocol=ev.BLUETOOTH, host=mac) as brick:
             result = respond(req, brick)
         if method == "connect":

@@ -1,0 +1,10 @@
+project:
+  type: default
+  render: [guides.qmd]
+
+format:
+  html:
+    theme: none
+    minimal: true
+    embed-resources: true
+    html-math-method: plain

@@ -57,6 +57,34 @@ class StudioLink(unittest.TestCase):
         self.assertEqual(sum(PATH.encode() in f and f[4] == 0 for f in link.commands), 1)
         self.assertEqual(result["mask"], 0)
 
+    def test_send_only_verifies_the_file_without_starting(self):
+        for corrupt in (False, True):
+            link = MemoryChannel(IDLE, corrupt=corrupt)
+            result = json.loads(request_json(json.dumps(dict(method="upload", program=CHIME)), link))
+            self.assertEqual("error" in result, corrupt)
+            self.assertEqual(link.file, lesson().compile())
+            self.assertEqual(sum(f[4] == 0 for f in link.commands), 1)
+            self.assertEqual(link.commands[-1][5], 0x94)
+
+    def test_direct_sound_writes_no_file_and_only_sends_the_two_tones(self):
+        import ev3_dc as ev
+        link = MemoryChannel(IDLE, IDLE, b"", IDLE, b"")
+        result = json.loads(request_json(json.dumps(dict(method="direct", program=CHIME)), link))
+        self.assertNotIn("error", result)
+        self.assertEqual(link.file, b"")
+        self.assertTrue(all(f[4] == 0 for f in link.commands))
+        self.assertEqual([f[7:] for f in link.commands if f[5:7] == b"\0\0"],
+                         [ev.opSound + ev.TONE + ev.LCX(20) + ev.LCX(hz) + ev.LCX(ms)
+                          for hz, ms in [(523, 150), (784, 250)]])
+
+    def test_active_user_slot_prevents_transmission(self):
+        for method in ("upload", "play", "direct"):
+            link = MemoryChannel(RUNNING)
+            result = json.loads(request_json(json.dumps(dict(method=method, program=CHIME)), link))
+            self.assertIn("error", result)
+            self.assertEqual(len(link.commands), 1)
+            self.assertEqual(link.file, b"")
+
     def test_corrupt_copy_never_started(self):
         link = MemoryChannel(IDLE, corrupt=True)
         result = request_json(json.dumps(dict(method="play", program=CHIME)), link)
@@ -78,9 +106,20 @@ class StudioLink(unittest.TestCase):
         link = MemoryChannel()
         for source in ("robot.move('forward', 1, 'seconds')",
                        "for _ in range(2):\n    robot.beep(500, .1)", "robot.led('red')"):
-            result = json.loads(request_json(json.dumps(dict(method="play", source=source)), link))
-            self.assertIn("error", result)
+            for method in ("play", "direct", "upload"):
+                result = json.loads(request_json(json.dumps(dict(method=method, source=source)), link))
+                self.assertIn("error", result)
         self.assertEqual(link.commands, [])
+
+    def test_windows_explicit_commands_need_no_overwrite_dialog(self):
+        bridge = Bridge()
+        bridge._device = "AA:BB:CC:DD:EE:FF"
+        with patch("ev3_dc.FileSystem") as connect, patch("studio.windows.respond", return_value={}) as respond:
+            for method in ("upload", "play", "direct", "play"):
+                request = {"method": method, "program": CHIME}
+                self.assertEqual(json.loads(bridge.request(json.dumps(request))), {})
+                respond.assert_called_with(request, connect.return_value.__enter__.return_value)
+            self.assertEqual(connect.call_count, 4)
 
     def test_windows_no_connection_when_editing_or_cancelling(self):
         bridge = Bridge()

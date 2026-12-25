@@ -50,8 +50,8 @@ function installZoom(editor) {
     root.classList.toggle('drawer',drawer);
     const narrow = innerWidth/scale < 1000 || innerHeight/scale < 450;
     root.classList.toggle('narrow',narrow);
-    if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'));
-    if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'));
+    if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'),$('robotCommands'));
+    if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'),$('robotCommands'));
     if (narrow) $('tools').prepend($('guides'));
     else {
       $('menu').before($('guides'));

@@ -1,5 +1,6 @@
 node_modules/
 dist/
 *.png
+!guides/lessons/*/page-*.png
 build/
 *.spec

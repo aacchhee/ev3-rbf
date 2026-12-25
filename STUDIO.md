@@ -2,15 +2,15 @@
 
 A student can start with blocks on an Android tablet, convert the lesson to Python and carry the same file into VS Code. Windows and Android bundle the editor and Python locally. The Python library also works on its own.
 
-**This draft is for offline evaluation.** Use **Simulate** and **Check .rbf**. Leave **Connect EV3** and **Play on EV3** alone. Neither app has been tested with a real brick.
+**This draft is for offline evaluation.** Use **Run simulation** and **Check .rbf**. Leave **Connect EV3** and the physical robot buttons alone during offline tests. Neither app has been tested with a real brick.
 
 ## First lesson
 
-1. On [draft #22](https://github.com/aacchhee/ev3-rbf/pull/22), download the Windows or Android archive. Extract it. On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
-2. The first lesson plays two tones. Tap **Simulate**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The simulation records tones visually. **Check .rbf** should report 84 bytes without using the brick.
+1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. **Build guides** includes the interactive Enterprise and Discovery lessons. For native apps, use the [Windows or Android build](https://github.com/aacchhee/ev3-rbf/actions/workflows/studio.yml). On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
+2. The first lesson plays two tones. Tap **Run simulation**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check .rbf** should report 84 bytes without using the brick.
 3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
 4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
-5. Use **Save .py** before switching lessons. **Open .py** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
+5. Use **Save** before switching lessons. **Load** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
 
 Save lesson files as UTF-8 and keep them within 40,000 characters. Windows and Android refuse oversized files and invalid UTF-8 before replacing the editor text. If a file is refused, keep the original and use a separate copy to change its encoding or shorten it.
 
@@ -107,9 +107,16 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 
 | Target | What it does |
 | --- | --- |
-| **Simulate** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
+| **Run simulation** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
 | **Check .rbf** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
-| **Play on EV3** | Future bench work only. One confirmed sound/wait stack. Replaces `../prjs/PyRBF/Lesson.rbf`, reads back and verifies the bytes, then requests one start. There is no app path to start motors. |
+| **Run on robot** | Checks the current sound lesson, uploads if missing or different, verifies the copy and starts it once. |
+| **Send to robot** | Checks or replaces the same file without starting it. |
+| **Run from PC** | Sends finite tones directly over Bluetooth. On Android this is **Run from tablet**. No file transfer. |
+
+After **Connect EV3**, the physical buttons act immediately. The first two use
+`../prjs/PyRBF/Lesson.rbf` and can overwrite it. Only one sound and wait stack
+is accepted. None of the three can send motor lessons. See the
+[connection guide](classroom/README.md#connect-from-windows).
 
 ### How long can Repeat until run?
 
@@ -126,7 +133,7 @@ while not robot.pressed(1):
     robot.wait(0.1)
 ```
 
-The **0.1 second wait** gives you about 50 seconds over 500 rounds. If one branch of an **if** already plays a tone, add the wait to the other branch. If the duration comes from a variable, check that it stays positive. To see the whole wait in **Simulate**, set **Preview length** to 60 seconds.
+The **0.1 second wait** gives you about 50 seconds over 500 rounds. If one branch of an **if** already plays a tone, add the wait to the other branch. If the duration comes from a variable, check that it stays positive. To see the whole wait in **Run simulation**, set **Preview length** to 60 seconds.
 
 Try waiting for Touch 1 in a loop with a 0.1 second wait. A press at 15 seconds now works. The simulator and compiled lesson check before the first round and once more after the last. If the condition is still false, the lesson stops, skips the next block and shows the actual limit, such as **Loop limit hit (500)**. The app translates the warning. The brick uses short English messages.
 
@@ -140,7 +147,7 @@ Events, open-ended motion, full display, lists, text, custom blocks, unbounded l
 
 The four [YAML files](studio/locales) share the sections `groups`, `blocks`, `choices` and `ui`. Keys are stable identifiers. Each block input appears once as `%1`, `%2`, etc. Translators may reorder these placeholders. The [build validator](studio/localize.cjs) checks the key sets and placeholder signatures against [catalog.py](studio/catalog.py) and the English interface strings, then packages local translations and Blockly's messages. To add another language, register its locale in the validator, supply the matching Blockly messages and YAML file, and extend the language tests.
 
-The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
+Install Quarto 1.9.35 for the shared [guide build](classroom/README.md). The [app workflow](.github/workflows/studio.yml) stages local Blockly assets and a small Python module allowlist. The desktop package uses pywebview and PyInstaller. Android uses Chaquopy, Java 17, Gradle 8.11.1, SDK 35 and Python 3.11. Building requires downloading dependencies. The staged editor uses local files. Android declares no internet permission and asks for Bluetooth access only on request.
 
 ```powershell
 python -m pip install -e ".[windows]"
