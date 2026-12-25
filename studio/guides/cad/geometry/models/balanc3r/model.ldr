@@ -21,15 +21,15 @@
 1 4 100 -320 60 -1 0 0 0 0 -1 0 -1 0 32054.dat
 1 4 100 -320 40 -1 0 0 0 0 -1 0 -1 0 32054.dat
 0 STEP
-0 // Clip each 13L inner rail over the four exposed pins, holes 8, 10, 11 and 13 counting from the hub. From inside insert the 4L stop axle at 9 through the crosses, then the 8L stop axle at 1 through the hub. Check equal exposed lengths.
+0 // Clip each 13L inner rail over the four exposed pins, holes 8, 10, 11 and 13 counting from the hub. From inside insert the 4L stop axle at 9 through the crosses, then the 8L stop axle at 1 through the hub. Seat both shoulders flat against the inner rail. Compare left and right.
 1 0 -60 -120 0 0 -1 0 0 0 1 -1 0 0 41239.dat
-1 72 -90 -160 0 1 0 0 0 0 1 0 -1 0 87083.dat
-1 72 -130 0 0 1 0 0 0 0 1 0 -1 0 55013.dat
+1 72 -88 -160 0 1 0 0 0 0 1 0 -1 0 87083.dat
+1 72 -128 0 0 1 0 0 0 0 1 0 -1 0 55013.dat
 1 0 60 -120 0 0 -1 0 0 0 1 -1 0 0 41239.dat
-1 72 90 -160 0 -1 0 0 0 0 -1 0 -1 0 87083.dat
-1 72 130 0 0 -1 0 0 0 0 -1 0 -1 0 55013.dat
+1 72 88 -160 0 -1 0 0 0 0 -1 0 -1 0 87083.dat
+1 72 128 0 0 -1 0 0 0 0 -1 0 -1 0 55013.dat
 0 STEP
-0 // From outside slide on yellow half-bushes, the two black rims in their tyres, then red bushes. Point the deep recesses out. Hand-turn each wheel. Keep the rims off the motor housings.
+0 // From outside slide on yellow half-bushes, the two black rims in their tyres, then red bushes. Point the deep recesses out. About 11 mm of axle should show beyond each red bush. Spin both wheels by hand and check the tyres clear the cases.
 1 14 -135 0 0 0 0 1 -1 0 0 0 -1 0 32123b.dat
 1 0 -160 0 0 0 0 -1 1 0 0 0 -1 0 56145.dat
 1 0 -160 0 0 0 0 1 -1 0 0 0 -1 0 44309.dat
@@ -61,7 +61,7 @@
 1 4 40 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
 1 4 60 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
 0 STEP
-0 // With the screen forward and inputs down, offer the EV3 between the bends. Align the four stops with the outer pairs on the lower battery edge. Seat them, then both side pairs. Loop two motor cables up behind the battery to A on the USB side and D on the speaker side. Keep input 2 free.
+0 // Plug the two motor leads into the motors now, before the space above the sockets narrows. With the screen forward and inputs down, offer the EV3 between the bends. Align the four stops with the outer pairs on the lower battery edge. Seat them, then both side pairs. Loop the cables up behind the battery to A on the USB side and D on the speaker side. Keep input 2 free.
 1 15 0 -400 60 -1 0 0 0 0 -1 0 -1 0 95646.dat
 0 STEP
 0 // Build the IR head separately, eyes forward, plug behind. Sandwich the central cross of its tab between two red double-axle blocks with a 3L axle. Use another 3L at their rear ends through a third red block pointing down. Check both shafts are flush.
@@ -72,7 +72,7 @@
 1 4 20 -600 20 1 0 0 0 0 1 0 -1 0 32184.dat
 1 4 0 -580 0 1 0 0 0 1 0 0 0 1 32184.dat
 0 STEP
-0 // Link two rearward double-axle blocks to the free cross with a 3L axle. Centre a 5L axle through their rear crosses and add both mixed blocks pointing down. Insert black pins in their bottom holes facing forward. Check a four-pitch span.
+0 // Link two rearward double-axle blocks to the free cross with a 3L axle. Centre a 5L axle through their rear crosses and add both mixed blocks pointing down. Insert black pins in their bottom holes facing forward. The pin centres are 32 mm apart. All four shafts run parallel. Lock the red links at right angles on the cross axles.
 1 71 0 -560 0 1 0 0 0 0 1 0 -1 0 4519.dat
 1 71 0 -560 -40 1 0 0 0 0 1 0 -1 0 32073.dat
 1 4 -20 -560 -20 1 0 0 0 0 1 0 -1 0 32184.dat
@@ -82,13 +82,13 @@
 1 4 40 -540 -40 1 0 0 0 1 0 0 0 1 42003.dat
 1 0 40 -520 -30 0 -1 0 0 0 1 -1 0 0 2780.dat
 0 STEP
-0 // Snap the head into the middle hole of each upper battery row. Route its lead down the back to 4. Separately pass a 3L axle through the EV3 gyro’s centre cross, socket down. Put the long red block above and the short one below. Three pins should face inwards.
+0 // Snap the head into the middle hole of each upper battery row. Route its lead down the back to 4. Separately pass a 3L axle through the EV3 gyro’s centre cross, socket down. Place the longer red block towards the screen and the shorter one towards the battery.
 1 15 100 -500 40 0 -1 0 0 0 1 -1 0 0 99380.dat
 1 71 100 -500 40 0 -1 0 0 0 1 -1 0 0 4519.dat
 1 4 100 -480 60 0 0 1 0 1 0 -1 0 0 42003.dat
 1 4 100 -500 20 0 0 1 0 1 0 -1 0 0 6536.dat
 0 STEP
-0 // Press the three black pins into the USB-side corner, its neighbour towards the wheels and the hole two pitches behind the corner. Arrows face out along the wheel axis. Route to 2. Hold the frame upright. For remote use retain IR 4 and keep the beacon separate. This pose cannot show balance.
+0 // Fit three black pins to the red blocks and press them into the USB-side corner, its neighbour towards the wheels and the hole two pitches behind the corner. Arrows face out along the wheel axis. Route to 2. Hold the frame upright. For remote use retain IR 4 and keep the beacon separate. This pose cannot show balance.
 1 0 90 -480 60 1 0 0 0 0 1 0 -1 0 2780.dat
 1 0 90 -460 60 1 0 0 0 0 1 0 -1 0 2780.dat
 1 0 90 -480 20 1 0 0 0 0 1 0 -1 0 2780.dat
