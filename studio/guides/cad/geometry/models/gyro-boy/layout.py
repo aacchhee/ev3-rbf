@@ -118,7 +118,8 @@ def gyro(b):
     b.stage(16, REAR, 7)
     for s in (-1, 1):
         for y in (-7, -9):
-            b.pin((s, y, -3.5), -Z, 43093)
+            # The axle end (+X locally) goes into the red bush, round end out.
+            b.pin((s, y, -3.5), Z, 43093)
     b.beam(11, (0, -8, -3), X, Z, GREY)
     for s in (-1, 1):
         bent(b, 32526, GREY, (s, -6, -4), U, X*s)

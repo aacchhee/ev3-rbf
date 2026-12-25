@@ -69,7 +69,7 @@ def check_fasteners(rows):
                 # Steps 16 and 25 insert axles into the bush ends of stop pins.
                 pair = {old: index, part: k}
                 if (pair.get("32054") == 0 and
-                        (pair.get("43093") == 0 or pair.get("4519") in (0, 2)) and
+                        (pair.get("43093") == 1 or pair.get("4519") in (0, 2)) and
                         dist(pos, other) < 1e-6 and dist(axis.cross(direction), (0, 0, 0)) < 1e-6):
                     contacts += 1
                     continue
