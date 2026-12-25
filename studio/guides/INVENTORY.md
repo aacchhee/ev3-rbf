@@ -15,7 +15,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 ## How to read the table
 
 - A profile is a wiring or mechanism variant. The guide count includes the seven Robot Educator modules, the Quadcopter controller and the Education edition of MINDCUB3R.
-- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 304 [new drawings](lessons/DRAWING-AUDIT.md) include 71 reusable part images. All redraws use [CC BY-NC-SA 4.0](lessons/README.md#redrawn-views).
+- The picture count below includes original pages, covers and model views. In total there are 1243 source images. The 315 [new drawings](lessons/DRAWING-AUDIT.md) include 71 reusable part images and 11 separate CAD covers. The other 15 illustrated cards show a framed view of a source page. The table describes views inside each guide. All redraws use [CC BY-NC-SA 4.0](lessons/README.md#redrawn-views).
 - Companion guides provide setup checks and a link. Books, videos, private manuals and subscriptions may require separate access. A blank picture count means no bundled pictures for that design.
 - Each profile ID is followed by its method count. Across the [Python API](../../ROBOT_API.md) there are 199 distinct names. Every profile has a mission. Try `python -m examples enterprise --api` or `robot_for("enterprise").api()`. These are offline programming options. The [browser hardware path](../../classroom/README.md) accepts only sounds and waits. See [test coverage](../../API_COVERAGE.md) and the [bench plan](../../BENCH_PLAN.md).
 

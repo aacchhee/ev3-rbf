@@ -40,3 +40,11 @@ node studio/guides/cad/inventory.cjs --check
 ## Photograph details
 
 The [DroidBot](../lessons/cad-drive/DROIDBOT-STEPS.md), [base](../lessons/cad-bases/AUDIT.md) and [animal](../lessons/cad-animals/AUDIT.md) inventories give original pages, local detail views, remaining uncertainty and reproduction instructions. [pages.json](pages.json) associates each view with the corresponding pages. Some details show a loose component before the guide's checkpoint. Preserve these source-page labels when moving a checkpoint.
+
+## Catalogue pictures and preservation
+
+After preparing all four model families, including the [NXT models](../lessons/cad-nxt/README.md), run `node studio/guides/cad/covers.cjs`. Eleven 720-pixel views use the finished geometry from a front or side angle. The Flipper cover leaves the separate handset out. The two pilot builds include their optional sensors. Inspect the [cover comparison list](../lessons/COVERS.md).
+
+The remaining [15 card viewports](../card-pages.json) specify a page, source width and height, then left, top, width and height in source pixels. The reader frames the existing image using CSS. The full pages and attributions stay in the guides.
+
+Use `python -B studio/guides/cad/archive.py` after preparing the models. Each unique input set gets its own local snapshot outside the build directory. Run with `--verify` to check the stored copies. Keep that archive private. For independent review the [cad/geometry branch](https://github.com/aacchhee/ev3-rbf/tree/cad/geometry/studio/guides/cad/geometry) stores generated geometry and placement records separately. The site ships static images. See the [rotation plan](../../../classroom/SIMULATION_PLAN.md#rotating-a-build).

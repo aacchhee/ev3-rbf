@@ -31,20 +31,17 @@
   <section id="workshop" hidden>
     <nav id="chapters"></nav>
     <div id="guideContent"><!--QUARTO--></div>
+    <p id="frameHint" hidden></p>
+    <div id="drawings"></div>
     <div class="stepBar">
-      <button id="stepPrev">←</button>
+      <button id="stepPrev"></button>
       <select id="stepNumber"></select>
-      <button id="stepNext">→</button>
+      <button id="stepNext"></button>
+    </div>
+    <div class="bar" id="references">
+      <button id="summaryView" hidden></button>
       <button id="seePage"></button>
     </div>
-    <div id="sequence" class="bar" hidden>
-      <button id="earlier">←</button>
-      <select id="frame"></select>
-      <button id="later">→</button>
-      <span id="frameHint"></span>
-    </div>
-    <div id="drawings"></div>
-    <div class="bar"><button id="continue"></button></div>
   </section>
   <dialog id="largeDrawing" aria-labelledby="drawingTitle">
     <div class="bar"><b id="drawingTitle"></b><button id="fitDetail"></button><button id="closeDetail">×</button></div>

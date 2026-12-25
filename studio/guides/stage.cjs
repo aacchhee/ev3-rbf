@@ -46,9 +46,23 @@ module.exports = function stage(dist) {
     for (const [page,nearby] of Object.entries(pages))
       assert.ok([+page,...nearby].every(n=>n>0 && n<=supplements[id].pages),id);
   const {pageViews,sequences,trays}=require('./cad/stage.cjs')(dist,supplements,models);
-  const data = JSON.stringify({items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays}).replaceAll('<','\\u003c');
+  // Each illustrated model has either a complete CAD cover or a viewport
+  // onto a licensed page. Keep the original page intact in the reader.
+  const covers=require('./card-pages.json');
+  const posters='guides/lessons/cad-covers';
+  require('./cad/credits.cjs').check(posters);
+  fs.cpSync(posters,dist+'/illustrations/covers',{recursive:true});
+  for (const id of Object.keys(pieces).concat(Object.keys(supplements).filter(id=>supplements[id].pages && !id.includes('/')))) {
+    const cad=fs.existsSync(posters+'/'+id+'.png');
+    assert.ok(cad!==!!covers[id],'Expected one catalogue picture for '+id);
+    if(cad) continue;
+    const [page,w,h,x,y,width,height]=covers[id];
+    assert.ok(page>0 && page<=supplements[id].pages && width>0 && height>0 &&
+      x>=0 && y>=0 && x+width<=w && y+height<=h,id);
+  }
+  const data = JSON.stringify({items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

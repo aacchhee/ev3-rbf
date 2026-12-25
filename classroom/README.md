@@ -65,7 +65,9 @@ The [model inventory](../studio/guides/INVENTORY.md) groups 208 profiles under 1
 source credits, search and quick help ship in the shared editor. The [drawing inventory](../studio/guides/lessons/DRAWING-AUDIT.md) links to the originals, assembly instructions and redraws.
 For the [additional EV3Lessons manuals](../studio/guides/lessons/ev3lessons/CREDITS.md), open the guide online and use the picture download control to keep that guide offline. Check it again after a site update.
 
-In Triple Torque and Flipper, choose an overview and use the LXF step selector or the arrows to follow the recorded build. A decimal step builds a separate unit. The next whole step shows where it fits. Tap a drawing to enlarge it. The picture download includes the step drawings. Follow the classroom port map when wiring your own robot.
+Choose a robot by its picture. Use **Back** or **Next** for one step at a time. Select the step count to jump anywhere in the build. **View this stage** shows the entire assembly for that group of steps. Tap a drawing to enlarge it. The picture download includes the step drawings. Follow the classroom port map when wiring your robot.
+
+Triple Torque has 50 steps. Flipper has 49, including the separate remote. For example, step 22 of Triple Torque shows LXF 19.4. The original numbers help teachers compare a detail with the source model. See the [plan for rotating assemblies](SIMULATION_PLAN.md#rotating-a-build).
 Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
 this browser profile when storage is available. Keep the file to reopen it.
 The original source opens separately, including PDFs, videos and books.

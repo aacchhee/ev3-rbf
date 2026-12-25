@@ -17,6 +17,7 @@ for(const [id,anchor] of [['enterprise',4],['discovery',7]]){
     'Original page images · '+Array.from({length:8},(_,i)=>link(i+1,id+'/page-'+(i+1)+(i<2?'.webp':'.png'))).join(' · '),'');
 }
 out.push('For the other models start with the original links at the top of each inventory.','',
+  '- [Catalogue covers, full model views and photo windows](COVERS.md)',
   '- [Triple Torque and Flipper step drawings and part trays](cad-steps/AUDIT.md)',
   '- [DroidBot 2.0 photo sequence](cad-drive/DROIDBOT-STEPS.md)',
   '- [Driving Bas3 and NXT Rov3r details](cad-bases/AUDIT.md)',

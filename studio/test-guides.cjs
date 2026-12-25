@@ -15,6 +15,25 @@ module.exports=async ({page,click})=>{
   const oldSize=page.viewportSize();
   await page.setViewportSize({width:390,height:820});
   assert.equal(await book.locator('#cards .guided').count(),2);
+  const portraits=book.locator('#cards .portrait img');
+  assert.equal(await portraits.count(),26);
+  assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
+  assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
+  const pages=require('./guides/card-pages.json');
+  const pictures=await portraits.evaluateAll(async pics=>Promise.all(pics.map(async img=>{
+    img.loading='eager';
+    await img.decode();
+    return [img.closest('button').dataset.id,img.getAttribute('src'),img.naturalWidth,img.naturalHeight];
+  })));
+  for(const [id,file,w,h] of pictures){
+    if(pages[id]){
+      const [n,width,height]=pages[id];
+      assert.deepEqual([file,w,h],['illustrations/ev3lessons/'+id+'/'+n+'.webp',width,height]);
+    } else {
+      assert.equal(file,'illustrations/covers/'+id+'.png');
+      assert.equal(Math.max(w,h),720);
+    }
+  }
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
     assert.equal(await book.locator('#reader').isVisible(),false);
@@ -132,41 +151,50 @@ module.exports=async ({page,click})=>{
     await book.locator('[data-id="'+id+'"]').click();
     await checkCredit();
     assert.match(await book.locator('#description').getAttribute('href'),/RobotDesigns.html#panel/);
-    const seen=[];
-    for (const [index,suffix] of (views||['']).entries()) {
-      await book.locator('#stepNumber').selectOption(String(index));
-      const img=book.locator('#drawings .plate').last();
-      assert.ok((await img.getAttribute('src')).endsWith('/'+id+suffix+'.png'));
+    const path=require('./guides/cad/order.json')[id]?.map(r=>r[0])||[];
+    const handset=id==='flipper-sumo'?1:0;
+    const steps=book.locator('#stepNumber');
+    assert.equal(await book.locator('#workshop select').count(),1);
+    assert.equal(await steps.locator('option').count(),path.length?path.length+handset:await book.locator('.course:visible .step').count());
+    const img=book.locator('#drawings .plate').last();
+    if(!path.length||handset){
+      assert.ok((await img.getAttribute('src')).endsWith('/'+id+'.png'));
       assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1440);
-      if(await book.locator('#sequence').isVisible()){
-        const frames=book.locator('#frame');
-        const values=await frames.locator('option').evaluateAll(opts=>opts.slice(1).map(o=>o.value));
-        assert.ok(values.length);
-        assert.equal(await book.locator('#earlier').isDisabled(),true);
-        await book.locator('#later').click();
-        assert.equal(await frames.inputValue(),values[0]);
-        for(const n of values){
-          await frames.selectOption(n);
-          seen.push(n);
-          assert.ok((await img.getAttribute('src')).endsWith('/'+id+'-s'+n+'.png'));
-          const parts=require('./guides/cad/trays.json')[id][n]?.split(' ')||[];
-          assert.equal(await book.locator('#drawings .inventory img').count(),parts.length);
-          assert.ok(await book.locator('#drawings img').evaluateAll(async pics=>{
-            await Promise.all(pics.map(i=>i.decode()));
-            return pics.every(i=>Math.max(i.naturalWidth,i.naturalHeight)===(i.classList.contains('plate')?1200:640));
-          }));
-          assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
-        }
-        assert.equal(await book.locator('#later').isDisabled(),true);
-        if(values.length>1){
-          await book.locator('#earlier').click();
-          assert.equal(await frames.inputValue(),values[values.length-2]);
-          await book.locator('#continue').click();
-          assert.equal(await frames.inputValue(),values.at(-1));
+    }
+    if(path.length){
+      const overviews=new Set();
+      for(const [i,n] of path.entries()){
+        const position=i+handset;
+        if(position) await book.locator('#stepNext').click();
+        assert.equal(await steps.inputValue(),String(position));
+        assert.ok((await img.getAttribute('src')).endsWith('/'+id+'-s'+n+'.png'));
+        const parts=require('./guides/cad/trays.json')[id][n]?.split(' ')||[];
+        assert.equal(await book.locator('#drawings .inventory img').count(),parts.length);
+        assert.ok(await book.locator('#drawings img').evaluateAll(async pics=>{
+          await Promise.all(pics.map(i=>i.decode()));
+          return pics.every(i=>Math.max(i.naturalWidth,i.naturalHeight)===(i.classList.contains('plate')?1200:640));
+        }));
+        assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+        if((id==='triple-torque'?[1,6,12,19,20,29]:[1,8,23,31,36]).includes(Number(n))){
+          await book.locator('#summaryView').click();
+          const view=book.locator('#detailScroll img');
+          await view.evaluate(i=>i.decode());
+          overviews.add(await view.getAttribute('src'));
+          assert.ok(await book.locator('#detailScroll p').textContent());
+          await book.locator('#closeDetail').click();
+          assert.equal(await steps.inputValue(),String(position));
         }
       }
+      assert.deepEqual([...overviews],views.slice(handset).map(s=>'illustrations/cad/'+id+s+'.png'));
+      assert.equal(await book.locator('#stepNext').isDisabled(),true);
+      assert.equal(await book.locator('.step:visible').count(),1);
+      await book.locator('#stepPrev').click();
+      assert.equal(await steps.inputValue(),String(path.length+handset-2));
+      await steps.selectOption('0');
+      assert.equal(await book.locator('#stepPrev').isDisabled(),true);
+      await book.locator('#chapters button').last().click();
+      assert.ok((await img.getAttribute('src')).endsWith(id==='triple-torque'?'-s19.1.png':'-s23.png'));
     }
-    assert.deepEqual(seen,require('./guides/cad/order.json')[id]?.map(row=>row[0])||[]);
     await book.locator('#seePage').click();
     await book.locator('#picture').evaluate(img=>img.decode());
     await book.locator('#list').click();

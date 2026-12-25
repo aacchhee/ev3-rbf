@@ -115,48 +115,36 @@ function pageDrawing(number){
   if(source) button.firstChild.textContent+=' · '+label;
   return button;
 }
-const framePosition=new Map();
 const frameUrl=(id,n)=>'illustrations/sequences/'+id+'-s'+n+'.png';
-function sequenceControls(index,overview){
-  const order=sequences[section]?.[index];
-  if(!order?.length) return;
-  const position=section+'-'+index;
-  const select=el('frame');
-  const standardLabel=el('continue').textContent;
-  const name=n=>'LXF '+(section==='flipper-sumo'?'2.':'')+n;
-  el('sequence').hidden=false;
-  select.setAttribute('aria-label',t('frame'));
-  options('frame',[['',t('summaryView')],...order.map(n=>[n,name(n)])],framePosition.get(position));
-  const prev=el('earlier'),next=el('later');
-  prev.setAttribute('aria-label',t('earlier'));
-  next.setAttribute('aria-label',t('later'));
-  function display(){
-    const n=select.value;
-    framePosition.set(position,n);
-    prev.disabled=!n;
-    next.disabled=select.selectedIndex===order.length;
-    el('continue').textContent=n && !next.disabled?t('later')+' →':standardLabel;
-    const label=el('frameHint');
-    if(!n){
-      label.textContent=t('showFrames')+' · '+order.length;
-      el('drawings').replaceChildren(overview);
-      return;
-    }
-    const nested=n.includes('.');
-    const join=order.includes(n+'.1');
-    const view=art(frameUrl(section,n),name(n));
-    view.className='plate';
-    view.onerror=()=>{view.alt=t('unavailable');};
-    const parts=trays[section][n];
-    const hint=nested?t('moduleView'):join?t('fitModule'):'';
-    label.textContent=[hint,parts?.includes('933c01_')?t('wiringAdvice'):t('added')].filter(Boolean).join(' ');
-    const items=parts?[drawing(partTray(parts),'parts',n,name(n))]:[];
-    el('drawings').replaceChildren(...items,drawing(view,nested?'detail':'build',n,name(n)));
-  }
-  select.onchange=display;
-  prev.onclick=()=>{select.selectedIndex--;display();};
-  next.onclick=()=>{select.selectedIndex++;display();};
-  display();
+function showFrame(index,n,step,overview,last){
+  const name='LXF '+(section==='flipper-sumo'?'2.':'')+n;
+  const nested=n.includes('.');
+  const join=sequences[section][index].includes(n+'.1');
+  const view=art(frameUrl(section,n),name);
+  view.className='plate';
+  view.onerror=()=>{view.alt=t('unavailable');};
+  const parts=trays[section][n];
+  const hint=nested?t('moduleView'):join?t('fitModule'):'';
+  const label=el('frameHint');
+  label.hidden=false;
+  label.textContent=[hint,parts?.includes('933c01_')?t('wiringAdvice'):t('added')].filter(Boolean).join(' ');
+  // The group caption refers to the original step numbers. Keep it with
+  // the stage picture, and keep final wiring advice visible on the last step.
+  step.parentElement.hidden=!last;
+  const summary=el('summaryView');
+  summary.hidden=false;
+  summary.textContent=t('summaryView');
+  summary.onclick=()=>{
+    el('drawingTitle').textContent=t('summaryView');
+    const caption=step.querySelector('span:not([hidden])').textContent;
+    el('detailScroll').replaceChildren(node('p',caption),overview);
+    setDetailZoom(false);
+    el('largeDrawing').showModal();
+  };
+  if(parts) el('drawings').append(drawing(partTray(parts),'parts',n,name));
+  const assembly=drawing(view,nested?'detail':'build',n,name);
+  assembly.firstChild.textContent+=' · '+name;
+  el('drawings').append(assembly);
 }
 function sourceLink(page) {
   const url=guides.get(section);
@@ -242,22 +230,30 @@ function showCourse() {
   el('originalPicture').textContent=t('originalPicture');
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
+  // A single path covers every illustrated step, including separate modules.
+  // A stage with no substeps (such as the Flipper handset) is one step.
+  const route=steps.flatMap((step,index)=>{
+    const numbers=sequences[section]?.[index];
+    return (numbers?.length?numbers:[null]).map(frame=>({step,index,frame}));
+  });
   const buttons = chapters.map((chapter,i)=>{
     const title=chapter.dataset.tab?t(chapter.dataset.tab):chapter.querySelector('h2 span:not([hidden])').textContent;
     const button=node('button',(i+1)+' · '+title);
-    button.onclick=()=>choose(steps.indexOf(chapter.querySelector('.step')),true);
+    button.onclick=()=>choose(route.findIndex(r=>r.step===chapter.querySelector('.step')),true);
     return button;
   });
   el('chapters').replaceChildren(...buttons);
   el('chapters').setAttribute('aria-label',el('title').textContent);
-  options('stepNumber',steps.map((s,i)=>[String(i),t('step')+' '+s.dataset.step+' / '+steps.length]));
-  el('stepNumber').onchange=()=>choose(el('stepNumber').selectedIndex);
-  el('stepPrev').onclick=()=>choose(el('stepNumber').selectedIndex-1);
-  el('stepNext').onclick=()=>choose(el('stepNumber').selectedIndex+1);
-  function choose(index,focus=false) {
-    const step=steps[index];
-    if (!step) return;
-    progress.set(section,index);
+  const select=el('stepNumber');
+  select.parentElement.hidden=route.length<2;
+  options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+(i+1)+' / '+route.length]));
+  select.onchange=()=>choose(select.selectedIndex);
+  el('stepPrev').onclick=()=>choose(select.selectedIndex-1);
+  el('stepNext').onclick=()=>choose(select.selectedIndex+1);
+  function choose(position,focus=false) {
+    if (!route[position]) return;
+    const {step,index,frame}=route[position];
+    progress.set(section,position);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
       chapter.hidden=chapter!==active;
@@ -265,15 +261,15 @@ function showCourse() {
       else buttons[i].removeAttribute('aria-current');
     });
     for (const s of steps) s.parentElement.hidden=s!==step;
-    el('stepNumber').selectedIndex=index;
-    el('stepPrev').disabled=index===0;
-    el('stepNext').disabled=index===steps.length-1;
+    select.selectedIndex=position;
+    el('stepPrev').disabled=position===0;
+    el('stepNext').disabled=position===route.length-1;
     const page=Number(step.dataset.page);
     sourceLink(page);
     clearPreview();
-    const next=steps[index+1];
-    el('continue').textContent=(next ? t('nextStep') : t('wiring'))+' →';
-    el('sequence').hidden=true;
+    el('frameHint').hidden=true;
+    el('summaryView').hidden=true;
+    el('summaryView').onclick=null;
     const openPage=()=>{
       el('workshop').hidden=true;
       el('reader').hidden=false;
@@ -295,9 +291,8 @@ function showCourse() {
         part.className='plate';
         el('drawings').append(drawing(part,'detail',index+1));
       }
-      const overview=drawing(view,models[section][3]?'build':'reference',index+1);
-      el('drawings').append(overview);
-      sequenceControls(index,overview);
+      if(frame) showFrame(index,frame,step,view,position===route.length-1);
+      else el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
       el('seePage').textContent=t('original');
       el('seePage').onclick=openPage;
     } else if(pageViews[section]?.[page]){
@@ -316,14 +311,7 @@ function showCourse() {
         const prior=Math.max(0,...steps.map(s=>Number(s.dataset.page)).filter(n=>n<=current));
         start=steps.findIndex(s=>Number(s.dataset.page)===prior);
       }
-      choose(page===current ? index : Math.max(start,0),true);
-    };
-    el('continue').onclick=()=>{
-      if(!el('sequence').hidden && el('frame').value && !el('later').disabled) {
-        el('later').click();
-        el('sequence').scrollIntoView({block:'nearest'});
-      } else if(next) choose(index+1,true);
-      else el('wiring').focus();
+      choose(page===current ? position : route.findIndex(r=>r.index===Math.max(start,0)),true);
     };
     if (focus) {
       const heading=active.querySelector('h2');
@@ -333,6 +321,33 @@ function showCourse() {
     }
   }
   choose(progress.get(section)||0);
+}
+function cataloguePicture(id) {
+  const wrapper=node('span','');
+  wrapper.className='portrait';
+  const picture=node('img','');
+  picture.alt='';
+  picture.loading='lazy';
+  picture.decoding='async';
+  if (covers[id]) {
+    // Frame the robot in CSS without altering the original page or its credits.
+    const [page,w,h,x,y,width,height]=covers[id];
+    const window=node('span','');
+    window.className='cutout';
+    window.style.aspectRatio=width+'/'+height;
+    window.style.setProperty('--ratio',width/height);
+    picture.style.width=100*w/width+'%';
+    picture.style.height=100*h/height+'%';
+    picture.style.left=-100*x/width+'%';
+    picture.style.top=-100*y/height+'%';
+    picture.src=sourceFor(id,page-1);
+    window.append(picture);
+    wrapper.append(window);
+  } else {
+    picture.src=sheets.has(id)||bundled.has(id)?'illustrations/covers/'+id+'.png':sourceFor(id,0);
+    wrapper.append(picture);
+  }
+  return wrapper;
 }
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
@@ -348,19 +363,15 @@ function drawCards() {
     const button = document.createElement('button');
     const ready = hasPictures(item.id);
     const course = sheets.has(item.id);
-    const chip = node('span',[course ? t('guided') : t('companion'), ready && t(bundled.has(item.id) && /^https?:/.test(location.protocol) ? 'pages' : 'ready'),
-      !ready && !course && t(item.kind)].filter(Boolean).join(' · '));
+    const chip = node('span',ready ? (course || sequences[item.id] ? t('guided') : t('pages')) : t(item.kind));
+    chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');
-    if (ready) chip.className = 'ready';
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
-    if (!bundled.has(item.id) && pagesFor(item.id)) {
-      const cover=document.createElement('img');
-      cover.loading='lazy';
-      cover.alt='';
-      cover.src=sourceFor(item.id,0);
-      button.append(cover);
-    }
-    button.append(node('small',item.group+' · '+profile.kit),node('b',prefix+profileName(profile)),chip);
+    if (pagesFor(item.id)) button.append(cataloguePicture(item.id));
+    const title=node('span','');
+    title.className='modelName';
+    title.append(node('b',prefix+profileName(profile)),node('small',String(profile.kit)));
+    button.append(title,chip);
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
@@ -452,6 +463,8 @@ function translate() {
   el('overview').textContent=t('overview');
   el('toSteps').textContent=t('toSteps');
   el('stepNumber').setAttribute('aria-label',t('step'));
+  el('stepPrev').textContent=t('stepBack');
+  el('stepNext').textContent=t('stepForward');
   for (const [id,key] of [['stepNext','nextStep'],['stepPrev','prevStep'],['closeDetail','close']])
     el(id).setAttribute('aria-label',t(key));
   el('jump').setAttribute('aria-label',t('page'));
@@ -660,10 +673,6 @@ document.addEventListener('keydown',event=>{
   if (!selected || /INPUT|SELECT/.test(event.target.tagName)) return;
   const stepMode=!el('workshop').hidden;
   if (!stepMode && el('reader').hidden) return;
-  if(stepMode && !el('sequence').hidden && el('frame').value) {
-    if(event.key==='ArrowRight' && !el('later').disabled) return el('later').click();
-    if(event.key==='ArrowLeft') return el('earlier').click();
-  }
   if (event.key==='ArrowRight') el(stepMode?'stepNext':'next').click();
   if (event.key==='ArrowLeft') el(stepMode?'stepPrev':'prev').click();
 });

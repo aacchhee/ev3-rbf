@@ -26,7 +26,7 @@ Original PDF SHA-256 digests
 The [CAD process](../cad/README.md) renders geometry from the authors' digital models and
 the [LDraw.org parts library](https://library.ldraw.org/). New instructional drawings and
 captions for the EV3Lessons models are shared under the same CC BY-NC-SA 4.0 as the manuals.
-This covers all rendered PNGs in `cad/`, `cad-drive/`, `cad-nxt/`, `cad-sumo/`, `cad-steps/`, `cad-parts/`, `cad-bases/` and `cad-animals/`. This includes parts, insets, digital build sequences and reconstructions based on photographs.
+This covers all rendered PNGs in `cad/`, `cad-drive/`, `cad-nxt/`, `cad-sumo/`, `cad-steps/`, `cad-covers/`, `cad-parts/`, `cad-bases/` and `cad-animals/`. This includes parts, insets, digital build sequences and reconstructions based on photographs.
 Each PNG carries its source, credit, change notice and [licence URL](https://creativecommons.org/licenses/by-nc-sa/4.0/) in text metadata. Keep these with copies and credit the original designers if your software strips the metadata.
 The [LDraw library terms](https://library.ldraw.org/documentation/licenses-and-legal/legal-information) apply to the underlying parts.
 The site includes rendered images, with no part meshes. LDraw part contributors used here include

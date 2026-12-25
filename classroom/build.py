@@ -100,7 +100,11 @@ def offline():
     worker = (SOURCE / "offline.js").read_text(encoding="utf8")
     version.update(worker.encode())
     optional = {"ev3lessons", "sequences"}
-    assets = [s for s in assets if optional.isdisjoint(s.relative_to(SITE).parts)]
+    # The catalogue uses one framed photo for each design without a CAD cover.
+    cards = json.loads((ROOT / "studio/guides/card-pages.json").read_text(encoding="utf-8"))
+    photos = {SITE / f"editor/illustrations/ev3lessons/{model}/{page}.webp"
+              for model, (page, *_) in cards.items()}
+    assets = [s for s in assets if s in photos or optional.isdisjoint(s.relative_to(SITE).parts)]
     config = "const files=" + json.dumps([s.relative_to(SITE).as_posix() for s in assets]) + ";\n"
     config += "const revision=" + json.dumps(version.hexdigest()[:16]) + ";\n"
     sw = sw.replace(marker, marker + "\n" + config + worker)

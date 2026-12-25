@@ -195,8 +195,13 @@ const server=http.createServer((req,res)=>{
     assert.equal(await page.locator('#siteLanguage').isVisible(),true);
     assert.equal(await editor.locator('#language').isVisible(),false);
     assert.equal(await book.locator('#lang').isVisible(),false);
-    assert.equal(await page.evaluate(async()=>(await Promise.all((await caches.keys()).map(async key=>
-      (await (await caches.open(key)).keys()).some(req=>/illustrations\/(ev3lessons|sequences)\//.test(req.url))))).some(Boolean)),false);
+    // The catalogue caches one photo for each non-CAD cover. Additional
+    // pages and LXF frames should load only when the guide calls for them.
+    const cachedPictures=await page.evaluate(async()=>(await Promise.all((await caches.keys()).map(async key=>
+      (await (await caches.open(key)).keys()).map(req=>req.url.split('/illustrations/')[1])
+        .filter(path=>/^(ev3lessons|sequences)\//.test(path))))).flat());
+    assert.deepEqual(cachedPictures.sort(),Object.entries(require('../studio/guides/card-pages.json'))
+      .map(([id,[page]])=>'ev3lessons/'+id+'/'+page+'.webp').sort());
     await book.locator('#list').click();
     await book.locator('[data-id="simple-sugo"]').click();
     await book.locator('.sheetPreview img').evaluate(img=>img.decode());
@@ -215,13 +220,16 @@ const server=http.createServer((req,res)=>{
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
     await book.locator('[data-id="triple-torque"]').click();
-    await book.locator('#stepNumber').selectOption('3');
-    await book.locator('#frame').selectOption('19.10');
+    await book.locator('#stepNumber').selectOption('27');
+    assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);
     await book.locator('#drawings .plate').evaluate(i=>i.decode());
     await book.locator('#drawings .inventory img').evaluate(i=>i.decode());
     await page.locator('#siteLanguage').selectOption('de');
     await book.locator('html[lang="de"]').waitFor();
-    assert.equal(await book.locator('#frame').inputValue(),'19.10');
+    assert.equal(await book.locator('#stepNumber').inputValue(),'27');
+    assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);
+    await book.locator('#stepNext').click();
+    assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.png$/);
     await page.locator('#siteLanguage').selectOption('en');
     await book.locator('html[lang="en"]').waitFor();
     await book.locator('#list').click();

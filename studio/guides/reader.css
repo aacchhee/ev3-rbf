@@ -24,10 +24,13 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #notice,#access,#note{color:#475874}
 #cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:.8rem}
 #cards button{text-align:left;padding:1rem;border-radius:1rem;display:flex;flex-direction:column;gap:.5rem;box-shadow:0 2px 4px #18254406}
-#cards img{width:100%;height:9rem;object-fit:contain;background:white;border-radius:.5rem}
+#cards .portrait{display:grid;place-items:center;width:100%;height:12.5rem;background:white;padding:.55rem;border-radius:.65rem;overflow:hidden}
+.portrait>img{display:block;width:100%;height:11.4rem;object-fit:contain}
+#cards .portrait .cutout{max-width:calc(11.4rem * var(--ratio))}
+#cards .modelName{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .55rem;width:100%}
+#cards .modelName small{margin-left:auto;font-size:.9rem;font-variant-numeric:tabular-nums}
 #cards b{font-size:1.2rem;letter-spacing:-.02em;line-height:1.25}
 #cards button.guided{border-color:#9bcbc5;background:linear-gradient(120deg,#fff,#e8f8f3)}
-#cards button.guided span{background:#d3f1e9;color:#125347}
 #cards button.guided:hover{border-color:#117364}
 #workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
 #chapters{display:flex;flex-wrap:wrap;gap:.36rem;margin-bottom:1.1rem}
@@ -38,13 +41,18 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #guideContent p{margin:.45rem 0 0}
 .sheets{display:none}
 #workshop .bar,.stepBar{margin:.9rem auto 0;max-width:53rem}
-.stepBar{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
-#stepPrev,#stepNext{font-size:1.3rem;line-height:1;min-width:min(2.9rem,100%);padding-inline:.54rem}
-#stepNumber{font-weight:650;padding-inline:.45rem}
-#stepNext,#continue{background:#5142be;color:white}
-#continue{margin-left:auto}
-#seePage,#toSteps{color:#125a51;border-color:#9bcbc5}
-#seePage{margin-left:auto}
+.stepBar{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;align-items:stretch;gap:.5rem;
+  padding:.5rem 0;background:white;border-top:1px solid #e3e8f1}
+.stepBar button,#stepNumber{font-weight:650;padding:.5rem .7rem}
+#stepNumber{font-variant-numeric:tabular-nums;text-align:center;border-color:transparent;background:#f3f5fa}
+#stepNext{background:#5142be;color:white;border-color:#5142be}
+#stepNext:hover{background:#4034a0}
+#stepPrev{color:#413698}
+#references{margin-top:.2rem;justify-content:center}
+#references button{font-size:.93rem;color:#125a51;background:none;border-color:transparent;text-decoration:underline;text-underline-offset:.18em}
+#references button:hover{background:#eef8f6}
+#toSteps{color:#125a51;border-color:#9bcbc5}
+@media(min-height:30rem){.stepBar{position:sticky;bottom:0;z-index:2}}
 #toSteps{margin-top:.8rem}
 #drawings{max-width:53rem;display:grid;margin:1rem auto 0;gap:.75rem;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 #drawings:has(>:nth-child(3)){grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,2fr)}
@@ -74,14 +82,13 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
   .drawing{padding:.6rem}
   .drawing[data-kind=parts] .cutout{max-width:min(100%,calc(8rem * var(--ratio)),18rem)}
   #drawings{gap:.48rem;grid-template-columns:1fr}
-  .stepBar{gap:.35rem}
-  #seePage{margin-left:0}
-  #stepNumber{flex:1 1 auto}
+  .stepBar{gap:.25rem}
+  .stepBar button,#stepNumber{padding:.35rem .2rem;font-size:.94rem}
 }
 @media(max-width:360px){#drawings:has(>:nth-child(3)){grid-template-columns:1fr}}
 #cards small,#credit{color:#48597a}
-#cards span{margin-top:auto;padding:.2rem .55rem;border-radius:.45rem;background:#f0effc;color:#453b94;font-size:.86rem;font-weight:600}
-#cards span.ready{background:#cdf5ea;color:#125347}
+#cards .chip{margin-top:auto;padding:.2rem .55rem;border-radius:.45rem;background:#f0effc;color:#453b94;font-size:.86rem;font-weight:600}
+#cards .chip.ready{background:#cdf5ea;color:#125347}
 h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #detail{max-width:64rem;margin:auto}
 .source{padding:1rem 0}
@@ -145,9 +152,7 @@ h2{font-size:1.2rem;margin:0}
 .plate{max-height:29rem;align-self:center}
 .sheetPreview{cursor:zoom-in}
 .sheetPreview:only-child{grid-column:1/-1}
-#sequence{gap:.45rem}
-#sequence select{font-weight:600;color:#125a51}
-#frameHint{color:#37516a;flex:1 1 14rem;font-size:.94rem}
+#frameHint{margin:.5rem auto 0;max-width:53rem;color:#37516a}
 #pageDetail{float:right;width:min(32%,20rem);margin:.4rem 0 .45rem .6rem}
 #pageDetail button{width:100%}
 #pageDetail img{max-height:35dvh}
@@ -156,7 +161,6 @@ h2{font-size:1.2rem;margin:0}
 @media(max-width:640px){
   #pageDetail{float:none;width:100%;margin:.4rem 0}
   #pageDetail img{max-height:21dvh}
-  #sequence #frame{flex:1 1 auto}
 }
 @media(min-width:701px){#drawings:has(.sheetPreview.drawing){grid-template-columns:repeat(2,minmax(0,1fr))}}
 .sheetPreview img{max-height:70vh}
