@@ -84,13 +84,13 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [pp. 10–13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10)
 
-**EN** · On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
+**EN** · On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down. Turn each 5L to follow the slanted cross at the tips and join each pair. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
 
-**NB** · Sett en knekt bjelke utenfor hver skinne på begge 5L-tannhjulsakslene. La de rette delene peke fra hverandre og spissene ned. Bind hvert spisspar med 5L. Sett på rød bøssing og tre vinkler. Drei 20t forsiktig fra åpen stilling. 12t må gå motsatt vei.
+**NB** · Sett en knekt bjelke utenfor hver skinne på begge 5L-tannhjulsakslene. La de rette delene peke fra hverandre og spissene ned. Vri hver 5L etter de skrå kryssene og bind spissene parvis. Sett på rød bøssing og tre vinkler. Drei 20t forsiktig fra åpen stilling. 12t må gå motsatt vei.
 
-**RU** · На обе оси 5L с шестернями наденьте по одной изогнутой балке снаружи каждой рейки. Прямые участки направьте врозь, концы вниз. Соедините каждую пару концов осью 5L. Поставьте красную втулку и три уголка. Из открытого положения слегка поверните 20-зубую шестерню. 12-зубая должна вращаться обратно.
+**RU** · На обе оси 5L с шестернями наденьте по одной изогнутой балке снаружи каждой рейки. Прямые участки направьте врозь, концы вниз. Совместите оси 5L с наклонными крестами и соедините концы попарно. Поставьте красную втулку и три уголка. Из открытого положения слегка поверните 20-зубую шестерню. 12-зубая должна вращаться обратно.
 
-**DE** · Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. Jedes Spitzenpaar mit 5L verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.
+**DE** · Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. 5L jeweils an den schrägen Kreuzen ausrichten und Spitzen paarweise verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.
 
 4 × `32348` (0) · 2 × `32073` (71) · 1 × `3713` (4) · 1 × `4519` (71) · 3 × `6536` (4)
 

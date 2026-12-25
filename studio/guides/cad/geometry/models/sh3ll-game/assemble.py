@@ -1,5 +1,5 @@
 """Independent placement script. Stud coordinates. Positive Y is down."""
-from math import radians, sin, cos, hypot, dist
+from math import radians, sin, cos, hypot, dist, degrees, asin
 import json
 import sys
 from pathlib import Path
@@ -104,10 +104,10 @@ for z, teeth in [(5, 32270), (7, 18575), (9, 32270)]:
     p(4519 if z == 5 else 32073, 71, 0, 0, z, tilt('xyz',phase))
 
 step('pp. 10–13',
-     'On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.',
-     'Sett en knekt bjelke utenfor hver skinne på begge 5L-tannhjulsakslene. La de rette delene peke fra hverandre og spissene ned. Bind hvert spisspar med 5L. Sett på rød bøssing og tre vinkler. Drei 20t forsiktig fra åpen stilling. 12t må gå motsatt vei.',
-     'На обе оси 5L с шестернями наденьте по одной изогнутой балке снаружи каждой рейки. Прямые участки направьте врозь, концы вниз. Соедините каждую пару концов осью 5L. Поставьте красную втулку и три уголка. Из открытого положения слегка поверните 20-зубую шестерню. 12-зубая должна вращаться обратно.',
-     'Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. Jedes Spitzenpaar mit 5L verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.')
+     'On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down. Turn each 5L to follow the slanted cross at the tips and join each pair. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.',
+     'Sett en knekt bjelke utenfor hver skinne på begge 5L-tannhjulsakslene. La de rette delene peke fra hverandre og spissene ned. Vri hver 5L etter de skrå kryssene og bind spissene parvis. Sett på rød bøssing og tre vinkler. Drei 20t forsiktig fra åpen stilling. 12t må gå motsatt vei.',
+     'На обе оси 5L с шестернями наденьте по одной изогнутой балке снаружи каждой рейки. Прямые участки направьте врозь, концы вниз. Совместите оси 5L с наклонными крестами и соедините концы попарно. Поставьте красную втулку и три уголка. Из открытого положения слегка поверните 20-зубую шестерню. 12-зубая должна вращаться обратно.',
+     'Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. 5L jeweils an den schrägen Kreuzen ausrichten und Spitzen paarweise verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.')
 # Open presentation on p. 13. The opposite 3-stud flats lie along Z.
 def jaw(z, turn):
     a = radians(turn-90 if z == 7 else 105-turn*20/12)
@@ -116,7 +116,9 @@ def jaw(z, turn):
 for z in (7, 9):
     for x in (-2, 2):
         p(32348, 0, x, 0, z, 'yxZ' if z == 7 else tilt('yXz',15))
-    p(32073, 71, 0, *jaw(z, 0), tilt('xyz',15 if z==9 else 0))
+    # 32348's distal cross follows the 3:4 bend, independently of shaft phase.
+    bend=degrees(asin(.8))
+    p(32073, 71, 0, *jaw(z, 0), tilt('xyz',15-bend if z==9 else bend))
 p(3713, 4, 2, 0, 3, 'Zyx')
 p(4519, 71, 3, 0, 2, V)
 for y in both:
@@ -359,6 +361,7 @@ for z,pid in [(3,18575),(5,32270),(7,18575),(9,32270)]:
             axis(X,gear,at(32348,(x,0,z)))
             axis(X,tip,at(32073,(0,*jaw(z,0)),through=(X,X)))
             assert abs(dist(tip,(x,0,z))-hypot(2.4,4.8)) < 1e-6
+            axis(X,at(32348,(x,0,z),(3,0,4)),at(32073,(0,*jaw(z,0)),(0,1,0)))
 # Unloaded fork test only. Opposite rotation at 20:12, without moving the rails.
 gap=13
 for k in range(111):

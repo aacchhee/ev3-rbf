@@ -43,13 +43,13 @@
 1 0 0 0 180 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 32270.dat
 1 71 0 0 180 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
 0 STEP
-0 // On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
+0 // On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down. Turn each 5L to follow the slanted cross at the tips and join each pair. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
 1 0 40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
 1 0 -40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
-1 71 0 48 44 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 0 48 44 1 0 0 0 0.6 -0.8 0 0.8 0.6 32073.dat
 1 0 40 0 180 0 -1 0 0.965926 0 -0.258819 0.258819 0 0.965926 32348.dat
 1 0 -40 0 180 0 -1 0 0.965926 0 -0.258819 0.258819 0 0.965926 32348.dat
-1 71 0 21.517811 285.152193 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
+1 71 0 21.517811 285.152193 1 0 0 0 0.786611 0.617449 0 -0.617449 0.786611 32073.dat
 1 4 -40 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
 1 71 -60 0 40 0 1 0 -1 0 0 0 0 1 4519.dat
 1 4 -60 -20 40 0 0 1 -1 0 0 0 -1 0 6536.dat
