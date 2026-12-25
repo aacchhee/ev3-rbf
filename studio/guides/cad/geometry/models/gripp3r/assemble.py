@@ -1,7 +1,7 @@
 """GRIPP3R. All motor, gear and tread centres in Technic hole pitches."""
 from pathlib import Path
 import sys
-from math import hypot
+from math import sqrt
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from home_steps import (Build, Vec as V, X, Y, Z, U, turn, BLACK as K, BLUE, WHITE as W,
@@ -28,39 +28,40 @@ for s in sides:
     for z in (-1, 1):
         pin(V(s, -6.5, z), U)
 step("7-8", "Stack the grey gears on the first two shafts. Centre the last gear between two red bushes on the long axle.|Sett de grå tannhjulene på de to første akslingene. Sentrer siste hjul mellom to røde bøssinger på den lange akslingen.|Соберите серые шестерни на первых двух осях. Установите последнюю между двумя красными втулками на длинной оси.|Setze die grauen Zahnräder auf die ersten beiden Achsen. Zentriere das letzte Rad zwischen zwei roten Buchsen auf der langen Achse.", eye=side)
-for z in (3, 5, 7):
-    axle(7 if z == 7 else 5, V(0, -5, z), Y)
-    for i, pid in enumerate({3: (32270, 3713), 5: (32269, 32270), 7: (3713, 32269)}[z]):
-        wheel(pid, R if pid == 3713 else G, V(0, -6+i, z), Y)
-    if z > 3:
-        wheel(3713, R, V(0, -4, z), Y)
+# Axles cross the width of the box. The 9L shaft reaches the knob gears
+# inside the small frames, one on either side of the main frame.
+for z, stack in ((3, (3713, 32270)), (5, (18575, 32270, 18575)),
+                 (7, (3713, 18575, 3713))):
+    axle(9 if z == 7 else 5, V(0, -5, z))
+    for x, pid in enumerate(stack, 0 if z == 3 else -1):
+        wheel(pid, R if pid == 3713 else G, V(x, -5, z))
 step("9-11", "Close the box with a second frame. Pin three short spacers in the corners. Stand a small frame on each side with its long edges vertical.|Lukk med den andre rammen. Fest tre korte avstandsstykker i hjørnene. Sett en liten ramme på hver side med langsidene loddrett.|Закройте второй рамой. Закрепите три короткие распорки по углам. Установите малые рамы по сторонам длинными краями вверх.|Schließe das Gehäuse mit dem zweiten Rahmen. Stecke drei kurze Abstandhalter in die Ecken. Stelle beidseitig je einen kleinen Rahmen hochkant auf.", eye=rear)
 part(64178, G, (0, -3, 4))
 part(42003, R, (-2, -6, 0), Y, Z)
 part(6536, R, (-2, -4, 0), Y, Z)
-for x, z in ((-2, 7), (2, 7), (2, 1)):
-    beam(3, V(x, -5, z), Y)
-    for y in (-6.5, -3.5):
-        pin(V(x, y, z), Y)
+for x, y, z in ((-2, -8, 6), (2, -8, 6), (2, -2, 2)):
+    beam(5, V(x, y, z), Z, Y)
+    for d in (-2, 2):
+        pin(V(x, y+(.5 if y == -8 else -.5), z+d), Y)
 for s in sides:
     part(64179, G, (5*s, -5, 7), X, -Z)
-    part(48989, G, (4*s, -5, 7), Z, Y)
+    wheel(32072, K, (4*s, -5, 7), X)
 step("12-15", "Join the long grey axles in the red sleeve. Space four upright brackets along the bar. Fit the rubber tyre to the pulley and attach the bar below the claw.|Koble de lange grå akslingene med den røde hylsen. Fordel fire fester på stangen. Sett dekket på remskiven og fest stangen under kloen.|Соедините длинные серые оси красной муфтой. Разместите четыре стойки вдоль осей. Наденьте шину на шкив и закрепите узел под захватом.|Verbinde die langen grauen Achsen mit der roten Hülse. Verteile vier Halter auf der Stange. Ziehe den Reifen auf die Riemenscheibe und setze die Stange unter den Greifer.", eye=[.55, .65, 1])
 part(32034, R, (0, -2, 8), Y, Z)
 for s in sides:
     axle(7, (4*s, -2, 8))
     wheel(3713, R, (s*2, -2, 8))
     for x in (3, 7):
-        part(32184, R, (s*x, -3, 8))
+        part(42003, R, (s*x, -3, 8), X, U)
         pin(V(s*x, -4, 7.5), Z)
-pin(V(0, -1.5, 9), Y, 87083, DARK)
+pin(V(0, -2.25, 9), Y, 87083, DARK)
 for pid, col in (("4185a", G), (2815, 256)):
-    wheel(pid, col, (0, -.5, 9), Y)
-wheel("32123b", YELLOW, (0, -.85, 9), Y)
-wheel(3713, R, (0, -1.6, 9), Y)
-part(32138, R, (0, -2.6, 9))
-beam(3, (0, -3, 10), X, Z)
+    wheel(pid, col, (0, -.85, 9), Y)
+wheel("32123b", YELLOW, (0, -1.35, 9), Y)
+wheel(3713, R, (0, -2.1, 9), Y)
+part(32138, R, (0, -3.35, 9))
 for s in sides:
+    beam(3, (s, -3, 9), Y, X)
     pin(V(s, -3, 9), Z, 6558)
 step("15-18", "Pin the 15-hole crossbar above the frames. Stack three bent beams for the first jaw. Trap the small roller at its tip and insert the long pivot.|Fest 15-hullsbjelken over rammene. Legg tre bøyde bjelker over hverandre til første klo. Sett den lille rullen ytterst og skyv inn den lange dreieakslingen.|Закрепите балку длиной 15 над рамами. Сложите три изогнутые балки первой губки захвата. Вставьте ролик на конце и длинную поворотную ось.|Stecke den 15er-Querbalken über die Rahmen. Schichte drei Winkelbalken für die erste Backe. Setze die kleine Rolle an die Spitze und schiebe die lange Gelenkachse ein.", eye=side)
 beam(15, (0, -8, 8), X, Z)
@@ -70,40 +71,44 @@ for s in sides:
 
 
 def jaw(s):
-    pivot = V(s*6, -5, 9)
-    out = turn(Z, s*X, 7)
-    inside = turn(-s*X, Z, 7)
-    tip = pivot+out*7.2+inside*1.6
+    pivot = V(s*5, -5, 7)
+    out = turn(Z, s*X, 8)
+    inside = turn(-s*X, Z, 8)
+    bend = pivot+8*out
+    tip = bend+4*inside
     for h in (-2, 0, 2):
-        part(32271, K, pivot+h*Y, inside, out.cross(inside))
+        part(32009, K, bend+h*Y, inside, out.cross(inside))
     for h in (-1, 1):
-        part(48989, G, pivot+h*Y+out, inside, out)
+        part(48989, G, pivot+h*Y+3*out, inside, out)
     axle(3, tip+Y, Y)
     wheel(42610, G, tip+Y, Y)
     wheel(50951, 256, tip+Y, Y)
     axle(3, pivot+2*Y, Y)
     pin(pivot+U, U, 55013, DARK)
-    part(48989, G, pivot+U-2*Z, Y, X)
+    wheel(32072, K, pivot+U, Y)
 
 
 jaw(1)
 step("19-23", "Mirror the three layers and roller. Fit the second pivot, bridge the two jaws with the bent levers and connect the motor to A.|Speil de tre lagene og rullen. Sett i den andre dreieakslingen, koble kjevene med de bøyde armene og koble motoren til A.|Зеркально соберите три слоя и ролик. Вставьте вторую ось, соедините губки изогнутыми рычагами и подключите мотор к A.|Spiegle die drei Lagen und die Rolle. Setze die zweite Achse ein, verbinde beide Backen mit den Winkelhebeln und schließe den Motor an A an.", eye=top)
 jaw(-1)
 for s in sides:
-    beam(32140, (s*6, -8.9, 9), -s*X, Y)
+    beam(32140, (s*5, -9, 7), Z, -s*Y)
 
 b.chapter("Triangular tracks|Trekantede belter|Треугольные гусеницы|Dreieckige Laufwerke")
 
 
 def tread(centre):
     # Three tangents, with five + five + two 30-degree segments around their ends.
-    # The slight rise above the 36T pair is a drawing allowance.
-    points = [centre+5.5*Z, centre-5.5*Z, centre+3.4*U]
+    # Offset the crown so both upper runs have an integral number of
+    # 1L segments. Lower rim spacing is 11L and the upper runs are 7L, 6L.
+    offset = (7**2-6**2)/(2*11)
+    height = sqrt(6**2-(5.5-offset)**2)
+    points = [centre+5.5*Z, centre-5.5*Z, centre+height*U+offset*Z]
     for a, phi, count in zip(points, (30, 180, 330), (5, 5, 2)):
         for i in range(count):
             ang = phi+30*(i+1)
             part("53992k02", 256, a, turn(Z, Y, ang), turn(Y, -Z, ang))
-    for i, count in enumerate((11, 6, 7)):
+    for i, count in enumerate((11, 7, 6)):
         start, end = points[i], points[(i+1) % 3]
         tangent = (end-start).unit()
         for j in range(count):
@@ -127,16 +132,17 @@ def motor(s):
 
 
 def idler(s):
-    q = V(s*9.75, -2.5, -1)
+    centre = V(s*9.75, -2.5, -1)
+    q = centre+.5*Z
     pin(q+3*U, X, 87083, DARK)
     for d in sides:
-        beam(32140, q+1.5*d*X, U, X)
-        beam(5, q+d*.5*X-Z, Z)
+        beam(32526, q+4*U+1.5*d*X, Y, -X)
+        beam(5, q+d*.5*X-2*Z, Z)
         wheel(32498, G, q+3*U+.5*d*X)
-    for dz in (-1, 0):
+    for dz in (-2, 0):
         pin(q+dz*Z, X, 6558)
-    part(48989, G, q-2*Z, Y, Z)
-    tread(q)
+    part(48989, G, q-3*Z, Y, Z)
+    tread(centre)
 
 
 step("26-28", "Pin two 13-hole rails along the first large motor. Slide the stop axles through hub and rear rail. Centre both rims between yellow half bushes.|Sett to 13-hullsbjelker langs første store motor. Før stoppakslingene gjennom nav og bakre feste. Sentrer felgene mellom gule halvbøssinger.|Закрепите две балки длиной 13 вдоль первого мотора. Проденьте оси с упорами через ступицу и заднее крепление. Зажмите ободы между жёлтыми полувтулками.|Stecke zwei 13er-Balken an den ersten großen Motor. Schiebe die Anschlagachsen durch Nabe und hintere Halterung. Zentriere die Felgen zwischen gelben Halbbuchsen.", eye=side, start=7)
@@ -192,7 +198,7 @@ for s in sides:
         pin(joint-.5*s*X, s*X, 6628)
 b.chapter("Practice load|Øvingslast|Груз для захвата|Übungslast")
 step("53-55", "Join the two feet around a T-beam. Thread the short axles through the red blocks. Stand two tall red beams over the feet and brace them at the top.|Koble føttene med en T-bjelke. Før korte akslinger gjennom de røde klossene. Sett to røde bjelker oppå og bind dem sammen øverst.|Соедините опоры Т-балкой. Вставьте короткие оси в красные блоки. Поставьте две длинные красные балки и скрепите их вверху.|Verbinde die Füße mit einem T-Balken. Schiebe kurze Achsen durch die roten Blöcke. Stelle zwei rote Balken auf die Füße und verbinde sie oben.", eye=side, start=14)
-foot = V(17.5, -.5, 15)
+foot = V(17.5, -.7, 15)
 beam(60484, foot, U, X)
 pin(foot, X, 32556)
 for s in sides:
@@ -304,13 +310,18 @@ def forearm(s):
     normal = length.cross(Y).unit()
     outer = normal*s
     up = length.cross(normal)
+    # The 8-by-4 offset of the bent beam runs from the fourth wrist hole
+    # to the elbow. Rotate both local axes so its end lands at the pivot.
+    long_leg = (2*length+up).unit()
+    short_leg = (length-2*up).unit()
     for d in sides:
-        part(32009, K, elbow+normal*d, -up, (-up).cross(-length))
-        beam(7, wrist+length*4+normal*d, length, normal)
+        part(32009, K, elbow-4*short_leg+normal*d,
+             short_leg, long_leg.cross(short_leg))
         pin(wrist+length*(d+4), normal, 6558)
         pin(wrist+length*(d+2)+outer*1.5, outer)
+    beam(9, wrist+4*length, length, normal)
     axle(3, wrist, normal)
-    axle(3, elbow, normal)
+    axle(3, elbow-up, normal)
     part(48989, G, wrist+5*length, up, length)
     part(42003, R, wrist+length, normal, length)
     part(32184, R, elbow+length, normal, length)
@@ -319,6 +330,8 @@ def forearm(s):
     for p in (elbow, wrist):
         pin(p+.5*normal, normal, 43093)
     part(64681 if s > 0 else 64393, W, elbow+2*outer, -normal, up)
+    for i in (2, 4):
+        pin(elbow-i*length+1.5*outer, outer)
     pin(elbow+2.5*outer, outer, 43093)
     beam(41669, elbow+3*outer, -length, normal, W)
     for d in sides:
@@ -361,7 +374,9 @@ for s in sides:
     pin(crown+s*X+Z, s*X, 6558)
     pin(crown+2*Z+1.5*s*X, s*X)
     pin(crown+s*X+Y, s*X)
-    part(64683 if s > 0 else 64391, W, crown+2*s*X+3*Z, -X, Y)
+    part(64683 if s > 0 else 64391, W, crown+2*s*X-2*Z, s*Y, -s*X)
+    pin(crown+1.5*s*X, s*X)
+    pin(crown+1.5*s*X-2*Z, s*X)
     for d in (.75, 1.25):
         part(98347, W, crown+d*s*X+3*Z, -X, Y)
 step("112-116", "Fit the red sockets to a seven-hole bar. Fan four blades upwards, attach the bar to the helmet and insert the last pair sideways. Fit it above the sensor.|Fest de røde koblingene på en sjuhullsbjelke. Spre fire blader oppover, fest bjelken til hjelmen og sett de siste to ut til siden. Fest hjelmen over sensoren.|Поставьте красные крепления на балку длиной 7. Расправьте четыре лезвия вверх. Закрепите балку на шлеме и вставьте ещё два лезвия по бокам. Наденьте шлем на датчик.|Stecke die roten Halter auf einen 7er-Balken. Fächere vier Klingen nach oben auf. Setze den Balken an den Helm und stecke das letzte Paar seitlich ein. Befestige den Helm über dem Sensor.", eye=[-.65, -.42, 1], start=25)
@@ -378,13 +393,14 @@ for s in sides:
         part("98568p02", R, p, normal, normal.cross(vector))
 wheel(42610, G, crown+U, X)
 step("119-122", "Fit two L-beams to the touch sensor. Add the grey crosspieces and red bushes. Place it underneath, button towards the claw. Connect input 1 and set the beacon beside the load.|Fest to L-bjelker på trykksensoren. Sett på grå tverrstykker og røde bøssinger. Monter under roboten med knappen mot kloen. Koble til inngang 1 og legg fjernkontrollen ved lasten.|Прикрепите два уголка к датчику касания. Добавьте серые соединители и красные втулки. Установите снизу кнопкой к захвату. Подключите вход 1 и положите пульт у груза.|Bringe zwei L-Balken am Tastsensor an. Ergänze graue Querverbinder und rote Buchsen. Setze ihn unten mit der Taste zum Greifer ein. Schließe Eingang 1 an und lege die Fernbedienung neben die Last.", eye=[-.5, .8, .85])
-touch = V(0, -.55, 2)
+touch = V(0, -1.75, 2)
 part(95648, W, touch, -X, Y)
 axle(5, touch)
 for s in sides:
     beam(32140, touch+s*2*X, -Z, X)
     part(48989, G, touch+2*s*X-2*Z, Y, Z)
     wheel(3713, R, touch+2*s*X)
-    pin(touch+2*s*X+U, Y)
+    for z in (1, 3):
+        pin(touch+2*s*X+U-z*Z, Y)
 part(72156, W, (-17.5, -2.5, 14))
 b.finish()
