@@ -4,11 +4,11 @@ const path = require('node:path');
 const fs = require('node:fs');
 const build = path.resolve(__dirname, '../../../../build');
 process.env.EV3_CAD_SOURCE = path.join(build, 'sumo-cad.json');
-// The renderer is opaque. Give the two existing clear LCD windows a grey
+// The renderer is opaque. Give the NXT and EV3 windows a mint and a grey
 // tint so they remain visible against their white surrounds. Keep the
 // other clear parts (including the plug shells) unchanged.
 const geometry = require(process.env.EV3_CAD_SOURCE);
-geometry['53790.dat'] = geometry['53790.dat'].map(line => line.replace(/^([134]) 47 /, '$1 71 '));
+geometry['53790.dat'] = geometry['53790.dat'].map(line => line.replace(/^([134]) 47 /, '$1 10 '));
 geometry['99141c01.dat'] = geometry['99141c01.dat'].map(line =>
   line.endsWith(' 99148p01.dat') ? line.replace(/^1 47 /, '1 72 ') : line
 );

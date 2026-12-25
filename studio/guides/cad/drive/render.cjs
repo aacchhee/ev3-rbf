@@ -3,12 +3,14 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const build = path.resolve(__dirname, '../../../../build');
-process.env.EV3_CAD_SOURCE = path.join(build, 'drive-cad.json');
+const prefix = process.argv.includes('--droid') ? 'droid-' : 'drive-';
+process.env.EV3_CAD_SOURCE = path.join(build, prefix + 'cad.json');
 const {render, mul, rot, add, diff} = require('../renderer.cjs');
-const models = require(path.join(build, 'drive-models.json'));
-const stages = require(path.join(build, 'drive-steps.json'));
+const models = require(path.join(build, prefix + 'models.json'));
+const stages = prefix === 'drive-' ? require(path.join(build, 'drive-steps.json')) : null;
 const out = path.resolve(__dirname, '../../lessons/cad-drive');
 const views = {
+  'droidbot-2': [.69, -.55, .55],
   'endeavour': [1, -.87, .85],
   'compact-bot': [.53, -.51, 1],
   'triple-torque': [.73, -.43, 1]
@@ -45,11 +47,11 @@ function place([ref, mesh, colour, position, rotation, transform]) {
 
 function check(key, pieces) {
   // Independent checks on the converted positions in LDraw units.
-  assert.equal(pieces.length, {'endeavour': 88, 'compact-bot': 108, 'triple-torque': 132}[key]);
+  assert.equal(pieces.length, {'endeavour': 88, 'compact-bot': 108, 'triple-torque': 132, 'droidbot-2': 217}[key]);
   assert.equal(new Set(pieces.map(p => p[4])).size, pieces.length);
   const select = id => pieces.filter(p => p[0] === id);
   const motors = select('99550c01'), hubs = select('99617c01');
-  assert.equal(hubs.length, key === 'endeavour' ? 2 : 3);
+  assert.equal(hubs.length, ['endeavour', 'droidbot-2'].includes(key) ? 2 : 3);
   assert.equal(motors.length, hubs.length);
   for (const hub of hubs) {
     const matching = motors.filter(m => Math.hypot(...diff(hub[2], m[2])) < .05);
@@ -68,6 +70,12 @@ function check(key, pieces) {
     assert.equal(tyres.length, 1, key + ' wheel ' + rim[4]);
   }
   assert.equal(select('95646').length, 1);
+  if (key === 'droidbot-2') {
+    for (const id of ['99380', '99385c01', '99386', '99535c01', '99543', '95652', '99948', '92911']) {
+      assert.equal(select(id).length, 1, key + ' ' + id);
+    }
+    assert.equal(select('95650').length, 2);
+  }
   if (key === 'triple-torque') {
     // The 12T and 36T shafts are three studs apart on each side.
     assert.equal(select('32270').length, 2);

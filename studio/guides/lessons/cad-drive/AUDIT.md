@@ -9,6 +9,7 @@ Open each designer's description and illustration before consulting the new draw
 | [Endeavour · Sanjay and Arvind Seshan](https://ev3lessons.com/en/RobotDesigns.html#panel5) | [Picture](https://ev3lessons.com/RobotDesigns/images/Endeavour.png) · [local copy](../ev3lessons/endeavour/1.webp) | [Endeavour.lxf](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) |
 | [Compact Bot · Brian Wheeler, Hoosier Girlz](https://ev3lessons.com/en/RobotDesigns.html#panel8) | [Picture](https://ev3lessons.com/RobotDesigns/images/compact-bot.png) · [local copy](../ev3lessons/compact-bot/1.webp) | [Ball-caster variant](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) |
 | [Triple Torque Battlebot · David Luders](https://ev3lessons.com/en/RobotDesigns.html#panel15) | [Picture](https://ev3lessons.com/RobotDesigns/images/TripleTorqueBattlebot.png) · [local copy](../ev3lessons/triple-torque/1.webp) | [TripleTorqueBattlebot.lxf](https://ev3lessons.com/RobotDesigns/instructions/TripleTorqueBattlebot.lxf) |
+| [DroidBot 2.0 · Sanjay and Arvind Seshan](https://ev3lessons.com/en/RobotDesigns.html) | [XCode Monks instructions, page 138](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf#page=138) · [local copy](../ev3lessons/droidbot-2/138.webp) | [droidbot2.lxf](https://ev3lessons.com/RobotDesigns/instructions/droidbot2.lxf) |
 
 ## Compare the redraws
 
@@ -48,6 +49,16 @@ The source content measures about 1069 × 860 pixels. The [finished view](triple
 | [29–35](triple-torque.png) | 132 | Mount ultrasonic sensor `39` above the arms. Seat the brick with its numbered sockets facing forward. The two floor sensors remain outside the arms. |
 
 The website description uses contrasting gear colours to explain the ratio. The LXF uses black for both gears. The original picture leaves the upper sockets open. The LXF includes twelve plug ends. The drawing places those plugs without assuming a cable path.
+
+### [DroidBot 2.0](droidbot-2.png)
+
+Compare the [original photographs](../ev3lessons/photos-base.md) with this front three-quarter view. The drawing measures 1440 × 1241 and includes 217 component references from 213 assemblies and individual pieces. The model records only the finished robot.
+
+1. Face the numbered sockets forward. Compare the space between the two drive wheels and the white outer rails on pages 132 and 138.
+2. Find the downward-facing colour sensors `126` and `202` behind the front bar. The ultrasonic sensor `20` faces forward between them. Check the green marker and its red pin on page 135.
+3. The file includes gyro `36` in the position marked on page 6. At the rear, compare the ball `215` and socket `216` with page 108.
+
+The file omits all cable routes. Use the original photographs for wiring and sensor substitutions. This drawing supplements the finished view.
 
 ## Scope and attribution
 

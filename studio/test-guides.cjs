@@ -72,6 +72,21 @@ module.exports=async ({page,click})=>{
     }
     await book.locator('#list').click();
   }
+  assert.equal(await book.locator('#guideContent .course').count(),206);
+  for (const [id,[,,folder,views]] of Object.entries(require('./guides/cad/models.json'))) {
+    if (!folder) continue;
+    await book.locator('[data-id="'+id+'"]').click();
+    assert.match(await book.locator('#description').getAttribute('href'),/RobotDesigns.html#panel/);
+    for (const [index,suffix] of (views||['']).entries()) {
+      await book.locator('#stepNumber').selectOption(String(index));
+      const img=book.locator('#drawings .plate').last();
+      assert.ok((await img.getAttribute('src')).endsWith('/'+id+suffix+'.png'));
+      assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1440);
+    }
+    await book.locator('#seePage').click();
+    await book.locator('#picture').evaluate(img=>img.decode());
+    await book.locator('#list').click();
+  }
   await page.setViewportSize(oldSize);
   await book.locator('#find').fill('554');
   await book.locator('[data-id=fll-554]').click();

@@ -21,7 +21,7 @@ MODELS = {
 # Map the outer material to the renderer palette. The individual LDraw files
 # provide the other colours of the electronic assemblies.
 COLOURS = {1: 15, 5: 19, 21: 4, 23: 1, 24: 14, 26: 0, 40: 47, 106: 25, 138: 19,
-           194: 71, 199: 72, 208: 15}
+           194: 71, 199: 72, 208: 151}
 WHITE_SHELL = {"74042", "74043", "95650", "95654"}
 
 

@@ -16,7 +16,14 @@ for(const [id,anchor] of [['enterprise',4],['discovery',7]]){
     link('Original 3D model',remote+'instructions/'+id+'.lxf')].join(' · '),'',
     'Original page images · '+Array.from({length:8},(_,i)=>link(i+1,id+'/page-'+(i+1)+(i<2?'.webp':'.png'))).join(' · '),'');
 }
-out.push('## 2. Compare each picture','',
+out.push('For the other models start with the original links at the top of each inventory.','',
+  '- [Endeavour, Compact Bot, Triple Torque and DroidBot 2](cad-drive/AUDIT.md)',
+  '- [NXT Camp Bot, NXTBot and Cyberbot](cad-nxt/README.md)',
+  '- [Four-wheel and Flipper Sumo](../cad/sumo/README.md)','',
+  '- [Wytch3 original description](https://ev3lessons.com/en/RobotDesigns.html#panel21) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf#page=80) · [loose pieces](ev3lessons/wytch3/79.webp) · [joint](ev3lessons/wytch3/80.webp) · [mounted](ev3lessons/wytch3/81.webp)','',
+  '## 2. Compare each picture','',
+  'For [Wytch3 page 80](cad-drive/wytch3-80.png) compare the two matching red 32184 connectors and blue 43093 axle pins with the three photographs. Each cross axle goes into an end hole. Both round pin ends stay exposed. This is a manual reconstruction from the photos, with no LXF. After preparing the pilot geometry, run `node studio/guides/cad/wytch3.cjs`.','',
+  'See [per-picture screening](ev3lessons/quality.csv), [photographic source measurements](ev3lessons/photos-base.md) and [obscured connections](ev3lessons/photos-animals.md). The [alternate views](../related.json) link to nearby originals without inferring hidden joints.','',
   'These instructions and checks are our interpretation. The source drawings have no equivalent prose for every step. Each assembly retains all earlier pieces. Reference numbers in backticks are LXF Part refIDs, not part numbers. Each detail uses only the listed references. Compare front and back views before calling a part missing.','',
   'The printed parts, assemblies and insets are too small for a high-density tablet. Dimensions below give approximate original pixel bounds for each view. New parts have a 640 px long edge, assemblies 1440 px and insets 900 px except for the final underside view. Each part link displays one piece. Counts are separate text.','',
   'Rebuild using the [rendering instructions](../cad/README.md), [camera and step table](../cad/plates.json) and [parts inventory](../cad/step-parts.json). Use [the other guide sources](ev3lessons/CREDITS.md) for catalogue pages that have no CAD substitution.','');

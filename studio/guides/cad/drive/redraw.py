@@ -1,6 +1,7 @@
-"""Build three complete robot views from verified EV3Lessons LXF and LDraw files."""
+"""Build complete robot views from verified EV3Lessons LXF and LDraw files."""
 
 import json
+import argparse
 from pathlib import Path
 import subprocess
 import sys
@@ -39,8 +40,13 @@ def milestones():
     return order
 
 
-def build():
-    prepare.PINS.update({f"ev3lessons-{key}.lxf": pin for key, pin in MODELS.items()})
+def build(droid=False):
+    if droid:
+        models = {"droidbot-2": "02390CB4FE791BC1C9B69282504F589C57889F14A374C095314D746BB47C5565"}
+        input_prefix, prefix = "qabase-", "droid-"
+    else:
+        models, input_prefix, prefix = MODELS, "ev3lessons-", "drive-"
+    prepare.PINS.update({f"{input_prefix}{key}.lxf": pin for key, pin in models.items()})
     mapping = ET.parse(prepare.source("ldraw.xml"))
     aliases = {b.get("lego"): b.get("ldraw").removesuffix(".dat") for b in mapping.iter("Brick")}
     colours = {m.get("lego"): int(m.get("ldraw")) for m in mapping.iter("Material")}
@@ -52,9 +58,9 @@ def build():
 
     parts = set()
     data = {}
-    for key in MODELS:
+    for key in models:
         rows = []
-        for ref, design, material, position, rotation in prepare.read_robot("ev3lessons-" + key):
+        for ref, design, material, position, rotation in prepare.read_robot(input_prefix + key):
             mapped = aliases.get(design, design)
             # LDD shares part 54725 between NXT and EV3. Retain its placement
             # but use the EV3 hub specified by LDraw assembly 95658.
@@ -64,12 +70,15 @@ def build():
             parts.add(mesh)
         data[key] = rows
 
-    prepare.geometry(parts, prefix="drive-")
-    order = milestones()
-    (prepare.BUILD / "drive-steps.json").write_text(json.dumps(order), encoding="utf8")
-    (prepare.BUILD / "drive-models.json").write_text(json.dumps(data), encoding="utf8")
-    subprocess.run(["node", str(HERE / "render.cjs")], check=True)
+    prepare.geometry(parts, prefix=prefix)
+    if not droid:
+        order = milestones()
+        (prepare.BUILD / "drive-steps.json").write_text(json.dumps(order), encoding="utf8")
+    (prepare.BUILD / f"{prefix}models.json").write_text(json.dumps(data), encoding="utf8")
+    subprocess.run(["node", str(HERE / "render.cjs"), *(["--droid"] if droid else [])], check=True)
 
 
 if __name__ == "__main__":
-    build()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--droid", action="store_true", help="Render only the DroidBot 2 comparison")
+    build(parser.parse_args().droid)

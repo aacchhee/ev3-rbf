@@ -53,7 +53,7 @@ function fakeBluetooth() {
   }});
 }
 const site=path.resolve('build/quarto/_site');
-const types={'.mjs':'text/javascript','.js':'text/javascript','.html':'text/html','.wasm':'application/wasm','.css':'text/css','.json':'application/json','.svg':'image/svg+xml'};
+const types={'.webp':'image/webp','.png':'image/png','.mjs':'text/javascript','.js':'text/javascript','.html':'text/html','.wasm':'application/wasm','.css':'text/css','.json':'application/json','.svg':'image/svg+xml'};
 const prefix='/ev3-rbf/';
 const server=http.createServer((req,res)=>{
   const url=new URL(req.url,'http://localhost');
@@ -192,6 +192,16 @@ const server=http.createServer((req,res)=>{
     assert.equal(await book.locator('#chapters button').count(),5);
     assert.equal(await book.locator('#reader').isVisible(),false);
     assert.match(await book.locator('#link').getAttribute('href'),/Enterprise.pdf#page=3$/);
+    assert.equal(await page.locator('#siteLanguage').isVisible(),true);
+    assert.equal(await editor.locator('#language').isVisible(),false);
+    assert.equal(await book.locator('#lang').isVisible(),false);
+    assert.equal(await page.evaluate(async()=>(await Promise.all((await caches.keys()).map(async key=>
+      (await (await caches.open(key)).keys()).some(req=>req.url.includes('illustrations/ev3lessons/'))))).some(Boolean)),false);
+    await book.locator('#list').click();
+    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('.sheetPreview img').evaluate(img=>img.decode());
+    await book.locator('#savePictures').click();
+    await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
     await page.context().setOffline(true);
     await page.reload();
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
@@ -200,6 +210,12 @@ const server=http.createServer((req,res)=>{
     await editor.locator('#compile').click();
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
+    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('#seePage').click();
+    await book.locator('#page').fill('12');
+    await book.locator('#page').press('Tab');
+    await book.locator('#picture').evaluate(img=>img.decode());
+    await book.locator('#list').click();
     await book.locator('[data-id=discovery]').click();
     await book.locator('#chapters button').last().click();
     const image=book.locator('.drawing[data-kind=build] img');

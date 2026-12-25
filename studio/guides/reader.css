@@ -161,3 +161,6 @@ h2{font-size:1.2rem;margin:0}
   .inventory{grid-template-columns:repeat(auto-fit,minmax(min(100%,5rem),1fr))}
   .inventory img{height:4.4rem}
 }
+#savePictures{margin-top:.7rem}
+#compare{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}
+@media(min-height:34rem) and (min-width:44rem){body:not(.reading) #reader .bar{top:4.4rem}}

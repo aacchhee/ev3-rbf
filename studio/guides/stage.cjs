@@ -40,9 +40,16 @@ module.exports = function stage(dist) {
       fs.copyFileSync(src,dist+'/illustrations/cad/'+id+suffix+'.png');
     }
   }
-  const data = JSON.stringify({items,labels,supplements,pieces,details,models}).replaceAll('<','\\u003c');
+  fs.copyFileSync('guides/lessons/cad-nxt/cyberbot-color-module.png',dist+'/illustrations/cad/cyberbot-color-module.png');
+  const related=require('./related.json');
+  for (const [id,pages] of Object.entries(related))
+    for (const [page,nearby] of Object.entries(pages))
+      assert.ok([+page,...nearby].every(n=>n>0 && n<=supplements[id].pages),id);
+  for (const file of ['wytch3-80.png','droidbot-2.png'])
+    fs.copyFileSync('guides/lessons/cad-drive/'+file,dist+'/illustrations/cad/'+file);
+  const data = JSON.stringify({items,labels,supplements,pieces,details,models,related}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,supplements,pieces,details,models,related}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

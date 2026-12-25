@@ -135,8 +135,40 @@ function setDetailZoom(big) {
 }
 el('fitDetail').onclick=()=>setDetailZoom(!el('detailScroll').classList.contains('big'));
 el('closeDetail').onclick=()=>el('largeDrawing').close();
+// On Pages the service worker stores each requested page. A teacher can
+// also prepare a whole manual before class without fetching the rest.
+const downloads=new Map();
+function downloadControl() {
+  const button=el('savePictures'),info=supplements[section];
+  button.hidden=!info?.pages || !/^https?:/.test(location.protocol) || !navigator.serviceWorker?.controller;
+  if (button.hidden) return;
+  const state=downloads.get(section);
+  const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
+  button.disabled=!!state && !state.failed;
+  button.textContent=state?.done ? t('ready')+' ✓' :
+    state?.failed ? t('retryPictures') : state ? state.count+' / '+info.pages :
+      t('savePictures')+' · '+amount+' MB';
+}
+el('savePictures').onclick=async()=>{
+  const id=section,info=supplements[id],state={count:0};
+  downloads.set(id,state);
+  downloadControl();
+  try {
+    for(let i=0;i<info.pages;i++) {
+      const url=new URL(sourceFor(id,i),location.href);
+      const response=await fetch(url);
+      if (!response.ok || !(await caches.match(url.href))) throw Error();
+      await response.arrayBuffer();
+      state.count++;
+      if(section===id) downloadControl();
+    }
+    state.done=true;
+  } catch { state.failed=true; }
+  if(section===id) downloadControl();
+};
 function showCourse() {
   const course = courses.get(section);
+  downloadControl();
   el('workshop').hidden = !course;
   el('toSteps').hidden = el('attribution').hidden = !course;
   if (!course) return;
@@ -198,10 +230,24 @@ function showCourse() {
       const suffix=models[section][3]?.[index]||'';
       const view=art('illustrations/cad/'+section+suffix+'.png',el('title').textContent);
       view.className='plate';
+      if (section==='cyberbot' && index===steps.length-1) {
+        const part=art('illustrations/cad/cyberbot-color-module.png','NXT');
+        part.className='plate';
+        el('drawings').append(drawing(part,'detail',index+1));
+      }
       el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
       el('seePage').textContent=t('original');
       el('seePage').onclick=openPage;
-    } else el('drawings').append(...companionPage(page,openPage));
+    } else {
+      if (section==='wytch3' && page===80 || section==='droidbot-2' && page===138) {
+        const witch=section==='wytch3';
+        const view=art('illustrations/cad/'+(witch?'wytch3-80':'droidbot-2')+'.png',el('title').textContent);
+        view.className='plate';
+        el('drawings').append(drawing(view,witch?'build':'reference',index+1));
+        el('seePage').textContent=t('original')+' · '+page;
+        el('seePage').onclick=openPage;
+      } else el('drawings').append(...companionPage(page,openPage));
+    }
     el('toSteps').onclick=()=>{
       closeOverview();
       el('reader').hidden=true;
@@ -304,6 +350,14 @@ function turn(n) {
   current = Math.min(pages.length,Math.max(1,Math.round(n)||1));
   closeOverview();
   sourceLink(current);
+  const alternatives=related[section]?.[current]||[];
+  const also=el('compare');
+  also.hidden=!alternatives.length;
+  also.replaceChildren(node('span',t('compare')),...alternatives.map(p=>{
+    const button=node('button',t('page')+' '+p);
+    button.onclick=()=>turn(p);
+    return button;
+  }));
   if (image) URL.revokeObjectURL(image);
   image = sourceFor(section,current-1);
   el('lens').classList.remove('wide');
@@ -498,7 +552,7 @@ window.addEventListener('message',event=>{
   locale=next;
   translate();
 });
-el('picture').onerror=()=>{el('picture').alt=t('error');};
+el('picture').onerror=()=>{el('picture').alt=t(bundled.has(section)?'unavailable':'error');};
 el('load').onclick=()=>el('pack').click();
 el('pack').onchange=async()=>{
   const file=el('pack').files[0];
