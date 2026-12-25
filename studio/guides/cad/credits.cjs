@@ -33,8 +33,21 @@ const designs={
   'east3r-bunny':[sahar,'EAST3RBUNNY.pdf'],
   roost3r:[sahar,'ROOST3R.pdf']
 };
+const fllCasts = {
+  'fll-3': 'https://www.fllcasts.com/materials/3-easybot-build-with-lego-mindstorms-ev3',
+  'fll-265': 'https://www.fllcasts.com/materials/265-five-minute-bot',
+  'fll-337': 'https://www.fllcasts.com/materials/337-ev3-easy-bot-v2',
+  'fll-414': 'https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot'
+};
 function fields(file){
   const name=path.basename(file,'.png');
+  const fllId=Object.keys(fllCasts).find(key=>name.startsWith(key+'-'));
+  if(fllId) return {
+    Copyright:'Original design by FLLCasts. Independent illustration by ev3-rbf contributors.',
+    Source:fllCasts[fllId],
+    Description:'Proposed assembly based on the public preview. Hidden connections are inferred.',
+    'LDraw terms':'https://library.ldraw.org/documentation/licenses-and-legal/legal-information'
+  };
   if(name.startsWith('track3r-')) return {
     Copyright:'TRACK3R model by Philippe Hurbain [Philo]. Steps adapted by ev3-rbf contributors.',
     License:'https://creativecommons.org/licenses/by/2.0/',

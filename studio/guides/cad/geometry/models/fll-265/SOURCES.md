@@ -9,3 +9,7 @@
 The proposed track is 165.6 mm centre to centre. The ball sits seven holes behind the drive axis before pitching. Tilting the assembly about 3.1° puts both nominal 28 mm tyre radii and the 9 mm ball radius on one plane. Confirm free rolling and three points of contact before use. If turns vary with floor conditions, FLLCasts suggests moving the caster farther back to put more load on the tyres. This would be a separate change requiring a new cradle and a fresh height check. There is one caster in this build.
 
 Parts matched to the [LEGO Education 45544 element survey, pp. 1–5](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd9e811d9ff83b385/5f8801d5887a311d8fa19812/45544_element_survey.pdf). Count one EV3 unit with battery installed. For an offline rebuild, run `python -B assemble.py PATH_TO_LIBRARY_FOLDER` here using the pinned archive in [prepare.py](../../../prepare.py). [LDraw credits and licences](credits.json) cover the referenced library geometry.
+
+## Transverse pin joints
+
+The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint. Compare the [redrawn close-up](../../../../lessons/cad-tracked/fll-265-joint.png). It uses only LDraw placements 21, 22, 25, 26 from this file, from camera `[1, -0.8, 0.7]`. The exceptions apply only to the two named pairs. The inferred geometry has not been checked against subscriber pages.
