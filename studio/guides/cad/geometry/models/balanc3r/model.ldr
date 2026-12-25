@@ -1,0 +1,94 @@
+0 BALANC3R | EV3 gyro | independent reconstruction
+0 Name: model.ldr
+0 Author: Brick Studio, after Laurens Valk
+0 https://robotsquare.com/2014/06/23/tutorial-building-balanc3r/
+0 See AUDIT.md for source scope and uncertainties.
+0 // Stand both large motors with hubs down and sockets up. At the rear choose the tab nearer the centre on each motor. From inside put a black pin through the lower round hole. Start the long end of a blue pin in the upper hole. Pull it back flush inside the slot until the bracket is in. Mirror the tabs.
+1 15 -100 0 0 1 0 0 0 0 1 0 -1 0 95658.dat
+1 0 -70 -140 0 1 0 0 0 0 1 0 -1 0 2780.dat
+1 1 -80 -180 0 -1 0 0 0 0 -1 0 -1 0 6558.dat
+1 15 100 0 0 1 0 0 0 0 1 0 -1 0 95658.dat
+1 0 70 -140 0 1 0 0 0 0 1 0 -1 0 2780.dat
+1 1 80 -180 0 1 0 0 0 0 1 0 -1 0 6558.dat
+0 STEP
+0 // Build two mirror brackets. Snap a grey four-pin block into holes 3 and 5 from the long tip of each double bend. Start two red stops from outside in the short round holes. Slide the long tip between motor tabs, then seat the blue pin at hole 2. Check that both crosses coincide.
+1 0 -100 -320 0 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 71 -80 -220 0 0 0 1 0 1 0 -1 0 0 48989.dat
+1 4 -100 -320 60 1 0 0 0 0 1 0 -1 0 32054.dat
+1 4 -100 -320 40 1 0 0 0 0 1 0 -1 0 32054.dat
+1 0 100 -320 0 0 -1 0 0 0 -1 1 0 0 32009.dat
+1 71 80 -220 0 0 0 1 0 1 0 -1 0 0 48989.dat
+1 4 100 -320 60 -1 0 0 0 0 -1 0 -1 0 32054.dat
+1 4 100 -320 40 -1 0 0 0 0 -1 0 -1 0 32054.dat
+0 STEP
+0 // Clip each 13L inner rail over the four exposed pins, holes 8, 10, 11 and 13 counting from the hub. From inside insert the 4L stop axle at 9 through the crosses, then the 8L stop axle at 1 through the hub. Check equal exposed lengths.
+1 0 -60 -120 0 0 -1 0 0 0 1 -1 0 0 41239.dat
+1 72 -90 -160 0 1 0 0 0 0 1 0 -1 0 87083.dat
+1 72 -130 0 0 1 0 0 0 0 1 0 -1 0 55013.dat
+1 0 60 -120 0 0 -1 0 0 0 1 -1 0 0 41239.dat
+1 72 90 -160 0 -1 0 0 0 0 -1 0 -1 0 87083.dat
+1 72 130 0 0 -1 0 0 0 0 -1 0 -1 0 55013.dat
+0 STEP
+0 // From outside slide on yellow half-bushes, the two black rims in their tyres, then red bushes. Point the deep recesses out. Hand-turn each wheel. Keep the rims off the motor housings.
+1 14 -135 0 0 0 0 1 -1 0 0 0 -1 0 32123b.dat
+1 0 -160 0 0 0 0 -1 1 0 0 0 -1 0 56145.dat
+1 0 -160 0 0 0 0 1 -1 0 0 0 -1 0 44309.dat
+1 4 -170 0 0 0 0 1 -1 0 0 0 -1 0 3713.dat
+1 14 135 0 0 0 0 1 -1 0 0 0 -1 0 32123b.dat
+1 0 160 0 0 0 0 1 -1 0 0 0 -1 0 56145.dat
+1 0 160 0 0 0 0 1 -1 0 0 0 -1 0 44309.dat
+1 4 170 0 0 0 0 1 -1 0 0 0 -1 0 3713.dat
+0 STEP
+0 // Fit four black pins at 1, 3, 11 and 13 of another 13L beam. Press down from above into the front rows beside the sockets. The motor centres must be ten pitches apart.
+1 0 0 -220 100 0 0 1 0 1 0 -1 0 0 41239.dat
+1 0 -120 -210 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -80 -210 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 -210 100 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 120 -210 100 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Put blue long pins through both ends of the 9L beam. From behind plug the short ends into the lower holes in the grey blocks. Put a grey pin with eye in each upper hole. Check the eyes sit level with the beam.
+1 0 0 -200 -20 0 0 1 -1 0 0 0 -1 0 40490.dat
+1 1 -80 -200 -20 0 -1 0 0 0 1 -1 0 0 6558.dat
+1 71 -80 -240 -20 0 -1 0 0 0 1 -1 0 0 87082.dat
+1 1 80 -200 -20 0 -1 0 0 0 1 -1 0 0 6558.dat
+1 71 80 -240 -20 0 -1 0 0 0 1 -1 0 0 87082.dat
+0 STEP
+0 // On each 3×5 angle start two red stops in the free holes of the short arm. Face the arms inward at the top. Press long-arm holes 1 and 3 onto blue and grey respectively, working up from below. Leave four red ends ready.
+1 0 -80 -200 -40 1 0 0 0 0 -1 0 1 0 32526.dat
+1 4 -40 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
+1 4 -60 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
+1 0 80 -200 -40 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 4 40 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
+1 4 60 -280 -40 0 1 0 0 0 1 1 0 0 32054.dat
+0 STEP
+0 // With the screen forward and inputs down, offer the EV3 between the bends. Align the four stops with the outer pairs on the lower battery edge. Seat them, then both side pairs. Loop two motor cables up behind the battery to A on the USB side and D on the speaker side. Keep input 2 free.
+1 15 0 -400 60 -1 0 0 0 0 -1 0 -1 0 95646.dat
+0 STEP
+0 // Build the IR head separately, eyes forward, plug behind. Sandwich the central cross of its tab between two red double-axle blocks with a 3L axle. Use another 3L at their rear ends through a third red block pointing down. Check both shafts are flush.
+1 15 0 -600 40 -1 0 0 0 1 0 0 0 -1 95654.dat
+1 71 0 -600 40 1 0 0 0 0 1 0 -1 0 4519.dat
+1 71 0 -600 0 1 0 0 0 0 1 0 -1 0 4519.dat
+1 4 -20 -600 20 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 20 -600 20 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 0 -580 0 1 0 0 0 1 0 0 0 1 32184.dat
+0 STEP
+0 // Link two rearward double-axle blocks to the free cross with a 3L axle. Centre a 5L axle through their rear crosses and add both mixed blocks pointing down. Insert black pins in their bottom holes facing forward. Check a four-pitch span.
+1 71 0 -560 0 1 0 0 0 0 1 0 -1 0 4519.dat
+1 71 0 -560 -40 1 0 0 0 0 1 0 -1 0 32073.dat
+1 4 -20 -560 -20 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 -40 -540 -40 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 -40 -520 -30 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 4 20 -560 -20 1 0 0 0 0 1 0 -1 0 32184.dat
+1 4 40 -540 -40 1 0 0 0 1 0 0 0 1 42003.dat
+1 0 40 -520 -30 0 -1 0 0 0 1 -1 0 0 2780.dat
+0 STEP
+0 // Snap the head into the middle hole of each upper battery row. Route its lead down the back to 4. Separately pass a 3L axle through the EV3 gyro’s centre cross, socket down. Put the long red block above and the short one below. Three pins should face inwards.
+1 15 100 -500 40 0 -1 0 0 0 1 -1 0 0 99380.dat
+1 71 100 -500 40 0 -1 0 0 0 1 -1 0 0 4519.dat
+1 4 100 -480 60 0 0 1 0 1 0 -1 0 0 42003.dat
+1 4 100 -500 20 0 0 1 0 1 0 -1 0 0 6536.dat
+0 STEP
+0 // Press the three black pins into the USB-side corner, its neighbour towards the wheels and the hole two pitches behind the corner. Arrows face out along the wheel axis. Route to 2. Hold the frame upright. For remote use retain IR 4 and keep the beacon separate. This pose cannot show balance.
+1 0 90 -480 60 1 0 0 0 0 1 0 -1 0 2780.dat
+1 0 90 -460 60 1 0 0 0 0 1 0 -1 0 2780.dat
+1 0 90 -480 20 1 0 0 0 0 1 0 -1 0 2780.dat

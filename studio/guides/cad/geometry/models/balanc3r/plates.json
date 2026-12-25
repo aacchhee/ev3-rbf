@@ -1,0 +1,33 @@
+{
+  "parts": {
+    "2780": "Technic Pin with Friction and Slots",
+    "32009": "Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double",
+    "32054": "Technic Pin Long with Stop Bush",
+    "32073": "Technic Axle  5",
+    "32123b": "Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced",
+    "32184": "Technic Cross Block 1 x 3 (Axle/Pin/Axle)",
+    "32526": "Technic Beam  3 x  5 Bent 90",
+    "3713": "Technic Bush with Two Flanges",
+    "40490": "Technic Beam  9",
+    "41239": "Technic Beam 13",
+    "42003": "Technic Cross Block 1 x 3 (Axle/Pin/Pin)",
+    "44309": "Tyre 22/ 30 x 30 ZR",
+    "4519": "Technic Axle  3",
+    "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
+    "55013": "Technic Axle  8 with Stop",
+    "56145": "Wheel Rim 20 x 30 with  6 Dual Spokes and External Ribs",
+    "6536": "Technic Cross Block 1 x 2 (Axle/Pin)",
+    "6558": "Technic Pin Long with Friction and Slot",
+    "87082": "Technic Pin Long with Pin Hole Type 1",
+    "87083": "Technic Axle  4 with Stop",
+    "95646": "Electric Mindstorms EV3",
+    "95654": "Electric Mindstorms EV3 Infrared Sensor",
+    "95658": "Electric Mindstorms EV3 Large Motor",
+    "99380": "Electric Mindstorms EV3 Gyroscopic Sensor"
+  },
+  "details": [
+    "steps/balanc3r-reference-04-detail.png",
+    "steps/balanc3r-reference-11-detail.png",
+    "steps/balanc3r-reference-12-detail.png"
+  ]
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "source": "[01](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_01.jpg)",
+    "eye": [
+      0.83,
+      -0.45,
+      -1
+    ],
+    "first": 1,
+    "en": "Stand both large motors with hubs down and sockets up. At the rear choose the tab nearer the centre on each motor. From inside put a black pin through the lower round hole. Start the long end of a blue pin in the upper hole. Pull it back flush inside the slot until the bracket is in. Mirror the tabs.",
+    "nb": "Sett begge store motorer med navene ned og kontaktene opp. Velg innerste flik bak på hver motor. Sett en svart pinne innenfra i nedre runde hull. Før langenden av en blå inn i øvre hull. Hold åpningen fri til festet er på plass. Flikene skal være speilvendte.",
+    "ru": "Поставьте большие моторы ступицами вниз, разъёмами вверх. Сзади выберите внутренние планки. Изнутри вставьте чёрный штифт в нижнее круглое отверстие, длинный конец синего наживите в верхнем. Оставьте паз свободным до установки опоры. Проверьте симметрию.",
+    "de": "Stelle beide großen Motoren mit Naben unten und Buchsen oben auf. Wähle hinten jeweils die innere Lasche. Stecke von innen einen schwarzen Stift ins untere Rundloch und das lange Ende eines blauen nur leicht ins obere. Halte den Schlitz frei, bis der Halter sitzt. Prüfe die Spiegelung."
+  },
+  {
+    "source": "[01](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_01.jpg) · [02](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_02.jpg)",
+    "eye": [
+      -0.73,
+      -0.45,
+      -1
+    ],
+    "first": 1,
+    "en": "Build two mirror brackets. Snap a grey four-pin block into holes 3 and 5 from the long tip of each double bend. Start two red stops from outside in the short round holes. Slide the long tip between motor tabs, then seat the blue pin at hole 2. Check that both crosses coincide.",
+    "nb": "Lag speilvendte fester. Sett en grå blokk med fire pinner i hull 3 og 5 fra langenden av hver dobbeltknekk. Før to røde stoppeplugger utenfra i de korte rundhullene. Sett langenden mellom motorflikene med blå pinne i hull 2. Sjekk at kryssene flukter.",
+    "ru": "Соберите зеркальные опоры. Защёлкните серые блоки в отверстиях 3 и 5 от длинного конца каждой дважды изогнутой балки. Наживите снаружи два красных штифта в круглых отверстиях короткого плеча. Введите длинный конец между планками мотора, синий штифт в отверстие 2. Кресты совпадают.",
+    "de": "Baue zwei spiegelgleiche Halter. Raste den grauen Vierstiftblock in Loch 3 und 5 vom langen Ende jedes Doppelwinkels ein. Stecke zwei rote Anschlagstifte von außen in die kurzen Rundlöcher. Schiebe das lange Ende zwischen die Motorlaschen, blauer Stift in Loch 2. Prüfe die Kreuzflucht."
+  },
+  {
+    "source": "[02](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_02.jpg) · [03](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_03.jpg) · [04](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_04.jpg)",
+    "eye": [
+      0.67,
+      0.22,
+      -1
+    ],
+    "first": 1,
+    "en": "Clip each 13L inner rail over the four exposed pins, holes 8, 10, 11 and 13 counting from the hub. From inside insert the 4L stop axle at 9 through the crosses, then the 8L stop axle at 1 through the hub. Check equal exposed lengths.",
+    "nb": "Fest hver indre 13L-bjelke på de fire pinnene i hull 8, 10, 11 og 13 fra navet. Før en 4L-stoppaksel innenfra i hull 9 gjennom kryssene og en 8L i hull 1 gjennom navet. Sjekk at like mye stikker ut.",
+    "ru": "Закрепите внутренние балки 13L на четырёх штифтах в отверстиях 8, 10, 11 и 13 от ступицы. Изнутри проведите ось с упором 4L через отверстие 9 и кресты, ось 8L через отверстие 1 и ступицу. Сравните выступы.",
+    "de": "Drücke die inneren 13L-Balken auf die vier Stifte in Loch 8, 10, 11 und 13 ab der Nabe. Schiebe von innen die 4L-Stoppachse bei 9 durch die Kreuze und die 8L-Stoppachse bei 1 durch die Nabe. Prüfe gleiche Überstände."
+  },
+  {
+    "source": "[05](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_05.jpg) · [06](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_06.jpg)",
+    "eye": [
+      -0.56,
+      -0.4,
+      1
+    ],
+    "first": 1,
+    "en": "From outside slide on yellow half-bushes, the two black rims in their tyres, then red bushes. Point the deep recesses out. Hand-turn each wheel. Keep the rims off the motor housings.",
+    "nb": "Skyv på gule halvbøssinger utenfra, begge svarte felger med dekk og røde bøssinger. Den dype siden vender ut. Drei hjulene for hånd og sjekk klaringen til motorhusene.",
+    "ru": "Снаружи наденьте жёлтые полувтулки, чёрные диски в шинах, затем красные втулки. Глубокие выемки наружу. Прокрутите колёса рукой, проверьте зазор у корпусов моторов.",
+    "de": "Schiebe von außen gelbe Halbbuchsen, schwarze Felgen mit Reifen und rote Buchsen auf. Tiefe Seite nach außen. Drehe jedes Rad von Hand und prüfe den Abstand zum Motorgehäuse."
+  },
+  {
+    "source": "[07](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_07.jpg) · [08](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_08.jpg)",
+    "eye": [
+      0.72,
+      -0.72,
+      1
+    ],
+    "first": 1,
+    "en": "Fit four black pins at 1, 3, 11 and 13 of another 13L beam. Press down from above into the front rows beside the sockets. The motor centres must be ten pitches apart.",
+    "nb": "Sett fire svarte pinner i hull 1, 3, 11 og 13 på en ny 13L-bjelke. Trykk ned i fremre rader ved kontaktene. Hjulnavene på motorene skal ha ti hullavstander mellom sentrene.",
+    "ru": "Вставьте четыре чёрных штифта в отверстия 1, 3, 11 и 13 новой балки 13L. Нажмите сверху на передние ряды возле разъёмов. Между центрами моторов десять шагов.",
+    "de": "Stecke vier schwarze Stifte in Loch 1, 3, 11 und 13 eines weiteren 13L-Balkens. Drücke ihn von oben in die vorderen Reihen an den Buchsen. Die Motormitten liegen zehn Lochabstände auseinander."
+  },
+  {
+    "source": "[09](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_09.jpg) · [10](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_10.jpg)",
+    "eye": [
+      0.44,
+      -0.78,
+      -1
+    ],
+    "first": 1,
+    "en": "Put blue long pins through both ends of the 9L beam. From behind plug the short ends into the lower holes in the grey blocks. Put a grey pin with eye in each upper hole. Check the eyes sit level with the beam.",
+    "nb": "Sett lange blå pinner i endene på 9L-bjelken. Trykk kortendene bakfra i nedre hull i de grå blokkene. Sett en grå pinne med øye i hvert øvre hull. Øynene ligger i flukt med bjelken.",
+    "ru": "Вставьте длинные синие штифты в концы балки 9L. Сзади вставьте короткие концы в нижние отверстия серых блоков. В верхние вставьте серые штифты с ушками. Ушки вровень с балкой.",
+    "de": "Stecke lange blaue Stifte in die Enden des 9L-Balkens. Drücke die kurzen Enden von hinten in die unteren Löcher der grauen Blöcke. Setze oben graue Stifte mit Öse ein. Prüfe, dass die Ösen mit dem Balken fluchten."
+  },
+  {
+    "source": "[10](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_10.jpg) · [11](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_11.jpg)",
+    "eye": [
+      -0.7,
+      -0.33,
+      -1
+    ],
+    "first": 1,
+    "en": "On each 3×5 angle start two red stops in the free holes of the short arm. Face the arms inward at the top. Press long-arm holes 1 and 3 onto blue and grey respectively, working up from below. Leave four red ends ready.",
+    "nb": "Sett to røde stoppinner i de ledige hullene på hver kortarm på 3×5-vinklene. La kortarmene vende innover øverst. Trykk hull 1 og 3 fra bunnen på blå og grå pinne. Fire røde ender er klare.",
+    "ru": "Наживите по два красных штифта в свободных отверстиях коротких плеч угольников 3×5. Плечи направьте внутрь вверху. Нажмите отверстиями 1 и 3 снизу на синий и серый штифты. Четыре красных конца свободны.",
+    "de": "Setze je zwei rote Anschlagstifte in die freien Löcher am kurzen Schenkel der 3×5-Winkel. Kurze Schenkel oben nach innen. Drücke Loch 1 und 3 von unten gezählt auf Blau und Grau. Vier rote Enden bleiben frei."
+  },
+  {
+    "source": "[12](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_12.jpg) · [13](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_13.jpg) · [14](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_14.jpg)",
+    "eye": [
+      0.73,
+      -0.42,
+      1
+    ],
+    "first": 1,
+    "en": "With the screen forward and inputs down, offer the EV3 between the bends. Align the four stops with the outer pairs on the lower battery edge. Seat them, then both side pairs. Loop two motor cables up behind the battery to A on the USB side and D on the speaker side. Keep input 2 free.",
+    "nb": "Sett EV3 mellom knekkene med skjerm frem og innganger ned. Fest de fire stopperne i de ytterste parene langs nedre batterikant, deretter sideparene. Før motorkabler bak batteriet til A på USB-siden og D på høyttalersiden. Hold inngang 2 fri.",
+    "ru": "Вставьте EV3 между изгибами экраном вперёд и входами вниз. Утопите четыре штифта в крайние пары отверстий у нижнего края батареи, затем боковые пары. Проведите кабели за батареей к A со стороны USB и D со стороны динамика. Освободите вход 2.",
+    "de": "Setze den EV3 mit Anzeige nach vorn und Eingängen nach unten zwischen die Bögen. Drücke die vier Stifte in die äußeren Lochpaare am unteren Batterierand, dann beide Seitenpaare. Führe die Motorkabel hinter der Batterie zu A auf der USB-Seite und D auf der Lautsprecherseite. Halte Eingang 2 frei."
+  },
+  {
+    "source": "[15](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_15.jpg)",
+    "eye": [
+      0.7,
+      -0.46,
+      1
+    ],
+    "first": 9,
+    "en": "Build the IR head separately, eyes forward, plug behind. Sandwich the central cross of its tab between two red double-axle blocks with a 3L axle. Use another 3L at their rear ends through a third red block pointing down. Check both shafts are flush.",
+    "nb": "Lag IR-hodet separat med øyne frem og kontakt bak. Fest to røde dobbeltakselblokker rundt midtkrysset i fliken med en 3L-aksel. Bruk en ny 3L bakerst gjennom en tredje rød blokk nedover. Begge aksler skal flukte.",
+    "ru": "Отдельно соберите ИК-головку глазами вперёд, разъёмом назад. Осью 3L закрепите два красных блока по сторонам среднего креста планки. Второй осью 3L соедините задние концы через третий блок, направленный вниз. Обе оси заподлицо.",
+    "de": "Baue den IR-Kopf einzeln, Augen vorn und Buchse hinten. Fasse das mittlere Kreuz der Lasche mit zwei roten Doppelachsblöcken und einer 3L-Achse ein. Verbinde die hinteren Enden durch einen dritten, abwärts gerichteten Block mit einer weiteren 3L-Achse. Beide Achsen schließen bündig ab."
+  },
+  {
+    "source": "[15](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_15.jpg) · [16](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_16.jpg)",
+    "eye": [
+      -0.6,
+      -0.72,
+      -1
+    ],
+    "first": 9,
+    "en": "Link two rearward double-axle blocks to the free cross with a 3L axle. Centre a 5L axle through their rear crosses and add both mixed blocks pointing down. Insert black pins in their bottom holes facing forward. Check a four-pitch span.",
+    "nb": "Fest to dobbeltakselblokker bakover i ledig kryss med 3L-aksel. Sentrer en 5L-aksel gjennom de bakre kryssene og sett de to blandede blokkene nedover. Stikk svarte pinner fremover fra nederste hull. Avstanden er fire hulltrinn.",
+    "ru": "Осью 3L прикрепите к свободному кресту два блока с двумя крестами, направив их назад. Вставьте ось 5L в задние кресты симметрично, наденьте смешанные блоки вниз. В нижние отверстия вставьте чёрные штифты концами вперёд. Между ними четыре шага.",
+    "de": "Verbinde zwei nach hinten gerichtete Doppelachsblöcke am freien Kreuz mit einer 3L-Achse. Zentriere eine 5L-Achse in den hinteren Kreuzen und stecke die gemischten Blöcke nach unten auf. Stecke schwarze Stifte in die unteren Löcher, Enden nach vorn. Abstand vier Lochschritte."
+  },
+  {
+    "source": "[17](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_17.jpg) · [18](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_18.jpg)",
+    "eye": [
+      0.8,
+      -0.56,
+      1
+    ],
+    "first": 1,
+    "en": "Snap the head into the middle hole of each upper battery row. Route its lead down the back to 4. Separately pass a 3L axle through the EV3 gyro’s centre cross, socket down. Put the long red block above and the short one below. Three pins should face inwards.",
+    "nb": "Fest hodet i midthullene i øvre batterirader. Før kabelen ned baksiden til 4. Før separat en 3L-aksel gjennom midtkrysset på EV3-gyroen med kontakten ned. Sett lang rød blokk over og kort under. Tre pinner vender inn.",
+    "ru": "Защёлкните головку в средних отверстиях верхних рядов у батареи. Проложите кабель сзади к 4. Отдельно проведите ось 3L через средний крест гиродатчика EV3 разъёмом вниз. Длинный красный блок сверху, короткий снизу. Три штифта смотрят внутрь.",
+    "de": "Raste den Kopf in das mittlere Loch jeder oberen Batteriereihe ein. Führe sein Kabel hinten zu 4. Schiebe separat eine 3L-Achse durch das mittlere Kreuz des EV3-Kreisels, Buchse unten. Langer roter Block oben, kurzer unten. Drei Stifte zeigen nach innen."
+  },
+  {
+    "source": "[18](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_18.jpg) · [19b](https://robotsquare.com/wp-content/uploads/2014/06/BALANC3R_19b.jpg)",
+    "eye": [
+      1,
+      -0.42,
+      0.74
+    ],
+    "first": 1,
+    "en": "Press the three black pins into the USB-side corner, its neighbour towards the wheels and the hole two pitches behind the corner. Arrows face out along the wheel axis. Route to 2. Hold the frame upright. For remote use retain IR 4 and keep the beacon separate. This pose cannot show balance.",
+    "nb": "Trykk de tre svarte pinnene inn på USB-siden i hjørnet, nabohullet mot hjulene og hullet to trinn bak hjørnet. Pilene vender ut langs hjulaksen. Koble til 2. Hold rammen oppreist. Behold IR på 4 ved fjernstyring og hold senderen separat. Stillingen viser ikke balanse.",
+    "ru": "Вставьте три чёрных штифта со стороны USB в угол, соседнее отверстие к колёсам и отверстие на два шага позади угла. Стрелки смотрят наружу вдоль оси колёс. Кабель к 2. Поддерживайте раму. Для пульта сохраните ИК на 4 и держите маяк отдельно. Поза не доказывает равновесие.",
+    "de": "Drücke die drei schwarzen Stifte auf der USB-Seite in die Ecke, das Nachbarloch zu den Rädern und das Loch zwei Schritte hinter der Ecke. Pfeile nach außen entlang der Radachse. Kabel zu 2. Stütze den Rahmen. Für die Fernsteuerung bleibt IR an 4, der Sender separat. Die Pose belegt kein Gleichgewicht.",
+    "front": [
+      0.72,
+      -0.27,
+      1
+    ]
+  }
+]
