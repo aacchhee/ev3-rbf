@@ -1,0 +1,146 @@
+0 EXPLOR3R with touch bumper | independent reconstruction
+0 Name: model.ldr
+0 Author: Brick Studio, after Laurens Valk
+0 https://robotsquare.com/2015/10/06/explor3r-building-instructions/
+0 See AUDIT.md for source scope and uncertainties.
+0 // The grey frame marks the front. Count from that end of a 15-hole rail. Red stops go in 1 and 3, black pins in 13 and 15, all heads or free ends outside. Pin the frame across its short side. Feed an 8L axle out through 6, stop inside.
+1 0 80 0 -40 0 -1 0 1 0 0 0 0 1 32278.dat
+1 4 80 0 100 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 80 0 60 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 0 90 0 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 72 148 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
+1 71 0 0 80 0 0 1 0 1 0 -1 0 0 64179.dat
+0 STEP
+0 // Mirror the rail. Fit the axle before closing the frame. Check the axle stops face one another and the two pairs of black pins point apart.
+1 0 -80 0 -40 0 -1 0 1 0 0 0 0 1 32278.dat
+1 4 -80 0 100 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -80 0 60 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 -90 0 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+1 72 -148 0 0 1 0 0 0 1 0 0 0 1 55013.dat
+0 STEP
+0 // Slide each large motor onto its axle and both rear pins. Keep the sockets at the back and the three-hole tabs above. Around each socket add four pins, two above and two below, leaving both middle holes clear.
+1 15 -120 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 0 -100 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 120 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 0 100 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -20 -210 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press two 15-hole beams onto the rear pins using holes 1, 3, 13 and 15. Slide a yellow half bush onto each drive axle. Check both motor sockets remain accessible.
+1 0 0 -100 -220 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 0 -20 -220 0 0 1 1 0 0 0 1 0 32278.dat
+1 14 -155 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 14 155 0 0 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Fit mirrored angled beams inside the top motor tabs. At each bend use black in the front motor hole, blue in the rear, cross end in the short beam tip. Leave the middle hole free. Start red pins from outside one and three holes up from the bend. Pull them back until step 11.
+1 0 -100 -156 32 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
+1 0 -110 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -110 -60 -80 1 0 0 0 1 0 0 0 1 43093.dat
+1 4 -100 -76 -28 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 -108 -4 1 0 0 0 1 0 0 0 1 32054.dat
+1 0 100 -156 32 0 -1 0 -0.6 0 0.8 -0.8 0 -0.6 32271.dat
+1 0 110 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 110 -60 -80 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 4 100 -76 -28 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 100 -108 -4 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Fit a tyre to each rim. Slide each hub against its yellow spacer with the deep recess out. Secure with red bushes. Turn each wheel by hand and check it clears the motor.
+1 0 -180 0 0 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -180 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 -190 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 180 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 180 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 190 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Start the rear caster separately. Stand the last 8L axle on its stop. Slide the round centre of red connector #2 down over it, then the yellow half bush. Insert one red 2L axle in each end. The connector must swivel.
+1 72 0 -58 -240 0 -1 0 1 0 0 0 0 1 55013.dat
+1 4 0 10 -240 0 0 1 1 0 0 0 1 0 32034.dat
+1 14 0 -5 -240 1 0 0 0 0 1 0 -1 0 32123b.dat
+1 4 -30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 30 10 -240 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // Centre both grey pulleys together on a 5L axle between red bushes. Bridge the axles with two 2×4 elbows. Use their cross holes on red, the lower round holes on grey. Check the pulleys roll together.
+1 71 0 30 -300 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 -5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
+1 4 -20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+1 71 5 30 -300 0 0 1 0 1 0 -1 0 0 4185a.dat
+1 4 20 30 -300 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 40 10 -240 0 1 0 1 0 0 0 0 -1 32140.dat
+0 STEP
+0 // Slide a red three-hole block onto the upright by its cross hole. Viewed from behind it extends right. Stack three red bushes and the second block extending left. The pairs of round holes face the motors.
+1 4 20 -20 -240 0 1 0 -1 0 0 0 0 1 42003.dat
+1 4 0 -40 -240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 4 0 -60 -240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 4 0 -80 -240 1 0 0 0 0 1 0 -1 0 3713.dat
+1 4 -20 -100 -240 0 -1 0 1 0 0 0 0 1 42003.dat
+0 STEP
+0 // Pin both blocks to the rear beams, using the two holes beside the centre on opposite sides. Leave the middle empty. The paired pulleys trail behind the upright. Swing the fork and check the wheels still roll.
+1 0 20 -20 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -20 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -100 -230 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 -100 -230 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Fit batteries before lowering the EV3 between the raised arms. Screen up, inputs 1–4 towards the frame. Align the two outer holes in the front side row on each side. Push the four red pins in evenly. Check the slope holds without twisting.
+1 15 0 -156 -68 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 95646.dat
+0 STEP
+0 // Build the IR mast separately. Push a 3L axle through each end of a bent beam. Put the IR sensor on the long end and the grey T-block on the short end, each centred. The black face looks forward. The row of three holes points down towards the EV3.
+1 0 20 -304 -272 0 1 0 0 0 1 1 0 0 32271.dat
+1 71 0 -304 -272 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 0 -160 -240 1 0 0 0 1 0 0 0 1 4519.dat
+1 15 0 -304 -272 -1 0 0 0 1 0 0 0 -1 95654.dat
+1 71 0 -160 -240 1 0 0 0 0.6 -0.8 0 0.8 0.6 63869.dat
+0 STEP
+0 // Close the mast with its twin beam. From below pin both outer T holes into the innermost sockets under the output edge. Viewed from the rear, wire left motor to B and right to C with 25 cm leads. Route IR to 4 with 35 cm, clear of wheels. Stop here for the base or choose the p. 76 colour option. [p. 76](COLOUR.md)
+1 0 -20 -304 -272 0 1 0 0 0 1 1 0 0 32271.dat
+1 4 -20 -148 -224 0 1 0 -0.8 0 0.6 0.6 0 0.8 32054.dat
+1 4 20 -148 -224 0 1 0 -0.8 0 0.6 0.6 0 0.8 32054.dat
+0 STEP
+0 // Start the touch module separately, looking from underneath. On a 3×5 elbow pin the corner and the next short-arm hole to holes 1 and 2 of a 5L beam. Start long blue pins in 3 and 5 with long ends exposed. Keep hole 4 clear.
+1 0 -40 -100 200 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -30 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -20 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -20 -20 160 0 -1 0 1 0 0 0 0 1 32316.dat
+1 1 0 -20 120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -20 160 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide the touch sensor tab over the blue pins, red button towards the upright. Cap with a second 5L beam. Put two black pins in its first two holes. Look through hole 4 to check the sensor cross hole lines up.
+1 15 0 -20 140 -1 0 0 0 1 0 0 0 -1 95648.dat
+1 0 20 -20 160 0 -1 0 1 0 0 0 0 1 32316.dat
+1 0 30 -20 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -20 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Push a grey 5L axle through hole 4 and the sensor. Fit one red connector by its cross hole at each end. Both round holes sit below the axle, pointing towards the back. Leave the loose black pins for the second upright exposed.
+1 71 0 -20 140 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 -40 -20 140 1 0 0 0 1 0 0 0 1 6536.dat
+1 4 40 -20 140 1 0 0 0 1 0 0 0 1 6536.dat
+0 STEP
+0 // Build the swinging arm separately. Stack a 3L beam between two 2×4 elbows with both short legs pointing back. Join the three bottom holes with the other 5L axle. Put the blue pin two holes above it. The middle beam ends level with the axle.
+1 0 20 -47.220831 234.847659 0 1 0 0.258819 0 -0.965926 -0.965926 0 -0.258819 32140.dat
+1 71 0 -47.220831 234.847659 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
+1 1 0 -85.857864 224.494897 -1 0 0 0 0.965926 0.258819 0 0.258819 -0.965926 6558.dat
+1 0 0 -66.539348 229.671278 0 1 0 -0.258819 0 0.965926 0.965926 0 0.258819 32523.dat
+1 0 -20 -47.220831 234.847659 0 1 0 0.258819 0 -0.965926 -0.965926 0 -0.258819 32140.dat
+0 STEP
+0 // Fit smooth grey pins in both top tips for the hinge. Put black friction pins in the side holes just above the axle. All four project outward. Check the upper pins turn freely.
+1 71 -30 -100 200 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 3673.dat
+1 0 -30 -66.539348 229.671278 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 2780.dat
+1 71 30 -100 200 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 3673.dat
+1 0 30 -66.539348 229.671278 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 2780.dat
+0 STEP
+0 // Slide the two white panels onto the axle ends and black pins. Use the lowest two holes of each vertical row. The smooth faces point forward and the tips spread sideways. Leave the grey hinge pins free.
+1 15 -40 -52.397212 254.166176 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 64681.dat
+1 15 40 -52.397212 254.166176 0 0 1 0.258819 0.965926 0 -0.965926 0.258819 0 64393.dat
+0 STEP
+0 // Place one grey hinge pin in the top of the first upright. Close the opposite side with the remaining 3×5 elbow over the other grey pin and the two black pins below. Press the centre beam against the button and release. It should spring back.
+1 0 40 -100 200 0 -1 0 0 0 1 -1 0 0 32526.dat
+0 STEP
+0 // Fit a black pin in each red socket. Push both into the outer pair of forward-facing frame holes, leaving the centre clear. Connect touch to input 1 with a 25 cm lead. Keep it clear of the hinge. Test both bumper tips and check for a press and release in Port View.
+1 0 -40 0 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 0 130 0 1 0 0 0 1 1 0 0 2780.dat
