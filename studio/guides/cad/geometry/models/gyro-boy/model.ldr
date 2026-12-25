@@ -74,15 +74,15 @@
 1 0 -60 -100 60 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 4 -60 -40 80 1 0 0 0 -1 0 0 0 -1 32062.dat
 0 STEP
-0 // Pages 24-27. Thread the sprocket and tyre with rim onto the stop axle. Pin the two discs together at opposite holes. Slide them on and insert the axle into the hub. Check the wheel clears the case.
+0 // Pages 24-27. Seat the sprocket against the stop, then add the tyre and rim. Pin the two thin discs through opposite holes on the horizontal diameter. Point both projecting pins inwards. Guide them into the red hub as the axle enters its centre.
 1 72 -102 0 0 -1 0 0 0 1 0 0 0 -1 55013.dat
 1 0 -170 0 0 0 0 -1 1 0 0 0 -1 0 57519.dat
 1 71 -130 0 0 0 0 -1 1 0 0 0 -1 0 56908.dat
 1 0 -130 0 0 0 0 -1 1 0 0 0 -1 0 41897.dat
 1 72 -95 0 0 0 0 -1 1 0 0 0 -1 0 4185a.dat
 1 72 -105 0 0 0 0 -1 1 0 0 0 -1 0 4185a.dat
-1 0 -110 -20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 -110 20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -90 0 -20 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 -90 0 20 1 0 0 0 -1 0 0 0 -1 2780.dat
 0 STEP
 0 // Pages 28-29. Insert four black pins and one long blue pin into the motor case. Press the 7L and 9L beams across them. Keep the far ends free.
 1 0 -40 -210 100 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -104,15 +104,15 @@
 1 0 60 -100 60 1 0 0 0 -1 0 0 0 -1 2780.dat
 1 4 60 -40 80 1 0 0 0 -1 0 0 0 -1 32062.dat
 0 STEP
-0 // Pages 34-37. Build the second wheel from the stop outwards in the same order. Press the inner discs against the second hub. Match the axle depth to stage 8.
+0 // Pages 34-37. Repeat the wheel stack from stage 8. Line up the two horizontal pins with the second red hub before seating the axle. Check the clearance at both motor cases.
 1 72 102 0 0 1 0 0 0 -1 0 0 0 -1 55013.dat
 1 0 170 0 0 0 0 1 -1 0 0 0 -1 0 57519.dat
 1 71 130 0 0 0 0 1 -1 0 0 0 -1 0 56908.dat
 1 0 130 0 0 0 0 1 -1 0 0 0 -1 0 41897.dat
 1 72 95 0 0 0 0 1 -1 0 0 0 -1 0 4185a.dat
 1 72 105 0 0 0 0 1 -1 0 0 0 -1 0 4185a.dat
-1 0 110 -20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
-1 0 110 20 0 1 0 0 0 -1 0 0 0 -1 2780.dat
+1 0 90 0 -20 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 90 0 20 -1 0 0 0 1 0 0 0 -1 2780.dat
 0 STEP
 0 // Pages 38-39. Insert the matching five pins from the second case into both free beam ends. Both tyres should touch a flat surface together.
 1 0 40 -210 100 0 0 -1 1 0 0 0 -1 0 2780.dat
@@ -318,8 +318,8 @@
 1 0 283.6 -252.96 -14.72 0.36 -0.48 0.8 -0.096 -0.872 -0.48 0.928 0.096 -0.36 41678.dat
 1 71 280 -252 -24 0.36 0 -0.9329523 -0.096 0.9946918 -0.0370437 0.928 0.1028992 0.358089 4519.dat
 0 STEP
-0 // Pages 97-99. Seat panel 1 from above. Clip the elbow under the white beam and route the lead from 1 behind it. Check the estimated panel angle. The lens and wheel must stay clear.
-1 0 270.4 -269.44 -22.08 0.8 -0.36 0.48 -0.48 0.096 0.872 -0.36 -0.928 -0.096 87080.dat
+0 // Pages 97-99. Lower the corner hole of panel 1 over the grey pin. The other two holes in the row point towards the lens. Clip the elbow under the white beam. Route the lead from port 1 behind it, clear of the wheel.
+1 0 284.8 -273.28 15.04 0.8 -0.36 0.48 -0.48 0.096 0.872 -0.36 -0.928 -0.096 87080.dat
 0 STEP
 0 // Pages 100-101. Mirror the shoulder frame on the port 4 side. Push the two pins up, clip on the turntable and insert the red stop at the rear. Check that the grey fork faces out.
 1 71 -100 -200 -40 0 -1 0 0 0 -1 1 0 0 64179.dat
@@ -368,5 +368,5 @@
 1 0 -283.6 -252.96 -14.72 -0.36 -0.48 -0.8 -0.096 0.872 -0.48 0.928 -0.096 -0.36 41678.dat
 1 71 -280 -252 -24 -0.36 0 -0.9329523 -0.096 0.9946918 0.0370437 0.928 0.1028992 -0.358089 4519.dat
 0 STEP
-0 // Pages 113-119. Fit panel 2 from above and clip the elbow under the white beam. Connect 4 to the sensor and C to the medium motor with 50 cm. Check cable slack and wrist clearance. Support the robot and slide the stand under the touch sensor as on p. 119.
-1 0 -270.4 -269.44 -22.08 0.8 0.36 -0.48 0.48 0.096 0.872 0.36 -0.928 -0.096 87086.dat
+0 // Pages 113-119. Fit panel 2 by its corner hole, with the row pointing towards the transducers. Clip the elbow under the white beam. Connect port 4 to the sensor and C to the medium motor with the 50 cm lead. Support the robot and slide the stand under the touch sensor as on p. 119.
+1 0 -284.8 -273.28 15.04 0.8 0.36 -0.48 0.48 0.096 0.872 0.36 -0.928 -0.096 87086.dat

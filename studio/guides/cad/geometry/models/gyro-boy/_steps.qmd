@@ -1,0 +1,2384 @@
+::::: {#step-1 .stage}
+
+::: {lang=en}
+
+## 1 · The separate stand
+
+Lay the 5 × 7 frame flat. Pin a 7L rail to each long side through holes 2 and 6. Keep the ends flush.
+
+:::
+
+::: {lang=nb}
+
+## 1 · Det løse stativet
+
+Legg rammen på 5 × 7 flatt. Fest en 7L-bjelke i hull 2 og 6 langs hver langside. Endene skal flukte.
+
+:::
+
+::: {lang=ru}
+
+## 1 · Отдельная подставка
+
+Положите раму 5 × 7 плашмя. Закрепите по балке 7L вдоль длинных сторон через отверстия 2 и 6. Выровняйте концы.
+
+:::
+
+::: {lang=de}
+
+## 1 · Der separate Ständer
+
+Lege den 5 × 7-Rahmen flach hin. Stecke außen an jede lange Seite einen 7L-Balken in die Löcher 2 und 6. Die Enden schließen bündig ab.
+
+:::
+
+[LEGO 3-4](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=3)
+
+::: {.parts}
+
+[![64179](parts/64179-71.png) 1 × 64179]{.piece}
+[![32524](parts/32524-71.png) 2 × 32524]{.piece}
+[![2780](parts/2780-0.png) 4 × 2780]{.piece}
+
+:::
+
+::: {.views}
+
+![1a](details/01.png){.inset}
+
+![1](steps/gyro-boy-01.png)
+
+:::
+
+:::::
+
+::::: {#step-2 .stage}
+
+::: {lang=en}
+
+## 2 · The separate stand
+
+Pair the 3L beams by colour. Push blue pins through their outer holes into the base. Red faces the wheels, green faces away.
+
+:::
+
+::: {lang=nb}
+
+## 2 · Det løse stativet
+
+Legg 3L-bjelkene parvis etter farge. Trykk blå pinner gjennom ytterhullene inn i rammen. Rødt vender mot hjulene, grønt fra dem.
+
+:::
+
+::: {lang=ru}
+
+## 2 · Отдельная подставка
+
+Сложите балки 3L попарно по цвету. Вставьте синие штифты в крайние отверстия и в основание. Красная пара смотрит на колёса, зелёная в другую сторону.
+
+:::
+
+::: {lang=de}
+
+## 2 · Der separate Ständer
+
+Sortiere die 3L-Balken paarweise nach Farbe. Drücke blaue Stifte durch die äußeren Löcher in die Basis. Rot zeigt zu den Rädern, Grün nach hinten.
+
+:::
+
+[LEGO 5-6](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=5)
+
+::: {.parts}
+
+[![32523](parts/32523-2.png) 2 × 32523]{.piece}
+[![6558](parts/6558-1.png) 8 × 6558]{.piece}
+[![32523](parts/32523-4.png) 2 × 32523]{.piece}
+[![32523](parts/32523-1.png) 2 × 32523]{.piece}
+[![32523](parts/32523-14.png) 2 × 32523]{.piece}
+
+:::
+
+::: {.views}
+
+![2a](details/02.png){.inset}
+
+![2](steps/gyro-boy-02.png)
+
+:::
+
+:::::
+
+::::: {#step-3 .stage}
+
+::: {lang=en}
+
+## 3 · The separate stand
+
+Start the upright with a white bent beam. Slide the black block over two parallel 3L axles. Leave the third axle at the tip exposed.
+
+:::
+
+::: {lang=nb}
+
+## 3 · Det løse stativet
+
+Begynn støtten med en hvit vinkelbjelke. Tre den svarte klossen på to parallelle 3L-akslinger. La akslingen i spissen stå fri.
+
+:::
+
+::: {lang=ru}
+
+## 3 · Отдельная подставка
+
+Начните стойку с белой угловой балки. Наденьте чёрный блок на две параллельные оси 3L. Ось на конце оставьте открытой.
+
+:::
+
+::: {lang=de}
+
+## 3 · Der separate Ständer
+
+Beginne die Stütze mit einem weißen Winkelbalken. Schiebe den schwarzen Block auf zwei parallele 3L-Achsen. Die dritte Achse an der Spitze bleibt frei.
+
+:::
+
+[LEGO 7-8](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=7)
+
+::: {.parts}
+
+[![32348](parts/32348-15.png) 1 × 32348]{.piece}
+[![4519](parts/4519-71.png) 3 × 4519]{.piece}
+[![32184](parts/32184-0.png) 1 × 32184]{.piece}
+
+:::
+
+::: {.views}
+
+![3a](details/03.png){.inset}
+
+![3](steps/gyro-boy-03.png)
+
+:::
+
+:::::
+
+::::: {#step-4 .stage}
+
+::: {lang=en}
+
+## 4 · The separate stand
+
+Turn the next beam upwards. Fit its two axles and the blue pin before closing the sandwich with the last white beam. Check the bend on p. 10.
+
+:::
+
+::: {lang=nb}
+
+## 4 · Det løse stativet
+
+Vend neste bjelke opp. Sett inn to akslinger og den blå pinnen før du lukker med siste hvite bjelke. Se vinkelen på s. 10.
+
+:::
+
+::: {lang=ru}
+
+## 4 · Отдельная подставка
+
+Поверните вторую балку вверх. Вставьте две оси и синий штифт, затем закройте узел третьей белой балкой. Сверьте изгиб со стр. 10.
+
+:::
+
+::: {lang=de}
+
+## 4 · Der separate Ständer
+
+Drehe den nächsten Balken nach oben. Setze zwei Achsen und den blauen Stift ein, dann den letzten weißen Balken. Prüfe den Knick auf S. 10.
+
+:::
+
+[LEGO 9-10](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=9)
+
+::: {.parts}
+
+[![32348](parts/32348-15.png) 2 × 32348]{.piece}
+[![4519](parts/4519-71.png) 2 × 4519]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+
+:::
+
+::: {.views}
+
+![4a](details/04.png){.inset}
+
+![4](steps/gyro-boy-04.png)
+
+:::
+
+:::::
+
+::::: {#step-5 .stage}
+
+::: {lang=en}
+
+## 5 · The separate stand
+
+Fit two grey pins per side at the foot. Add the grey corners and blocks, then press into the frame. Check the inferred sockets against p. 15. The upright leans towards red.
+
+:::
+
+::: {lang=nb}
+
+## 5 · Det løse stativet
+
+Sett to grå pinner på hver side av foten. Monter vinklene og klossene og trykk foten ned i rammen. Kontroller antatte hull på s. 15. Støtten heller mot rødt.
+
+:::
+
+::: {lang=ru}
+
+## 5 · Отдельная подставка
+
+Вставьте по два серых штифта с каждой стороны основания. Добавьте уголки и блоки, вдавите узел в раму. Сверьте предполагаемые гнёзда со стр. 15. Стойка наклонена к красной паре.
+
+:::
+
+::: {lang=de}
+
+## 5 · Der separate Ständer
+
+Stecke je zwei graue Stifte in den Fuß. Montiere Winkel und Blöcke und drücke den Fuß in den Rahmen. Prüfe die vermuteten Löcher auf S. 15. Die Stütze neigt sich zu Rot.
+
+:::
+
+[LEGO 11-15](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=11)
+
+::: {.parts}
+
+[![3673](parts/3673-71.png) 4 × 3673]{.piece}
+[![55615](parts/55615-71.png) 2 × 55615]{.piece}
+[![63869](parts/63869-71.png) 2 × 63869]{.piece}
+
+:::
+
+::: {.views}
+
+![5a](details/05.png){.inset}
+
+![5](steps/gyro-boy-05.png)
+
+:::
+
+:::::
+
+::::: {#step-6 .stage}
+
+::: {lang=en}
+
+## 6 · The separate stand
+
+Cap the upright with two white L beams. Centre the black block on the 3L and 5L axles. Push the teeth onto the longer axle pointing back. Set the stand aside.
+
+:::
+
+::: {lang=nb}
+
+## 6 · Det løse stativet
+
+Sett to hvite L-bjelker øverst. Sentrer den svarte klossen på 3L- og 5L-akslingen. Skyv tennene på den lengste med spissene bakover. Legg stativet til side.
+
+:::
+
+::: {lang=ru}
+
+## 6 · Отдельная подставка
+
+Поставьте сверху две белые Г-образные балки. Выровняйте чёрный блок на осях 3L и 5L. Наденьте зубья на длинную ось остриём назад. Отложите подставку.
+
+:::
+
+::: {lang=de}
+
+## 6 · Der separate Ständer
+
+Setze zwei weiße L-Balken oben auf. Richte den schwarzen Block auf der 3L- und der 5L-Achse mittig aus. Stecke die Zähne nach hinten auf die lange Achse. Lege den Ständer beiseite.
+
+:::
+
+[LEGO 16-19](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=16)
+
+::: {.parts}
+
+[![32526](parts/32526-15.png) 2 × 32526]{.piece}
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+[![32073](parts/32073-71.png) 1 × 32073]{.piece}
+[![32184](parts/32184-0.png) 1 × 32184]{.piece}
+[![41669](parts/41669-15.png) 2 × 41669]{.piece}
+
+:::
+
+::: {.views}
+
+![6a](details/06.png){.inset}
+
+![6](steps/gyro-boy-06.png)
+
+:::
+
+:::::
+
+::::: {#step-7 .stage}
+
+::: {lang=en}
+
+## 7 · Drive wheels
+
+Start with a large motor. Pin the black 3L beam outside the lug, then link the short black and red bent beams with the 2L axle. The red beam faces in. Check the proposed inner pin depth on p. 23.
+
+:::
+
+::: {lang=nb}
+
+## 7 · Drivhjul
+
+Begynn med en stor motor. Fest den svarte 3L-bjelken utenpå festet. Koble den korte svarte og den bøyde røde bjelken med 2L-akslingen. Rødt vender inn. Sjekk antatt dybde på den indre pinnen på s. 23.
+
+:::
+
+::: {lang=ru}
+
+## 7 · Ведущие колёса
+
+Начните с большого мотора. Закрепите чёрную балку 3L снаружи выступа. Соедините короткую чёрную и красную угловую балки осью 2L. Красная сторона обращена внутрь. Уточните глубину внутреннего штифта по стр. 23.
+
+:::
+
+::: {lang=de}
+
+## 7 · Antriebsräder
+
+Beginne mit einem großen Motor. Befestige den schwarzen 3L-Balken außen an der Lasche. Verbinde den kurzen schwarzen Balken und den roten Winkel mit der 2L-Achse. Rot zeigt nach innen. Prüfe die angenommene Tiefe des inneren Stifts auf S. 23.
+
+:::
+
+[LEGO 20-23](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=20)
+
+::: {.parts}
+
+[![95658](parts/95658-15.png) 1 × 95658]{.piece}
+[![32523](parts/32523-0.png) 1 × 32523]{.piece}
+[![60483](parts/60483-0.png) 1 × 60483]{.piece}
+[![32140](parts/32140-4.png) 1 × 32140]{.piece}
+[![3749](parts/3749-19.png) 1 × 3749]{.piece}
+[![2780](parts/2780-0.png) 3 × 2780]{.piece}
+[![32062](parts/32062-4.png) 1 × 32062]{.piece}
+
+:::
+
+::: {.views}
+
+![7a](details/07.png){.inset}
+
+![7](steps/gyro-boy-07.png)
+
+:::
+
+:::::
+
+::::: {#step-8 .stage}
+
+::: {lang=en}
+
+## 8 · Drive wheels
+
+Seat the sprocket against the stop, then add the tyre and rim. Pin the two thin discs through opposite holes on the horizontal diameter. Point both projecting pins inwards. Guide them into the red hub as the axle enters its centre.
+
+:::
+
+::: {lang=nb}
+
+## 8 · Drivhjul
+
+Tre kjedehjulet mot stopperen og sett på dekket med felgen. Fest de to tynne skivene i hullene rett overfor hverandre vannrett. La begge pinnene peke innover. Før dem inn i det røde navet mens du skyver akslingen gjennom midten.
+
+:::
+
+::: {lang=ru}
+
+## 8 · Ведущие колёса
+
+Наденьте звёздочку до упора, затем шину с ободом. Соедините два тонких диска штифтами в противоположных отверстиях по горизонтали. Направьте оба конца внутрь. Введите их в красную ступицу, а ось в её центр.
+
+:::
+
+::: {lang=de}
+
+## 8 · Antriebsräder
+
+Schiebe das Kettenrad bis zum Anschlag und dann den Reifen mit Felge auf die Achse. Verbinde die dünnen Scheiben mit zwei Stiften in den waagerecht gegenüberliegenden Löchern. Schiebe beide Stifte nach innen in die rote Nabe und die Achse in die Mitte.
+
+:::
+
+[LEGO 24-27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=24)
+
+::: {.parts}
+
+[![55013](parts/55013-72.png) 1 × 55013]{.piece}
+[![57519](parts/57519-0.png) 1 × 57519]{.piece}
+[![56908](parts/56908-71.png) 1 × 56908]{.piece}
+[![41897](parts/41897-0.png) 1 × 41897]{.piece}
+[![4185a](parts/4185a-72.png) 2 × 4185a]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+
+:::
+
+::: {.views}
+
+![8a](details/08.png){.inset}
+
+![8](steps/gyro-boy-08.png)
+
+:::
+
+:::::
+
+::::: {#step-9 .stage}
+
+::: {lang=en}
+
+## 9 · Drive wheels
+
+Insert four black pins and one long blue pin into the motor case. Press the 7L and 9L beams across them. Keep the far ends free.
+
+:::
+
+::: {lang=nb}
+
+## 9 · Drivhjul
+
+Sett fire svarte og én lang blå pinne i motorhuset. Trykk 7L- og 9L-bjelkene på tvers. La de andre endene være frie.
+
+:::
+
+::: {lang=ru}
+
+## 9 · Ведущие колёса
+
+Вставьте в корпус четыре чёрных и один длинный синий штифт. Прижмите поперечины 7L и 9L. Оставьте дальние концы свободными.
+
+:::
+
+::: {lang=de}
+
+## 9 · Antriebsräder
+
+Setze vier schwarze Stifte und einen langen blauen Stift ins Motorgehäuse. Drücke die 7L- und 9L-Balken quer auf. Die anderen Enden bleiben frei.
+
+:::
+
+[LEGO 28-29](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=28)
+
+::: {.parts}
+
+[![2780](parts/2780-0.png) 4 × 2780]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+[![32524](parts/32524-71.png) 1 × 32524]{.piece}
+[![40490](parts/40490-71.png) 1 × 40490]{.piece}
+
+:::
+
+::: {.views}
+
+![9a](details/09.png){.inset}
+
+![9](steps/gyro-boy-09.png)
+
+:::
+
+:::::
+
+::::: {#step-10 .stage}
+
+::: {lang=en}
+
+## 10 · Drive wheels
+
+Mirror the motor lugs. Fit the tan pin first and the red bracket last. The black 3L beam belongs on the wheel side. Check the inner pin reaches the red bracket.
+
+:::
+
+::: {lang=nb}
+
+## 10 · Drivhjul
+
+Speil motorfestene. Monter den beige pinnen først og den røde vinkelen sist. Den svarte 3L-bjelken skal vende mot hjulet. Sjekk at den indre pinnen når den røde vinkelen.
+
+:::
+
+::: {lang=ru}
+
+## 10 · Ведущие колёса
+
+Соберите крепления второго мотора зеркально. Первым вставьте бежевый штифт, последним поставьте красный уголок. Чёрная балка 3L со стороны колеса. Проверьте, что внутренний штифт входит в красный уголок.
+
+:::
+
+::: {lang=de}
+
+## 10 · Antriebsräder
+
+Spiegle die Motorhalterung. Setze zuerst den beigen Stift und zuletzt den roten Winkel ein. Der schwarze 3L-Balken liegt auf der Radseite. Prüfe, ob der innere Stift den roten Winkel erreicht.
+
+:::
+
+[LEGO 30-33](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=30)
+
+::: {.parts}
+
+[![95658](parts/95658-15.png) 1 × 95658]{.piece}
+[![32523](parts/32523-0.png) 1 × 32523]{.piece}
+[![60483](parts/60483-0.png) 1 × 60483]{.piece}
+[![32140](parts/32140-4.png) 1 × 32140]{.piece}
+[![3749](parts/3749-19.png) 1 × 3749]{.piece}
+[![2780](parts/2780-0.png) 3 × 2780]{.piece}
+[![32062](parts/32062-4.png) 1 × 32062]{.piece}
+
+:::
+
+::: {.views}
+
+![10a](details/10.png){.inset}
+
+![10](steps/gyro-boy-10.png)
+
+:::
+
+:::::
+
+::::: {#step-11 .stage}
+
+::: {lang=en}
+
+## 11 · Drive wheels
+
+Repeat the wheel stack from stage 8. Line up the two horizontal pins with the second red hub before seating the axle. Check the clearance at both motor cases.
+
+:::
+
+::: {lang=nb}
+
+## 11 · Drivhjul
+
+Gjenta hjulmonteringen fra trinn 8. Rett de to vannrette pinnene inn mot det andre røde navet før du skyver inn akslingen. Sjekk klaringen ved begge motorhusene.
+
+:::
+
+::: {lang=ru}
+
+## 11 · Ведущие колёса
+
+Повторите сборку колеса из этапа 8. Совместите два штифта по горизонтали с отверстиями второй красной ступицы и вставьте ось. Проверьте зазор у обоих моторов.
+
+:::
+
+::: {lang=de}
+
+## 11 · Antriebsräder
+
+Wiederhole den Radaufbau aus Schritt 8. Richte die beiden waagerechten Stifte an der zweiten roten Nabe aus, bevor du die Achse einschiebst. Prüfe den Abstand zu beiden Motorgehäusen.
+
+:::
+
+[LEGO 34-37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=34)
+
+::: {.parts}
+
+[![55013](parts/55013-72.png) 1 × 55013]{.piece}
+[![57519](parts/57519-0.png) 1 × 57519]{.piece}
+[![56908](parts/56908-71.png) 1 × 56908]{.piece}
+[![41897](parts/41897-0.png) 1 × 41897]{.piece}
+[![4185a](parts/4185a-72.png) 2 × 4185a]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+
+:::
+
+::: {.views}
+
+![11a](details/11.png){.inset}
+
+![11](steps/gyro-boy-11.png)
+
+:::
+
+:::::
+
+::::: {#step-12 .stage}
+
+::: {lang=en}
+
+## 12 · Drive wheels
+
+Insert the matching five pins from the second case into both free beam ends. Both tyres should touch a flat surface together.
+
+:::
+
+::: {lang=nb}
+
+## 12 · Drivhjul
+
+Trykk de fem tilsvarende pinnene fra det andre motorhuset inn i de frie bjelkeendene. Begge dekk skal berøre et flatt underlag samtidig.
+
+:::
+
+::: {lang=ru}
+
+## 12 · Ведущие колёса
+
+Вставьте пять штифтов второго корпуса в свободные концы балок. Обе шины должны одновременно касаться ровной поверхности.
+
+:::
+
+::: {lang=de}
+
+## 12 · Antriebsräder
+
+Stecke die fünf Stifte des zweiten Gehäuses in die freien Balkenenden. Beide Reifen sollen gleichzeitig auf einer ebenen Fläche aufliegen.
+
+:::
+
+[LEGO 38-39](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=38)
+
+::: {.parts}
+
+[![2780](parts/2780-0.png) 4 × 2780]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+
+:::
+
+::: {.views}
+
+![12a](details/12.png){.inset}
+
+![12](steps/gyro-boy-12.png)
+
+:::
+
+:::::
+
+::::: {#step-13 .stage}
+
+::: {lang=en}
+
+## 13 · Drive wheels
+
+Insert the black and grey pins in the two crossbars. Leave two long blue pins projecting from each motor flank with one hole between them.
+
+:::
+
+::: {lang=nb}
+
+## 13 · Drivhjul
+
+Sett svarte og grå pinner i tverrbjelkene. La to lange blå pinner stikke ut på hver motorside med ett hull mellom.
+
+:::
+
+::: {lang=ru}
+
+## 13 · Ведущие колёса
+
+Вставьте чёрные и серые штифты в поперечины. С каждой стороны моторов оставьте два длинных синих штифта с промежутком в одно отверстие.
+
+:::
+
+::: {lang=de}
+
+## 13 · Antriebsräder
+
+Setze schwarze und graue Stifte in die Querbalken. Lass an jeder Motorseite zwei lange blaue Stifte mit einem freien Loch dazwischen überstehen.
+
+:::
+
+[LEGO 40-41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=40)
+
+::: {.parts}
+
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![3673](parts/3673-71.png) 2 × 3673]{.piece}
+[![6558](parts/6558-1.png) 4 × 6558]{.piece}
+
+:::
+
+::: {.views}
+
+![13a](details/13.png){.inset}
+
+![13](steps/gyro-boy-13.png)
+
+:::
+
+:::::
+
+::::: {#step-14 .stage}
+
+::: {lang=en}
+
+## 14 · Gyro and rear motor
+
+Stack the dark blocks on a 4L stop axle with the grey block between them. Slide the yellow 3L beam onto both red pins. Keep their ends accessible. Slide each dark block between the motor flanges on a long blue pin.
+
+:::
+
+::: {lang=nb}
+
+## 14 · Gyro og bakre motor
+
+Tre de mørke klossene på en 4L-stoppaksling med grått i midten. Skyv den gule 3L-bjelken på begge røde pinner. Hold endene frie. Skyv hver mørke kloss mellom motorfestene på en lang blå pinne.
+
+:::
+
+::: {lang=ru}
+
+## 14 · Гироскоп и задний мотор
+
+Насадите тёмные блоки на ось 4L с упором, серый поставьте между ними. Наденьте жёлтую балку 3L на оба красных штифта. Оставьте концы доступными. Вставьте тёмные блоки между выступами мотора на длинные синие штифты.
+
+:::
+
+::: {lang=de}
+
+## 14 · Gyrosensor und hinterer Motor
+
+Schiebe die dunklen Blöcke mit dem grauen dazwischen auf die 4L-Achse mit Anschlag. Drücke den gelben 3L-Balken auf beide roten Stifte. Lass die Enden frei. Schiebe die dunklen Blöcke zwischen den Motorlaschen auf die langen blauen Stifte.
+
+:::
+
+[LEGO 42-43](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=42)
+
+::: {.parts}
+
+[![42003](parts/42003-72.png) 2 × 42003]{.piece}
+[![87083](parts/87083-72.png) 1 × 87083]{.piece}
+[![63869](parts/63869-71.png) 1 × 63869]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![32054](parts/32054-4.png) 2 × 32054]{.piece}
+[![32523](parts/32523-14.png) 1 × 32523]{.piece}
+
+:::
+
+::: {.views}
+
+![14a](details/14.png){.inset}
+
+![14](steps/gyro-boy-14.png)
+
+:::
+
+:::::
+
+::::: {#step-15 .stage}
+
+::: {lang=en}
+
+## 15 · Gyro and rear motor
+
+Mirror the block stack. Press the gyro tab onto the pins with its socket accessible from the rear. Check the arrow faces sideways.
+
+:::
+
+::: {lang=nb}
+
+## 15 · Gyro og bakre motor
+
+Speil klossene. Trykk gyrofestet på pinnene med kontakten tilgjengelig bakfra. Pilen skal vende til siden.
+
+:::
+
+::: {lang=ru}
+
+## 15 · Гироскоп и задний мотор
+
+Соберите блоки зеркально. Прижмите крепление гироскопа к штифтам. Гнездо доступно сзади, стрелка видна сбоку.
+
+:::
+
+::: {lang=de}
+
+## 15 · Gyrosensor und hinterer Motor
+
+Spiegle die Blöcke. Drücke die Lasche des Gyrosensors auf die Stifte. Die Buchse bleibt von hinten zugänglich, der Pfeil ist seitlich sichtbar.
+
+:::
+
+[LEGO 44-45](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=44)
+
+::: {.parts}
+
+[![42003](parts/42003-72.png) 2 × 42003]{.piece}
+[![87083](parts/87083-72.png) 1 × 87083]{.piece}
+[![63869](parts/63869-71.png) 1 × 63869]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![32054](parts/32054-4.png) 2 × 32054]{.piece}
+[![99380](parts/99380-15.png) 1 × 99380]{.piece}
+
+:::
+
+::: {.views}
+
+![15a](details/15.png){.inset}
+
+![15](steps/gyro-boy-15.png)
+
+:::
+
+:::::
+
+::::: {#step-16 .stage}
+
+::: {lang=en}
+
+## 16 · Gyro and rear motor
+
+Insert the axle ends into the four red bushes. Engage holes 4 and 8 of the 11L tie on the black pins. Seat each grey angle on its two blue pins with its foot pointing out. Connect the 25 cm gyro lead.
+
+:::
+
+::: {lang=nb}
+
+## 16 · Gyro og bakre motor
+
+Sett akselender i de fire røde hylsene. Fest hull 4 og 8 i 11L-bjelken på de svarte pinnene. Sett hver grå vinkel på to blå pinner med foten ut. Koble 25 cm kabelen til gyroen.
+
+:::
+
+::: {lang=ru}
+
+## 16 · Гироскоп и задний мотор
+
+Вставьте осевые концы в четыре красные втулки. Наденьте балку 11L отверстиями 4 и 8 на чёрные штифты. Поставьте каждый серый уголок на два синих штифта короткой стороной наружу. Подключите гироскоп кабелем 25 см.
+
+:::
+
+::: {lang=de}
+
+## 16 · Gyrosensor und hinterer Motor
+
+Stecke die Achsenden in die vier roten Hülsen. Befestige den 11L-Balken mit Loch 4 und 8 auf den schwarzen Stiften. Drücke die grauen Winkel mit den kurzen Schenkeln nach außen auf je zwei blaue Stifte. Schließe das 25-cm-Gyrokabel an.
+
+:::
+
+[LEGO 46-49](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=46)
+
+::: {.parts}
+
+[![43093](parts/43093-1.png) 4 × 43093]{.piece}
+[![32525](parts/32525-71.png) 1 × 32525]{.piece}
+[![32526](parts/32526-71.png) 2 × 32526]{.piece}
+
+:::
+
+::: {.views}
+
+![16a](details/16.png){.inset}
+
+![16](steps/gyro-boy-16.png)
+
+:::
+
+:::::
+
+::::: {#step-17 .stage}
+
+::: {lang=en}
+
+## 17 · Gyro and rear motor
+
+Seat the first knob wheel on the medium motor with a 2L axle. Clip on both grey corners. The socket faces away from the wheel.
+
+:::
+
+::: {lang=nb}
+
+## 17 · Gyro og bakre motor
+
+Fest det første knotthjulet med en 2L-aksling i den mellomstore motoren. Sett på begge grå vinkler. Kontakten vender fra hjulet.
+
+:::
+
+::: {lang=ru}
+
+## 17 · Гироскоп и задний мотор
+
+Насадите первую кулачковую шестерню на средний мотор с осью 2L. Установите два серых уголка. Гнездо с противоположной стороны.
+
+:::
+
+::: {lang=de}
+
+## 17 · Gyrosensor und hinterer Motor
+
+Befestige das erste Knopfrad mit einer 2L-Achse am mittleren Motor. Stecke beide grauen Winkel auf. Die Buchse liegt dem Rad gegenüber.
+
+:::
+
+[LEGO 50-52](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=50)
+
+::: {.parts}
+
+[![99455](parts/99455-15.png) 1 × 99455]{.piece}
+[![32062](parts/32062-4.png) 1 × 32062]{.piece}
+[![32072](parts/32072-0.png) 1 × 32072]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![55615](parts/55615-71.png) 2 × 55615]{.piece}
+
+:::
+
+::: {.views}
+
+![17a](details/17.png){.inset}
+
+![17](steps/gyro-boy-17.png)
+
+:::
+
+:::::
+
+::::: {#step-18 .stage}
+
+::: {lang=en}
+
+## 18 · Gyro and rear motor
+
+Run the 7L axle through both corners and the touch sensor tab. Cap it with white teeth. Check that the button points back. Attach a 25 cm cable.
+
+:::
+
+::: {lang=nb}
+
+## 18 · Gyro og bakre motor
+
+Før 7L-akslingen gjennom vinklene og festet på trykksensoren. Sett hvite tenner på endene. Knappen skal vende bakover. Koble til en 25 cm kabel.
+
+:::
+
+::: {lang=ru}
+
+## 18 · Гироскоп и задний мотор
+
+Пропустите ось 7L через уголки и крепление датчика касания. Наденьте белые зубья. Кнопка направлена назад. Присоедините кабель 25 см.
+
+:::
+
+::: {lang=de}
+
+## 18 · Gyrosensor und hinterer Motor
+
+Schiebe die 7L-Achse durch beide Winkel und die Lasche des Berührungssensors. Stecke weiße Zähne auf die Enden. Der Taster zeigt nach hinten. Schließe ein 25-cm-Kabel an.
+
+:::
+
+[LEGO 53-55](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=53)
+
+::: {.parts}
+
+[![44294](parts/44294-71.png) 1 × 44294]{.piece}
+[![41669](parts/41669-15.png) 2 × 41669]{.piece}
+[![95648](parts/95648-15.png) 1 × 95648]{.piece}
+
+:::
+
+::: {.views}
+
+![18a](details/18.png){.inset}
+
+![18](steps/gyro-boy-18.png)
+
+:::
+
+:::::
+
+::::: {#step-19 .stage}
+
+::: {lang=en}
+
+## 19 · Gyro and rear motor
+
+Seat the motor above the rear tie. Centre the bush on a 9L axle and add the upright dark blocks, then the grey feet. Verify both ends project equally. Check the proposed feet sit flat over the pins.
+
+:::
+
+::: {lang=nb}
+
+## 19 · Gyro og bakre motor
+
+Sett motoren over bakbjelken. Sentrer bøssingen på en 9L-aksling. Tre på de mørke stående klossene og grå føttene. Endene skal stikke like langt ut. Sjekk at føttene ligger flatt på pinnene.
+
+:::
+
+::: {lang=ru}
+
+## 19 · Гироскоп и задний мотор
+
+Поставьте мотор над задней балкой. Отцентрируйте втулку на оси 9L. Добавьте тёмные стойки и серые опоры. Концы оси выступают одинаково. Проверьте, что опоры ровно сели на штифты.
+
+:::
+
+::: {lang=de}
+
+## 19 · Gyrosensor und hinterer Motor
+
+Setze den Motor über den hinteren Balken. Schiebe die Buchse mittig auf die 9L-Achse. Ergänze dunkle Stützen und graue Füße. Beide Enden stehen gleich weit vor. Prüfe den flachen Sitz der Füße auf den Stiften.
+
+:::
+
+[LEGO 56-60](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=56)
+
+::: {.parts}
+
+[![60485](parts/60485-71.png) 1 × 60485]{.piece}
+[![3713](parts/3713-71.png) 1 × 3713]{.piece}
+[![42003](parts/42003-72.png) 2 × 42003]{.piece}
+[![63869](parts/63869-71.png) 2 × 63869]{.piece}
+
+:::
+
+::: {.views}
+
+![19a](details/19.png){.inset}
+
+![19](steps/gyro-boy-19.png)
+
+:::
+
+:::::
+
+::::: {#step-20 .stage}
+
+::: {lang=en}
+
+## 20 · Gyro and rear motor
+
+Pin the blue beam across the upright tips. Hinge two tread links over the front pins. The angle is approximate. Leave a channel for the cables.
+
+:::
+
+::: {lang=nb}
+
+## 20 · Gyro og bakre motor
+
+Fest den blå bjelken på tvers øverst. Hekt sammen to belteledd på pinnene foran. Vinkelen er anslått. Gi plass til kablene.
+
+:::
+
+::: {lang=ru}
+
+## 20 · Гироскоп и задний мотор
+
+Закрепите синюю балку поперёк стоек. Сцепите два трака на передних штифтах. Угол примерный. Оставьте проход для кабелей.
+
+:::
+
+::: {lang=de}
+
+## 20 · Gyrosensor und hinterer Motor
+
+Stecke den blauen Balken quer auf die Stützen. Verbinde zwei Kettenglieder auf den vorderen Stiften. Der Winkel ist geschätzt. Lass Platz für Kabel.
+
+:::
+
+[LEGO 61-62](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=61)
+
+::: {.parts}
+
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![32523](parts/32523-1.png) 1 × 32523]{.piece}
+[![57518](parts/57518-0.png) 2 × 57518]{.piece}
+
+:::
+
+::: {.views}
+
+![20a](details/20.png){.inset}
+
+![20](steps/gyro-boy-20.png)
+
+:::
+
+:::::
+
+::::: {#step-21 .stage}
+
+::: {lang=en}
+
+## 21 · Gyro and rear motor
+
+Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.
+
+:::
+
+::: {lang=nb}
+
+## 21 · Gyro og bakre motor
+
+Fest hver rød vinkel på en svart T. Skyv 4L-akslingen inn utenfra med rød hylse ute og knotthjul inne. Prøv inngrepet for hånd. Stopp ved motstand. La hver innovervendte knott treffe et mellomrom i midthjulet.
+
+:::
+
+::: {lang=ru}
+
+## 21 · Гироскоп и задний мотор
+
+Соедините красные уголки с чёрными Т-балками. Вставьте оси 4L снаружи, красные муфты снаружи, шестерни внутри. Проверьте зацепление вручную. При заедании остановитесь. Направьте внутренние выступы боковых шестерён в зазоры центральной.
+
+:::
+
+::: {lang=de}
+
+## 21 · Gyrosensor und hinterer Motor
+
+Verbinde jeden roten Winkel mit einem schwarzen T. Stecke die 4L-Achsen von außen ein, mit roter Hülse außen und Knopfrad innen. Prüfe den Eingriff von Hand. Bei Widerstand anhalten. Die inneren Zapfen der Seitenräder greifen in die Lücken des mittleren Rads.
+
+:::
+
+[LEGO 63-66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=63)
+
+::: {.parts}
+
+[![60484](parts/60484-0.png) 2 × 60484]{.piece}
+[![32140](parts/32140-4.png) 2 × 32140]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![3705](parts/3705-0.png) 2 × 3705]{.piece}
+[![32072](parts/32072-0.png) 2 × 32072]{.piece}
+[![59443](parts/59443-4.png) 2 × 59443]{.piece}
+
+:::
+
+::: {.views}
+
+![21a](details/21.png){.inset}
+
+![21](steps/gyro-boy-21.png)
+
+:::
+
+:::::
+
+::::: {#step-22 .stage}
+
+::: {lang=en}
+
+## 22 · Gyro and rear motor
+
+Join both rear corners with the 3L axle and flexible link. Extend two 7L rails towards the motor. Insert the red stops from above. Check the rear socket stays accessible. Check the proposed stop holes clear the 7L touch axle. Keep the two rails parallel.
+
+:::
+
+::: {lang=nb}
+
+## 22 · Gyro og bakre motor
+
+Bind hjørnene bak sammen med 3L-akslingen og det fleksible leddet. Før to 7L-akslinger mot motoren. Trykk røde stoppere ned ovenfra. Hold kontakten bak fri. Sjekk at stopperne går klar av 7L-akslingen ved sensoren. Hold begge skinnene parallelle.
+
+:::
+
+::: {lang=ru}
+
+## 22 · Гироскоп и задний мотор
+
+Свяжите задние уголки осью 3L и гибкой муфтой. Направьте две оси 7L к мотору. Вставьте красные упоры сверху. Оставьте заднее гнездо открытым. Проверьте, что упоры не задевают ось 7L у датчика. Расположите балки параллельно.
+
+:::
+
+::: {lang=de}
+
+## 22 · Gyrosensor und hinterer Motor
+
+Verbinde die hinteren Winkel über die 3L-Achse und das flexible Gelenk. Führe zwei 7L-Achsen zum Motor. Drücke die roten Stopper von oben ein. Halte die hintere Buchse frei. Prüfe, ob die Stopper an der 7L-Achse des Tasters vorbeigehen. Halte beide Streben parallel.
+
+:::
+
+[LEGO 67-68](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=67)
+
+::: {.parts}
+
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+[![45590](parts/45590-0.png) 1 × 45590]{.piece}
+[![32014](parts/32014-0.png) 2 × 32014]{.piece}
+[![44294](parts/44294-71.png) 2 × 44294]{.piece}
+[![32013](parts/32013-0.png) 2 × 32013]{.piece}
+[![32054](parts/32054-4.png) 2 × 32054]{.piece}
+
+:::
+
+::: {.views}
+
+![22a](details/22.png){.inset}
+
+![22](steps/gyro-boy-22.png)
+
+:::
+
+:::::
+
+::::: {#step-23 .stage}
+
+::: {lang=en}
+
+## 23 · Tilted EV3 brick
+
+Pin the black T inside the first grey upright. Fit the tan pin below the long blue pin. Clip it to the red bracket and fit the 25 cm drive cable for A. Check the upper pin clears the motor.
+
+:::
+
+::: {lang=nb}
+
+## 23 · Skrå EV3-kloss
+
+Fest den svarte T-en innenfor første grå støtte. Sett den beige pinnen under den lange blå. Fest på den røde vinkelen og koble til 25 cm drivkabel for A. Kontroller at den øverste pinnen går klar av motoren.
+
+:::
+
+::: {lang=ru}
+
+## 23 · Наклонный блок EV3
+
+Закрепите чёрную Т-балку внутри первой серой стойки. Под синим штифтом поставьте бежевый. Прижмите к красному уголку и подключите к мотору кабель 25 см для A. Проверьте зазор между верхним штифтом и мотором.
+
+:::
+
+::: {lang=de}
+
+## 23 · Geneigter EV3-Stein
+
+Befestige das schwarze T innen an der ersten grauen Stütze. Setze den beigen Stift unter den langen blauen. Montiere die Stütze am roten Winkel und das 25-cm-Motorkabel für A. Prüfe den Abstand zwischen oberem Stift und Motor.
+
+:::
+
+[LEGO 69-70](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=69)
+
+::: {.parts}
+
+[![32271](parts/32271-71.png) 1 × 32271]{.piece}
+[![60484](parts/60484-0.png) 1 × 60484]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+[![3749](parts/3749-19.png) 1 × 3749]{.piece}
+[![87082](parts/87082-71.png) 1 × 87082]{.piece}
+
+:::
+
+::: {.views}
+
+![23a](details/23.png){.inset}
+
+![23](steps/gyro-boy-23.png)
+
+:::
+
+:::::
+
+::::: {#step-24 .stage}
+
+::: {lang=en}
+
+## 24 · Tilted EV3 brick
+
+Seat the blue axle end at the top of the black link. Insert the red pin one hole before the bend. Put one black pin in the first round hole and one beside the lower axle hole. Slide the tip onto the 9L axle.
+
+:::
+
+::: {lang=nb}
+
+## 24 · Skrå EV3-kloss
+
+Sett den blå akselenden øverst i det svarte leddet. Sett den røde pinnen ett hull før knekken. Sett svarte pinner i det første runde hullet og ved det nedre akselhullet. Tre spissen på 9L-akslingen.
+
+:::
+
+::: {lang=ru}
+
+## 24 · Наклонный блок EV3
+
+Вставьте синий осевой конец в верхнее отверстие чёрной тяги, красный штифт за одно отверстие до сгиба. Вставьте чёрные штифты в первое круглое отверстие и рядом с нижним осевым отверстием. Наденьте конец на ось 9L.
+
+:::
+
+::: {lang=de}
+
+## 24 · Geneigter EV3-Stein
+
+Stecke das blaue Achsende oben in die schwarze Strebe und den roten Stift ein Loch vor dem Knick ein. Setze schwarze Stifte ins erste runde Loch und neben das untere Achsloch. Schiebe die Spitze auf die 9L-Achse.
+
+:::
+
+[LEGO 71](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=71)
+
+::: {.parts}
+
+[![6629](parts/6629-0.png) 1 × 6629]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![32054](parts/32054-4.png) 1 × 32054]{.piece}
+
+:::
+
+::: {.views}
+
+![24a](details/24.png){.inset}
+
+![24](steps/gyro-boy-24.png)
+
+:::
+
+:::::
+
+::::: {#step-25 .stage}
+
+::: {lang=en}
+
+## 25 · Tilted EV3 brick
+
+Push red sleeves onto both ends of each 3L axle. Insert the pairs into the outer holes of the T. Leave the two bars parallel.
+
+:::
+
+::: {lang=nb}
+
+## 25 · Skrå EV3-kloss
+
+Trykk røde hylser på begge ender av hver 3L-aksling. Sett parene i ytterhullene på T-en. Hold stengene parallelle.
+
+:::
+
+::: {lang=ru}
+
+## 25 · Наклонный блок EV3
+
+Поставьте красные втулки с обоих концов осей 3L. Вставьте пары в крайние отверстия Т-балки. Стержни должны быть параллельны.
+
+:::
+
+::: {lang=de}
+
+## 25 · Geneigter EV3-Stein
+
+Drücke rote Hülsen auf beide Enden jeder 3L-Achse. Stecke die Paare in die äußeren Löcher des T. Halte beide Stangen parallel.
+
+:::
+
+[LEGO 72](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=72)
+
+::: {.parts}
+
+[![4519](parts/4519-71.png) 2 × 4519]{.piece}
+[![32054](parts/32054-4.png) 4 × 32054]{.piece}
+
+:::
+
+::: {.views}
+
+![25a](details/25.png){.inset}
+
+![25](steps/gyro-boy-25.png)
+
+:::
+
+:::::
+
+::::: {#step-26 .stage}
+
+::: {lang=en}
+
+## 26 · Tilted EV3 brick
+
+Fit the matching upright over both projecting bars. Check that the tips are level. Attach the second 25 cm drive cable for D. Check the upper pin reaches the outer frame.
+
+:::
+
+::: {lang=nb}
+
+## 26 · Skrå EV3-kloss
+
+Sett den andre støtten på de to stengene. Toppene skal stå like høyt. Fest den andre drivkabelen på 25 cm for D. Kontroller at den øvre pinnen når ytterrammen.
+
+:::
+
+::: {lang=ru}
+
+## 26 · Наклонный блок EV3
+
+Наденьте вторую стойку на оба стержня. Вершины на одной высоте. Подключите второй кабель привода 25 см для D. Проверьте, что верхний штифт достаёт до внешней рамы.
+
+:::
+
+::: {lang=de}
+
+## 26 · Geneigter EV3-Stein
+
+Stecke die zweite Stütze auf beide Stangen. Beide Spitzen liegen gleich hoch. Schließe das zweite 25-cm-Motorkabel für D an. Prüfe, ob der obere Stift den Außenrahmen erreicht.
+
+:::
+
+[LEGO 73-74](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=73)
+
+::: {.parts}
+
+[![32271](parts/32271-71.png) 1 × 32271]{.piece}
+[![60484](parts/60484-0.png) 1 × 60484]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+[![3749](parts/3749-19.png) 1 × 3749]{.piece}
+[![87082](parts/87082-71.png) 1 × 87082]{.piece}
+
+:::
+
+::: {.views}
+
+![26a](details/26.png){.inset}
+
+![26](steps/gyro-boy-26.png)
+
+:::
+
+:::::
+
+::::: {#step-27 .stage}
+
+::: {lang=en}
+
+## 27 · Tilted EV3 brick
+
+Add the other black link. Pin the grey forward rail to the red pivot and the white L above it. Check the two free black pins line up with the EV3 holes.
+
+:::
+
+::: {lang=nb}
+
+## 27 · Skrå EV3-kloss
+
+Monter det andre svarte leddet. Fest den grå skinnen framover på det røde leddet og den hvite L-en over. Sjekk de to svarte pinnene mot EV3-hullene.
+
+:::
+
+::: {lang=ru}
+
+## 27 · Наклонный блок EV3
+
+Добавьте второе чёрное звено. На красную ось поставьте серую балку вперёд, выше белую Г-балку. Проверьте совпадение двух чёрных штифтов с отверстиями EV3.
+
+:::
+
+::: {lang=de}
+
+## 27 · Geneigter EV3-Stein
+
+Montiere die zweite schwarze Strebe. Stecke den grauen Balken nach vorn auf das rote Gelenk und den weißen Winkel darüber. Prüfe beide freien schwarzen Stifte an den EV3-Löchern.
+
+:::
+
+[LEGO 75-77](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=75)
+
+::: {.parts}
+
+[![6629](parts/6629-0.png) 1 × 6629]{.piece}
+[![2780](parts/2780-0.png) 4 × 2780]{.piece}
+[![43093](parts/43093-1.png) 2 × 43093]{.piece}
+[![32054](parts/32054-4.png) 1 × 32054]{.piece}
+[![32271](parts/32271-71.png) 1 × 32271]{.piece}
+[![32526](parts/32526-15.png) 1 × 32526]{.piece}
+
+:::
+
+::: {.views}
+
+![27a](details/27.png){.inset}
+
+![27](steps/gyro-boy-27.png)
+
+:::
+
+:::::
+
+::::: {#step-28 .stage}
+
+::: {lang=en}
+
+## 28 · Tilted EV3 brick
+
+Fit the rechargeable pack. Plug 35 cm leads into 1 and 4. Seat the EV3 screen up, keys forward. Connect drives A and D, gyro 2 and touch 3. Keep wires off the gears.
+
+:::
+
+::: {lang=nb}
+
+## 28 · Skrå EV3-kloss
+
+Sett inn batteripakken. Koble 35 cm kabler til 1 og 4. Sett EV3 med skjermen opp og tastene fram. Koble motorene til A og D, gyro til 2 og trykksensor til 3. Hold kablene unna girene.
+
+:::
+
+::: {lang=ru}
+
+## 28 · Наклонный блок EV3
+
+Установите аккумулятор. Подключите кабели 35 см к 1 и 4. Поставьте EV3 экраном вверх, кнопками вперёд. Приводы на A и D, гироскоп на 2, датчик касания на 3. Уберите провода от шестерён.
+
+:::
+
+::: {lang=de}
+
+## 28 · Geneigter EV3-Stein
+
+Setze den Akku ein. Stecke 35-cm-Kabel in 1 und 4. Setze den EV3 mit Display oben und Tasten vorn ein. Antriebe an A und D, Gyrosensor an 2 und Taster an 3. Halte Kabel von Zahnrädern fern.
+
+:::
+
+[LEGO 78-81](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=78)
+
+::: {.parts}
+
+[![95646c01](parts/95646c01-15.png) 1 × 95646c01]{.piece}
+
+:::
+
+::: {.views}
+
+![28](steps/gyro-boy-28.png)
+
+:::
+
+:::::
+
+::::: {#step-29 .stage}
+
+::: {lang=en}
+
+## 29 · Tilted EV3 brick
+
+Insert the two black pins from outside the EV3. Close the second side with the white and grey braces. The slope is inferred. Check both pivots seat without bending the rails.
+
+:::
+
+::: {lang=nb}
+
+## 29 · Skrå EV3-kloss
+
+Sett de to svarte pinnene inn fra utsiden av EV3. Lukk siden med hvit og grå støtte. Helningen er anslått. Sjekk at begge ledd passer uten å bøye skinnene.
+
+:::
+
+::: {lang=ru}
+
+## 29 · Наклонный блок EV3
+
+Вставьте два чёрных штифта снаружи EV3. Закройте вторую сторону белой и серой опорами. Наклон оценочный. Проверьте, что шарниры входят без изгиба балок.
+
+:::
+
+::: {lang=de}
+
+## 29 · Geneigter EV3-Stein
+
+Setze beide schwarzen Stifte von außen in den EV3. Schließe die zweite Seite mit weißen und grauen Streben. Die Neigung ist geschätzt. Beide Gelenke müssen ohne Biegen passen.
+
+:::
+
+[LEGO 82-83](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=82)
+
+::: {.parts}
+
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![32271](parts/32271-71.png) 1 × 32271]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![32526](parts/32526-15.png) 1 × 32526]{.piece}
+
+:::
+
+::: {.views}
+
+![29a](details/29.png){.inset}
+
+![29](steps/gyro-boy-29.png)
+
+:::
+
+:::::
+
+::::: {#step-30 .stage}
+
+::: {lang=en}
+
+## 30 · Colour sensor arm
+
+Push black pins up through the frame. Snap the turntable together with its teeth inside and the grey fork outside. Slide it onto the two motor pins on the side of port 1.
+
+:::
+
+::: {lang=nb}
+
+## 30 · Arm med fargesensor
+
+Trykk svarte pinner opp gjennom rammen. Klikk dreieskiven sammen med tennene inn og den grå gaffelen ut. Skyv rammen på motorpinnene ved port 1.
+
+:::
+
+::: {lang=ru}
+
+## 30 · Рука с датчиком цвета
+
+Вставьте чёрные штифты снизу в раму. Защёлкните поворотный узел зубьями внутрь и серой вилкой наружу. Наденьте раму на штифты мотора со стороны порта 1.
+
+:::
+
+::: {lang=de}
+
+## 30 · Arm mit Farbsensor
+
+Drücke schwarze Stifte von unten durch den Rahmen. Raste den Drehkranz mit Zähnen innen und grauer Gabel außen ein. Schiebe den Rahmen neben Anschluss 1 auf die Motorstifte.
+
+:::
+
+[LEGO 84-85](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=84)
+
+::: {.parts}
+
+[![64179](parts/64179-71.png) 1 × 64179]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![32054](parts/32054-4.png) 1 × 32054]{.piece}
+[![99010](parts/99010-0.png) 1 × 99010]{.piece}
+[![99009](parts/99009-71.png) 1 × 99009]{.piece}
+[![6558](parts/6558-1.png) 2 × 6558]{.piece}
+
+:::
+
+::: {.views}
+
+![30a](details/30.png){.inset}
+
+![30](steps/gyro-boy-30.png)
+
+:::
+
+:::::
+
+::::: {#step-31 .stage}
+
+::: {lang=en}
+
+## 31 · Colour sensor arm
+
+Slide the red 2L axle and black connector into the centre. Add the third long blue pin and the first 5L beam. The red sleeve points down and back.
+
+:::
+
+::: {lang=nb}
+
+## 31 · Arm med fargesensor
+
+Før den røde 2L-akslingen og den svarte koblingen inn i midten. Sett på tredje lange blå pinne og første 5L-bjelke. Den røde hylsen peker ned og bakover.
+
+:::
+
+::: {lang=ru}
+
+## 31 · Рука с датчиком цвета
+
+Вставьте в центр красную ось 2L с чёрным соединителем. Добавьте третий длинный синий штифт и первую балку 5L. Красная муфта смотрит вниз и назад.
+
+:::
+
+::: {lang=de}
+
+## 31 · Arm mit Farbsensor
+
+Schiebe die rote 2L-Achse mit schwarzem Verbinder mittig ein. Ergänze den dritten langen blauen Stift und den ersten 5L-Balken. Die rote Hülse zeigt schräg nach hinten unten.
+
+:::
+
+[LEGO 86-87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=86)
+
+::: {.parts}
+
+[![32062](parts/32062-4.png) 1 × 32062]{.piece}
+[![32013](parts/32013-0.png) 1 × 32013]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+[![32316](parts/32316-71.png) 1 × 32316]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![59443](parts/59443-4.png) 1 × 59443]{.piece}
+
+:::
+
+::: {.views}
+
+![31a](details/31.png){.inset}
+
+![31](steps/gyro-boy-31.png)
+
+:::
+
+:::::
+
+::::: {#step-32 .stage}
+
+::: {lang=en}
+
+## 32 · Colour sensor arm
+
+Put a blue axle pin through the end hole of the white arm. Press on the second 5L beam. Check the two grey beams are parallel.
+
+:::
+
+::: {lang=nb}
+
+## 32 · Arm med fargesensor
+
+Sett en blå akselpinne i endehullet på den hvite armen. Trykk på den andre 5L-bjelken. De to grå bjelkene skal være parallelle.
+
+:::
+
+::: {lang=ru}
+
+## 32 · Рука с датчиком цвета
+
+Вставьте синюю полуось в крайнее отверстие белой руки. Прижмите вторую балку 5L. Серые балки должны быть параллельны.
+
+:::
+
+::: {lang=de}
+
+## 32 · Arm mit Farbsensor
+
+Stecke einen blauen Achsstift ins Endloch des weißen Arms. Drücke den zweiten 5L-Balken auf. Beide grauen Balken verlaufen parallel.
+
+:::
+
+[LEGO 88](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=88)
+
+::: {.parts}
+
+[![32348](parts/32348-15.png) 1 × 32348]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![32316](parts/32316-71.png) 1 × 32316]{.piece}
+
+:::
+
+::: {.views}
+
+![32a](details/32.png){.inset}
+
+![32](steps/gyro-boy-32.png)
+
+:::
+
+:::::
+
+::::: {#step-33 .stage}
+
+::: {lang=en}
+
+## 33 · Colour sensor arm
+
+Make a separate elbow. Insert blue and black pins in holes 1 and 3 of the long black leg. Press the grey four-pin block on from inside.
+
+:::
+
+::: {lang=nb}
+
+## 33 · Arm med fargesensor
+
+Bygg albuen separat. Sett blå og svart pinne i hull 1 og 3 på den lange svarte siden. Trykk den grå klossen med fire pinner på fra innsiden.
+
+:::
+
+::: {lang=ru}
+
+## 33 · Рука с датчиком цвета
+
+Отдельно соберите локоть. Вставьте синий и чёрный штифты в отверстия 1 и 3 длинной стороны угловой балки. Прижмите серый блок с четырьмя штифтами изнутри.
+
+:::
+
+::: {lang=de}
+
+## 33 · Arm mit Farbsensor
+
+Baue den Ellbogen separat. Setze den blauen und schwarzen Stift in Loch 1 und 3 des langen Schenkels. Drücke den grauen Vierstiftblock von innen auf.
+
+:::
+
+[LEGO 89-90](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=89)
+
+::: {.parts}
+
+[![6629](parts/6629-0.png) 1 × 6629]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![48989](parts/48989-71.png) 1 × 48989]{.piece}
+
+:::
+
+::: {.views}
+
+![33a](details/33.png){.inset}
+
+![33](steps/gyro-boy-33.png)
+
+:::
+
+:::::
+
+::::: {#step-34 .stage}
+
+::: {lang=en}
+
+## 34 · Colour sensor arm
+
+Pin the wrist blocks along the short leg. Insert the 3L axle from the front. Clip the tread link across the long leg. Check the proposed offset against p. 94. The lower axle passes through the round hole of the short black beam between the fork arms.
+
+:::
+
+::: {lang=nb}
+
+## 34 · Arm med fargesensor
+
+Fest håndleddsblokkene langs kortsiden. Skyv 3L-akslingen inn forfra. Fest belteleddet på langsiden. Sjekk plasseringen mot s. 94. Den nedre akslingen går gjennom det runde hullet i den korte svarte bjelken mellom gaffelarmene.
+
+:::
+
+::: {lang=ru}
+
+## 34 · Рука с датчиком цвета
+
+Закрепите блоки запястья вдоль короткой стороны. Вставьте ось 3L спереди. Прижмите трак к длинной стороне. Сверьте предложенное смещение со стр. 94. Нижняя ось проходит через круглое отверстие короткой чёрной балки между зубцами вилки.
+
+:::
+
+::: {lang=de}
+
+## 34 · Arm mit Farbsensor
+
+Stecke die Handgelenkblöcke am kurzen Schenkel fest. Schiebe die 3L-Achse von vorn ein. Klemme das Kettenglied quer auf den langen Schenkel. Prüfe den Versatz auf S. 94. Die untere Achse geht durch das runde Loch des kurzen schwarzen Balkens zwischen den Gabelarmen.
+
+:::
+
+[LEGO 91-94](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=91)
+
+::: {.parts}
+
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![41678](parts/41678-0.png) 1 × 41678]{.piece}
+[![42003](parts/42003-72.png) 1 × 42003]{.piece}
+[![60483](parts/60483-0.png) 1 × 60483]{.piece}
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+[![57518](parts/57518-0.png) 1 × 57518]{.piece}
+
+:::
+
+::: {.views}
+
+![34a](details/34.png){.inset}
+
+![34](steps/gyro-boy-34.png)
+
+:::
+
+:::::
+
+::::: {#step-35 .stage}
+
+::: {lang=en}
+
+## 35 · Colour sensor arm
+
+With the lens forward, put the black pin in the rear hole, the blue axle end in the centre and the grey eye in front. Seat the black fork on both pins. Pass the upper 3L axle through the fork and short black beam into the grey block. Keep the eye free.
+
+:::
+
+::: {lang=nb}
+
+## 35 · Arm med fargesensor
+
+Med linsen frem setter du den svarte pinnen bak, den blå akselenden i midten og det grå øyet foran. Fest den svarte gaffelen på begge pinnene. Før den øvre 3L-akslingen gjennom gaffel og kort svart bjelke inn i den grå klossen. La øyet stå fritt.
+
+:::
+
+::: {lang=ru}
+
+## 35 · Рука с датчиком цвета
+
+Направьте линзу вперёд. Вставьте чёрный штифт сзади, синий осевой конец по центру, серую проушину спереди. Наденьте чёрную вилку на оба штифта. Введите верхнюю ось 3L через вилку и короткую чёрную балку в серый блок. Оставьте проушину свободной.
+
+:::
+
+::: {lang=de}
+
+## 35 · Arm mit Farbsensor
+
+Richte die Linse nach vorn. Setze hinten den schwarzen Stift ein, mittig das blaue Achsende und vorn die graue Öse. Drücke die schwarze Gabel auf beide Stifte. Schiebe die obere 3L-Achse durch Gabel und kurzen schwarzen Balken in den grauen Block. Lass die Öse frei.
+
+:::
+
+[LEGO 95-96](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=95)
+
+::: {.parts}
+
+[![95650](parts/95650-15.png) 1 × 95650]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![87082](parts/87082-71.png) 1 × 87082]{.piece}
+[![41678](parts/41678-0.png) 1 × 41678]{.piece}
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+
+:::
+
+::: {.views}
+
+![35a](details/35.png){.inset}
+
+![35](steps/gyro-boy-35.png)
+
+:::
+
+:::::
+
+::::: {#step-36 .stage}
+
+::: {lang=en}
+
+## 36 · Colour sensor arm
+
+Lower the corner hole of panel 1 over the grey pin. The other two holes in the row point towards the lens. Clip the elbow under the white beam. Route the lead from port 1 behind it, clear of the wheel.
+
+:::
+
+::: {lang=nb}
+
+## 36 · Arm med fargesensor
+
+Senk hjørnehullet i panel 1 ned over den grå pinnen. De to andre hullene i raden peker mot linsen. Fest albuen under den hvite bjelken. Før kabelen fra port 1 bak den, klar av hjulet.
+
+:::
+
+::: {lang=ru}
+
+## 36 · Рука с датчиком цвета
+
+Наденьте панель 1 угловым отверстием на серый штифт. Остальные два отверстия в ряду направьте к линзе. Защёлкните локоть под белой балкой. Кабель от порта 1 проложите за ней, подальше от колеса.
+
+:::
+
+::: {lang=de}
+
+## 36 · Arm mit Farbsensor
+
+Setze die Eckbohrung von Verkleidung 1 auf den grauen Stift. Die beiden anderen Löcher der Reihe zeigen zur Linse. Klemme den Ellbogen unter den weißen Balken. Führe das Kabel von Anschluss 1 hinter dem Balken am Rad vorbei.
+
+:::
+
+[LEGO 97-99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=97)
+
+::: {.parts}
+
+[![87080](parts/87080-0.png) 1 × 87080]{.piece}
+
+:::
+
+::: {.views}
+
+![36a](details/36.png){.inset}
+
+![36](steps/gyro-boy-36.png)
+
+:::
+
+:::::
+
+::::: {#step-37 .stage}
+
+::: {lang=en}
+
+## 37 · Ultrasonic arm and stand
+
+Mirror the shoulder frame on the port 4 side. Push the two pins up, clip on the turntable and insert the red stop at the rear. Check that the grey fork faces out.
+
+:::
+
+::: {lang=nb}
+
+## 37 · Ultralydarm og stativ
+
+Speil skulderrammen ved port 4. Skyv pinnene opp, fest dreieskiven og sett den røde stopperen bak. Den grå gaffelen skal vende ut.
+
+:::
+
+::: {lang=ru}
+
+## 37 · Ультразвуковой датчик и подставка
+
+Соберите раму плеча зеркально у порта 4. Вставьте два штифта снизу, защёлкните поворотный узел и добавьте красный упор сзади. Серая вилка смотрит наружу.
+
+:::
+
+::: {lang=de}
+
+## 37 · Ultraschallarm und Ständer
+
+Spiegle den Schulterrahmen an Anschluss 4. Drücke beide Stifte hoch, setze den Drehkranz auf und stecke den roten Stopper hinten ein. Die graue Gabel zeigt nach außen.
+
+:::
+
+[LEGO 100-101](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=100)
+
+::: {.parts}
+
+[![64179](parts/64179-71.png) 1 × 64179]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![32054](parts/32054-4.png) 1 × 32054]{.piece}
+[![99010](parts/99010-0.png) 1 × 99010]{.piece}
+[![99009](parts/99009-71.png) 1 × 99009]{.piece}
+[![6558](parts/6558-1.png) 2 × 6558]{.piece}
+
+:::
+
+::: {.views}
+
+![37a](details/37.png){.inset}
+
+![37](steps/gyro-boy-37.png)
+
+:::
+
+:::::
+
+::::: {#step-38 .stage}
+
+::: {lang=en}
+
+## 38 · Ultrasonic arm and stand
+
+Insert the second central 2L axle with its black block. Pin the grey beam and red sleeve to the fork. Align both sleeves at rest.
+
+:::
+
+::: {lang=nb}
+
+## 38 · Ultralydarm og stativ
+
+Sett den andre 2L-akslingen med svart kloss i midten. Fest grå bjelke og rød hylse på gaffelen. Begge hylsene skal ha samme vinkel i ro.
+
+:::
+
+::: {lang=ru}
+
+## 38 · Ультразвуковой датчик и подставка
+
+Вставьте вторую ось 2L с чёрным блоком в центр. Установите серую балку и красную муфту на вилку. В покое углы муфт совпадают.
+
+:::
+
+::: {lang=de}
+
+## 38 · Ultraschallarm und Ständer
+
+Setze die zweite 2L-Achse mit schwarzem Block mittig ein. Befestige den grauen Balken und die rote Hülse an der Gabel. Richte beide Hülsen im Ruhezustand gleich aus.
+
+:::
+
+[LEGO 102-103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=102)
+
+::: {.parts}
+
+[![32062](parts/32062-4.png) 1 × 32062]{.piece}
+[![32013](parts/32013-0.png) 1 × 32013]{.piece}
+[![6558](parts/6558-1.png) 1 × 6558]{.piece}
+[![32316](parts/32316-71.png) 1 × 32316]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![59443](parts/59443-4.png) 1 × 59443]{.piece}
+
+:::
+
+::: {.views}
+
+![38a](details/38.png){.inset}
+
+![38](steps/gyro-boy-38.png)
+
+:::
+
+:::::
+
+::::: {#step-39 .stage}
+
+::: {lang=en}
+
+## 39 · Ultrasonic arm and stand
+
+Insert the blue pin through the white beam end. Seat the other grey 5L beam on the projecting pins. Check that both white arms reach equally far.
+
+:::
+
+::: {lang=nb}
+
+## 39 · Ultralydarm og stativ
+
+Sett den blå pinnen i enden på den hvite bjelken. Press den andre grå 5L-bjelken på pinnene. De hvite armene skal rekke like langt ut.
+
+:::
+
+::: {lang=ru}
+
+## 39 · Ультразвуковой датчик и подставка
+
+Вставьте синий штифт в конец белой балки. Прижмите вторую серую балку 5L к выступающим штифтам. Белые руки выступают одинаково.
+
+:::
+
+::: {lang=de}
+
+## 39 · Ultraschallarm und Ständer
+
+Stecke den blauen Stift ins Ende des weißen Balkens. Drücke den zweiten grauen 5L-Balken auf die Stifte. Beide weißen Arme ragen gleich weit heraus.
+
+:::
+
+[LEGO 104](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=104)
+
+::: {.parts}
+
+[![32348](parts/32348-15.png) 1 × 32348]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![32316](parts/32316-71.png) 1 × 32316]{.piece}
+
+:::
+
+::: {.views}
+
+![39a](details/39.png){.inset}
+
+![39](steps/gyro-boy-39.png)
+
+:::
+
+:::::
+
+::::: {#step-40 .stage}
+
+::: {lang=en}
+
+## 40 · Ultrasonic arm and stand
+
+Start the other elbow separately. Mirror the two pins in holes 1 and 3. Press the grey block on the inner face of the long leg.
+
+:::
+
+::: {lang=nb}
+
+## 40 · Ultralydarm og stativ
+
+Bygg den andre albuen separat. Speil pinnene i hull 1 og 3. Trykk den grå klossen på innsiden av langsiden.
+
+:::
+
+::: {lang=ru}
+
+## 40 · Ультразвуковой датчик и подставка
+
+Отдельно соберите второй локоть. Поставьте штифты зеркально в отверстия 1 и 3. Прижмите серый блок изнутри к длинной стороне.
+
+:::
+
+::: {lang=de}
+
+## 40 · Ultraschallarm und Ständer
+
+Baue den zweiten Ellbogen separat. Spiegle die Stifte in Loch 1 und 3. Drücke den grauen Block innen auf den langen Schenkel.
+
+:::
+
+[LEGO 105-106](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=105)
+
+::: {.parts}
+
+[![6629](parts/6629-0.png) 1 × 6629]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![48989](parts/48989-71.png) 1 × 48989]{.piece}
+
+:::
+
+::: {.views}
+
+![40a](details/40.png){.inset}
+
+![40](steps/gyro-boy-40.png)
+
+:::
+
+:::::
+
+::::: {#step-41 .stage}
+
+::: {lang=en}
+
+## 41 · Ultrasonic arm and stand
+
+Fit the blue pin at the bend and two black pins beside it. Mount the fork, 3L axle and tread link. Check the inferred fork orientation against p. 110. Put the round hole of the short black beam between the fork arms.
+
+:::
+
+::: {lang=nb}
+
+## 41 · Ultralydarm og stativ
+
+Sett blå pinne i knekken og to svarte ved siden av. Monter gaffel, 3L-aksling og belteledd. Sjekk antatt gaffelretning på s. 110. Plasser det runde hullet i den korte svarte bjelken mellom gaffelarmene.
+
+:::
+
+::: {lang=ru}
+
+## 41 · Ультразвуковой датчик и подставка
+
+Вставьте синий штифт в сгиб и рядом два чёрных. Добавьте вилку, ось 3L и трак. Уточните положение вилки по стр. 110. Поместите круглое отверстие короткой чёрной балки между зубцами вилки.
+
+:::
+
+::: {lang=de}
+
+## 41 · Ultraschallarm und Ständer
+
+Stecke den blauen Stift in den Knick und zwei schwarze daneben. Montiere Gabel, 3L-Achse und Kettenglied. Prüfe die vermutete Gabelstellung auf S. 110. Setze das runde Loch des kurzen schwarzen Balkens zwischen die Gabelarme.
+
+:::
+
+[LEGO 107-110](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=107)
+
+::: {.parts}
+
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 2 × 2780]{.piece}
+[![41678](parts/41678-0.png) 1 × 41678]{.piece}
+[![42003](parts/42003-72.png) 1 × 42003]{.piece}
+[![60483](parts/60483-0.png) 1 × 60483]{.piece}
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+[![57518](parts/57518-0.png) 1 × 57518]{.piece}
+
+:::
+
+::: {.views}
+
+![41a](details/41.png){.inset}
+
+![41](steps/gyro-boy-41.png)
+
+:::
+
+:::::
+
+::::: {#step-42 .stage}
+
+::: {lang=en}
+
+## 42 · Ultrasonic arm and stand
+
+Place the black pin at the rear, blue axle end in the centre and grey eye in front. Seat the fork and slide the upper 3L axle through the fork and black beam into the grey block. Stack the two transducers vertically.
+
+:::
+
+::: {lang=nb}
+
+## 42 · Ultralydarm og stativ
+
+Sett svart pinne bak, blå akselende i midten og grått øye foran. Fest gaffelen og før øvre 3L-aksling gjennom gaffelen og den svarte bjelken inn i den grå klossen. Sett lydhodene over hverandre.
+
+:::
+
+::: {lang=ru}
+
+## 42 · Ультразвуковой датчик и подставка
+
+Вставьте чёрный штифт сзади, синий осевой конец по центру, серую проушину спереди. Наденьте вилку и вставьте верхнюю ось 3L через вилку и чёрную балку в серый блок. Разверните датчик преобразователями один над другим.
+
+:::
+
+::: {lang=de}
+
+## 42 · Ultraschallarm und Ständer
+
+Setze hinten den schwarzen Stift ein, mittig das blaue Achsende und vorn die graue Öse. Setze die Gabel auf und schiebe die obere 3L-Achse durch Gabel und schwarzen Balken in den grauen Block. Richte die Schallköpfe übereinander aus.
+
+:::
+
+[LEGO 111-112](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=111)
+
+::: {.parts}
+
+[![95652](parts/95652-15.png) 1 × 95652]{.piece}
+[![43093](parts/43093-1.png) 1 × 43093]{.piece}
+[![2780](parts/2780-0.png) 1 × 2780]{.piece}
+[![87082](parts/87082-71.png) 1 × 87082]{.piece}
+[![41678](parts/41678-0.png) 1 × 41678]{.piece}
+[![4519](parts/4519-71.png) 1 × 4519]{.piece}
+
+:::
+
+::: {.views}
+
+![42a](details/42.png){.inset}
+
+![42](steps/gyro-boy-42.png)
+
+:::
+
+:::::
+
+::::: {#step-43 .stage}
+
+::: {lang=en}
+
+## 43 · Ultrasonic arm and stand
+
+Fit panel 2 by its corner hole, with the row pointing towards the transducers. Clip the elbow under the white beam. Connect port 4 to the sensor and C to the medium motor with the 50 cm lead. Support the robot and slide the stand under the touch sensor as on p. 119.
+
+:::
+
+::: {lang=nb}
+
+## 43 · Ultralydarm og stativ
+
+Sett hjørnehullet på panel 2 over pinnen med hullraden mot ultralydhodene. Fest albuen under den hvite bjelken. Koble port 4 til sensoren og C til den mellomstore motoren med 50 cm-kabelen. Støtt roboten og skyv stativet under trykksensoren som på s. 119.
+
+:::
+
+::: {lang=ru}
+
+## 43 · Ультразвуковой датчик и подставка
+
+Наденьте панель 2 угловым отверстием на штифт, направьте ряд отверстий к излучателям. Закрепите локоть под белой балкой. Соедините порт 4 с датчиком, а C со средним мотором кабелем 50 см. Придерживая робота, подведите подставку под датчик касания, как на стр. 119.
+
+:::
+
+::: {lang=de}
+
+## 43 · Ultraschallarm und Ständer
+
+Setze Verkleidung 2 mit dem Eckloch auf den Stift. Die Lochreihe zeigt zu den Schallwandlern. Klemme den Ellbogen unter den weißen Balken. Verbinde Anschluss 4 mit dem Sensor und C über das 50-cm-Kabel mit dem mittleren Motor. Stütze den Roboter und schiebe den Ständer wie auf S. 119 unter den Taster.
+
+:::
+
+[LEGO 113-119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=113)
+
+::: {.parts}
+
+[![87086](parts/87086-0.png) 1 × 87086]{.piece}
+
+:::
+
+::: {.views}
+
+![43a](details/43.png){.inset}
+
+![43](steps/gyro-boy-43.png)
+
+:::
+
+:::::

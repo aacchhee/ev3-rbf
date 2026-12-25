@@ -34,5 +34,59 @@
     "finding": "solid-plastic",
     "placements": [36, 29],
     "reason": "The proposed 48989 pegs seat coaxially in the two transverse eyes of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [108, 119],
+    "reason": "LEGO Education Gyro Boy pp. 42 and 46, printed steps 23 and 25. The axle half of blue 43093 fits the open cross socket at local X = -20 LDU in red 32054. The pin-core test spans this socket."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [109, 120],
+    "reason": "LEGO Education Gyro Boy pp. 42 and 46, printed steps 23 and 25. The axle half of blue 43093 fits the open cross socket at local X = -20 LDU in red 32054. The pin-core test spans this socket."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [116, 121],
+    "reason": "LEGO Education Gyro Boy pp. 44 and 46, printed steps 24 and 25. The axle half of blue 43093 fits the open cross socket at local X = -20 LDU in red 32054. The pin-core test spans this socket."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [117, 122],
+    "reason": "LEGO Education Gyro Boy pp. 44 and 46, printed steps 24 and 25. The axle half of blue 43093 fits the open cross socket at local X = -20 LDU in red 32054. The pin-core test spans this socket."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [183, 182],
+    "reason": "Gyro Boy p. 72, step 48, left end of the front 3L cross axle. The axle seats in the open 32054 bush at local X = -20 LDU. The pin-core test includes the hollow bush."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [184, 182],
+    "reason": "Gyro Boy p. 72, step 48, right end of the front 3L cross axle. The axle seats in the open 32054 bush at local X = -20 LDU. The pin-core test includes the hollow bush."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [186, 185],
+    "reason": "Gyro Boy p. 72, step 48, left end of the rear 3L cross axle. The axle seats in the open 32054 bush at local X = -20 LDU. The pin-core test includes the hollow bush."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [187, 185],
+    "reason": "Gyro Boy p. 72, step 48, right end of the rear 3L cross axle. The axle seats in the open 32054 bush at local X = -20 LDU. The pin-core test includes the hollow bush."
+  },
+  {
+    "model": "gyro-boy/model.ldr",
+    "finding": "overlap",
+    "placements": [161, 166],
+    "reason": "Gyro Boy p. 67, step 44, insets 1–2. The 45590 mesh ends at world X = 10 LDU where the inward 32014 sleeve begins. The axial primitives of 45590 extend to X = 30 LDU, beyond its physical surfaces."
   }
 ]

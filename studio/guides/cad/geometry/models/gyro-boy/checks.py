@@ -12,6 +12,27 @@ def verify(path):
     if [p.stage for p in m.parts(6558)] != (
             [2]*8 + [4,9,12] + [13]*4 + [23,26,30,30,31,37,37,38]):
         raise ValueError("blue long pin inventory")
+    for side, stage in ((-1, 8), (1, 11)):
+        motor = m.one(95658, stage-1)
+        rim = m.one(56908, stage)
+        discs = m.parts("4185a", stage)
+        pins = m.parts(2780, stage)
+        axle = m.one(55013, stage)
+        close("drive axle", axle.x, side*X)
+        close("axle centre", axle.p, motor.at(x=2.1*side))
+        close("rim centre", rim.p, motor.at(x=3.5*side))
+        match("hub sockets", [p.at(x=.5) for p in pins],
+              [motor.at(x=side,y=i) for i in (-1,1)])
+        match("disc centres", [disc.p for disc in discs],
+              [motor.at(x=side*d) for d in (1.75,2.25)])
+        for disc in discs:
+            match("opposite disc holes", [disc.at(y=i) for i in (-1,1)],
+                  [p.p + (disc.p.x-p.p.x)*X for p in pins])
+    gyro = m.one(99380)
+    close("gyro arrow axis", gyro.y, X)
+    close("gyro socket", gyro.z, -Y)
+    match("gyro tab holes", [gyro.at(z=i) for i in (-1,1)],
+          [p.at(x=1) for p in m.parts(32054, 15)])
     tie = m.one(32525, 16)
     match("tie holes", [p.at(x=-.5) for p in m.parts(2780, 14, 15)],
           [tie.at(z=i) for i in (-2,2)])
@@ -94,5 +115,6 @@ def verify(path):
         panel, eye = m.one(87080 if s > 0 else 87086), m.one(87082, arm+5)
         sensor = m.one(95650 if s > 0 else 95652)
         close("sensor mount", sensor.at(z=-1), eye.at(x=1))
-        close("panel pin", panel.at(-s,-2,0), eye.at(x=-1))
+        close("panel corner", panel.at(-s,0,0), eye.at(x=-1))
+        close("panel row points forward", panel.y, sensor.z)
         parallel("panel bore", panel.z, eye.x)

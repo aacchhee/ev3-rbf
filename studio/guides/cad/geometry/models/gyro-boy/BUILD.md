@@ -70,11 +70,11 @@ Start with a large motor. Pin the black 3L beam outside the lug, then link the s
 
 ### 8
 
-Thread the sprocket and tyre with rim onto the stop axle. Pin the two discs together at opposite holes. Slide them on and insert the axle into the hub. Check the wheel clears the case.
+Seat the sprocket against the stop, then add the tyre and rim. Pin the two thin discs through opposite holes on the horizontal diameter. Point both projecting pins inwards. Guide them into the red hub as the axle enters its centre.
 
 [LEGO pp. 24-27](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=24) · 1 × dark grey `55013` · 1 × black `57519` · 1 × grey `56908` · 1 × black `41897` · 2 × dark grey `4185a` · 2 × black `2780`
 
-![Thread the sprocket and tyre with rim onto the stop axle. Pin the two discs together at opposite holes. Slide them on and insert the axle into the hub. Check the wheel clears the case.](steps/gyro-boy-08.png)
+![Seat the sprocket against the stop, then add the tyre and rim. Pin the two thin discs through opposite holes on the horizontal diameter. Point both projecting pins inwards. Guide them into the red hub as the axle enters its centre.](steps/gyro-boy-08.png)
 
 ### 9
 
@@ -94,11 +94,11 @@ Mirror the motor lugs. Fit the tan pin first and the red bracket last. The black
 
 ### 11
 
-Build the second wheel from the stop outwards in the same order. Press the inner discs against the second hub. Match the axle depth to stage 8.
+Repeat the wheel stack from stage 8. Line up the two horizontal pins with the second red hub before seating the axle. Check the clearance at both motor cases.
 
 [LEGO pp. 34-37](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=34) · 1 × dark grey `55013` · 1 × black `57519` · 1 × grey `56908` · 1 × black `41897` · 2 × dark grey `4185a` · 2 × black `2780`
 
-![Build the second wheel from the stop outwards in the same order. Press the inner discs against the second hub. Match the axle depth to stage 8.](steps/gyro-boy-11.png)
+![Repeat the wheel stack from stage 8. Line up the two horizontal pins with the second red hub before seating the axle. Check the clearance at both motor cases.](steps/gyro-boy-11.png)
 
 ### 12
 
@@ -300,11 +300,11 @@ With the lens forward, put the black pin in the rear hole, the blue axle end in 
 
 ### 36
 
-Seat panel 1 from above. Clip the elbow under the white beam and route the lead from 1 behind it. Check the estimated panel angle. The lens and wheel must stay clear.
+Lower the corner hole of panel 1 over the grey pin. The other two holes in the row point towards the lens. Clip the elbow under the white beam. Route the lead from port 1 behind it, clear of the wheel.
 
 [LEGO pp. 97-99](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=97) · 1 × black `87080`
 
-![Seat panel 1 from above. Clip the elbow under the white beam and route the lead from 1 behind it. Check the estimated panel angle. The lens and wheel must stay clear.](steps/gyro-boy-36.png)
+![Lower the corner hole of panel 1 over the grey pin. The other two holes in the row point towards the lens. Clip the elbow under the white beam. Route the lead from port 1 behind it, clear of the wheel.](steps/gyro-boy-36.png)
 
 ## Ultrasonic arm and stand
 
@@ -358,8 +358,8 @@ Place the black pin at the rear, blue axle end in the centre and grey eye in fro
 
 ### 43
 
-Fit panel 2 from above and clip the elbow under the white beam. Connect 4 to the sensor and C to the medium motor with 50 cm. Check cable slack and wrist clearance. Support the robot and slide the stand under the touch sensor as on p. 119.
+Fit panel 2 by its corner hole, with the row pointing towards the transducers. Clip the elbow under the white beam. Connect port 4 to the sensor and C to the medium motor with the 50 cm lead. Support the robot and slide the stand under the touch sensor as on p. 119.
 
 [LEGO pp. 113-119](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=113) · 1 × black `87086`
 
-![Fit panel 2 from above and clip the elbow under the white beam. Connect 4 to the sensor and C to the medium motor with 50 cm. Check cable slack and wrist clearance. Support the robot and slide the stand under the touch sensor as on p. 119.](steps/gyro-boy-43.png)
+![Fit panel 2 by its corner hole, with the row pointing towards the transducers. Clip the elbow under the white beam. Connect port 4 to the sensor and C to the medium motor with the 50 cm lead. Support the robot and slide the stand under the touch sensor as on p. 119.](steps/gyro-boy-43.png)

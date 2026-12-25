@@ -84,8 +84,10 @@ def drive(b):
             b.wheel(pid, colour, (s*6.5, 0, 0), side)
         for distance in (4.75, 5.25):
             b.wheel("4185a", DARK, (s*distance, 0, 0), side)
-        for y in (-1, 1):
-            b.pin((s*5.5, y, 0))
+        # Steps 7 and 17 put the opposed pins on the horizontal diameter.
+        # Their collars rest against the motor hub, inside both half discs.
+        for z in (-1, 1):
+            b.pin((s*4.5, 0, z), -side)
         b.stage(start+2, [.57, -1, .42], 7)
         for x, z in ((2, 5), (3, 5), (4, 5), (3, 1)):
             b.pin((s*x, -10.5, z), Y)
@@ -285,5 +287,7 @@ def arms(b):
         b.part(41678, BLACK, hand-.5*front-down+outward, front, -down*s)
         b.axle(3, hand-front-down+outward, front)
         b.stage(first+6, eye, 7 if s > 0 else 1)
-        b.part(87080 if s > 0 else 87086, BLACK, elbow+front+outward-3*down,
+        # The source arrow passes through the corner of the row of three.
+        # The other two holes extend forward from the grey eye.
+        b.part(87080 if s > 0 else 87086, BLACK, hand+front+outward-2*down,
                outward*s, -front)
