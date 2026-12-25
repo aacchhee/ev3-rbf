@@ -2,17 +2,20 @@
 
 from hashlib import sha256
 from importlib.metadata import distribution
+from io import BytesIO
 import json
 import os
 import re
 from pathlib import Path
 import shutil
+from urllib.request import urlopen
 from zipfile import ZipFile, ZIP_DEFLATED
 
 from quarto_build import BUILD, ROOT, SOURCE, render
 
 PROJECT = BUILD / "quarto"
 SITE = PROJECT / "_site"
+CTM = "https://erasmus-ctm.github.io/ctm-assessment/ctm-assessment.zip"
 
 
 def setup():
@@ -76,12 +79,22 @@ def vendor():
     runtime.mkdir(exist_ok=True, parents=True)
     for name in ("pyodide.js", "pyodide.mjs", "pyodide.asm.js", "pyodide.asm.wasm", "pyodide-lock.json", "python_stdlib.zip"):
         shutil.copyfile(modules / "pyodide" / name, runtime / name)
-    # Use CTM's isolation worker without loading a second Python editor.
-    libs = PROJECT / "_extensions/ctm-libs"
-    shutil.copyfile(libs / "runtime/coi-serviceworker.js", SITE / "coi-serviceworker.js")
-    shutil.copyfile(libs / "LICENSES/coi-serviceworker-MIT.txt", SITE / "coi-MIT.txt")
-    shutil.copyfile(PROJECT / "LICENSE", SITE / "ctm-LICENSE.txt")
-    shutil.copyfile(PROJECT / "resolved-repos.json", SITE / "ctm-sources.json")
+
+
+def vendor_ctm():
+    with urlopen(CTM, timeout=90) as response:
+        archive = response.read()
+    with ZipFile(BytesIO(archive)) as bundle:
+        libs = "_extensions/ctm-libs/"
+        assets = {
+            "coi-serviceworker.js": libs + "runtime/coi-serviceworker.js",
+            "coi-MIT.txt": libs + "LICENSES/coi-serviceworker-MIT.txt",
+            "ctm-LICENSE.txt": "LICENSE",
+            "ctm-sources.json": "resolved-repos.json",
+        }
+        for name, source in assets.items():
+            (SITE / name).write_bytes(bundle.read(source))
+    print(f"CTM Assessment archive SHA-256: {sha256(archive).hexdigest()}")
 
 
 def offline():
@@ -117,4 +130,5 @@ if __name__ == "__main__":
     setup()
     web_editor()
     vendor()
+    vendor_ctm()
     offline()
