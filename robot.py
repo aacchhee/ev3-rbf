@@ -8,6 +8,7 @@ import ev3_dc as ev
 
 from logic import (Assign, Block, Compare, Expr, Log, Logic, Marker, SAMPLE_TRIES, SampleGroup,
                    command, condition_sensors, record)
+from loop_timing import advice
 from methods import brick_method
 from motion import Drive as _Drive, Guard, motor_travel
 from outcomes import (FAULT_MS, GLOBAL_BYTES, MAGIC, MOTION_LIMIT, SENSOR_LIMIT, SUCCESS_MS,
@@ -124,6 +125,24 @@ class Robot(PanelCommands):
             raise ValueError(f"limit of {MAX_STEPS} steps reached. Python loops record copies.")
         self._actions.append(action)
 
+    def _takes_time(self, step):
+        """Does this command record an unconditional blocking action?"""
+        depth = 0
+        for action in self._actions[step-1:]:
+            if isinstance(action, Block):
+                depth += 1
+            elif isinstance(action, Marker) and action.kind == "end":
+                depth -= 1
+            elif not depth:
+                if isinstance(action, (_Wait, _Beep)):
+                    return True
+                # The deadline alone proves nothing for a guarded move or
+                # variable travel. A fixed move can still vary speed or turn.
+                if (isinstance(action, _Drive) and action.guard is None and action.seconds is None
+                        and not isinstance(action.degrees, Expr) and not isinstance(action.rotations, Expr)):
+                    return True
+        return False
+
     def _finish_loop(self, step: int) -> None:
         # Commands and methods have expanded into one stream, including both
         # arms and nested bodies. Every compiled drive waits for completion.
@@ -229,7 +248,7 @@ class Robot(PanelCommands):
         """All outputs that the lesson may drive, including conditional attachments."""
         return sum(_outputs(self._actions))
 
-    def steps(self) -> list[str]:
+    def steps(self, *, lang="en") -> list[str]:
         """Preview numbered brick steps, then summarize any commanded motion."""
         lines = []
         depth = 0
@@ -238,6 +257,8 @@ class Robot(PanelCommands):
             if boundary:
                 depth -= 1
             lines.append(f"{i}. {'  ' * depth}{_describe(action)}")
+            if isinstance(action, Block) and action.quick_poll:
+                lines[-1] += " " + advice(lang)
             if isinstance(action, Block) or (boundary and action.kind == "else"):
                 depth += 1
         if any(isinstance(a, _Drive) for a in self._actions):

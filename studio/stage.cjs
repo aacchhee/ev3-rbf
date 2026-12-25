@@ -20,7 +20,7 @@ for (const file of ['blockly_compressed.js']) {
 }
 fs.cpSync(base+'media', dist+'/media', {recursive: true,
   filter: file => !/\.(mp3|ogg|wav)$/.test(file)});
-for (const name of ['robot', 'rbf', 'logic', 'methods', 'panel', 'runtime', 'recording',
+for (const name of ['robot', 'rbf', 'logic', 'loop_timing', 'methods', 'panel', 'runtime', 'recording',
                     'runner', 'sensors', 'transfer', 'outcomes', 'motion']) {
   fs.copyFileSync('../'+name+'.py', modules+'/'+name+'.py');
 }

@@ -232,13 +232,12 @@ class StudioLimits(TestCase):
             "    if robot.pressed(2):\n        robot.motor_start_at('A',10)\n    robot.wait(.01)",
             "    if robot.pressed(2):\n        robot.wait(.01)\n    else:\n        robot.move('forward',.02,'seconds')",
             "    for _ in range(1):\n        robot.move('forward',.02,'seconds')",
-            "    robot.beep(440,.01)",
             "    if robot.pressed(2):\n        robot.call('unknown',1)\n    robot.wait(.01)",
         ):
             with self.subTest(body=body):
                 source = "while not robot.pressed(1):\n"+body
-                self.assertEqual(respond(dict(method="simulate", source=source, seconds=6)),
-                                 {"error": "untilFault", "limit": 100})
+                result = respond(dict(method="simulate", source=source, seconds=6))
+                self.assertEqual((result["error"], result["limit"]), ("untilFault", 100))
         for source in ("""
 with robot.start():
     while not robot.pressed(1):
@@ -293,9 +292,10 @@ robot.beep(523, .15)
 
     def test_sensor_read_and_non_wait_body(self):
         for body, limit in (("level = robot.reflection(3)", 500),
-                            ("robot.wait(.02)", 500), ("robot.beep(523, .02)", 100)):
+                            ("robot.wait(.02)", 500), ("robot.beep(523, .02)", 500)):
             source = "while not robot.pressed(1):\n    "+body
             with self.subTest(body=body):
                 self.assertEqual(respond(dict(method="compile", source=source))["untilLimit"], limit)
-                self.assertEqual(respond(dict(method="simulate", source=source, seconds=12)),
-                                 {"error": "untilFault", "limit": limit})
+                result = respond(dict(method="simulate", source=source, seconds=12))
+                self.assertEqual((result["error"], result["limit"]), ("untilFault", limit))
+                self.assertEqual(bool(result.get("warnings")), body == "level = robot.reflection(3)")

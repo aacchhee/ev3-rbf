@@ -19,6 +19,9 @@ async function send(method, args={}) {
     await new Promise(resolve => { requests.set(++ticket, resolve); window.mobile.request(ticket,raw); }) :
     await window.pywebview.api.request(raw);
   const data = JSON.parse(response);
+  if ((method === 'compile' || method === 'simulate') && (!data.error || data.error === 'untilFault')) {
+    warning(null,data.warnings);
+  }
   if ('error' in data) {
     const message = data.error;
     if (Object.hasOwn(pack().ui,message)) throw Error(t(message,{limit:data.limit}));
@@ -59,7 +62,7 @@ function switchTo(py) {
   $('blocks').setAttribute('aria-pressed',String(!py));
   $('convert').textContent = t(py ? 'toBlocks' : 'toCode');
   warning(null);
-  if (py) scheduleCheck();
+  scheduleCheck();
   if (!py) editor.resize();
   showPanel(false);
   persist();
@@ -83,15 +86,24 @@ let pendingCheck, revision = 0;
 async function checkSource() {
   const ticket = ++revision;
   const source = $('code').value;
-  const {issue} = await send('check',{source});
-  if (ticket === revision && python && source === $('code').value) warning(issue);
+  const {issue,warnings} = await send('check',{source});
+  if (ticket === revision && python && source === $('code').value) warning(issue,warnings);
   return issue;
 }
 function scheduleCheck() {
   clearTimeout(pendingCheck);
-  ++revision;
-  pendingCheck = setTimeout(() => {
-    if (python) checkSource().catch(e => status(e.message,true));
+  const ticket = ++revision;
+  pendingCheck = setTimeout(async () => {
+    if (python) return checkSource().catch(e => status(e.message,true));
+    if (!editor.workspace.getBlocksByType('ev_until').length) return warning(null);
+    // Incomplete stacks are normal while dragging. Report errors on an
+    // explicit action, and never replace a newer lesson's advice.
+    try {
+      const {warnings} = await send('check',{program:editor.read()});
+      if (ticket === revision && !python) warning(null,warnings);
+    } catch {
+      if (ticket === revision && !python) warning(null);
+    }
   },300);
 }
 function generate() {
@@ -130,7 +142,7 @@ function fields() {
     $('sensorFields').append(label);
   }
 }
-let lastResult;
+let lastResult, pollAdvice;
 function display(result) {
   lastResult = result;
   const {angles,led,display,seconds,complete,events,variables,lists} = result;
@@ -158,6 +170,11 @@ function display(result) {
     ctx.fillText(text,x,y);
   }
   $('events').replaceChildren();
+  if (result.warnings?.length) {
+    const tip = document.createElement('div');
+    tip.textContent = pollAdvice[language];
+    $('events').append(tip);
+  }
   for (const [at,what,...data] of events) {
     const row = document.createElement('div'), time = document.createElement('time');
     time.textContent = at.toFixed(2)+' '+t('second');
@@ -176,15 +193,25 @@ function display(result) {
 }
 async function start() {
   const initial = await send('init');
+  pollAdvice = initial.pollAdvice;
   for (const [id,name] of Object.entries(Languages.names)) $('language').add(new Option(name,id));
   localize(language);
   let removeZoom;
   function create() {
     editor = createEditor(initial.blocks,initial.groups);
     removeZoom = installZoom(editor);
-    editor.workspace.addChangeListener(e => { if (!e.isUiEvent) persist(); });
+    editor.workspace.addChangeListener(e => {
+      if (e.isUiEvent) return;
+      // Leave current advice in place until the next check finishes.
+      if (!python) scheduleCheck();
+      persist();
+    });
   }
   create();
+  // The banner and footer can both wrap without a window resize.
+  new ResizeObserver(() => {
+    if (!python) editor.resize();
+  }).observe($('canvas'));
   $('language').onchange = action(async () => {
     const id = $('language').value;
     const snapshot = editor.snapshot(), zoom = editor.workspace.scale;
@@ -253,11 +280,11 @@ async function start() {
   $('open').onclick = action(async () => {
     const source = (await send('open')).source.replace(/^\uFEFF/,'');
     if (!confirm(t('replace'))) return;
-    const {issue} = await send('check',{source});
+    const {issue,warnings} = await send('check',{source});
     if (!issue) editor.load((await send('convert',{source})).program);
     $('code').value = source;
     switchTo(true);
-    warning(issue);
+    warning(issue,warnings);
     status(t(issue ? issue.kind : 'opened'));
   });
   $('simulate').onclick = action(async () => display(await send('simulate',
@@ -266,7 +293,7 @@ async function start() {
     const result = await send('compile',active());
     const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
     const notices = result.untilLimits.map(row => t('untilNotice',row));
-    status([summary,...notices].join(' · '));
+    status([summary,...result.warnings,...notices].join(' · '));
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile) {

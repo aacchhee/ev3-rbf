@@ -5,9 +5,12 @@ import json
 import re
 from hashlib import sha256
 
+from loop_timing import POLL_ADVICE
+
 from . import Lesson
 from .catalog import BLOCKS, GROUPS
 from .language import MAX_SOURCE_CHARS, from_python, node, to_python
+from .loops import polling_warnings
 from .machine import UntilLimitError
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
@@ -22,16 +25,19 @@ def lesson(request):
 
 def respond(request, brick=None):
     method = request["method"]
+    lang = request.get("lang", "en")
     if method == "init":
-        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS)
+        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS, pollAdvice=POLL_ADVICE)
     if method == "check":
+        if "program" in request:
+            return {"issue": None, "warnings": polling_warnings(lesson(request).program, lang)}
         try:
             text = request["source"]
             if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("The editor accepts up to 40,000 characters")
             ast.parse(text)
-            from_python(text)
-            return {"issue": None}
+            program = from_python(text)
+            return {"issue": None, "warnings": polling_warnings(program, lang)}
         except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
             syntax = isinstance(exc, SyntaxError)
             line = re.match(r"Line (\d+)", str(exc))
@@ -51,9 +57,10 @@ def respond(request, brick=None):
         return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
         try:
-            return project.simulate(request.get("inputs"), request.get("seconds", 10))
+            return project.simulate(request.get("inputs"), request.get("seconds", 10), lang=lang)
         except UntilLimitError as error:
-            return {"error": "untilFault", "limit": error.limit}
+            return {"error": "untilFault", "limit": error.limit,
+                    **({"warnings": error.warnings} if error.warnings else {})}
     if method in ("compile", "play"):
         robot = project.robot()
         image = robot.compile()
@@ -65,7 +72,8 @@ def respond(request, brick=None):
                 raise ValueError("Only a sound and wait stack can be sent in this preview")
             robot.run_live(brick)
         limits = robot._loop_limits()
-        return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(),
+        return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
+                    warnings=polling_warnings(project.program, lang),
                     mask=robot.motor_mask, playable=playable,
                     untilLimit=next(iter(limits.values())) if len(set(limits.values())) == 1 else None,
                     untilLimits=[dict(step=i, limit=n) for i, n in limits.items()])

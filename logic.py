@@ -5,10 +5,11 @@ explicitly marked recording methods run when expanding a lesson.
 """
 
 import ast
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import inspect
 import textwrap
 
+from loop_timing import quick_poll
 from methods import expand_methods
 from sensors import GROUPS, REFLECTION, SOURCES, TOUCH, Sensor
 
@@ -101,6 +102,7 @@ class Block:
     limit: int = 0
     has_else: bool = False
     driving: bool = False
+    quick_poll: bool = False
 
 
 @dataclass(frozen=True)
@@ -169,6 +171,7 @@ class _Recorder:
         self.limit = limit
         self.first = first
         self.loops = []
+        self.timed = set()
         self.test_count = 0
         self.assigned = set()
         self.indices = []
@@ -452,6 +455,12 @@ class _Recorder:
         self.loops.append(step)
         before = self.assigned.copy()
         self.statements(node.body)
+        # Timings are known only after trusted commands have recorded their
+        # actions. Method bodies are already expanded, including both arms.
+        if block.kind == "while":
+            sensors = SOURCES.keys() | GROUPS.keys() | {"button", "motor_angle"}
+            if quick_poll(node, sensors, lambda call, _: call in self.timed):
+                self.robot._actions[step - 1] = replace(block, quick_poll=True)
         # A while may never run. A break/continue can skip a definition.
         self.assigned = before
         if block.kind == "for":
@@ -467,6 +476,8 @@ class _Recorder:
                         or self.marked(node.value, "__brick_predicate__")):
                     self.error(node, "use the sensor result in an assignment or condition")
                 self.action(node.value)
+                if self.loops and self.robot._takes_time(step):
+                    self.timed.add(node.value)
             elif isinstance(node, (ast.Assign, ast.AugAssign)):
                 self.assign(node)
             elif isinstance(node, ast.If):

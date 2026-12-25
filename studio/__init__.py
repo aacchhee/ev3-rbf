@@ -16,7 +16,8 @@ from pathlib import Path
 from textwrap import dedent
 
 from .language import from_python, to_python, validate
-from .machine import Machine, Simulator
+from .loops import polling_warnings
+from .machine import Machine, Simulator, UntilLimitError
 from .hints import ClassroomRobot as ClassroomRobot
 
 
@@ -27,10 +28,19 @@ class Lesson:
     def python(self):
         return to_python(self.program)
 
-    def simulate(self, inputs=None, seconds=10, seed=None):
+    def simulate(self, inputs=None, seconds=10, seed=None, *, lang="en"):
         if not .001 <= seconds <= 60:
             raise ValueError("Choose 0.001 to 60 seconds of simulation")
-        return Machine(self.program, Simulator(inputs), seed).run(seconds)
+        machine = Machine(self.program, Simulator(inputs), seed)
+        warnings = polling_warnings(machine.program, lang)
+        try:
+            result = machine.run(seconds)
+        except UntilLimitError as error:
+            error.warnings = warnings
+            raise
+        if warnings:
+            result["warnings"] = warnings
+        return result
 
     def robot(self):
         from .compiler import build
@@ -44,7 +54,13 @@ class Lesson:
 
     def run(self):
         """The Run button in VS Code always starts an offline simulation."""
-        print(json.dumps(self.simulate(), indent=2))
+        try:
+            result = self.simulate()
+        except UntilLimitError as error:
+            for warning in error.warnings:
+                print(warning, file=sys.stderr)
+            raise
+        print(json.dumps(result, indent=2))
 
 
 def classroom(function) -> Lesson:

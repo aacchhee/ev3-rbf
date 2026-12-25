@@ -16,7 +16,7 @@ windows = ["pywebview==6.1"]
 packages = ["studio"]
 py-modules = [
     "behaviors", "builders", "ev3lessons", "fllcasts", "guidance", "logic", "methods",
-    "model_base", "models", "motion", "outcomes", "panel", "profiles", "rbf",
+    "loop_timing", "model_base", "models", "motion", "outcomes", "panel", "profiles", "rbf",
     "readings", "recording", "robot", "robotsquare", "runner", "runtime", "sensors",
     "transfer", "vehicle", "vm_trace", "workshop"
 ]

@@ -48,11 +48,14 @@ function localize(id) {
   fields();
 }
 
-function warning(issue) {
+function warning(issue, advice=[]) {
   const el = $('warning');
-  el.hidden = !issue;
+  el.hidden = !issue && !advice.length;
   el.replaceChildren();
-  if (!issue) return;
+  if (!issue) {
+    el.textContent = advice.join(' ');
+    return;
+  }
   const heading = issue.line ? t('line',{number:issue.line})+' · ' : '';
   el.append(heading+t(issue.kind === 'syntax' ? 'syntax' : 'unsupported'));
   const detail = document.createElement('details'), summary = document.createElement('summary');

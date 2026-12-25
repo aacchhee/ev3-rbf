@@ -115,8 +115,18 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 
 **Check .rbf** shows a limit for each **Repeat until** step. The count starts over each time the lesson enters that loop.
 
-- **500 rounds** for a loop that only waits or reads sensors. Waiting 0.1 seconds each round gives a student about 50 seconds to respond. To see the whole wait in **Simulate**, set **Preview length** to 60 seconds.
-- **100 rounds** for other loops. This keeps the existing motion limit. A motor command inside a branch, another loop or a My Block counts even if you expect to skip it. A motor that might still be running when the loop starts also gives it the shorter limit.
+- **500 rounds** for a loop with no possible motor movement. You can read a sensor, count rounds, change the light or play a beep and still get 500 rounds.
+- **100 rounds** when a motor could move. A motor command inside a branch, another loop or a My Block counts even if you expect to skip it. A motor that might still be running when the loop starts also gives it the shorter limit. Studio keeps the shorter limit for broadcasts and calls whose effects it cannot establish.
+
+**Give the sensor time on every pass.** The brick can read a sensor much faster than the simulator. A loop that only checks the button can use all 500 rounds before anyone presses it. A move or a beep that finishes before the next block already gives the sensor time. Starting a motor or a sound in the background lets the loop continue immediately. Studio warns in both editors, in **Check .rbf** and in the simulation. The warning leaves your code and the timing unchanged.
+
+```python
+while not robot.pressed(1):
+    level = robot.reflection(3)
+    robot.wait(0.1)
+```
+
+The **0.1 second wait** gives you about 50 seconds over 500 rounds. If one branch of an **if** already plays a tone, add the wait to the other branch. If the duration comes from a variable, check that it stays positive. To see the whole wait in **Simulate**, set **Preview length** to 60 seconds.
 
 Try waiting for Touch 1 in a loop with a 0.1 second wait. A press at 15 seconds now works. The simulator and compiled lesson check before the first round and once more after the last. If the condition is still false, the lesson stops, skips the next block and shows the actual limit, such as **Loop limit hit (500)**. The app translates the warning. The brick uses short English messages.
 
