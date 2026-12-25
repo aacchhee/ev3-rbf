@@ -1,0 +1,57 @@
+0 EasyBot | material 3 | provisional | independent reconstruction
+0 Name: model.ldr
+0 Author: Brick Studio, after FLLCasts
+0 https://www.fllcasts.com/materials/3-easybot-build-with-lego-mindstorms-ev3
+0 See AUDIT.md for source scope and uncertainties.
+0 // Start with the EV3 screen up and sockets 1–4 facing you. On both sides find the L-shaped rows nearest you. The red stops are visible in the preview. The following hidden joints are proposed. Check each fit before continuing.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95646.dat
+0 STEP
+0 // Place the short arm of a grey 3×5 angle over each horizontal row. The long arm drops at the end nearer the screen. Push the two red stops per side in from outside at holes 1 and 3. Keep the middle open.
+1 71 -100 80 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 4 -100 0 40 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -100 0 80 1 0 0 0 1 0 0 0 1 32054.dat
+1 71 100 80 40 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 4 100 0 40 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 100 0 80 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Proposed brace. Put a black pin in each lowest side hole below the front stop. Hang a blue 3L beam by its top hole. Press the grey four-pin block across the two bottom ends. The free pins must point out, two pitches apart.
+1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 60 80 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 71 -120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 100 60 80 0 -1 0 0 0 1 -1 0 0 32523.dat
+1 71 120 80 60 0 0 1 1 0 0 0 1 0 48989.dat
+0 STEP
+0 // Hold a large motor on either side, white casing up, hub by inputs 1–4. Push the small tab above each hub onto the grey pins through its end holes. Check the sockets face back and both red hubs share one line.
+1 15 -140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 140 120 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // From outside fit each 5L axle flush at the inner hub face. Add a yellow half-bush, then the grey rim seated in its tyre, recess outwards. This spacing is inferred. Rotate by hand and check tyre clearance at the angle.
+1 71 -160 140 120 1 0 0 0 1 0 0 0 1 32073.dat
+1 14 -175 140 120 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 71 -200 140 120 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -200 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
+1 71 160 140 120 1 0 0 0 1 0 0 0 1 32073.dat
+1 14 175 140 120 0 0 1 0 1 0 -1 0 0 32123b.dat
+1 71 200 140 120 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 200 140 120 0 0 1 0 1 0 -1 0 0 44309.dat
+0 STEP
+0 // Proposed rear support. Turn over. Stack one red and one black 3L beam over each rear underside row. Pin the two outer holes per stack to the brick with blue 3L pins. The inner holes must remain free.
+1 4 -40 100 -120 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 -40 120 -120 0 0 1 0 1 0 -1 0 0 32523.dat
+1 1 -40 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -60 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 4 40 100 -120 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 40 120 -120 0 0 1 0 1 0 -1 0 0 32523.dat
+1 1 40 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 60 100 -120 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Proposed socket mount. Push a grey pin with eye into each free inner hole. Turn both eyes towards the rear. From behind pin the socket to the two eyes through its outer holes, mouth towards the floor. Check both pins seat together.
+1 71 -20 140 -120 0 0 1 1 0 0 0 1 0 87082.dat
+1 0 -20 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 20 140 -120 0 0 1 1 0 0 0 1 0 87082.dat
+1 0 20 140 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 0 180 -140 1 0 0 0 0 -1 0 1 0 92911.dat
+0 STEP
+0 // Press the steel ball into the socket from below. The creator confirms a metal third wheel. Check that all three contacts rest on a flat surface and the ball rolls freely. With the EV3 off, route left to B and right to C behind the motor cases. Keep both leads off the ball.
+1 494 0 180 -140 1 0 0 0 1 0 0 0 1 99948.dat
