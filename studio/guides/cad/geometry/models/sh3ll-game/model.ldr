@@ -33,23 +33,23 @@
 1 19 23 0 60 0 0 -1 0 1 0 1 0 0 32198a.dat
 1 0 0 0 60 0 0 -1 0 1 0 1 0 0 18575.dat
 0 STEP
-0 // Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Hold the free end until braced.
+0 // Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Turn each 12t half a tooth (15°) to offer a gap to a 20t tooth.
 1 0 -20 0 100 0 -1 0 1 0 0 0 0 1 40490.dat
 1 0 20 0 140 0 -1 0 1 0 0 0 0 1 32316.dat
-1 0 0 0 100 0 0 -1 0 1 0 1 0 0 32270.dat
-1 71 0 0 100 1 0 0 0 1 0 0 0 1 4519.dat
+1 0 0 0 100 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 32270.dat
+1 71 0 0 100 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 4519.dat
 1 0 0 0 140 0 0 -1 0 1 0 1 0 0 18575.dat
 1 71 0 0 140 1 0 0 0 1 0 0 0 1 32073.dat
-1 0 0 0 180 0 0 -1 0 1 0 1 0 0 32270.dat
-1 71 0 0 180 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 0 0 180 0 0 -1 -0.258819 0.965926 0 0.965926 0.258819 0 32270.dat
+1 71 0 0 180 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
 0 STEP
 0 // On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.
 1 0 40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
 1 0 -40 0 140 0 1 0 1 0 0 0 0 -1 32348.dat
 1 71 0 48 44 1 0 0 0 1 0 0 0 1 32073.dat
-1 0 40 0 180 0 -1 0 1 0 0 0 0 1 32348.dat
-1 0 -40 0 180 0 -1 0 1 0 0 0 0 1 32348.dat
-1 71 0 48 276 1 0 0 0 1 0 0 0 1 32073.dat
+1 0 40 0 180 0 -1 0 0.965926 0 -0.258819 0.258819 0 0.965926 32348.dat
+1 0 -40 0 180 0 -1 0 0.965926 0 -0.258819 0.258819 0 0.965926 32348.dat
+1 71 0 21.517811 285.152193 1 0 0 0 0.965926 -0.258819 0 0.258819 0.965926 32073.dat
 1 4 -40 0 60 0 0 -1 0 1 0 1 0 0 3713.dat
 1 71 -60 0 40 0 1 0 -1 0 0 0 0 1 4519.dat
 1 4 -60 -20 40 0 0 1 -1 0 0 0 -1 0 6536.dat

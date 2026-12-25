@@ -68,13 +68,13 @@ Ricardo Oliveira · [Original](https://www.lego.com/cdn/product-assets/product.b
 
 [p. 10 · 1–3](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3%20GAME.pdf#page=10)
 
-**EN** · Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Hold the free end until braced.
+**EN** · Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Turn each 12t half a tooth (15°) to offer a gap to a 20t tooth.
 
-**NB** · Prøv denne armen. La én tapp stå fri mellom 5L og 9L. Før dreieakselen gjennom hull 3 i 9L. Sett 12, 20 og 12 tenner i hull 5, 7 og 9. Støtt enden til den er avstivet.
+**NB** · Prøv denne armen. La én tapp stå fri mellom 5L og 9L. Før dreieakselen gjennom hull 3 i 9L. Sett 12, 20 og 12 tenner i hull 5, 7 og 9. Drei begge 12t en halv tann (15°) så en tann på 20t passer.
 
-**RU** · Пробная установка рычага. Оставьте один модуль между балками 5L и 9L. Проведите шарнир через отверстие 3 балки 9L. В отверстиях 5, 7 и 9 установите 12, 20 и 12 зубьев. Придержите конец до раскрепления.
+**RU** · Пробная установка рычага. Оставьте один модуль между балками 5L и 9L. Проведите шарнир через отверстие 3 балки 9L. В отверстиях 5, 7 и 9 установите 12, 20 и 12 зубьев. Поверните обе малые шестерни на ползуба (15°) до зацепления.
 
-**DE** · Probiere diesen Klapparm. Zwischen 5L und 9L bleibt ein Raster frei. Schwenkachse durch Loch 3 des 9L. Setze 12, 20 und 12 Zähne an Loch 5, 7 und 9. Stütze das freie Ende bis zur Versteifung.
+**DE** · Probiere diesen Klapparm. Zwischen 5L und 9L bleibt ein Raster frei. Schwenkachse durch Loch 3 des 9L. Setze 12, 20 und 12 Zähne an Loch 5, 7 und 9. Beide 12er um einen halben Zahn (15°) drehen, bis ein Zahn des 20ers in die Lücke passt.
 
 1 × `40490` (0) · 1 × `32316` (0) · 2 × `32270` (0) · 1 × `4519` (71) · 1 × `18575` (0) · 2 × `32073` (71)
 

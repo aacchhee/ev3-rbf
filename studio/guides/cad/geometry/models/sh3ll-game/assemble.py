@@ -91,16 +91,17 @@ p('32198a', 19, -1.15, 0, 3, 'Zyx')
 p(18575, 0, 0, 0, 3, 'Zyx')
 
 step('p. 10 · 1–3',
-     'Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Hold the free end until braced.',
-     'Prøv denne armen. La én tapp stå fri mellom 5L og 9L. Før dreieakselen gjennom hull 3 i 9L. Sett 12, 20 og 12 tenner i hull 5, 7 og 9. Støtt enden til den er avstivet.',
-     'Пробная установка рычага. Оставьте один модуль между балками 5L и 9L. Проведите шарнир через отверстие 3 балки 9L. В отверстиях 5, 7 и 9 установите 12, 20 и 12 зубьев. Придержите конец до раскрепления.',
-     'Probiere diesen Klapparm. Zwischen 5L und 9L bleibt ein Raster frei. Schwenkachse durch Loch 3 des 9L. Setze 12, 20 und 12 Zähne an Loch 5, 7 und 9. Stütze das freie Ende bis zur Versteifung.',
+     'Trial layout for the folding arm. Put the 5L and 9L rails one stud apart. Run the pivot through hole 3 of the 9L. Set gears at holes 5, 7 and 9 in the order 12, 20, 12. Turn each 12t half a tooth (15°) to offer a gap to a 20t tooth.',
+     'Prøv denne armen. La én tapp stå fri mellom 5L og 9L. Før dreieakselen gjennom hull 3 i 9L. Sett 12, 20 og 12 tenner i hull 5, 7 og 9. Drei begge 12t en halv tann (15°) så en tann på 20t passer.',
+     'Пробная установка рычага. Оставьте один модуль между балками 5L и 9L. Проведите шарнир через отверстие 3 балки 9L. В отверстиях 5, 7 и 9 установите 12, 20 и 12 зубьев. Поверните обе малые шестерни на ползуба (15°) до зацепления.',
+     'Probiere diesen Klapparm. Zwischen 5L und 9L bleibt ein Raster frei. Schwenkachse durch Loch 3 des 9L. Setze 12, 20 und 12 Zähne an Loch 5, 7 und 9. Beide 12er um einen halben Zahn (15°) drehen, bis ein Zahn des 20ers in die Lücke passt.',
      (.8, -1, .5))
 p(40490, 0, 1, 0, 5, BZ)
 p(32316, 0, -1, 0, 7, BZ)
 for z, teeth in [(5, 32270), (7, 18575), (9, 32270)]:
-    p(teeth, 0, 0, 0, z, 'Zyx')
-    p(4519 if z == 5 else 32073, 71, 0, 0, z)
+    phase=15 if teeth==32270 else 0
+    p(teeth, 0, 0, 0, z, tilt('Zyx',phase))
+    p(4519 if z == 5 else 32073, 71, 0, 0, z, tilt('xyz',phase))
 
 step('pp. 10–13',
      'On each 5L gear shaft fit one bent beam outside each rail. Point the straight three-hole runs away from each other. Bend both ends down and join each pair of tips with a 5L. Fit the red bush and three elbows. From wide open turn the 20t gently. The 12t must turn the other way.',
@@ -109,13 +110,13 @@ step('pp. 10–13',
      'Auf beide 5L-Getriebeachsen je eine Knickstrebe außen pro Schiene stecken. Die geraden Abschnitte voneinander weg, Spitzen nach unten richten. Jedes Spitzenpaar mit 5L verbinden. Rote Buchse und drei Winkel aufsetzen. Aus der offenen Lage das 20er vorsichtig drehen. Das 12er muss gegenläufig drehen.')
 # Open presentation on p. 13. The opposite 3-stud flats lie along Z.
 def jaw(z, turn):
-    a = radians(turn-90 if z == 7 else 90-turn*20/12)
+    a = radians(turn-90 if z == 7 else 105-turn*20/12)
     d = 2.4 if z == 7 else -2.4
     return 4.8*cos(a)-d*sin(a), z+4.8*sin(a)+d*cos(a)
 for z in (7, 9):
     for x in (-2, 2):
-        p(32348, 0, x, 0, z, 'yxZ' if z == 7 else 'yXz')
-    p(32073, 71, 0, *jaw(z, 0))
+        p(32348, 0, x, 0, z, 'yxZ' if z == 7 else tilt('yXz',15))
+    p(32073, 71, 0, *jaw(z, 0), tilt('xyz',15 if z==9 else 0))
 p(3713, 4, 2, 0, 3, 'Zyx')
 p(4519, 71, 3, 0, 2, V)
 for y in both:
@@ -349,6 +350,9 @@ for z,pid in [(3,18575),(5,32270),(7,18575),(9,32270)]:
         axis(X,gear,at(32316,(1,0,7),(0,0,z-7),(Y,X)))
         assert dist(gear,previous)==(20+12)/16
     previous=gear
+    # Both DAT wheel types put a tooth at zero. A gap is half a 12t pitch away.
+    a=radians(15 if pid==32270 else 0)
+    assert dist(at(pid,gear,(0,1,0)),(0,cos(a),z+sin(a)))<1e-6
     if z>=7:
         for x in (-2,2):
             tip=at(32348,(x,0,z),(2.4,0,4.8),(Y,X))
@@ -356,8 +360,8 @@ for z,pid in [(3,18575),(5,32270),(7,18575),(9,32270)]:
             axis(X,tip,at(32073,(0,*jaw(z,0)),through=(X,X)))
             assert abs(dist(tip,(x,0,z))-hypot(2.4,4.8)) < 1e-6
 # Unloaded fork test only. Opposite rotation at 20:12, without moving the rails.
-gap=12
-for k in range(101):
+gap=13
+for k in range(111):
     a,b=(jaw(z,k/2) for z in (7,9))
     assert 1.3 < dist(a,b) < gap and max(a[0],b[0]) < 5.37
     gap=dist(a,b)
