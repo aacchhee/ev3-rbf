@@ -40,5 +40,11 @@
     "finding": "overlap",
     "placements": [136, 175],
     "reason": "Stage 14 pad 45590 spans X = -120 to -100 LDU. Stage 17 bracket 32526 spans X = -90 to -70. The side edges in axlehol2.dat extend the estimated socket beyond the rubber. check_clearance.py verifies the 10 LDU separation using all triangle vertices."
+  },
+  {
+    "model": "el3ctric-guitar/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [61, 63],
+    "reason": "LEGO guitar PDF p. 12 operation 6 seats 2780 through the transverse eye of 87082. The long pin's bounding axis spans the empty eye. check_fit.py verifies the bore, the coaxial black pin and the location of the flagged samples."
   }
 ]

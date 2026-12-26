@@ -2,276 +2,319 @@
 0 Name: model.ldr
 0 Author: ev3-rbf contributors, after Daniele Benedettelli
 0 // https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EL3CTRIC%20GUITAR.pdf
-0 // See AUDIT.md for proposed joints and limitations.
-0 // Hold the black 15L edge on. From the far side put long pins in holes 1, 5, 6, 8, 10 and 12 from the tip. Add the short pin in 3. Press the 13L and the short angle behind it. Leave a three-hole slot for the sensor.
-1 0 -320 20 20 0 0 1 1 0 0 0 1 0 32278.dat
-1 0 -420 20 0 0 0 1 1 0 0 0 1 0 41239.dat
-1 1 -460 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -380 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -360 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -320 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -280 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -240 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 0 -420 20 10 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 -180 100 0 -1 0 0 0 0 -1 0 -1 0 32526.dat
-1 0 -220 20 10 0 1 0 0 0 1 1 0 0 2780.dat
+0 // See AUDIT.md for assembly notes and limitations.
+0 // Hold a 15L on edge. Count from the end that overlaps the 13L. Insert long blue pins in 1, 8, 9, 11, 12 and 14, and a black pin pointing away in 4. Fit the 13L and the L. Add the two blue pins on the projecting 13L.
+1 0 -240 0 20 0 0 1 1 0 0 0 1 0 32278.dat
+1 1 -380 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -240 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -220 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -180 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -160 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -120 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 -320 0 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -360 0 0 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -180 80 0 -1 0 0 0 0 -1 0 -1 0 32526.dat
+1 1 -480 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -400 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
 0 STEP
-0 // Aim the infrared window along the neck. Seat the two round tab holes over the pins, then close the near side with the other 15L. Keep the lens above the rail and its central cross empty.
-1 71 -260 20 0 0 0 1 0 1 0 -1 0 0 95654.dat
-1 0 -320 20 -20 0 0 1 1 0 0 0 1 0 32278.dat
-1 1 -340 20 0 0 1 0 0 0 1 1 0 0 6558.dat
-1 1 -200 20 0 0 1 0 0 0 1 1 0 0 6558.dat
-1 0 -400 20 -10 0 1 0 0 0 1 1 0 0 2780.dat
+0 // Aim the infrared window towards the projecting end of the 13L. Put the two round holes on the blue pins. Close with a second 15L. Put a black pin in hole 4 pointing out.
+1 71 -140 0 0 0 0 1 0 1 0 -1 0 0 95654.dat
+1 0 -240 0 -20 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -320 0 -30 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Run the 9L spine right from the base of the angle. Pin the bent braces on both sides. Pass the 7L and 9L axles across the joint. Put a red connector on each end and bend the 25 cm lead away from the lens. Check both crosses.
-1 0 -80 120 0 0 0 1 1 0 0 0 1 0 40490.dat
+0 // Sandwich the upright and the end of the 9L between two double bends. Fit a grey 3L axle through each pair of crosses. Fit three long pins as shown.
 1 0 -180 120 -20 0 0 -1 -1 0 0 0 1 0 32009.dat
-1 4 -120 40 -60 0 1 0 0 0 1 1 0 0 42003.dat
-1 4 -120 40 -80 0 1 0 0 0 1 1 0 0 42003.dat
+1 0 -180 120 20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 0 40 120 0 0 0 1 1 0 0 0 1 0 40490.dat
+1 71 -180 40 0 0 1 0 0 0 1 1 0 0 4519.dat
+1 71 -20 120 0 0 1 0 0 0 1 1 0 0 4519.dat
+1 1 -180 80 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -40 120 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 120 120 0 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Insert the grey 7L through the middle of the sensor tab and the grey 9L through the last hole. Add two red bridges on each side. Fit the two upright red blocks to the 9L. Set black pins in their round holes. Attach a 25 cm lead.
+1 71 -140 0 0 0 1 0 0 0 1 1 0 0 44294.dat
+1 71 -100 0 0 0 1 0 0 0 1 1 0 0 60485.dat
+1 4 -120 0 -40 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 -120 0 -60 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 -100 20 -80 0 0 -1 0 1 0 1 0 0 42003.dat
 1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -180 120 20 0 0 -1 -1 0 0 0 1 0 32009.dat
-1 4 -120 40 60 0 1 0 0 0 1 1 0 0 42003.dat
-1 4 -120 40 80 0 1 0 0 0 1 1 0 0 42003.dat
+1 4 -120 0 40 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 -120 0 60 0 1 0 0 0 1 1 0 0 32184.dat
+1 4 -100 20 80 0 0 -1 0 1 0 1 0 0 42003.dat
 1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -80 120 0 0 1 0 0 0 1 1 0 0 6558.dat
-1 71 -20 120 0 0 1 0 0 0 1 1 0 0 4519.dat
-1 71 -180 40 0 0 1 0 0 0 1 1 0 0 44294.dat
-1 4 -160 40 -40 0 1 0 0 0 1 1 0 0 32184.dat
-1 4 -160 40 40 0 1 0 0 0 1 1 0 0 32184.dat
-1 71 -140 40 0 0 1 0 0 0 1 1 0 0 60485.dat
 0 STEP
-0 // Fit the bent rails under the EV3. Use a blue axle pin at the cross end of each rail and a black pin in hole 6. Fit the grey collars on the long blue pins and join EV3 to the four red mounts.
+0 // Under the EV3 place two black pins per end at holes 2 and 6, counting only the round holes from the USB side. Fit both bent rails. Plug a blue axle pin into each raised tip and slide on a grey sleeve. Press the four neck pins into the lowest two holes on each side of the USB panel.
 1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
-1 0 -60 100 -120 0 0 1 0 -1 0 1 0 0 32271.dat
-1 1 -60 90 -120 0 -1 0 1 0 0 0 0 1 43093.dat
-1 0 40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 1 -40 120 -120 0 -1 0 1 0 0 0 0 1 6558.dat
-1 71 -40 130 -120 0 -1 0 1 0 0 0 0 1 62462.dat
-1 0 -60 100 120 0 0 1 0 1 0 -1 0 0 32271.dat
-1 1 -60 90 120 0 -1 0 1 0 0 0 0 1 43093.dat
-1 0 40 90 120 0 -1 0 1 0 0 0 0 1 2780.dat
-1 1 -40 120 120 0 -1 0 1 0 0 0 0 1 6558.dat
-1 71 -40 130 120 0 -1 0 1 0 0 0 0 1 62462.dat
+1 0 -40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 100 -120 0 0 1 0 1 0 -1 0 0 32271.dat
+1 1 84 90 -152 0 -0.6 0.8 1 0 0 0 0.8 0.6 43093.dat
+1 71 84 70 -152 0 -1 0 1 0 0 0 0 1 62462.dat
+1 0 -40 90 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 90 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 100 120 0 0 1 0 -1 0 1 0 0 32271.dat
+1 1 84 90 152 0 -0.6 -0.8 1 0 0 0 -0.8 0.6 43093.dat
+1 71 84 70 152 0 -1 0 1 0 0 0 0 1 62462.dat
 0 STEP
-0 // Align the feet of 5L, 5L, 7L, 7L and 5L uprights. From the bottom join the first three gaps with grey blocks in holes 2+4, 3+5 and 4+6. In the last gap pin the touch tab at holes 1 and 3 with two blue pins. Point the button up.
-1 0 100 40 -80 1 0 0 0 0 1 0 -1 0 32316.dat
-1 0 100 40 -40 1 0 0 0 0 1 0 -1 0 32316.dat
-1 0 100 20 0 1 0 0 0 0 1 0 -1 0 32524.dat
-1 0 100 20 40 1 0 0 0 0 1 0 -1 0 32524.dat
-1 0 100 40 80 1 0 0 0 0 1 0 -1 0 32316.dat
-1 71 100 40 -60 1 0 0 0 1 0 0 0 1 48989.dat
-1 71 100 20 -20 1 0 0 0 1 0 0 0 1 48989.dat
-1 71 100 0 20 1 0 0 0 1 0 0 0 1 48989.dat
-1 1 100 40 60 0 1 0 0 0 1 1 0 0 6558.dat
-1 1 100 80 60 0 1 0 0 0 1 1 0 0 6558.dat
-1 71 100 60 60 0 -1 0 0 0 1 -1 0 0 95648.dat
-1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Stand three 5L beams upright. Join the first two at the top with a grey four-pin block. Put two black pins through its eyes. Join the last two at the bottom with the double pin. Fit another grey block at the top of the third beam.
+1 0 100 40 100 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 60 1 0 0 0 0 1 0 -1 0 32316.dat
+1 0 100 40 20 1 0 0 0 0 1 0 -1 0 32316.dat
+1 71 100 20 80 1 0 0 0 1 0 0 0 1 48989.dat
 1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 100 70 40 0 0 -1 0 1 0 1 0 0 32138.dat
+1 71 100 20 0 1 0 0 0 1 0 0 0 1 48989.dat
 0 STEP
-0 // Alternate three red links and both tall rails on a 5L pivot. Put the stopped 4L through the wheel and two links above the button. Fit one ball under the third link and one in the grey block below. Loop the elastic between them. Lift and release the wheel gently.
-1 71 100 -40 20 0 0.988686 -0.15 0 0.15 0.988686 1 0 0 32073.dat
-1 4 119.77372 -37 -20 0 0.988686 -0.15 0 0.15 0.988686 1 0 0 32184.dat
-1 4 119.77372 -37 20 0 0.988686 -0.15 0 0.15 0.988686 1 0 0 32184.dat
-1 4 119.77372 -37 60 0 0.988686 -0.15 0 0.15 0.988686 1 0 0 32184.dat
-1 72 139.54744 -34 59 0 0.988686 -0.15 0 0.15 0.988686 1 0 0 87083.dat
-1 0 139.54744 -34 90 0.988686 -0.15 0 0.15 0.988686 0 0 0 1 4185a.dat
-1 0 118.27372 -27.11314 -20 0.15 0.988686 0 -0.988686 0.15 0 0 0 1 6628.dat
-1 0 110 40 -20 -1 0 0 0 -1 0 0 0 1 6628.dat
+0 // Fit the two 7L uprights one hole higher than the 5L. Use a grey block in holes 1 and 3. The touch tab goes between them on long blue pins through 5 and 7. Keep the button up.
+1 0 100 40 -20 1 0 0 0 0 1 0 -1 0 32524.dat
+1 0 100 40 -60 1 0 0 0 0 1 0 -1 0 32524.dat
+1 71 100 0 -40 1 0 0 0 1 0 0 0 1 48989.dat
+1 1 100 60 -40 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 100 100 -40 0 0 1 0 1 0 -1 0 0 6558.dat
+1 71 100 80 -40 0 -1 0 0 0 1 -1 0 0 95648.dat
 0 STEP
-0 // Clip the switch bank onto the outer EV3 rows. Bridge to the upright 5×7 frame with two rows of beams, leaving the band free. Pin the two round motor tabs through the lower frame row, three holes apart counting both ends. Leave the output cross open.
-1 71 180 40 0 0 1 0 1 0 0 0 0 -1 64179.dat
-1 71 120 40 -60 0 0 -1 0 1 0 1 0 0 48989.dat
-1 0 140 40 -60 0 1 0 0 0 1 1 0 0 32524.dat
-1 0 160 40 -60 0 1 0 0 0 1 1 0 0 32524.dat
-1 0 150 -20 -60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 150 100 -60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 120 40 20 0 1 0 0 0 1 1 0 0 32316.dat
-1 0 140 40 20 0 1 0 0 0 1 1 0 0 32316.dat
-1 0 160 40 20 0 1 0 0 0 1 1 0 0 32316.dat
-1 0 110 20 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 130 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 130 60 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 150 20 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 150 40 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 180 80 -60 1 0 0 0 1 0 0 0 1 6558.dat
-1 0 170 0 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 80 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 220 40 -90 1 0 0 0 1 0 0 0 1 99455.dat
-1 0 190 80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Add the single and triple blocks next to the sensor. Fit the lower ball pin towards the button. Point both black pins towards the EV3. Close with the last 5L.
+1 71 100 0 -80 0 1 0 0 0 1 1 0 0 87082.dat
+1 71 100 60 -80 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 80 -80 -1 0 0 0 -1 0 0 0 1 6628.dat
+1 0 100 40 -100 1 0 0 0 0 1 0 -1 0 32316.dat
 0 STEP
-0 // Key the short bent arm to D with a 3L. Continue the sloping end with two red links, one each side. Join the long arm using two more 3L axles turned to match the sloping crosses. Pin two 5L supports above the motor for the white panels. Check travel by hand.
-1 71 220 40 -100 0 0.707107 0.707107 0 -0.707107 0.707107 1 0 0 4519.dat
-1 0 220 40 -120 -0.707107 0 0.707107 -0.707107 0 -0.707107 0 -1 0 32348.dat
-1 0 327.480231 -225.87215 -120 0.707107 0 -0.707107 0.707107 0 0.707107 0 -1 0 32271.dat
-1 4 251.112698 -81.622366 -100 0 -0.141421 0.989949 0 -0.989949 -0.141421 1 0 0 32184.dat
-1 4 251.112698 -81.622366 -140 0 -0.141421 0.989949 0 -0.989949 -0.141421 1 0 0 32184.dat
-1 71 253.941125 -61.823376 -120 0 -0.141421 0.989949 0 -0.989949 -0.141421 1 0 0 4519.dat
-1 71 248.284271 -101.421356 -120 0 -0.141421 0.989949 0 -0.989949 -0.141421 1 0 0 4519.dat
-1 0 220 -20 -40 0 0 -1 0 1 0 1 0 0 32316.dat
-1 0 180 -10 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 200 -30 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 240 -30 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 220 -20 0 0 0 -1 0 1 0 1 0 0 32316.dat
-1 0 180 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 200 -30 0 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 240 -30 0 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 240 -40 40 -1 0 0 0 1 0 0 0 -1 64683.dat
-1 15 200 -40 40 -1 0 0 0 1 0 0 0 -1 64391.dat
+0 // Build the cam lever separately. Set the black ball under the short red link. Insert the grey ball axle and the red 2L. Fit both black cams on the 2L. Pass the stopped 4L through their centres and the first red upright. Insert the grey 5L at the top.
+1 4 120 -24.926005 -67.85201 1 0 0 0 -0.81945 0.57315 0 -0.57315 -0.81945 32184.dat
+1 0 120 -19.194504 -76.046514 0 1 0 -0.57315 0 0.81945 0.81945 0 0.57315 6628.dat
+1 71 130 -41.315013 -79.315013 -1 0 0 0 -0.57315 0.81945 0 0.81945 0.57315 2736.dat
+1 4 130 -8.536997 -56.389008 1 0 0 0 0.57315 0.81945 0 -0.81945 0.57315 32062.dat
+1 0 135 -20 -40 0 0 1 -0.81945 0.57315 0 -0.57315 -0.81945 0 6575b.dat
+1 0 145 -20 -40 0 0 1 -0.81945 0.57315 0 -0.57315 -0.81945 0 6575b.dat
+1 72 112 -20 -40 1 0 0 0 0.57315 0.81945 0 -0.81945 0.57315 87083.dat
+1 4 120 -31.463003 -23.610992 1 0 0 0 0.57315 0.81945 0 -0.81945 0.57315 32184.dat
+1 71 80 -42.926005 -7.221985 1 0 0 0 0.57315 0.81945 0 -0.81945 0.57315 32073.dat
 0 STEP
-0 // Build a double bow on two 5L posts. Stack a red connector, opposed bends, middle connector, second pair and cap. Fit the two short ties below. Pin the bow around the back of D, open ends toward the neck. Check the clearance of the plug.
-1 71 280 40 -20 0 -1 0 1 0 0 0 0 1 32073.dat
-1 71 280 40 20 0 -1 0 1 0 0 0 0 1 32073.dat
-1 4 280 0 0 0 0 1 1 0 0 0 1 0 32184.dat
-1 4 280 40 0 0 0 1 1 0 0 0 1 0 32184.dat
-1 4 280 80 0 0 0 1 1 0 0 0 1 0 32184.dat
-1 0 280 20 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
-1 0 280 20 180 -1 0 0 0 -1 0 0 0 1 32009.dat
-1 0 280 60 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
-1 0 280 60 180 -1 0 0 0 -1 0 0 0 1 32009.dat
-1 0 280 80 -80 1 0 0 0 1 0 0 0 1 32523.dat
-1 0 280 70 -60 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 280 70 -100 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 280 80 80 1 0 0 0 1 0 0 0 1 32523.dat
-1 0 280 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 280 70 100 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 140 100 -100 0 0 1 0 1 0 -1 0 0 32348.dat
-1 0 140 100 100 0 0 1 0 -1 0 1 0 0 32271.dat
+0 // Slide the stopped axle through the grey eye between the tall uprights. Add the second red arm behind it. Loop the elastic between the outer balls. Press all four mounting pins into the EV3 opposite the neck.
+1 4 80 -31.463003 -23.610992 1 0 0 0 0.57315 0.81945 0 -0.81945 0.57315 32184.dat
 0 STEP
-0 // On both sides pin two bent ribs to a grey block. Put a white tooth on a red 2L axle at each free end. Slide the paired ribs over the bow ends and lock each pair from the top with a stopped 4L. Do not trap the return band.
-1 0 180 20 -180 0 0 -1 0 1 0 1 0 0 32271.dat
-1 0 180 60 -180 0 0 -1 0 1 0 1 0 0 32271.dat
-1 71 100 40 -180 0 1 0 0 0 1 1 0 0 48989.dat
-1 0 140 40 -180 0 0 1 0 1 0 -1 0 0 60483.dat
-1 0 200 40 -180 0 0 -1 0 1 0 1 0 0 32523.dat
-1 19 160 40 -180 0 -1 0 1 0 0 0 0 1 32556.dat
-1 1 220 40 -180 0 -1 0 1 0 0 0 0 1 6558.dat
-1 72 200 30 -180 0 1 0 -1 0 0 0 0 1 87083.dat
-1 4 180 10 -180 0 -1 0 1 0 0 0 0 1 32062.dat
-1 15 180 0 -180 0 0 1 0 1 0 -1 0 0 41669.dat
-1 0 180 20 180 0 0 -1 0 -1 0 -1 0 0 32271.dat
-1 0 180 60 180 0 0 -1 0 -1 0 -1 0 0 32271.dat
-1 71 100 40 180 0 1 0 0 0 1 1 0 0 48989.dat
-1 0 140 40 180 0 0 1 0 1 0 -1 0 0 60483.dat
-1 0 200 40 180 0 0 -1 0 1 0 1 0 0 32523.dat
-1 19 160 40 180 0 -1 0 1 0 0 0 0 1 32556.dat
-1 1 220 40 180 0 -1 0 1 0 0 0 0 1 6558.dat
-1 72 200 30 180 0 1 0 -1 0 0 0 0 1 87083.dat
-1 4 180 10 180 0 -1 0 1 0 0 0 0 1 32062.dat
-1 15 180 0 180 0 0 1 0 1 0 -1 0 0 41669.dat
+0 // Start the motor unit separately. Fit four black pins in the two ends of a 5×7 frame. Add two black pins through the face and three long blue pins as shown. Fit a red block to each black pin on the face.
+1 71 180 20 0 0 0 1 1 0 0 0 1 0 64179.dat
+1 0 110 0 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 250 0 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 250 40 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 120 -20 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 140 -20 20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 0 120 60 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 4 140 60 20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 240 -20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 240 60 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 200 -20 0 0 0 1 0 1 0 -1 0 0 6558.dat
 0 STEP
-0 // Assemble the two horns separately. Join the short white panel pair above the neck, the long pair below. Fit two red connectors behind each broad end. Pin its bent brace to the shoulder. Keep the lens corridor clear.
-1 15 -160 20 -100 -1 0 0 0 1 0 0 0 -1 64393.dat
-1 4 -160 40 -120 -1 0 0 0 0 1 0 1 0 42003.dat
-1 0 -160 30 -140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -120 20 -100 -1 0 0 0 1 0 0 0 -1 64681.dat
-1 4 -120 40 -120 -1 0 0 0 0 1 0 1 0 42003.dat
-1 0 -120 30 -140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -140 60 -100 0 0 -1 0 1 0 1 0 0 32348.dat
-1 4 -140 50 -100 0 -1 0 1 0 0 0 0 1 32062.dat
-1 15 -160 20 100 1 0 0 0 1 0 0 0 1 64683.dat
-1 4 -160 40 120 -1 0 0 0 0 1 0 1 0 42003.dat
-1 0 -160 30 140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -120 20 100 1 0 0 0 1 0 0 0 1 64391.dat
-1 4 -120 40 120 -1 0 0 0 0 1 0 1 0 42003.dat
-1 0 -120 30 140 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -140 60 100 0 0 -1 0 -1 0 -1 0 0 32348.dat
-1 4 -140 50 100 0 -1 0 1 0 0 0 0 1 32062.dat
+0 // Slide the medium motor through the opening, output forwards. Turn its mounting tab towards the red blocks. Insert a grey 5L axle through both red crosses and the middle tab hole.
+1 71 200 20 70 0 -1 0 -1 0 0 0 0 -1 99455.dat
+1 71 160 20 20 0 -1 0 1 0 0 0 0 1 32073.dat
 0 STEP
-0 // Start the extension separately. Lay a 13L beside the red 11L so three holes overlap. Insert long pins across this lap and at the far end. Keep their shoulders on the same face.
-1 0 -860 20 20 0 0 1 1 0 0 0 1 0 41239.dat
-1 4 -1040 20 0 0 0 1 1 0 0 0 1 0 32525.dat
-1 1 -940 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -920 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -900 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -860 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -780 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -760 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -740 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
+0 // Interlock two grey blocks at right angles. Cap one with a 3L beam on two pins. Fit a black pin below the middle. Press the grey pins into the motor. Link to the frame with a 2×4 angle and blue axle pin.
+1 71 200 60 60 0 1 0 0 0 1 1 0 0 48989.dat
+1 71 200 60 80 0 1 0 -1 0 0 0 0 1 48989.dat
+1 0 180 50 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 220 50 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 200 40 80 0 0 -1 0 1 0 1 0 0 32523.dat
+1 0 200 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 180 70 0 0 -1 0 1 0 0 0 0 1 43093.dat
+1 0 180 80 0 1 0 0 0 1 0 0 0 1 32140.dat
 0 STEP
-0 // Continue the centre with 5L and 13L end to end. Close the outside with 5L, 9L and 13L. Insert a 3L through the red bush at the centre joint. Press on the short spacers. Check for a straight, burr-free edge.
-1 0 -880 20 0 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 -680 20 0 0 0 1 1 0 0 0 1 0 41239.dat
-1 0 -860 20 -20 0 0 1 1 0 0 0 1 0 40490.dat
-1 0 -1000 20 -20 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 -600 20 20 0 0 1 1 0 0 0 1 0 41239.dat
-1 1 -720 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -680 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -580 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -560 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -520 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 1 -480 20 0 0 0 1 0 1 0 -1 0 0 6558.dat
-1 71 -820 20 0 0 1 0 0 0 1 1 0 0 4519.dat
-1 4 -820 20 0 1 0 0 0 1 0 0 0 1 3713.dat
-1 0 -1080 20 -20 0 0 1 1 0 0 0 1 0 32523.dat
-1 0 -1060 20 20 0 0 1 1 0 0 0 1 0 32523.dat
-1 71 -1080 20 0 0 1 0 0 0 1 1 0 0 4519.dat
-1 71 -1060 20 0 0 1 0 0 0 1 1 0 0 4519.dat
+0 // Use three grey 3L axles. Join the two bends between red links. Put black pins through the round holes and fit a 3L beam across them. Use the last axle to fit the short bend to the motor. Raise the handle about 10° before mounting.
+1 71 200 20 80 0 0.984808 -0.173648 0 0.173648 0.984808 1 0 0 4519.dat
+1 0 200 20 80 0.173648 0 -0.984808 -0.984808 0 -0.173648 0 1 0 32348.dat
+1 0 -40.540651 -136.141587 80 -0.173648 0 0.984808 0.984808 0 0.173648 0 1 0 32271.dat
+1 71 113.793568 -43.940997 80 0 0.451966 -0.892035 0 0.892035 0.451966 1 0 0 4519.dat
+1 71 95.714924 -79.622402 80 0 0.451966 -0.892035 0 0.892035 0.451966 1 0 0 4519.dat
+1 4 104.754246 -61.781699 100 0 0.451966 -0.892035 0 0.892035 0.451966 1 0 0 32184.dat
+1 0 95.833895 -57.262038 100 -0.892035 -0.451966 0 0.451966 -0.892035 0 0 0 1 2780.dat
+1 4 104.754246 -61.781699 60 0 0.451966 -0.892035 0 0.892035 0.451966 1 0 0 32184.dat
+1 0 95.833895 -57.262038 60 -0.892035 -0.451966 0 0.451966 -0.892035 0 0 0 1 2780.dat
+1 0 86.913544 -52.742377 80 0.451966 -0.892035 0 0.892035 0.451966 0 0 0 1 32523.dat
 0 STEP
-0 // Join both 2×4 ends to a 5L floor with long pins. Add 7L, 5L and 7L across the top. On both blue axle pins the cross goes down into the bend. Pin each white panel twice with one hole between. Keep a clear 3×1 opening.
-1 0 -700 40 0 1 0 0 0 1 0 0 0 1 32316.dat
-1 0 -720 20 -40 0 0 1 0 1 0 -1 0 0 32140.dat
-1 0 -660 0 0 1 0 0 0 1 0 0 0 1 32524.dat
-1 1 -700 20 -40 0 -1 0 1 0 0 0 0 1 6558.dat
-1 1 -720 10 -40 0 -1 0 1 0 0 0 0 1 43093.dat
-1 0 -660 10 -40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -660 10 -60 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -620 -20 -20 0 0 -1 0 1 0 1 0 0 64683.dat
-1 0 -720 20 40 0 0 1 0 -1 0 1 0 0 32140.dat
-1 0 -720 0 0 1 0 0 0 1 0 0 0 1 32524.dat
-1 1 -700 20 40 0 -1 0 1 0 0 0 0 1 6558.dat
-1 1 -720 10 40 0 -1 0 1 0 0 0 0 1 43093.dat
-1 0 -660 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -660 10 60 0 -1 0 1 0 0 0 0 1 2780.dat
-1 15 -620 -20 20 0 0 -1 0 1 0 1 0 0 64391.dat
-1 0 -700 0 0 1 0 0 0 1 0 0 0 1 32316.dat
-1 0 -660 -10 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -700 -10 -20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -660 -10 20 0 -1 0 1 0 0 0 0 1 2780.dat
-1 0 -700 -10 20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 // Fit a black T on the axle and two grey pins. Fit white panels on both sides of the two top pins, smooth faces up and round sockets towards the rim. Press the frame end into the two middle holes in the sensor rack.
+1 0 200 20 100 1 0 0 0 0 1 0 -1 0 60484.dat
+1 15 200 -40 20 0 -1 0 1 0 0 0 0 1 64391.dat
+1 15 200 -40 -20 0 -1 0 -1 0 0 0 0 -1 64683.dat
 0 STEP
-0 // Slip the slider on first. Fit the head panels in two adjacent rows. Alternate a 3L pin and a 2L pin across the five layers, reversing sides in the next row. Join the projecting 13L tongue and close the neck with 15L. Slide gently along the straight section toward the lens.
-1 15 -920 20 -40 0 0 -1 -1 0 0 0 1 0 64393.dat
-1 1 -960 20 -20 0 0 1 0 1 0 -1 0 0 6558.dat
-1 0 -960 20 30 0 1 0 0 0 1 1 0 0 2780.dat
-1 15 -920 20 40 0 0 -1 1 0 0 0 -1 0 64681.dat
-1 1 -980 20 20 0 1 0 0 0 1 1 0 0 6558.dat
-1 0 -980 20 -30 0 1 0 0 0 1 1 0 0 2780.dat
-1 0 -620 20 -20 0 0 1 1 0 0 0 1 0 32278.dat
+0 // Turn the guitar over. Put a double bend on each side of the 9L. Use the blue pins in the end of the beam and the bottom of the frame, then insert a grey 3L axle through both crosses and the 9L.
+1 0 240 120 -20 0 0 1 -1 0 0 0 -1 0 32009.dat
+1 0 240 120 20 0 0 1 -1 0 0 0 -1 0 32009.dat
+1 71 80 120 0 0 1 0 0 0 1 1 0 0 4519.dat
 0 STEP
-0 // Turn the guitar over. Route 25 cm leads from IR to 4 and touch to 1, and a 25 cm lead to optional D. Keep slack below the ribs. Start the separate stand with a flat 5×11 frame. Push three black pins out on each long edge.
+0 // Start the rim separately. Stand two grey 5L axles in a red bridge. Slide on two bends by the crosses at the long ends. Put black pins in holes 2 and 4 from each axle. Join one pair with a 3L. Leave the other pair exposed.
+1 4 260 80 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 71 260 40 -20 0 -1 0 1 0 0 0 0 1 32073.dat
+1 0 260 60 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
+1 0 260 70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 260 70 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 260 40 20 0 -1 0 1 0 0 0 0 1 32073.dat
+1 0 260 60 180 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 0 260 70 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 260 70 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 260 80 -60 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Fit a second red bridge. Match the bends in the lower layer with two more. Lock the axles with the last bridge. Keep the three round centre holes facing the frame.
+1 4 260 40 0 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 260 20 -180 -1 0 0 0 1 0 0 0 -1 32009.dat
+1 0 260 20 180 -1 0 0 0 -1 0 0 0 1 32009.dat
+1 4 260 0 0 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Fit the top two red bridges to the frame pins. The two exposed black pins should be next to the grey motor pin. Press the black T over all three from below.
+1 0 220 80 60 0 0 1 0 1 0 -1 0 0 60484.dat
+0 STEP
+0 // Start the two sides with one bend each, as mirror images. Fit the blue axle end under the long tip of each lower bend. Count the tip as hole 1. Put a grey double pin into holes 4 and 5 from above.
+1 0 237.6 40 -196.8 0.28 0 0.96 0 -1 0 0.96 0 -0.28 32009.dat
+1 1 84 50 -152 0 0.96 0.28 -1 0 0 0 -0.28 0.96 43093.dat
+1 71 151.2 20 -171.6 0 -0.96 0.28 1 0 0 0 0.28 0.96 32138.dat
+1 0 237.6 40 196.8 0.28 0 0.96 0 1 0 -0.96 0 0.28 32009.dat
+1 1 84 50 152 0 0.96 -0.28 -1 0 0 0 0.28 0.96 43093.dat
+1 71 151.2 20 171.6 0 -0.96 -0.28 1 0 0 0 -0.28 0.96 32138.dat
+0 STEP
+0 // Attach the upper bends to the grey pins. At each long end, fit a red 2L axle and white tooth. Point both teeth towards the neck. Turn the hollow faces up.
+1 0 237.6 0 -196.8 0.28 0 0.96 0 -1 0 0.96 0 -0.28 32009.dat
+1 4 84 -10 -152 0 -0.96 0.28 1 0 0 0 0.28 0.96 32062.dat
+1 15 84 -20 -152 0.28 0 0.96 0 -1 0 0.96 0 -0.28 41669.dat
+1 0 237.6 0 196.8 0.28 0 0.96 0 1 0 -0.96 0 0.28 32009.dat
+1 4 84 -10 152 0 -0.96 -0.28 1 0 0 0 -0.28 0.96 32062.dat
+1 15 84 -20 152 -0.28 0 0.96 0 -1 0 0.96 0 0.28 41669.dat
+0 STEP
+0 // Interleave the side pairs with the rim. Slide the blue pins into the grey sleeves. Insert each dark 4L axle from above through hole 6 and the short tips of the rim.
+1 72 180 28 -180 0 1 0 -1 0 0 0 0 1 87083.dat
+1 72 180 28 180 0 1 0 -1 0 0 0 0 1 87083.dat
+0 STEP
+0 // Make one short wing and one long wing. Join matching panel halves with black pins at the ends of the three-hole strips. Push two long blue pins through the adjacent holes at the base of each wing.
+1 15 -140 -20 -120 0 0.6 -0.8 1 0 0 0 -0.8 -0.6 64393.dat
+1 0 -166 -20 -152 -0.6 0 0.8 0 -1 0 0.8 0 0.6 2780.dat
+1 0 -198 -20 -176 -0.6 0 0.8 0 -1 0 0.8 0 0.6 2780.dat
+1 15 -128 -20 -136 0 -0.6 -0.8 -1 0 0 0 0.8 -0.6 64681.dat
+1 1 -140 0 -120 0.8 -0.6 0 0 0 -1 0.6 0.8 0 6558.dat
+1 1 -128 0 -136 0.8 -0.6 0 0 0 -1 0.6 0.8 0 6558.dat
+1 15 -140 -20 120 0 0.6 -0.8 -1 0 0 0 0.8 0.6 64683.dat
+1 0 -166 -20 152 -0.6 0 0.8 0 1 0 -0.8 0 -0.6 2780.dat
+1 0 -198 -20 176 -0.6 0 0.8 0 1 0 -0.8 0 -0.6 2780.dat
+1 15 -128 -20 136 0 -0.6 -0.8 1 0 0 0 -0.8 0.6 64391.dat
+1 1 -140 0 120 0.8 -0.6 0 0 0 1 -0.6 -0.8 0 6558.dat
+1 1 -128 0 136 0.8 -0.6 0 0 0 1 -0.6 -0.8 0 6558.dat
+0 STEP
+0 // Put red blocks on both sides of the blue pins. Use a red 2L in the outer cross, a blue axle pin in the inner one. Fit a 4×4 bend.
+1 4 -156 0 -132 0 0.6 0.8 -1 0 0 0 -0.8 0.6 42003.dat
+1 4 -124 0 -108 0 0.6 0.8 -1 0 0 0 -0.8 0.6 42003.dat
+1 4 -168 10 -116 0 0.6 0.8 -1 0 0 0 -0.8 0.6 32062.dat
+1 1 -136 10 -92 0 0.6 0.8 -1 0 0 0 -0.8 0.6 43093.dat
+1 0 -168 20 -116 -0.6 0 0.8 0 -1 0 0.8 0 0.6 32348.dat
+1 4 -156 0 132 0 0.6 0.8 1 0 0 0 0.8 -0.6 42003.dat
+1 4 -124 0 108 0 0.6 0.8 1 0 0 0 0.8 -0.6 42003.dat
+1 4 -168 10 116 0 0.6 0.8 1 0 0 0 0.8 -0.6 32062.dat
+1 1 -136 10 92 0 -0.6 0.8 -1 0 0 0 -0.8 -0.6 43093.dat
+1 0 -168 20 116 -0.6 0 0.8 0 1 0 -0.8 0 -0.6 32348.dat
+0 STEP
+0 // On each wing put two black pins in the round holes past the elbow. Push them into the holes under the red neck bridges. Fit the short wing beside outputs A–D and the long wing beside inputs 1–4.
+1 0 -120 10 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 10 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 10 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Overlap the black 13L and red 11L by two holes. Count the black beam from the overlap and the red beam from its free end. Fit blue pins in 3, 7, 9 and 13 on black and 5, 7, 10 and 11 on red.
+1 0 -880 0 20 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -960 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -880 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -840 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -760 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 4 -1080 0 0 0 0 1 1 0 0 0 1 0 32525.dat
+1 1 -1100 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -1060 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -1000 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -980 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Continue the middle with 5L, a red bush on a grey 3L axle, then 13L. Add another 13L opposite the first and fit four more blue pins.
+1 0 -920 0 0 0 0 1 1 0 0 0 1 0 32316.dat
+1 71 -860 0 0 0 1 0 0 0 1 1 0 0 4519.dat
+1 4 -860 0 0 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -720 0 0 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -880 0 -20 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -740 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -700 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -680 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -600 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Add a 3L beam on each side. Extend one side with 15L. Pin the 5L in the middle at both ends. Leave the other side open.
+1 0 -720 0 -20 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -720 0 20 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -540 0 20 0 0 1 1 0 0 0 1 0 32278.dat
+1 1 -580 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -500 0 0 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 -540 0 0 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // Make the slider separately. Put short black pins in both ends of a 5L. Fit the 2×4 corners with the short legs pointing out. Put axle pins in the crosses and four long pins through the other end.
+1 0 -680 20 0 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -680 10 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -720 0 -40 0 0 1 0 1 0 -1 0 0 32140.dat
+1 1 -720 -10 -40 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -660 0 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -660 0 -60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -680 10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -720 0 40 0 0 1 0 -1 0 1 0 0 32140.dat
+1 1 -720 -10 40 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -660 0 40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -660 0 60 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Cap the four long pins with the two 7L beams. Put the other 5L over the axle pins. Add the four top pins. Join the two white panels with one black pin before pressing them down.
+1 0 -660 -20 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 -660 20 0 1 0 0 0 1 0 0 0 1 32524.dat
+1 0 -720 -20 0 1 0 0 0 1 0 0 0 1 32316.dat
+1 0 -720 -30 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -720 -30 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -660 -30 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -660 -30 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -720 -40 -60 1 0 0 0 1 0 0 0 1 64391.dat
+1 0 -690 -80 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -660 -40 -60 1 0 0 0 1 0 0 0 1 64683.dat
+0 STEP
+0 // Slide the carriage over the red end first. Attach both long panels to the protruding pins. Join the neck and close its open side with a 15L. Slide towards the infrared window without forcing it.
+1 15 -1020 0 20 0 0 -1 1 0 0 0 -1 0 64393.dat
+1 15 -1020 0 -20 0 0 -1 -1 0 0 0 1 0 64681.dat
+1 0 -540 0 -20 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Connect the 25 cm leads. IR goes to 4, touch to 1 and the motor to D. Keep the cables clear of the handle. Start the stand separately. Lay a 5×11 frame flat. Push three black pins out of each side at the two ends and in the centre.
 1 71 640 120 0 1 0 0 0 1 0 0 0 1 64178.dat
-1 0 590 120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 590 120 -100 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 590 120 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 590 120 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 690 120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 690 120 -100 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 690 120 0 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 690 120 100 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Fit one bent beam along each base edge, short ends up at the front. Overlap the entire short arms with the upright bends. At each end of the slope a blue axle pin goes cross into cross. Push grey 3L axles through the rear ends, leaving one stud outside.
-1 0 580 120 40 0 -1 0 -1 0 0 0 0 -1 32271.dat
-1 0 560 -27.2 -70.4 0 1 0 0.28 0 0.96 0.96 0 -0.28 32271.dat
-1 1 570 120 -80 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
-1 1 570 88 -104 1 0 0 0 0.6 0.8 0 -0.8 0.6 43093.dat
-1 71 580 120 40 1 0 0 0 1 0 0 0 1 4519.dat
-1 0 700 120 40 0 -1 0 -1 0 0 0 0 -1 32271.dat
-1 0 720 -27.2 -70.4 0 1 0 0.28 0 0.96 0.96 0 -0.28 32271.dat
-1 1 710 120 -80 1 0 0 0 0.6 0.8 0 -0.8 0.6 43093.dat
-1 1 710 88 -104 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
-1 71 700 120 40 1 0 0 0 1 0 0 0 1 4519.dat
+0 // Push a bent 3×7 onto the front and middle pins on each side. Put the axle ends of the blue pins into both crosses. Overlap the sloping legs at two holes. Key the lower pin into the tall beam.
+1 0 580 120 20 0 -1 0 -1 0 0 0 0 -1 32271.dat
+1 1 570 120 20 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 570 88 -124 1 0 0 0 0.6 0.8 0 -0.8 0.6 43093.dat
+1 1 570 104 -112 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
+1 0 560 -43.2 -102.4 0 1 0 0.28 0 0.96 0.96 0 -0.28 32271.dat
+1 0 700 120 20 0 -1 0 -1 0 0 0 0 -1 32271.dat
+1 1 710 120 20 -1 0 0 0 -1 0 0 0 1 43093.dat
+1 1 710 88 -124 -1 0 0 0 -0.6 0.8 0 0.8 0.6 43093.dat
+1 1 710 104 -112 1 0 0 0 0.6 0.8 0 -0.8 0.6 43093.dat
+1 0 720 -43.2 -102.4 0 1 0 0.28 0 0.96 0.96 0 -0.28 32271.dat
 0 STEP
-0 // Pin red 11L posts at the back. Fix the second frame in holes 2 and 6 from the top. On each 7L diagonal put hole 1 on the projecting axle and hole 6 on the post, three studs back and four up. Support the guitar until both cradles seat.
-1 71 640 -60 100 1 0 0 0 0 1 0 -1 0 64178.dat
-1 4 580 20 100 0 1 0 0 0 1 1 0 0 32525.dat
-1 0 590 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 590 20 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 560 72 76 0 1 0 0.6 0 0.8 0.8 0 -0.6 32524.dat
-1 0 570 40 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 4 700 20 100 0 1 0 0 0 1 1 0 0 32525.dat
-1 0 690 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 690 20 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 720 72 76 0 1 0 0.6 0 0.8 0.8 0 -0.6 32524.dat
-1 0 710 40 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 // Pin the red 11L posts to the rear corners. Join the second frame to holes 1 and 6, counting down. In hole 7 point a black pin out. Let the posts lean back slightly.
+1 4 580 20.784326 112.5 0 1 0 0.125 0 0.992157 0.992157 0 -0.125 32525.dat
+1 0 590 -78.431348 125 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 590 20.784326 112.5 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 570 40.627461 110 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 700 20.784326 112.5 0 1 0 0.125 0 0.992157 0.992157 0 -0.125 32525.dat
+1 0 690 -78.431348 125 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 690 20.784326 112.5 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 710 40.627461 110 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 640 -78.431348 125 1 0 0 0 -0.125 0.992157 0 -0.992157 -0.125 64178.dat
+0 STEP
+0 // Use both end holes of each 7L diagonal. Seat one end on the blue pin and the other on the black pin. Check both joints before resting the guitar in the cradle.
+1 0 560 80.31373 65 0 1 0 0.75 0 0.661438 0.661438 0 -0.75 32524.dat
+1 0 720 80.31373 65 0 1 0 0.75 0 0.661438 0.661438 0 -0.75 32524.dat

@@ -1,0 +1,213 @@
+---
+pagetitle: "EL3CTRIC GUITAR · 31313"
+format:
+  html:
+    theme: none
+    embed-resources: true
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#10243b; background:#eef2f6; font:1.08rem/1.46 system-ui,sans-serif }
+main, #quarto-content, body { max-width:none; padding:0 }
+#controls, .sheet, #stock { width:min(100% - 1.5rem,72rem); margin:auto }
+#controls { display:flex; align-items:center; flex-wrap:wrap; gap:.5rem; padding:.8rem 0 }
+#controls strong { flex:auto; letter-spacing:.05em; font-size:.93rem }
+button, select { font:inherit; font-weight:600; min-height:46px; padding:.35rem .75rem; border:1px solid #b7c7d7; border-radius:.55rem; color:inherit; background:white; cursor:pointer }
+button { min-width:50px }
+#next { color:white; background:#0e5eae }
+button:disabled { opacity:.4; cursor:default }
+:focus-visible { outline:3px solid #cf6500; outline-offset:2px }
+.sheet, #stock { background:white; padding:clamp(1rem,2.4vw,2rem); border-radius:1rem; margin-bottom:1rem }
+.sheet { display:grid; grid-template-columns:minmax(17rem,2fr) minmax(0,3fr); align-items:start; gap:1.25rem }
+[hidden] { display:none !important }
+h1,h2 { font-size:1.65rem; margin:0; line-height:1.2 }
+p { margin:.75rem 0 }
+a { color:#08549e; text-underline-offset:.16em }
+code { color:#13395a; font-weight:600 }
+.parts { border-top:1px solid #cfdae5; padding-top:.8rem; font-size:1rem; line-height:1.8 }
+.parts strong { display:block; color:#51657a; font-size:.92rem }
+figure, .views p { margin:0 }
+figcaption { display:none }
+img { display:block; max-width:100%; height:auto; margin:auto }
+.views img { max-height:76vh; object-fit:contain }
+.views img + img { margin-top:.75rem }
+#stock { overflow-wrap:anywhere }
+table { border-collapse:collapse; width:100%; font-size:.94rem }
+th, td { text-align:left; border-bottom:1px solid #d7e1ec; padding:.5rem }
+@media (max-width:850px) and (orientation:portrait), (max-width:680px) {
+  .sheet { grid-template-columns:1fr; gap:.4rem }
+  #controls strong { width:100% }
+  #controls { justify-content:space-between }
+  .views img { max-height:54vh }
+  #controls select { max-width:44%; padding:.3rem }
+}
+@media print {
+  #controls { display:none }
+  .sheet[hidden], #stock[hidden] { display:block !important }
+  .sheet { display:block; break-before:page }
+  .views img { max-height:48vh }
+}
+</style>
+<nav id="controls" hidden>
+  <strong>31313 · EL3CTRIC GUITAR</strong>
+  <select id="language" aria-label="Language / Språk / Язык / Sprache">
+    <option value="en">English</option>
+    <option value="nb">Norsk</option>
+    <option value="ru">Русский</option>
+    <option value="de">Deutsch</option>
+  </select>
+  <button id="back" type="button">←</button>
+  <select id="jump"></select>
+  <button id="next" type="button">→</button>
+</nav>
+```
+
+::: {#guide}
+
+{{< include BUILD.md >}}
+
+:::
+
+::: {#supplies}
+
+**EN** · Set aside a red elastic and three 25 cm leads. Connect infrared to 4, touch to 1 and the motor to D. Keep the leads clear of the handle.
+
+**NB** · Legg til side en rød strikk og tre kabler på 25 cm. Koble IR-sensoren til 4, trykksensoren til 1 og motoren til D. Hold kablene unna håndtaket.
+
+**RU** · Отложите красную резинку и три кабеля по 25 см. Подключите ИК-датчик к порту 4, датчик касания к 1, мотор к D. Кабели не должны мешать рукоятке.
+
+**DE** · Lege ein rotes Gummiband und drei 25 cm lange Kabel bereit. Schließe den IR-Sensor an 4, den Berührungssensor an 1 und den Motor an D an. Halte die Kabel vom Griff fern.
+
+[LDraw.org](https://library.ldraw.org/documentation/licenses-and-legal/legal-information) · ev3-rbf contributors
+
+![](el3ctric-guitar-rear-reference.png){alt="↶ 180°"}
+
+![](el3ctric-guitar-underside-reference.png){alt="↑"}
+
+:::
+
+::: {#stock}
+
+{{< include INVENTORY.md >}}
+
+:::
+
+```{=html}
+<script>
+(() => {
+  // BUILD.md and INVENTORY.md remain readable in full without scripting.
+  const byId = id => document.getElementById(id);
+  const guide = byId('guide'), stock = byId('stock'), controls = byId('controls');
+  const jump = byId('jump'), language = byId('language');
+  const next = byId('next'), back = byId('back');
+  const labels = {
+    en: ['Overview', 'Stage', 'Inventory', 'Loose parts · LDraw ID (colour)', 'Previous', 'Next'],
+    nb: ['Oversikt', 'Trinn', 'Deleliste', 'Løse deler · LDraw-ID (farge)', 'Forrige', 'Neste'],
+    ru: ['Обзор', 'Этап', 'Список деталей', 'Детали · Номер LDraw (цвет)', 'Назад', 'Далее'],
+    de: ['Übersicht', 'Schritt', 'Teileliste', 'Einzelteile · LDraw-ID (Farbe)', 'Zurück', 'Weiter']
+  };
+  const pages = [], captions = [], partLabels = [];
+  let copy, views;
+  function add(node) {
+    if (node.matches('h1,h2')) {
+      const section = document.createElement('article');
+      section.className = 'sheet';
+      section.id = pages.length ? 'stage-' + pages.length : 'start';
+      copy = document.createElement('div');
+      views = document.createElement('div');
+      views.className = 'views';
+      section.append(copy, views);
+      pages.push(section);
+    }
+    if (node.matches('p') && node.firstElementChild?.matches('strong')) {
+      const lang = node.firstElementChild.textContent.toLowerCase();
+      if (lang in labels) {
+        node.lang = lang;
+        node.firstElementChild.remove();
+        node.firstChild.textContent = node.firstChild.textContent.replace(/^\s*·\s*/, '');
+        captions.push(node);
+      }
+    }
+    if (node.matches('p') && node.querySelector('code')) {
+      node.className = 'parts';
+      // Keep each count, part ID and colour together when the list wraps.
+      for (const id of node.querySelectorAll('code')) {
+        const count = id.previousSibling, colour = id.nextSibling;
+        if (count?.nodeType === Node.TEXT_NODE)
+          count.data = count.data.replace(/(\d+)\s+×\s+$/, '$1\u00a0×\u00a0');
+        if (colour?.nodeType === Node.TEXT_NODE)
+          colour.data = colour.data.replace(/^\s+\(/, '\u00a0(');
+      }
+      const heading = document.createElement('strong');
+      partLabels.push(heading);
+      node.prepend(heading);
+    }
+    (node.querySelector('img') || node.matches('img') ? views : copy).append(node);
+  }
+  // Accept both flat headings and Pandoc section wrappers.
+  function collect(container) {
+    for (const node of Array.from(container.children)) {
+      if (node.matches('section')) collect(node);
+      else add(node);
+    }
+  }
+  collect(guide);
+  copy = pages[0].firstElementChild;
+  views = pages[0].lastElementChild;
+  collect(byId('supplies'));
+  byId('supplies').remove();
+  guide.replaceChildren(...pages);
+  pages.push(stock);
+  const number = hash => Math.max(0, pages.findIndex(p => '#' + p.id === hash));
+  let current = number(location.hash);
+  function show(index) {
+    current = index;
+    pages.forEach((page, i) => page.hidden = i !== index);
+    jump.selectedIndex = index;
+    back.disabled = index === 0;
+    next.disabled = index === pages.length - 1;
+    window.scrollTo(0, 0);
+  }
+  function translate() {
+    const lang = language.value;
+    document.documentElement.lang = lang;
+    const [start, step, list, parts, earlier, later] = labels[lang];
+    captions.forEach(node => node.hidden = node.lang !== lang);
+    partLabels.forEach(node => node.textContent = parts);
+    back.setAttribute('aria-label', earlier);
+    next.setAttribute('aria-label', later);
+    jump.setAttribute('aria-label', step);
+    jump.replaceChildren(...pages.map((page, i) => new Option(
+      i === 0 ? start : page === stock ? list : step + ' ' + i + ' / ' + (pages.length - 2), page.id)));
+    jump.selectedIndex = current;
+  }
+  guide.querySelector('a[href="INVENTORY.md"]').href = '#stock';
+  for (const link of guide.querySelectorAll('a[href$=".png"]')) {
+    const picture = Array.from(views.querySelectorAll('img')).find(img => img.alt === link.textContent);
+    if (picture) {
+      picture.id = link.textContent === '↑' ? 'underside' : 'rear';
+      link.href = '#' + picture.id;
+    }
+  }
+  window.addEventListener('hashchange', () => {
+    if (['#rear', '#underside'].includes(location.hash)) {
+      show(0);
+      byId(location.hash.slice(1)).scrollIntoView();
+    } else show(number(location.hash));
+  });
+  language.onchange = translate;
+  jump.onchange = () => location.hash = jump.value;
+  back.onclick = () => location.hash = pages[current - 1].id;
+  next.onclick = () => location.hash = pages[current + 1].id;
+  translate();
+  show(current);
+  controls.hidden = false;
+})();
+</script>
+```

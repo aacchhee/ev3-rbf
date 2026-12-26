@@ -1,9 +1,11 @@
 {
   "parts": {
+    "2736": "Technic Axle Towball",
     "2780": "Technic Pin with Friction and Slots",
     "32009": "Technic Beam  3 x  3.8 x  7 Liftarm Bent 45 Double",
     "32062": "Technic Axle  2 Notched",
     "32073": "Technic Axle  5",
+    "32138": "Technic Pin  3L Double with Axlehole",
     "32140": "Technic Beam  2 x  4 Liftarm Bent 90",
     "32184": "Technic Cross Block 1 x 3 (Axle/Pin/Axle)",
     "32271": "Technic Beam  3 x  7 Liftarm Bent 53.13",
@@ -14,18 +16,16 @@
     "32524": "Technic Beam  7",
     "32525": "Technic Beam 11",
     "32526": "Technic Beam  3 x  5 Bent 90",
-    "32556": "~Moved to 32556a",
     "3713": "Technic Bush with Two Flanges",
     "40490": "Technic Beam  9",
     "41239": "Technic Beam 13",
     "41669": "Technic Tooth  1 x  3 with Axlehole with Rounded Bottom Cavity",
-    "4185a": "Technic Wedge Belt Wheel - Not Reinforced",
     "42003": "Technic Cross Block 1 x 3 (Axle/Pin/Pin)",
     "43093": "Technic Axle Pin with Friction",
     "44294": "Technic Axle  7",
     "4519": "Technic Axle  3",
     "48989": "Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins",
-    "60483": "Technic Beam  2 Liftarm",
+    "60484": "Technic Beam  3 x  3 T-shaped",
     "60485": "Technic Axle  9",
     "62462": "Technic Pin Joiner Round with Slot",
     "64178": "Technic Beam 11 x  5 with Open Center  5 x  3",
@@ -35,7 +35,9 @@
     "64681": "Technic Panel Fairing Smooth #5 (Long)",
     "64683": "Technic Panel Fairing Smooth #3 (Medium)",
     "6558": "Technic Pin Long with Friction and Slot",
+    "6575b": "Technic Cam with Wide Slit",
     "6628": "Technic Pin Towball with Friction",
+    "87082": "Technic Pin Long with Pin Hole Type 1",
     "87083": "Technic Axle  4 with Stop",
     "95646": "Electric Mindstorms EV3",
     "95648": "Electric Mindstorms EV3 Touch Sensor",
@@ -43,11 +45,9 @@
     "99455": "Electric Mindstorms EV3 Medium Motor"
   },
   "details": [
-    "steps/el3ctric-guitar-reference-08-detail.png",
-    "steps/el3ctric-guitar-reference-10-detail.png",
-    "steps/el3ctric-guitar-reference-11-detail.png",
-    "steps/el3ctric-guitar-reference-15-detail.png",
-    "steps/el3ctric-guitar-reference-17-detail.png",
-    "steps/el3ctric-guitar-reference-18-detail.png"
+    "steps/el3ctric-guitar-reference-04-detail.png",
+    "steps/el3ctric-guitar-reference-25-detail.png",
+    "steps/el3ctric-guitar-reference-30-detail.png",
+    "steps/el3ctric-guitar-reference-33-detail.png"
   ]
 }
