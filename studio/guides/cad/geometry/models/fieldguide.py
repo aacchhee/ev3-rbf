@@ -82,8 +82,13 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     prefix = root.name + "-"
     ids = {str(row[0]).lower().removesuffix(".dat") for step in steps for row in step["parts"]}
     names, colors = library(folder, ids, prefix)
+    independent = by == "ev3-rbf contributors"
+    link = "Inspiration" if independent else "Original"
+    attribution = ("Independent EV3 design by ev3-rbf contributors. "
+                   "See SOURCES.md for inspiration and design differences." if independent else
+                   f"Original design by {by}. Independent static reconstruction and new drawings by ev3-rbf contributors.")
     ldr = [f"0 {title}", "0 Name: model.ldr", "0 Author: ev3-rbf contributors",
-           f"0 // Design: {by} - {source_url}", "0 // Static reconstruction. See SOURCES.md and credits.json."]
+           f"0 // Design: {by} - {link}: {source_url}" if independent else f"0 // Design: {by} - {source_url}", "0 // Static reconstruction. See SOURCES.md and credits.json."]
     for n, step in enumerate(steps, 1):
         if n > 1:
             ldr.append("0 STEP")
@@ -101,7 +106,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     views = dict(cover=cover, front=front, back=back, underside=underside)
     dump(folder / "cameras.json", views)
     rows, jobs, data = [], [], []
-    lines = [f"# {title}", "", f"{by} · [Original]({source_url}) · [Sources and fit checks](SOURCES.md) · "
+    lines = [f"# {title}", "", f"{by} · [{link}]({source_url}) · [Sources and fit checks](SOURCES.md) · "
              "[Parts](parts.md) · [LDraw](model.ldr)", "", "![Complete assembly](cover.png)", "",
              "[Front](front.png) · [Back](back.png) · [Underside](underside.png)", "", *captions(INTRO)]
 
@@ -143,8 +148,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
         uses = ", ".join(f"{i} × {k}" for i, (_, grp) in enumerate(groups, 1) if (k := count(grp)[p, c]))
         bom.append(f"| {qty} | {names[p]} | {colors[c]} ({c}) | \x60{p}\x60 | {uses} |")
     save(folder / "parts.md", "\n".join(bom))
-    lines += ["## Credits", "", f"Original design by {by}. Independent static reconstruction and new drawings by "
-              "ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with "
+    lines += ["## Credits", "", f"{attribution} [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with "
               "assembly highlights. [Part authors and notices](credits.json) · "
               "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · "
               "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."]
@@ -152,7 +156,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     print(f"{root.name}: {len(groups)} steps, {len(rows)} references, {len(jobs)} plates", flush=True)
     if opts.data_only:
         return
-    metadata = dict(Source=source_url, Copyright=f"Design: {by}. Reconstruction: ev3-rbf contributors.",
+    metadata = dict(Source=source_url, Copyright=(f"Design: {by}." if independent else f"Design: {by}. Reconstruction: ev3-rbf contributors."),
                     License="LDraw parts: CC BY 2.0 / CC BY 4.0 as specified in credits.json",
                     Description="Independent static drawing with parts from LDraw.org. See SOURCES.md.")
     subprocess.run(["node", str(HERE / "fieldplates.cjs"), str(prepare.BUILD / (prefix + "cad.json")), str(folder)],

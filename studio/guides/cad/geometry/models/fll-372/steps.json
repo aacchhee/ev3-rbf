@@ -1,0 +1,445 @@
+[
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Place the four numbered ports toward the head.",
+      "Vend de fire nummererte portene mot hodet.",
+      "Поверните четыре нумерованных порта к голове.",
+      "Drehe die vier nummerierten Buchsen zum Kopf."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Insert two neck sockets underneath. Their cross holes face sideways.",
+      "Sett to halsfester under klossen med krysshullene på tvers.",
+      "Снизу установите две опоры шеи крестовыми отверстиями вбок.",
+      "Setze unten zwei Halslager mit seitlichen Kreuzlöchern ein."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      0.25,
+      1,
+      -0.6
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "first": 2,
+    "last": 5
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Face the blue cross ends outward. Extend two white rails toward the nose.",
+      "Vend de blå kryssendene ut. Legg to hvite bjelker frem mot snuten.",
+      "Синие крестовые концы смотрят наружу. Две белые балки направьте к носу.",
+      "Drehe die blauen Kreuzenden nach außen. Lege zwei weiße Balken zur Nase hin."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "focus": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "first": 6,
+    "last": 9
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Capture the sensor rib between the rails. Fit both blue pins before routing the lead to port 4.",
+      "Fest sensorribben mellom bjelkene med begge blå pinner før du legger kabelen til port 4.",
+      "Зажмите ребро датчика между балками. Вставьте два синих штифта до прокладки кабеля к порту 4.",
+      "Setze die Sensorrippe zwischen die Balken. Stecke beide blauen Stifte vor dem Verlegen des Kabels zu Anschluss 4 ein."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -1,
+      0.4,
+      -0.3
+    ],
+    "focus": [
+      5,
+      6,
+      9,
+      10,
+      11
+    ],
+    "first": 10,
+    "last": 12
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Hang two pillars on each face. Match the bottom holes across the body.",
+      "Heng to stolper på hver side. Rett inn de nederste hullene på tvers.",
+      "Закрепите две стойки с каждой стороны. Совместите нижние отверстия попарно.",
+      "Hänge an jede Seite zwei Stützen. Richte die unteren Löcher quer zueinander aus."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      1,
+      -0.35,
+      -0.3
+    ],
+    "focus": [
+      0,
+      14,
+      15,
+      20,
+      21,
+      22,
+      23
+    ],
+    "first": 13,
+    "last": 24
+  },
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Position both red hubs at the middle station. The motor leads exit toward the tail.",
+      "Plasser begge røde nav i midten. Motorkablene går mot halen.",
+      "Установите обе красные ступицы по центру. Выведите кабели к хвосту.",
+      "Setze beide roten Naben in die Mitte. Die Motorleitungen zeigen zum Schwanz."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "focus": [
+      24,
+      25
+    ],
+    "first": 25,
+    "last": 26
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Brace the motor tails with the red beams. Leave the forward hole free.",
+      "Avstiv motorene bak med røde bjelker. La fremste hull stå åpent.",
+      "Укрепите моторы сзади красными балками. Оставьте переднее отверстие свободным.",
+      "Stütze die Motorenden mit roten Balken. Lasse das vordere Loch frei."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "focus": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "first": 27,
+    "last": 32
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Join the pillars with 15-hole rails. Use a long pin through each red tail tab.",
+      "Fest 15-hullsbjelkene på stolpene. Bruk en lang pinne gjennom hvert røde bakfeste.",
+      "Соедините стойки балками на 15 отверстий. Длинные штифты проходят через красные задние крепления.",
+      "Verbinde die Stützen mit 15-Loch-Balken. Führe je einen langen Stift durch die rote Hecklasche."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -0.8,
+      0.3,
+      0.35
+    ],
+    "focus": [
+      26,
+      27,
+      12,
+      13,
+      14,
+      15,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "first": 33,
+    "last": 40
+  },
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Put the fixed middle feet inside the rails. The short arms point back.",
+      "Sett de faste midtføttene på innsiden. De korte armene peker bakover.",
+      "Поставьте неподвижные средние ноги изнутри. Короткие плечи направлены назад.",
+      "Befestige die starren Mittelfüße innen. Die kurzen Arme zeigen nach hinten."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "focus": [
+      32,
+      33,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "first": 41,
+    "last": 46
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Slide the long axles into the motors. Capture the four short shafts with bushes on the inside.",
+      "Skyv de lange akslene inn i motorene. Lås de fire korte akslene med bøssinger på innsiden.",
+      "Вставьте длинные оси в моторы. Зафиксируйте четыре короткие оси втулками изнутри.",
+      "Schiebe die langen Achsen in die Motoren. Sichere die vier kurzen Achsen innen mit Buchsen."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -1,
+      0.24,
+      -0.25
+    ],
+    "focus": [
+      32,
+      33,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "first": 47,
+    "last": 56
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Seat the middle gears. Turn them half a tooth from vertical to mesh with the end gears.",
+      "Sett på midthjulene. Drei dem en halv tann fra loddrett for å treffe endehjulene.",
+      "Установите средние шестерни. Для зацепления поверните их на половину шага зубьев от вертикали.",
+      "Setze die Mittelräder auf. Verdrehe sie um einen halben Zahn aus der Senkrechten."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "focus": [
+      46,
+      47,
+      56,
+      57
+    ],
+    "first": 57,
+    "last": 58
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Point the tan axle ends into the gears. From the nose, put both pivots on one side above their axles and both on the other side below.",
+      "Vend de beige akselendene inn i tannhjulene. Sett fra snuten skal begge tappene på én side stå over akslene og begge på den andre siden under.",
+      "Крестовые концы бежевых штифтов вставьте в шестерни. Если смотреть от носа, оба штифта с одной стороны находятся над осями, с другой стороны оба под осями.",
+      "Stecke die beigen Kreuzenden in die Zahnräder. Von der Nase aus liegen beide Zapfen einer Seite über den Achsen, beide der anderen Seite darunter."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -1,
+      -0.2,
+      -0.2
+    ],
+    "focus": [
+      56,
+      57,
+      58,
+      59,
+      62,
+      63
+    ],
+    "first": 59,
+    "last": 66
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Connect holes 2 and 12 to the pivots. The long links stay parallel to the white rails.",
+      "Sett tappene i hull 2 og 12. Langbjelkene ligger parallelt med de hvite bjelkene.",
+      "Соедините отверстия 2 и 12 со штифтами. Тяги параллельны белым балкам.",
+      "Verbinde die Zapfen mit Loch 2 und 12. Die Koppeln bleiben parallel zu den weißen Balken."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "focus": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "first": 67,
+    "last": 68
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Point the front elbows forward. Keep the pivots exposed.",
+      "Vend fremre vinkler fremover. Hold tappene synlige.",
+      "Передние уголки направьте вперёд. Оставьте оси шарниров видимыми.",
+      "Drehe die vorderen Winkel nach vorn. Lasse die Drehpunkte sichtbar."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -1,
+      0.35,
+      -0.5
+    ],
+    "focus": [
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "first": 69,
+    "last": 74
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Point the rear elbows back. Check the two moving feet on each side are level.",
+      "Vend bakre vinkler bakover. Sjekk at begge bevegelige føtter på hver side er i samme høyde.",
+      "Задние уголки направьте назад. Проверьте одинаковую высоту подвижных ног каждой стороны.",
+      "Drehe die hinteren Winkel nach hinten. Prüfe die gleiche Höhe beider beweglicher Füße je Seite."
+    ],
+    "source": "Inspiration · FLLCasts 372 · independent design",
+    "detail_eye": [
+      -1,
+      0.35,
+      0.5
+    ],
+    "focus": [
+      66,
+      67,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "first": 75,
+    "last": 80
+  }
+]

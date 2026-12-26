@@ -1,0 +1,114 @@
+0 Six-foot gear crawler
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/372-anty-lego-mindstorms-robot-that-behaves-like-an-ant
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Place the four numbered ports toward the head.
+1 15 0 -200 -40 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Insert two neck sockets underneath. Their cross holes face sideways.
+1 71 -40 -100 -180 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 40 -100 -180 1 0 0 0 0 -1 0 1 0 6536.dat
+1 0 -40 -110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Face the blue cross ends outward. Extend two white rails toward the nose.
+1 15 -20 -100 -160 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 20 -100 -160 0 1 0 -1 0 0 0 0 1 32278.dat
+1 1 -30 -100 -180 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 30 -100 -180 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Capture the sensor rib between the rails. Fit both blue pins before routing the lead to port 4.
+1 15 0 -100 -280 1 0 0 0 1 0 0 0 1 95652.dat
+1 1 0 -100 -300 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -100 -260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Hang two pillars on each face. Match the bottom holes across the body.
+1 71 -100 -100 -120 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -100 -100 40 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 100 -100 -120 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 100 -100 40 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 -90 -200 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Position both red hubs at the middle station. The motor leads exit toward the tail.
+1 15 -60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+0 STEP
+0 // Brace the motor tails with the red beams. Leave the forward hole free.
+1 4 -100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 4 100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -90 0 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 0 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Join the pillars with 15-hole rails. Use a long pin through each red tail tab.
+1 15 -120 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 120 0 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -110 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Put the fixed middle feet inside the rails. The short arms point back.
+1 71 -100 80 -60 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 71 100 80 -60 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 -110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide the long axles into the motors. Capture the four short shafts with bushes on the inside.
+1 0 -90 0 0 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 90 0 0 1 0 0 0 1 0 0 0 1 3706.dat
+1 71 -120 0 -100 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -120 0 100 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 120 0 -100 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 120 0 100 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -100 0 -100 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 -100 0 100 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 100 0 -100 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 100 0 100 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // Seat the middle gears. Turn them half a tooth from vertical to mesh with the end gears.
+1 71 -140 0 0 0 0 1 0.996917334 -0.078459096 0 0.078459096 0.996917334 0 3649.dat
+1 71 140 0 0 0 0 1 0.996917334 -0.078459096 0 0.078459096 0.996917334 0 3649.dat
+0 STEP
+0 // Point the tan axle ends into the gears. From the nose, put both pivots on one side above their axles and both on the other side below.
+1 71 -140 0 -100 0 0 1 1 0 0 0 1 0 3649.dat
+1 71 -140 0 100 0 0 1 1 0 0 0 1 0 3649.dat
+1 71 140 0 -100 0 0 1 1 0 0 0 1 0 3649.dat
+1 71 140 0 100 0 0 1 1 0 0 0 1 0 3649.dat
+1 19 -150 -20 -100 1 0 0 0 1 0 0 0 1 3749.dat
+1 19 -150 -20 100 1 0 0 0 1 0 0 0 1 3749.dat
+1 19 150 20 -100 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 19 150 20 100 -1 0 0 0 1 0 0 0 -1 3749.dat
+0 STEP
+0 // Connect holes 2 and 12 to the pivots. The long links stay parallel to the white rails.
+1 71 -160 -20 0 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 160 20 0 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Point the front elbows forward. Keep the pivots exposed.
+1 15 -180 60 -80 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 15 180 100 -80 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 -170 -20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -20 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 20 -120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Point the rear elbows back. Check the two moving feet on each side are level.
+1 15 -180 60 80 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 15 180 100 80 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 -170 -20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -20 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 20 120 1 0 0 0 1 0 0 0 1 2780.dat
