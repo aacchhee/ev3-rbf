@@ -250,5 +250,59 @@
       193
     ],
     "reason": "HOMI3 pp. 49-51, right upper front support. The 2L 32062 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      141,
+      147
+    ],
+    "reason": "Porter p. 11, printed steps 49-51. The left inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      142,
+      147
+    ],
+    "reason": "Porter p. 11, printed steps 49-51. The left outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      144,
+      149
+    ],
+    "reason": "Porter p. 11, printed steps 49-51. The right inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      145,
+      149
+    ],
+    "reason": "Porter p. 11, printed steps 49-51. The right outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      143,
+      152
+    ],
+    "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the left motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      146,
+      153
+    ],
+    "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the right motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
   }
 ]

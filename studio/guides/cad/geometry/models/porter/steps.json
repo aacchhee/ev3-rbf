@@ -1,14 +1,916 @@
 [
-  {"page":7,"text":["Start with printed steps 1–6 here. Stand the motor socket up. Fit both brackets, long rails and the first crank.","Start med trykte trinn 1–6 her. Sett motoren med kontakten opp. Monter begge vinklene, de lange bjelkene og den første sveiven.","Начните здесь с печатных шагов 1–6. Поставьте мотор разъёмом вверх. Добавьте оба уголка, длинные балки и первый кривошип.","Beginne hier mit den gedruckten Schritten 1–6. Stelle den Motor mit der Buchse nach oben. Montiere beide Winkel, die langen Balken und die erste Kurbel."],"eye":[1,-0.4,0.74]},
-  {"page":4,"text":["Continue on pages 3–4. Pin the parallel thigh links, fit two knee axles with yellow bushes and join the shin beams at the foot.","Fortsett på side 3–4. Fest de parallelle lårbjelkene, sett inn to kneakslinger med gule foringer og forbind leggene ved foten.","Продолжите на страницах 3–4. Скрепите параллельные тяги бедра, вставьте две оси колена с жёлтыми втулками и соедините голени у ступни.","Fahre auf den Seiten 3–4 fort. Verbinde die parallelen Oberschenkelstreben, setze zwei Knieachsen mit gelben Buchsen ein und verbinde die Unterschenkel am Fuß."],"eye":[1,-0.4,0.74]},
-  {"page":5,"text":["Raise the arch over the motor, brace it down to the first red handle and fit the opposite crank.","Reis buen over motoren, støtt den mot det første røde håndtaket og monter sveiven på motsatt side.","Соберите арку над мотором, соедините её с первой красной рукояткой и установите второй кривошип.","Baue den Bogen über dem Motor, stütze ihn am ersten roten Griff ab und setze die gegenüberliegende Kurbel ein."],"eye":[1,-0.4,0.74]},
-  {"page":6,"text":["Build the second leg with the knee forward. Keep its links parallel and finish the foot.","Bygg det andre beinet med kneet fremover. Hold leddene parallelle og fullfør foten.","Соберите вторую ногу коленом вперёд. Сохраняйте параллельность тяг и завершите ступню.","Baue das zweite Bein mit dem Knie nach vorn. Halte die Streben parallel und vervollständige den Fuß."],"eye":[-1,-0.34,0.55]},
-  {"page":8,"text":["Fit the infrared sensor facing the cart. Close the arch and add the second red handle.","Monter den infrarøde sensoren vendt mot vognen. Lukk buen og fest det andre røde håndtaket.","Направьте инфракрасный датчик к тележке. Замкните арку и добавьте вторую красную рукоятку.","Richte den Infrarotsensor zum Wagen aus. Schließe den Bogen und befestige den zweiten roten Griff."],"eye":[1,-0.54,0.78]},
-  {"page":10,"text":["Start the cart on page 9. Pin the black rails along the EV3. Join their raised ends with the two crosspieces.","Begynn på vognen på side 9. Fest de svarte skinnene langs EV3. Forbind de hevede endene med to tverrstykker.","Начните тележку со страницы 9. Прикрепите чёрные балки по бокам EV3. Соедините поднятые концы двумя перекладинами.","Beginne den Wagen auf Seite 9. Stecke die schwarzen Schienen an die Seiten des EV3. Verbinde die erhöhten Enden mit zwei Querstreben."],"eye":[0.94,-0.59,1]},
-  {"page":11,"text":["Build the steering beam separately. Slide in both axles with their red bushes before adding the second beam.","Bygg styrebjelken for seg. Skyv inn begge akslingene med røde foringer før du setter på den andre bjelken.","Соберите рулевой узел отдельно. Вставьте обе оси с красными втулками перед установкой второй балки.","Baue die Lenkung getrennt. Schiebe beide Achsen mit den roten Buchsen ein, bevor du den zweiten Balken aufsetzt."],"eye":[-0.72,0.64,1]},
-  {"page":12,"text":["Fit the red brackets to the medium motor. Connect the steering beam and mount the unit under the EV3.","Fest de røde vinklene på den mellomstore motoren. Koble til styrebjelken og monter enheten under EV3.","Закрепите красные кронштейны на среднем моторе. Присоедините рулевую балку и установите узел под EV3.","Befestige die roten Halter am mittleren Motor. Verbinde die Lenkung und montiere die Einheit unter dem EV3."],"eye":[-0.72,0.64,1]},
-  {"page":13,"text":["Fit the small roller at the centre. Run the long black axles back along the cart.","Fest den lille rullen i midten. Før de lange svarte akslingene bakover langs vognen.","Установите маленький ролик по центру. Направьте длинные чёрные оси назад вдоль тележки.","Setze die kleine Rolle in die Mitte. Führe die langen schwarzen Achsen am Wagen entlang nach hinten."],"eye":[0.94,-0.59,1]},
-  {"page":14,"text":["Join both handles to the cart. Check the circled hinge in printed step 69.","Koble begge håndtakene til vognen. Sjekk hengslet med rød ring i trykt trinn 69.","Соедините обе рукоятки с тележкой. Проверьте обведённый шарнир на печатном шаге 69.","Verbinde beide Griffe mit dem Wagen. Prüfe das eingekreiste Gelenk im gedruckten Schritt 69."],"eye":[1,-0.54,0.78]},
-  {"page":15,"text":["Pair the white side panels around two grey frames. Turn the tray over, fit the hinge pieces and lower it onto the cart.","Sett de hvite sidepanelene parvis rundt to grå rammer. Snu brettet, monter hengslene og senk det på vognen.","Закрепите белые боковые панели попарно вокруг двух серых рам. Переверните лоток, установите шарниры и опустите его на тележку.","Setze die weißen Seitenteile paarweise an zwei graue Rahmen. Drehe die Ladefläche um, montiere die Gelenke und senke die Fläche auf den Wagen."],"eye":[0.94,-0.59,1]},
-  {"page":16,"text":["Fit both wheels. Compare the small tyre with the red arrow before moving the steering by hand.","Monter begge hjulene. Sjekk det lille dekket mot den røde pilen før du beveger styringen for hånd.","Установите оба колеса. Сверьте положение маленькой шины с красной стрелкой, затем проверьте рулевой узел рукой.","Stecke beide Räder auf. Vergleiche den kleinen Reifen mit dem roten Pfeil, bevor du die Lenkung von Hand bewegst."],"eye":[1,-0.54,0.78]}
+  {
+    "page": 7,
+    "eye": [
+      1.0,
+      -0.44,
+      0.4
+    ],
+    "placements": [
+      1,
+      3,
+      4,
+      12,
+      13
+    ],
+    "text": [
+      "Start with print 1 on page 7. Stand the large motor socket up and insert the pins.",
+      "Begynn med figur 1 på side 7. Sett den store motoren med kontakten opp og sett inn pinnene.",
+      "Начните с рисунка 1 на странице 7. Поставьте большой мотор разъёмом вверх и вставьте штифты.",
+      "Beginne mit Abbildung 1 auf Seite 7. Stelle den großen Motor mit der Buchse nach oben auf und stecke die Stifte ein."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      -0.2,
+      -0.7,
+      1.0
+    ],
+    "placements": [
+      2,
+      5,
+      6,
+      7,
+      11,
+      14,
+      15,
+      16
+    ],
+    "text": [
+      "Attach both L-brackets. Add the axle pins and black pins.",
+      "Fest begge L-brakettene. Sett inn akselpinnene og de svarte pinnene.",
+      "Закрепите оба Г-образных кронштейна. Добавьте штифты с полуосью и чёрные штифты.",
+      "Befestige beide L-Winkel. Setze die Achsstifte und die schwarzen Stifte ein."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      0.42,
+      -0.5,
+      0.85
+    ],
+    "placements": [
+      8,
+      9,
+      10,
+      17,
+      18,
+      19
+    ],
+    "text": [
+      "Fit the long rails with two blue pins at each free end.",
+      "Fest de lange skinnene med to blå pinner i hver frie ende.",
+      "Установите длинные продольные балки с двумя синими штифтами на каждом свободном конце.",
+      "Bringe die langen Schienen mit je zwei blauen Stiften an jedem freien Ende an."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      1.0,
+      -0.2,
+      0.48
+    ],
+    "placements": [
+      20,
+      21,
+      22,
+      23
+    ],
+    "text": [
+      "Fit the short crank to the orange hub. Pin the first connecting rod to its free end.",
+      "Fest den korte sveiven til det oransje navet. Fest den første veivstangen med en pinne i den frie enden av sveiven.",
+      "Установите короткий кривошип на оранжевую ступицу. Штифтом закрепите первый шатун на свободном конце кривошипа.",
+      "Setze die kurze Kurbel auf die orangefarbene Nabe. Befestige die erste Schubstange mit einem Stift am freien Ende der Kurbel."
+    ]
+  },
+  {
+    "page": 3,
+    "eye": [
+      1.0,
+      -0.23,
+      0.43
+    ],
+    "placements": [
+      24,
+      25,
+      26,
+      31,
+      32
+    ],
+    "text": [
+      "Continue at print 7. Hang the first thigh beam and connect the rod.",
+      "Fortsett med figur 7. Heng opp den første lårbjelken og koble til veivstangen.",
+      "Продолжите с рисунка 7. Подвесьте первую балку бедра и присоедините шатун.",
+      "Fahre mit Abbildung 7 fort. Hänge den ersten Oberschenkelbalken ein und verbinde ihn mit der Schubstange."
+    ]
+  },
+  {
+    "page": 3,
+    "eye": [
+      1.0,
+      -0.4,
+      -0.24
+    ],
+    "placements": [
+      27,
+      28,
+      29,
+      30,
+      33
+    ],
+    "text": [
+      "Hang the parallel link. Close both short braces outside the leg.",
+      "Heng opp det parallelle leddet. Fest begge de korte stagene på utsiden av beinet.",
+      "Подвесьте параллельное звено. Закрепите обе короткие распорки с внешней стороны ноги.",
+      "Hänge die parallele Strebe ein. Befestige die beiden kurzen Stützen außen am Bein."
+    ]
+  },
+  {
+    "page": 4,
+    "eye": [
+      1.0,
+      -0.32,
+      0.46
+    ],
+    "placements": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "text": [
+      "Join the two shin beams at the knee axles. Retain both ends with yellow spacers.",
+      "Koble sammen de to leggbjelkene ved kneakslene. Sikre begge endene med gule avstandsringer.",
+      "Соедините две балки голени на осях колена. Закрепите оба конца жёлтыми распорными кольцами.",
+      "Verbinde die beiden Unterschenkelbalken an den Knieachsen. Sichere beide Enden mit gelben Abstandshaltern."
+    ]
+  },
+  {
+    "page": 4,
+    "eye": [
+      0.87,
+      -0.5,
+      1.0
+    ],
+    "placements": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "text": [
+      "Join the two L-shaped feet with three long pins through the shins.",
+      "Koble sammen de to L-formede fotdelene med tre lange pinner gjennom leggbjelkene.",
+      "Соедините две Г-образные части стопы тремя длинными штифтами, пропустив их через балки голени.",
+      "Verbinde die beiden L-förmigen Fußteile mit drei langen Stiften durch die Unterschenkelbalken."
+    ]
+  },
+  {
+    "page": 4,
+    "eye": [
+      1.0,
+      -0.25,
+      0.45
+    ],
+    "placements": [
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "text": [
+      "Build up the first shoulder with the two offset bends.",
+      "Bygg den første skulderen med de to forskjøvne vinkelstykkene.",
+      "Соберите первое плечо из двух изогнутых деталей со смещением.",
+      "Baue die erste Schulter mit den beiden versetzten Winkelstücken auf."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      1.0,
+      -0.4,
+      0.57
+    ],
+    "placements": [
+      52,
+      53,
+      56,
+      57
+    ],
+    "text": [
+      "Join the two bent beams on the diagonal. The concealed overlap is inferred.",
+      "Koble sammen de to bøyde bjelkene på skrå. Den skjulte overlappingen er anslått.",
+      "Соедините две изогнутые балки по диагонали. Скрытое место их перекрытия показано предположительно.",
+      "Verbinde die beiden gebogenen Balken diagonal. Die verdeckte Überlappung ist geschätzt."
+    ],
+    "first": 10
+  },
+  {
+    "page": 5,
+    "eye": [
+      1.0,
+      -0.48,
+      0.4
+    ],
+    "placements": [
+      54,
+      55,
+      58
+    ],
+    "text": [
+      "Pin the brace at both ends and add the first red handle.",
+      "Fest staget med pinner i begge ender og sett på det første røde håndtaket.",
+      "Закрепите распорку штифтами с обоих концов и установите первую красную ручку.",
+      "Befestige die Strebe an beiden Enden mit Stiften und bringe den ersten roten Griff an."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      -1.0,
+      -0.23,
+      -0.4
+    ],
+    "placements": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "text": [
+      "Turn the walker. Set the opposite crank half a turn away and add its rod.",
+      "Snu gangroboten. Sett sveiven på motsatt side en halv omdreining forskjøvet fra den første og fest veivstangen.",
+      "Разверните шагающего робота. Установите противоположный кривошип со сдвигом на пол-оборота относительно первого и присоедините его шатун.",
+      "Drehe den Laufroboter um. Montiere die gegenüberliegende Kurbel um eine halbe Umdrehung zur ersten versetzt und bringe ihre Schubstange an."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      -1.0,
+      -0.23,
+      0.6
+    ],
+    "placements": [
+      64,
+      65,
+      66,
+      71,
+      72
+    ],
+    "text": [
+      "Pivot the next thigh beam forward to meet the rod.",
+      "Sving den neste lårbjelken frem til den møter veivstangen.",
+      "Поверните следующую балку бедра вперёд до совмещения с шатуном.",
+      "Schwenke den nächsten Oberschenkelbalken nach vorn, bis er die Schubstange erreicht."
+    ]
+  },
+  {
+    "page": 6,
+    "eye": [
+      -1.0,
+      -0.41,
+      0.33
+    ],
+    "placements": [
+      67,
+      68,
+      69,
+      70,
+      73
+    ],
+    "text": [
+      "Add the matching parallel link and the outside braces.",
+      "Fest det tilsvarende parallelle leddet og de ytre stagene.",
+      "Добавьте такое же параллельное звено и наружные распорки.",
+      "Bringe die passende parallele Strebe und die äußeren Stützen an."
+    ]
+  },
+  {
+    "page": 6,
+    "eye": [
+      -1.0,
+      -0.38,
+      0.37
+    ],
+    "placements": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "text": [
+      "Attach both shins to the bent leg. Check the four yellow spacers.",
+      "Fest begge leggbjelkene til det bøyde beinet. Sjekk de fire gule avstandsringene.",
+      "Закрепите обе балки голени на согнутой ноге. Проверьте четыре жёлтых распорных кольца.",
+      "Befestige beide Unterschenkelbalken am angewinkelten Bein. Prüfe die vier gelben Abstandshalter."
+    ]
+  },
+  {
+    "page": 6,
+    "eye": [
+      -1.0,
+      -0.4,
+      0.4
+    ],
+    "placements": [
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "text": [
+      "Repeat the foot with three long blue pins.",
+      "Bygg den andre foten på samme måte med tre lange blå pinner.",
+      "Так же соберите вторую стопу с тремя длинными синими штифтами.",
+      "Baue den zweiten Fuß genauso mit drei langen blauen Stiften."
+    ]
+  },
+  {
+    "page": 8,
+    "eye": [
+      0.7,
+      -0.52,
+      1.0
+    ],
+    "placements": [
+      59,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "text": [
+      "Build the infrared head with the eyes forward. Centre the sensor on its axle.",
+      "Bygg hodet med den infrarøde sensoren og øynene vendt fremover. Sentrer sensoren på akselen.",
+      "Соберите голову с инфракрасным датчиком так, чтобы глаза смотрели вперёд. Расположите датчик посередине оси.",
+      "Baue den Kopf mit dem Infrarotsensor so, dass die Augen nach vorn zeigen. Richte den Sensor mittig auf seiner Achse aus."
+    ],
+    "first": 17
+  },
+  {
+    "page": 8,
+    "eye": [
+      -1.0,
+      -0.42,
+      0.6
+    ],
+    "placements": [
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "text": [
+      "Close the shoulder around the head support.",
+      "Lukk skulderen rundt hodestøtten.",
+      "Замкните плечо вокруг опоры головы.",
+      "Schließe die Schulter um die Kopfstütze."
+    ]
+  },
+  {
+    "page": 8,
+    "eye": [
+      -1.0,
+      -0.28,
+      0.6
+    ],
+    "placements": [
+      92,
+      93,
+      96,
+      97
+    ],
+    "text": [
+      "Prepare the other diagonal brace. Mirror the first overlap.",
+      "Gjør klart det andre skråstaget. Speilvend overlappingen fra det første.",
+      "Подготовьте вторую диагональную распорку. Повторите перекрытие первой распорки зеркально.",
+      "Bereite die zweite Diagonalstrebe vor. Übernimm die Überlappung der ersten Strebe spiegelverkehrt."
+    ],
+    "first": 19
+  },
+  {
+    "page": 8,
+    "eye": [
+      -1.0,
+      -0.42,
+      0.51
+    ],
+    "placements": [
+      94,
+      95,
+      98
+    ],
+    "text": [
+      "Seat the brace and second red handle. Leave the walker aside.",
+      "Sett staget og det andre røde håndtaket på plass. Legg gangroboten til side.",
+      "Установите распорку и вторую красную ручку. Отложите шагающего робота.",
+      "Setze die Strebe und den zweiten roten Griff ein. Lege den Laufroboter beiseite."
+    ]
+  },
+  {
+    "page": 9,
+    "eye": [
+      1.0,
+      -0.86,
+      1.0
+    ],
+    "placements": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      123,
+      124,
+      125,
+      126
+    ],
+    "text": [
+      "Start the cart separately. Insert four pins on each side of the EV3.",
+      "Begynn å bygge vognen for seg. Sett fire pinner på hver side av EV3-klossen.",
+      "Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.",
+      "Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein."
+    ],
+    "first": 21
+  },
+  {
+    "page": 9,
+    "eye": [
+      -0.42,
+      -0.58,
+      1
+    ],
+    "placements": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      128,
+      129,
+      130,
+      131,
+      137
+    ],
+    "text": [
+      "Attach the first bent rail. Build the lower tie with grey sleeves and red joiners.",
+      "Fest den første bøyde skinnen. Bygg den nedre tverrforbindelsen med grå hylser og røde koblingsstykker.",
+      "Закрепите первую изогнутую продольную балку. Соберите нижнюю стяжку из серых муфт и красных соединителей.",
+      "Befestige die erste gebogene Schiene. Baue die untere Querverbindung mit grauen Hülsen und roten Verbindern."
+    ],
+    "first": 22
+  },
+  {
+    "page": 10,
+    "eye": [
+      1.0,
+      -0.52,
+      0.7
+    ],
+    "placements": [
+      127
+    ],
+    "text": [
+      "Close the tie with the other bent rail.",
+      "Lukk tverrforbindelsen med den andre bøyde skinnen.",
+      "Замкните стяжку второй изогнутой продольной балкой.",
+      "Schließe die Querverbindung mit der anderen gebogenen Schiene."
+    ],
+    "first": 21
+  },
+  {
+    "page": 10,
+    "eye": [
+      0.67,
+      -0.75,
+      1.0
+    ],
+    "placements": [
+      119,
+      120,
+      132,
+      133,
+      136,
+      187,
+      194
+    ],
+    "text": [
+      "Use three separate axles across the top. Turn the red ends down.",
+      "Monter tre separate aksler på tvers øverst. Vri de røde endene nedover.",
+      "Установите сверху поперёк тележки три отдельные оси. Поверните красные концы вниз.",
+      "Setze oben drei einzelne Achsen quer ein. Drehe die roten Enden nach unten."
+    ],
+    "first": 21
+  },
+  {
+    "page": 10,
+    "eye": [
+      0.62,
+      0.92,
+      1.0
+    ],
+    "placements": [
+      121,
+      122,
+      134,
+      135
+    ],
+    "text": [
+      "Turn the cart over. Insert four pins in the holes below the numbered inputs.",
+      "Snu vognen. Sett fire pinner i hullene under de nummererte inngangene.",
+      "Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.",
+      "Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen."
+    ],
+    "first": 21
+  },
+  {
+    "page": 11,
+    "eye": [
+      0.3,
+      -0.68,
+      1.0
+    ],
+    "placements": [
+      138,
+      140,
+      141,
+      144,
+      146,
+      147,
+      150
+    ],
+    "text": [
+      "Prepare the first thirteen-hole beam with six bearing pins. Turn the inner pair across the others.",
+      "Sett seks lagertapper i den første bjelken med 13 hull. Vri det innerste paret på tvers av de andre.",
+      "Установите шесть опорных штифтов в первую балку с 13 отверстиями. Поверните внутреннюю пару поперёк остальных.",
+      "Bestücke den ersten Balken mit 13 Löchern mit sechs Lagerstiften. Drehe das innere Paar quer zu den übrigen."
+    ],
+    "first": 26
+  },
+  {
+    "page": 11,
+    "eye": [
+      0.44,
+      -0.7,
+      1.0
+    ],
+    "placements": [
+      142,
+      143,
+      148,
+      149
+    ],
+    "text": [
+      "Pass each stopped axle through its bearings with a red bush between them.",
+      "Før hver aksel med stopp gjennom lagrene med en rød bøssing mellom dem.",
+      "Проденьте каждую ось с упором через её опоры, поместив между ними красную втулку.",
+      "Führe jede Achse mit Anschlag durch ihre Lager. Setze dazwischen jeweils eine rote Buchse."
+    ],
+    "first": 26
+  },
+  {
+    "page": 11,
+    "eye": [
+      -0.39,
+      -0.6,
+      -0.86
+    ],
+    "placements": [
+      139,
+      145,
+      151
+    ],
+    "text": [
+      "Close the assembly with the other beam. Add two black pins towards the motor.",
+      "Lukk enheten med den andre bjelken. Sett inn to svarte pinner som peker mot motoren.",
+      "Закройте узел второй балкой. Вставьте два чёрных штифта в направлении мотора.",
+      "Schließe die Baugruppe mit dem zweiten Balken. Setze zwei schwarze Stifte so ein, dass sie zum Motor zeigen."
+    ],
+    "first": 26
+  },
+  {
+    "page": 12,
+    "eye": [
+      0.7,
+      0.56,
+      1.0
+    ],
+    "placements": [
+      152,
+      153,
+      154,
+      155,
+      158,
+      159,
+      160
+    ],
+    "text": [
+      "Point the mounting lugs away from the EV3. Fit the axle pins and red upright blocks.",
+      "La festeørene peke bort fra EV3-klossen. Monter akselpinnene og de stående røde klossene.",
+      "Направьте крепёжные проушины в сторону от блока EV3. Установите штифты с полуосью и вертикальные красные блоки.",
+      "Richte die Befestigungsösen vom EV3-Stein weg aus. Bringe die Achsstifte und die aufrechten roten Blöcke an."
+    ],
+    "first": 29
+  },
+  {
+    "page": 12,
+    "eye": [
+      0.6,
+      0.8,
+      1.0
+    ],
+    "placements": [
+      156,
+      157,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "text": [
+      "Mount the motor behind the wheel beam. Pass the black axle through the lower links.",
+      "Monter motoren bak hjulbjelken. Før den svarte akselen gjennom de nedre leddene.",
+      "Установите мотор за колёсной балкой. Проденьте чёрную ось через нижние звенья.",
+      "Montiere den Motor hinter dem Radträger. Schiebe die schwarze Achse durch die unteren Laschen."
+    ],
+    "first": 26
+  },
+  {
+    "page": 12,
+    "eye": [
+      -0.76,
+      0.7,
+      1.0
+    ],
+    "placements": [
+      166,
+      167
+    ],
+    "text": [
+      "Fit the motor and wheel beam under the brick. Insert the drive axle and red sleeve.",
+      "Fest motoren og hjulbjelken under EV3-klossen. Sett inn drivakselen og den røde hylsen.",
+      "Закрепите мотор и колёсную балку под блоком EV3. Вставьте ведущую ось и красную муфту.",
+      "Befestige Motor und Radträger unter dem EV3-Stein. Setze die Antriebsachse und die rote Hülse ein."
+    ],
+    "first": 21
+  },
+  {
+    "page": 13,
+    "eye": [
+      0.86,
+      0.27,
+      1.0
+    ],
+    "placements": [
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174
+    ],
+    "text": [
+      "Build the small roller assembly. Fit it to the drive axle in the raised position.",
+      "Bygg den lille rulleenheten. Fest den på drivakselen i løftet stilling.",
+      "Соберите небольшой узел с роликом. Установите его на ведущую ось в поднятом положении.",
+      "Baue die kleine Rolleneinheit zusammen. Befestige sie in angehobener Stellung an der Antriebsachse."
+    ],
+    "first": 32
+  },
+  {
+    "page": 13,
+    "eye": [
+      1.0,
+      -0.48,
+      1.0
+    ],
+    "placements": [
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      221,
+      222
+    ],
+    "text": [
+      "Attach both upper side shafts. Fit the pointed red ends.",
+      "Fest begge de øvre sideakslene. Sett på de spisse røde endestykkene.",
+      "Закрепите обе верхние боковые оси. Наденьте заострённые красные наконечники.",
+      "Befestige die beiden oberen Seitenachsen. Setze die spitzen roten Endstücke auf."
+    ],
+    "first": 21
+  },
+  {
+    "page": 14,
+    "eye": [
+      1.0,
+      -0.6,
+      0.72
+    ],
+    "placements": [
+      181,
+      185,
+      186,
+      188,
+      192,
+      193
+    ],
+    "text": [
+      "Slide the cart onto the two handles. Pin the upright brackets beside them.",
+      "Skyv vognen inn på de to håndtakene. Fest de stående brakettene ved siden av dem med pinner.",
+      "Надвиньте тележку на обе ручки. Рядом с ними закрепите вертикальные кронштейны штифтами.",
+      "Schiebe den Wagen auf die beiden Griffe. Befestige die aufrechten Halter daneben mit Stiften."
+    ]
+  },
+  {
+    "page": 14,
+    "eye": [
+      -0.8,
+      -0.6,
+      0.54
+    ],
+    "placements": [
+      182,
+      184,
+      189,
+      191
+    ],
+    "text": [
+      "Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.",
+      "Sett de øvre akslene i de grå koblingsstykkene. Gjør klar begge de røde stopperne ved brettets dreiepunkter.",
+      "Вставьте верхние оси в серые соединители. Подготовьте оба красных упора у шарниров лотка.",
+      "Setze die oberen Achsen in die grauen Verbinder ein. Bereite beide roten Anschläge an den Drehpunkten der Ladefläche vor."
+    ]
+  },
+  {
+    "page": 14,
+    "eye": [
+      -0.51,
+      -0.64,
+      1.0
+    ],
+    "placements": [
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "text": [
+      "Start the tray. Join the first two white panels at their broad ends and add four frame pins.",
+      "Begynn på brettet. Koble sammen de to første hvite panelene i de brede endene og sett inn fire pinner til rammene.",
+      "Начните сборку лотка. Соедините первые две белые панели широкими концами и вставьте четыре штифта для рам.",
+      "Beginne mit der Ladefläche. Verbinde die ersten beiden weißen Paneele an den breiten Enden und setze vier Stifte für die Rahmen ein."
+    ],
+    "first": 36
+  },
+  {
+    "page": 14,
+    "eye": [
+      0.51,
+      -0.64,
+      1.0
+    ],
+    "placements": [
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214
+    ],
+    "text": [
+      "Mirror the second panel pair with the shorter point towards the walker.",
+      "Bygg det andre panelparet speilvendt med den korteste spissen mot gangroboten.",
+      "Соберите вторую пару панелей зеркально, направив короткое остриё к шагающему роботу.",
+      "Baue das zweite Paneelpaar spiegelverkehrt. Die kürzere Spitze zeigt zum Laufroboter."
+    ],
+    "first": 37
+  },
+  {
+    "page": 15,
+    "eye": [
+      0.47,
+      -0.88,
+      0.69
+    ],
+    "placements": [
+      195,
+      196
+    ],
+    "text": [
+      "Press the two grey frames between the panel pairs. Check that their short ends meet.",
+      "Trykk de to grå rammene på plass mellom panelparene. Sjekk at de korte endene møtes.",
+      "Вставьте две серые рамы между парами панелей. Убедитесь, что их короткие стороны соприкасаются.",
+      "Drücke die beiden grauen Rahmen zwischen die Paneelpaare. Prüfe, ob ihre kurzen Enden aneinanderliegen."
+    ],
+    "first": 36
+  },
+  {
+    "page": 15,
+    "eye": [
+      -0.41,
+      0.73,
+      1.0
+    ],
+    "placements": [
+      205,
+      206,
+      215,
+      216
+    ],
+    "text": [
+      "Turn the tray over and fit the two grey hinge blocks at the rear corners.",
+      "Snu brettet og fest de to grå hengselklossene i de bakre hjørnene.",
+      "Переверните лоток и установите два серых шарнирных блока в задних углах.",
+      "Drehe die Ladefläche um und befestige die beiden grauen Scharnierblöcke an den hinteren Ecken."
+    ],
+    "first": 36
+  },
+  {
+    "page": 15,
+    "eye": [
+      0.57,
+      -0.95,
+      0.4
+    ],
+    "placements": [
+      183,
+      190
+    ],
+    "text": [
+      "Fit both pivot axles before lowering the tray. The hidden stops are inferred.",
+      "Sett inn begge dreieakslene før du senker brettet. Plasseringen av de skjulte stopperne er anslått.",
+      "Вставьте обе оси шарниров, прежде чем опускать лоток. Расположение скрытых упоров показано предположительно.",
+      "Setze beide Drehachsen ein, bevor du die Ladefläche absenkst. Die Lage der verdeckten Anschläge ist geschätzt."
+    ]
+  },
+  {
+    "page": 16,
+    "eye": [
+      -0.88,
+      -0.5,
+      1.0
+    ],
+    "placements": [
+      217,
+      218
+    ],
+    "text": [
+      "Fit a tyre to the first rim and slide it onto its axle.",
+      "Tre et dekk på den første felgen og skyv hjulet inn på akselen.",
+      "Наденьте шину на первый обод и установите колесо на ось.",
+      "Ziehe einen Reifen auf die erste Felge und schiebe das Rad auf die Achse."
+    ]
+  },
+  {
+    "page": 16,
+    "eye": [
+      0.88,
+      -0.5,
+      1.0
+    ],
+    "placements": [
+      219,
+      220
+    ],
+    "text": [
+      "Attach the other wheel. Compare the raised roller and the unpowered side view on page 17.",
+      "Monter det andre hjulet. Sammenlign den løftede rullen og modellen sett fra siden med strømmen av med bildene på side 17.",
+      "Установите второе колесо. Сверьте положение поднятого ролика и вид сбоку при отключённом питании с изображениями на странице 17.",
+      "Montiere das zweite Rad. Vergleiche die angehobene Rolle und die Seitenansicht bei ausgeschalteter Stromversorgung mit den Abbildungen auf Seite 17."
+    ]
+  }
 ]

@@ -12,195 +12,675 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ![Porter Robot](porter-reference.png)
 
-## 1 / 12
+## 1 / 42
 
-**EN** · Start with printed steps 1–6 here. Stand the motor socket up. Fit both brackets, long rails and the first crank.
+**EN** · Start with print 1 on page 7. Stand the large motor socket up and insert the pins.
 
-**NB** · Start med trykte trinn 1–6 her. Sett motoren med kontakten opp. Monter begge vinklene, de lange bjelkene og den første sveiven.
+**NB** · Begynn med figur 1 på side 7. Sett den store motoren med kontakten opp og sett inn pinnene.
 
-**RU** · Начните здесь с печатных шагов 1–6. Поставьте мотор разъёмом вверх. Добавьте оба уголка, длинные балки и первый кривошип.
+**RU** · Начните с рисунка 1 на странице 7. Поставьте большой мотор разъёмом вверх и вставьте штифты.
 
-**DE** · Beginne hier mit den gedruckten Schritten 1–6. Stelle den Motor mit der Buchse nach oben. Montiere beide Winkel, die langen Balken und die erste Kurbel.
+**DE** · Beginne mit Abbildung 1 auf Seite 7. Stelle den großen Motor mit der Buchse nach oben auf und stecke die Stifte ein.
 
-1 × `95658` · 2 × `32526` · 8 × `6558` · 6 × `2780` · 2 × `32525` · 1 × `43093` · 1 × `32523` · 1 × `3673` · 1 × `40490`
+1 × `95658` · 2 × `6558` · 2 × `2780`
 
 ![Porter Robot · 1](steps/porter-reference-01.png)
 
 [Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 2 / 12
+## 2 / 42
 
-**EN** · Continue on pages 3–4. Pin the parallel thigh links, fit two knee axles with yellow bushes and join the shin beams at the foot.
+**EN** · Attach both L-brackets. Add the axle pins and black pins.
 
-**NB** · Fortsett på side 3–4. Fest de parallelle lårbjelkene, sett inn to kneakslinger med gule foringer og forbind leggene ved foten.
+**NB** · Fest begge L-brakettene. Sett inn akselpinnene og de svarte pinnene.
 
-**RU** · Продолжите на страницах 3–4. Скрепите параллельные тяги бедра, вставьте две оси колена с жёлтыми втулками и соедините голени у ступни.
+**RU** · Закрепите оба Г-образных кронштейна. Добавьте штифты с полуосью и чёрные штифты.
 
-**DE** · Fahre auf den Seiten 3–4 fort. Verbinde die parallelen Oberschenkelstreben, setze zwei Knieachsen mit gelben Buchsen ein und verbinde die Unterschenkel am Fuß.
+**DE** · Befestige beide L-Winkel. Setze die Achsstifte und die schwarzen Stifte ein.
 
-2 × `40490` · 2 × `3673` · 4 × `2780` · 2 × `32523` · 1 × `6558` · 1 × `3749` · 2 × `32524` · 2 × `4519` · 4 × `32123b` · 2 × `43093` · 1 × `32140`
+2 × `32526` · 2 × `43093` · 4 × `2780`
 
 ![Porter Robot · 2](steps/porter-reference-02.png)
 
-[Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
+[Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 3 / 12
+## 3 / 42
 
-**EN** · Raise the arch over the motor, brace it down to the first red handle and fit the opposite crank.
+**EN** · Fit the long rails with two blue pins at each free end.
 
-**NB** · Reis buen over motoren, støtt den mot det første røde håndtaket og monter sveiven på motsatt side.
+**NB** · Fest de lange skinnene med to blå pinner i hver frie ende.
 
-**RU** · Соберите арку над мотором, соедините её с первой красной рукояткой и установите второй кривошип.
+**RU** · Установите длинные продольные балки с двумя синими штифтами на каждом свободном конце.
 
-**DE** · Baue den Bogen über dem Motor, stütze ihn am ersten roten Griff ab und setze die gegenüberliegende Kurbel ein.
+**DE** · Bringe die langen Schienen mit je zwei blauen Stiften an jedem freien Ende an.
 
-1 × `32009` · 2 × `41239` · 2 × `43093` · 1 × `2780` · 1 × `6536` · 1 × `3707` · 1 × `32523` · 1 × `3673` · 1 × `40490`
+2 × `41239` · 4 × `6558`
 
 ![Porter Robot · 3](steps/porter-reference-03.png)
 
-[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
+[Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 4 / 12
+## 4 / 42
 
-**EN** · Build the second leg with the knee forward. Keep its links parallel and finish the foot.
+**EN** · Fit the short crank to the orange hub. Pin the first connecting rod to its free end.
 
-**NB** · Bygg det andre beinet med kneet fremover. Hold leddene parallelle og fullfør foten.
+**NB** · Fest den korte sveiven til det oransje navet. Fest den første veivstangen med en pinne i den frie enden av sveiven.
 
-**RU** · Соберите вторую ногу коленом вперёд. Сохраняйте параллельность тяг и завершите ступню.
+**RU** · Установите короткий кривошип на оранжевую ступицу. Штифтом закрепите первый шатун на свободном конце кривошипа.
 
-**DE** · Baue das zweite Bein mit dem Knie nach vorn. Halte die Streben parallel und vervollständige den Fuß.
+**DE** · Setze die kurze Kurbel auf die orangefarbene Nabe. Befestige die erste Schubstange mit einem Stift am freien Ende der Kurbel.
 
-2 × `40490` · 2 × `3673` · 4 × `2780` · 2 × `32523` · 1 × `6558` · 1 × `3749` · 2 × `32524` · 2 × `4519` · 4 × `32123b` · 2 × `43093` · 1 × `32140`
+1 × `43093` · 1 × `32523` · 1 × `3673` · 1 × `40490`
 
 ![Porter Robot · 4](steps/porter-reference-04.png)
 
-[Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
+[Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 5 / 12
+## 5 / 42
 
-**EN** · Fit the infrared sensor facing the cart. Close the arch and add the second red handle.
+**EN** · Continue at print 7. Hang the first thigh beam and connect the rod.
 
-**NB** · Monter den infrarøde sensoren vendt mot vognen. Lukk buen og fest det andre røde håndtaket.
+**NB** · Fortsett med figur 7. Heng opp den første lårbjelken og koble til veivstangen.
 
-**RU** · Направьте инфракрасный датчик к тележке. Замкните арку и добавьте вторую красную рукоятку.
+**RU** · Продолжите с рисунка 7. Подвесьте первую балку бедра и присоедините шатун.
 
-**DE** · Richte den Infrarotsensor zum Wagen aus. Schließe den Bogen und befestige den zweiten roten Griff.
+**DE** · Fahre mit Abbildung 7 fort. Hänge den ersten Oberschenkelbalken ein und verbinde ihn mit der Schubstange.
 
-1 × `32009` · 2 × `41239` · 1 × `43093` · 3 × `2780` · 1 × `6536` · 2 × `32523` · 2 × `32316` · 1 × `95654` · 1 × `3705` · 2 × `32123b`
+1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
 
 ![Porter Robot · 5](steps/porter-reference-05.png)
 
-[Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
+[Porter Robot · 3](../../../../lessons/ev3lessons/porter/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=3)
 
-## 6 / 12
+## 6 / 42
 
-**EN** · Start the cart on page 9. Pin the black rails along the EV3. Join their raised ends with the two crosspieces.
+**EN** · Hang the parallel link. Close both short braces outside the leg.
 
-**NB** · Begynn på vognen på side 9. Fest de svarte skinnene langs EV3. Forbind de hevede endene med to tverrstykker.
+**NB** · Heng opp det parallelle leddet. Fest begge de korte stagene på utsiden av beinet.
 
-**RU** · Начните тележку со страницы 9. Прикрепите чёрные балки по бокам EV3. Соедините поднятые концы двумя перекладинами.
+**RU** · Подвесьте параллельное звено. Закрепите обе короткие распорки с внешней стороны ноги.
 
-**DE** · Beginne den Wagen auf Seite 9. Stecke die schwarzen Schienen an die Seiten des EV3. Verbinde die erhöhten Enden mit zwei Querstreben.
+**DE** · Hänge die parallele Strebe ein. Befestige die beiden kurzen Stützen außen am Bein.
 
-1 × `95646` · 6 × `2780` · 2 × `43093` · 2 × `32271` · 2 × `43857` · 2 × `62462` · 2 × `6538b` · 2 × `6558` · 2 × `32034` · 2 × `60483` · 1 × `3707` · 1 × `4519`
+1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
 
 ![Porter Robot · 6](steps/porter-reference-06.png)
 
-[Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
+[Porter Robot · 3](../../../../lessons/ev3lessons/porter/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=3)
 
-## 7 / 12
+## 7 / 42
 
-**EN** · Build the steering beam separately. Slide in both axles with their red bushes before adding the second beam.
+**EN** · Join the two shin beams at the knee axles. Retain both ends with yellow spacers.
 
-**NB** · Bygg styrebjelken for seg. Skyv inn begge akslingene med røde foringer før du setter på den andre bjelken.
+**NB** · Koble sammen de to leggbjelkene ved kneakslene. Sikre begge endene med gule avstandsringer.
 
-**RU** · Соберите рулевой узел отдельно. Вставьте обе оси с красными втулками перед установкой второй балки.
+**RU** · Соедините две балки голени на осях колена. Закрепите оба конца жёлтыми распорными кольцами.
 
-**DE** · Baue die Lenkung getrennt. Schiebe beide Achsen mit den roten Buchsen ein, bevor du den zweiten Balken aufsetzt.
+**DE** · Verbinde die beiden Unterschenkelbalken an den Knieachsen. Sichere beide Enden mit gelben Abstandshaltern.
 
-2 × `41239` · 4 × `6536` · 2 × `44294` · 2 × `3713` · 2 × `32123b`
+2 × `32524` · 2 × `4519` · 4 × `32123b`
 
 ![Porter Robot · 7](steps/porter-reference-07.png)
 
-[Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
+[Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 8 / 12
+## 8 / 42
 
-**EN** · Fit the red brackets to the medium motor. Connect the steering beam and mount the unit under the EV3.
+**EN** · Join the two L-shaped feet with three long pins through the shins.
 
-**NB** · Fest de røde vinklene på den mellomstore motoren. Koble til styrebjelken og monter enheten under EV3.
+**NB** · Koble sammen de to L-formede fotdelene med tre lange pinner gjennom leggbjelkene.
 
-**RU** · Закрепите красные кронштейны на среднем моторе. Присоедините рулевую балку и установите узел под EV3.
+**RU** · Соедините две Г-образные части стопы тремя длинными штифтами, пропустив их через балки голени.
 
-**DE** · Befestige die roten Halter am mittleren Motor. Verbinde die Lenkung und montiere die Einheit unter dem EV3.
+**DE** · Verbinde die beiden L-förmigen Fußteile mit drei langen Stiften durch die Unterschenkelbalken.
 
-1 × `99455` · 4 × `32523` · 6 × `6558` · 4 × `2780` · 1 × `3706` · 1 × `32140`
+2 × `32140` · 3 × `6558`
 
 ![Porter Robot · 8](steps/porter-reference-08.png)
 
-[Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
+[Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 9 / 12
+## 9 / 42
 
-**EN** · Fit the small roller at the centre. Run the long black axles back along the cart.
+**EN** · Build up the first shoulder with the two offset bends.
 
-**NB** · Fest den lille rullen i midten. Før de lange svarte akslingene bakover langs vognen.
+**NB** · Bygg den første skulderen med de to forskjøvne vinkelstykkene.
 
-**RU** · Установите маленький ролик по центру. Направьте длинные чёрные оси назад вдоль тележки.
+**RU** · Соберите первое плечо из двух изогнутых деталей со смещением.
 
-**DE** · Setze die kleine Rolle in die Mitte. Führe die langen schwarzen Achsen am Wagen entlang nach hinten.
+**DE** · Baue die erste Schulter mit den beiden versetzten Winkelstücken auf.
 
-1 × `32523` · 1 × `32073` · 1 × `3749` · 1 × `42610` · 1 × `3641` · 2 × `3708` · 2 × `6538b` · 2 × `6536`
+2 × `32009` · 1 × `43093` · 2 × `2780`
 
 ![Porter Robot · 9](steps/porter-reference-09.png)
 
-[Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
+[Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 10 / 12
+## 10 / 42
 
-**EN** · Join both handles to the cart. Check the circled hinge in printed step 69.
+**EN** · Join the two bent beams on the diagonal. The concealed overlap is inferred.
 
-**NB** · Koble begge håndtakene til vognen. Sjekk hengslet med rød ring i trykt trinn 69.
+**NB** · Koble sammen de to bøyde bjelkene på skrå. Den skjulte overlappingen er anslått.
 
-**RU** · Соедините обе рукоятки с тележкой. Проверьте обведённый шарнир на печатном шаге 69.
+**RU** · Соедините две изогнутые балки по диагонали. Скрытое место их перекрытия показано предположительно.
 
-**DE** · Verbinde beide Griffe mit dem Wagen. Prüfe das eingekreiste Gelenk im gedruckten Schritt 69.
+**DE** · Verbinde die beiden gebogenen Balken diagonal. Die verdeckte Überlappung ist geschätzt.
 
-2 × `32316` · 2 × `32013` · 2 × `2780` · 2 × `32054`
+2 × `32271` · 2 × `32062`
 
 ![Porter Robot · 10](steps/porter-reference-10.png)
 
-[Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 11 / 12
+## 11 / 42
 
-**EN** · Pair the white side panels around two grey frames. Turn the tray over, fit the hinge pieces and lower it onto the cart.
+**EN** · Pin the brace at both ends and add the first red handle.
 
-**NB** · Sett de hvite sidepanelene parvis rundt to grå rammer. Snu brettet, monter hengslene og senk det på vognen.
+**NB** · Fest staget med pinner i begge ender og sett på det første røde håndtaket.
 
-**RU** · Закрепите белые боковые панели попарно вокруг двух серых рам. Переверните лоток, установите шарниры и опустите его на тележку.
+**RU** · Закрепите распорку штифтами с обоих концов и установите первую красную ручку.
 
-**DE** · Setze die weißen Seitenteile paarweise an zwei graue Rahmen. Drehe die Ladefläche um, montiere die Gelenke und senke die Fläche auf den Wagen.
+**DE** · Befestige die Strebe an beiden Enden mit Stiften und bringe den ersten roten Griff an.
 
-2 × `64179` · 1 × `64681` · 1 × `64391` · 12 × `2780` · 2 × `32557` · 2 × `6558` · 1 × `64393` · 1 × `64683`
+2 × `43093` · 1 × `32525`
 
 ![Porter Robot · 11](steps/porter-reference-11.png)
 
-[Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 12 / 12
+## 12 / 42
 
-**EN** · Fit both wheels. Compare the small tyre with the red arrow before moving the steering by hand.
+**EN** · Turn the walker. Set the opposite crank half a turn away and add its rod.
 
-**NB** · Monter begge hjulene. Sjekk det lille dekket mot den røde pilen før du beveger styringen for hånd.
+**NB** · Snu gangroboten. Sett sveiven på motsatt side en halv omdreining forskjøvet fra den første og fest veivstangen.
 
-**RU** · Установите оба колеса. Сверьте положение маленькой шины с красной стрелкой, затем проверьте рулевой узел рукой.
+**RU** · Разверните шагающего робота. Установите противоположный кривошип со сдвигом на пол-оборота относительно первого и присоедините его шатун.
 
-**DE** · Stecke beide Räder auf. Vergleiche den kleinen Reifen mit dem roten Pfeil, bevor du die Lenkung von Hand bewegst.
+**DE** · Drehe den Laufroboter um. Montiere die gegenüberliegende Kurbel um eine halbe Umdrehung zur ersten versetzt und bringe ihre Schubstange an.
 
-2 × `56145` · 2 × `44309`
+1 × `43093` · 1 × `32523` · 1 × `3673` · 1 × `40490`
 
 ![Porter Robot · 12](steps/porter-reference-12.png)
+
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
+
+## 13 / 42
+
+**EN** · Pivot the next thigh beam forward to meet the rod.
+
+**NB** · Sving den neste lårbjelken frem til den møter veivstangen.
+
+**RU** · Поверните следующую балку бедра вперёд до совмещения с шатуном.
+
+**DE** · Schwenke den nächsten Oberschenkelbalken nach vorn, bis er die Schubstange erreicht.
+
+1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
+
+![Porter Robot · 13](steps/porter-reference-13.png)
+
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
+
+## 14 / 42
+
+**EN** · Add the matching parallel link and the outside braces.
+
+**NB** · Fest det tilsvarende parallelle leddet og de ytre stagene.
+
+**RU** · Добавьте такое же параллельное звено и наружные распорки.
+
+**DE** · Bringe die passende parallele Strebe und die äußeren Stützen an.
+
+1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
+
+![Porter Robot · 14](steps/porter-reference-14.png)
+
+[Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
+
+## 15 / 42
+
+**EN** · Attach both shins to the bent leg. Check the four yellow spacers.
+
+**NB** · Fest begge leggbjelkene til det bøyde beinet. Sjekk de fire gule avstandsringene.
+
+**RU** · Закрепите обе балки голени на согнутой ноге. Проверьте четыре жёлтых распорных кольца.
+
+**DE** · Befestige beide Unterschenkelbalken am angewinkelten Bein. Prüfe die vier gelben Abstandshalter.
+
+2 × `32524` · 2 × `4519` · 4 × `32123b`
+
+![Porter Robot · 15](steps/porter-reference-15.png)
+
+[Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
+
+## 16 / 42
+
+**EN** · Repeat the foot with three long blue pins.
+
+**NB** · Bygg den andre foten på samme måte med tre lange blå pinner.
+
+**RU** · Так же соберите вторую стопу с тремя длинными синими штифтами.
+
+**DE** · Baue den zweiten Fuß genauso mit drei langen blauen Stiften.
+
+2 × `32140` · 3 × `6558`
+
+![Porter Robot · 16](steps/porter-reference-16.png)
+
+[Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
+
+## 17 / 42
+
+**EN** · Build the infrared head with the eyes forward. Centre the sensor on its axle.
+
+**NB** · Bygg hodet med den infrarøde sensoren og øynene vendt fremover. Sentrer sensoren på akselen.
+
+**RU** · Соберите голову с инфракрасным датчиком так, чтобы глаза смотрели вперёд. Расположите датчик посередине оси.
+
+**DE** · Baue den Kopf mit dem Infrarotsensor so, dass die Augen nach vorn zeigen. Richte den Sensor mittig auf seiner Achse aus.
+
+1 × `44294` · 2 × `32523` · 2 × `32316` · 2 × `2780` · 1 × `95654` · 1 × `32073` · 2 × `3713`
+
+![Porter Robot · 17](steps/porter-reference-17.png)
+
+[Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
+
+## 18 / 42
+
+**EN** · Close the shoulder around the head support.
+
+**NB** · Lukk skulderen rundt hodestøtten.
+
+**RU** · Замкните плечо вокруг опоры головы.
+
+**DE** · Schließe die Schulter um die Kopfstütze.
+
+2 × `32009` · 1 × `43093` · 2 × `2780`
+
+![Porter Robot · 18](steps/porter-reference-18.png)
+
+[Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
+
+## 19 / 42
+
+**EN** · Prepare the other diagonal brace. Mirror the first overlap.
+
+**NB** · Gjør klart det andre skråstaget. Speilvend overlappingen fra det første.
+
+**RU** · Подготовьте вторую диагональную распорку. Повторите перекрытие первой распорки зеркально.
+
+**DE** · Bereite die zweite Diagonalstrebe vor. Übernimm die Überlappung der ersten Strebe spiegelverkehrt.
+
+2 × `32271` · 2 × `32062`
+
+![Porter Robot · 19](steps/porter-reference-19.png)
+
+[Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
+
+## 20 / 42
+
+**EN** · Seat the brace and second red handle. Leave the walker aside.
+
+**NB** · Sett staget og det andre røde håndtaket på plass. Legg gangroboten til side.
+
+**RU** · Установите распорку и вторую красную ручку. Отложите шагающего робота.
+
+**DE** · Setze die Strebe und den zweiten roten Griff ein. Lege den Laufroboter beiseite.
+
+2 × `43093` · 1 × `32525`
+
+![Porter Robot · 20](steps/porter-reference-20.png)
+
+[Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
+
+## 21 / 42
+
+**EN** · Start the cart separately. Insert four pins on each side of the EV3.
+
+**NB** · Begynn å bygge vognen for seg. Sett fire pinner på hver side av EV3-klossen.
+
+**RU** · Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.
+
+**DE** · Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein.
+
+1 × `95646` · 6 × `2780` · 2 × `43093`
+
+![Porter Robot · 21](steps/porter-reference-21.png)
+
+[Porter Robot · 9](../../../../lessons/ev3lessons/porter/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=9)
+
+## 22 / 42
+
+**EN** · Attach the first bent rail. Build the lower tie with grey sleeves and red joiners.
+
+**NB** · Fest den første bøyde skinnen. Bygg den nedre tverrforbindelsen med grå hylser og røde koblingsstykker.
+
+**RU** · Закрепите первую изогнутую продольную балку. Соберите нижнюю стяжку из серых муфт и красных соединителей.
+
+**DE** · Befestige die erste gebogene Schiene. Baue die untere Querverbindung mit grauen Hülsen und roten Verbindern.
+
+1 × `32009` · 2 × `62462` · 2 × `6538b` · 2 × `43093` · 2 × `2780` · 1 × `4519`
+
+![Porter Robot · 22](steps/porter-reference-22.png)
+
+[Porter Robot · 9](../../../../lessons/ev3lessons/porter/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=9)
+
+## 23 / 42
+
+**EN** · Close the tie with the other bent rail.
+
+**NB** · Lukk tverrforbindelsen med den andre bøyde skinnen.
+
+**RU** · Замкните стяжку второй изогнутой продольной балкой.
+
+**DE** · Schließe die Querverbindung mit der anderen gebogenen Schiene.
+
+1 × `32009`
+
+![Porter Robot · 23](steps/porter-reference-23.png)
+
+[Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
+
+## 24 / 42
+
+**EN** · Use three separate axles across the top. Turn the red ends down.
+
+**NB** · Monter tre separate aksler på tvers øverst. Vri de røde endene nedover.
+
+**RU** · Установите сверху поперёк тележки три отдельные оси. Поверните красные концы вниз.
+
+**DE** · Setze oben drei einzelne Achsen quer ein. Drehe die roten Enden nach unten.
+
+2 × `32034` · 2 × `6536` · 1 × `32073` · 2 × `4519`
+
+![Porter Robot · 24](steps/porter-reference-24.png)
+
+[Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
+
+## 25 / 42
+
+**EN** · Turn the cart over. Insert four pins in the holes below the numbered inputs.
+
+**NB** · Snu vognen. Sett fire pinner i hullene under de nummererte inngangene.
+
+**RU** · Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.
+
+**DE** · Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen.
+
+4 × `2780`
+
+![Porter Robot · 25](steps/porter-reference-25.png)
+
+[Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
+
+## 26 / 42
+
+**EN** · Prepare the first thirteen-hole beam with six bearing pins. Turn the inner pair across the others.
+
+**NB** · Sett seks lagertapper i den første bjelken med 13 hull. Vri det innerste paret på tvers av de andre.
+
+**RU** · Установите шесть опорных штифтов в первую балку с 13 отверстиями. Поверните внутреннюю пару поперёк остальных.
+
+**DE** · Bestücke den ersten Balken mit 13 Löchern mit sechs Lagerstiften. Drehe das innere Paar quer zu den übrigen.
+
+1 × `41239` · 6 × `87082`
+
+![Porter Robot · 26](steps/porter-reference-26.png)
+
+[Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
+
+## 27 / 42
+
+**EN** · Pass each stopped axle through its bearings with a red bush between them.
+
+**NB** · Før hver aksel med stopp gjennom lagrene med en rød bøssing mellom dem.
+
+**RU** · Проденьте каждую ось с упором через её опоры, поместив между ними красную втулку.
+
+**DE** · Führe jede Achse mit Anschlag durch ihre Lager. Setze dazwischen jeweils eine rote Buchse.
+
+2 × `32209` · 2 × `3713`
+
+![Porter Robot · 27](steps/porter-reference-27.png)
+
+[Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
+
+## 28 / 42
+
+**EN** · Close the assembly with the other beam. Add two black pins towards the motor.
+
+**NB** · Lukk enheten med den andre bjelken. Sett inn to svarte pinner som peker mot motoren.
+
+**RU** · Закройте узел второй балкой. Вставьте два чёрных штифта в направлении мотора.
+
+**DE** · Schließe die Baugruppe mit dem zweiten Balken. Setze zwei schwarze Stifte so ein, dass sie zum Motor zeigen.
+
+1 × `41239` · 2 × `2780`
+
+![Porter Robot · 28](steps/porter-reference-28.png)
+
+[Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
+
+## 29 / 42
+
+**EN** · Point the mounting lugs away from the EV3. Fit the axle pins and red upright blocks.
+
+**NB** · La festeørene peke bort fra EV3-klossen. Monter akselpinnene og de stående røde klossene.
+
+**RU** · Направьте крепёжные проушины в сторону от блока EV3. Установите штифты с полуосью и вертикальные красные блоки.
+
+**DE** · Richte die Befestigungsösen vom EV3-Stein weg aus. Bringe die Achsstifte und die aufrechten roten Blöcke an.
+
+1 × `99455` · 4 × `43093` · 2 × `32184`
+
+![Porter Robot · 29](steps/porter-reference-29.png)
+
+[Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
+
+## 30 / 42
+
+**EN** · Mount the motor behind the wheel beam. Pass the black axle through the lower links.
+
+**NB** · Monter motoren bak hjulbjelken. Før den svarte akselen gjennom de nedre leddene.
+
+**RU** · Установите мотор за колёсной балкой. Проденьте чёрную ось через нижние звенья.
+
+**DE** · Montiere den Motor hinter dem Radträger. Schiebe die schwarze Achse durch die unteren Laschen.
+
+3 × `43093` · 2 × `32184` · 1 × `42003` · 1 × `3706`
+
+![Porter Robot · 30](steps/porter-reference-30.png)
+
+[Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
+
+## 31 / 42
+
+**EN** · Fit the motor and wheel beam under the brick. Insert the drive axle and red sleeve.
+
+**NB** · Fest motoren og hjulbjelken under EV3-klossen. Sett inn drivakselen og den røde hylsen.
+
+**RU** · Закрепите мотор и колёсную балку под блоком EV3. Вставьте ведущую ось и красную муфту.
+
+**DE** · Befestige Motor und Radträger unter dem EV3-Stein. Setze die Antriebsachse und die rote Hülse ein.
+
+1 × `3706` · 1 × `6538b`
+
+![Porter Robot · 31](steps/porter-reference-31.png)
+
+[Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
+
+## 32 / 42
+
+**EN** · Build the small roller assembly. Fit it to the drive axle in the raised position.
+
+**NB** · Bygg den lille rulleenheten. Fest den på drivakselen i løftet stilling.
+
+**RU** · Соберите небольшой узел с роликом. Установите его на ведущую ось в поднятом положении.
+
+**DE** · Baue die kleine Rolleneinheit zusammen. Befestige sie in angehobener Stellung an der Antriebsachse.
+
+1 × `42003` · 2 × `3749` · 2 × `42610` · 2 × `3641`
+
+![Porter Robot · 32](steps/porter-reference-32.png)
+
+[Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
+
+## 33 / 42
+
+**EN** · Attach both upper side shafts. Fit the pointed red ends.
+
+**NB** · Fest begge de øvre sideakslene. Sett på de spisse røde endestykkene.
+
+**RU** · Закрепите обе верхние боковые оси. Наденьте заострённые красные наконечники.
+
+**DE** · Befestige die beiden oberen Seitenachsen. Setze die spitzen roten Endstücke auf.
+
+2 × `3708` · 2 × `32034` · 2 × `4519` · 2 × `41669`
+
+![Porter Robot · 33](steps/porter-reference-33.png)
+
+[Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
+
+## 34 / 42
+
+**EN** · Slide the cart onto the two handles. Pin the upright brackets beside them.
+
+**NB** · Skyv vognen inn på de to håndtakene. Fest de stående brakettene ved siden av dem med pinner.
+
+**RU** · Надвиньте тележку на обе ручки. Рядом с ними закрепите вертикальные кронштейны штифтами.
+
+**DE** · Schiebe den Wagen auf die beiden Griffe. Befestige die aufrechten Halter daneben mit Stiften.
+
+2 × `32140` · 4 × `2780`
+
+![Porter Robot · 34](steps/porter-reference-34.png)
+
+[Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
+
+## 35 / 42
+
+**EN** · Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.
+
+**NB** · Sett de øvre akslene i de grå koblingsstykkene. Gjør klar begge de røde stopperne ved brettets dreiepunkter.
+
+**RU** · Вставьте верхние оси в серые соединители. Подготовьте оба красных упора у шарниров лотка.
+
+**DE** · Setze die oberen Achsen in die grauen Verbinder ein. Bereite beide roten Anschläge an den Drehpunkten der Ladefläche vor.
+
+2 × `32013` · 2 × `3713`
+
+![Porter Robot · 35](steps/porter-reference-35.png)
+
+[Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
+
+## 36 / 42
+
+**EN** · Start the tray. Join the first two white panels at their broad ends and add four frame pins.
+
+**NB** · Begynn på brettet. Koble sammen de to første hvite panelene i de brede endene og sett inn fire pinner til rammene.
+
+**RU** · Начните сборку лотка. Соедините первые две белые панели широкими концами и вставьте четыре штифта для рам.
+
+**DE** · Beginne mit der Ladefläche. Verbinde die ersten beiden weißen Paneele an den breiten Enden und setze vier Stifte für die Rahmen ein.
+
+1 × `64681` · 1 × `64391` · 6 × `2780`
+
+![Porter Robot · 36](steps/porter-reference-36.png)
+
+[Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
+
+## 37 / 42
+
+**EN** · Mirror the second panel pair with the shorter point towards the walker.
+
+**NB** · Bygg det andre panelparet speilvendt med den korteste spissen mot gangroboten.
+
+**RU** · Соберите вторую пару панелей зеркально, направив короткое остриё к шагающему роботу.
+
+**DE** · Baue das zweite Paneelpaar spiegelverkehrt. Die kürzere Spitze zeigt zum Laufroboter.
+
+1 × `64393` · 1 × `64683` · 6 × `2780`
+
+![Porter Robot · 37](steps/porter-reference-37.png)
+
+[Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
+
+## 38 / 42
+
+**EN** · Press the two grey frames between the panel pairs. Check that their short ends meet.
+
+**NB** · Trykk de to grå rammene på plass mellom panelparene. Sjekk at de korte endene møtes.
+
+**RU** · Вставьте две серые рамы между парами панелей. Убедитесь, что их короткие стороны соприкасаются.
+
+**DE** · Drücke die beiden grauen Rahmen zwischen die Paneelpaare. Prüfe, ob ihre kurzen Enden aneinanderliegen.
+
+2 × `64179`
+
+![Porter Robot · 38](steps/porter-reference-38.png)
+
+[Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
+
+## 39 / 42
+
+**EN** · Turn the tray over and fit the two grey hinge blocks at the rear corners.
+
+**NB** · Snu brettet og fest de to grå hengselklossene i de bakre hjørnene.
+
+**RU** · Переверните лоток и установите два серых шарнирных блока в задних углах.
+
+**DE** · Drehe die Ladefläche um und befestige die beiden grauen Scharnierblöcke an den hinteren Ecken.
+
+2 × `63869` · 2 × `43093`
+
+![Porter Robot · 39](steps/porter-reference-39.png)
+
+[Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
+
+## 40 / 42
+
+**EN** · Fit both pivot axles before lowering the tray. The hidden stops are inferred.
+
+**NB** · Sett inn begge dreieakslene før du senker brettet. Plasseringen av de skjulte stopperne er anslått.
+
+**RU** · Вставьте обе оси шарниров, прежде чем опускать лоток. Расположение скрытых упоров показано предположительно.
+
+**DE** · Setze beide Drehachsen ein, bevor du die Ladefläche absenkst. Die Lage der verdeckten Anschläge ist geschätzt.
+
+2 × `32073`
+
+![Porter Robot · 40](steps/porter-reference-40.png)
+
+[Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
+
+## 41 / 42
+
+**EN** · Fit a tyre to the first rim and slide it onto its axle.
+
+**NB** · Tre et dekk på den første felgen og skyv hjulet inn på akselen.
+
+**RU** · Наденьте шину на первый обод и установите колесо на ось.
+
+**DE** · Ziehe einen Reifen auf die erste Felge und schiebe das Rad auf die Achse.
+
+1 × `56145` · 1 × `44309`
+
+![Porter Robot · 41](steps/porter-reference-41.png)
+
+[Porter Robot · 16](../../../../lessons/ev3lessons/porter/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=16)
+
+## 42 / 42
+
+**EN** · Attach the other wheel. Compare the raised roller and the unpowered side view on page 17.
+
+**NB** · Monter det andre hjulet. Sammenlign den løftede rullen og modellen sett fra siden med strømmen av med bildene på side 17.
+
+**RU** · Установите второе колесо. Сверьте положение поднятого ролика и вид сбоку при отключённом питании с изображениями на странице 17.
+
+**DE** · Montiere das zweite Rad. Vergleiche die angehobene Rolle und die Seitenansicht bei ausgeschalteter Stromversorgung mit den Abbildungen auf Seite 17.
+
+1 × `56145` · 1 × `44309`
+
+![Porter Robot · 42](steps/porter-reference-42.png)
 
 [Porter Robot · 16](../../../../lessons/ev3lessons/porter/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=16)
 
