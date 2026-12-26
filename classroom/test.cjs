@@ -393,11 +393,12 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await book.locator('#ideas li').count(),3);
     await book.locator('#list').click();
     await book.locator('[data-id=enterprise]').click();
-    await book.locator('#variant').selectOption('enterprise-dual');
+    await book.locator('#variantsTab').click();
+    await book.locator('[data-version=enterprise-dual]').click();
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);
     assert.ok(fs.readFileSync(path.join(site,'editor/build.html')).equals(fs.readFileSync('studio/dist/editor/build.html')));
     assert.equal(await book.locator('#chapters button').count(),5);
-    assert.equal(await book.locator('#guideNav #variant').isVisible(),true);
+    assert.equal(await book.locator('#guideNav #variantsTab').isVisible(),true);
     assert.ok(await book.locator('#chapters').evaluate(strip=>
       new Set([...strip.children].map(button=>button.getBoundingClientRect().top)).size===1));
     assert.equal(await book.locator('#reader').isVisible(),false);

@@ -1,6 +1,6 @@
 {
  "name": "Tidepool Crab",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "",
  "ports": {},
  "optional": "",
@@ -20,10 +20,10 @@
  "steps": [
   {
    "text": [
-    "You need sets 45544 and 45560 and one 25 cm lead. Put the battery into the EV3. The battery cover and the rechargeable battery both fit. The front of the crab is the side of the EV3 with the speaker. Hang three grey 9L beams and one grey 13L beam on the EV3 with eight red pins. The 13L beam goes on the front, near ports A to D. Push the red pins through holes 2 and 3 of the 13L beam and through holes 1 and 2 of each 9L beam, counted from the top. They go into the corner hole at the top of the EV3 and the hole below it.",
-    "Du trenger settene 45544 og 45560 og én kabel på 25 cm. Sett batteriet i EV3-klossen. Både batterilokket og det oppladbare batteriet passer. Forsiden av krabben er siden av EV3-klossen med høyttaleren. Heng tre grå 9L-bjelker og én grå 13L-bjelke på klossen med åtte røde pinner. 13L-bjelken skal foran, nær portene A til D. Skyv de røde pinnene gjennom hull 2 og 3 i 13L-bjelken og gjennom hull 1 og 2 i hver 9L-bjelke, telt ovenfra. De skal inn i hjørnehullet øverst på klossen og hullet under.",
-    "Нужны наборы 45544 и 45560 и один кабель 25 см. Вставьте батарею в блок EV3. Подходят и крышка для батареек, и аккумулятор. Перед краба — та сторона блока, где динамик. Закрепите на блоке восемью красными штифтами три серые балки 9L и одну серую балку 13L. Балка 13L стоит спереди, у портов A–D. Проведите красные штифты через отверстия 2 и 3 балки 13L и через отверстия 1 и 2 каждой балки 9L, считая сверху. Они входят в верхнее угловое отверстие блока и в отверстие под ним.",
-    "Du brauchst die Sets 45544 und 45560 und ein 25-cm-Kabel. Setze die Batterien oder den Akku in den EV3 ein. Beides passt. Vorn ist bei der Krabbe die Seite des EV3 mit dem Lautsprecher. Hänge drei graue 9L-Balken und einen grauen 13L-Balken mit acht roten Stiften an den EV3. Der 13L-Balken kommt nach vorn, nahe an die Anschlüsse A bis D. Schiebe die roten Stifte durch Loch 2 und 3 des 13L-Balkens und durch Loch 1 und 2 jedes 9L-Balkens, von oben gezählt. Sie kommen in das obere Eckloch des EV3 und in das Loch darunter."
+    "You need one Core set 45544 and one 25 cm lead. Put the battery into the EV3. The battery cover and the rechargeable battery both fit. The front of the crab is the side of the EV3 with the speaker. Hang three grey 9L beams and one grey 13L beam on the EV3 with eight red pins. The 13L beam goes on the front, near ports A to D. Push the red pins through holes 2 and 3 of the 13L beam and through holes 1 and 2 of each 9L beam, counted from the top. They go into the corner hole at the top of the EV3 and the hole below it.",
+    "Du trenger ett Core-sett 45544 og én kabel på 25 cm. Sett batteriet i EV3-klossen. Både batterilokket og det oppladbare batteriet passer. Forsiden av krabben er siden av EV3-klossen med høyttaleren. Heng tre grå 9L-bjelker og én grå 13L-bjelke på klossen med åtte røde pinner. 13L-bjelken skal foran, nær portene A til D. Skyv de røde pinnene gjennom hull 2 og 3 i 13L-bjelken og gjennom hull 1 og 2 i hver 9L-bjelke, telt ovenfra. De skal inn i hjørnehullet øverst på klossen og hullet under.",
+    "Нужны базовый набор 45544 и один кабель 25 см. Вставьте батарею в блок EV3. Подходят и крышка для батареек, и аккумулятор. Перед краба — та сторона блока, где динамик. Закрепите на блоке восемью красными штифтами три серые балки 9L и одну серую балку 13L. Балка 13L стоит спереди, у портов A–D. Проведите красные штифты через отверстия 2 и 3 балки 13L и через отверстия 1 и 2 каждой балки 9L, считая сверху. Они входят в верхнее угловое отверстие блока и в отверстие под ним.",
+    "Du brauchst ein Basis-Set 45544 und ein 25-cm-Kabel. Setze die Batterien oder den Akku in den EV3 ein. Beides passt. Vorn ist bei der Krabbe die Seite des EV3 mit dem Lautsprecher. Hänge drei graue 9L-Balken und einen grauen 13L-Balken mit acht roten Stiften an den EV3. Der 13L-Balken kommt nach vorn, nahe an die Anschlüsse A bis D. Schiebe die roten Stifte durch Loch 2 und 3 des 13L-Balkens und durch Loch 1 und 2 jedes 9L-Balkens, von oben gezählt. Sie kommen in das obere Eckloch des EV3 und in das Loch darunter."
    ],
    "parts": "95646-15:1 40490-71:3 41239-71:1 32054-4:8",
    "detail": true

@@ -1,6 +1,6 @@
 {
  "name": "Three-finger Collector",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "fll-drive",
  "ports": {
   "B": "large",

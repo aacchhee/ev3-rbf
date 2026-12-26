@@ -1,6 +1,6 @@
 {
  "name": "Curve Gauge",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "",
  "ports": {},
  "optional": "",
@@ -27,10 +27,10 @@
  "steps": [
   {
    "text": [
-    "You need sets 45544 and 45560, one 25 cm lead and one 35 cm lead. The rechargeable battery and the cover for six AA cells both fit. Push the 7L axle through the red hub of the large motor until it is flush on one side. The long end marks the wheel side. The other side is called the far side.",
-    "Du trenger settene 45544 og 45560, én kabel på 25 cm og én på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Skyv 7L-akselen gjennom det røde navet på den store motoren til den er i flukt på én side. Den lange enden viser hjulsiden. Den andre siden kalles motsatt side.",
-    "Нужны наборы 45544 и 45560, один кабель 25 см и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Вставьте ось 7L в красную ступицу большого мотора так, чтобы с одной стороны она была заподлицо. Длинный конец показывает сторону колеса. Другая сторона называется противоположной.",
-    "Du brauchst die Sets 45544 und 45560, ein Kabel mit 25 cm und eines mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Schiebe die 7L-Achse durch die rote Nabe des großen Motors, bis sie auf einer Seite bündig ist. Das lange Ende zeigt die Radseite. Die andere Seite heißt Gegenseite."
+    "You need one Core set 45544, one 25 cm lead and one 35 cm lead. The rechargeable battery and the cover for six AA cells both fit. Push the 7L axle through the red hub of the large motor until it is flush on one side. The long end marks the wheel side. The other side is called the far side.",
+    "Du trenger ett Core-sett 45544, én kabel på 25 cm og én på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Skyv 7L-akselen gjennom det røde navet på den store motoren til den er i flukt på én side. Den lange enden viser hjulsiden. Den andre siden kalles motsatt side.",
+    "Нужны базовый набор 45544, один кабель 25 см и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Вставьте ось 7L в красную ступицу большого мотора так, чтобы с одной стороны она была заподлицо. Длинный конец показывает сторону колеса. Другая сторона называется противоположной.",
+    "Du brauchst ein Basis-Set 45544, ein Kabel mit 25 cm und eines mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Schiebe die 7L-Achse durch die rote Nabe des großen Motors, bis sie auf einer Seite bündig ist. Das lange Ende zeigt die Radseite. Die andere Seite heißt Gegenseite."
    ],
    "parts": "95658-15:1 44294-71:1"
   },

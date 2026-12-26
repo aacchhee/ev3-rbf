@@ -23,12 +23,12 @@
   <nav id="guideNav" aria-labelledby="title">
     <div class="guideChoice">
       <button id="list">←</button>
-      <select id="variant"></select>
       <select id="module"></select>
     </div>
     <div role="tablist" aria-labelledby="title">
       <button id="buildTab" role="tab" aria-controls="instructions" aria-selected="true"></button>
       <button id="ideasTab" role="tab" aria-controls="projects" aria-selected="false" tabindex="-1"></button>
+      <button id="variantsTab" role="tab" aria-controls="variants" aria-selected="false" tabindex="-1" hidden></button>
     </div>
   </nav>
   <div id="intro">
@@ -52,6 +52,10 @@
   <div id="projects" role="tabpanel" aria-labelledby="ideasTab" tabindex="0" hidden>
     <section id="use" hidden><h2 id="useTitle"></h2></section>
     <ol id="ideas"></ol>
+  </div>
+  <div id="variants" role="tabpanel" aria-labelledby="variantsTab" tabindex="0" hidden>
+    <p id="variantsHint"></p>
+    <div id="versions"></div>
   </div>
   <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
   <section id="workshop" hidden>

@@ -13,10 +13,18 @@ async function checkReports(book) {
     assert.equal(await book.locator('#cards button').count(),marks.length);
   }
   await book.locator('#colour').selectOption('');
+  assert.deepEqual(await book.locator('#kit option').evaluateAll(all=>all.map(option=>option.value)),['','core','home','two','more']);
+  for (const [set,shown,hidden] of [['core','cor3','rac3r'],['home','rac3r','cor3'],['two','porter','cor3'],['more','seesaw','cor3']]) {
+    await book.locator('#kit').selectOption(set);
+    assert.equal(await book.locator('#cards [data-id='+shown+']').count(),1);
+    assert.equal(await book.locator('#cards [data-id='+hidden+']').count(),0);
+  }
+  await book.locator('#kit').selectOption('');
   await book.locator('[data-id=homi3]').click();
   assert.equal(await book.locator('#mark').textContent(),"Follows the author's guide");
   assert.equal(await book.locator('#problem').isVisible(),false);
   // The first step names the set to have ready. Later steps leave the room to the drawing.
+  assert.equal(await book.locator('#variantsTab').isVisible(),false);
   assert.match(await book.locator('#needs').innerText(),/^Before you start\s+You need one EV3 Home set, 31313/);
   await book.locator('#stepNext').click();
   assert.equal(await book.locator('#needs').isVisible(),false);
@@ -34,7 +42,7 @@ async function checkReports(book) {
     assert.match(await book.locator('#licence').getAttribute('href'),/^https:\/\/library\.ldraw\.org\//);
     for (let i=0;i<model.steps.length;i++) {
       await steps.selectOption(String(i));
-      assert.equal(await book.locator('.step:visible span:visible').textContent(),model.steps[i].text[0]);
+      assert.equal(await book.locator('.step:visible span[lang]:visible').textContent(),model.steps[i].text[0]);
       assert.equal(await book.locator('.drawing').count(),model.steps[i].detail?3:2);
       if (model.steps[i].detail>1) assert.equal(await book.locator('#drawings .insets img').count(),model.steps[i].detail);
       assert.equal(await book.locator('.inventory strong').count(),model.steps[i].parts.split(' ').length);
@@ -63,6 +71,17 @@ async function checkReports(book) {
     await book.locator('#list').click();
   }
 }
+// Several actions become numbered lines in every language, and the words themselves stay the same.
+async function checkLines(book) {
+  await book.locator('[data-id=rac3r]').click();
+  await book.locator('#stepNumber').selectOption('2');
+  const step=book.locator('.step:visible');
+  assert.equal(await step.locator('.numbered .line:visible').count(),10);
+  assert.match(await step.locator('.line:visible').first().innerText(),/^Slide the fork and then the 12T bevel/);
+  assert.deepEqual(await step.locator('span[lang]').evaluateAll(all=>all.map(span=>span.querySelectorAll('.line').length)),[10,10,10,10]);
+  await book.locator('#list').click();
+}
+
 module.exports=async book=>{
   const checkCredit=async ()=>{
     const link=book.locator('#licence');
@@ -138,7 +157,7 @@ module.exports=async book=>{
     const tabs=book.locator('#chapters button');
     assert.equal(await tabs.count(),5);
     assert.equal(await book.locator('#guideNav').locator('button, select:visible').evaluateAll(controls=>
-      ['list','variant','buildTab','ideasTab'].every(id=>controls.some(control=>control.id===id))),true);
+      ['list','buildTab','ideasTab','variantsTab'].every(id=>controls.some(control=>control.id===id))),true);
     const rowTops=await tabs.evaluateAll(buttons=>buttons.map(button=>button.getBoundingClientRect().top));
     assert.equal(new Set(rowTops).size,1,'all chapters use the same row');
     const stepTops=await book.locator('.stepBar > *').evaluateAll(controls=>
@@ -185,7 +204,11 @@ module.exports=async book=>{
     await book.locator('#next').click();
     await book.locator('#toSteps').click();
     assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
-    await book.locator('#variant').selectOption(id+'-dual');
+    await book.locator('#variantsTab').click();
+    assert.equal(await book.locator('#versions button').count(),3);
+    assert.equal(await book.locator('#versions [aria-pressed=true]').getAttribute('data-version'),id);
+    await book.locator('[data-version='+id+'-dual]').click();
+    assert.equal(await book.locator('#workshop').isVisible(),true);
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);
     assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
     for (const [lang,title] of Object.entries({nb:'Hjul',ru:'Колёса',de:'Räder',en:'Wheels'})) {
@@ -193,8 +216,8 @@ module.exports=async book=>{
       await checkCredit();
       assert.equal(await book.inputValue('#lang'),lang);
       assert.equal(await steps.inputValue(),id==='enterprise'?'11':'12');
-      assert.equal(await book.locator('#variant').inputValue(),id+'-dual');
-      assert.equal(await book.locator('.step:visible span:visible').getAttribute('lang'),lang);
+      assert.equal(await book.locator('#versions [aria-pressed=true]').getAttribute('data-version'),id+'-dual');
+      assert.equal(await book.locator('.step:visible span[lang]:visible').getAttribute('lang'),lang);
       assert.equal(await book.locator('.chapter:visible h2 span:visible').getAttribute('lang'),lang);
       assert.equal(await tabs.nth(1).textContent(),'2 · '+title);
       assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
@@ -202,6 +225,7 @@ module.exports=async book=>{
     await book.locator('#list').click();
   }
   await checkReports(book);
+  await checkLines(book);
   assert.equal(await book.locator('#guideContent .course').count(),202-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
     await book.locator('[data-id="'+id+'"]').click();
@@ -267,7 +291,7 @@ module.exports=async book=>{
           await book.locator('#lang').selectOption(lang);
           assert.equal(await book.locator('html').getAttribute('lang'),lang);
           assert.equal(await steps.inputValue(),'22');
-          const text=await book.locator('.step:visible span:visible').textContent();
+          const text=await book.locator('.step:visible span[lang]:visible').textContent();
           assert.equal(text,positions[22][2+i%4]);
           assert.match(text,/1–23/);
           assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));

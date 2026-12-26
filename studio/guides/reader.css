@@ -49,6 +49,11 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 #guideContent{max-width:53rem;margin:auto;line-height:1.5}
 #guideContent h2{font-size:1.35rem;line-height:1.23;letter-spacing:-.025em}
 #guideContent p{margin:.45rem 0 0}
+.lines{display:block;counter-reset:line}
+.lines .line{display:block;position:relative;padding-left:1.7rem;margin-top:.5rem}
+.lines .line::before{content:'•';position:absolute;left:.35rem;font-weight:700;color:#5142be}
+.numbered .line{counter-increment:line}
+.numbered .line::before{content:counter(line) '.';left:0}
 .stepParts{display:block;margin-top:.4rem;color:#435b79;font-variant-numeric:tabular-nums}
 .sheets{display:none}
 #workshop .bar,.stepBar{margin:.9rem auto 0;max-width:53rem}
@@ -118,6 +123,13 @@ header>#guideNav select{min-width:2rem}
 header>#guideNav [role=tablist],header:has(>#guideNav) #back{flex:none;white-space:nowrap}
 header:has(>#guideNav) #lang{flex:none;width:clamp(6.7rem,14vw,8rem);padding-inline:.45rem}
 header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
+@media(max-width:900px){
+  header:has(#variantsTab:not([hidden])){column-gap:.3rem}
+  header:has(#variantsTab:not([hidden]))>#guideNav{gap:.3rem}
+  header:has(#variantsTab:not([hidden])) :is([role=tab],#back,#list){padding-inline:.45rem}
+  header:has(#variantsTab:not([hidden])) #guideZoom{width:7.4rem}
+  header:has(#variantsTab:not([hidden])) #lang{flex:0 1 8rem;width:6.4rem;min-width:6rem}
+}
 #intro{display:flex;gap:1.25rem;align-items:center;flex-wrap:wrap}
 #portrait{flex:0 1 15rem;max-width:100%;margin:auto}
 #portrait:empty{display:none}
@@ -133,13 +145,19 @@ header:has(>#guideNav) #guideZoom{flex:none;width:8.3rem}
 #ideas dl,#ideas dd{margin:0}
 #ideas dt{font-weight:700;color:#125347;margin-bottom:.12rem}
 #ideas dd + dt{margin-top:.6rem}
+#variantsHint{margin:.2rem 0 .8rem;font-size:1.05rem}
+#versions{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.75rem}
+#versions button{display:flex;flex-direction:column;align-items:flex-start;gap:.4rem;height:auto;padding:1rem;border:2px solid #ccdbeb;border-radius:1rem;background:white;color:#1c2a4a;text-align:left;white-space:normal;font-weight:400}
+#versions b{font-size:1.15rem}
+#versions small{margin-top:auto;color:#48597a;font-size:.9rem}
+#versions .portrait{width:100%}
+#versions [aria-pressed=true]{border-color:#5142be;background:#f6f5ff}
 @media(max-width:640px){#ideas{grid-template-columns:minmax(0,1fr)}}
 #ideas a{margin-top:auto;color:#125a51;background:transparent;font-size:.89rem;padding:.65rem 0 0;border:0;min-height:2.75rem;text-underline-offset:.2em}
 #credit{margin-top:1rem;font-size:.94rem}
 @media(max-width:580px){
   #guideNav{gap:.4rem;padding:.4rem}
   .guideChoice{flex:1 1 10rem;min-width:0;flex-wrap:nowrap}
-  .guideChoice:has(#variant:not([hidden])):has(#module:not([hidden])){flex-basis:100%;flex-wrap:wrap}
   .guideChoice select{flex:1 1 5rem;padding-inline:.4rem}
   #guideNav #list,#guideNav [role=tab]{padding-inline:.5rem;font-size:.94rem}
   #intro{gap:.65rem}
@@ -321,6 +339,12 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 .side #drawings>.lead{grid-column:1;grid-row:2/8;margin-top:0;align-self:stretch}
 .side #workshop>#references{align-self:end;justify-content:flex-start}
 .side #workshop #references button{padding-inline:0}
+/* In a narrow window the drawing comes first, then the words. */
+html:not(.side) #workshop{display:flex;flex-direction:column}
+html:not(.side) #workshop>*{flex:none;width:100%}
+html:not(.side) #workshop>:is(#guideContent,#frameHint){order:1;margin-top:.8rem}
+html:not(.side) #workshop>.stepBar{order:2}
+html:not(.side) #workshop>#references{order:3}
 html:not(.side) #drawings .drawing[data-kind=parts]{grid-template:auto/auto minmax(0,1fr);align-items:center;padding-block:.3rem}
 html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
 html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}

@@ -1,6 +1,6 @@
 {
  "name": "Paddle Skiff",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "fll-gyro",
  "ports": {
   "B": "large",
@@ -31,10 +31,10 @@
  "steps": [
   {
    "text": [
-    "You need sets 45544 and 45560, two 25 cm leads and one 35 cm lead. The rechargeable battery and the cover for six AA cells both fit. Lay the gyro sensor with the arrows up. Hold a grey 3L beam against each side of its rib. The beams stay loose until step 3.",
-    "Du trenger settene 45544 og 45560, to kabler på 25 cm og én på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Legg gyrosensoren med pilene opp. Hold en grå 3L-bjelke mot hver side av festet. Bjelkene ligger løst til trinn 3.",
-    "Нужны наборы 45544 и 45560, два кабеля 25 см и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Положите гироскоп стрелками вверх. Приложите по серой балке 3L с каждой стороны его крепления. До шага 3 балки не закреплены.",
-    "Du brauchst die Sets 45544 und 45560, zwei Kabel mit 25 cm und eines mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Lege den Gyrosensor mit den Pfeilen nach oben. Halte je einen grauen 3L-Balken an beide Seiten seines Stegs. Die Balken bleiben bis Schritt 3 lose."
+    "You need one Core set 45544, two 25 cm leads and one 35 cm lead. The rechargeable battery and the cover for six AA cells both fit. Lay the gyro sensor with the arrows up. Hold a grey 3L beam against each side of its rib. The beams stay loose until step 3.",
+    "Du trenger ett Core-sett 45544, to kabler på 25 cm og én på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Legg gyrosensoren med pilene opp. Hold en grå 3L-bjelke mot hver side av festet. Bjelkene ligger løst til trinn 3.",
+    "Нужны базовый набор 45544, два кабеля 25 см и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Положите гироскоп стрелками вверх. Приложите по серой балке 3L с каждой стороны его крепления. До шага 3 балки не закреплены.",
+    "Du brauchst ein Basis-Set 45544, zwei Kabel mit 25 cm und eines mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Lege den Gyrosensor mit den Pfeilen nach oben. Halte je einen grauen 3L-Balken an beide Seiten seines Stegs. Die Balken bleiben bis Schritt 3 lose."
    ],
    "parts": "99380-15:1 32523-71:2"
   },

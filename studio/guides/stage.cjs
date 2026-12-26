@@ -24,7 +24,14 @@ module.exports = function stage(dist) {
   // Our own models have no page elsewhere, so they stay out of the index of sources.
   const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').map(id=>
     [id,JSON.parse(get('own/'+id+'/model.json'))]));
-  for (const [id,{name,kit,lesson,ports,optional,designer}] of Object.entries(own)) {
+  for (const [id,{name,kit,lesson,ports,optional,designer,variantOf}] of Object.entries(own)) {
+    // A version of another robot with its own drawings. It shares that robot's card, summary and projects.
+    if (variantOf) {
+      const item=items.find(item=>item.id===variantOf);
+      assert.ok(item && !Object.hasOwn(urls,id),id);
+      item.profiles.push({id,name,kit,lesson,ports,optional,guide:id});
+      continue;
+    }
     // Our drawings of a robot from the catalogue. Its designer, ports and link stay as they are there.
     if (designer) {
       assert.ok(items.some(item=>item.id===id),id);
@@ -46,7 +53,7 @@ module.exports = function stage(dist) {
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
   const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own).filter(id=>!own[id].designer)).sort());
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own).filter(id=>!own[id].designer || own[id].variantOf)).sort());
   const pieces=require('./cad/step-parts.json'), details={};
   for (const id of Object.keys(pieces)) {
     for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
@@ -97,8 +104,8 @@ module.exports = function stage(dist) {
     for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
   }
   const used=new Set();
-  for (const {models,summary,projects,needs} of robots) {
-    assert.ok(translated(summary) && (!needs || translated(needs)),String(models));
+  for (const {models,summary,projects} of robots) {
+    assert.ok(translated(summary),String(models));
     assert.ok(projects.length>=3 && projects.length<=5 && new Set(projects).size===projects.length,String(models));
     for (const key of projects) {
       assert.ok(Object.hasOwn(activities,key),key);
@@ -108,7 +115,7 @@ module.exports = function stage(dist) {
       assert.equal(new Set(projects.map(k=>activities[k].name[lang])).size,projects.length,String(models));
     for (const id of models) {
       assert.ok(!introductions[id],id);
-      introductions[id]={summary,projects,needs};
+      introductions[id]={summary,projects};
     }
   }
   assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
@@ -118,10 +125,18 @@ module.exports = function stage(dist) {
   }
   for (const id of excluded) delete introductions[id];
   for (const [id,{summary,projects,use,designer}] of Object.entries(own)) {
-    if (designer) continue;
+    if (designer || own[id].variantOf) continue;
     assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
     introductions[id]={summary,projects,use};
   }
+  const needs=yaml.parse(get('lessons/needs.yml')), variants=yaml.parse(get('lessons/variants.yml'));
+  const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
+  for (const [id,list] of Object.entries(sets))
+    assert.ok(items.some(item=>item.id===id) && list.every(set=>['core','home','two','more'].includes(set)),id);
+  const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
+  for (const id of versions) assert.ok(translated(variants[id]?.name) && (!variants[id].about || translated(variants[id].about)),id);
+  assert.equal(Object.keys(variants).length,versions.length);
+  for (const [id,note] of Object.entries(needs)) assert.ok((introductions[id] || own[id]) && translated(note),id);
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
   for (const key of used) {
     if (!publishedProjects.has(key)) {
@@ -141,15 +156,15 @@ module.exports = function stage(dist) {
       status[id]=reason;
     }
   }
-  const illustrated=items.map(item=>item.id).filter(id=>
+  const illustrated=items.flatMap(item=>[item.id,...item.profiles.flatMap(p=>p.guide||[])]).filter(id=>
     pieces[id] || supplements[id]?.pages || supplements[id]?.cover || supplements[id]?.own);
   assert.deepEqual(Object.keys(status).sort(),illustrated.sort(),'Give each illustrated guide a colour');
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(illustrated.map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

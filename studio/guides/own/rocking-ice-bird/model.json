@@ -1,6 +1,6 @@
 {
  "name": "Rocking Ice Bird",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "",
  "ports": {},
  "optional": "",
@@ -39,10 +39,10 @@
  "steps": [
   {
    "text": [
-    "You need sets 45544 and 45560, two 25 cm leads and one 35 cm lead. No extra parts. The rechargeable battery and the cover for six AA cells both fit, and you can reach the battery from behind at any time. Put it into the EV3 now. Stand the EV3 upright: ports A–D on top, screen to the front. Left and right always mean the robot's own left and right, seen from behind.",
-    "Du trenger settene 45544 og 45560, to kabler på 25 cm og én kabel på 35 cm. Ingen ekstra deler. Både det oppladbare batteriet og lokket for seks AA-batterier passer, og du når batteriet bakfra når som helst. Sett det i EV3-klossen nå. Still klossen på høykant: portene A–D øverst, skjermen fremover. Venstre og høyre betyr alltid robotens egen venstre og høyre side, sett bakfra.",
-    "Нужны наборы 45544 и 45560, два кабеля по 25 см и один кабель 35 см. Других деталей не требуется. Подходят и аккумулятор, и крышка для шести батареек AA, доступ к ним сзади всегда открыт. Вставьте батарею в блок EV3 сейчас. Поставьте блок вертикально: порты A–D сверху, экран вперёд. Левая и правая стороны всегда указаны для самого робота, если смотреть сзади.",
-    "Du brauchst die Sets 45544 und 45560, zwei Kabel mit 25 cm und ein Kabel mit 35 cm. Keine weiteren Teile. Der Akku und der Deckel für sechs AA-Batterien passen beide, und du erreichst sie jederzeit von hinten. Setze die Batterien oder den Akku jetzt in den EV3 ein. Stelle den EV3 hochkant: Anschlüsse A–D oben, Display nach vorn. Links und rechts meint immer die Seite des Roboters, von hinten gesehen."
+    "You need one Core set 45544, two 25 cm leads and one 35 cm lead. No extra parts. The rechargeable battery and the cover for six AA cells both fit, and you can reach the battery from behind at any time. Put it into the EV3 now. Stand the EV3 upright: ports A–D on top, screen to the front. Left and right always mean the robot's own left and right, seen from behind.",
+    "Du trenger ett Core-sett 45544, to kabler på 25 cm og én kabel på 35 cm. Ingen ekstra deler. Både det oppladbare batteriet og lokket for seks AA-batterier passer, og du når batteriet bakfra når som helst. Sett det i EV3-klossen nå. Still klossen på høykant: portene A–D øverst, skjermen fremover. Venstre og høyre betyr alltid robotens egen venstre og høyre side, sett bakfra.",
+    "Нужны базовый набор 45544, два кабеля по 25 см и один кабель 35 см. Других деталей не требуется. Подходят и аккумулятор, и крышка для шести батареек AA, доступ к ним сзади всегда открыт. Вставьте батарею в блок EV3 сейчас. Поставьте блок вертикально: порты A–D сверху, экран вперёд. Левая и правая стороны всегда указаны для самого робота, если смотреть сзади.",
+    "Du brauchst ein Basis-Set 45544, zwei Kabel mit 25 cm und ein Kabel mit 35 cm. Keine weiteren Teile. Der Akku und der Deckel für sechs AA-Batterien passen beide, und du erreichst sie jederzeit von hinten. Setze die Batterien oder den Akku jetzt in den EV3 ein. Stelle den EV3 hochkant: Anschlüsse A–D oben, Display nach vorn. Links und rechts meint immer die Seite des Roboters, von hinten gesehen."
    ],
    "parts": "95646-15:1"
   },

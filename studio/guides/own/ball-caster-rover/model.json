@@ -1,6 +1,6 @@
 {
  "name": "Ball Caster Rover",
- "kit": "45544 + 45560",
+ "kit": "45544",
  "lesson": "fll-drive",
  "ports": {
   "B": "large",

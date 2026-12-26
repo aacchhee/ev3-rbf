@@ -1,0 +1,50 @@
+# Versions of one robot, by profile id in catalogue.json. English, Norwegian Bokmål, Russian, German.
+track3r:
+  name: ["Tracks only", "Bare belter", "Только гусеницы", "Nur Ketten"]
+  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без инструмента спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
+track3r-ball:
+  name: ["Ball shooter", "Ballskyter", "Пушка для шариков", "Ballschleuder"]
+  about: ["The medium motor shoots balls. See part 5 of the guide.", "Den mellomstore motoren skyter baller. Se del 5 i veiledningen.", "Средний мотор стреляет шариками. Смотрите часть 5 инструкции.", "Der mittlere Motor schießt Bälle ab. Siehe Teil 5 der Anleitung."]
+track3r-claw:
+  name: ["Claw", "Klo", "Клешня", "Greifer"]
+  about: ["The medium motor opens and closes a claw. See part 5 of the guide.", "Den mellomstore motoren åpner og lukker en klo. Se del 5 i veiledningen.", "Средний мотор раскрывает и сжимает клешню. Смотрите часть 5 инструкции.", "Der mittlere Motor öffnet und schließt einen Greifer. Siehe Teil 5 der Anleitung."]
+track3r-hammer:
+  name: ["Hammer", "Hammer", "Молот", "Hammer"]
+  about: ["The medium motor swings a hammer. See part 5 of the guide.", "Den mellomstore motoren svinger en hammer. Se del 5 i veiledningen.", "Средний мотор машет молотом. Смотрите часть 5 инструкции.", "Der mittlere Motor schwingt einen Hammer. Siehe Teil 5 der Anleitung."]
+track3r-spinner:
+  name: ["Spinner", "Spinner", "Вертушка", "Kreisel"]
+  about: ["The medium motor turns two blades. See part 4 of the guide.", "Den mellomstore motoren snurrer to blader. Se del 4 i veiledningen.", "Средний мотор вращает две лопасти. Смотрите часть 4 инструкции.", "Der mittlere Motor dreht zwei Flügel. Siehe Teil 4 der Anleitung."]
+enterprise:
+  name: ["Basic", "Enkel", "Простая", "Einfach"]
+  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+enterprise-range:
+  name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
+  about: ["For projects with the infrared sensor in port 4.", "For prosjekter med infrarød sensor i port 4.", "Для проектов с инфракрасным датчиком в порту 4.", "Für Projekte mit dem Infrarotsensor an Port 4."]
+enterprise-dual:
+  name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
+  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+discovery:
+  name: ["Basic", "Enkel", "Простая", "Einfach"]
+  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+discovery-range:
+  name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
+  about: ["For projects with the ultrasonic sensor in port 4.", "For prosjekter med ultralydsensor i port 4.", "Для проектов с ультразвуковым датчиком в порту 4.", "Für Projekte mit dem Ultraschallsensor an Port 4."]
+discovery-dual:
+  name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
+  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+explor3r:
+  name: ["On its own", "På egen hånd", "Сам по себе", "Selbstständig"]
+  about: ["A program drives the robot.", "Et program kjører roboten.", "Роботом управляет программа.", "Ein Programm fährt den Roboter."]
+explor3r-remote:
+  name: ["Remote control", "Fjernstyring", "С пультом", "Fernsteuerung"]
+  about: ["You drive the robot with the infrared remote.", "Du kjører roboten med den infrarøde fjernkontrollen.", "Вы ведёте робота инфракрасным пультом.", "Du steuerst den Roboter mit der Infrarot-Fernsteuerung."]
+balanc3r:
+  name: ["On its own", "På egen hånd", "Сам по себе", "Selbstständig"]
+  about: ["A program drives the robot.", "Et program kjører roboten.", "Роботом управляет программа.", "Ein Programm fährt den Roboter."]
+balanc3r-remote:
+  name: ["Remote control", "Fjernstyring", "С пультом", "Fernsteuerung"]
+  about: ["You drive the robot with the infrared remote.", "Du kjører roboten med den infrarøde fjernkontrollen.", "Вы ведёте робота инфракрасным пультом.", "Du steuerst den Roboter mit der Infrarot-Fernsteuerung."]
+mindcub3r:
+  name: ["Standard", "Standard", "Обычная", "Standard"]
+mindcub3r-white:
+  name: ["White", "Hvit", "Белая", "Weiß"]

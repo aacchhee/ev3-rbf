@@ -22,7 +22,7 @@ function view(detail) {
   el('detail').hidden=!detail;
   placeGuideNav();
 }
-let book, selected, section, current = 1, image, scale = 100;
+let book, selected, version, guide, section, current = 1, image, scale = 100;
 function placeGuideNav() {
   if (!tabbed) return;
   const nav=el('guideNav'), language=el('lang');
@@ -352,6 +352,40 @@ function revealChapter() {
   if (chapter.left<view.left) strip.scrollLeft+=chapter.left-view.left;
   else if (chapter.right>view.right) strip.scrollLeft+=chapter.right-view.right;
 }
+// A step with several actions reads as numbered lines. The English text tells which sentences are actions.
+// A remark or a warning stays on the line of the action before it, and remarks before the first action stay on top.
+const doing='Add|Adapt|Align|Assemble|Attach|Bend|Brace|Bridge|Bring|Build|Carry|Centre|Check|Clip|Close|Compare|Complete|Confirm|Connect|Copy|Drop|Extend|Fasten|Feed|Fit|Fix|Fold|Follow|Gather|Guide|Hang|Hold|Hook|Insert|Install|Join|Lay|Lead|Lift|Line|Lock|Look|Loop|Lower|Make|Mark|Mesh|Mirror|Mount|Move|Open|Pass|Pin|Place|Plug|Point|Prepare|Press|Pull|Push|Put|Raise|Remove|Rest|Return|Roll|Rotate|Route|Run|Screw|Seat|Secure|Set|Slide|Slip|Snap|Spread|Stack|Stand|Start|Straddle|Stretch|Support|Swing|Take|Test|Thread|Tie|Tilt|Trace|Trap|Tuck|Turn|Unplug|Wrap';
+const action=new RegExp('^(?:(?:Now|Then|First|Finally|Next|Again|Later|Once more),? )?(?:'+doing+'|'+doing.toLowerCase()+')\\b(?! (?:motor|side|end|hole|pin|beam|axle)\\b)|^(?:Work (?:on|at) |Do (?:the same|it|this) |Now the )');
+const actionLater=new RegExp('^(?:On|In|At|From|For|To|With|Under|Below|Above|Behind|Beside|Before|After|Inside|Outside|Near|When|If|Between|Seen)\\b[^.]*?(?:, | side )(?:then )?(?:'+doing.toLowerCase()+')\\b');
+const actionAfterColon=new RegExp('^[^.:]{1,40}: (?:'+doing.toLowerCase()+')\\b');
+const sentences=text=>text.trim().split(/(?<=[.!?…])\s+(?=[^a-zа-яæøåäöü])/);
+// Gives the start of each line. One action needs no number; when it comes with much explanation, each sentence is a bullet.
+function lines(text) {
+  const all=sentences(text), starts=all.flatMap((sentence,i)=>[action,actionLater,actionAfterColon].some(form=>form.test(sentence)) ? i : []);
+  if (starts.length>1) return {count:all.length,starts,numbered:true};
+  return text.length>200 && all.length>2 ? {count:all.length,starts:all.map((_,i)=>i),numbered:false} : null;
+}
+function numberLines(step) {
+  if (step.dataset.lined) return;
+  step.dataset.lined='yes';
+  const spans=[...step.querySelectorAll(':scope>span[lang]')], english=spans.find(span=>span.lang==='en');
+  const plan=english && lines(english.textContent);
+  if (!plan) return;
+  for (const span of spans) {
+    if (span.children.length) continue;
+    const all=sentences(span.textContent);
+    // Where a translation has other sentence breaks, each of its sentences gets a line.
+    const starts=all.length===plan.count ? plan.starts : all.map((_,i)=>i);
+    if (starts.length<2) continue;
+    const rows=starts.map((from,i)=>node('span',all.slice(from,starts[i+1]).join(' ')));
+    for (const row of rows) { row.className='line'; row.setAttribute('role','listitem'); }
+    const list=node('span','');
+    list.setAttribute('role','list');
+    list.className=plan.numbered ? 'lines numbered' : 'lines';
+    list.append(...rows.flatMap((row,i)=>i ? [' ',row] : [row]));
+    span.replaceChildren(...(starts[0] ? [all.slice(0,starts[0]).join(' ')+' '] : []),list);
+  }
+}
 function showCourse() {
   const course = courses.get(section);
   downloadControl();
@@ -405,6 +439,7 @@ function showCourse() {
   function choose(position,focus=false,move=false) {
     if (!route[position]) return;
     const {step,index,frame}=route[position];
+    numberLines(step);
     progress.set(section,position);
     // The introduction has done its job once building starts.
     el('detail').classList.toggle('stepping',position>0);
@@ -542,13 +577,6 @@ function cataloguePicture(id) {
   }
   return wrapper;
 }
-function variantOptions(item) {
-  return item.profiles.map(profile=>{
-    const suffix=profile.id===item.id?'base':profile.id.slice(item.id.length+1);
-    const key='variant-'+suffix;
-    return [profile.id,Object.hasOwn(labels,key)?t(key):profileName(profile)];
-  });
-}
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
   const cards = [], links = [];
@@ -556,10 +584,10 @@ function drawCards() {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
     if (el('colour').value && colourOf(item.id) !== el('colour').value) continue;
-    if (el('kit').value && String(profile.kit) !== el('kit').value) continue;
+    if (el('kit').value && !sets[item.id]?.includes(el('kit').value)) continue;
     if (el('local').checked && !hasPictures(item.id)) continue;
     const words = [item.group,item.author,...item.profiles.flatMap(p=>
-      [p.name,profileName(p),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
+      [p.name,profileName(p),...(variants[p.id]?.name || []),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
     if (!term.every(w=>words.includes(w))) continue;
     const button = document.createElement('button');
     const ready = hasPictures(item.id);
@@ -582,10 +610,8 @@ function drawCards() {
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
-      options('variant',variantOptions(item),item.id);
+      version = item.id;
       options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
-      el('variant').hidden = item.profiles.length === 1;
-      el('module').hidden = !item.modules;
       view(true);
       selectTab(el('buildTab'));
       if (button.querySelector('.portrait')) el('portrait').replaceChildren(cataloguePicture(item.id));
@@ -604,28 +630,51 @@ function drawCards() {
   el('cards').replaceChildren(...group('withPictures',cards),...group('elsewhere',links));
   el('count').textContent = cards.length+links.length+' / '+items.length;
 }
+const tabs=['buildTab','ideasTab','variantsTab'].map(el);
 function selectTab(active) {
-  for (const tab of [el('buildTab'),el('ideasTab')]) {
+  for (const tab of tabs) {
     tab.setAttribute('aria-selected',String(tab===active));
     tab.tabIndex=tab===active ? 0 : -1;
     el(tab.getAttribute('aria-controls')).hidden=tab!==active;
   }
   if (active===el('buildTab')) revealChapter();
 }
-for (const tab of [el('buildTab'),el('ideasTab')]) {
+for (const tab of tabs) {
   tab.onclick=()=>selectTab(tab);
   tab.onkeydown=event=>{
-    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    const shown=tabs.filter(tab=>!tab.hidden), at=shown.indexOf(tab), last=shown.length-1;
+    const next={ArrowLeft:at ? at-1 : last,ArrowRight:at<last ? at+1 : 0,Home:0,End:last}[event.key];
+    if (next===undefined) return;
     event.preventDefault();
     event.stopPropagation();
-    const first=event.key==='Home'||(event.key!=='End' && tab===el('ideasTab'));
-    const target=el(first?'buildTab':'ideasTab');
-    selectTab(target);
-    target.focus();
+    selectTab(shown[next]);
+    shown[next].focus();
   };
 }
+// Versions of one robot, for other sensors, tools or sets.
+function showVersions() {
+  const {profiles}=selected;
+  el('variantsTab').hidden=profiles.length===1;
+  el('variantsTab').textContent=t('variantsTab');
+  el('variantsHint').textContent=t('variantsHint');
+  el('versions').replaceChildren(...profiles.length===1 ? [] : profiles.map(p=>{
+    const {name,about}=variants[p.id], button=node('button','');
+    button.dataset.version=p.id;
+    button.setAttribute('aria-pressed',String(p.id===version));
+    if (p.guide) button.append(cataloguePicture(p.guide));
+    button.append(node('b',name[locale]),node('span',about?.[locale] || ''),
+      node('small',[p.id===version && '✓ '+t('variantNow'),p.kit].filter(Boolean).join(' · ')));
+    button.onclick=()=>{
+      version=p.id;
+      show();
+      selectTab(el('buildTab'));
+      el('buildTab').focus();
+    };
+    return button;
+  }));
+}
 function introduction(id) {
-  const {summary,projects,use=[],needs}=introductions[id];
+  const {summary,projects,use=[]}=introductions[id];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
@@ -635,7 +684,7 @@ function introduction(id) {
   el('use').replaceChildren(el('useTitle'),...use.map(text=>node('p',text[locale])));
   // Which set to have ready belongs beside the first step. choose() hides it once building starts.
   el('needs').firstChild.textContent=t('useTitle');
-  el('needs').lastChild.textContent=needs?.[locale] || '';
+  el('needs').lastChild.textContent=needs[guide]?.[locale] || '';
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');
@@ -660,7 +709,7 @@ function introduction(id) {
 }
 // A yellow or red guide asks for the one thing we cannot do here: somebody building it.
 function sure() {
-  const reason=reasons[status[selected.id]];
+  const reason=reasons[status[guide]];
   el('sure').hidden=!reason;
   if (!reason) return;
   el('mark').textContent=t(reason.colour);
@@ -694,7 +743,7 @@ function openReport(kind) {
     const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
     const at=el('reportStep').hidden ? '' : ' · step '+step.value;
     const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',
-      '`'+section+' · '+editions[selected.id]+' · '+colourOf(selected.id)+'`'].join('\n');
+      '`'+section+' · '+editions[guide]+' · '+colourOf(guide)+'`'].join('\n');
     const url=new URL('https://github.com/aacchhee/ev3-rbf/issues/new');
     url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
     url.searchParams.set('body',body);
@@ -708,8 +757,12 @@ for (const kind of Object.keys(ticks)) el(kind).onclick=()=>openReport(kind);
 el('closeReport').onclick=()=>el('report').close();
 el('reportOpen').onclick=()=>el('report').close();
 function show() {
-  const p = selected.profiles.find(p=>p.id===el('variant').value);
-  section = el('module').value;
+  const p = selected.profiles.find(p=>p.id===version);
+  // Most versions share the robot's guide. A few have drawings of their own.
+  guide = p.guide || selected.id;
+  section = p.guide || el('module').value;
+  el('module').hidden = !selected.modules || !!p.guide;
+  showVersions();
   el('title').textContent = profileName(p);
   introduction(selected.id);
   sure();
@@ -791,22 +844,19 @@ function translate() {
   el('jump').setAttribute('aria-label',t('page'));
   el('lens').querySelector('p').textContent=t('lens');
   el('lens').querySelector('div').setAttribute('aria-label',t('magnify'));
-  for (const id of ['find','group','kit','less','more','page','module','variant']) el(id).setAttribute('aria-label',t(id));
+  for (const id of ['find','group','kit','less','more','page','module']) el(id).setAttribute('aria-label',t(id));
   el('find').placeholder=t('find');
   el('lang').setAttribute('aria-label',t('language'));
   updateResourceButton();
-  for (const filter of ['kit','group']) {
-    const values = new Set(items.map(i=>filter==='group'?i.group:String(i.profiles[0].kit)));
-    options(filter,[['',t(filter)],...Array.from(values,x=>[x,x])],el(filter).value);
-  }
+  options('group',[['',t('group')],...Array.from(new Set(items.map(item=>item.group)),group=>[group,group])],el('group').value);
+  options('kit',[['',t('kit')],...['core','home','two','more'].map(set=>[set,t('set-'+set)])],el('kit').value);
   el('colour').setAttribute('aria-label',t('colours'));
   options('colour',[['',t('colours')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
   drawCards();
   if (selected) {
     const reading=!el('reader').hidden && courses.has(section);
     const page=current;
-    options('variant',variantOptions(selected),el('variant').value);
-    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],section);
+    options('module',[[selected.id,t('base')],...Object.keys(selected.modules||{}).map(k=>[selected.id+'/'+k,t(k)])],el('module').value);
     show();
     if (reading) {
       el('workshop').hidden=true;
@@ -941,7 +991,7 @@ el('picture').onclick=event=>{
   detailAt((event.clientX-box.left)/box.width,(event.clientY-box.top)/box.height);
 };
 el('find').oninput=el('kit').onchange=el('colour').onchange=el('group').onchange=el('local').onchange=drawCards;
-el('module').onchange=el('variant').onchange=show;
+el('module').onchange=show;
 el('lang').onchange=()=>{
   locale=el('lang').selectedIndex;
   translate();
