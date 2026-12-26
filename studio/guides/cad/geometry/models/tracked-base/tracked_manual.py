@@ -36,6 +36,7 @@ format:
 :root { --track-ink: #153951; --track-accent: #00605c }
 main { color: var(--track-ink); max-width: 56rem; margin: auto; }
 h2,h3 { scroll-margin-top: 5rem }
+section[id^="step-"], #parts { scroll-margin-top: 6rem }
 #toolrow { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; background: white; padding: .5rem 0; border-bottom: 2px solid var(--track-accent) }
 #toolrow select, #toolrow a { display:inline-flex; align-items:center; min-height:44px; padding-inline:.55rem; color:var(--track-accent) }
 #step-list { scroll-margin-top:6rem; display: flex; flex-wrap: wrap; gap: .3rem }

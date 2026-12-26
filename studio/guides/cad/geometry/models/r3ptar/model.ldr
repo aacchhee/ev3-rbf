@@ -178,7 +178,7 @@
 1 256 67.0792 -0.864242 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
 1 256 -33.437 -8.4221 220 -1.00716 -0.074979 0 -0.075729 0.997185 0 0 0 -1 53992k01.dat
 0 STEP
-0 // Stage 15. Push one red stop pin through each upper motor lug. Leave the short bush ends outside.
+0 // Stage 15. Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.
 1 4 -120 -60 -140 0 0.988 0.156 0 -0.156 0.988 1 0 0 32054.dat
 1 4 -120 -60 140 0 -0.988 -0.156 0 -0.156 0.988 -1 0 0 32054.dat
 0 STEP
@@ -219,7 +219,7 @@
 1 15 -236 -108 -120 0 0 -1 -1 0 0 0 1 0 41669.dat
 1 15 -236 -108 120 0 0 -1 1 0 0 0 -1 0 41669.dat
 0 STEP
-0 // Stage 20. Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.
+0 // Stage 20. Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.
 1 0 -80 -60 -120 0 0 -1 -1 0 0 0 1 0 32348.dat
 1 1 -176 -108 -110 0 0.8 -0.6 0 -0.6 -0.8 -1 0 0 43093.dat
 1 0 -80 -60 120 0 0 -1 -1 0 0 0 1 0 32348.dat

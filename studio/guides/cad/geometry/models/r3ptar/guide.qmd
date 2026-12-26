@@ -10,6 +10,7 @@ format:
 :root { --track-ink: #153951; --track-accent: #00605c }
 main { color: var(--track-ink); max-width: 56rem; margin: auto; }
 h2,h3 { scroll-margin-top: 5rem }
+section[id^="step-"], #parts { scroll-margin-top: 6rem }
 #toolrow { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; background: white; padding: .5rem 0; border-bottom: 2px solid var(--track-accent) }
 #toolrow select, #toolrow a { display:inline-flex; align-items:center; min-height:44px; padding-inline:.55rem; color:var(--track-accent) }
 #step-list { scroll-margin-top:6rem; display: flex; flex-wrap: wrap; gap: .3rem }
@@ -261,7 +262,7 @@ TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) �
 
 ### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 15 {#step-15}
 
-<span lang="en" data-guide-caption="en">Push one red stop pin through each upper motor lug. Leave the short bush ends outside.</span><span lang="nb" data-guide-caption="nb" hidden>Trykk en rød stoppinne gjennom det øvre festet på hver motor. La de korte bøssingendene være på utsiden.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте по красному штифту с упором в верхнее крепление каждого мотора. Короткие концы со втулкой оставьте снаружи.</span><span lang="de" data-guide-caption="de" hidden>Stecke je einen roten Anschlagstift durch die obere Motorlasche. Die kurzen Buchsenenden bleiben außen.</span>
+<span lang="en" data-guide-caption="en">Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.</span><span lang="nb" data-guide-caption="nb" hidden>Sett en rød stoppinne inn fra utsiden av hvert øvre motorfeste. La pinnene stå litt ute til frontmotoren er på plass.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте снаружи по красному штифту с упором в верхнее крепление каждого мотора. Оставьте штифты частично выдвинутыми до установки переднего мотора.</span><span lang="de" data-guide-caption="de" hidden>Setze von außen je einen roten Anschlagstift in die obere Motorlasche ein. Lass die Stifte teilweise herausgezogen, bis der Frontmotor sitzt.</span>
 
 <p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32054</p>
 
@@ -331,7 +332,7 @@ TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) �
 
 ### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 20 {#step-20}
 
-<span lang="en" data-guide-caption="en">Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.</span><span lang="nb" data-guide-caption="nb" hidden>Fest de ytre knekkbjelkene med blå akselpinner. Senk motoren mellom beltene med uttaket fremover. Trykk bjelkene på de røde stoppinnene.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините наружные опоры синими штифтами с осью. Опустите мотор между гусеницами выходом вперёд. Посадите опоры на красные штифты.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die äußeren Winkelbalken mit blauen Achsstiften. Senke den Motor zwischen die Ketten, Abtrieb nach vorn. Drücke die Streben auf die roten Anschlagstifte.</span>
+<span lang="en" data-guide-caption="en">Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.</span><span lang="nb" data-guide-caption="nb" hidden>Fest de ytre knekkbjelkene med blå akselpinner. La de røde stoppinnene stå litt ute når du senker motoren mellom beltene med uttaket fremover. Rett inn hullene og trykk pinnene inn fra utsiden.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините наружные опоры синими штифтами с осью. При частично выдвинутых красных штифтах опустите мотор между гусеницами выходом вперёд. Совместите отверстия опор и нажмите на оба красных штифта снаружи.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die äußeren Winkelbalken mit blauen Achsstiften. Senke den Motor mit dem Abtrieb nach vorn zwischen die Ketten, während die roten Stifte teilweise herausgezogen sind. Richte die Löcher aus und drücke beide Stifte von außen hinein.</span>
 
 <p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32348 · 2 × 43093</p>
 
