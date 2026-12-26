@@ -1,0 +1,154 @@
+0 Open Differential · Francesco 405 · workshop variant
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors · concept credit FLLCasts - https://www.fllcasts.com/materials/405-francesco-simple-lego-ev3-car-with-differential-rear-wheel-drive
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Lay the 28-tooth differential on its side. Keep the opening accessible for the three small gears.
+1 72 0 0 0 0 0 1 0 1 0 -1 0 0 62821.dat
+0 STEP
+0 // Seat the 12-tooth bevel on the carrier stud. Turn it half a tooth to mesh. Face the two side gears inward. Hold both crosses in line.
+1 19 0 -17 0 0.965925826 -0.258819045 0 0 0 1 -0.258819045 -0.965925826 0 6589.dat
+1 19 -17 0 0 0 0 1 0 1 0 -1 0 0 6589.dat
+1 19 17 0 0 0 0 -1 0 1 0 1 0 0 6589.dat
+0 STEP
+0 // Lower the differential into the 5×7 frame. Mesh the 20-tooth gear in the front gap before adding its axle. Feed a 3L axle through the front wall into the gear.
+1 71 0 0 0 1 0 0 0 1 0 0 0 1 64179.dat
+1 0 0 0 40 0.987688341 -0.156434465 0 0.156434465 0.987688341 0 0 0 1 32269.dat
+1 71 0 0 60 0 -0.156434465 -0.987688341 0 0.987688341 -0.156434465 1 0 0 4519.dat
+0 STEP
+0 // Insert one 7L output on each side, stopping short of the centre. Fit two bushes on each shaft. Check the side gears remain seated.
+1 71 -80 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 80 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -60 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -80 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 60 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 80 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Set two black pins beside the input, pointing forwards. The axle must project just as far as the pins.
+1 0 -20 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Turn the motor output by hand to match the shaft. Slide the medium motor onto the shaft and both pins. Keep the window clear for checking the 20:28 gear pair.
+1 15 0 0 70 1 0 0 0 1 0 0 0 1 99455.dat
+0 STEP
+0 // Prepare a second flat frame above the first. Fit two outward pins on each long edge of both frames. Keep the centre holes free.
+1 0 -50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -200 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -200 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -200 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -200 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 0 -200 0 1 0 0 0 1 0 0 0 1 64179.dat
+0 STEP
+0 // Join the frames with four upright 11L beams. Press the posts on from outside. Count all eight corner pins. Keep the wheels off until both sides are braced.
+1 71 -60 -100 -40 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -60 -100 40 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 60 -100 -40 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 60 -100 40 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Count from the bottom. Pin an outside 7L brace from hole 6 of the rear post to hole 9 of the front post. Use holes 1 and 6 of the brace. Repeat on the other side.
+1 0 -70 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -160 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -160 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -80 -136 8 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32524.dat
+1 71 80 -136 8 0 1 0 -0.8 0 -0.6 -0.6 0 0.8 32524.dat
+0 STEP
+0 // Add the rear wheels with their recesses out. Secure each output with its own bush. Leave the inspection window open.
+1 71 -110 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -110 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 110 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 110 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 -140 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 140 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit the white rails onto the top frame using holes 1 and 7 from the rear. Both long ends project forwards.
+1 0 -40 -210 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -210 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -210 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -210 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -40 -220 80 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 40 -220 80 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Lap a 9L beam underneath each rail. Lock holes 1 and 4 of the new beams. Keep both front ends level.
+1 0 -40 -210 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -210 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -210 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -210 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -40 -200 240 1 0 0 0 1 0 0 0 1 40490.dat
+1 71 40 -200 240 1 0 0 0 1 0 0 0 1 40490.dat
+0 STEP
+0 // Turn the large steering motor so its hub axis is vertical. Point the socket towards the rear drive.
+1 15 0 -140 460 0 1 0 -1 0 0 0 0 1 95658.dat
+0 STEP
+0 // Bridge the extensions at holes 7 and 9 with two 5L beams. Leave both middle holes free for the fork.
+1 71 0 -220 280 0 0 1 0 1 0 -1 0 0 32316.dat
+1 71 0 -220 320 0 0 1 0 1 0 -1 0 0 32316.dat
+1 0 -40 -210 320 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -210 320 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -40 -220 280 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 40 -220 280 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Fit a bush flush on top of each 7L axle. Feed down through each bridge, two spacer bushes, the upper fork cheek, a bush and the lower cheek. Check that the upper stops seat on the bridges.
+1 71 0 -180 280 0 -1 0 1 0 0 0 0 1 44294.dat
+1 71 0 -180 320 0 -1 0 1 0 0 0 0 1 44294.dat
+1 71 0 -240 280 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -200 280 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -180 280 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -140 280 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -240 320 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -200 320 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -180 320 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -140 320 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Fit a 7L rear crossbar. Put one red 3L beam on each exposed front pin using its middle hole. Leave the stop between them. Fit the four upward pins one hole in from the rails.
+1 0 -40 -230 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -230 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 -240 40 0 0 1 0 1 0 -1 0 0 32524.dat
+1 4 -40 -240 280 0 0 1 0 1 0 -1 0 0 32523.dat
+1 4 40 -240 280 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 -20 -250 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 -250 280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -250 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -250 280 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Line up the three black blocks. The round bores face the wheels and the cross bores stand upright.
+1 0 -40 0 480 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 0 0 480 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 40 0 480 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Push the round ends of five blue pins down into the two 5L ties. Leave the rear centre hole empty. Lift the ties and seat the upper cross ends in the black blocks.
+1 1 -40 10 460 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -40 10 500 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 0 10 500 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 10 460 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 10 500 0 1 0 -1 0 0 0 0 1 43093.dat
+1 71 0 20 460 0 0 1 0 1 0 -1 0 0 32316.dat
+1 71 0 20 500 0 0 1 0 1 0 -1 0 0 32316.dat
+0 STEP
+0 // Pass the vertical 10L axle through the empty hole and the central cross. Fit the spacers shown, then insert the top into the output. Centre the crosshead.
+1 0 0 -50 460 0 -1 0 1 0 0 0 0 1 3737.dat
+1 71 0 -100 460 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -80 460 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -60 460 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -40 460 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -20 460 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 40 460 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Run the 12L axle through all three round holes. Add a full bush outside each bearing. Check that the axle can rotate.
+1 0 0 0 480 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 -60 0 480 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 60 0 480 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit both front tyres and rims, recesses out. Use a yellow half bush outside each rim sleeve. Allow slight end play. Both wheels turn together on this axle.
+1 71 -90 0 480 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -90 0 480 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 90 0 480 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 90 0 480 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -115 0 480 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 115 0 480 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Route the leads above the frame. Lower the EV3 onto all four pins with the display clear. Leave slack at every plug.
+1 15 0 -340 160 1 0 0 0 1 0 0 0 1 95646.dat
