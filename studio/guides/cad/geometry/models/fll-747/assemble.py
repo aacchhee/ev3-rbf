@@ -29,16 +29,16 @@ def add(parts, text, eye=(1, -.5, .8), focus=None, detail=None):
     return list(range(n, n+len(parts)))
 
 
-gyro = add([p(99380, 15, 0, 0, -160), *[p(32523, 4, 20*d, 0, -160, 'Yxz') for d in sides]],
-    "Keep the gyro face up. Flank its rib with two red 3L beams."
-    "|Vend gyroen opp. Sett to røde 3L-bjelker rundt festet."
-    "|Направьте гироскоп вверх. Поставьте по бокам крепления красные балки 3L."
-    "|Richte den Gyrosensor nach oben. Lege zwei rote 3L-Balken an den Steg.")
+gyro = add([p(99380, 15, 0, 0, -160), *[p(32523, 71, 20*d, 0, -160, 'Yxz') for d in sides]],
+    "Keep the gyro face up. Flank its rib with two grey 3L beams."
+    "|Vend gyroen opp. Sett to grå 3L-bjelker rundt festet."
+    "|Направьте гироскоп вверх. Поставьте по бокам крепления серые балки 3L."
+    "|Richte den Gyrosensor nach oben. Lege zwei graue 3L-Balken an den Steg.")
 motors = add([p(95658, 15, 60*d, 0, 0, "XYz") for d in sides],
-    "Place both large motors upside down. Set the rear forks against the red beams."
-    "|Legg begge store motorer opp ned med bakgaflene mot de røde bjelkene."
-    "|Переверните оба больших мотора. Прижмите задние вилки к красным балкам."
-    "|Drehe beide großen Motoren um. Lege die hinteren Gabeln an die roten Balken.",
+    "Place both large motors upside down. Set the rear forks against the grey beams."
+    "|Legg begge store motorer opp ned med bakgaflene mot de grå bjelkene."
+    "|Переверните оба больших мотора. Прижмите задние вилки к серым балкам."
+    "|Drehe beide großen Motoren um. Lege die hinteren Gabeln an die grauen Balken.",
     (1, -.8, -.55), gyro)
 ties = add([p(3708, 0, 0, 0, z) for z in (-140, -180)],
     "Centre two 12L axles through the outer holes of both forks and the gyro rib."
@@ -73,10 +73,10 @@ eyes = add([piece for d in sides for z in (60, 100) for piece in
     (.6, -.9, 1), rails)
 skids = add([p(41239, 71, d*60, 80, 200) for d in sides] +
             [p(32523, 0, d*60, 100, 280) for d in sides],
-    "Line up each 13L runner below the eyes. Place a black 3L shoe beneath the far end."
-    "|Legg en 13L-meie under hvert øyepar med en svart 3L-kloss under den andre enden."
-    "|Выровняйте полозья 13L под проушинами. Под дальние концы положите чёрные балки 3L."
-    "|Lege eine 13L-Kufe unter jedes Ösenpaar und einen schwarzen 3L-Schuh unter das freie Ende.",
+    "Leave the runners loose. Align holes 1 and 3 with the eyes and holes 10 and 12 with the black shoe below."
+    "|La meiene ligge løst. Rett inn hull 1 og 3 mot øynene og hull 10 og 12 mot den svarte klossen under."
+    "|Пока не крепите полозья. Совместите отверстия 1 и 3 с проушинами, а 10 и 12 с чёрной балкой снизу."
+    "|Lasse die Kufen lose. Richte Loch 1 und 3 an den Ösen aus und Loch 10 und 12 am schwarzen Schuh darunter.",
     (.7, .75, .8), eyes)
 mounts = add([p(6558, 1, d*60, 60, 80, "yXz") for d in sides] +
              [p(2780, 0, d*60, 70, 120, "yXz") for d in sides] +
@@ -84,16 +84,16 @@ mounts = add([p(6558, 1, d*60, 60, 80, "yXz") for d in sides] +
              [p(32523, 4, d*60, 60, 300) for d in sides] +
              [p(2780, 0, d*60, 70, 280, "yXz") for d in sides] +
              [p(6558, 1, d*60, 60, 320, "yXz") for d in sides],
-    "Add red spacers at the far end. Fit blue pins in holes 1 and 13, black pins in 3, 10, 11 and 12. Four tips face the brick."
-    "|Legg røde avstandsstykker i enden. Bruk blå pinner i hull 1 og 13, svarte i 3, 10, 11 og 12. Fire spisser peker mot klossen."
-    "|Добавьте красные проставки в конце. Вставьте синие штифты в отверстия 1 и 13, чёрные в 3, 10, 11 и 12. Четыре конца обращены к блоку."
-    "|Setze rote Abstandshalter ans Ende. Stecke blaue Stifte in Loch 1 und 13, schwarze in 3, 10, 11 und 12. Vier Spitzen zeigen zum Stein.",
+    "Fit black pins up in 3 and 11, down in 10 and 12. Attach the eye at 3, red spacer at 11 and black shoe below. Push the blue pins down through 1 and 13, long ends first."
+    "|Sett svarte pinner opp i 3 og 11, ned i 10 og 12. Fest øyet ved 3, rødt avstandsstykke ved 11 og svart kloss under. Skyv blå pinner ned gjennom 1 og 13 med langenden først."
+    "|Чёрные штифты направьте вверх в 3 и 11, вниз в 10 и 12. На 3 наденьте проушину, на 11 красную проставку, снизу чёрную балку. Сверху в 1 и 13 вставьте синие штифты длинным концом вперёд."
+    "|Setze schwarze Stifte in 3 und 11 nach oben, in 10 und 12 nach unten. Befestige die Öse an 3, den roten Abstandhalter an 11 und den schwarzen Schuh unten. Stecke blaue Stifte mit dem langen Ende voran von oben durch 1 und 13.",
     (-1, -.65, .4), skids, (1, .6, -.35))
 add([p(95646, 15, 0, -40, 200)],
-    "Lower the brick onto the four tips. Route all three leads between the motor housings, clear of both hubs."
-    "|Senk klossen på de fire spissene. Før alle tre ledningene mellom motorene, unna navene."
-    "|Опустите блок на четыре штифта. Проложите три кабеля между моторами в стороне от ступиц."
-    "|Senke den Stein auf die vier Spitzen. Führe alle drei Kabel mittig zwischen den Motoren an den Naben vorbei.",
+    "Plug the gyro into a middle sensor port before seating the brick on all four tips. Run all three leads above the motors, away from both hubs."
+    "|Koble gyroen til en av de to midtre sensorportene før du setter klossen på alle fire spissene. Før de tre ledningene over motorene, unna begge navene."
+    "|Подключите гироскоп к одному из двух средних портов датчиков. Установите блок на четыре штифта. Проложите три кабеля над моторами в стороне от обеих ступиц."
+    "|Schließe den Gyrosensor an einen der beiden mittleren Sensoreingänge an. Setze den Stein auf alle vier Spitzen. Führe die drei Kabel über den Motoren entlang, weg von den beiden Naben.",
     (1, -.7, 1), mounts + skids[:2], (-1, .6, .6))
 
 # Each side has its own shaft. A 40T gear acts only as a perforated mounting disc.
@@ -111,12 +111,12 @@ for d in sides:
         "|Наденьте диск с 40 зубьями. Используйте четыре внутренних отверстия. Зубья остаются свободными."
         "|Schiebe die Scheibe mit 40 Zähnen auf. Nutze die vier inneren Löcher. Die Zähne bleiben frei.",
         eye, shaft)
-    pinset = add([p(2780, 0, d*130, y, 0) for y in (-20, 20)] +
-                 [p(6558, 1, d*140, 0, z, "xyz" if d > 0 else "XyZ") for z in (-20, 20)],
-        "Set short pins above and below the shaft, long pins fore and aft. Mark the upright start."
-        "|Sett korte pinner over og under akselen og lange foran og bak. Merk loddrett start."
-        "|Поставьте короткие штифты сверху и снизу, длинные спереди и сзади. Отметьте вертикаль."
-        "|Stecke kurze Stifte oben und unten ein, lange vorn und hinten. Markiere die Senkrechte.",
+    pinset = add([p(32062, 4, d*130, y, 0) for y in (-20, 20)] +
+                 [p(4519, 71, d*140, 0, z) for z in (-20, 20)],
+        "Press red 2L axles into the cross holes above and below the shaft, grey 3L axles fore and aft. Keep all four flush on the motor side."
+        "|Sett røde 2L-aksler i krysshullene over og under akselen, grå 3L-aksler foran og bak. La alle fire flukte på motorsiden."
+        "|В крестовые отверстия сверху и снизу вставьте красные оси 2L, спереди и сзади серые оси 3L. Со стороны мотора все четыре конца должны быть заподлицо."
+        "|Drücke rote 2L-Achsen oben und unten in die Kreuzlöcher, graue 3L-Achsen vorn und hinten. Alle vier schließen auf der Motorseite bündig ab.",
         eye, disc)
     arms = add([p(41239, 71, d*140, 0, 0, "zxy"), p(41239, 71, d*160, 0, 0, "Yxz")],
         "Use the middle holes of two 13L beams. Seat the vertical arm first. The cross has four equal legs."

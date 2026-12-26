@@ -72,6 +72,7 @@
       "3-8cyli.dat",
       "3-8edge.dat",
       "3-8ndis.dat",
+      "32062.dat",
       "32523.dat",
       "32525.dat",
       "3707.dat",
@@ -167,6 +168,7 @@
       "axl5ho10.dat",
       "axl5hol9.dat",
       "axleend2.dat",
+      "axlehol2.dat",
       "axlehol4.dat",
       "axlehol5.dat",
       "axlehol8.dat",
@@ -287,6 +289,7 @@
       "4519.dat",
       "6536.dat",
       "6558.dat",
+      "axlehol2.dat",
       "axlehol4.dat",
       "axlehol5.dat",
       "box.dat",
@@ -344,6 +347,29 @@
       "1-4chrd.dat",
       "1-4cylo.dat",
       "2-4cylo.dat"
+    ],
+    "Steve Bliss [sbliss]": [
+      "1-4con2.dat",
+      "32062.dat",
+      "4-4con8.dat",
+      "48/1-4ring13.dat",
+      "48/1-4ring7.dat",
+      "48/1-4ring8.dat",
+      "48/1-8cyli.dat",
+      "axl2hole.dat",
+      "axlehol8.dat"
+    ],
+    "Magnus Forsberg [MagFors]": [
+      "3-16ndis.dat",
+      "48/1-4cyli.dat",
+      "48/1-4edge.dat",
+      "7-16cyli.dat",
+      "8/1-4cylo.dat",
+      "8/1-4ndis.dat",
+      "axl5ho10.dat",
+      "axl5hol9.dat",
+      "axleend2.dat",
+      "connhole.dat"
     ],
     "Tim Gould [timgould]": [
       "1-8cylo.dat",
@@ -442,30 +468,8 @@
       "1-16tang.dat",
       "bush0a.dat"
     ],
-    "Magnus Forsberg [MagFors]": [
-      "3-16ndis.dat",
-      "48/1-4cyli.dat",
-      "48/1-4edge.dat",
-      "7-16cyli.dat",
-      "8/1-4cylo.dat",
-      "8/1-4ndis.dat",
-      "axl5ho10.dat",
-      "axl5hol9.dat",
-      "axleend2.dat",
-      "connhole.dat"
-    ],
     "Adriano Aicardi": [
       "3649.dat"
-    ],
-    "Steve Bliss [sbliss]": [
-      "1-4con2.dat",
-      "4-4con8.dat",
-      "48/1-4ring13.dat",
-      "48/1-4ring7.dat",
-      "48/1-4ring8.dat",
-      "48/1-8cyli.dat",
-      "axl2hole.dat",
-      "axlehol8.dat"
     ],
     "Niels Karsdorp [nielsk]": [
       "2-4ring6.dat",

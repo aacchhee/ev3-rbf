@@ -3,12 +3,12 @@
 0 Author: ev3-rbf contributors
 0 // Design: ev3-rbf contributors, inspired by FLLCasts 747 - https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot
 0 // Static reconstruction. See SOURCES.md and credits.json.
-0 // Keep the gyro face up. Flank its rib with two red 3L beams.
+0 // Keep the gyro face up. Flank its rib with two grey 3L beams.
 1 15 0 0 -160 1 0 0 0 1 0 0 0 1 99380.dat
-1 4 -20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
-1 4 20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 -20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 20 0 -160 0 1 0 -1 0 0 0 0 1 32523.dat
 0 STEP
-0 // Place both large motors upside down. Set the rear forks against the red beams.
+0 // Place both large motors upside down. Set the rear forks against the grey beams.
 1 15 -60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
 1 15 60 0 0 -1 0 0 0 -1 0 0 0 1 95658.dat
 0 STEP
@@ -44,13 +44,13 @@
 1 71 60 60 100 1 0 0 0 0 -1 0 1 0 6536.dat
 1 71 60 60 100 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
-0 // Line up each 13L runner below the eyes. Place a black 3L shoe beneath the far end.
+0 // Leave the runners loose. Align holes 1 and 3 with the eyes and holes 10 and 12 with the black shoe below.
 1 71 -60 80 200 1 0 0 0 1 0 0 0 1 41239.dat
 1 71 60 80 200 1 0 0 0 1 0 0 0 1 41239.dat
 1 0 -60 100 280 1 0 0 0 1 0 0 0 1 32523.dat
 1 0 60 100 280 1 0 0 0 1 0 0 0 1 32523.dat
 0 STEP
-0 // Add red spacers at the far end. Fit blue pins in holes 1 and 13, black pins in 3, 10, 11 and 12. Four tips face the brick.
+0 // Fit black pins up in 3 and 11, down in 10 and 12. Attach the eye at 3, red spacer at 11 and black shoe below. Push the blue pins down through 1 and 13, long ends first.
 1 1 -60 60 80 0 -1 0 1 0 0 0 0 1 6558.dat
 1 1 60 60 80 0 -1 0 1 0 0 0 0 1 6558.dat
 1 0 -60 70 120 0 -1 0 1 0 0 0 0 1 2780.dat
@@ -66,7 +66,7 @@
 1 1 -60 60 320 0 -1 0 1 0 0 0 0 1 6558.dat
 1 1 60 60 320 0 -1 0 1 0 0 0 0 1 6558.dat
 0 STEP
-0 // Lower the brick onto the four tips. Route all three leads between the motor housings, clear of both hubs.
+0 // Plug the gyro into a middle sensor port before seating the brick on all four tips. Run all three leads above the motors, away from both hubs.
 1 15 0 -40 200 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
 0 // Fit the 8L shaft flush inside and a bush outside.
@@ -76,11 +76,11 @@
 0 // Slide on the 40-tooth disc. Use its four inner holes. Its teeth stay free.
 1 71 -120 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
 0 STEP
-0 // Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.
-1 0 -130 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -130 20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 -140 0 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
-1 1 -140 0 20 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 // Press red 2L axles into the cross holes above and below the shaft, grey 3L axles fore and aft. Keep all four flush on the motor side.
+1 4 -130 -20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 -140 0 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -140 0 20 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
 0 // Use the middle holes of two 13L beams. Seat the vertical arm first. The cross has four equal legs.
 1 71 -140 0 0 0 1 0 0 0 1 1 0 0 41239.dat
@@ -110,11 +110,11 @@
 0 // Slide on the 40-tooth disc. Use its four inner holes. Its teeth stay free.
 1 71 120 0 0 0 0 1 0 1 0 -1 0 0 3649.dat
 0 STEP
-0 // Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.
-1 0 130 -20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 130 20 0 1 0 0 0 1 0 0 0 1 2780.dat
-1 1 140 0 -20 1 0 0 0 1 0 0 0 1 6558.dat
-1 1 140 0 20 1 0 0 0 1 0 0 0 1 6558.dat
+0 // Press red 2L axles into the cross holes above and below the shaft, grey 3L axles fore and aft. Keep all four flush on the motor side.
+1 4 130 -20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 20 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 140 0 -20 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 140 0 20 1 0 0 0 1 0 0 0 1 4519.dat
 0 STEP
 0 // Use the middle holes of two 13L beams. Seat the vertical arm first. The cross has four equal legs.
 1 71 140 0 0 0 1 0 0 0 1 1 0 0 41239.dat

@@ -2,7 +2,7 @@
 
 [Inspiration from FLLCasts material 747](https://www.fllcasts.com/materials/747-gen-lego-mindstorms-ev3-pedalo-robot). New geometry, assembly sequence and illustrations by ev3-rbf contributors. The sequence is a proposed build. There has been no physical trial, EV3 connection, upload or motor run.
 
-**Paddle Skiff** replaces eight open paddle frames with crossed 13L beams and coloured feet. Two 40-tooth wheels act as perforated discs without meshing with each other. Each motor turns one rotor directly. The change reduces the number of frame parts to zero and exposes the shaft retainers.
+**Paddle Skiff** uses crossed 13L beams and coloured feet. Two 40-tooth wheels act as perforated discs without meshing with each other. Each motor turns one rotor directly. Two short red axles and two longer grey ones key each disc to the arms. Fit the outer bush to retain the stack.
 
 Set red feet vertical on both sides to identify a common starting angle. There is no fixed phase requirement. See the first two tasks of [the creator's lesson](https://www.fllcasts.com/tutorials/1201-teacher-s-note-the-tasks-and-main-points-in-lesson-1-level-d2). The two motors can turn at different speeds. The gyro observes heading. Fit three cables above the chassis, clear of the two rotors. There is no sonar attachment in this variant.
 

@@ -16,16 +16,16 @@ ev3-rbf contributors, inspired by FLLCasts 747 · [Original](https://www.fllcast
 
 ## 1 / 22
 
-**EN** · Keep the gyro face up. Flank its rib with two red 3L beams.
+**EN** · Keep the gyro face up. Flank its rib with two grey 3L beams.
 
-**NB** · Vend gyroen opp. Sett to røde 3L-bjelker rundt festet.
+**NB** · Vend gyroen opp. Sett to grå 3L-bjelker rundt festet.
 
-**RU** · Направьте гироскоп вверх. Поставьте по бокам крепления красные балки 3L.
+**RU** · Направьте гироскоп вверх. Поставьте по бокам крепления серые балки 3L.
 
-**DE** · Richte den Gyrosensor nach oben. Lege zwei rote 3L-Balken an den Steg.
+**DE** · Richte den Gyrosensor nach oben. Lege zwei graue 3L-Balken an den Steg.
 
 - **1 ×** Electric Mindstorms EV3 Gyroscopic Sensor · White · `99380`
-- **2 ×** Technic Beam 3 · Red · `32523`
+- **2 ×** Technic Beam 3 · Light Bluish Grey · `32523`
 
 ![Paddle Skiff · 747 · Original variant · 1](steps/01.png)
 
@@ -33,13 +33,13 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 2 / 22
 
-**EN** · Place both large motors upside down. Set the rear forks against the red beams.
+**EN** · Place both large motors upside down. Set the rear forks against the grey beams.
 
-**NB** · Legg begge store motorer opp ned med bakgaflene mot de røde bjelkene.
+**NB** · Legg begge store motorer opp ned med bakgaflene mot de grå bjelkene.
 
-**RU** · Переверните оба больших мотора. Прижмите задние вилки к красным балкам.
+**RU** · Переверните оба больших мотора. Прижмите задние вилки к серым балкам.
 
-**DE** · Drehe beide großen Motoren um. Lege die hinteren Gabeln an die roten Balken.
+**DE** · Drehe beide großen Motoren um. Lege die hinteren Gabeln an die grauen Balken.
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
@@ -142,13 +142,13 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 8 / 22
 
-**EN** · Line up each 13L runner below the eyes. Place a black 3L shoe beneath the far end.
+**EN** · Leave the runners loose. Align holes 1 and 3 with the eyes and holes 10 and 12 with the black shoe below.
 
-**NB** · Legg en 13L-meie under hvert øyepar med en svart 3L-kloss under den andre enden.
+**NB** · La meiene ligge løst. Rett inn hull 1 og 3 mot øynene og hull 10 og 12 mot den svarte klossen under.
 
-**RU** · Выровняйте полозья 13L под проушинами. Под дальние концы положите чёрные балки 3L.
+**RU** · Пока не крепите полозья. Совместите отверстия 1 и 3 с проушинами, а 10 и 12 с чёрной балкой снизу.
 
-**DE** · Lege eine 13L-Kufe unter jedes Ösenpaar und einen schwarzen 3L-Schuh unter das freie Ende.
+**DE** · Lasse die Kufen lose. Richte Loch 1 und 3 an den Ösen aus und Loch 10 und 12 am schwarzen Schuh darunter.
 
 - **2 ×** Technic Beam 13 · Light Bluish Grey · `41239`
 - **2 ×** Technic Beam 3 · Black · `32523`
@@ -161,13 +161,13 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 9 / 22
 
-**EN** · Add red spacers at the far end. Fit blue pins in holes 1 and 13, black pins in 3, 10, 11 and 12. Four tips face the brick.
+**EN** · Fit black pins up in 3 and 11, down in 10 and 12. Attach the eye at 3, red spacer at 11 and black shoe below. Push the blue pins down through 1 and 13, long ends first.
 
-**NB** · Legg røde avstandsstykker i enden. Bruk blå pinner i hull 1 og 13, svarte i 3, 10, 11 og 12. Fire spisser peker mot klossen.
+**NB** · Sett svarte pinner opp i 3 og 11, ned i 10 og 12. Fest øyet ved 3, rødt avstandsstykke ved 11 og svart kloss under. Skyv blå pinner ned gjennom 1 og 13 med langenden først.
 
-**RU** · Добавьте красные проставки в конце. Вставьте синие штифты в отверстия 1 и 13, чёрные в 3, 10, 11 и 12. Четыре конца обращены к блоку.
+**RU** · Чёрные штифты направьте вверх в 3 и 11, вниз в 10 и 12. На 3 наденьте проушину, на 11 красную проставку, снизу чёрную балку. Сверху в 1 и 13 вставьте синие штифты длинным концом вперёд.
 
-**DE** · Setze rote Abstandshalter ans Ende. Stecke blaue Stifte in Loch 1 und 13, schwarze in 3, 10, 11 und 12. Vier Spitzen zeigen zum Stein.
+**DE** · Setze schwarze Stifte in 3 und 11 nach oben, in 10 und 12 nach unten. Befestige die Öse an 3, den roten Abstandhalter an 11 und den schwarzen Schuh unten. Stecke blaue Stifte mit dem langen Ende voran von oben durch 1 und 13.
 
 - **4 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **8 ×** Technic Pin with Friction and Slots · Black · `2780`
@@ -181,13 +181,13 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 10 / 22
 
-**EN** · Lower the brick onto the four tips. Route all three leads between the motor housings, clear of both hubs.
+**EN** · Plug the gyro into a middle sensor port before seating the brick on all four tips. Run all three leads above the motors, away from both hubs.
 
-**NB** · Senk klossen på de fire spissene. Før alle tre ledningene mellom motorene, unna navene.
+**NB** · Koble gyroen til en av de to midtre sensorportene før du setter klossen på alle fire spissene. Før de tre ledningene over motorene, unna begge navene.
 
-**RU** · Опустите блок на четыре штифта. Проложите три кабеля между моторами в стороне от ступиц.
+**RU** · Подключите гироскоп к одному из двух средних портов датчиков. Установите блок на четыре штифта. Проложите три кабеля над моторами в стороне от обеих ступиц.
 
-**DE** · Senke den Stein auf die vier Spitzen. Führe alle drei Kabel mittig zwischen den Motoren an den Naben vorbei.
+**DE** · Schließe den Gyrosensor an einen der beiden mittleren Sensoreingänge an. Setze den Stein auf alle vier Spitzen. Führe die drei Kabel über den Motoren entlang, weg von den beiden Naben.
 
 - **1 ×** Electric Mindstorms EV3 · White · `95646`
 
@@ -236,16 +236,16 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 13 / 22
 
-**EN** · Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.
+**EN** · Press red 2L axles into the cross holes above and below the shaft, grey 3L axles fore and aft. Keep all four flush on the motor side.
 
-**NB** · Sett korte pinner over og under akselen og lange foran og bak. Merk loddrett start.
+**NB** · Sett røde 2L-aksler i krysshullene over og under akselen, grå 3L-aksler foran og bak. La alle fire flukte på motorsiden.
 
-**RU** · Поставьте короткие штифты сверху и снизу, длинные спереди и сзади. Отметьте вертикаль.
+**RU** · В крестовые отверстия сверху и снизу вставьте красные оси 2L, спереди и сзади серые оси 3L. Со стороны мотора все четыре конца должны быть заподлицо.
 
-**DE** · Stecke kurze Stifte oben und unten ein, lange vorn und hinten. Markiere die Senkrechte.
+**DE** · Drücke rote 2L-Achsen oben und unten in die Kreuzlöcher, graue 3L-Achsen vorn und hinten. Alle vier schließen auf der Motorseite bündig ab.
 
-- **2 ×** Technic Pin with Friction and Slots · Black · `2780`
-- **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
+- **2 ×** Technic Axle 2 Notched · Red · `32062`
+- **2 ×** Technic Axle 3 · Light Bluish Grey · `4519`
 
 ![Paddle Skiff · 747 · Original variant · 13](steps/13.png)
 
@@ -348,16 +348,16 @@ FLLCasts 747 · inspiration · independent variant
 
 ## 19 / 22
 
-**EN** · Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.
+**EN** · Press red 2L axles into the cross holes above and below the shaft, grey 3L axles fore and aft. Keep all four flush on the motor side.
 
-**NB** · Sett korte pinner over og under akselen og lange foran og bak. Merk loddrett start.
+**NB** · Sett røde 2L-aksler i krysshullene over og under akselen, grå 3L-aksler foran og bak. La alle fire flukte på motorsiden.
 
-**RU** · Поставьте короткие штифты сверху и снизу, длинные спереди и сзади. Отметьте вертикаль.
+**RU** · В крестовые отверстия сверху и снизу вставьте красные оси 2L, спереди и сзади серые оси 3L. Со стороны мотора все четыре конца должны быть заподлицо.
 
-**DE** · Stecke kurze Stifte oben und unten ein, lange vorn und hinten. Markiere die Senkrechte.
+**DE** · Drücke rote 2L-Achsen oben und unten in die Kreuzlöcher, graue 3L-Achsen vorn und hinten. Alle vier schließen auf der Motorseite bündig ab.
 
-- **2 ×** Technic Pin with Friction and Slots · Black · `2780`
-- **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
+- **2 ×** Technic Axle 2 Notched · Red · `32062`
+- **2 ×** Technic Axle 3 · Light Bluish Grey · `4519`
 
 ![Paddle Skiff · 747 · Original variant · 19](steps/19.png)
 

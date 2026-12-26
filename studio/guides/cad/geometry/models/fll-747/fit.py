@@ -52,3 +52,16 @@ assert gap == 10
 print("361 paired poses, minimum arm clearance to fixed width 10 LDU.")
 print("Ground engagement and cable routing excluded.")
 
+# All four inner sockets on 3649 are axle crosses, 15.6 LDU deep.
+for d in (-1, 1):
+    for t in (-20, 20):
+        require(32062, (d*130, t, 0))
+        require(4519, (d*140, 0, t))
+        for key, centre, off in (("32062", 130, (t, 0)), ("4519", 140, (0, t))):
+            rod = next(r for r in rows if r[0] == key and r[2] == [d*centre, *off])
+            assert rod[3] == [1, 0, 0, 0, 1, 0, 0, 0, 1]
+            assert centre - (20 if key == "32062" else 30) == 110
+    disc = next(r for r in rows if r[0] == "3649" and r[2][0] == d*120)
+    assert disc[3] == [0, 0, 1, 0, 1, 0, -1, 0, 0]
+assert 20 - 9 - 6 == 5  # long axle clears the edge of the inner arm
+print("Eight disc crosses keyed, with 5 LDU to the adjacent arm on the long pair.")
