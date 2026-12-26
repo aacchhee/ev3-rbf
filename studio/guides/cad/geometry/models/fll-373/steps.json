@@ -1,0 +1,414 @@
+[
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Lay the 13-hole soles parallel. Point both cross holes forward.",
+      "Legg sålene med 13 hull parallelt. Vend begge tverrhullene frem.",
+      "Положите полозья на 13 отверстий параллельно. Направьте поперечные отверстия вперёд.",
+      "Lege die Sohlen mit 13 Löchern parallel. Beide Querbohrungen zeigen nach vorn."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "first": 1,
+    "last": 6
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Pin each toe bar through hole 4 from its inner end. Leave three holes between the pin and that end.",
+      "Fest hver tåbjelke i hull 4 fra innsiden. La tre hull stå igjen innenfor pinnen.",
+      "Закрепите каждую поперечину в четвёртом отверстии от внутреннего края. До края остаются три отверстия.",
+      "Befestige jeden Zehenbalken im vierten Loch von innen. Drei Löcher bleiben innen frei."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      0.15,
+      -1,
+      -0.4
+    ],
+    "focus": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "first": 7,
+    "last": 10
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Put a black pin in the middle hole of each short white arm. Keep both angles loose until step 6. Their short arms face the toes.",
+      "Sett en svart pinne i midterste hull i hver korte hvite arm. Hold vinklene løse til trinn 6. De korte armene skal peke mot tærne.",
+      "Вставьте по чёрному штифту в среднее отверстие каждого короткого белого плеча. До шага 6 не крепите уголки к подошвам. Короткие плечи направьте к носкам.",
+      "Stecke je einen schwarzen Stift ins mittlere Loch der kurzen weißen Schenkel. Lass beide Winkel bis Schritt 6 lose. Die kurzen Schenkel zeigen zu den Zehen."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "focus": [
+      10,
+      11,
+      12,
+      13
+    ],
+    "first": 11,
+    "last": 14
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Hold both red rotors in the same phase. Use the lower round holes for the blue pins.",
+      "Hold de røde rotorene i samme fase. Sett de blå pinnene i de nederste runde hullene.",
+      "Совместите фазы красных роторов. Вставьте синие штифты в нижние круглые отверстия.",
+      "Richte beide roten Rotoren gleich aus. Setze die blauen Stifte in die unteren runden Löcher."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      -0.8,
+      0.25,
+      -0.4
+    ],
+    "focus": [
+      10,
+      11,
+      14,
+      16
+    ],
+    "first": 15,
+    "last": 18
+  },
+  {
+    "eye": [
+      0.7,
+      0.2,
+      1
+    ],
+    "text": [
+      "Lock each ankle to its rotor with a five-hole splint. Fit the centre axle and the lower black pin.",
+      "Lås hver ankel til rotoren med en femhullsbjelke. Sett inn midtakselen og den nederste svarte pinnen.",
+      "Зафиксируйте голеностоп балкой на пять отверстий. Вставьте центральную ось и нижний чёрный штифт.",
+      "Fixiere jedes Fußgelenk mit einem Fünflochbalken am Rotor. Setze die Mittelachse und den unteren schwarzen Stift ein."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      -1,
+      -0.1,
+      0.3
+    ],
+    "focus": [
+      10,
+      11,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "first": 19,
+    "last": 24
+  },
+  {
+    "eye": [
+      -0.9,
+      -0.25,
+      -0.35
+    ],
+    "text": [
+      "Add one black pin ahead of each first heel pin. Press the pairs into holes 1 and 2 from the back of each sole. Leave the space above the heels clear for rocking.",
+      "Sett en svart pinne foran hver hælpinne. Trykk parene inn i hull 1 og 2 bakfra på hver såle. Hold plassen over hælene fri så kroppen kan gynge.",
+      "Добавьте по чёрному штифту перед первым штифтом пятки. Вставьте пары в отверстия 1 и 2 от заднего края каждой подошвы. Оставьте место над пятками для наклона корпуса.",
+      "Setze vor jeden Fersenstift einen weiteren schwarzen Stift. Drücke die Paare von hinten gezählt in Loch 1 und 2 jeder Sohle. Lass über den Fersen Platz zum Wippen."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "focus": [
+      0,
+      1,
+      10,
+      11,
+      12,
+      13,
+      24,
+      25
+    ],
+    "first": 25,
+    "last": 26
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Bring the side rails forward from the top motor tabs. Use blue axle pins below the black pins to stop the motors turning on their mounts.",
+      "Før sidebjelkene frem fra de øverste motorfestene. Sett blå akselpinner under de svarte pinnene så motorene ikke vrir seg.",
+      "Направьте боковые балки вперёд от верхних ушек моторов. Ниже чёрных штифтов вставьте синие полуоси, чтобы моторы не поворачивались.",
+      "Führe die Seitenträger von den oberen Motorlaschen nach vorn. Setze blaue Achsstifte unter die schwarzen Stifte, damit sich die Motoren nicht verdrehen."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      1,
+      -0.55,
+      0.2
+    ],
+    "focus": [
+      14,
+      15,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "first": 27,
+    "last": 34
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Stand the brick upright. Keep the screen forward and A–D above the screen.",
+      "Sett klossen på høykant. Skjermen skal vende frem og A–D ligge over skjermen.",
+      "Поставьте блок вертикально экраном вперёд. Порты A–D должны быть над экраном.",
+      "Stelle den Stein aufrecht. Das Display zeigt nach vorne, A–D liegen darüber."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "focus": [
+      26,
+      27,
+      28,
+      29,
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "first": 35,
+    "last": 39
+  },
+  {
+    "eye": [
+      -0.7,
+      -0.52,
+      -1
+    ],
+    "text": [
+      "Use opposite fairings for the flippers. Run the stop axles through the shoulders. Both tips hang down.",
+      "Bruk speilvendte paneler til vingene. Før de grå akslene gjennom skuldrene. Begge spissene peker ned.",
+      "Для крыльев возьмите парные панели. Проведите серые оси через плечи. Оба конца смотрят вниз.",
+      "Nimm die spiegelbildlichen Verkleidungen als Flügel. Führe die grauen Achsen durch die Schultern. Beide Spitzen zeigen nach unten."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      0.2,
+      -1,
+      -0.65
+    ],
+    "focus": [
+      26,
+      27,
+      39,
+      40,
+      41,
+      42
+    ],
+    "first": 40,
+    "last": 43
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Fix the two neck sockets to the upper back, one on either side. Keep the top ports clear.",
+      "Fest halsfestene øverst på ryggen, ett på hver side. Hold portene øverst åpne.",
+      "Закрепите две опоры шеи вверху спины по обеим сторонам. Оставьте верхние порты доступными.",
+      "Befestige die Halslager oben am Rücken, eines je Seite. Halte die oberen Buchsen frei."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      0.5,
+      -0.75,
+      1
+    ],
+    "focus": [
+      34,
+      43,
+      44,
+      45,
+      46
+    ],
+    "first": 44,
+    "last": 47
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Slide an 8L axle across both neck beams and sockets with a bush between the beams. Centre the axle.",
+      "Før en 8L-aksel gjennom begge halsbjelkene og festene med en bøssing mellom bjelkene. Sentrer akselen.",
+      "Проденьте ось 8L через крепления и обе балки шеи, оставив втулку между балками. Выровняйте концы оси.",
+      "Schiebe eine 8L-Achse mittig durch beide Halsbalken und Halter. Eine Buchse liegt zwischen den Balken."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      -0.45,
+      -0.6,
+      1
+    ],
+    "focus": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "first": 48,
+    "last": 51
+  },
+  {
+    "eye": [
+      0.6,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Key both red angles onto the axle with tips high and back. Pin the two holes above each socket through the grey 3L spacers into the neck. Lock the axle ends with half bushes.",
+      "Sett begge røde vinkler på akselen med tuppene opp og bak. Fest de to hullene over hvert feste gjennom de grå 3L-stykkene til halsen. Lås akselen med halve bøssinger.",
+      "Наденьте красные уголки на ось концами вверх и назад. Соедините два отверстия над каждой опорой с шеей через серые балки 3L. Закрепите ось полувтулками.",
+      "Stecke die roten Winkel mit den Spitzen oben nach hinten auf die Achse. Verbinde die zwei Löcher über jeder Halterung durch die grauen 3L-Balken mit dem Hals. Sichere die Achse mit Halbbuchsen."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      -1,
+      -0.2,
+      0.4
+    ],
+    "focus": [
+      47,
+      48,
+      49,
+      50,
+      43,
+      44,
+      45,
+      46,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "first": 52,
+    "last": 61
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Pin the rear sensor hole between the neck beams. Pin both red angles to holes 2 and 3 from the top with the short arms forward. Place one bush on each side of the sensor cross. Thread a 6L axle through the tips, bushes and cross. Clip on two half bushes.",
+      "Fest bakre sensorhull mellom halsbjelkene. Fest de røde vinklene i hull 2 og 3 ovenfra med de korte armene frem. Legg en bøssing på hver side av sensorkrysset. Før en 6L-aksel gjennom tupper, bøssinger og kryss. Lås med halve bøssinger.",
+      "Соедините заднее отверстие датчика с верхушками балок. Прикрепите красные уголки к отверстиям 2 и 3 сверху короткими плечами вперёд. Поставьте втулки с обеих сторон креста датчика. Проведите ось 6L через концы уголков, втулки и крест. Закрепите полувтулками.",
+      "Fixiere das hintere Sensorloch zwischen den Halsbalken. Befestige die roten Winkel in Loch 2 und 3 von oben mit kurzen Armen nach vorne. Setze je eine Buchse neben das Sensorkreuz. Führe eine 6L-Achse durch Spitzen, Buchsen und Kreuz. Sichere sie mit zwei Halbbuchsen."
+    ],
+    "source": "Inspiration · FLLCasts 373 · independent design",
+    "detail_eye": [
+      1,
+      -0.6,
+      -0.3
+    ],
+    "focus": [
+      47,
+      48,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "first": 62,
+    "last": 74
+  }
+]

@@ -1,0 +1,104 @@
+0 Rocking ice bird
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/373-penguin-lego-mindstorms-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Lay the 13-hole soles parallel. Point both cross holes forward.
+1 71 -80 200 -20 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 80 200 -20 0 1 0 -1 0 0 0 0 1 41239.dat
+1 0 -100 200 -140 -1 0 0 0 1 0 0 0 -1 32039.dat
+1 0 100 200 -140 -1 0 0 0 1 0 0 0 -1 32039.dat
+1 1 -90 200 -120 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 90 200 -120 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Pin each toe bar through hole 4 from its inner end. Leave three holes between the pin and that end.
+1 1 -100 200 -150 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 100 200 -150 0 1 0 0 0 1 1 0 0 43093.dat
+1 71 -140 200 -160 0 0 1 1 0 0 0 1 0 32525.dat
+1 71 140 200 -160 0 0 1 1 0 0 0 1 0 32525.dat
+0 STEP
+0 // Put a black pin in the middle hole of each short white arm. Keep both angles loose until step 6. Their short arms face the toes.
+1 15 -100 120 120 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 15 100 120 120 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -90 200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 200 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Hold both red rotors in the same phase. Use the lower round holes for the blue pins.
+1 15 -60 100 120 1 0 0 0 0 1 0 -1 0 95658.dat
+1 15 60 100 120 1 0 0 0 0 1 0 -1 0 95658.dat
+1 1 -100 120 120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 120 120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Lock each ankle to its rotor with a five-hole splint. Fit the centre axle and the lower black pin.
+1 71 -120 120 120 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 120 120 120 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 -110 160 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 160 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 72 -90 100 120 -1 0 0 0 1 0 0 0 -1 87083.dat
+1 72 90 100 120 1 0 0 0 1 0 0 0 1 87083.dat
+0 STEP
+0 // Add one black pin ahead of each first heel pin. Press the pairs into holes 1 and 2 from the back of each sole. Leave the space above the heels clear for rocking.
+1 0 -90 200 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 200 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Bring the side rails forward from the top motor tabs. Use blue axle pins below the black pins to stop the motors turning on their mounts.
+1 71 -100 -80 60 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 100 -80 60 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 -100 -60 60 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 100 -60 60 0 1 0 -1 0 0 0 0 1 32524.dat
+1 1 -90 -60 120 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 -60 120 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -90 -80 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Stand the brick upright. Keep the screen forward and A–D above the screen.
+1 15 0 0 0 1 0 0 0 0 -1 0 1 0 95646.dat
+1 0 -90 -80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -80 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Use opposite fairings for the flippers. Run the stop axles through the shoulders. Both tips hang down.
+1 0 -120 -100 80 -1 0 0 0 0 1 0 1 0 64682.dat
+1 0 120 -100 80 -1 0 0 0 0 1 0 1 0 64392.dat
+1 72 -110 -80 0 -1 0 0 0 1 0 0 0 -1 87083.dat
+1 72 110 -80 0 1 0 0 0 1 0 0 0 1 87083.dat
+0 STEP
+0 // Fix the two neck sockets to the upper back, one on either side. Keep the top ports clear.
+1 71 -40 -140 100 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 40 -140 100 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -40 -120 90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 -120 90 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Slide an 8L axle across both neck beams and sockets with a bush between the beams. Centre the axle.
+1 71 -20 -220 100 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 20 -220 100 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 0 -140 100 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 0 -140 100 0 0 1 1 0 0 0 1 0 3713.dat
+0 STEP
+0 // Key both red angles onto the axle with tips high and back. Pin the two holes above each socket through the grey 3L spacers into the neck. Lock the axle ends with half bushes.
+1 71 -40 -180 100 0 1 0 0 0 1 1 0 0 32523.dat
+1 71 40 -180 100 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 -60 -140 100 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 4 60 -140 100 0 -1 0 0 0 -1 1 0 0 32140.dat
+1 1 -40 -180 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -40 -160 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -180 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -160 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 14 -75 -140 100 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 75 -140 100 0 0 1 0 1 0 -1 0 0 4265c.dat
+0 STEP
+0 // Pin the rear sensor hole between the neck beams. Pin both red angles to holes 2 and 3 from the top with the short arms forward. Place one bush on each side of the sensor cross. Thread a 6L axle through the tips, bushes and cross. Clip on two half bushes.
+1 15 0 -300 80 1 0 0 0 1 0 0 0 1 95652.dat
+1 1 0 -300 100 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 -40 -240 100 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 4 40 -240 100 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 0 -30 -280 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -260 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -280 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -260 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -20 -300 80 0 0 1 1 0 0 0 1 0 3713.dat
+1 71 20 -300 80 0 0 1 1 0 0 0 1 0 3713.dat
+1 0 0 -300 80 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -55 -300 80 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 55 -300 80 0 0 1 0 1 0 -1 0 0 4265c.dat
