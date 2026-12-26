@@ -135,7 +135,7 @@ module.exports=async book=>{
     const stepTops=await book.locator('.stepBar > *').evaluateAll(controls=>
       controls.map(control=>control.getBoundingClientRect().top));
     assert.equal(new Set(stepTops).size,1,'Back, Step and Next share one row');
-    const count=id==='enterprise'?24:20;
+    const count=id==='enterprise'?24:27;
     const steps=book.locator('#stepNumber');
     assert.equal(await steps.locator('option').count(),count);
     assert.equal(await book.locator('.course:visible .sheets img').count(),8);

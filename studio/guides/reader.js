@@ -448,6 +448,10 @@ function showCourse() {
     } else if (pieces[section]) {
       el('seePage').textContent=t('fullPage')+' '+page;
       el('seePage').onclick=openPage;
+      // Steps that build a module on the table say so above the drawing.
+      const hint=step.dataset.hint;
+      el('frameHint').hidden=!hint;
+      if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
       el('drawings').append(...assembly(step));
     } else if (models[section]) {
       const suffix=models[section][3]?.[index]||'';

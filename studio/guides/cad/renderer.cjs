@@ -68,7 +68,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,outline=0){
   const lamp=unit([-.45,-.82,.65]);
   // Assembly sequences keep new pieces at full contrast. Track which ones
   // survive the depth test so a hidden addition can get a different camera.
-  const owners=previous>0||outline?new Uint16Array(W*H):null;
+  const owners=new Uint16Array(W*H);
   let partIndex=0;
   for(const {faces,m,t} of instances){
     partIndex++;
@@ -94,12 +94,18 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,outline=0){
         const off=y*W+x,z=a[2]+s*u[2]+l*v[2];
         if(z<=depth[off])continue;
         depth[off]=z;paint[off]=shade;
-        if(owners)owners[off]=partIndex;
+        owners[off]=partIndex;
         for(let i=0;i<3;i++)normals[off*3+i]=normal[i]*125;
       }
     }
   }
   const edges=[1,-1,W,-W];
+  // Two parts of the same colour in one plane would look like a single part.
+  const level=125*125*.97;
+  function seam(p,q,cosine){
+    if(cosine<level || owners[p]===owners[q] || !owners[p] || !owners[q])return false;
+    return [16,8,0].every(shift=>Math.abs((paint[p]>>shift&255)-(paint[q]>>shift&255))<4);
+  }
   const contour=outline?border():null;
   function border(){
     const reach=outline*ss,mask=new Uint8Array(W*H),around=[];
@@ -132,10 +138,10 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,outline=0){
           else if (Math.abs(depth[at]-depth[v])<4 && !edge) {
             let cosine=0;
             for(let axis=0;axis<3;axis++)cosine+=normals[3*at+axis]*normals[3*v+axis];
-            if(cosine<9900)edge=.44;
+            if(cosine<9900 || seam(at,v,cosine))edge=.44;
           }
         }
-        if(owners && owners[at]){
+        if(owners[at]){
           visible[owners[at]-1]++;
           if(owners[at]<=previous){
             const grey=Math.round(outline ? 190+.16*(ink&255)-55*edge : 148+.3*(ink&255)-65*edge);
@@ -156,6 +162,6 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,outline=0){
     chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
   ]);
   fs.writeFileSync(file,png);
-  return owners ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
+  return previous>0||outline ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
 }
 module.exports={render,shape,rot,mul,add,diff,identity};
