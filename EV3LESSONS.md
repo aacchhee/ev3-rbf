@@ -90,7 +90,7 @@ elevated ring or a full competition round. Leave mechanisms empty.
 | [Wytch3](https://ev3lessons.com/RobotDesigns/instructions/wytch3.pdf) · Ahmad Sahar | `wytch3` | 31313 tracked base. IR on 4 selects a twirl or forward motion. |
 | [Seesaw](https://ev3lessons.com/RobotDesigns/instructions/Seesaw.pdf) · Young-jun Yi | `seesaw` | 45544. Enter alternates the two large rider motors. Check parts against the guide, which also lists 45560. |
 | [Porter Robot](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf) · Young-jun Yi | `porter` | 31313. IR on 4 selects the leg crank on D or steering on A. |
-| [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter advances the single medium crank A by 90°. |
+| [I'm Possible Too](https://ev3lessons.com/RobotDesigns/instructions/impossible-too.pdf) · Stu Nicholls | `im-possible-too` | 31313 plus expansion and additional Technic parts. Enter turns the single medium motor A by 240° and back, one step with each foot. The first 120° only lean the robot over (calculated). |
 | [Roost3r](https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf) · Ahmad Sahar | `roost3r` | 31313. Nearby IR reading on 4 advances the large crank B. |
 | [East3r Bunny](https://ev3lessons.com/RobotDesigns/instructions/EAST3RBUNNY.pdf) · Ahmad Sahar | `east3r-bunny` | 31313. Enter exercises the head linkage on A and the paired legs on B and C. |
 
