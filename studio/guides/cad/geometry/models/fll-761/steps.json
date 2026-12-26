@@ -1,0 +1,511 @@
+[
+  {
+    "eye": [
+      0.54,
+      1,
+      0.32
+    ],
+    "text": [
+      "Start with two red 3L skids. Insert black pins in both end holes. Keep the centre holes free.",
+      "Start med to røde 3L-meier. Sett svarte pinner i endehullene. La midthullene stå åpne.",
+      "Соберите две красные опоры 3L. Вставьте чёрные штифты в крайние отверстия. Средние оставьте свободными.",
+      "Beginne mit zwei roten 3L-Kufen. Setze schwarze Stifte in die Endlöcher. Die Mitte bleibt frei."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "first": 1,
+    "last": 6
+  },
+  {
+    "eye": [
+      -0.48,
+      -0.38,
+      -1
+    ],
+    "text": [
+      "Press a white rail onto each skid at holes 2 and 4 from the rear. Lay them parallel, six modules apart.",
+      "Fest en hvit bjelke på hver meie i hull 2 og 4 bakfra. Legg dem parallelt med seks moduler mellom senterlinjene.",
+      "Закрепите белые балки на опорах через отверстия 2 и 4 сзади. Расстояние между осями балок равно шести модулям.",
+      "Drücke je einen weißen Träger mit Loch 2 und 4 von hinten auf die Kufen. Die Mittellinien liegen sechs Module auseinander."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "detail_eye": [
+      0.54,
+      1,
+      0.32
+    ],
+    "first": 7,
+    "last": 8
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Insert upright pins at the front tips and over each skid centre. The rear pins sit between the skid pins.",
+      "Sett pinner opp ved fremre spiss og midt over hver meie. De bakre pinnene står mellom meiepinnene.",
+      "Поставьте штифты вверх на передних концах и над серединой каждой опоры. Сзади они стоят между штифтами опор.",
+      "Stecke Stifte vorn an die Spitzen und hinten über die Kufenmitten. Die hinteren Stifte sitzen zwischen den Kufenstiften."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "detail_eye": [
+      0.3,
+      -0.6,
+      -1
+    ],
+    "first": 9,
+    "last": 12
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Seat the EV3 by the outermost holes under both ends. Point A–D forward. The skids remain at the opposite end.",
+      "Sett EV3 på de ytterste hullene under begge ender. Vend A–D fremover, med meiene bak.",
+      "Установите EV3 крайними нижними отверстиями на штифты. Направьте A–D вперёд, опоры остаются сзади.",
+      "Drücke den EV3 mit den äußersten Bodenlöchern an beiden Enden auf. A–D zeigen nach vorn, die Kufen bleiben hinten."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "detail_eye": [
+      0.54,
+      1,
+      0.32
+    ],
+    "first": 13,
+    "last": 13
+  },
+  {
+    "eye": [
+      -1,
+      -0.38,
+      0.42
+    ],
+    "text": [
+      "At the A–D end put two black pins into each vertical row of side holes. Use the lower two positions.",
+      "Sett to svarte pinner i hver loddrette hullrekke på sidene ved A–D. Bruk de to nederste hullene.",
+      "Со стороны A–D поставьте по два чёрных штифта в каждый вертикальный боковой ряд. Займите два нижних отверстия.",
+      "Setze am Ende A–D auf jeder Seite zwei schwarze Stifte in die unteren Löcher der senkrechten Reihe."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "detail_eye": [
+      1,
+      0.25,
+      0.35
+    ],
+    "first": 14,
+    "last": 17
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Use a 13L post on the negative X side and an 11L post opposite. Fit holes 3 and 4 from the bottom. The tall post will support the sensor axle.",
+      "Sett en 13L-stolpe på siden med negativ X og en 11L-stolpe på motsatt side. Bruk hull 3 og 4 nedenfra. Den høye stolpen bærer sensorakselen.",
+      "Поставьте стойку 13L со стороны отрицательных X и стойку 11L напротив. Используйте отверстия 3 и 4 снизу. Высокая стойка поддержит ось датчика.",
+      "Setze den 13L-Pfosten auf die Seite mit negativem X und den 11L-Pfosten gegenüber. Nutze Loch 3 und 4 von unten. Der hohe Pfosten trägt die Sensorachse."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "detail_eye": [
+      0.55,
+      -0.25,
+      -0.8
+    ],
+    "first": 18,
+    "last": 19
+  },
+  {
+    "eye": [
+      -1,
+      -0.38,
+      0.42
+    ],
+    "text": [
+      "Add pins at holes 7 and 8 from the bottom of each post. Fit white L beams outside by holes 2 and 3 from their upper tips. Turn both short legs toward the skids.",
+      "Sett pinner i hull 7 og 8 nedenfra på hver stolpe. Fest hvite L-bjelker utenpå i hull 2 og 3 ovenfra. Vend de korte armene mot meiene.",
+      "Вставьте штифты в отверстия 7 и 8 снизу стоек. Наденьте снаружи белые уголки отверстиями 2 и 3 сверху. Обе короткие стороны направьте к опорам.",
+      "Stecke Stifte in Loch 7 und 8 von unten. Drücke außen weiße Winkel mit Loch 2 und 3 von oben auf. Beide kurzen Schenkel zeigen zu den Kufen."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.4
+    ],
+    "first": 20,
+    "last": 25
+  },
+  {
+    "eye": [
+      -0.48,
+      -0.38,
+      -1
+    ],
+    "text": [
+      "Push a blue pin through each elbow and post with one module projecting out. Put black pins in the rear tips. Leave each middle hole open.",
+      "Før en blå pinne gjennom hver vinkel og stolpe. La én modul stikke ut. Sett svarte pinner i de bakre spissene. Hold midthullene åpne.",
+      "Пропустите синий штифт через каждый угол и стойку, оставив снаружи один модуль. В задние концы вставьте чёрные штифты. Средние отверстия свободны.",
+      "Stecke blaue Stifte durch Winkel und Pfosten. Ein Modul ragt nach außen. Setze schwarze Stifte in die hinteren Spitzen. Die Mitte bleibt frei."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "detail_eye": [
+      0.45,
+      -0.4,
+      0.95
+    ],
+    "first": 26,
+    "last": 29
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Bring each large motor in from the side. Match both pins to its narrow upper tab. Keep the red hubs at the A–D end.",
+      "Skyv inn én stor motor fra hver side. Treff begge pinnene med den smale øvre fliken. De røde navene skal stå ved A–D.",
+      "Надвиньте большие моторы с боков, совместив узкие верхние выступы с двумя штифтами. Красные ступицы находятся у A–D.",
+      "Schiebe die großen Motoren von außen mit der schmalen oberen Lasche auf beide Stifte. Die roten Naben liegen am Ende A–D."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "detail_eye": [
+      -1,
+      0.35,
+      -0.6
+    ],
+    "first": 30,
+    "last": 31
+  },
+  {
+    "eye": [
+      0.54,
+      1,
+      0.32
+    ],
+    "text": [
+      "Insert 7L axles flush with the inner hub faces. Fit a full grey bush outside each hub before adding wheels.",
+      "Sett inn 7L-aksler i flukt med innsiden av navene. Skyv en hel grå bøssing utenpå hvert nav før hjulene settes på.",
+      "Вставьте оси 7L заподлицо с внутренней стороной ступиц. До установки колёс наденьте снаружи по целой серой втулке.",
+      "Setze 7L-Achsen innen bündig in die Naben. Schiebe vor den Rädern außen je eine ganze graue Buchse auf."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "detail_eye": [
+      -0.7,
+      0.4,
+      1
+    ],
+    "first": 32,
+    "last": 35
+  },
+  {
+    "eye": [
+      -1,
+      -0.38,
+      0.42
+    ],
+    "text": [
+      "Seat both tyres and slide on the wheels with the deep recesses out. Add yellow half bushes. Compare the tyre bottoms with both skid faces.",
+      "Legg på dekkene og skyv på hjulene med de dype fordypningene ut. Sett på gule halvbøssinger. Sammenlign undersiden av dekkene med begge meiene.",
+      "Установите шины и наденьте колёса глубокими выемками наружу. Закрепите жёлтыми полувтулками. Сравните низ шин с обеими опорами.",
+      "Ziehe die Reifen auf. Schiebe die Räder mit der tiefen Seite nach außen auf und setze gelbe Halbbuchsen davor. Vergleiche die Reifenunterseiten mit beiden Kufen."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "detail_eye": [
+      1,
+      0.28,
+      0.5
+    ],
+    "first": 36,
+    "last": 41
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Fit a dark grey block outside each post directly above the white L. Use holes 10 and 11 from the bottom. The top cross points front to back.",
+      "Fest en mørkegrå kloss utenpå hver stolpe rett over den hvite vinkelen. Bruk hull 10 og 11 nedenfra. Øverste kryss peker fremover.",
+      "Установите тёмно-серые блоки снаружи стоек над белыми уголками. Используйте отверстия 10 и 11 снизу. Верхние кресты направьте вперёд.",
+      "Setze außen über jeden weißen Winkel einen dunkelgrauen Block. Nutze Loch 10 und 11 von unten. Das obere Kreuz zeigt nach vorn."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      17,
+      18,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "detail_eye": [
+      -0.48,
+      -0.38,
+      -1
+    ],
+    "first": 42,
+    "last": 47
+  },
+  {
+    "eye": [
+      -1,
+      -0.38,
+      0.42
+    ],
+    "text": [
+      "Centre a 5L axle in each top cross. Put a grey bush on either side of each block. Leave one module free at each end.",
+      "Sentrer en 5L-aksel i hvert øvre kryss. Sett en grå bøssing på begge sider av hver kloss. La én modul være fri i hver ende.",
+      "Отцентрируйте оси 5L в верхних крестах. Наденьте серые втулки с обеих сторон каждого блока. Оставьте на концах по одному модулю.",
+      "Zentriere je eine 5L-Achse im oberen Kreuz. Schiebe auf beide Seiten jedes Blocks eine graue Buchse. Lasse an jedem Ende ein Modul frei."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "detail_eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "first": 48,
+    "last": 53
+  },
+  {
+    "eye": [
+      -0.48,
+      -0.38,
+      -1
+    ],
+    "text": [
+      "Set the medium motor across the posts with its red socket facing the top hole in the tall post. Put black pins in the two lower side holes just behind the red face.",
+      "Legg den mellomstore motoren på tvers med den røde utgangen mot topphullet i den høye stolpen. Sett svarte pinner i de nederste sidehullene like bak fronten.",
+      "Положите средний мотор поперёк красным выходом к верхнему отверстию высокой стойки. Вставьте чёрные штифты в нижние боковые отверстия за красным выходом.",
+      "Lege den mittleren Motor quer. Der rote Ausgang zeigt ins oberste Loch des hohen Pfostens. Stecke schwarze Stifte in die unteren Seitenlöcher direkt hinter der roten Stirnseite."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      53,
+      54,
+      55
+    ],
+    "detail_eye": [
+      1,
+      0.55,
+      0.75
+    ],
+    "first": 54,
+    "last": 56
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Press the white bridges on from front and rear. Match hole 2 from each end to the grey axles and hole 4 from the tall side to the black pin.",
+      "Trykk på de hvite broene forfra og bakfra. Bruk hull 2 fra hver ende til akslene og hull 4 fra den høye siden til den svarte pinnen.",
+      "Наденьте белые перемычки спереди и сзади. Серые оси входят во вторые отверстия от концов, чёрные штифты в четвёртые от высокой стойки.",
+      "Drücke die weißen Brücken von vorn und hinten auf. Nutze die zweiten Löcher von beiden Enden für die grauen Achsen und Loch 4 von der hohen Seite für den schwarzen Stift."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "detail_eye": [
+      -0.48,
+      -0.38,
+      -1
+    ],
+    "first": 57,
+    "last": 58
+  },
+  {
+    "eye": [
+      -1,
+      -0.38,
+      0.42
+    ],
+    "text": [
+      "Pass a 9L axle through the tall post into the motor by one module. From the post outwards fit five grey bushes and a yellow half bush. Keep the last 1½ modules free.",
+      "Før en 9L-aksel gjennom den høye stolpen én modul inn i motoren. Sett på fem grå bøssinger og en gul halvbøssing fra stolpen og utover. La 1½ modul stå fri.",
+      "Проденьте ось 9L через высокую стойку на один модуль в мотор. От стойки наденьте пять серых втулок и жёлтую полувтулку. Оставьте 1½ модуля свободными.",
+      "Schiebe eine 9L-Achse durch den hohen Pfosten ein Modul tief in den Motor. Setze ab dem Pfosten fünf graue Buchsen und eine gelbe Halbbuchse auf. Halte 1½ Module frei."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      17,
+      18,
+      53,
+      54,
+      55,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "detail_eye": [
+      0.5,
+      -0.6,
+      -1
+    ],
+    "first": 59,
+    "last": 65
+  },
+  {
+    "eye": [
+      0.55,
+      -0.38,
+      1
+    ],
+    "text": [
+      "Slide the sensor rib onto the axle by the centre cross. Aim both eyes forward and add the outer half bush. The red eye centres define the sightline. Keep the plug clear and the EV3 off.",
+      "Tre sensorens midtkryss inn på akselen. Vend begge øynene frem og sett på den ytre halvbøssingen. Sentrene på de røde øynene gir siktelinjen. Hold kontakten fri og EV3 avslått.",
+      "Наденьте датчик центральным крестом на ось. Направьте оба излучателя вперёд и добавьте наружную полувтулку. Линия визирования проходит между красными центрами. Оставьте разъём свободным и EV3 выключенным.",
+      "Schiebe den Sensor mit dem mittleren Kreuz auf die Achse. Richte beide Augen nach vorn und stecke die äußere Halbbuchse auf. Die Mitte zwischen den roten Augen ist die Messlinie. Halte die Buchse frei und den EV3 ausgeschaltet."
+    ],
+    "source": "FLLCasts 761 · independent classroom variant",
+    "focus": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "detail_eye": [
+      -0.5,
+      0.3,
+      -0.75
+    ],
+    "first": 66,
+    "last": 67
+  }
+]

@@ -1,0 +1,105 @@
+0 Voli · 761
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/761-voli-lego-mindstorms-ev3-robot-measuring-volume
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Start with two red 3L skids. Insert black pins in both end holes. Keep the centre holes free.
+1 0 -60 50 -260 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 50 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 50 -260 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 50 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 -60 60 -240 1 0 0 0 1 0 0 0 1 32523.dat
+1 4 60 60 -240 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Press a white rail onto each skid at holes 2 and 4 from the rear. Lay them parallel, six modules apart.
+1 15 -60 40 -140 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 60 40 -140 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Insert upright pins at the front tips and over each skid centre. The rear pins sit between the skid pins.
+1 0 -60 30 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 30 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 30 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 30 0 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Seat the EV3 by the outermost holes under both ends. Point A–D forward. The skids remain at the opposite end.
+1 15 0 -60 -120 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // At the A–D end put two black pins into each vertical row of side holes. Use the lower two positions.
+1 0 -90 -40 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -20 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -40 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -20 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Use a 13L post on the negative X side and an 11L post opposite. Fit holes 3 and 4 from the bottom. The tall post will support the sensor axle.
+1 71 -100 -100 -40 0 1 0 0 0 1 1 0 0 41239.dat
+1 71 100 -80 -40 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Add pins at holes 7 and 8 from the bottom of each post. Fit white L beams outside by holes 2 and 3 from their upper tips. Turn both short legs toward the skids.
+1 0 -110 -120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -120 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 15 120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+0 STEP
+0 // Push a blue pin through each elbow and post with one module projecting out. Put black pins in the rear tips. Leave each middle hole open.
+1 1 -120 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 120 -60 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -130 -60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -60 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Bring each large motor in from the side. Match both pins to its narrow upper tab. Keep the red hubs at the A–D end.
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Insert 7L axles flush with the inner hub faces. Fit a full grey bush outside each hub before adding wheels.
+1 71 -180 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 180 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Seat both tyres and slide on the wheels with the deep recesses out. Add yellow half bushes. Compare the tyre bottoms with both skid faces.
+1 71 -210 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -210 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 210 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 210 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -235 0 0 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 235 0 0 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Fit a dark grey block outside each post directly above the white L. Use holes 10 and 11 from the bottom. The top cross points front to back.
+1 0 -110 -180 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -160 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -180 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -160 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 72 -120 -180 -40 0 0 -1 0 1 0 1 0 0 42003.dat
+1 72 120 -180 -40 0 0 -1 0 1 0 1 0 0 42003.dat
+0 STEP
+0 // Centre a 5L axle in each top cross. Put a grey bush on either side of each block. Leave one module free at each end.
+1 71 -120 -200 -40 0 1 0 0 0 1 1 0 0 32073.dat
+1 71 120 -200 -40 0 1 0 0 0 1 1 0 0 32073.dat
+1 71 -120 -200 -60 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 -120 -200 -20 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 120 -200 -60 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 120 -200 -20 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Set the medium motor across the posts with its red socket facing the top hole in the tall post. Put black pins in the two lower side holes just behind the red face.
+1 15 -90 -220 -40 0 0 1 0 1 0 -1 0 0 99455.dat
+1 0 -80 -200 -70 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 -200 -10 0 1 0 0 0 1 1 0 0 2780.dat
+0 STEP
+0 // Press the white bridges on from front and rear. Match hole 2 from each end to the grey axles and hole 4 from the tall side to the black pin.
+1 15 0 -200 -80 0 0 1 1 0 0 0 1 0 32278.dat
+1 15 0 -200 0 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Pass a 9L axle through the tall post into the motor by one module. From the post outwards fit five grey bushes and a yellow half bush. Keep the last 1½ modules free.
+1 71 -160 -220 -40 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 -120 -220 -40 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -140 -220 -40 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -160 -220 -40 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -180 -220 -40 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -200 -220 -40 0 0 1 0 1 0 -1 0 0 3713.dat
+1 14 -215 -220 -40 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // Slide the sensor rib onto the axle by the centre cross. Aim both eyes forward and add the outer half bush. The red eye centres define the sightline. Keep the plug clear and the EV3 off.
+1 15 -230 -220 -40 -1 0 0 0 1 0 0 0 -1 95652.dat
+1 14 -245 -220 -40 0 0 1 0 1 0 -1 0 0 32123a.dat

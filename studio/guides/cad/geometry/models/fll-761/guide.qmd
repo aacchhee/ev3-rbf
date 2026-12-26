@@ -1,0 +1,689 @@
+---
+pagetitle: "Voli · 761"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}body{font:17px/1.42 system-ui,sans-serif;color:#172e42;background:#f1f4f5;margin:0}
+main{max-width:1240px;margin:auto;padding:clamp(14px,3vw,38px)}
+header,nav,footer,.views{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}h1{font-size:clamp(1.4rem,3.5vw,2.3rem);margin:0;letter-spacing:-.04em}
+small{font-size:14px}button,select{min-height:46px;border:1px solid #c8d1d6;border-radius:7px;background:white;color:inherit;font:inherit;padding:7px 13px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button[aria-pressed=true],#next{background:#11576b;color:white}
+nav{margin:1em 0}#jump{flex:1;min-width:130px}progress{display:block;width:100%;height:7px;accent-color:#127769}
+article{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);background:white;margin-top:14px;border-radius:14px;overflow:hidden}
+figure{margin:0;text-align:center;padding:14px;align-self:center}img{width:100%;height:clamp(260px,53vh,650px);object-fit:contain}
+.views{justify-content:center}aside{padding:clamp(16px,2vw,32px);background:#fafbf9;border-left:1px solid #e1e8e6}
+strong{letter-spacing:.04em;color:#975211}p{font-size:1.13rem}ul{list-style:none;padding:0;margin:0}li{display:flex;gap:9px;padding:7px 0;border-top:1px solid #dbe4e6;align-items:baseline}
+li b{white-space:nowrap;color:#11576b}code{font-size:14px}li span{font-size:15px;overflow-wrap:anywhere}
+footer{margin-top:16px;font-size:14px}a{color:#11576b}
+@media (max-aspect-ratio:1/1),(max-width:780px){article{display:block}img{height:41vh}aside{border:0}p{margin:8px 0}main{padding:15px}nav{margin:10px 0}}
+</style>
+<main>
+<header><h1>Voli · 761</h1><select id="locale" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank"><img id="plate" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><strong></strong><p id="caption"></p><h3></h3><ul></ul></aside>
+</article>
+<footer><span><a href="https://www.fllcasts.com/materials/761-voli-lego-mindstorms-ev3-robot-measuring-volume">FLLCasts · fll-761</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md">BOM</a> · <a href="SOURCES.md">Fit</a></span><span>ev3-rbf · <a href="credits.json">LDraw.org · CC BY 2.0 / 4.0</a></span></footer>
+</main>
+<script id="manual" type="application/json">[
+ [
+  [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Überblick"
+  ],
+  [
+   "Front",
+   "Foran",
+   "Спереди",
+   "Vorne"
+  ],
+  [
+   "Back",
+   "Bak",
+   "Сзади",
+   "Hinten"
+  ],
+  [
+   "Underside",
+   "Underside",
+   "Снизу",
+   "Unterseite"
+  ],
+  [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  [
+   "Parts",
+   "Deler",
+   "Детали",
+   "Teile"
+  ],
+  [
+   "Next",
+   "Neste",
+   "Далее",
+   "Weiter"
+  ],
+  [
+   "Previous",
+   "Forrige",
+   "Назад",
+   "Zurück"
+  ],
+  [
+   "Unpowered proposal",
+   "Forslag uten strøm",
+   "Проект без питания",
+   "Entwurf ohne Strom"
+  ],
+  [
+   "Full view",
+   "Helhet",
+   "Общий вид",
+   "Gesamtbild"
+  ]
+ ],
+ [
+  {
+   "text": [
+    "Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.",
+    "Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.",
+    "Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.",
+    "Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest."
+   ],
+   "images": [
+    [
+     "cover.png",
+     0
+    ],
+    [
+     "front.png",
+     1
+    ],
+    [
+     "back.png",
+     2
+    ],
+    [
+     "underside.png",
+     3
+    ]
+   ],
+   "tray": []
+  },
+  {
+   "text": [
+    "Start with two red 3L skids. Insert black pins in both end holes. Keep the centre holes free.",
+    "Start med to røde 3L-meier. Sett svarte pinner i endehullene. La midthullene stå åpne.",
+    "Соберите две красные опоры 3L. Вставьте чёрные штифты в крайние отверстия. Средние оставьте свободными.",
+    "Beginne mit zwei roten 3L-Kufen. Setze schwarze Stifte in die Endlöcher. Die Mitte bleibt frei."
+   ],
+   "images": [
+    [
+     "steps/01.png",
+     10
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32523",
+     "Red",
+     "Technic Beam 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Press a white rail onto each skid at holes 2 and 4 from the rear. Lay them parallel, six modules apart.",
+    "Fest en hvit bjelke på hver meie i hull 2 og 4 bakfra. Legg dem parallelt med seks moduler mellom senterlinjene.",
+    "Закрепите белые балки на опорах через отверстия 2 и 4 сзади. Расстояние между осями балок равно шести модулям.",
+    "Drücke je einen weißen Träger mit Loch 2 und 4 von hinten auf die Kufen. Die Mittellinien liegen sechs Module auseinander."
+   ],
+   "images": [
+    [
+     "steps/02.png",
+     10
+    ],
+    [
+     "steps/02-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Insert upright pins at the front tips and over each skid centre. The rear pins sit between the skid pins.",
+    "Sett pinner opp ved fremre spiss og midt over hver meie. De bakre pinnene står mellom meiepinnene.",
+    "Поставьте штифты вверх на передних концах и над серединой каждой опоры. Сзади они стоят между штифтами опор.",
+    "Stecke Stifte vorn an die Spitzen und hinten über die Kufenmitten. Die hinteren Stifte sitzen zwischen den Kufenstiften."
+   ],
+   "images": [
+    [
+     "steps/03.png",
+     10
+    ],
+    [
+     "steps/03-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat the EV3 by the outermost holes under both ends. Point A–D forward. The skids remain at the opposite end.",
+    "Sett EV3 på de ytterste hullene under begge ender. Vend A–D fremover, med meiene bak.",
+    "Установите EV3 крайними нижними отверстиями на штифты. Направьте A–D вперёд, опоры остаются сзади.",
+    "Drücke den EV3 mit den äußersten Bodenlöchern an beiden Enden auf. A–D zeigen nach vorn, die Kufen bleiben hinten."
+   ],
+   "images": [
+    [
+     "steps/04.png",
+     10
+    ],
+    [
+     "steps/04-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95646",
+     "White",
+     "Electric Mindstorms EV3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "At the A–D end put two black pins into each vertical row of side holes. Use the lower two positions.",
+    "Sett to svarte pinner i hver loddrette hullrekke på sidene ved A–D. Bruk de to nederste hullene.",
+    "Со стороны A–D поставьте по два чёрных штифта в каждый вертикальный боковой ряд. Займите два нижних отверстия.",
+    "Setze am Ende A–D auf jeder Seite zwei schwarze Stifte in die unteren Löcher der senkrechten Reihe."
+   ],
+   "images": [
+    [
+     "steps/05.png",
+     10
+    ],
+    [
+     "steps/05-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Use a 13L post on the negative X side and an 11L post opposite. Fit holes 3 and 4 from the bottom. The tall post will support the sensor axle.",
+    "Sett en 13L-stolpe på siden med negativ X og en 11L-stolpe på motsatt side. Bruk hull 3 og 4 nedenfra. Den høye stolpen bærer sensorakselen.",
+    "Поставьте стойку 13L со стороны отрицательных X и стойку 11L напротив. Используйте отверстия 3 и 4 снизу. Высокая стойка поддержит ось датчика.",
+    "Setze den 13L-Pfosten auf die Seite mit negativem X und den 11L-Pfosten gegenüber. Nutze Loch 3 und 4 von unten. Der hohe Pfosten trägt die Sensorachse."
+   ],
+   "images": [
+    [
+     "steps/06.png",
+     10
+    ],
+    [
+     "steps/06-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ],
+    [
+     1,
+     "32525",
+     "Light Bluish Grey",
+     "Technic Beam 11"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Add pins at holes 7 and 8 from the bottom of each post. Fit white L beams outside by holes 2 and 3 from their upper tips. Turn both short legs toward the skids.",
+    "Sett pinner i hull 7 og 8 nedenfra på hver stolpe. Fest hvite L-bjelker utenpå i hull 2 og 3 ovenfra. Vend de korte armene mot meiene.",
+    "Вставьте штифты в отверстия 7 и 8 снизу стоек. Наденьте снаружи белые уголки отверстиями 2 и 3 сверху. Обе короткие стороны направьте к опорам.",
+    "Stecke Stifte in Loch 7 und 8 von unten. Drücke außen weiße Winkel mit Loch 2 und 3 von oben auf. Beide kurzen Schenkel zeigen zu den Kufen."
+   ],
+   "images": [
+    [
+     "steps/07.png",
+     10
+    ],
+    [
+     "steps/07-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32526",
+     "White",
+     "Technic Beam 3 x 5 Bent 90"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Push a blue pin through each elbow and post with one module projecting out. Put black pins in the rear tips. Leave each middle hole open.",
+    "Før en blå pinne gjennom hver vinkel og stolpe. La én modul stikke ut. Sett svarte pinner i de bakre spissene. Hold midthullene åpne.",
+    "Пропустите синий штифт через каждый угол и стойку, оставив снаружи один модуль. В задние концы вставьте чёрные штифты. Средние отверстия свободны.",
+    "Stecke blaue Stifte durch Winkel und Pfosten. Ein Modul ragt nach außen. Setze schwarze Stifte in die hinteren Spitzen. Die Mitte bleibt frei."
+   ],
+   "images": [
+    [
+     "steps/08.png",
+     10
+    ],
+    [
+     "steps/08-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Bring each large motor in from the side. Match both pins to its narrow upper tab. Keep the red hubs at the A–D end.",
+    "Skyv inn én stor motor fra hver side. Treff begge pinnene med den smale øvre fliken. De røde navene skal stå ved A–D.",
+    "Надвиньте большие моторы с боков, совместив узкие верхние выступы с двумя штифтами. Красные ступицы находятся у A–D.",
+    "Schiebe die großen Motoren von außen mit der schmalen oberen Lasche auf beide Stifte. Die roten Naben liegen am Ende A–D."
+   ],
+   "images": [
+    [
+     "steps/09.png",
+     10
+    ],
+    [
+     "steps/09-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "95658",
+     "White",
+     "Electric Mindstorms EV3 Large Motor"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Insert 7L axles flush with the inner hub faces. Fit a full grey bush outside each hub before adding wheels.",
+    "Sett inn 7L-aksler i flukt med innsiden av navene. Skyv en hel grå bøssing utenpå hvert nav før hjulene settes på.",
+    "Вставьте оси 7L заподлицо с внутренней стороной ступиц. До установки колёс наденьте снаружи по целой серой втулке.",
+    "Setze 7L-Achsen innen bündig in die Naben. Schiebe vor den Rädern außen je eine ganze graue Buchse auf."
+   ],
+   "images": [
+    [
+     "steps/10.png",
+     10
+    ],
+    [
+     "steps/10-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "44294",
+     "Light Bluish Grey",
+     "Technic Axle 7"
+    ],
+    [
+     2,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat both tyres and slide on the wheels with the deep recesses out. Add yellow half bushes. Compare the tyre bottoms with both skid faces.",
+    "Legg på dekkene og skyv på hjulene med de dype fordypningene ut. Sett på gule halvbøssinger. Sammenlign undersiden av dekkene med begge meiene.",
+    "Установите шины и наденьте колёса глубокими выемками наружу. Закрепите жёлтыми полувтулками. Сравните низ шин с обеими опорами.",
+    "Ziehe die Reifen auf. Schiebe die Räder mit der tiefen Seite nach außen auf und setze gelbe Halbbuchsen davor. Vergleiche die Reifenunterseiten mit beiden Kufen."
+   ],
+   "images": [
+    [
+     "steps/11.png",
+     10
+    ],
+    [
+     "steps/11-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "56908",
+     "Light Bluish Grey",
+     "Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes"
+    ],
+    [
+     2,
+     "41897",
+     "Black",
+     "Tyre 28/ 23 x 43 ZR Street"
+    ],
+    [
+     2,
+     "32123a",
+     "Yellow",
+     "Technic Bush 1/2 Smooth with Axle Hole Reduced"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit a dark grey block outside each post directly above the white L. Use holes 10 and 11 from the bottom. The top cross points front to back.",
+    "Fest en mørkegrå kloss utenpå hver stolpe rett over den hvite vinkelen. Bruk hull 10 og 11 nedenfra. Øverste kryss peker fremover.",
+    "Установите тёмно-серые блоки снаружи стоек над белыми уголками. Используйте отверстия 10 и 11 снизу. Верхние кресты направьте вперёд.",
+    "Setze außen über jeden weißen Winkel einen dunkelgrauen Block. Nutze Loch 10 und 11 von unten. Das obere Kreuz zeigt nach vorn."
+   ],
+   "images": [
+    [
+     "steps/12.png",
+     10
+    ],
+    [
+     "steps/12-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "42003",
+     "Dark Bluish Grey",
+     "Technic Cross Block 1 x 3 (Axle/Pin/Pin)"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Centre a 5L axle in each top cross. Put a grey bush on either side of each block. Leave one module free at each end.",
+    "Sentrer en 5L-aksel i hvert øvre kryss. Sett en grå bøssing på begge sider av hver kloss. La én modul være fri i hver ende.",
+    "Отцентрируйте оси 5L в верхних крестах. Наденьте серые втулки с обеих сторон каждого блока. Оставьте на концах по одному модулю.",
+    "Zentriere je eine 5L-Achse im oberen Kreuz. Schiebe auf beide Seiten jedes Blocks eine graue Buchse. Lasse an jedem Ende ein Modul frei."
+   ],
+   "images": [
+    [
+     "steps/13.png",
+     10
+    ],
+    [
+     "steps/13-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32073",
+     "Light Bluish Grey",
+     "Technic Axle 5"
+    ],
+    [
+     4,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Set the medium motor across the posts with its red socket facing the top hole in the tall post. Put black pins in the two lower side holes just behind the red face.",
+    "Legg den mellomstore motoren på tvers med den røde utgangen mot topphullet i den høye stolpen. Sett svarte pinner i de nederste sidehullene like bak fronten.",
+    "Положите средний мотор поперёк красным выходом к верхнему отверстию высокой стойки. Вставьте чёрные штифты в нижние боковые отверстия за красным выходом.",
+    "Lege den mittleren Motor quer. Der rote Ausgang zeigt ins oberste Loch des hohen Pfostens. Stecke schwarze Stifte in die unteren Seitenlöcher direkt hinter der roten Stirnseite."
+   ],
+   "images": [
+    [
+     "steps/14.png",
+     10
+    ],
+    [
+     "steps/14-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "99455",
+     "White",
+     "Electric Mindstorms EV3 Medium Motor"
+    ],
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Press the white bridges on from front and rear. Match hole 2 from each end to the grey axles and hole 4 from the tall side to the black pin.",
+    "Trykk på de hvite broene forfra og bakfra. Bruk hull 2 fra hver ende til akslene og hull 4 fra den høye siden til den svarte pinnen.",
+    "Наденьте белые перемычки спереди и сзади. Серые оси входят во вторые отверстия от концов, чёрные штифты в четвёртые от высокой стойки.",
+    "Drücke die weißen Brücken von vorn und hinten auf. Nutze die zweiten Löcher von beiden Enden für die grauen Achsen und Loch 4 von der hohen Seite für den schwarzen Stift."
+   ],
+   "images": [
+    [
+     "steps/15.png",
+     10
+    ],
+    [
+     "steps/15-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Pass a 9L axle through the tall post into the motor by one module. From the post outwards fit five grey bushes and a yellow half bush. Keep the last 1½ modules free.",
+    "Før en 9L-aksel gjennom den høye stolpen én modul inn i motoren. Sett på fem grå bøssinger og en gul halvbøssing fra stolpen og utover. La 1½ modul stå fri.",
+    "Проденьте ось 9L через высокую стойку на один модуль в мотор. От стойки наденьте пять серых втулок и жёлтую полувтулку. Оставьте 1½ модуля свободными.",
+    "Schiebe eine 9L-Achse durch den hohen Pfosten ein Modul tief in den Motor. Setze ab dem Pfosten fünf graue Buchsen und eine gelbe Halbbuchse auf. Halte 1½ Module frei."
+   ],
+   "images": [
+    [
+     "steps/16.png",
+     10
+    ],
+    [
+     "steps/16-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "60485",
+     "Light Bluish Grey",
+     "Technic Axle 9"
+    ],
+    [
+     5,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ],
+    [
+     1,
+     "32123a",
+     "Yellow",
+     "Technic Bush 1/2 Smooth with Axle Hole Reduced"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Slide the sensor rib onto the axle by the centre cross. Aim both eyes forward and add the outer half bush. The red eye centres define the sightline. Keep the plug clear and the EV3 off.",
+    "Tre sensorens midtkryss inn på akselen. Vend begge øynene frem og sett på den ytre halvbøssingen. Sentrene på de røde øynene gir siktelinjen. Hold kontakten fri og EV3 avslått.",
+    "Наденьте датчик центральным крестом на ось. Направьте оба излучателя вперёд и добавьте наружную полувтулку. Линия визирования проходит между красными центрами. Оставьте разъём свободным и EV3 выключенным.",
+    "Schiebe den Sensor mit dem mittleren Kreuz auf die Achse. Richte beide Augen nach vorn und stecke die äußere Halbbuchse auf. Die Mitte zwischen den roten Augen ist die Messlinie. Halte die Buchse frei und den EV3 ausgeschaltet."
+   ],
+   "images": [
+    [
+     "steps/17.png",
+     10
+    ],
+    [
+     "steps/17-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95652",
+     "White",
+     "Electric Mindstorms EV3 Ultrasonic Sensor"
+    ],
+    [
+     1,
+     "32123a",
+     "Yellow",
+     "Technic Bush 1/2 Smooth with Axle Hole Reduced"
+    ]
+   ]
+  }
+ ]
+]</script>
+<script>
+(()=>{
+const q=s=>document.querySelector(s), [labels,stages]=JSON.parse(q('#manual').textContent);
+const lang=q('#locale'),jump=q('#jump'),img=q('#plate'),last=stages.length-1;
+let pos=0,view=0;
+function draw(){
+ const l=lang.selectedIndex,t=i=>labels[i][l],s=stages[pos];
+ document.documentElement.lang=lang.value;
+ q('strong').textContent=t(9);
+ q('#caption').textContent=s.text[l];
+ q('#prev').textContent='← '+t(8);q('#prev').disabled=!pos;
+ q('#next').textContent=t(7)+' →';q('#next').disabled=pos===last;
+ jump.replaceChildren(...stages.map((_,i)=>new Option(i?t(4)+' '+i+' / '+last:t(0),i)));
+ jump.selectedIndex=pos;
+ q('progress').max=last;q('progress').value=pos;
+ const v=q('.views');v.replaceChildren();
+ s.images.forEach(([file,k],i)=>{
+   const b=document.createElement('button');b.textContent=t(k);b.setAttribute('aria-pressed',i===view);
+   b.onclick=()=>{view=i;draw()};v.append(b);
+ });
+ const [file,k]=s.images[view];img.alt=jump.selectedOptions[0].text+' · '+t(k);q('#zoom').href=img.src=file;
+ q('h3').textContent=pos?t(6)+' · '+s.tray.reduce((sum,row)=>sum+row[0],0):'';
+ q('ul').replaceChildren(...s.tray.map(([n,p,c,name])=>{
+   const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('span');
+   b.textContent=n+' ×';a.textContent=p+' · '+c+' · '+name;li.append(b,a);return li;
+ }));
+}
+function go(n){if(n>=0&&n<=last){pos=n;view=0;draw()}}
+lang.onchange=draw;jump.onchange=()=>go(jump.selectedIndex);
+q('#prev').onclick=()=>go(pos-1);q('#next').onclick=()=>go(pos+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowLeft')go(pos-1);if(e.key==='ArrowRight')go(pos+1)});
+draw();
+})();
+</script>
+```
