@@ -70,5 +70,185 @@
     "finding": "solid-plastic",
     "placements": [204, 202],
     "reason": "DroidBot Model C v1.01 base PDF pp. 94-96, layout rows 200/198. The bush end of 32054 has an open axle bore at X=100, Y=-60, Z=-30 to -10 LDU. The coaxial 3L axle 4519 spans Z=-29.5 to 29.5. The pin core test crosses this empty bore."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [93, 94],
+    "reason": "PDF pp. 10–11. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (350, -40, -100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [95, 96],
+    "reason": "PDF pp. 10–11. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (350, -80, -100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [97, 98],
+    "reason": "PDF pp. 10–11. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (350, -40, 100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [99, 100],
+    "reason": "PDF pp. 10–11. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (350, -80, 100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [106, 132],
+    "reason": "PDF pp. 11, 15. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (330, -100, 20). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [107, 133],
+    "reason": "PDF pp. 11, 15. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (330, -100, 60). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [168, 169],
+    "reason": "PDF pp. 19–20. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (-350, -40, -100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [170, 171],
+    "reason": "PDF pp. 19–20. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (-350, -80, -100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [172, 173],
+    "reason": "PDF pp. 19–20. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (-350, -40, 100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [174, 175],
+    "reason": "PDF pp. 19–20. The 6558 connector passes 20 LDU along Z through the round eye of 15100 at (-350, -80, 100). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [181, 185],
+    "reason": "PDF pp. 20–21. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (-330, -100, 20). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [182, 186],
+    "reason": "PDF pp. 20–21. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (-330, -100, 60). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [233, 238],
+    "reason": "PDF pp. 29–34. The 2780 connector passes 20 LDU along Z through the round eye of 87082 at (210, -40, 324). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [240, 243],
+    "reason": "PDF pp. 29–34. The 2780 connector passes 20 LDU along Z through the round eye of 87082 at (210, -40, -316). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [260, 265],
+    "reason": "PDF pp. 29–34. The 2780 connector passes 20 LDU along Z through the round eye of 87082 at (-210, -40, 324). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [267, 270],
+    "reason": "PDF pp. 29–34. The 2780 connector passes 20 LDU along Z through the round eye of 87082 at (-210, -40, -316). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [287, 292],
+    "reason": "PDF pp. 35–44. The 6558 connector passes 20 LDU along Z through the round eye of 87082 at (70, -40, 324). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [294, 297],
+    "reason": "PDF pp. 35–44. The 6558 connector passes 20 LDU along Z through the round eye of 87082 at (70, -40, -316). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [309, 314],
+    "reason": "PDF pp. 35–44. The 6558 connector passes 20 LDU along Z through the round eye of 87082 at (-70, -40, 324). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [316, 319],
+    "reason": "PDF pp. 35–44. The 6558 connector passes 20 LDU along Z through the round eye of 87082 at (-70, -40, -316). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [628, 627],
+    "reason": "PDF pp. 90. The 4519 axle end seats 19.5 LDU along Y in the open 32054 stop bush at (-258, -200, -40). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [629, 627],
+    "reason": "PDF pp. 90. The 4519 axle end seats 19.5 LDU along Y in the open 32054 stop bush at (-258, -160, -40). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [638, 637],
+    "reason": "PDF pp. 90. The 4519 axle end seats 19.5 LDU along Y in the open 32054 stop bush at (-58, -200, -40). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [639, 637],
+    "reason": "PDF pp. 90. The 4519 axle end seats 19.5 LDU along Y in the open 32054 stop bush at (-58, -160, -40). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [662, 774],
+    "reason": "PDF pp. 94, 113–114. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (-38, -280, 20). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [696, 697],
+    "reason": "PDF pp. 97–100. The 55013 connector passes 20 LDU along Y through the round eye of 15100 at (-58, -200, -20). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [709, 710],
+    "reason": "PDF pp. 97–100. The 55013 connector passes 20 LDU along Y through the round eye of 15100 at (-258, -200, -20). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [750, 748],
+    "reason": "PDF pp. 108–109. The 43093 axle end seats 19.5 LDU along X in the open 32054 stop bush at (-18, -260, 80). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [810, 811],
+    "reason": "PDF pp. 120–124. The 3705 connector passes 19.5 LDU along Z through the round eye of 15100 at (2, -220, -140). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-braill3-mk2/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [820, 821],
+    "reason": "PDF pp. 120–124. The 3705 connector passes 19.5 LDU along Z through the round eye of 15100 at (2, -220, 140). Only the extended stem axis crosses the inserted pin."
   }
 ]

@@ -1,0 +1,12 @@
+0 Braille brick with dots 123 (unprinted)
+0 Name: cell-123.dat
+0 Author: ev3-rbf contributors
+0 // Dot positions from Jerry Nicholls, Braill3 Mk2, pp130-137
+0 // CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 // Uses the 3001s02 shell and stud primitive from LDraw.org
+0 BFC CERTIFY CCW
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\3001s02.dat
+4 16 40 0 -20 40 0 20 -40 0 20 -40 0 -20
+1 16 -30 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 -10 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
+1 16 10 0 -10 1 0 0 0 1 0 0 0 1 stud.dat
