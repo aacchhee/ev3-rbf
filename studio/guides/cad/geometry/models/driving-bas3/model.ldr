@@ -1,4 +1,4 @@
-0 Driving Bas3 - independent photo reconstruction
+0 Driving Bas3 - 12-tooth lift variant after the photo guide
 0 Name: model.ldr
 0 Author: Brick Studio, after Ahmad Sahar / Tomafuwi Productions
 0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
@@ -144,14 +144,14 @@
 1 0 -159 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
 1 15 -189 0 0 0 -1 0 1 0 0 0 0 1 41669.dat
 0 STEP
-0 // Page 93. Lift motor and knob gear
+0 // Page 93. Lift motor and first 12T double bevel gear
 1 15 0 -80 130 1 0 0 0 -1 0 0 0 -1 99455.dat
 1 0 -30 -100 120 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -30 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -100 120 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
 1 4 0 -80 130 0 1 0 0 0 1 1 0 0 32062.dat
-1 0 0 -80 140 1 0 0 0 1 0 0 0 1 32072.dat
+1 0 0 -80 140 1 0 0 0 1 0 0 0 1 32270.dat
 0 STEP
 0 // Page 97. Raise the red bearing blocks
 1 71 0 -120 80 1 0 0 0 1 0 0 0 1 44294.dat
@@ -176,9 +176,9 @@
 1 4 10 -80 160 0 0 1 0.707107 0.707107 0 -0.707107 0.707107 0 6538b.dat
 1 14 75 -80 160 0 0 1 0.707107 0.707107 0 -0.707107 0.707107 0 32123a.dat
 0 STEP
-0 // Page 111. Long shaft and second knob gear
+0 // Page 111. Long shaft and second 12T double bevel gear
 1 0 -50 -80 160 1 0 0 0 0.707107 -0.707107 0 0.707107 0.707107 3706.dat
-1 0 -20 -80 160 0 0 1 0.707107 0.707107 0 -0.707107 0.707107 0 32072.dat
+1 0 -20 -80 160 0 0 1 0.707107 0.707107 0 -0.707107 0.707107 0 32270.dat
 0 STEP
 0 // Page 116. Red pivot
 1 4 -40 -90 60 0 -1 0 1 0 0 0 0 1 41678.dat

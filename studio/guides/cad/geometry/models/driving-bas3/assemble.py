@@ -10,7 +10,7 @@ sys.path.insert(0, str(HERE.parent))
 from assembly import part as place, tilt, black, blue, red, yellow, white, grey, dark
 
 rows = [
-    '0 Driving Bas3 - independent photo reconstruction',
+    '0 Driving Bas3 - 12-tooth lift variant after the photo guide',
     '0 Name: model.ldr', '0 Author: Brick Studio, after Ahmad Sahar / Tomafuwi Productions',
     '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
     '0 https://creativecommons.org/licenses/by-nc-sa/4.0/',
@@ -126,13 +126,13 @@ for s, brace, wheel in ((1, 70, 75), (-1, 78, 83)):
     part(44309, black, s*159, 0, 0, 'Zyx')
     part(41669, white, s*189, 0, 0, 'yXz')
 
-step(93, 'Lift motor and knob gear')
+step(93, 'Lift motor and first 12T double bevel gear')
 part(99455, white, 0, -80, 130, 'xYZ')
 for s in (-1, 1):
     for y in (-100, -60):
         part(2780, black, s*30, y, 120)
 part(32062, red, 0, -80, 130, 'zxy')
-part(32072, black, 0, -80, 140)
+part(32270, black, 0, -80, 140)
 step(97, 'Raise the red bearing blocks')
 part(44294, grey, 0, -120, 80)
 for s in (-1, 1):
@@ -154,15 +154,16 @@ def pivot(s, hinge, frame):
 
 pivot(1, 102, 106)
 # Rotate the complete keyed train together, including the tips. Offset
-# the driven knob by half a tooth relative to the medium motor gear.
+# the driven gear by 45 degrees, or 1.5 teeth on a 12-tooth gear.
+# This variant replaces both photographed 32072 wheels without changing seats.
 fork_angle = 45
 step(109, 'Short lift shaft')
 part(32073, grey, 60, -80, 160, tilt('xyz', fork_angle))
 part('6538b', red, 10, -80, 160, tilt('Zyx', fork_angle))
 part('32123a', yellow, 75, -80, 160, tilt('Zyx', fork_angle))
-step(111, 'Long shaft and second knob gear')
+step(111, 'Long shaft and second 12T double bevel gear')
 part(3706, black, -50, -80, 160, tilt('xyz', fork_angle))
-part(32072, black, -20, -80, 160, tilt('Zyx', fork_angle))
+part(32270, black, -20, -80, 160, tilt('Zyx', fork_angle))
 pivot(-1, 116, 118)
 step(122, 'Second spacer and first fork arm')
 part('32123a', yellow, -75, -80, 160, tilt('Zyx', fork_angle))

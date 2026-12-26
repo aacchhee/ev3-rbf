@@ -414,15 +414,15 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 26 / 37
 
-**EN** · Set the chassis aside. Fit two black pins on each side of the medium motor. Use a red 2L axle to mount the first knob gear.
+**EN** · Set the chassis aside. This variant replaces both knob wheels with black 12-tooth double bevel gears. Fit two pins per side to the medium motor. Fit the first gear with a red 2L axle.
 
-**NB** · Legg understellet til side. Sett to svarte pinner på hver side av den mellomstore motoren. Bruk en rød 2L-aksel til å feste det første knasthjulet.
+**NB** · Legg understellet til side. I denne varianten erstatter to svarte, dobbeltkoniske tannhjul med 12 tenner begge knasthjulene. Sett to pinner på hver side av den mellomstore motoren. Fest det første tannhjulet med en rød 2L-aksel.
 
-**RU** · Отложите шасси. Вставьте по два чёрных штифта с каждой стороны среднего мотора. Установите первое кулачковое колесо на красную ось 2L.
+**RU** · Отложите шасси. В этом варианте вместо двух кулачковых колёс используются чёрные двусторонние конические шестерни с 12 зубьями. Вставьте по два штифта с каждой стороны среднего мотора. Наденьте первую шестерню на красную ось 2L.
 
-**DE** · Lege das Fahrgestell beiseite. Setze auf jeder Seite des mittleren Motors zwei schwarze Stifte ein. Befestige das erste Knopfrad mit einer roten 2L-Achse.
+**DE** · Lege das Fahrgestell beiseite. Diese Variante ersetzt beide Knopfräder durch schwarze Doppelkegelräder mit je 12 Zähnen. Setze auf jeder Seite des mittleren Motors zwei Stifte ein. Befestige das erste Zahnrad mit einer roten 2L-Achse.
 
-1 × `99455` · 4 × `2780` · 1 × `32062` · 1 × `32072`
+1 × `99455` · 4 × `2780` · 1 × `32062` · 1 × `32270`
 
 ![Driving Bas3 · 26](steps/driving-bas3-reference-26.png)
 
@@ -494,15 +494,15 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 31 / 37
 
-**EN** · Put the second knob gear on the black 6L shaft. Seat the shaft in the open sleeve and interleave the two sets of knobs.
+**EN** · Slide the second 12-tooth gear onto the black 6L axle. Guide the axle into the red sleeve. Turn the input by hand until a tooth lines up with a gap. Stop if it binds.
 
-**NB** · Sett det andre knasthjulet på den svarte 6L-akselen. Skyv akselen inn i den åpne enden av hylsen slik at knastene på de to hjulene griper inn i hverandre.
+**NB** · Tre det andre tannhjulet med 12 tenner på den svarte 6L-akselen. Før akselen inn i den røde hylsen. Drei inngående aksel for hånd til en tann treffer et mellomrom. Stopp hvis det kiler seg.
 
-**RU** · Наденьте второе кулачковое колесо на чёрный вал 6L. Вставьте вал в свободный конец муфты так, чтобы кулачки одного колеса вошли в промежутки между кулачками другого.
+**RU** · Наденьте вторую шестерню с 12 зубьями на чёрную ось 6L. Вставьте ось в красную муфту. Вручную поверните ведущую шестерню, чтобы зуб вошёл во впадину. При заедании остановитесь.
 
-**DE** · Stecke das zweite Knopfrad auf die schwarze 6L-Welle. Schiebe die Welle ins offene Ende der Hülse, sodass die Noppen der beiden Räder ineinandergreifen.
+**DE** · Stecke das zweite Zahnrad mit 12 Zähnen auf die schwarze 6L-Achse. Führe die Achse in die rote Hülse. Drehe den Antrieb von Hand, bis ein Zahn in eine Lücke greift. Bei Widerstand anhalten.
 
-1 × `3706` · 1 × `32072`
+1 × `3706` · 1 × `32270`
 
 ![Driving Bas3 · 31](steps/driving-bas3-reference-31.png)
 
