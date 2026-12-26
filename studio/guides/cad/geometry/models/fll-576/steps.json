@@ -1,0 +1,526 @@
+[
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Stand the EV3 with the display in front. Fit two black pins low on each side.",
+      "Reis EV3 med skjermen foran. Sett to svarte pinner nederst på hver side.",
+      "Поставьте блок экраном вперёд. Внизу по бокам установите по два чёрных штифта.",
+      "Stelle den EV3 mit dem Display nach vorn. Setze unten beidseits zwei schwarze Stifte ein."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 1,
+    "last": 5
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Seat two grey brackets. Point the feet forward and pin through the heel and toe.",
+      "Fest de grå vinklene. Vend føttene frem og sett pinner i hæl og tå.",
+      "Установите два уголка носками вперёд. Вставьте штифты у пятки и носка.",
+      "Setze beide Winkel mit den Füßen nach vorne auf. Stecke Stifte in Ferse und Spitze."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 6,
+    "last": 11
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Place holes 8 and 10 of each white skid over the pins, counting from the back.",
+      "Sett hull 8 og 10 i hver hvite meie på pinnene, telt bakfra.",
+      "Наденьте белые полозья отверстиями 8 и 10, считая сзади.",
+      "Setze die weißen Kufen mit Loch 8 und 10 von hinten auf."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "first": 12,
+    "last": 13
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Point the ultrasonic eyes out along the right skid. Seat the sensor cross on the blue axle end. Leave the socket clear.",
+      "Rett ultralydsensoren frem langs høyre meie. Sett krysset på den blå akselenden. Hold kontakten fri.",
+      "Направьте ультразвуковой датчик вперёд по правому полозу. Посадите крест на синюю полуось. Оставьте разъём свободным.",
+      "Richte den Ultraschallsensor entlang der rechten Kufe nach vorne. Setze das Kreuz aufs blaue Achsende. Halte die Buchse frei."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 14,
+    "last": 16
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Insert the short blue ends high on the right. Slip a 3L spacer over the pins.",
+      "Sett kortendene høyt på høyre side. Tre på en 3L-bjelke.",
+      "Вставьте короткие синие концы вверху справа. Наденьте проставку 3L.",
+      "Stecke die kurzen blauen Enden oben rechts ein. Schiebe einen 3L-Abstandhalter auf."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      16,
+      17,
+      18
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 17,
+    "last": 19
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Stand the motor on its tail with the hub above the brick. Match the two flange holes, then flank both hub crosses with black pins.",
+      "Reis motoren med navet over klossen. Treff de to flenshullene og sett svarte pinner på hver side av begge navkryss.",
+      "Поставьте мотор ступицей над блоком. Совместите два отверстия фланца, поставьте чёрные штифты по сторонам крестов обеих ступиц.",
+      "Richte den Motor mit der Nabe über dem Stein auf. Triff die beiden Flanschlöcher und stecke schwarze Stifte neben beide Nabenkreuze."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 20,
+    "last": 24
+  },
+  {
+    "eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "text": [
+      "Support both ends. Press holes 7 and 9 of the white jib halves over the drive pins.",
+      "Støtt begge ender. Trykk hull 7 og 9 i begge bomhalvdeler på drivpinnene.",
+      "Подоприте оба конца. Установите белые половины стрелы отверстиями 7 и 9 на приводные штифты.",
+      "Stütze beide Enden. Drücke Loch 7 und 9 beider weißen Ausleger auf die Antriebsstifte."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "detail_eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 25,
+    "last": 26
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Splice the two 9L rails inside the rear ends. Keep the outermost holes aligned.",
+      "Skjøt to 9L-bjelker på innsiden bak. Rett inn ytterhullene.",
+      "Закрепите две балки 9L изнутри на задних концах. Совместите крайние отверстия.",
+      "Verbinde die beiden 9L-Träger innen am Heck. Richte die äußeren Löcher aus."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 27,
+    "last": 32
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Pass a 12L axle through the rear holes. Trap one bush between the rails and one outside each.",
+      "Før en 12L-aksel gjennom bakhullene. Sett en bøssing mellom bjelkene og en på hver utside.",
+      "Вставьте ось 12L сзади. Поставьте одну втулку между балками и по одной снаружи.",
+      "Schiebe eine 12L-Achse durch die hinteren Löcher. Setze eine Buchse zwischen die Träger und je eine außen."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 33,
+    "last": 36
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Rear ballast is required. Fit the tyres on the rims and centre them on the exposed ends. This pair is illustrative. Keep the jib supported.",
+      "Motvekt bak er nødvendig. Sett dekkene på felgene og sentrer dem på endene. Paret er et eksempel. Støtt bommen.",
+      "Нужен задний противовес. Наденьте шины на диски и поставьте на концы оси. Эта пара для примера. Подпирайте стрелу.",
+      "Gegengewicht hinten erforderlich. Ziehe die Reifen auf und zentriere sie auf den Enden. Das Paar ist ein Beispiel. Stütze den Ausleger."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 37,
+    "last": 40
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Add two 13L forward rails on the inside, using holes 1 and 3 from their rear ends.",
+      "Fest to 13L-bjelker foran på innsiden, bruk hull 1 og 3 bakfra.",
+      "Закрепите спереди изнутри две балки 13L через отверстия 1 и 3 сзади.",
+      "Setze zwei 13L-Träger vorne innen an. Nutze Loch 1 und 3 von hinten."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      24,
+      25,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "detail_eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 41,
+    "last": 46
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Fit two white cheeks at the fixed jaw. Point their short legs forward along the jib.",
+      "Fest to hvite sider ved den faste kjeven. Vend de korte beina frem langs bommen.",
+      "Установите две белые опоры неподвижной губки короткими плечами вперёд.",
+      "Befestige zwei weiße Wangen an der festen Backe. Die kurzen Schenkel zeigen nach vorn."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 47,
+    "last": 52
+  },
+  {
+    "eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "text": [
+      "Add the two grey fingers inside the cheeks. Join each with two pins. Both tips point towards the opening.",
+      "Sett grå fingre innenfor sidene. Bruk to pinner på hver. Begge spissene peker inn mot åpningen.",
+      "Закрепите серые пальцы изнутри двумя штифтами каждый. Оба конца смотрят в проём.",
+      "Setze die grauen Finger innen ein. Nimm je zwei Stifte. Beide Spitzen zeigen zur Öffnung."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 53,
+    "last": 58
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Mirror the last white brackets at the nose with short legs facing back. Leave the middle bearing holes free.",
+      "Speil de siste hvite vinklene i nesen med korte bein bakover. Hold lagerhullene åpne.",
+      "Зеркально установите передние белые уголки короткими плечами назад. Оставьте отверстия под ось свободными.",
+      "Setze die weißen Winkel an der Spitze spiegelbildlich mit kurzen Schenkeln nach hinten ein. Lass die Lagerlöcher frei."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 59,
+    "last": 64
+  },
+  {
+    "eye": [
+      0.85,
+      -0.33,
+      1
+    ],
+    "text": [
+      "Seat the medium motor outside the right cheek. Use the two holes above and below its output.",
+      "Fest mellomstor motor utenpå høyre side. Bruk hullene over og under utgangen.",
+      "Закрепите средний мотор снаружи справа через отверстия над и под выходом.",
+      "Setze den mittleren Motor außen rechts an. Nutze die Löcher über und unter dem Abtrieb."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 65,
+    "last": 67
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Line up the red fingers with their tips inward. Thread the axle from the left through the fingers and centre bush into the motor. Retain at the left.",
+      "Rett inn røde fingre med spissene innover. Før akselen fra venstre gjennom fingrene og midtbøssingen inn i motoren. Lås til venstre.",
+      "Направьте красные пальцы внутрь. Слева вставьте ось через пальцы и среднюю втулку в мотор. Поставьте фиксатор слева.",
+      "Richte die roten Spitzen nach innen. Schiebe die Achse von links durch Finger und Mittelbuchse in den Motor. Sichere links."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 68,
+    "last": 72
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Tie the tips together. With the jib supported, inspect the shaft ends and ballast on the drawing only. No power or load. Balance remains untested.",
+      "Bind spissene sammen. Støtt bommen. Kontroller akselender og motvekt bare på tegningen. Ingen strøm eller last. Balansen er uprøvd.",
+      "Соедините кончики. Подоприте стрелу. Сверяйте ось и противовес только с рисунком. Без питания и груза. Баланс не проверен.",
+      "Verbinde die Spitzen. Stütze den Ausleger. Prüfe Achsenden und Gegengewicht nur in der Zeichnung. Kein Strom oder Last. Balance ungeprüft."
+    ],
+    "source": "Independent variant · FLLCasts challenge #576",
+    "focus": [
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 73,
+    "last": 74
+  }
+]

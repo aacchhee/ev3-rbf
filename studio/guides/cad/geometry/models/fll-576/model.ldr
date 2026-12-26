@@ -1,0 +1,112 @@
+0 Cron · Low tower crane · 576
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/576-cron-lego-mindstorms-ev3-crane
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Stand the EV3 with the display in front. Fit two black pins low on each side.
+1 15 0 -150 0 -1 0 0 0 0 -1 0 -1 0 95646c01.dat
+1 0 -90 -70 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -70 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -90 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -90 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Seat two grey brackets. Point the feet forward and pin through the heel and toe.
+1 71 -100 -90 0 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 100 -90 0 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 -110 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -10 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -10 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -10 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Place holes 8 and 10 of each white skid over the pins, counting from the back.
+1 15 -120 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
+1 15 120 -10 0 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 // Point the ultrasonic eyes out along the right skid. Seat the sensor cross on the blue axle end. Leave the socket clear.
+1 1 130 -10 140 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 130 -10 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 140 -10 140 -1 0 0 0 1 0 0 0 -1 95652.dat
+0 STEP
+0 // Insert the short blue ends high on the right. Slip a 3L spacer over the pins.
+1 1 100 -230 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -190 0 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 100 -210 0 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Stand the motor on its tail with the hub above the brick. Match the two flange holes, then flank both hub crosses with black pins.
+1 15 140 -370 0 1 0 0 0 0 -1 0 1 0 95658.dat
+1 0 110 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Support both ends. Press holes 7 and 9 of the white jib halves over the drive pins.
+1 15 100 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
+1 15 180 -370 0 0 1 0 1 0 0 0 0 -1 32278.dat
+0 STEP
+0 // Splice the two 9L rails inside the rear ends. Keep the outermost holes aligned.
+1 0 110 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
+1 71 160 -370 -180 0 1 0 1 0 0 0 0 -1 40490.dat
+0 STEP
+0 // Pass a 12L axle through the rear holes. Trap one bush between the rails and one outside each.
+1 0 140 -370 -260 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 100 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 140 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 -370 -260 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Rear ballast is required. Fit the tyres on the rims and centre them on the exposed ends. This pair is illustrative. Keep the jib supported.
+1 71 60 -370 -260 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 60 -370 -260 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 220 -370 -260 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 220 -370 -260 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Add two 13L forward rails on the inside, using holes 1 and 3 from their rear ends.
+1 0 110 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
+1 71 160 -370 220 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 // Fit two white cheeks at the fixed jaw. Point their short legs forward along the jib.
+1 15 100 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 15 180 -290 220 0 -1 0 0 0 -1 1 0 0 32526.dat
+1 0 110 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 260 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Add the two grey fingers inside the cheeks. Join each with two pins. Both tips point towards the opening.
+1 71 120 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 160 -350 220 0 1 0 0 0 1 1 0 0 32526.dat
+1 0 110 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -350 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -290 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Mirror the last white brackets at the nose with short legs facing back. Leave the middle bearing holes free.
+1 15 100 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 15 180 -290 320 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 110 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -370 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Seat the medium motor outside the right cheek. Use the two holes above and below its output.
+1 0 190 -330 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 -290 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 190 -310 320 0 0 1 1 0 0 0 1 0 99455.dat
+0 STEP
+0 // Line up the red fingers with their tips inward. Thread the axle from the left through the fingers and centre bush into the motor. Retain at the left.
+1 4 120 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 4 160 -310 320 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 71 140 -310 320 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 80 -310 320 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 140 -310 320 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Tie the tips together. With the jib supported, inspect the shaft ends and ballast on the drawing only. No power or load. Balance remains untested.
+1 1 140 -250 300 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 140 -250 300 0 1 0 0 0 1 1 0 0 32523.dat
