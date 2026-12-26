@@ -270,6 +270,12 @@ header button { min-height:var(--bar) }
 .short :is(#simulate,#compile,#play) { padding-inline:11px }
 .symbols :is(#simulate,#compile) { width:var(--bar); padding:0; font-size:17px }
 .tight #fit { display:none }
+.tight :is(header,#robot) { gap:3px }
+.tight header { padding-inline:4px }
+.tight :is(#menu,#simulate,#compile) { width:40px }
+.tight #blockZoom button { min-width:32px }
+.tight #connect { min-width:40px; padding-inline:5px }
+.tight #play { padding-inline:8px; font-size:15px }
 footer.good { color:#0d5a48; background:#e0f6ef }
 /* The site has its own title bar. Keep a single brand above the editor. */
 .embedded header>svg,.embedded header strong { display:none }
