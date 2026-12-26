@@ -159,3 +159,39 @@ group = "My Blocks"
 add("define", "hat", name="@greet", params="@value")
 add("call", name="@greet", arguments="Hi")
 add("args", "value", a=1, b=2)
+add("result", "value", name="@greet", arguments="Hi")
+add("return", value=0)
+
+# Inputs that Python may leave out. The first menu entry or the default is used.
+DEFAULTS = {("beep", "seconds"), ("note", "seconds"), ("write", "line"), ("call", "arguments"), ("result", "arguments"),
+            ("motor_to", "speed")}
+for op, spec in BLOCKS.items():
+    if spec["group"] == "Sensors":
+        # Python only allows them at the end of a call.
+        for key in reversed(spec["args"]):
+            if key not in ("port", "state", "unit", "channel"):
+                break
+            DEFAULTS.add((op, key))
+
+# Steps that Python has and blocks do not. They run on the EV3 but never appear in the palette.
+PYTHON = {op: dict(group="Python", kind=kind, args=args) for op, kind, args in (
+    ("print", "action", dict(text="")),
+    ("break", "action", {}),
+    ("continue", "action", {}),
+    ("leave", "action", {}),
+    ("choose", "value", dict(condition=True, a=1, b=0)),
+    ("power", "value", dict(a=2, b=3)),
+    ("least", "value", dict(a=1, b=2)),
+    ("most", "value", dict(a=1, b=2)),
+    ("trunc", "value", dict(value=1.5)),
+    ("decimals", "value", dict(value=1.5, places=1)),
+    ("total", "value", dict(name="@scores")),
+    ("lowest", "value", dict(name="@scores")),
+    ("highest", "value", dict(name="@scores")),
+    ("contains", "bool", dict(value=1, name="@scores")),
+)}
+STEPS = {**BLOCKS, **PYTHON}
+# What a student wrote, for the message that blocks have no such step.
+WRITTEN = {"leave": "return", "choose": "if … else", "power": "**", "least": "min()",
+           "most": "max()", "trunc": "int()", "decimals": "{:.1f}", "total": "sum()", "lowest": "min()",
+           "highest": "max()", "contains": "in", "print": "print()"}

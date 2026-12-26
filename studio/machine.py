@@ -7,7 +7,7 @@ import random
 from outcomes import MOTION_LIMIT, loop_message
 
 from .language import parameters, validate
-from .loops import until_limits
+from .loops import CALCULATES, until_limits
 from .wording import TEXT_LIMIT, ascii_text, number_text
 
 BUTTONS = ("none", "left", "center", "right", "up", "down")
@@ -29,6 +29,7 @@ TESTS = {"when_color": "color_is", "when_touch": "pressed", "when_distance": "di
 SENSORS = {"pressed", "color", "color_is", "reflection", "light_is", "ambient", "ambient_is",
            "distance", "distance_is", "angle", "angle_is", "gyro_rate", "proximity", "remote",
            "beacon_heading", "beacon_distance"}
+PRINT_WIDTH, PRINT_LINES = 22, 12        # the normal font on a screen of 178 x 128 dots
 SOUNDS = {"chime": (660, .35), "click": (900, .06), "alert": (330, .45), "pop": (520, .12)}
 
 
@@ -55,6 +56,16 @@ def text(value):
 def spelled(items):
     """A list as text, written like in Python."""
     return ("[" + ", ".join(f"'{text(x)}'" if isinstance(x, str) else text(x) for x in items) + "]")[:TEXT_LIMIT]
+
+
+def power(a, b):
+    try:
+        out = a ** b
+    except OverflowError:
+        raise ValueError("Choose a smaller number") from None
+    if isinstance(out, complex):
+        raise ValueError("This power has no answer")
+    return out
 
 
 def travel_time(amount, unit, fastest):
@@ -86,6 +97,7 @@ class Simulator:
         self.brakes = dict.fromkeys("ABCD", "brake")
         self.stopped = {}
         self.sound_end = self.clear_at = None
+        self.printed = 0
 
     def log(self, *event):
         if len(self.trace) < 500:
@@ -126,9 +138,9 @@ class Simulator:
             self.light = args[0]
         elif op == "clear":
             self.screen.clear()
-            self.clear_at = None
+            self.clear_at, self.printed = None, 0
         elif op in ("image", "image_for"):
-            self.screen = {"image": args[0]}
+            self.screen, self.printed = {"image": args[0]}, 0
             self.clear_at = self.now + number(args[1], 0) if op == "image_for" else None
         elif op in ("line", "pixel"):
             x1, y1, x2, y2 = args if op == "line" else args * 2
@@ -137,6 +149,21 @@ class Simulator:
             value, x, y, font = args
             self.screen[f"{x},{y}"] = [text(value), font]
         self.log(op, *args)
+
+    def print(self, value):
+        """Write below the last printed line. The screen scrolls when it is full."""
+        value = text(value)
+        for i in range(0, max(len(value), 1), PRINT_WIDTH):
+            if self.printed == PRINT_LINES:
+                moved = {}
+                for key, shown in self.screen.items():
+                    x, y, *rest = key.split(",")
+                    if not rest and int(y) >= 10:
+                        moved[f"{x},{int(y) - 10}"] = shown
+                self.screen, self.printed = moved, PRINT_LINES - 1
+            self.screen[f"0,{self.printed * 10}"] = [value[i:i + PRINT_WIDTH], "normal"]
+            self.printed += 1
+        self.log("print", value)
 
     def advance(self, seconds):
         end = round(self.now + seconds, 8)
@@ -181,6 +208,48 @@ class Machine:
         self.at = None      # the statement being worked on
         self.functions = {s["args"][0]: s for s in program if s["op"] == "define"}
         self.finished = False
+        self.calling = {}
+
+    def evaluate(self, v, env, depth):
+        """A value that may call the program's own functions, which can take time."""
+        if not self.calls(v):
+            return self.value(v, env)
+        op, args = v["op"], v["args"]
+        if op in ("and", "or", "choose"):
+            first = yield from self.evaluate(args[0], env, depth)
+            if op == "choose":
+                return (yield from self.evaluate(args[1 if first else 2], env, depth))
+            return bool(first and (yield from self.evaluate(args[1], env, depth))) if op == "and" else bool(
+                first or (yield from self.evaluate(args[1], env, depth)))
+        a = []
+        for x in args:
+            a.append((yield from self.evaluate(x, env, depth)))
+        if op == "result":
+            at = self.at
+            result = yield from self.function(a, depth)
+            self.at = at
+            return result
+        return self.value({"op": op, "args": a}, env)
+
+    def calls(self, v):
+        """Does this value call one of the program's own functions?"""
+        if not isinstance(v, dict):
+            return False
+        if id(v) not in self.calling:
+            self.calling[id(v)] = v["op"] == "result" or any(map(self.calls, v["args"]))
+        return self.calling[id(v)]
+
+    def function(self, a, depth):
+        """Run a function and return what it gives back."""
+        if a[0] not in self.functions:
+            raise ValueError(f"Define {a[0]} first")
+        fn = self.functions[a[0]]
+        args = parameters(fn["args"][1])
+        vals = a[1] if isinstance(a[1], tuple) else (a[1],) if args else ()
+        if len(args) != len(vals):
+            raise ValueError(f"{a[0]} expects {len(args)} inputs")
+        end = yield from self.execute(fn["body"], dict(zip(args, vals)), depth + 1)
+        return end[1] if isinstance(end, tuple) else 0
 
     def value(self, v, env):
         if not isinstance(v, dict):
@@ -190,8 +259,14 @@ class Machine:
             return bool(self.value(args[0], env) and self.value(args[1], env))
         if op == "or":
             return bool(self.value(args[0], env) or self.value(args[1], env))
+        if op == "choose":
+            return self.value(args[1 if self.value(args[0], env) else 2], env)
         a = [self.value(x, env) for x in args]
         if op in BINARY:
+            if op == "plus" and any(isinstance(x, str) for x in a):
+                if not all(isinstance(x, str) for x in a):
+                    raise ValueError("Use str() to put a number in text")
+                return (text(a[0]) + text(a[1]))[:TEXT_LIMIT]
             if op in ("plus", "minus", "multiply", "divide", "mod"):
                 return number(BINARY[op](*map(number, a)))
             if any(isinstance(x, str) for x in a):
@@ -207,6 +282,22 @@ class Machine:
             return (text(a[0]) + text(a[1]))[:TEXT_LIMIT]
         if op == "length":
             return len(text(a[0]))
+        if op == "power":
+            return number(power(*map(number, a)))
+        if op in ("least", "most"):
+            return (min if op == "least" else max)(map(number, a))
+        if op == "trunc":
+            return math.trunc(number(a[0]))
+        if op == "decimals":
+            return f"{number(a[0]) + 0:.{a[1]}f}"
+        if op in ("total", "lowest", "highest"):
+            items = list(map(number, self.lists.get(a[0], [])))
+            if not items and op != "total":
+                raise ValueError("Choose a number from 1 to 0")
+            return number(sum(items)) if op == "total" else (min if op == "lowest" else max)(items)
+        if op == "contains":
+            return any(isinstance(x, str) == isinstance(a[0], str) and x == (
+                text(a[0]) if isinstance(x, str) else a[0]) for x in self.lists.get(a[1], []))
         if op == "round":
             return math.floor(number(a[0]) + .5)
         if op == "math":
@@ -347,9 +438,9 @@ class Machine:
         return duration or 0
 
     def effect(self, op, a, env):
-        from .catalog import BLOCKS
+        from .catalog import STEPS
         d = self.device
-        if BLOCKS[op]["group"] in ("Motors", "Movement"):
+        if STEPS[op]["group"] in ("Motors", "Movement"):
             return self.motion(op, a)
         if op in ("set", "change"):
             name, val = a
@@ -399,6 +490,8 @@ class Machine:
                 duration = number(a[1], .001, 60) if len(a) == 2 else None
             d.sound(hz, duration, self.volume)
             return 0 if op.startswith("start") else duration
+        elif op == "print":
+            d.print(a[0])
         elif op in ("write", "draw", "clear", "led", "image", "image_for", "line", "pixel"):
             if op in ("line", "pixel"):
                 for i, value in enumerate(a):
@@ -426,6 +519,7 @@ class Machine:
         return self.seq
 
     def execute(self, body, env, depth):
+        """Run a body. Return "break", "continue", (return, value) or None at its end."""
         if depth > 24:
             raise ValueError("Too many nested calls")
         for b in body:
@@ -433,42 +527,53 @@ class Machine:
             if op == "wait_until" or op in TESTS:
                 if op in TESTS:
                     self.tests[id(b)] = dict(b, op=TESTS[op])
-                while not self.condition(b, env):
+                while not ((yield from self.evaluate(b["args"][0], env, depth)) if op == "wait_until"
+                           else self.condition(b, env)):
                     yield .02
                     self.at = b
                 continue
-            a = [] if op == "until" else [self.value(x, env) for x in b["args"]]
+            a = []
+            for x in () if op == "until" else b["args"]:
+                a.append((yield from self.evaluate(x, env, depth)))
+            self.at = b
+            if op in ("break", "continue"):
+                return op
+            if op in ("return", "leave"):
+                return "return", a[0] if a else 0
             if op in ("if", "if_else"):
-                yield from self.execute(b["body"] if a[0] else b.get("otherwise", []), env, depth + 1)
+                end = yield from self.execute(b["body"] if a[0] else b.get("otherwise", []), env, depth + 1)
+                if end:
+                    return end
             elif op in ("repeat", "forever", "until"):
-                count = integer(a[0], 0, 100000) if op == "repeat" else None
+                count = integer(a[0], -1e9, 100000) if op == "repeat" else None
                 if op == "until":
-                    limit = MOTION_LIMIT if self.device.running else self.limits[id(b)]
+                    limit = self.limits[id(b)]
+                    if limit > 0 and self.device.running:
+                        limit = MOTION_LIMIT
                     remaining = limit
                 while count is None or count > 0:
                     self.at = b
                     if op == "until":
                         # The VM still tests the condition after the last permitted iteration.
-                        if self.condition(b, env):
+                        if (yield from self.evaluate(b["args"][0], env, depth)):
                             break
-                        if remaining == 0:
-                            raise UntilLimitError(limit)
-                        remaining -= 1
+                        if limit > 0:
+                            if remaining == 0:
+                                raise UntilLimitError(limit)
+                            remaining -= 1
                     started = self.device.now
-                    yield from self.execute(b["body"], env, depth + 1)
+                    end = yield from self.execute(b["body"], env, depth + 1)
+                    if end == "break":
+                        break
+                    if isinstance(end, tuple):
+                        return end
                     if count is not None:
                         count -= 1
                     # Keep a scheduler tick for tight loops, without adding it to timed waits.
-                    yield 0 if op == "until" and self.device.now != started else .02
+                    quick = op == "repeat" or op == "until" and (limit == CALCULATES or self.device.now != started)
+                    yield 0 if quick else .02
             elif op == "call":
-                if a[0] not in self.functions:
-                    raise ValueError(f"Define {a[0]} first")
-                fn = self.functions[a[0]]
-                args = parameters(fn["args"][1])
-                vals = a[1] if isinstance(a[1], tuple) else (a[1],) if args else ()
-                if len(args) != len(vals):
-                    raise ValueError(f"{a[0]} expects {len(args)} inputs")
-                yield from self.execute(fn["body"], dict(zip(args, vals)), depth + 1)
+                yield from self.function(a, depth)
             elif op in ("broadcast", "broadcast_wait"):
                 # A receiver starts again, even when it still works on an earlier message.
                 heard = [s for s in self.program
@@ -523,7 +628,7 @@ class Machine:
                     self.current = task
                     while task in self.tasks and due <= device.now + 1e-8:
                         self.operations += 1
-                        if self.operations > 20000:
+                        if self.operations > 200000:
                             raise ValueError("Simulation step limit reached")
                         try:
                             due = device.now + next(gen)

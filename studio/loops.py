@@ -5,16 +5,20 @@ import ast
 from loop_timing import advice, quick_poll
 from outcomes import MOTION_LIMIT, SENSOR_LIMIT
 
-from .catalog import BLOCKS
+from .catalog import STEPS as BLOCKS
 from .language import render
 
 
+UNLIMITED = 0       # ends by itself, when the time is up
+CALCULATES = -1     # only works with stored values
 _INPUTS = {name for name, spec in BLOCKS.items()
            if spec["group"] == "Sensors" and spec["kind"] in ("value", "bool")
            and name != "timer"} | {"degrees", "speed"}
 _START_MOTOR = {"motor_start", "motor_start_at", "motor_power"}
 _START_PAIR = {"start_steer", "start_tank", "start_drive"}
 _TIMED = {"motor", "motor_at", "motor_to", "move", "steer", "drive", "tank"}
+_THINKING = {"set", "change", "append", "insert", "replace", "delete", "delete_all", "if", "if_else", "repeat",
+             "until", "call", "print", "write", "break", "continue", "leave", "return"}
 _LOOPS = {"until", "repeat", "forever"}
 
 
@@ -55,19 +59,67 @@ def polling_warnings(program, lang):
     return []
 
 
+def _values(b):
+    """The values inside a step."""
+    for v in b["args"]:
+        if isinstance(v, dict):
+            yield v
+            yield from _values(v)
+
+
+def _called(b):
+    """Names of the program's own functions that a step uses."""
+    return [v["args"][0] for v in (b, *_values(b)) if v["op"] in ("call", "result")]
+
+
+def _calculates(loop, definitions, path=()):
+    """A loop that only works with stored values. It needs no protection from a silent sensor."""
+    for b in _walk([loop]):
+        op = b["op"]
+        if op not in _THINKING or any(v["op"] in _INPUTS or v["op"] in ("timer", "random") for v in _values(b)):
+            return False
+        for name in _called(b):
+            if name in path or name not in definitions or not all(
+                    _calculates(x, definitions, (*path, name)) for x in definitions[name]):
+                return False
+    return True
+
+
+def _timed_out(v, wanted=True):
+    """Does the passing of time alone make this value true (or false)?"""
+    if not isinstance(v, dict):
+        return False
+    op, a = v["op"], v["args"]
+    if op == "not":
+        return _timed_out(a[0], not wanted)
+    if op in ("and", "or"):
+        return any(_timed_out(x, wanted) for x in a) if (op == "or") == wanted else all(
+            _timed_out(x, wanted) for x in a)
+    if op not in ("less", "greater"):
+        return False
+    clock, limit = a if (op == "greater") == wanted else a[::-1]
+    while isinstance(clock, dict) and clock["op"] == "minus":
+        clock, start = clock["args"]
+        if isinstance(start, dict) and start["op"] != "variable":
+            return False
+    return clock == {"op": "timer", "args": []} and (not isinstance(limit, dict) or limit["op"] == "variable")
+
+
 def _passive(body, safe_calls):
     """Permit lights, sounds and bookkeeping. Keep uncertain effects short."""
     for b in _walk(body):
         op = b["op"]
         if BLOCKS[op]["group"] in ("Motors", "Movement") or op in ("broadcast", "broadcast_wait"):
             return False
-        if op == "call" and b["args"][0] not in safe_calls:
+        if not safe_calls.issuperset(_called(b)):
             return False
     return True
 
 
 def until_limits(program):
-    """Conservatively track motors that may still be running on loop entry."""
+    """Rounds for each loop with a condition, or why it needs no limit.
+
+    Conservatively track motors that may still be running on loop entry."""
     ops = {b["op"] for b in _walk(program)}
     if "until" not in ops:
         return {}
@@ -81,6 +133,7 @@ def until_limits(program):
         safe = more
     concurrent = len(program) - len(definitions) > 1 and ops & (_TIMED | _START_PAIR | _START_MOTOR)
     pair = set("BC") if "wheels" not in ops else {"?"}
+    resets = "reset_timer" in ops
     limits = {}
 
     def starts(b):
@@ -89,7 +142,7 @@ def until_limits(program):
             return set(b["args"][0])
         if op in _START_PAIR:
             return pair
-        if op == "call" and b["args"][0] not in safe:
+        if not safe.issuperset(_called(b)):
             return {"?"}
         return set()
 
@@ -100,7 +153,9 @@ def until_limits(program):
             if op in _LOOPS:
                 if op == "until":
                     passive = not running and _passive(b["body"], safe)
-                    limits[id(b)] = SENSOR_LIMIT if passive else MOTION_LIMIT
+                    limits[id(b)] = (CALCULATES if _calculates(b, definitions) else
+                                     UNLIMITED if _timed_out(b["args"][0]) and not resets else
+                                     SENSOR_LIMIT if passive else MOTION_LIMIT)
                 # A start at the end of one pass can reach an inner wait on
                 # the next pass. A loop can also execute zero times.
                 carried = set().union(*(starts(child) for child in _walk(b["body"])))

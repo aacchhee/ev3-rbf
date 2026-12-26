@@ -14,10 +14,11 @@ import re
 from .catalog import BLOCKS
 from .compiler import build
 from .language import MAX_SOURCE_CHARS, OPS, Located, stacks_of, validate
+from .reader import BUILTINS, MODULES, Refusal
 
 MAX_PROBLEMS = 20
 METHODS = [op for op, spec in BLOCKS.items()
-           if op not in OPS and spec["group"] != "Variables" and spec["kind"] not in ("hat", "loop", "branch")]
+           if op not in OPS and op != "return" and spec["group"] != "Variables" and spec["kind"] not in ("hat", "loop", "branch")]
 HEADERS = ("if", "elif", "else", "while", "for", "def", "with")
 CONSTANTS = {"true": "True", "false": "False", "none": "None"}
 
@@ -47,10 +48,14 @@ ROBOT = [(re.compile(pattern), code) for pattern, code in (
     (r"assign (?P<name>\w+) before using it", "Unset"),
     (r"Define (?P<name>\w+) first", "NoBlock"),
     (r"(?P<name>\w+) cannot call itself", "SelfCall"),
+    (r"Keep numbers and text apart in if", "MixedChoice"),
     (r"Keep numbers and text apart in (?P<name>\w+)", "Mixed"),
+    (r"Use return in a function", "Return"),
+    (r"Use str\(\) to put", "JoinText"),
+    (r"A number never equals text", "TextNumber"),
     (r"Use a number here|Compare a number", "NotNumber"),
     (r"Text can only be compared", "TextCompare"),
-    (r"has no answer|(?:division|modulo) by zero|math domain|expected a positive", "NoAnswer"),
+    (r"has no answer|zero to a negative|(?:division|modulo) by zero|math domain|expected a positive", "NoAnswer"),
     (r"Put the smaller number first", "Order"),
     (r"Use a whole number|must be an integer", "Whole"),
     (r"choose a sensor port", "Port"),
@@ -116,58 +121,22 @@ def syntax(error, text):
     return "Syntax", {}
 
 
-def habit(statement):
-    """Name a readable line that robot programs cannot use, from its shape."""
-    n = statement
-    if isinstance(n, (ast.Import, ast.ImportFrom)):
-        return "Import", {}
-    if isinstance(n, ast.Return):
-        return "Return", {}
-    if isinstance(n, (ast.Break, ast.Continue)):
-        return "Break", {}
-    if isinstance(n, ast.Assign) and (len(n.targets) > 1 or isinstance(n.targets[0], ast.Tuple)):
-        return "OneName", {}
-    if isinstance(n, ast.Expr) and not isinstance(n.value, (ast.Call, ast.Attribute)):
-        return "NoEffect", {}
-    head = n.test if isinstance(n, (ast.If, ast.While)) else n.iter if isinstance(n, ast.For) else n
-    nodes = list(ast.walk(head))
-    called = {id(x.func) for x in nodes if isinstance(x, ast.Call)}
-    for x in nodes:
-        if isinstance(x, ast.Call) and isinstance(x.func, ast.Name):
-            name = x.func.id
-            if name in ("print", "input"):
-                return name.capitalize(), {}
-            if name in BLOCKS:
-                return "NeedRobot", {"name": name}
-            if name != "range":
-                return "Unknown", {"name": name}
-        elif isinstance(x, ast.Attribute):
-            owner = x.value.id if isinstance(x.value, ast.Name) else None
-            if (owner, x.attr) == ("time", "sleep"):
-                return "Sleep", {}
-            if owner is None:
-                return "Unknown", {"name": x.attr}
-            if owner != "robot":
-                right = closest(owner, ["robot"])
-                return ("Typo", {"name": owner, "right": right}) if right else (
-                    "Unknown", {"name": f"{owner}.{x.attr}"})
-            if x.attr not in BLOCKS and x.attr != "drive":
-                right = closest(x.attr, METHODS)
-                return ("Typo", {"name": x.attr, "right": right}) if right else ("Method", {"name": x.attr})
-            if id(x) not in called:
-                return "NeedCall", {"name": x.attr}
-            if isinstance(n, ast.Expr) and x is getattr(n.value, "func", None) and \
-                    BLOCKS[x.attr]["kind"] in ("value", "bool"):
-                return "UseValue", {"name": x.attr}
-        elif isinstance(x, ast.Compare) and len(x.ops) > 1:
-            return "Between", {}
-        elif isinstance(x, ast.Tuple) and all(isinstance(v, ast.Constant) for v in x.elts):
-            return "DecimalComma", {}
-        elif isinstance(x, (ast.List, ast.Dict, ast.Set, ast.Tuple, ast.ListComp, ast.JoinedStr)):
-            return "List", {}
-    if isinstance(n, ast.For):
-        return "For", {}
-    return None
+def meant(error):
+    """The code of a refused line. A name nobody knows may just be misspelled."""
+    code, params = error.code, dict(error.params)
+    name, owner = params.get("name"), params.pop("owner", None)
+    if code == "Method":
+        right = closest(name, METHODS)
+    elif code == "Unknown":
+        if name.lower() in CONSTANTS:
+            return "KeywordCase", {"name": name, "right": CONSTANTS[name.lower()]}
+        name = owner or name
+        right = closest(name, ["robot", *MODULES] if owner else [*BUILTINS, "sleep"])
+        if not owner and not right and closest(name, METHODS):
+            right = "robot." + closest(name, METHODS)
+    else:
+        right = None
+    return ("Typo", {"name": name, "right": right}) if right and right != name else (code, params)
 
 
 def arguments(statement):
@@ -183,12 +152,11 @@ def number_text(value):
     return isinstance(value, str) and re.fullmatch(r"\s*-?\d+(?:[.,]\d+)?\s*", value)
 
 
-def describe(message, block=None, statement=None):
+def describe(error, block=None, statement=None):
     """Pick the code and its parameters for a line that Python itself accepts."""
-    if statement is not None and block is None:
-        found = habit(statement)
-        if found:
-            return found
+    if isinstance(error, Refusal):
+        return meant(error)
+    message = str(error)
     code, params = "Statement" if block is None else "Step", {}
     for pattern, name in ROBOT:
         found = pattern.search(message)
@@ -233,7 +201,7 @@ def entry(found, message, *, line=None, block=None, stage="python"):
 
 def refused(error):
     """Explain a step that stopped the simulation."""
-    return entry(describe(str(error), error.block), str(error), block=error.block, stage="robot")
+    return entry(describe(error, error.block), str(error), block=error.block, stage="robot")
 
 
 def locate(program):
@@ -277,7 +245,7 @@ def peel(program, check, stage, statements, gone):
         except (ValueError, TypeError, ArithmeticError, RecursionError) as error:
             block = getattr(error, "block", None)
             line = getattr(block, "line", None)
-            problem = entry(describe(str(error), block, statements.get(line)), str(error),
+            problem = entry(describe(error, block, statements.get(line)), str(error),
                             block=block, stage=stage)
             if problem["params"].get("name") not in gone:
                 found.append(problem)
@@ -325,11 +293,13 @@ def find(request):
     except (ValueError, TypeError, RecursionError) as error:
         line = re.match(r"Line (\d+)", str(error))
         line = int(line[1]) if line else None
-        return [entry(describe(str(error), None, statements.get(line)), str(error), line=line)]
+        return [entry(describe(error, None, statements.get(line)), str(error), line=line)]
     found = []
     for error, n in issues:
-        found.append(entry(describe(str(error), None, n), str(error), line=n.lineno))
+        found.append(entry(describe(error, None, n), str(error), line=n.lineno))
         gone.update(x.id for x in ast.walk(n) if isinstance(x, ast.Name) and isinstance(x.ctx, ast.Store))
+        if isinstance(n, ast.FunctionDef):
+            gone.add(n.name)
     if not any(s["body"] for s in program) and found:
         return in_order(found)
     found += peel(program, validate, "python", statements, gone)

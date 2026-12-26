@@ -59,6 +59,8 @@ def record(program):
         if op in ("repeat", "if", "if_else", "until"):
             header = render(block).splitlines()[0]
             if op == "until":
+                if limits[id(block)] <= 0:
+                    raise NeedsHost("A loop without a limit needs the classroom runtime")
                 ordered.append(limits[id(block)])
                 header = f"while not ({render(a[0])}):"
             lines.append(header)
