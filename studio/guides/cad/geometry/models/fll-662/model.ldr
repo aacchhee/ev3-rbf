@@ -1,0 +1,89 @@
+0 Iftx · Open rocker · 662
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Point the hub forward. Insert the short ends in the left rear flange and slip a black spacer over the pair.
+1 15 0 0 0 1 0 0 0 -1 0 0 0 -1 95658.dat
+1 1 -40 0 140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 0 180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -40 0 160 0 1 0 1 0 0 0 0 -1 32523.dat
+0 STEP
+0 // Sandwich the narrow rib between two 13L rails. Put blue pins in the first and third holes from the back.
+1 1 0 60 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 60 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -20 60 -40 0 1 0 1 0 0 0 0 -1 41239.dat
+1 71 20 60 -40 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 // Press each 7L finger rail onto two pins beside the hub cross. Leave the front ends level.
+1 71 -40 0 -40 0 1 0 1 0 0 0 0 -1 32524.dat
+1 71 40 0 -40 0 1 0 1 0 0 0 0 -1 32524.dat
+1 0 -30 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 0 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pass a 7L axle through the finger tips and three grey roller bushes. Retain it with bushes on both sides.
+1 71 0 0 -100 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -60 0 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 60 0 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -20 0 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 20 0 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 0 0 -100 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Build the switch stand separately. Point the button up and the short legs forward. The socket points down. Leave it unplugged on a flat table. For cable space, bridge a gap with both feet supported.
+1 15 0 120 -260 1 0 0 0 0 1 0 -1 0 95648.dat
+1 71 -20 140 -260 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 71 20 140 -260 0 1 0 0 0 -1 -1 0 0 32526.dat
+0 STEP
+0 // Lock the cross with a 3L axle. Fit the blue pin one hole above it.
+1 71 0 120 -260 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 100 -260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Connect the stand to both 11L extensions at holes 1 and 3 from the front. Overlap the main rails by four holes.
+1 71 -40 60 -200 0 1 0 1 0 0 0 0 -1 32525.dat
+1 71 40 60 -200 0 1 0 1 0 0 0 0 -1 32525.dat
+1 0 -30 60 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 60 -260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 60 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 60 -260 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Turn the short legs towards the motor. Tie all three layers together at the elbows and tips.
+1 15 -60 -20 -160 0 1 0 0 0 1 1 0 0 32526.dat
+1 15 60 -20 -160 0 1 0 0 0 1 1 0 0 32526.dat
+1 1 -40 60 -160 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 60 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 60 -160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Centre a 7L rocker under the grey roller. Its front tip sits above the button. Line up two spacers on each side.
+1 71 0 20 -160 0 1 0 1 0 0 0 0 -1 32524.dat
+1 71 -20 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 20 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 -40 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 40 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Thread a 12L pivot through the loose spacers. Slide the two open guards on from the sides and pin their rear edges.
+1 0 0 20 -160 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 -80 -40 -200 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 80 -40 -200 0 1 0 0 0 1 1 0 0 64179.dat
+1 0 -70 -20 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -20 -160 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Retain the pivot. Thread the top tie across the front of the open cover. Check that the grey roller remains visible.
+1 71 -100 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 100 20 -160 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 0 -100 -240 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 -100 -100 -240 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 100 -100 -240 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Seat the EV3 on the two exposed blue tips with the numbered sockets towards the switch.
+1 15 -140 0 100 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 // Fit two 9L legs through holes 2 and 4 from the top. Trace the return from finger to rocker with both leads disconnected.
+1 0 -230 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 40 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 40 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -240 60 20 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 -240 60 180 0 1 0 0 0 1 1 0 0 40490.dat

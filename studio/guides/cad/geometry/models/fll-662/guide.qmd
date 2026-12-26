@@ -1,0 +1,595 @@
+---
+pagetitle: "Iftx · Open rocker · 662"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}body{font:17px/1.42 system-ui,sans-serif;color:#172e42;background:#f1f4f5;margin:0}
+main{max-width:1240px;margin:auto;padding:clamp(14px,3vw,38px)}
+header,nav,footer,.views{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}h1{font-size:clamp(1.4rem,3.5vw,2.3rem);margin:0;letter-spacing:-.04em}
+small{font-size:14px}button,select{min-height:46px;border:1px solid #c8d1d6;border-radius:7px;background:white;color:inherit;font:inherit;padding:7px 13px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button[aria-pressed=true],#next{background:#11576b;color:white}
+nav{margin:1em 0}#jump{flex:1;min-width:130px}progress{display:block;width:100%;height:7px;accent-color:#127769}
+article{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);background:white;margin-top:14px;border-radius:14px;overflow:hidden}
+figure{margin:0;text-align:center;padding:14px;align-self:center}img{width:100%;height:clamp(260px,53vh,650px);object-fit:contain}
+.views{justify-content:center}aside{padding:clamp(16px,2vw,32px);background:#fafbf9;border-left:1px solid #e1e8e6}
+strong{letter-spacing:.04em;color:#975211}p{font-size:1.13rem}ul{list-style:none;padding:0;margin:0}li{display:flex;gap:9px;padding:7px 0;border-top:1px solid #dbe4e6;align-items:baseline}
+li b{white-space:nowrap;color:#11576b}code{font-size:14px}li span{font-size:15px;overflow-wrap:anywhere}
+footer{margin-top:16px;font-size:14px}a{color:#11576b}
+@media (max-aspect-ratio:1/1),(max-width:780px){article{display:block}img{height:41vh}aside{border:0}p{margin:8px 0}main{padding:15px}nav{margin:10px 0}}
+</style>
+<main>
+<header><h1>Iftx · Open rocker · 662</h1><select id="locale" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank"><img id="plate" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><strong></strong><p id="caption"></p><h3></h3><ul></ul></aside>
+</article>
+<footer><span><a href="https://www.fllcasts.com/materials/662-iftx-a-useless-machine-built-from-lego-mindstorms-ev3">FLLCasts · fll-662</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md">BOM</a> · <a href="SOURCES.md">Fit</a></span><span>ev3-rbf · <a href="credits.json">LDraw.org · CC BY 2.0 / 4.0</a></span></footer>
+</main>
+<script id="manual" type="application/json">[
+ [
+  [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Überblick"
+  ],
+  [
+   "Front",
+   "Foran",
+   "Спереди",
+   "Vorne"
+  ],
+  [
+   "Back",
+   "Bak",
+   "Сзади",
+   "Hinten"
+  ],
+  [
+   "Underside",
+   "Underside",
+   "Снизу",
+   "Unterseite"
+  ],
+  [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  [
+   "Parts",
+   "Deler",
+   "Детали",
+   "Teile"
+  ],
+  [
+   "Next",
+   "Neste",
+   "Далее",
+   "Weiter"
+  ],
+  [
+   "Previous",
+   "Forrige",
+   "Назад",
+   "Zurück"
+  ],
+  [
+   "Unpowered proposal",
+   "Forslag uten strøm",
+   "Проект без питания",
+   "Entwurf ohne Strom"
+  ],
+  [
+   "Full view",
+   "Helhet",
+   "Общий вид",
+   "Gesamtbild"
+  ]
+ ],
+ [
+  {
+   "text": [
+    "Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.",
+    "Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.",
+    "Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.",
+    "Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest."
+   ],
+   "images": [
+    [
+     "cover.png",
+     0
+    ],
+    [
+     "front.png",
+     1
+    ],
+    [
+     "back.png",
+     2
+    ],
+    [
+     "underside.png",
+     3
+    ]
+   ],
+   "tray": []
+  },
+  {
+   "text": [
+    "Point the hub forward. Insert the short ends in the left rear flange and slip a black spacer over the pair.",
+    "Vend navet frem. Stikk kortendene i venstre flens bak og tre på en svart avstandsbjelke.",
+    "Направьте ступицу вперёд. Вставьте короткие концы в левый задний фланец и наденьте чёрную проставку.",
+    "Nabe nach vorn. Stecke die kurzen Enden hinten links in den Flansch und schiebe den schwarzen Abstandhalter auf."
+   ],
+   "images": [
+    [
+     "steps/01.png",
+     10
+    ],
+    [
+     "steps/01-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95658",
+     "White",
+     "Electric Mindstorms EV3 Large Motor"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     1,
+     "32523",
+     "Black",
+     "Technic Beam 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Sandwich the narrow rib between two 13L rails. Put blue pins in the first and third holes from the back.",
+    "Sett den smale ribben mellom to 13L-skinner. Plasser blå pinner i første og tredje hull bakfra.",
+    "Охватите узкое ребро двумя балками 13L. Синие штифты поставьте в первое и третье отверстия сзади.",
+    "Lege den schmalen Steg zwischen zwei 13L-Träger. Blau sitzt im ersten und dritten Loch von hinten."
+   ],
+   "images": [
+    [
+     "steps/02.png",
+     10
+    ],
+    [
+     "steps/02-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Press each 7L finger rail onto two pins beside the hub cross. Leave the front ends level.",
+    "Trykk hver 7L-bjelke på to pinner ved navkrysset. Hold fronten vannrett.",
+    "Поставьте балки 7L на два штифта по бокам от креста ступицы. Выровняйте концы.",
+    "Befestige jeden 7L-Arm mit zwei Stiften am Nabenkreuz. Halte die Spitzen waagerecht."
+   ],
+   "images": [
+    [
+     "steps/03.png",
+     10
+    ],
+    [
+     "steps/03-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ],
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Pass a 7L axle through the finger tips and three grey roller bushes. Retain it with bushes on both sides.",
+    "Tre en 7L-aksel gjennom fingertuppene og tre grå bøssinger. Lås med bøssinger på begge sider.",
+    "Пропустите ось 7L через концы рычагов и три серые втулки. Закрепите втулками с обеих сторон.",
+    "Führe eine 7L-Achse durch die Spitzen und drei graue Buchsen. Sichere sie beidseits mit Buchsen."
+   ],
+   "images": [
+    [
+     "steps/04.png",
+     10
+    ],
+    [
+     "steps/04-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "44294",
+     "Light Bluish Grey",
+     "Technic Axle 7"
+    ],
+    [
+     5,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Build the switch stand separately. Point the button up and the short legs forward. The socket points down. Leave it unplugged on a flat table. For cable space, bridge a gap with both feet supported.",
+    "Bygg bryterstativet separat. Rett knappen opp og de korte beina frem. Kontakten vender ned. La kabelen være frakoblet på flatt bord. Gi kabelen plass i en åpning med støtte under begge føttene.",
+    "Соберите стойку отдельно. Направьте кнопку вверх, короткие плечи вперёд. Разъём направлен вниз. На ровном столе кабель не подключайте. Для кабеля оставьте зазор, подперев обе ножки.",
+    "Baue den Schalterständer separat. Der Taster zeigt nach oben, die kurzen Schenkel nach vorn. Die Buchse zeigt nach unten. Auf einer ebenen Platte bleibt sie frei von Kabeln. Lasse für das Kabel eine Lücke und stütze beide Füße ab."
+   ],
+   "images": [
+    [
+     "steps/05.png",
+     10
+    ],
+    [
+     "steps/05-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95648",
+     "White",
+     "Electric Mindstorms EV3 Touch Sensor"
+    ],
+    [
+     2,
+     "32526",
+     "Light Bluish Grey",
+     "Technic Beam 3 x 5 Bent 90"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Lock the cross with a 3L axle. Fit the blue pin one hole above it.",
+    "Lås krysset med en 3L-aksel. Sett den blå pinnen ett hull høyere.",
+    "Вставьте ось 3L в крест. Синий штифт ставится на одно отверстие выше.",
+    "Stecke eine 3L-Achse ins Kreuz. Setze Blau ein Loch darüber."
+   ],
+   "images": [
+    [
+     "steps/06.png",
+     10
+    ],
+    [
+     "steps/06-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "4519",
+     "Light Bluish Grey",
+     "Technic Axle 3"
+    ],
+    [
+     1,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Connect the stand to both 11L extensions at holes 1 and 3 from the front. Overlap the main rails by four holes.",
+    "Fest stativet til begge 11L-forlengere i hull 1 og 3 forfra. La fire hull overlappe hovedskinnene.",
+    "Соедините стойку с удлинителями 11L через отверстия 1 и 3 спереди. Перекройте основные балки на четыре отверстия.",
+    "Verbinde den Ständer mit beiden 11L-Verlängerungen an Loch 1 und 3 von vorn. Überlappe die Hauptträger um vier Löcher."
+   ],
+   "images": [
+    [
+     "steps/07.png",
+     10
+    ],
+    [
+     "steps/07-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32525",
+     "Light Bluish Grey",
+     "Technic Beam 11"
+    ],
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Turn the short legs towards the motor. Tie all three layers together at the elbows and tips.",
+    "Vend de korte beina mot motoren. Lås alle tre lag ved vinklene og endene.",
+    "Поверните короткие плечи к мотору. Соедините три слоя на сгибах и концах.",
+    "Drehe die kurzen Schenkel zum Motor. Verbinde alle drei Lagen am Knick und an den Spitzen."
+   ],
+   "images": [
+    [
+     "steps/08.png",
+     10
+    ],
+    [
+     "steps/08-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32526",
+     "White",
+     "Technic Beam 3 x 5 Bent 90"
+    ],
+    [
+     4,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Centre a 7L rocker under the grey roller. Its front tip sits above the button. Line up two spacers on each side.",
+    "Sentrer en 7L-vippe under den grå rullen. Fremre ende ligger over knappen. Rett inn to bøssinger på hver side.",
+    "Выровняйте качалку 7L под серым роликом. Передний конец над кнопкой. Совместите по две втулки по бокам.",
+    "Zentriere eine 7L-Wippe unter der grauen Rolle. Die vordere Spitze liegt über dem Taster. Richte je zwei Buchsen aus."
+   ],
+   "images": [
+    [
+     "steps/09.png",
+     10
+    ],
+    [
+     "steps/09-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ],
+    [
+     4,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Thread a 12L pivot through the loose spacers. Slide the two open guards on from the sides and pin their rear edges.",
+    "Tre en 12L-aksel gjennom bøssingene. Skyv de åpne vernene inn fra sidene og fest bakkantene.",
+    "Проведите ось 12L через втулки. Наденьте открытые ограждения с боков и зафиксируйте задние края.",
+    "Fädle die 12L-Achse durch die Buchsen. Schiebe die offenen Schutzrahmen seitlich auf und stecke die hinteren Kanten fest."
+   ],
+   "images": [
+    [
+     "steps/10.png",
+     10
+    ],
+    [
+     "steps/10-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "3708",
+     "Black",
+     "Technic Axle 12"
+    ],
+    [
+     2,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ],
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Retain the pivot. Thread the top tie across the front of the open cover. Check that the grey roller remains visible.",
+    "Sikre akselen. Tre toppstaget gjennom fronten av det åpne dekselet. Sjekk at den grå rullen er synlig.",
+    "Закрепите ось. Вставьте верхнюю стяжку спереди открытого кожуха. Серая втулка должна оставаться видимой.",
+    "Sichere die Achse. Schiebe die obere Strebe vorn durch die offene Abdeckung. Die graue Rolle bleibt sichtbar."
+   ],
+   "images": [
+    [
+     "steps/11.png",
+     10
+    ],
+    [
+     "steps/11-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ],
+    [
+     1,
+     "3708",
+     "Black",
+     "Technic Axle 12"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat the EV3 on the two exposed blue tips with the numbered sockets towards the switch.",
+    "Fest EV3 på de to blå tappene med tallportene mot bryteren.",
+    "Наденьте EV3 на синие концы, направив порты с цифрами к переключателю.",
+    "Setze den EV3 auf die beiden blauen Enden. Die nummerierten Buchsen zeigen zum Schalter."
+   ],
+   "images": [
+    [
+     "steps/12.png",
+     10
+    ],
+    [
+     "steps/12-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95646c01",
+     "White",
+     "Electric Mindstorms EV3 with Rechargeable Battery"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit two 9L legs through holes 2 and 4 from the top. Trace the return from finger to rocker with both leads disconnected.",
+    "Fest to 9L-bein i hull 2 og 4 ovenfra. Følg returen fra finger til vippe med begge kabler frakoblet.",
+    "Закрепите ножки 9L через отверстия 2 и 4 сверху. Проследите возврат от пальца к качалке при отключённых кабелях.",
+    "Befestige zwei 9L-Beine an Loch 2 und 4 von oben. Verfolge die Rückstellung vom Finger zur Wippe bei abgezogenen Kabeln."
+   ],
+   "images": [
+    [
+     "steps/13.png",
+     10
+    ],
+    [
+     "steps/13-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "40490",
+     "Light Bluish Grey",
+     "Technic Beam 9"
+    ]
+   ]
+  }
+ ]
+]</script>
+<script>
+(()=>{
+const q=s=>document.querySelector(s), [labels,stages]=JSON.parse(q('#manual').textContent);
+const lang=q('#locale'),jump=q('#jump'),img=q('#plate'),last=stages.length-1;
+let pos=0,view=0;
+function draw(){
+ const l=lang.selectedIndex,t=i=>labels[i][l],s=stages[pos];
+ document.documentElement.lang=lang.value;
+ q('strong').textContent=t(9);
+ q('#caption').textContent=s.text[l];
+ q('#prev').textContent='← '+t(8);q('#prev').disabled=!pos;
+ q('#next').textContent=t(7)+' →';q('#next').disabled=pos===last;
+ jump.replaceChildren(...stages.map((_,i)=>new Option(i?t(4)+' '+i+' / '+last:t(0),i)));
+ jump.selectedIndex=pos;
+ q('progress').max=last;q('progress').value=pos;
+ const v=q('.views');v.replaceChildren();
+ s.images.forEach(([file,k],i)=>{
+   const b=document.createElement('button');b.textContent=t(k);b.setAttribute('aria-pressed',i===view);
+   b.onclick=()=>{view=i;draw()};v.append(b);
+ });
+ const [file,k]=s.images[view];img.alt=jump.selectedOptions[0].text+' · '+t(k);q('#zoom').href=img.src=file;
+ q('h3').textContent=pos?t(6)+' · '+s.tray.reduce((sum,row)=>sum+row[0],0):'';
+ q('ul').replaceChildren(...s.tray.map(([n,p,c,name])=>{
+   const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('span');
+   b.textContent=n+' ×';a.textContent=p+' · '+c+' · '+name;li.append(b,a);return li;
+ }));
+}
+function go(n){if(n>=0&&n<=last){pos=n;view=0;draw()}}
+lang.onchange=draw;jump.onchange=()=>go(jump.selectedIndex);
+q('#prev').onclick=()=>go(pos-1);q('#next').onclick=()=>go(pos+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowLeft')go(pos-1);if(e.key==='ArrowRight')go(pos+1)});
+draw();
+})();
+</script>
+```
