@@ -1,0 +1,68 @@
+0 Short Reach · Cup lift · 976
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/976-cup-up-and-away-lego-mindstorms-cup-lifting-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Set the large motor upside down with its red hub at the front. Leave the brick aside.
+1 15 160 0 -100 1 0 0 0 -1 0 0 0 -1 95658.dat
+0 STEP
+0 // Put two black pins in the inner rear flange. Fit holes 2 and 4 of a grey 5L beam.
+1 0 130 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 120 0 60 0 1 0 1 0 0 0 0 -1 32316.dat
+0 STEP
+0 // Join the second 5L beam at holes 1, 3 and 5. Leave two pins facing the brick in the gaps.
+1 0 110 0 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 100 0 60 0 1 0 1 0 0 0 0 -1 32316.dat
+1 0 90 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Put a black pin on either side of the cross on each red disc. Leave the centre free.
+1 0 130 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 0 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 190 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit two grey 13L arms over both pin pairs. Count holes 1 and 3 from the motor end.
+1 71 120 0 -200 0 1 0 1 0 0 0 0 -1 41239.dat
+1 71 200 0 -200 0 1 0 1 0 0 0 0 -1 41239.dat
+0 STEP
+0 // Centre a 7L axle in the front hole of the lower row. Slide one bush against each side of the lug.
+1 71 160 60 -60 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 140 60 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 60 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Slide hole 2 of each lower arm onto the shaft. Add outer bushes without squeezing the arms.
+1 71 120 60 -160 0 1 0 1 0 0 0 0 -1 41239.dat
+1 71 200 60 -160 0 1 0 1 0 0 0 0 -1 41239.dat
+1 71 100 60 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 220 60 -60 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Press the EV3 onto the two exposed pins with numbered ports towards the arms. Keep the cable loose and disconnected.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646c01.dat
+0 STEP
+0 // Build the carrier separately. Space two 7L beams four pitches apart. Centre long blue pins at holes 1, 5 and 6 from the cup end.
+1 71 160 -20 -360 0 1 0 1 0 0 0 0 -1 32524.dat
+1 71 160 60 -360 0 1 0 1 0 0 0 0 -1 32524.dat
+1 1 160 -20 -420 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 160 -20 -340 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 160 -20 -320 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 160 60 -420 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 160 60 -340 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 160 60 -320 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide a 5 × 7 frame on each side at holes 1 and 5. These two upright frames represent the decorative cup.
+1 71 140 0 -380 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 180 0 -380 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Press two L beams onto the remaining tips. Point their short legs back along the lower arms.
+1 71 140 -20 -320 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 180 -20 -320 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // Nest the carrier between the arms. Fit four smooth pins from outside at the tips. Check the cup stays vertical in the drawing. No power, real cup or liquid.
+1 71 130 0 -320 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 130 60 -280 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 190 0 -320 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 190 60 -280 1 0 0 0 1 0 0 0 1 3673.dat
