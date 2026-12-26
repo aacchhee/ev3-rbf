@@ -19,8 +19,8 @@ const editorFrame=document.getElementById('studioFrame'),guideFrame=document.get
 const labels={
   en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Manuals and redraws based on'],
   nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Byggeveiledninger og nye tegninger basert på'],
-  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
-  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
+  ru:['Инструкции','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
+  de:['Anleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
 };
 const loading={
   en:['Loading the editor…','The editor could not load. Check the internet connection.','Reload Brick Studio'],
@@ -32,7 +32,7 @@ const siteState=document.getElementById('siteState');
 siteState.lastChild.onclick=()=>location.reload();
 let heard=false;
 function showState({text,failed,ready,reload}) {
-  siteState.firstChild.textContent=text;
+  siteState.firstChild.textContent=siteState.title=text;
   siteState.className=failed ? 'failed' : ready ? 'ready' : '';
   siteState.hidden=!text;
   siteState.lastChild.hidden=!failed;

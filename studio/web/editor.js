@@ -49,7 +49,7 @@ function status(message, error=false, good=false) {
 }
 // One lamp with words: what is loading, or what went wrong and what to do.
 // Inside the website it stands in the site's own bar, beside the guides.
-let runtime = {key:'loadingPython'}, slow, leave;
+let runtime = {key:'loadingPython'}, slow;
 function showRuntime() {
   const {key,detail} = runtime, failed = Boolean(key && !/^(loading|slow|loaded)/.test(key));
   const text = key ? t(key) : '', el = $('runtime');
@@ -62,11 +62,9 @@ function showRuntime() {
 }
 function setRuntime(key,detail) {
   clearTimeout(slow);
-  clearTimeout(leave);
   runtime = {key,detail};
   showRuntime();
   if (key?.startsWith('loading')) slow = setTimeout(() => setRuntime('slowLoad'),12000);
-  if (key === 'loaded') leave = setTimeout(() => setRuntime(null),2500);
 }
 function active() {
   if (python) editor.checkWorkspace();

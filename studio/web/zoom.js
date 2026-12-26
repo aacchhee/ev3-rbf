@@ -8,7 +8,7 @@ function installZoom(editor) {
   const android = Boolean(window.mobile);
   root.classList.toggle('android-app',android);
   const tools = $('tools'), appZoom = $('scale').parentElement;
-  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample'), tryout = $('tryout');
+  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample');
   let codeZoom = 1;
   const listeners = new AbortController();
   function menu(open) {
@@ -58,6 +58,16 @@ function installZoom(editor) {
       editor.resize();
     }
   }
+  // One row holds all of it. Words give way to symbols only when they do not fit.
+  function fitBar(narrow) {
+    const bar = document.querySelector('header');
+    const steps = ['quiet','short','symbols','tight'];
+    root.classList.remove(...steps);
+    for (const step of steps) if (narrow && bar.scrollWidth > bar.clientWidth) root.classList.add(step);
+  }
+  // The battery, a stop button or another language changes how much room the buttons need.
+  const fitting = new ResizeObserver(() => fitBar(root.classList.contains('narrow')));
+  for (const id of ['robot','runtime']) fitting.observe($(id));
   function layout() {
     // The virtual brick stands beside the code wherever both fit. Elsewhere a simulation opens it.
     const drawer = innerWidth/scale < 900;
@@ -78,14 +88,10 @@ function installZoom(editor) {
       lesson.append(sample);
       menu(false);
     }
-    // Checking and simulating stay in view on every screen. A low one has no height for a second row.
-    const low = narrow && innerHeight/scale < 450 && innerWidth/scale >= 600;
-    if (low) $('robot').before(tryout);
-    else if (tryout.parentNode !== lesson) lesson.querySelector('.spacer').after(tryout);
-    lesson.hidden = low;
-    root.classList.toggle('low',low);
+    lesson.hidden = narrow;
     root.classList.add('laid');
     root.classList.toggle('tiny',tiny);
+    fitBar(narrow);
     if (!$('canvas').hidden) {
       editor.resize();
       sizeDrawer();

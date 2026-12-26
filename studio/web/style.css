@@ -96,11 +96,12 @@ header svg { flex-shrink:0 }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
 .narrow header strong,.narrow header>svg,.narrow header .spacer { display:none }
-.narrow header { position:relative; padding:5px 8px; flex-wrap:wrap; max-height:50dvh }
-.narrow :is(header,#robot)>button { flex:none; max-width:100%; white-space:normal }
+.narrow header { position:relative; padding:6px 8px; gap:7px }
+.narrow :is(header,#robot)>button { flex:none }
 #lesson[hidden],.narrow #lesson .spacer { display:none }
 .narrow #lesson { padding:5px 8px }
 @media(max-width:899px) { :root:not(.laid) :is(aside,#lesson) { display:none } }
+@media(max-width:700px) { :root:not(.laid) header button span:not(#brickGauge) { display:none } }
 #blockZoom { display:flex; gap:3px }
 #fit svg { display:block; margin:auto }
 .narrow .history { top:4px; right:24px }
@@ -110,9 +111,7 @@ header svg { flex-shrink:0 }
 .tiny aside .title .badge { display:none }
 .tiny aside #close { position:sticky; top:0; margin-left:auto }
 .tiny .history { top:auto; bottom:24px; right:88px }
-.tiny header { gap:4px }
-.android-compact header { flex-wrap:nowrap; max-height:none }
-.android-compact :is(header,#robot)>button { white-space:nowrap }
+.tiny header { gap:5px; padding-inline:6px }
 .android-compact.tiny :is(header,#robot)>button { padding-inline:7px }
 .tiny header { scrollbar-width:thin }
 .tiny #code { white-space:pre-wrap; overflow-wrap:anywhere; padding:10px }
@@ -125,11 +124,12 @@ footer { max-height:calc(20vh / var(--size)) }
 #runtime.ready { color:#8be6cf } #runtime.ready::before { background:#8be6cf }
 #runtime.failed { color:#ffcfbf } #runtime.failed::before { background:#ff8d6b }
 #runtime:empty,.embedded #runtime { display:none }
-.narrow #runtime { position:absolute; top:100%; left:0; right:0; z-index:130; padding:8px 14px; background:#22345a }
-#play,#connect { min-height:46px; font-size:15px; font-weight:650; padding:6px 13px }
-#play { padding-inline:20px; font-size:16px; font-weight:700 }
-.tiny #play span { display:none }
-.tiny #play::after { content:' EV3' }
+#runtime { flex:none; white-space:nowrap }
+/* The light keeps its place. Without room for words it stands alone, and only a failure spells itself out. */
+.quiet #runtime { font-size:0; gap:0 }
+.narrow #runtime.failed { position:absolute; top:100%; left:0; right:0; z-index:130; padding:8px 14px; font-size:14px; gap:8px; white-space:normal; background:#22345a }
+#play,#connect { font-size:15px; font-weight:650; padding:4px 13px }
+#play { padding-inline:18px; font-size:16px; font-weight:700 }
 #robotGroup span { margin-left:4px }
 #connecting { width:29rem; max-height:calc(92dvh / var(--size)); color:var(--ink); line-height:1.5; overflow:auto }
 #connecting h2 { margin:0 }
@@ -201,7 +201,11 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #menu { background:#22345a; border-color:transparent }
 #menu:hover,.expanded #menu { background:#33486f }
 #menu b { font-size:18px; line-height:1 }
-#robot { display:flex; align-items:center; gap:6px; padding:4px; border-radius:12px; background:#34518a }
+/* Every button in the top bar has the height of the menu. */
+:root { --bar:40px }
+@media(pointer:coarse) { :root { --bar:44px } }
+header button { min-height:var(--bar) }
+#robot { display:flex; align-items:center; gap:6px }
 #connect { background:#223a68; border-color:#5270a8 }
 #connect:hover { background:#1a2d52 }
 #dock { position:relative; z-index:130; height:0; flex-shrink:0 }
@@ -224,18 +228,17 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #tools .scale button { min-height:42px }
 #tools #sample,#tools #language { flex:1 1 9rem; min-width:0; max-width:100% }
 .tiny #tools { width:100%; border-radius:0 0 14px 14px }
-.narrow #robot { min-width:0; margin-left:auto; flex-wrap:wrap; justify-content:flex-end }
-.android-compact #robot { flex-wrap:nowrap }
-.tiny #robot { gap:4px; padding:3px }
+.narrow #robot { flex:none; margin-left:auto }
+.tiny #robot { gap:4px }
 .tiny #connect { padding-inline:6px }
 .tiny #connect.connected svg { display:none }
-.tiny #menu { width:44px; padding:0 }
-.tiny #menu span { display:none }
-.tiny #menu b { font-size:21px }
-#blockZoom { gap:0; padding:4px; border-radius:12px; background:#22345a }
-#blockZoom button { min-width:44px; min-height:44px; padding:0; border:0; background:none; font-size:20px }
+.short #menu { width:var(--bar); padding:0 }
+.short #menu span { display:none }
+.short #menu b { font-size:21px }
+#blockZoom { gap:0; flex:none; border-radius:9px; background:#22345a }
+#blockZoom button { min-width:40px; padding:0; border:0; background:none; font-size:20px }
 #blockZoom button:hover { background:#33486f }
-.tiny #blockZoom { padding:3px 0 }
+.tiny #blockZoom button { min-width:34px }
 .scale b { padding-left:11px; font-size:15px }
 /* Files come first, as in other apps. */
 #lesson #files { padding-right:11px; margin-right:4px; border-right:1px solid var(--line) }
@@ -255,15 +258,18 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #mismatch button { white-space:normal; min-height:44px }
 #mismatch #mismatchStay { background:var(--accent); border-color:var(--accent); color:white }
 #canvas .loose>.blocklyPath { stroke:#c8321f; stroke-width:4px; stroke-dasharray:8 5 }
-/* Checking and simulating stay in view, but quieter than the robot. */
-#tryout { display:flex; flex:none; gap:7px }
-#tryout button { color:var(--accent); border-color:#dad5fa }
-header #tryout button { min-height:46px; color:#e9edf6; background:#22345a; border-color:#5270a8 }
-header #tryout button:hover { background:#33486f }
-#lesson #sample { width:13.5rem }
-#tryout #simulate.stop { background:#ffcfbf; color:#711e14 }
-.tiny #tryout { flex:1 } .tiny #tryout button { flex:1 1 auto; padding-inline:6px }
-@media(max-width:899px) { .low #tryout span { display:none } .low #tryout button { min-width:46px; padding:0 } }
+/* Yellow checks, mint runs on the robot. Simulating is the usual blue. */
+#compile { color:#3d2c00; background:#ffd97a; border-color:transparent }
+#compile:hover { background:#ffe6a6 }
+#simulate { color:#e9edf6; background:#223a68; border-color:#5270a8 }
+#simulate:hover { background:#33486f }
+#lesson #sample { field-sizing:content; max-width:13rem }
+#simulate.stop { background:#ffcfbf; color:#711e14 }
+.short #play span,.symbols #simulate span,.symbols #compile span { display:none }
+.short #play::after { content:attr(data-short) }
+.short :is(#simulate,#compile,#play) { padding-inline:11px }
+.symbols :is(#simulate,#compile) { width:var(--bar); padding:0; font-size:17px }
+.tight #fit { display:none }
 footer.good { color:#0d5a48; background:#e0f6ef }
 /* The site has its own title bar. Keep a single brand above the editor. */
 .embedded header>svg,.embedded header strong { display:none }

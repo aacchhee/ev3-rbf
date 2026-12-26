@@ -124,7 +124,8 @@ let browser, page, file;
   assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
   await page.click('#fewer');
   assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'36px');
-  await page.click('#fit');
+  // The fit button makes way on a bar this small.
+  await page.click('#more');
   assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
   await click('simulate');
   assert.match(await page.textContent('#events'),/523 Hz/);

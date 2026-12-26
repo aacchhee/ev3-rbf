@@ -37,6 +37,7 @@
     </div>
     <span class="spacer"></span>
     <div id="robot">
+      <button id="simulate" aria-label="Simulate" disabled><b aria-hidden="true">▷</b> <span>Simulate</span></button>
       <button id="connect" aria-label="Connect EV3" title="Connect EV3">
         <svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
           <rect x="3" y="2" width="16" height="22" rx="3"/><path d="M6.5 6h9v6h-9z"/>
@@ -45,6 +46,7 @@
         </svg>
         <span id="brickGauge"></span>
       </button>
+      <button id="compile" disabled><b aria-hidden="true">✓</b> <span>Check</span></button>
       <button id="play" class="go" disabled>▶ <span>Run on robot</span></button>
     </div>
   </header>
@@ -84,10 +86,6 @@
       </div>
     </div>
     <div class="spacer"></div>
-    <div id="tryout">
-      <button id="compile" disabled><b aria-hidden="true">✓</b> <span>Check program</span></button>
-      <button id="simulate" aria-label="Run simulation" disabled><b aria-hidden="true">▷</b> <span>Run simulation</span></button>
-    </div>
     <select id="sample" aria-label="Try an example">
       <option value="">Try an example</option>
       <optgroup label="Ready-made programs">

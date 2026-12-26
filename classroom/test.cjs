@@ -169,10 +169,11 @@ async function checkFirstMobileConnection(browser,root) {
     await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
     await page.waitForFunction(()=>crossOriginIsolated,null,{timeout:60000});
     const editor=page.frameLocator('#studioFrame');
-    // One lamp beside the guides names what is loading, then leaves.
+    // One lamp beside the guides names what is loading, then stays and turns green.
     const lamp=page.locator('.nav-tabs #siteState');
     await editor.locator('#play:enabled').waitFor();
-    await lamp.waitFor({state:'hidden'});
+    await page.locator('#siteState.ready').waitFor();
+    assert.equal(await lamp.isVisible(),true);
     const app=page.frames().find(f=>f.url().includes('editor/index.html'));
     const click=async id=>{
       if (!await editor.locator('#'+id).isVisible()) await editor.locator('#menu').click();
@@ -279,7 +280,7 @@ async function checkFirstMobileConnection(browser,root) {
     });
     assert.ok(redoInset>=16,`Redo leaves ${redoInset}px for the scrollbar at 820×390`);
     await page.locator('#siteLanguage').selectOption('de');
-    await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
+    await page.locator('.nav-link').filter({hasText:'Anleitungen'}).click();
     await book.locator('#find').waitFor();
     assert.equal(await book.locator('header').isVisible(),false);
     assert.equal(await book.locator('#quick,#pack,#load').count(),0);
@@ -324,7 +325,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#back').click();
     await page.locator('.nav-tabs').waitFor();
     await editor.locator('#play').waitFor();
-    await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
+    await page.locator('.nav-link').filter({hasText:'Anleitungen'}).click();
     await book.locator('header #more').waitFor();
     await page.setViewportSize({width:768,height:1024});
     await book.locator('#more').click();

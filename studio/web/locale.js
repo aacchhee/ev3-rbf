@@ -35,7 +35,9 @@ function localize(id) {
   }
   for (const method of ['upload','play','direct']) $(method).title=t(method+'Hint');
   $('compile').title=t('compileHelp');
-  $('play').setAttribute('aria-label',t('play'));
+  // Small screens show short words or symbols. Screen readers always get the full ones.
+  $('play').dataset.short=t('playShort');
+  for (const id of ['play','compile']) $(id).setAttribute('aria-label',t(id));
   $('menu').title=$('menu').ariaLabel=t('menu');
   $('lesson').setAttribute('aria-label',t('tools'));
   $('tools').setAttribute('aria-label',t('menu'));
