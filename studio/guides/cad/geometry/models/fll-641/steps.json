@@ -1,0 +1,470 @@
+[
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Lay two grey frames flat, short ends touching. The right frame carries the hinge.",
+      "Legg to grå rammer flatt med kortsidene sammen. Høyre ramme bærer hengslet.",
+      "Положите две серые рамки встык короткими сторонами. Петля будет справа.",
+      "Lege zwei graue Rahmen mit den kurzen Seiten aneinander. Der rechte trägt das Scharnier."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "first": 1,
+    "last": 2
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Put black pins beside the seam at the rear. Bridge them with the 13L beam, leaving one extra hole at the left.",
+      "Sett svarte pinner bak ved skjøten. Fest en 13L-bjelke med ett ekstra hull til venstre.",
+      "Установите чёрные штифты сзади по сторонам стыка. Соедините балкой 13L с запасным отверстием слева.",
+      "Setze hinten neben der Fuge schwarze Stifte ein. Der 13L-Träger steht links um ein Loch über."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 3,
+    "last": 5
+  },
+  {
+    "eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "text": [
+      "Push four pins up from below. Centre the two long feet across the sill.",
+      "Trykk inn fire pinner nedenfra. Sentrer begge føttene på tvers av terskelen.",
+      "Вставьте снизу четыре штифта. Установите поперечные опоры по центру порога.",
+      "Stecke vier Stifte von unten ein. Zentriere die beiden Querfüße unter der Schwelle."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "detail_eye": [
+      -0.3,
+      1,
+      0.4
+    ],
+    "first": 6,
+    "last": 11
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Lay out two white posts. Overlap each end with a grey 7L strip, one hole beyond the white end.",
+      "Legg ut to hvite stolper. Legg en grå 7L-bjelke over hver ende med ett hull utenfor.",
+      "Положите две белые стойки. Накройте концы серыми балками 7L с выступом на одно отверстие.",
+      "Lege zwei weiße Pfosten aus. An jedem Ende steht ein grauer 7L-Träger um ein Loch über."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "first": 12,
+    "last": 17
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Lock each overlap twice. Pass the long blue pins through the bottom extensions and rail into the frames.",
+      "Lås hvert overlapp med to pinner. Før lange blå pinner gjennom nedre ender og skinnen inn i rammene.",
+      "Скрепите каждое перекрытие двумя штифтами. Проведите синие штифты через нижние концы и балку в рамки.",
+      "Sichere jede Überlappung zweimal. Schiebe lange blaue Stifte durch die unteren Enden und den Steg in die Rahmen."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "detail_eye": [
+      0.5,
+      0.2,
+      -1
+    ],
+    "first": 18,
+    "last": 27
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Stand the EV3 with its screen facing you. Put two pins low on each side, one hole apart.",
+      "Reis EV3 med skjermen mot deg. Sett to pinner nederst på hver side i nabohull.",
+      "Поставьте EV3 экраном к себе. Вставьте по два штифта в соседние нижние отверстия с боков.",
+      "Stelle den EV3 mit dem Display zu dir. Setze unten beidseits zwei Stifte in benachbarte Löcher."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "detail_eye": [
+      0.85,
+      -0.4,
+      1
+    ],
+    "first": 28,
+    "last": 32
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Fit both bent legs with their toes towards you. Align the feet with the sill supports.",
+      "Fest begge vinkelbeina med tærne mot deg. Rett inn føttene etter støttene under terskelen.",
+      "Наденьте изогнутые ножки носками к себе. Выровняйте их с опорами порога.",
+      "Setze die Winkelbeine mit den Spitzen zu dir auf. Richte sie an den Schwellenfüßen aus."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 33,
+    "last": 34
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Fit the cross blocks to the leg on blue axle pins. At the rear, join the inner leg to the left post with two short black bars. Use blue pins through three layers.",
+      "Fest kryssblokkene på blå akselpinner. Fest det innerste beinet til venstre stolpe bak med to svarte bjelker. Bruk blå pinner gjennom tre lag.",
+      "Установите соединители на синие полуоси. Сзади соедините внутреннюю ножку с левой стойкой двумя чёрными балками. Синие штифты проходят три слоя.",
+      "Stecke die Kreuzverbinder auf blaue Achsstifte. Verbinde hinten das innere Bein und den linken Pfosten mit zwei kurzen schwarzen Trägern. Blau geht durch drei Lagen."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 35,
+    "last": 44
+  },
+  {
+    "eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Pin the sensor arm to the left post. Pass a 5L shaft through the far end, with one bush behind.",
+      "Fest sensorarmen til venstre stolpe. Før en 5L-aksel gjennom den frie enden med en bøssing bak.",
+      "Закрепите кронштейн на левой стойке. На свободном конце пропустите ось 5L со втулкой сзади.",
+      "Stecke den Sensorarm links an. Führe eine 5L-Achse durch das freie Ende und sichere sie hinten mit einer Buchse."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 45,
+    "last": 49
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Slide two cross blocks on with round holes up. Add the front bush.",
+      "Skyv på to kryssblokker med runde hull øverst. Sett på den fremre bøssingen.",
+      "Наденьте два соединителя круглыми отверстиями вверх. Добавьте переднюю втулку.",
+      "Schiebe zwei Kreuzverbinder mit den runden Löchern nach oben auf. Setze vorne die Buchse ein."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "detail_eye": [
+      1,
+      -0.32,
+      -0.42
+    ],
+    "first": 50,
+    "last": 52
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Seat the blue axle end in the sensor cross and black pin in the front hole. Face the red button towards the leaf.",
+      "Sett den blå akselenden i krysset og svart pinne i fremste hull. Vend den røde knappen mot dørbladet.",
+      "Синий конец оси вставьте в крест датчика, чёрный штифт в переднее отверстие. Кнопку направьте к створке.",
+      "Setze das blaue Achsende ins Sensorkreuz und den schwarzen Stift ins vordere Loch. Der rote Taster zeigt zum Türblatt."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "detail_eye": [
+      0.6,
+      0.6,
+      1
+    ],
+    "first": 53,
+    "last": 55
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Build the leaf separately. Stack three open frames with their long sides horizontal.",
+      "Bygg dørbladet separat. Legg tre åpne rammer over hverandre med langsidene vannrett.",
+      "Отдельно соберите створку. Расположите три открытые рамки длинными сторонами горизонтально.",
+      "Baue das Türblatt separat. Lege drei offene Rahmen mit den langen Seiten waagerecht übereinander."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      55,
+      56,
+      57
+    ],
+    "detail_eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 56,
+    "last": 58
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Pin two white stiles across the frame corners. Leave the left corner above the middle opening for the handle.",
+      "Fest to hvite stolper over hjørnene. La venstre hjørne over midtåpningen stå ledig til håndtaket.",
+      "Соедините углы двумя белыми стойками. Оставьте левый угол над средним проёмом для ручки.",
+      "Verbinde die Ecken mit zwei weißen Leisten. Lass die linke Ecke über dem mittleren Fenster für den Griff frei."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "detail_eye": [
+      1,
+      -0.2,
+      0.5
+    ],
+    "first": 59,
+    "last": 71
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Fit the handle shaft. A yellow half bush behind the leaf meets the button. Fit a full and half bush in front.",
+      "Sett i håndtaksakselen. En gul halv bøssing bak møter knappen. Sett en hel og en halv bøssing foran.",
+      "Вставьте ось ручки. Сзади жёлтая полувтулка касается кнопки. Спереди поставьте втулку и полувтулку.",
+      "Setze die Griffachse ein. Hinten trifft eine gelbe Halbbuchse auf den Taster. Vorne sitzen eine ganze und eine halbe Buchse."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      52,
+      53,
+      54,
+      71,
+      72,
+      73,
+      74
+    ],
+    "detail_eye": [
+      -1,
+      -0.32,
+      -0.42
+    ],
+    "first": 72,
+    "last": 75
+  },
+  {
+    "eye": [
+      -0.35,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Seat the lower smooth hinge pin in the second vertical bore from the right. Match the top pin on the same axis.",
+      "Sett den glatte nedre hengselpinnen i andre loddrette hull fra høyre. Sett den øvre på samme akse.",
+      "Вставьте нижний гладкий штифт во второе вертикальное отверстие справа. Верхний установите на той же оси.",
+      "Setze den unteren glatten Stift ins zweite senkrechte Loch von rechts. Richte den oberen auf derselben Achse aus."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      0,
+      1,
+      55,
+      56,
+      57,
+      75,
+      76
+    ],
+    "detail_eye": [
+      0.74,
+      0.6,
+      -1
+    ],
+    "first": 76,
+    "last": 77
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Assemble the header like the sill with a 5L stop underneath, lower it over the hinge and fit both rear pins. The handle provides manual drive. Inspect gaps only, with power off.",
+      "Bygg overstykket som terskelen med en 5L-stopper under, senk det over hengslet og sett i bakpinnene. Håndtaket driver døren manuelt. Kontroller bare klaringen uten strøm.",
+      "Соберите верх как порог с упором 5L снизу, опустите на петлю и закрепите сзади. Привод ручной, за рукоятку. Без питания проверьте только зазоры.",
+      "Baue den Sturz wie die Schwelle mit 5L-Anschlag darunter, senke ihn über das Scharnier und stecke hinten beide Stifte ein. Der Griff dient als Handantrieb. Prüfe nur die Abstände, stromlos."
+    ],
+    "source": "Independent variant · FLLCasts challenge #641",
+    "focus": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "detail_eye": [
+      0.7,
+      -0.45,
+      -1
+    ],
+    "first": 78,
+    "last": 86
+  }
+]

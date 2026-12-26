@@ -1,0 +1,713 @@
+---
+pagetitle: "SecurityDoor · Three lights · 641"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}body{font:17px/1.42 system-ui,sans-serif;color:#172e42;background:#f1f4f5;margin:0}
+main{max-width:1240px;margin:auto;padding:clamp(14px,3vw,38px)}
+header,nav,footer,.views{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}h1{font-size:clamp(1.4rem,3.5vw,2.3rem);margin:0;letter-spacing:-.04em}
+small{font-size:14px}button,select{min-height:46px;border:1px solid #c8d1d6;border-radius:7px;background:white;color:inherit;font:inherit;padding:7px 13px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button[aria-pressed=true],#next{background:#11576b;color:white}
+nav{margin:1em 0}#jump{flex:1;min-width:130px}progress{display:block;width:100%;height:7px;accent-color:#127769}
+article{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);background:white;margin-top:14px;border-radius:14px;overflow:hidden}
+figure{margin:0;text-align:center;padding:14px;align-self:center}img{width:100%;height:clamp(260px,53vh,650px);object-fit:contain}
+.views{justify-content:center}aside{padding:clamp(16px,2vw,32px);background:#fafbf9;border-left:1px solid #e1e8e6}
+strong{letter-spacing:.04em;color:#975211}p{font-size:1.13rem}ul{list-style:none;padding:0;margin:0}li{display:flex;gap:9px;padding:7px 0;border-top:1px solid #dbe4e6;align-items:baseline}
+li b{white-space:nowrap;color:#11576b}code{font-size:14px}li span{font-size:15px;overflow-wrap:anywhere}
+footer{margin-top:16px;font-size:14px}a{color:#11576b}
+@media (max-aspect-ratio:1/1),(max-width:780px){article{display:block}img{height:41vh}aside{border:0}p{margin:8px 0}main{padding:15px}nav{margin:10px 0}}
+</style>
+<main>
+<header><h1>SecurityDoor · Three lights · 641</h1><select id="locale" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank"><img id="plate" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><strong></strong><p id="caption"></p><h3></h3><ul></ul></aside>
+</article>
+<footer><span><a href="https://www.fllcasts.com/materials/641-securitydoor-robot-door-built-with-lego-mindstorms-ev3">FLLCasts · fll-641</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md">BOM</a> · <a href="SOURCES.md">Fit</a></span><span>ev3-rbf · <a href="credits.json">LDraw.org · CC BY 2.0 / 4.0</a></span></footer>
+</main>
+<script id="manual" type="application/json">[
+ [
+  [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Überblick"
+  ],
+  [
+   "Front",
+   "Foran",
+   "Спереди",
+   "Vorne"
+  ],
+  [
+   "Back",
+   "Bak",
+   "Сзади",
+   "Hinten"
+  ],
+  [
+   "Underside",
+   "Underside",
+   "Снизу",
+   "Unterseite"
+  ],
+  [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  [
+   "Parts",
+   "Deler",
+   "Детали",
+   "Teile"
+  ],
+  [
+   "Next",
+   "Neste",
+   "Далее",
+   "Weiter"
+  ],
+  [
+   "Previous",
+   "Forrige",
+   "Назад",
+   "Zurück"
+  ],
+  [
+   "Unpowered proposal",
+   "Forslag uten strøm",
+   "Проект без питания",
+   "Entwurf ohne Strom"
+  ],
+  [
+   "Full view",
+   "Helhet",
+   "Общий вид",
+   "Gesamtbild"
+  ]
+ ],
+ [
+  {
+   "text": [
+    "Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.",
+    "Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.",
+    "Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.",
+    "Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest."
+   ],
+   "images": [
+    [
+     "cover.png",
+     0
+    ],
+    [
+     "front.png",
+     1
+    ],
+    [
+     "back.png",
+     2
+    ],
+    [
+     "underside.png",
+     3
+    ]
+   ],
+   "tray": []
+  },
+  {
+   "text": [
+    "Lay two grey frames flat, short ends touching. The right frame carries the hinge.",
+    "Legg to grå rammer flatt med kortsidene sammen. Høyre ramme bærer hengslet.",
+    "Положите две серые рамки встык короткими сторонами. Петля будет справа.",
+    "Lege zwei graue Rahmen mit den kurzen Seiten aneinander. Der rechte trägt das Scharnier."
+   ],
+   "images": [
+    [
+     "steps/01.png",
+     10
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Put black pins beside the seam at the rear. Bridge them with the 13L beam, leaving one extra hole at the left.",
+    "Sett svarte pinner bak ved skjøten. Fest en 13L-bjelke med ett ekstra hull til venstre.",
+    "Установите чёрные штифты сзади по сторонам стыка. Соедините балкой 13L с запасным отверстием слева.",
+    "Setze hinten neben der Fuge schwarze Stifte ein. Der 13L-Träger steht links um ein Loch über."
+   ],
+   "images": [
+    [
+     "steps/02.png",
+     10
+    ],
+    [
+     "steps/02-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     1,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Push four pins up from below. Centre the two long feet across the sill.",
+    "Trykk inn fire pinner nedenfra. Sentrer begge føttene på tvers av terskelen.",
+    "Вставьте снизу четыре штифта. Установите поперечные опоры по центру порога.",
+    "Stecke vier Stifte von unten ein. Zentriere die beiden Querfüße unter der Schwelle."
+   ],
+   "images": [
+    [
+     "steps/03.png",
+     10
+    ],
+    [
+     "steps/03-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Lay out two white posts. Overlap each end with a grey 7L strip, one hole beyond the white end.",
+    "Legg ut to hvite stolper. Legg en grå 7L-bjelke over hver ende med ett hull utenfor.",
+    "Положите две белые стойки. Накройте концы серыми балками 7L с выступом на одно отверстие.",
+    "Lege zwei weiße Pfosten aus. An jedem Ende steht ein grauer 7L-Träger um ein Loch über."
+   ],
+   "images": [
+    [
+     "steps/04.png",
+     10
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ],
+    [
+     4,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Lock each overlap twice. Pass the long blue pins through the bottom extensions and rail into the frames.",
+    "Lås hvert overlapp med to pinner. Før lange blå pinner gjennom nedre ender og skinnen inn i rammene.",
+    "Скрепите каждое перекрытие двумя штифтами. Проведите синие штифты через нижние концы и балку в рамки.",
+    "Sichere jede Überlappung zweimal. Schiebe lange blaue Stifte durch die unteren Enden und den Steg in die Rahmen."
+   ],
+   "images": [
+    [
+     "steps/05.png",
+     10
+    ],
+    [
+     "steps/05-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     8,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Stand the EV3 with its screen facing you. Put two pins low on each side, one hole apart.",
+    "Reis EV3 med skjermen mot deg. Sett to pinner nederst på hver side i nabohull.",
+    "Поставьте EV3 экраном к себе. Вставьте по два штифта в соседние нижние отверстия с боков.",
+    "Stelle den EV3 mit dem Display zu dir. Setze unten beidseits zwei Stifte in benachbarte Löcher."
+   ],
+   "images": [
+    [
+     "steps/06.png",
+     10
+    ],
+    [
+     "steps/06-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95646c01",
+     "White",
+     "Electric Mindstorms EV3 with Rechargeable Battery"
+    ],
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit both bent legs with their toes towards you. Align the feet with the sill supports.",
+    "Fest begge vinkelbeina med tærne mot deg. Rett inn føttene etter støttene under terskelen.",
+    "Наденьте изогнутые ножки носками к себе. Выровняйте их с опорами порога.",
+    "Setze die Winkelbeine mit den Spitzen zu dir auf. Richte sie an den Schwellenfüßen aus."
+   ],
+   "images": [
+    [
+     "steps/07.png",
+     10
+    ],
+    [
+     "steps/07-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32009",
+     "White",
+     "Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit the cross blocks to the leg on blue axle pins. At the rear, join the inner leg to the left post with two short black bars. Use blue pins through three layers.",
+    "Fest kryssblokkene på blå akselpinner. Fest det innerste beinet til venstre stolpe bak med to svarte bjelker. Bruk blå pinner gjennom tre lag.",
+    "Установите соединители на синие полуоси. Сзади соедините внутреннюю ножку с левой стойкой двумя чёрными балками. Синие штифты проходят три слоя.",
+    "Stecke die Kreuzverbinder auf blaue Achsstifte. Verbinde hinten das innere Bein und den linken Pfosten mit zwei kurzen schwarzen Trägern. Blau geht durch drei Lagen."
+   ],
+   "images": [
+    [
+     "steps/08.png",
+     10
+    ],
+    [
+     "steps/08-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "43093",
+     "Blue",
+     "Technic Axle Pin with Friction"
+    ],
+    [
+     2,
+     "6536",
+     "Light Bluish Grey",
+     "Technic Cross Block 1 x 2 (Axle/Pin)"
+    ],
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "32523",
+     "Black",
+     "Technic Beam 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Pin the sensor arm to the left post. Pass a 5L shaft through the far end, with one bush behind.",
+    "Fest sensorarmen til venstre stolpe. Før en 5L-aksel gjennom den frie enden med en bøssing bak.",
+    "Закрепите кронштейн на левой стойке. На свободном конце пропустите ось 5L со втулкой сзади.",
+    "Stecke den Sensorarm links an. Führe eine 5L-Achse durch das freie Ende und sichere sie hinten mit einer Buchse."
+   ],
+   "images": [
+    [
+     "steps/09.png",
+     10
+    ],
+    [
+     "steps/09-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     1,
+     "32526",
+     "Light Bluish Grey",
+     "Technic Beam 3 x 5 Bent 90"
+    ],
+    [
+     1,
+     "32073",
+     "Light Bluish Grey",
+     "Technic Axle 5"
+    ],
+    [
+     1,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Slide two cross blocks on with round holes up. Add the front bush.",
+    "Skyv på to kryssblokker med runde hull øverst. Sett på den fremre bøssingen.",
+    "Наденьте два соединителя круглыми отверстиями вверх. Добавьте переднюю втулку.",
+    "Schiebe zwei Kreuzverbinder mit den runden Löchern nach oben auf. Setze vorne die Buchse ein."
+   ],
+   "images": [
+    [
+     "steps/10.png",
+     10
+    ],
+    [
+     "steps/10-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6536",
+     "Light Bluish Grey",
+     "Technic Cross Block 1 x 2 (Axle/Pin)"
+    ],
+    [
+     1,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat the blue axle end in the sensor cross and black pin in the front hole. Face the red button towards the leaf.",
+    "Sett den blå akselenden i krysset og svart pinne i fremste hull. Vend den røde knappen mot dørbladet.",
+    "Синий конец оси вставьте в крест датчика, чёрный штифт в переднее отверстие. Кнопку направьте к створке.",
+    "Setze das blaue Achsende ins Sensorkreuz und den schwarzen Stift ins vordere Loch. Der rote Taster zeigt zum Türblatt."
+   ],
+   "images": [
+    [
+     "steps/11.png",
+     10
+    ],
+    [
+     "steps/11-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "43093",
+     "Blue",
+     "Technic Axle Pin with Friction"
+    ],
+    [
+     1,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     1,
+     "95648",
+     "White",
+     "Electric Mindstorms EV3 Touch Sensor"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Build the leaf separately. Stack three open frames with their long sides horizontal.",
+    "Bygg dørbladet separat. Legg tre åpne rammer over hverandre med langsidene vannrett.",
+    "Отдельно соберите створку. Расположите три открытые рамки длинными сторонами горизонтально.",
+    "Baue das Türblatt separat. Lege drei offene Rahmen mit den langen Seiten waagerecht übereinander."
+   ],
+   "images": [
+    [
+     "steps/12.png",
+     10
+    ],
+    [
+     "steps/12-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     3,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Pin two white stiles across the frame corners. Leave the left corner above the middle opening for the handle.",
+    "Fest to hvite stolper over hjørnene. La venstre hjørne over midtåpningen stå ledig til håndtaket.",
+    "Соедините углы двумя белыми стойками. Оставьте левый угол над средним проёмом для ручки.",
+    "Verbinde die Ecken mit zwei weißen Leisten. Lass die linke Ecke über dem mittleren Fenster für den Griff frei."
+   ],
+   "images": [
+    [
+     "steps/13.png",
+     10
+    ],
+    [
+     "steps/13-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     11,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit the handle shaft. A yellow half bush behind the leaf meets the button. Fit a full and half bush in front.",
+    "Sett i håndtaksakselen. En gul halv bøssing bak møter knappen. Sett en hel og en halv bøssing foran.",
+    "Вставьте ось ручки. Сзади жёлтая полувтулка касается кнопки. Спереди поставьте втулку и полувтулку.",
+    "Setze die Griffachse ein. Hinten trifft eine gelbe Halbbuchse auf den Taster. Vorne sitzen eine ganze und eine halbe Buchse."
+   ],
+   "images": [
+    [
+     "steps/14.png",
+     10
+    ],
+    [
+     "steps/14-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "3705",
+     "Black",
+     "Technic Axle 4"
+    ],
+    [
+     2,
+     "32123",
+     "Yellow",
+     "Moved to 32123a"
+    ],
+    [
+     1,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat the lower smooth hinge pin in the second vertical bore from the right. Match the top pin on the same axis.",
+    "Sett den glatte nedre hengselpinnen i andre loddrette hull fra høyre. Sett den øvre på samme akse.",
+    "Вставьте нижний гладкий штифт во второе вертикальное отверстие справа. Верхний установите на той же оси.",
+    "Setze den unteren glatten Stift ins zweite senkrechte Loch von rechts. Richte den oberen auf derselben Achse aus."
+   ],
+   "images": [
+    [
+     "steps/15.png",
+     10
+    ],
+    [
+     "steps/15-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "3673",
+     "Light Bluish Grey",
+     "Technic Pin"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Assemble the header like the sill with a 5L stop underneath, lower it over the hinge and fit both rear pins. The handle provides manual drive. Inspect gaps only, with power off.",
+    "Bygg overstykket som terskelen med en 5L-stopper under, senk det over hengslet og sett i bakpinnene. Håndtaket driver døren manuelt. Kontroller bare klaringen uten strøm.",
+    "Соберите верх как порог с упором 5L снизу, опустите на петлю и закрепите сзади. Привод ручной, за рукоятку. Без питания проверьте только зазоры.",
+    "Baue den Sturz wie die Schwelle mit 5L-Anschlag darunter, senke ihn über das Scharnier und stecke hinten beide Stifte ein. Der Griff dient als Handantrieb. Prüfe nur die Abstände, stromlos."
+   ],
+   "images": [
+    [
+     "steps/16.png",
+     10
+    ],
+    [
+     "steps/16-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ],
+    [
+     3,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     1,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ],
+    [
+     1,
+     "32316",
+     "Light Bluish Grey",
+     "Technic Beam 5"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ]
+   ]
+  }
+ ]
+]</script>
+<script>
+(()=>{
+const q=s=>document.querySelector(s), [labels,stages]=JSON.parse(q('#manual').textContent);
+const lang=q('#locale'),jump=q('#jump'),img=q('#plate'),last=stages.length-1;
+let pos=0,view=0;
+function draw(){
+ const l=lang.selectedIndex,t=i=>labels[i][l],s=stages[pos];
+ document.documentElement.lang=lang.value;
+ q('strong').textContent=t(9);
+ q('#caption').textContent=s.text[l];
+ q('#prev').textContent='← '+t(8);q('#prev').disabled=!pos;
+ q('#next').textContent=t(7)+' →';q('#next').disabled=pos===last;
+ jump.replaceChildren(...stages.map((_,i)=>new Option(i?t(4)+' '+i+' / '+last:t(0),i)));
+ jump.selectedIndex=pos;
+ q('progress').max=last;q('progress').value=pos;
+ const v=q('.views');v.replaceChildren();
+ s.images.forEach(([file,k],i)=>{
+   const b=document.createElement('button');b.textContent=t(k);b.setAttribute('aria-pressed',i===view);
+   b.onclick=()=>{view=i;draw()};v.append(b);
+ });
+ const [file,k]=s.images[view];img.alt=jump.selectedOptions[0].text+' · '+t(k);q('#zoom').href=img.src=file;
+ q('h3').textContent=pos?t(6)+' · '+s.tray.reduce((sum,row)=>sum+row[0],0):'';
+ q('ul').replaceChildren(...s.tray.map(([n,p,c,name])=>{
+   const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('span');
+   b.textContent=n+' ×';a.textContent=p+' · '+c+' · '+name;li.append(b,a);return li;
+ }));
+}
+function go(n){if(n>=0&&n<=last){pos=n;view=0;draw()}}
+lang.onchange=draw;jump.onchange=()=>go(jump.selectedIndex);
+q('#prev').onclick=()=>go(pos-1);q('#next').onclick=()=>go(pos+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowLeft')go(pos-1);if(e.key==='ArrowRight')go(pos+1)});
+draw();
+})();
+</script>
+```

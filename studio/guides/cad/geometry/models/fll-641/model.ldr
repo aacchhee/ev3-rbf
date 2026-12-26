@@ -1,0 +1,122 @@
+0 SecurityDoor · Three lights · 641
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/641-securitydoor-robot-door-built-with-lego-mindstorms-ev3
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Lay two grey frames flat, short ends touching. The right frame carries the hinge.
+1 71 40 -30 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 71 180 -30 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+0 STEP
+0 // Put black pins beside the seam at the rear. Bridge them with the 13L beam, leaving one extra hole at the left.
+1 0 80 -30 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -30 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 100 -30 -100 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Push four pins up from below. Centre the two long feet across the sill.
+1 0 20 -20 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 20 -20 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 240 -20 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 240 -20 0 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 20 -10 -40 1 0 0 0 1 0 0 0 1 41239.dat
+1 71 240 -10 -40 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Lay out two white posts. Overlap each end with a grey 7L strip, one hole beyond the white end.
+1 15 0 -190 -100 -1 0 0 0 0 1 0 1 0 32278.dat
+1 15 220 -190 -100 -1 0 0 0 0 1 0 1 0 32278.dat
+1 71 0 -90 -120 -1 0 0 0 0 1 0 1 0 32524.dat
+1 71 0 -290 -120 -1 0 0 0 0 1 0 1 0 32524.dat
+1 71 220 -90 -120 -1 0 0 0 0 1 0 1 0 32524.dat
+1 71 220 -290 -120 -1 0 0 0 0 1 0 1 0 32524.dat
+0 STEP
+0 // Lock each overlap twice. Pass the long blue pins through the bottom extensions and rail into the frames.
+1 0 0 -50 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -70 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -250 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -330 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -50 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -70 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -250 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -330 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 0 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 220 -30 -100 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Stand the EV3 with its screen facing you. Put two pins low on each side, one hole apart.
+1 15 -140 -150 -120 -1 0 0 0 0 -1 0 -1 0 95646c01.dat
+1 0 -230 -70 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -230 -90 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -70 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -90 -120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit both bent legs with their toes towards you. Align the feet with the sill supports.
+1 15 -240 -10 -120 0 1 0 0 0 1 1 0 0 32009.dat
+1 15 -40 -10 -120 0 1 0 0 0 1 1 0 0 32009.dat
+0 STEP
+0 // Fit the cross blocks to the leg on blue axle pins. At the rear, join the inner leg to the left post with two short black bars. Use blue pins through three layers.
+1 1 -30 -150 -120 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -30 -110 -120 1 0 0 0 1 0 0 0 1 43093.dat
+1 71 -20 -150 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -20 -110 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -20 -90 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -130 -130 0 1 0 0 0 1 1 0 0 2780.dat
+1 1 0 -90 -120 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 0 -130 -120 0 1 0 0 0 1 1 0 0 6558.dat
+1 0 0 -90 -140 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 0 -130 -140 0 0 1 1 0 0 0 1 0 32523.dat
+0 STEP
+0 // Pin the sensor arm to the left post. Pass a 5L shaft through the far end, with one bush behind.
+1 0 0 -170 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 0 -210 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 80 -170 -120 0 0 -1 -1 0 0 0 1 0 32526.dat
+1 71 80 -170 -100 0 1 0 0 0 1 1 0 0 32073.dat
+1 71 80 -170 -140 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Slide two cross blocks on with round holes up. Add the front bush.
+1 71 80 -170 -100 0 0 1 0 -1 0 1 0 0 6536.dat
+1 71 80 -170 -80 0 0 1 0 -1 0 1 0 0 6536.dat
+1 71 80 -170 -60 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Seat the blue axle end in the sensor cross and black pin in the front hole. Face the red button towards the leaf.
+1 1 90 -190 -100 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 90 -190 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 100 -190 -100 -1 0 0 0 1 0 0 0 -1 95648.dat
+0 STEP
+0 // Build the leaf separately. Stack three open frames with their long sides horizontal.
+1 71 160 -90 0 0 0 1 1 0 0 0 1 0 64179.dat
+1 71 160 -190 0 0 0 1 1 0 0 0 1 0 64179.dat
+1 71 160 -290 0 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Pin two white stiles across the frame corners. Leave the left corner above the middle opening for the handle.
+1 0 100 -50 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -130 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -150 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -250 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -330 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -50 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -130 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -150 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -230 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -250 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 220 -330 10 0 1 0 0 0 1 1 0 0 2780.dat
+1 15 100 -190 20 -1 0 0 0 0 1 0 1 0 32278.dat
+1 15 220 -190 20 -1 0 0 0 0 1 0 1 0 32278.dat
+0 STEP
+0 // Fit the handle shaft. A yellow half bush behind the leaf meets the button. Fit a full and half bush in front.
+1 0 100 -230 20 0 1 0 0 0 1 1 0 0 3705.dat
+1 14 100 -230 -15 1 0 0 0 1 0 0 0 1 32123.dat
+1 71 100 -230 40 1 0 0 0 1 0 0 0 1 3713.dat
+1 14 100 -230 55 1 0 0 0 1 0 0 0 1 32123.dat
+0 STEP
+0 // Seat the lower smooth hinge pin in the second vertical bore from the right. Match the top pin on the same axis.
+1 71 200 -40 0 0 1 0 1 0 0 0 0 -1 3673.dat
+1 71 200 -340 0 0 1 0 1 0 0 0 0 -1 3673.dat
+0 STEP
+0 // Assemble the header like the sill with a 5L stop underneath, lower it over the hinge and fit both rear pins. The handle provides manual drive. Inspect gaps only, with power off.
+1 71 40 -350 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 71 180 -350 -40 0 0 1 0 -1 0 1 0 0 64179.dat
+1 0 80 -350 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 -350 -90 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 100 -350 -100 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 100 -340 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+1 71 100 -330 -60 1 0 0 0 1 0 0 0 1 32316.dat
+1 1 0 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 220 -350 -100 0 1 0 0 0 1 1 0 0 6558.dat
