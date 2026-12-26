@@ -12,6 +12,7 @@ LIMITS = {
     ("32316", 71): 4, ("32524", 71): 4, ("32278", 15): 6, ("32526", 15): 4,
     ("32526", 71): 2, ("32009", 15): 4, ("48989", 71): 6, ("49130", 71): 4,
     ("41897", 0): 2, ("56908", 71): 2, ("4185b", 72): 4, ("92911", 72): 1,
+    ("3648b", 72): 4, ("10928", 72): 4,
     ("99948", 494): 1, ("95646", 15): 1, ("95658", 15): 2,
 }
 
@@ -35,12 +36,21 @@ def check(key):
 
     motor, hub = paired("95658"), paired("56908")
     assert motor[0] == 140
-    wheel = paired("41897")
-    assert dist(hub, wheel) == 0 and dist(hub[1:], motor[1:]) == 0
-    assert hub[0] == 210 and on_axis("44294", motor) == [180]
-    # Shaft starts at +110 and ends at +250. The -X side mirrors it.
-    assert on_axis("3713", motor) == [180, 240]
-    floor = wheel[1] + 70
+    if positions("41897"):
+        wheel = paired("41897")
+        assert dist(hub, wheel) == 0 and dist(hub[1:], motor[1:]) == 0
+        assert hub[0] == 210 and on_axis("44294", motor) == [180]
+        # Shaft starts at +110 and ends at +250. The -X side mirrors it.
+        assert on_axis("3713", motor) == [180, 240]
+        floor = wheel[1] + 70
+    else:
+        assert hub[0] == 280 and on_axis("44294", motor) == [170]
+        assert on_axis("3648b", motor) == [200] and on_axis("10928", hub) == [200]
+        assert on_axis("32123b", motor) == [105, 235]
+        assert on_axis("60485", hub) == [240] and on_axis("32123b", hub) == [235]
+        assert on_axis("3713", hub) == [160, 250, 310]
+        assert abs(dist(motor[1:], hub[1:]) - 40) < 1e-6
+        floor = hub[1] + 54
     if positions("4185b"):
         support = paired("4185b")
         assert support[0] == 135 and on_axis("3749", support) == [130]

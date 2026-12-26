@@ -1,0 +1,14 @@
+{
+  "variant": [
+    "This 45544 variant runs on bare rims. It uses a 24-tooth driver and a 8-tooth follower with two bearings and a ball caster.",
+    "Denne 45544-varianten kjører på felger uten dekk. Et drivhjul med 24 tenner driver et tannhjul med 8 tenner. Modellen har doble lager og en støttekule.",
+    "Вариант для 45544 ездит на ободах без шин. Ведущая шестерня с 24 зубьями вращает ведомую с 8. У осей по две опоры, сзади шар.",
+    "Diese 45544-Variante fährt auf Felgen ohne Reifen. Ein Zahnrad mit 24 Zähnen treibt eines mit 8 Zähnen an. Dazu kommen je zwei Lager und eine Kugelrolle."
+  ],
+  "check": [
+    "One gear pair reverses each wheel. One turn of the motor hub should give three opposite turns of the rim. Start slowly on a grippy mat. Bare rims can slip on smooth floors.",
+    "Hvert tannhjulpar snur dreieretningen. Én omdreining på motornavet skal gi tre motsatt vei på felgen. Start sakte på en matte med godt grep. Felgene kan gli på glatte gulv.",
+    "Каждая пара шестерён меняет направление вращения. За один оборот ступицы мотора обод должен сделать три в обратную сторону. Начните медленно на цепком коврике. На гладком полу обода скользят.",
+    "Jedes Zahnradpaar kehrt die Drehrichtung um. Eine Umdrehung der Motornabe ergibt drei entgegengesetzte Felgenumdrehungen. Starte langsam auf einer griffigen Matte. Auf glatten Böden können die Felgen rutschen."
+  ]
+}
