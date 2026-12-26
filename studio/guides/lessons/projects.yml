@@ -19,13 +19,13 @@ activities:
     check: ["Ask a classmate to guess the letter from its path.","La en medelev gjette bokstaven.","Попроси одноклассника угадать букву по траектории.","Lass jemanden den Buchstaben am Fahrweg erkennen."]
   eight:
     name: ["Figure eight","Åttetallet","Восьмёрка","Die Acht"]
-    setup: ["Set two paper cups 40 cm apart. Mark a start and heading between them.","Sett to pappkrus 40 cm fra hverandre. Merk start og retning mellom dem.","Поставь два стаканчика в 40 см друг от друга. Отметь старт и направление.","Stelle zwei Pappbecher 40 cm auseinander. Markiere Start und Richtung."]
-    task: ["Drive a figure eight around the two cups.","Kjør et åttetall rundt krusene.","Объедь каждый стаканчик, чтобы получилась восьмёрка.","Fahre eine Acht um die Becher."]
+    setup: ["Set two paper cups 40 cm apart. Mark a start and heading between them.","Sett to pappkrus 40 cm fra hverandre. Merk start og retning mellom dem.","Поставь два стаканчика в 40 см друг от друга. Отметь между ними старт и направление.","Stelle zwei Pappbecher 40 cm auseinander. Markiere dazwischen Start und Richtung."]
+    task: ["Drive a figure eight around the two cups.","Kjør et åttetall rundt krusene.","Проезжай вокруг двух стаканчиков восьмёркой.","Fahre eine Acht um die Becher."]
     check: ["Both cups stay put. The robot stops on the mark facing its original direction.","Krusene står igjen. Roboten stopper på merket med samme retning.","Стаканчики стоят на месте, робот вернулся к метке и смотрит как в начале.","Beide bleiben stehen. Der Roboter endet am Start in derselben Richtung."]
   square:
     name: ["Perfect square","Kvadratet","Ровный квадрат","Das Quadrat"]
-    setup: ["Mark a starting point and heading on a flat floor.","Merk startpunkt og retning på et flatt gulv.","Отметь старт и направление на полу.","Markiere Startpunkt und Richtung auf ebenem Boden."]
-    task: ["Program four straight runs of 30 cm with a 90° turn after each.","Kjør fire strekk på 30 cm med 90° sving etter hvert strekk.","Проедь четыре отрезка по 30 см с поворотами на 90°.","Fahre vier Strecken von 30 cm. Drehe danach jeweils um 90°."]
+    setup: ["Mark a starting point and heading on a flat floor.","Merk startpunkt og retning på et flatt gulv.","Отметь старт и направление на ровном полу.","Markiere Startpunkt und Richtung auf ebenem Boden."]
+    task: ["Program four straight runs of 30 cm with a 90° turn after each.","Kjør fire strekk på 30 cm med 90° sving etter hvert strekk.","Запрограммируй четыре прямых отрезка по 30 см с поворотом на 90° после каждого.","Fahre vier Strecken von 30 cm. Drehe danach jeweils um 90°."]
     check: ["Measure the distance from the finish to the start. Aim for 5 cm or less.","Mål avstanden fra mål til start. Sikt på maks 5 cm.","На финише измерь расстояние до старта. Цель — не больше 5 см.","Miss den Abstand zum Start. Ziele auf höchstens 5 cm."]
   dock:
     name: ["Backwards into the bay","Rygg inn i båsen","Задним ходом в гараж","Rückwärts einparken"]
@@ -50,7 +50,7 @@ activities:
   cargo:
     name: ["Don't tip the cup","Ikke velt koppen","Не опрокинь стаканчик","Der Becher bleibt stehen"]
     setup: ["Place an empty paper cup on the holder or a flat tray secured to the robot. Mark a wide bend.","Sett et tomt pappkrus i holderen eller på et brett festet til roboten. Merk en vid sving.","Поставь пустой стаканчик в держатель или на закреплённый поднос. Отметь широкий поворот.","Stell einen leeren Pappbecher in den Halter oder auf eine befestigte Ablage. Markiere eine weite Kurve."]
-    task: ["Run the same route at two low speeds.","Kjør ruta med to lave hastigheter.","Проедь его на двух малых скоростях.","Fahre sie mit zwei niedrigen Geschwindigkeiten."]
+    task: ["Run the same route at two low speeds.","Kjør ruta med to lave hastigheter.","Проезжай его на двух малых скоростях.","Fahre sie mit zwei niedrigen Geschwindigkeiten."]
     check: ["Find a speed that keeps the cup upright for three runs.","Finn en fart der koppen står støtt tre ganger på rad.","Найди скорость, при которой стаканчик трижды не упал.","Der Becher bleibt dreimal stehen."]
   slalom:
     name: ["Slalom","Slalåm","Слалом","Slalom"]
@@ -69,7 +69,7 @@ activities:
     check: ["The object ends inside the collector without a second approach.","Tingen ligger inni samleren uten et nytt forsøk.","Предмет внутри захвата с первого захода.","Der Gegenstand liegt nach einem Anlauf im Sammler."]
   push:
     name: ["Three balls home","Tre baller i mål","Три шарика в квадрат","Drei Bälle ins Feld"]
-    setup: ["Tape a 30 cm square. Put three paper balls outside it and start behind them.","Merk et kvadrat på 30 cm og legg tre papirkuler utenfor. Start bak kulene.","Отметь квадрат 30 см и разложи три бумажных шарика снаружи. Начни позади них.","Klebe ein Quadrat von 30 cm ab. Lege drei Papierkugeln davor."]
+    setup: ["Tape a 30 cm square. Put three paper balls outside it and start behind them.","Merk et kvadrat på 30 cm og legg tre papirkuler utenfor. Start bak kulene.","Отметь квадрат 30 см и разложи три бумажных шарика снаружи. Начни позади них.","Klebe ein Quadrat von 30 cm ab. Lege drei Papierkugeln davor. Starte hinter den Kugeln."]
     task: ["Program short runs to push the balls inside. Count each approach.","Kjør korte strekk for å skyve dem inn. Tell forsøkene.","Короткими заездами затолкай их в квадрат. Считай заходы.","Schiebe sie in kurzen Fahrten hinein. Zähle die Anläufe."]
     check: ["Finish with all three inside. Try again with one fewer approach.","Få alle inn. Prøv igjen med ett forsøk mindre.","Закончи с тремя внутри. Попробуй улучшить счёт.","Alle drei liegen im Feld. Schaffst du es mit einem Anlauf weniger?"]
   ball:
@@ -116,7 +116,7 @@ activities:
     name: ["Straight again","Rett fram igjen","Снова прямо","Wieder geradeaus"]
     setup: ["Set the steering straight and mark its position.","Rett opp styringen og merk stillingen.","Поставь руль прямо и отметь положение.","Stelle die Lenkung gerade und markiere sie."]
     task: ["Program a left turn, two right turns and a return to the marked centre.","Programmer én venstresving, to høyresvinger og retur til midten.","Задай левый, два правых поворота и возврат к метке.","Fahre eine Links- und zwei Rechtskurven. Kehre zur Marke zurück."]
-    check: ["Run slowly along a tape line after the turns. Adjust until the wheels point straight again.","Kjør sakte langs en strek. Juster til hjulene peker rett igjen.","Проедь медленно вдоль ленты. Настрой возврат так, чтобы колёса стояли прямо.","Fahre langsam am Band entlang. Justiere, bis die Räder wieder gerade stehen."]
+    check: ["Run slowly along a tape line after the turns. Adjust until the wheels point straight again.","Kjør sakte langs en strek. Juster til hjulene peker rett igjen.","Проезжай медленно вдоль ленты. Настрой возврат так, чтобы колёса стояли прямо.","Fahre langsam am Band entlang. Justiere, bis die Räder wieder gerade stehen."]
   circle:
     name: ["Two equal circles","To like sirkler","Два одинаковых круга","Zwei gleiche Kreise"]
     setup: ["Mark the start on a clear floor.","Merk start på et ryddig gulv.","Отметь старт на полу.","Markiere den Start auf freier Fläche."]
@@ -129,7 +129,7 @@ activities:
     check: ["Complete the bend without losing the line.","Fullfør svingen uten å miste linja.","Пройди поворот, не потеряв линию.","Fahre die Kurve ohne Linienverlust."]
   stripe:
     name: ["Count the stripes","Tell stripene","Посчитай полоски","Streifen zählen"]
-    setup: ["Tape three dark strips across a light lane. Aim the colour sensor down, before strip one.","Teip tre mørke striper på tvers av en lys bane. Start med fargesensoren vendt ned før første stripe.","Наклей три тёмные полосы поперёк светлой дорожки. Направь датчик цвета вниз перед первой.","Klebe drei dunkle Streifen quer auf hellen Boden. Richte den Farbsensor nach unten."]
+    setup: ["Tape three dark strips across a light lane. Aim the colour sensor down, before strip one.","Teip tre mørke striper på tvers av en lys bane. Start med fargesensoren vendt ned før første stripe.","Наклей три тёмные полосы поперёк светлой дорожки. Направь датчик цвета вниз перед первой.","Klebe drei dunkle Streifen quer auf hellen Boden. Richte den Farbsensor nach unten und starte vor dem ersten Streifen."]
     task: ["Beep on each new dark strip. Wait for light before counting again.","Pip på mørkt. Vent på lyst før du teller igjen.","Пищи на каждой полосе. Жди светлого фона для нового отсчёта.","Piepse bei Dunkel. Zähle erst nach Hell weiter."]
     check: ["You hear exactly three beeps and the robot stops on the third strip.","Tre pip, og roboten stopper på tredje stripe.","Три сигнала, остановка на третьей полосе.","Drei Töne, Halt am dritten Streifen."]
   warehouse:
@@ -139,8 +139,8 @@ activities:
     check: ["Pass if the robot takes the bend and stops on red.","Roboten tar svingen og stopper på rødt.","Робот проходит поворот и останавливается на красном.","Der Roboter fährt die Kurve und hält auf Rot."]
   align:
     name: ["Line up on the stripe","Rett inn mot stripa","Ровно по полоске","Gerade zur Linie"]
-    setup: ["Place two downward colour sensors over a light floor. Set the robot at an angle to a dark stripe.","Sett to nedovervendte fargesensorer over lyst gulv. Start på skrå mot en mørk stripe.","Поставь робота с двумя датчиками цвета под углом к тёмной полосе.","Stell den Roboter mit zwei Farbsensoren schräg vor einen dunklen Streifen."]
-    task: ["Creep forward. Stop each side when its sensor sees dark.","Kjør sakte. Stopp hver side når dens sensor ser mørkt.","Едь медленно. Каждая сторона останавливается по своему датчику.","Fahre langsam. Stoppe jede Seite, sobald ihr Sensor Dunkel erkennt."]
+    setup: ["Place two downward colour sensors over a light floor. Set the robot at an angle to a dark stripe.","Sett to nedovervendte fargesensorer over lyst gulv. Start på skrå mot en mørk stripe.","Поставь робота с двумя датчиками цвета, направленными вниз, на светлый пол под углом к тёмной полосе.","Stelle den Roboter mit zwei nach unten gerichteten Farbsensoren auf hellen Boden, schräg vor einen dunklen Streifen."]
+    task: ["Creep forward. Stop each side when its sensor sees dark.","Kjør sakte. Stopp hver side når dens sensor ser mørkt.","Двигайся медленно. Останови каждую сторону, когда её датчик увидит тёмное.","Fahre langsam. Stoppe jede Seite, sobald ihr Sensor Dunkel erkennt."]
     check: ["Both sensors end over the stripe and the robot faces it squarely.","Begge sensorer er over stripa, og roboten står rett mot den.","Оба датчика над полосой, робот стоит ровно.","Beide Sensoren stehen auf dem Streifen. Der Roboter ist gerade."]
   junction:
     name: ["Which junction?","Hvilket kryss?","Какой перекрёсток?","Welche Kreuzung?"]
@@ -159,8 +159,8 @@ activities:
     check: ["Reach the exit without touching a wall.","Kom ut uten å treffe veggene.","Доедь до выхода без касаний.","Erreiche den Ausgang ohne Wandkontakt."]
   park:
     name: ["Park at 15 cm","Parker på 15 cm","Парковка в 15 см","Parken bei 15 cm"]
-    setup: ["Set a box 50 cm in front of the ultrasonic sensor. Start the robot square to the box.","Sett ei eske 50 cm foran ultralydsensoren. Start rett mot den.","Поставь коробку в 50 см перед УЗ-датчиком. Направь робота прямо на неё.","Stelle einen Karton 50 cm vor den Ultraschallsensor. Richte den Roboter gerade auf den Karton aus."]
-    task: ["Drive slowly and stop when the reading reaches 15 cm.","Kjør sakte og stopp ved 15 cm.","Едь медленно и остановись при 15 см.","Fahre langsam und halte beim Messwert 15 cm."]
+    setup: ["Set a box 50 cm in front of the ultrasonic sensor. Start the robot square to the box.","Sett ei eske 50 cm foran ultralydsensoren. Start rett mot den.","Поставь коробку в 50 см перед ультразвуковым датчиком. Направь робота прямо на неё.","Stelle einen Karton 50 cm vor den Ultraschallsensor. Richte den Roboter gerade auf den Karton aus."]
+    task: ["Drive slowly and stop when the reading reaches 15 cm.","Kjør sakte og stopp ved 15 cm.","Двигайся медленно и остановись, когда датчик покажет 15 см.","Fahre langsam und halte beim Messwert 15 cm."]
     check: ["Use a ruler at the sensor. Aim to stop between 12 and 18 cm away.","Mål fra sensoren med linjal. Sikt på 12–18 cm.","Измерь зазор линейкой от датчика до коробки. Цель — 12–18 см.","Miss ab Sensor mit dem Lineal. Ziele auf 12 bis 18 cm Abstand."]
   radar:
     name: ["Radar","Radar","Радар","Radar"]
@@ -180,7 +180,7 @@ activities:
   bump:
     name: ["Bump and turn away","Dult og snu","Коснись и отверни","Anstoßen und ausweichen"]
     setup: ["Set a cardboard wall in front of the touch bumper. Leave an exit on one side.","Sett en pappvegg foran støtfangeren og la det være en utgang på én side.","Поставь картонную стену перед бампером. Оставь выход сбоку.","Stelle eine Pappwand vor den Taststoßfänger. Lass seitlich einen Ausgang."]
-    task: ["Drive slowly until the bumper presses. Stop, reverse and steer towards the exit.","Kjør sakte til trykk. Stopp, rygg litt og sving mot utgangen.","Едь медленно до касания. Остановись, отъедь назад и поверни к выходу.","Taste dich heran. Halte, setze zurück und lenke zum Ausgang."]
+    task: ["Drive slowly until the bumper presses. Stop, reverse and steer towards the exit.","Kjør sakte til trykk. Stopp, rygg litt og sving mot utgangen.","Двигайся медленно до касания. Остановись, отъедь назад и поверни к выходу.","Fahre langsam, bis der Taster gedrückt wird. Halte, setze zurück und lenke zum Ausgang."]
     check: ["Leave without a second hit.","Roboten finner ut uten et nytt treff.","Робот выехал без повторного удара.","Der Roboter fährt ohne weiteren Stoß hinaus."]
   sides:
     name: ["Left or right?","Venstre eller høyre?","Слева или справа?","Links oder rechts?"]
@@ -295,7 +295,7 @@ activities:
   ir:
     name: ["Remote control","Fjernstyring","Управление с пульта","Fernsteuerung"]
     setup: ["Set the infrared sensor and remote to the same channel. Make space around the robot.","Still sensor og fjernkontroll på samme kanal. Sørg for fri plass.","Выбери один канал для ИК-датчика и пульта. Освободи место вокруг робота.","Stelle IR-Sensor und Fernbedienung auf denselben Kanal. Schaffe Platz."]
-    task: ["Set one button for a slow left turn and one for right. Stop if neither is pressed.","Gi én knapp sakte venstresving og én høyresving. Stopp uten trykk.","Назначь кнопки медленного поворота влево и вправо.","Belege je eine Taste mit langsamem Links- und Rechtsdrehen."]
+    task: ["Set one button for a slow left turn and one for right. Stop if neither is pressed.","Gi én knapp sakte venstresving og én høyresving. Stopp uten trykk.","Назначь одну кнопку для медленного поворота влево, другую для поворота вправо. Если ни одна не нажата, робот стоит.","Belege eine Taste mit langsamem Linksdrehen und eine mit Rechtsdrehen. Ist keine gedrückt, steht der Roboter."]
     check: ["Test each turn. Releasing either button stops it.","Prøv begge. Slipp knappen, og svingen stopper.","Робот поворачивает в нужную сторону и останавливается при отпускании.","Teste beide. Beim Loslassen stoppt die Bewegung."]
   dance:
     name: ["Robot dance","Robotdans","Танец робота","Der Robotertanz"]
@@ -464,7 +464,7 @@ activities:
     check: ["Show an open lock only on the full correct sequence. Try a wrong final button too.","Åpne låsen bare med hele koden. Test feil siste knapp.","Замок открыт только с полным кодом. Проверь неверную последнюю кнопку.","Öffne erst beim ganzen Code. Teste eine falsche letzte Taste."]
   echo:
     name: ["What gives the best echo?","Hva gir best ekko?","Где лучше эхо?","Was gibt das beste Echo?"]
-    setup: ["Mark a spot 30 cm from the ultrasonic sensor.","Sett flat papp 30 cm fra ultralydsensoren. Merk stedet.","Поставь картон в 30 см от УЗ-датчика. Отметь место.","Stelle flache Pappe 30 cm vor den Ultraschallsensor. Markiere den Ort."]
+    setup: ["Mark a spot 30 cm from the ultrasonic sensor.","Sett flat papp 30 cm fra ultralydsensoren. Merk stedet.","Поставь картон в 30 см от ультразвукового датчика. Отметь место.","Stelle flache Pappe 30 cm vor den Ultraschallsensor. Markiere den Ort."]
     task: ["Take three readings each for flat cardboard, cloth and tilted cardboard at that spot.","Mål tre ganger. Prøv stoff og skrå papp på samme sted.","Сними три замера. Повтори с тканью и наклонным картоном.","Miss dreimal, dann mit Stoff und schräger Pappe am selben Ort."]
     check: ["Compare to a ruler. Which target gives the largest error or no echo?","Sammenlign med linjal. Hva gir størst avvik eller mangler ekko?","Сверь с линейкой. Где ошибка больше или нет эха?","Vergleiche mit dem Lineal. Wo fehlt ein Echo oder ist der Fehler größer?"]
 
