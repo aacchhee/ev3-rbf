@@ -16,6 +16,11 @@ async function checkReports(book) {
   await book.locator('[data-id=homi3]').click();
   assert.equal(await book.locator('#mark').textContent(),"Follows the author's guide");
   assert.equal(await book.locator('#problem').isVisible(),false);
+  // The first step names the set to have ready. Later steps leave the room to the drawing.
+  assert.match(await book.locator('#needs').innerText(),/^Before you start\s+You need one EV3 Home set, 31313/);
+  await book.locator('#stepNext').click();
+  assert.equal(await book.locator('#needs').isVisible(),false);
+  await book.locator('#stepPrev').click();
   await book.locator('#list').click();
   const link=async ()=>new URL(await book.locator('#reportOpen').getAttribute('href')).searchParams;
   for (const id of own) {

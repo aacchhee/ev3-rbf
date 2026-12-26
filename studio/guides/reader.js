@@ -397,6 +397,7 @@ function showCourse() {
     progress.set(section,position);
     // The introduction has done its job once building starts.
     el('detail').classList.toggle('stepping',position>0);
+    el('needs').hidden=position>0 || !el('needs').lastChild.textContent;
     select.parentElement.style.setProperty('--done',(position+1)/route.length);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
@@ -613,7 +614,7 @@ for (const tab of [el('buildTab'),el('ideasTab')]) {
   };
 }
 function introduction(id) {
-  const {summary,projects,use=[]}=introductions[id];
+  const {summary,projects,use=[],needs}=introductions[id];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
@@ -621,6 +622,9 @@ function introduction(id) {
   el('use').hidden=!use.length;
   el('useTitle').textContent=t('useTitle');
   el('use').replaceChildren(el('useTitle'),...use.map(text=>node('p',text[locale])));
+  // Which set to have ready belongs beside the first step. choose() hides it once building starts.
+  el('needs').firstChild.textContent=t('useTitle');
+  el('needs').lastChild.textContent=needs?.[locale] || '';
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');

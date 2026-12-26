@@ -92,8 +92,8 @@ module.exports = function stage(dist) {
     for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
   }
   const used=new Set();
-  for (const {models,summary,projects} of robots) {
-    assert.ok(translated(summary),String(models));
+  for (const {models,summary,projects,needs} of robots) {
+    assert.ok(translated(summary) && (!needs || translated(needs)),String(models));
     assert.ok(projects.length>=3 && projects.length<=5 && new Set(projects).size===projects.length,String(models));
     for (const key of projects) {
       assert.ok(Object.hasOwn(activities,key),key);
@@ -103,7 +103,7 @@ module.exports = function stage(dist) {
       assert.equal(new Set(projects.map(k=>activities[k].name[lang])).size,projects.length,String(models));
     for (const id of models) {
       assert.ok(!introductions[id],id);
-      introductions[id]={summary,projects};
+      introductions[id]={summary,projects,needs};
     }
   }
   assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
