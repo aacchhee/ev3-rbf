@@ -143,13 +143,13 @@ Original EV3 workshop variant · Twin Deck · Boomer 403 · workshop variant
 
 ## 8 / 19
 
-**EN** · Pin four grey blocks inside the rails at holes 5 and 15. Turn the crosses upright, one hole beyond each pin towards the nearest end.
+**EN** · Fit the black pins from inside the white rails at holes 5 and 15. Bring the four grey blocks in one at a time through the centre. Keep the cross bores upright, one hole beyond each pin towards the nearer end.
 
-**NB** · Fest fire grå blokker på innsiden i hull 5 og 15. Sett krysshullene loddrett, ett hull mot nærmeste ende.
+**NB** · Sett de svarte pinnene fra innsiden i hull 5 og 15 i de hvite bjelkene. Før de fire grå klossene inn én om gangen gjennom midten. Hold krysshullene loddrette, ett hull forbi hver pinne mot nærmeste ende.
 
-**RU** · Закрепите четыре серых блока изнутри в отверстиях 5 и 15. Ориентируйте кресты вертикально, на шаг к ближайшему концу.
+**RU** · Вставьте чёрные штифты изнутри в отверстия 5 и 15 белых балок. По одному заведите четыре серых блока через середину. Крестовые отверстия должны стоять вертикально, на один шаг от каждого штифта к ближайшему концу.
 
-**DE** · Stecke vier graue Blöcke innen an Loch 5 und 15 fest. Richte die Kreuze senkrecht aus, jeweils ein Loch zum nächsten Ende.
+**DE** · Stecke die schwarzen Stifte von innen in Loch 5 und 15 der weißen Träger. Setze die vier grauen Blöcke einzeln durch die Mitte ein. Die Kreuzlöcher stehen senkrecht und liegen ein Loch weiter zum näheren Ende als der jeweilige Stift.
 
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **4 ×** Technic Cross Block 1 x 2 (Axle/Pin) · Light Bluish Grey · `6536`
@@ -180,13 +180,13 @@ Original EV3 workshop variant · Twin Deck · Boomer 403 · workshop variant
 
 ## 10 / 19
 
-**EN** · Overlap each rail with a grey 9L beam outside. Join holes 1 and 3 of each extension before fitting the nose.
+**EN** · Push two black pins out through the white rail on each side. Align the outside grey 9L beams at holes 1 and 3 from the rear as shown. Leave both grey beams loose until step 13.
 
-**NB** · Legg en grå 9L-bjelke utenpå hver vange. Fest hull 1 og 3 i forlengelsen før du monterer fronten.
+**NB** · Trykk to svarte pinner utover gjennom hver hvite bjelke. Rett inn de grå 9L-bjelkene på utsiden med hull 1 og 3 telt bakfra. La begge ligge løse til trinn 13.
 
-**RU** · Снаружи добавьте серые балки 9L внахлёст. Соедините их через отверстия 1 и 3 до установки носовой части.
+**RU** · Вставьте по два чёрных штифта наружу через каждую белую балку. Совместите с ними отверстия 1 и 3 серых балок 9L, считая сзади. До шага 13 не закрепляйте серые балки.
 
-**DE** · Lege außen je einen grauen 9L-Träger über die Schiene. Verbinde Loch 1 und 3 der Verlängerung vor dem Anbau der Front.
+**DE** · Drücke je zwei schwarze Stifte nach außen durch die weißen Träger. Richte die grauen 9L-Träger außen mit Loch 1 und 3 vom Heck aus. Lass beide bis Schritt 13 lose.
 
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Beam 9 · Light Bluish Grey · `40490`
@@ -236,13 +236,13 @@ Original EV3 workshop variant · Twin Deck · Boomer 403 · workshop variant
 
 ## 13 / 19
 
-**EN** · Pin each short arm at hole 7. Push a long pin from each side through extension hole 8, the post and the motor foot. Check the cable exits upwards.
+**EN** · Insert each blue pin long end first through the red upright into the motor foot. Put a black pin in each short arm pointing out. Press each grey 9L beam on from outside. Use holes 1 and 3 for the rail pins, 7 for the black arm pin and 8 for the blue end. Keep the cable clear above.
 
-**NB** · Fest kortarmene i hull 7. Skyv inn en lang pinne fra hver side gjennom hull 8, stolpen og motorfoten. Før kabelen opp.
+**NB** · Stikk den lange enden av hver blå pinne gjennom den røde stolpen og inn i motorfestet. Sett en svart pinne utover i hver kortarm. Trykk de grå 9L-bjelkene på utenfra. Bruk hull 1 og 3 til vangepinnene, 7 til den svarte pinnen på armen og 8 til den blå enden. Gi kabelen plass over motoren.
 
-**RU** · Закрепите короткие плечи в отверстиях 7. Вставьте с каждой стороны длинный штифт через отверстие 8, стойку и опору мотора. Выведите кабель вверх.
+**RU** · Вставьте каждый синий штифт длинным концом через красную стойку в лапку мотора. В короткие плечи вставьте чёрные штифты наружу. Прижмите серые балки 9L снаружи. Отверстия 1 и 3 наденьте на штифты рамы, 7 — на чёрный штифт плеча, 8 — на синий конец. Оставьте место для кабеля сверху.
 
-**DE** · Befestige die kurzen Arme an Loch 7. Drücke von jeder Seite einen langen Stift durch Loch 8, Stütze und Motorfuß. Führe das Kabel nach oben.
+**DE** · Stecke die blauen Stifte mit dem langen Ende durch die roten Stützen in den Motorfuß. Setze je einen schwarzen Stift nach außen in die kurzen Schenkel. Drücke die grauen 9L-Träger von außen auf. Loch 1 und 3 nehmen die Rahmenstifte auf, Loch 7 den schwarzen Stift am Schenkel und Loch 8 das blaue Ende. Lass oben Platz für das Kabel.
 
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
@@ -273,13 +273,13 @@ Original EV3 workshop variant · Twin Deck · Boomer 403 · workshop variant
 
 ## 15 / 19
 
-**EN** · Press five blue axle pins upwards through the two 5L ties into the crosses. Leave the rear centre hole for steering.
+**EN** · Push the round ends of five blue pins down into the two 5L ties. Leave the rear centre hole empty. Lift the ties and seat the upper cross ends in the black blocks.
 
-**NB** · Sett fem blå akselpinner opp gjennom de to 5L-bjelkene og inn i krysshullene. Spar midthullet bak til styringen.
+**NB** · Trykk de runde endene av fem blå pinner ned i de to 5L-bjelkene. La midthullet bak stå åpent. Løft bjelkene og trykk kryssendene inn i de svarte klossene.
 
-**RU** · Вставьте пять синих штифтов снизу через две балки 5L в кресты. Заднее центральное отверстие оставьте для рулевого вала.
+**RU** · Вставьте круглые концы пяти синих штифтов сверху в две балки 5L. Оставьте свободным среднее отверстие задней балки. Поднимите балки и вдавите крестообразные концы в чёрные блоки.
 
-**DE** · Drücke fünf blaue Achsstifte durch die beiden 5L-Querträger von unten in die Kreuzlöcher. Das hintere Mittelloch bleibt für die Lenkung frei.
+**DE** · Drücke die runden Enden der fünf blauen Stifte von oben in die beiden 5L-Querträger. Lass das hintere Mittelloch frei. Hebe die Träger an und drücke die Kreuzenden in die schwarzen Blöcke.
 
 - **5 ×** Technic Axle Pin with Friction · Blue · `43093`
 - **2 ×** Technic Beam 5 · Light Bluish Grey · `32316`
