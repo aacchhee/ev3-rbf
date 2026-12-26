@@ -18,7 +18,7 @@ COUNTS = {
     "sambot": (13, 140),
     "im-possible-too": (16, 231),
     "cor3": (11, 174),
-    "homi3": (15, 195),
+    "homi3": (45, 226),
     "quadcopter": (19, 185),
     "quadcopter/controller": (8, 51),
     "porter": (12, 195),

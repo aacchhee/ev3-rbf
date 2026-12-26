@@ -1,212 +1,973 @@
 [
   {
     "page": 2,
-    "text": [
-      "Pin both large motors below the grey frame and slide in the two long axles.",
-      "Fest begge de store motorene under den grå rammen og skyv inn de to lange akslingene.",
-      "Прикрепите оба больших мотора под серой рамой и вставьте две длинные оси.",
-      "Befestige beide großen Motoren unter dem grauen Rahmen und schiebe die langen Achsen ein."
-    ],
     "eye": [
-      0.88,
+      0.4,
+      -1.0,
+      0.3
+    ],
+    "placements": [
+      1,
+      3,
+      4,
+      7,
+      8
+    ],
+    "text": [
+      "Prepare both sides of the frame with blue axle pins and black pins.",
+      "Sett blå akselpinner og svarte pinner på begge sider av rammen.",
+      "Установите синие штифты с полуосью и чёрные штифты с обеих сторон рамы.",
+      "Bestücke beide Seiten des Rahmens mit blauen Achsstiften und schwarzen Stiften."
+    ]
+  },
+  {
+    "page": 3,
+    "eye": [
+      -1.0,
       -0.55,
-      1
+      0.7
+    ],
+    "placements": [
+      2,
+      5
+    ],
+    "text": [
+      "Seat the first motor. Push the stopped axle out through its hub.",
+      "Sett den første motoren på plass. Skyv akselen med stopp ut gjennom navet.",
+      "Установите первый мотор. Проденьте ось с упором через ступицу изнутри наружу.",
+      "Setze den ersten Motor ein. Schiebe die Achse mit Anschlag durch die Nabe nach außen."
+    ]
+  },
+  {
+    "page": 3,
+    "eye": [
+      1.0,
+      -0.55,
+      0.7
+    ],
+    "placements": [
+      6,
+      9
+    ],
+    "text": [
+      "Mirror the motor and axle with both sockets towards the rear.",
+      "Monter den andre motoren og akselen speilvendt. Begge kontaktene skal vende bakover.",
+      "Установите второй мотор и ось зеркально. Оба разъёма должны быть обращены назад.",
+      "Montiere den zweiten Motor und die Achse spiegelverkehrt. Beide Buchsen zeigen nach hinten."
     ]
   },
   {
     "page": 4,
-    "text": [
-      "Tie the motor backs together with the black beam and red connectors.",
-      "Bind motorene sammen bak med den svarte bjelken og de røde koblingene.",
-      "Соедините моторы сзади чёрной балкой и красными соединителями.",
-      "Verbinde die Motoren hinten mit dem schwarzen Balken und den roten Verbindern."
-    ],
     "eye": [
-      -0.85,
+      0.15,
       -0.55,
-      -1
+      -1.0
+    ],
+    "placements": [
+      11,
+      12,
+      14,
+      15
+    ],
+    "text": [
+      "Insert two long pins in each motor above the cable socket.",
+      "Sett to lange pinner over kabelkontakten på hver motor.",
+      "Вставьте по два длинных штифта над кабельным разъёмом каждого мотора.",
+      "Stecke an jedem Motor zwei lange Stifte über der Kabelbuchse ein."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      -0.3,
+      -0.6,
+      -1.0
+    ],
+    "placements": [
+      10,
+      13,
+      16
+    ],
+    "text": [
+      "Add the 13-hole tie and turn both red ends inwards.",
+      "Monter tverrbjelken med 13 hull og drei begge de røde endene innover.",
+      "Установите поперечину с 13 отверстиями и поверните оба красных конца внутрь.",
+      "Bringe die Querstrebe mit 13 Löchern an und drehe beide roten Enden nach innen."
     ]
   },
   {
     "page": 6,
-    "text": [
-      "Run the axle through the red rails. Capture the small roller between the two red links.",
-      "Før akslingen gjennom de røde bjelkene. Sett den lille rullen mellom de to røde leddene.",
-      "Проденьте ось через красные балки. Вставьте маленький ролик между красными звеньями.",
-      "Schiebe die Achse durch die roten Balken. Setze die kleine Rolle zwischen die roten Verbinder."
-    ],
     "eye": [
-      0.78,
-      0.78,
-      -1
-    ]
+      0.45,
+      0.8,
+      -1.0
+    ],
+    "placements": [
+      17,
+      18,
+      19,
+      21,
+      22,
+      23
+    ],
+    "text": [
+      "Make the two 11-hole rails. Fit each grey block with a short red axle.",
+      "Bygg to skinner med 11 hull. Sett en kort rød aksel i hver grå kloss.",
+      "Соберите две продольные балки с 11 отверстиями. Вставьте по короткой красной оси в каждый серый блок.",
+      "Baue die beiden Schienen mit je 11 Löchern. Stecke in jeden grauen Block eine kurze rote Achse."
+    ],
+    "first": 6
+  },
+  {
+    "page": 8,
+    "eye": [
+      1.0,
+      0.65,
+      0.9
+    ],
+    "placements": [
+      20,
+      24,
+      26,
+      27,
+      28
+    ],
+    "text": [
+      "Trap the bare roller between the links. Put the red bush above it.",
+      "Plasser rullen uten dekk mellom de to leddene. Legg den røde bøssingen rett over rullen.",
+      "Зажмите ролик без шины между звеньями. Расположите над ним красную втулку.",
+      "Setze die Rolle ohne Reifen zwischen die beiden Laschen. Lege die rote Buchse über die Rolle."
+    ],
+    "first": 7
+  },
+  {
+    "page": 9,
+    "eye": [
+      1.0,
+      0.9,
+      0.7
+    ],
+    "placements": [
+      25
+    ],
+    "text": [
+      "Slide the long grey axle through the rails, links and bush.",
+      "Skyv den lange grå akselen gjennom skinnene, leddene og bøssingen.",
+      "Проденьте длинную серую ось через продольные балки, звенья и втулку.",
+      "Schiebe die lange graue Achse durch die Schienen, die Laschen und die Buchse."
+    ],
+    "first": 6
   },
   {
     "page": 11,
-    "text": [
-      "Close the rear crossbar and pin the two rails to the motor lugs.",
-      "Lukk tverrbjelken bak og fest bjelkene til motorfestene.",
-      "Замкните заднюю поперечину и прикрепите балки к проушинам моторов.",
-      "Schließe den hinteren Querbalken und stecke die Seitenträger an die Motorlaschen."
-    ],
     "eye": [
-      0.78,
-      0.78,
-      -1
+      -0.35,
+      0.75,
+      -1.0
+    ],
+    "placements": [
+      29,
+      33,
+      34,
+      40,
+      41
+    ],
+    "text": [
+      "Pin the nine-hole bar to the two blocks and both roller links.",
+      "Fest bjelken med ni hull til begge klossene og begge rulleleddene med pinner.",
+      "Штифтами закрепите балку с девятью отверстиями на обоих блоках и обоих звеньях ролика.",
+      "Befestige den Balken mit neun Löchern mit Stiften an beiden Blöcken und beiden Laschen der Rolle."
+    ],
+    "first": 6
+  },
+  {
+    "page": 13,
+    "eye": [
+      0.62,
+      -0.92,
+      -1.0
+    ],
+    "placements": [
+      30,
+      31,
+      32,
+      37,
+      38,
+      39
+    ],
+    "text": [
+      "Add the red ends. Point the black pins down.",
+      "Monter de røde endestykkene. La de svarte pinnene peke ned.",
+      "Установите красные концевые детали. Направьте чёрные штифты вниз.",
+      "Bringe die roten Endstücke an. Die schwarzen Stifte zeigen nach unten."
+    ],
+    "first": 6
+  },
+  {
+    "page": 15,
+    "eye": [
+      -0.2,
+      1.0,
+      -0.4
+    ],
+    "placements": [
+      35,
+      36,
+      42,
+      43
+    ],
+    "text": [
+      "Turn the chassis over and pin the rails to the motor lugs.",
+      "Snu understellet og fest skinnene til motorfestene med pinner.",
+      "Переверните шасси и закрепите продольные балки штифтами в проушинах моторов.",
+      "Drehe das Fahrgestell um und befestige die Schienen mit Stiften an den Motorösen."
     ]
   },
   {
     "page": 16,
-    "text": [
-      "Attach the long inner beams and red tips. Fit both wheels between the yellow spacers and red bushes.",
-      "Fest de lange innerbjelkene og de røde endene. Monter hjulene mellom gule avstandsstykker og røde foringer.",
-      "Добавьте длинные внутренние балки с красными концами. Установите колёса между жёлтыми и красными втулками.",
-      "Befestige die langen inneren Balken und die roten Enden. Setze die Räder zwischen gelbe und rote Buchsen."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
+      -1.0,
+      0.6,
+      -0.36
+    ],
+    "placements": [
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "text": [
+      "Add the first long beam, grey bracket, red tip and inner spacer.",
+      "Monter den første lange bjelken, den grå braketten, den røde spissen og den indre avstandsringen.",
+      "Установите первую длинную балку, серый кронштейн, красный наконечник и внутреннее распорное кольцо.",
+      "Montiere den ersten langen Balken, den grauen Halter, die rote Spitze und den inneren Abstandshalter."
+    ]
+  },
+  {
+    "page": 18,
+    "eye": [
+      -1.0,
+      0.36,
+      0.45
+    ],
+    "placements": [
+      50,
+      51,
+      52,
+      53
+    ],
+    "text": [
+      "Fit the tyre and rim. Add the outer spacer and red bush.",
+      "Sett dekket på felgen og monter hjulet. Sett på den ytre avstandsringen og den røde bøssingen.",
+      "Наденьте шину на обод и установите колесо. Добавьте наружное распорное кольцо и красную втулку.",
+      "Ziehe den Reifen auf die Felge und montiere das Rad. Setze den äußeren Abstandshalter und die rote Buchse auf."
+    ]
+  },
+  {
+    "page": 16,
+    "eye": [
+      1.0,
+      0.6,
+      -0.36
+    ],
+    "placements": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "text": [
+      "Repeat the inner beam and end fittings on the second side.",
+      "Monter den indre bjelken og endestykkene på samme måte på den andre siden.",
+      "Так же установите внутреннюю балку и концевые детали с другой стороны.",
+      "Montiere den inneren Balken und die Endstücke auf der zweiten Seite genauso."
+    ]
+  },
+  {
+    "page": 18,
+    "eye": [
+      1.0,
+      0.36,
+      0.45
+    ],
+    "placements": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "text": [
+      "Fit the second wheel between yellow spacers and cap the axle.",
+      "Sett det andre hjulet mellom de gule avstandsringene og sett på endestykket på akselen.",
+      "Установите второе колесо между жёлтыми распорными кольцами и закрепите наконечник на оси.",
+      "Setze das zweite Rad zwischen die gelben Abstandshalter und stecke das Endstück auf die Achse."
     ]
   },
   {
     "page": 20,
-    "text": [
-      "Build two outer rails with the red strips on top. Join them beside the wheels.",
-      "Bygg to ytterbjelker med de røde listene opp. Fest dem langs hjulene.",
-      "Соберите две внешние балки красными планками вверх и закрепите их по бокам колёс.",
-      "Baue zwei Außenholme mit den roten Streben oben. Befestige sie neben den Rädern."
-    ],
     "eye": [
-      0.78,
-      0.78,
-      -1
+      1.0,
+      -0.75,
+      0.55
+    ],
+    "placements": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "text": [
+      "Prepare a nine-hole beam with four pins and the grey block.",
+      "Sett fire pinner og den grå klossen på en bjelke med ni hull.",
+      "Установите четыре штифта и серый блок на балку с девятью отверстиями.",
+      "Bestücke einen Balken mit neun Löchern mit vier Stiften und dem grauen Block."
+    ],
+    "first": 16
+  },
+  {
+    "page": 21,
+    "eye": [
+      0.8,
+      -0.95,
+      0.45
+    ],
+    "placements": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "text": [
+      "Add the short and long beams. Lay the red strip on top.",
+      "Fest den korte og den lange bjelken. Legg den røde listen oppå.",
+      "Добавьте короткую и длинную балки. Сверху уложите красную планку.",
+      "Bringe den kurzen und den langen Balken an. Lege die rote Leiste obenauf."
+    ],
+    "first": 16
+  },
+  {
+    "page": 20,
+    "eye": [
+      -1.0,
+      -0.75,
+      0.55
+    ],
+    "placements": [
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "text": [
+      "Start the other rail with the same pin spacing.",
+      "Begynn på den andre skinnen med samme avstand mellom pinnene.",
+      "Начните сборку второй продольной балки с таким же расстоянием между штифтами.",
+      "Beginne die zweite Schiene mit denselben Abständen zwischen den Stiften."
+    ],
+    "first": 18
+  },
+  {
+    "page": 21,
+    "eye": [
+      -0.8,
+      -0.95,
+      0.45
+    ],
+    "placements": [
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "text": [
+      "Finish the second rail. Keep the short end towards the front.",
+      "Gjør ferdig den andre skinnen. La den korte enden peke fremover.",
+      "Завершите сборку второй продольной балки. Направьте короткий конец вперёд.",
+      "Stelle die zweite Schiene fertig. Das kurze Ende zeigt nach vorn."
+    ],
+    "first": 18
+  },
+  {
+    "page": 23,
+    "eye": [
+      -0.22,
+      1.0,
+      -0.55
+    ],
+    "placements": [
+      77,
+      91
+    ],
+    "text": [
+      "Join both rails below the wheels with the black L-beams.",
+      "Koble sammen skinnene under hjulene med de svarte L-bjelkene.",
+      "Соедините обе продольные балки под колёсами чёрными Г-образными балками.",
+      "Verbinde die beiden Schienen unter den Rädern mit den schwarzen L-Balken."
     ]
   },
   {
     "page": 24,
-    "text": [
-      "Turn the front corners inward. Set the two upright axles and make the central red hinge.",
-      "Bøy de fremre hjørnene innover. Sett inn de to stående akslingene og bygg det røde hengslet i midten.",
-      "Поверните передние углы внутрь. Установите две вертикальные оси и соберите красный шарнир по центру.",
-      "Winkle die vorderen Ecken nach innen ab. Setze zwei senkrechte Achsen ein und baue das rote Mittelgelenk."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
+      0.16,
+      -0.74,
+      1.0
+    ],
+    "placements": [
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "text": [
+      "Turn both bends inwards. Slide a yellow spacer over each upright axle.",
+      "Drei begge bøyene innover. Tre en gul avstandsring på hver loddrette aksel.",
+      "Поверните оба изгиба внутрь. Наденьте по жёлтому распорному кольцу на каждую вертикальную ось.",
+      "Drehe beide Knicke nach innen. Schiebe auf jede senkrechte Achse einen gelben Abstandshalter."
     ]
   },
   {
-    "page": 30,
-    "text": [
-      "Bridge the front and add the two rear bends. Check that the outside rails are parallel.",
-      "Koble sammen fronten og monter de to bakre vinkelbjelkene. Sjekk at ytterbjelkene er parallelle.",
-      "Соедините передние части и установите две задние угловые балки. Проверьте параллельность боковин.",
-      "Verbinde die Front und setze beide hinteren Winkelbalken ein. Prüfe, ob die Außenholme parallel sind."
-    ],
+    "page": 25,
     "eye": [
+      0.5,
+      1.0,
+      0.55
+    ],
+    "placements": [
+      98,
+      99,
+      100,
+      101,
+      102,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "text": [
+      "Interlock the small L-beams. Check all eight pins before closing the joint.",
+      "Føy de små L-bjelkene inn i hverandre. Sjekk alle åtte pinnene før du trykker skjøten sammen.",
+      "Соедините малые Г-образные балки, заведя их друг за друга. Проверьте все восемь штифтов, прежде чем сомкнуть соединение.",
+      "Stecke die kleinen L-Balken ineinander. Prüfe alle acht Stifte, bevor du die Verbindung zusammendrückst."
+    ],
+    "first": 22
+  },
+  {
+    "page": 27,
+    "eye": [
+      1.0,
+      0.63,
+      -0.65
+    ],
+    "placements": [
+      114,
+      115,
+      116
+    ],
+    "text": [
+      "Join the split and solid red blocks with the short axle. Clip between the bends.",
+      "Koble den delte og den hele røde klossen sammen med den korte akselen. Fest dem mellom bøyene.",
+      "Соедините разрезной и цельный красные блоки короткой осью. Защёлкните узел между изгибами.",
+      "Verbinde den geschlitzten und den geschlossenen roten Block mit der kurzen Achse. Raste die Baugruppe zwischen den Knicken ein."
+    ],
+    "first": 22
+  },
+  {
+    "page": 30,
+    "eye": [
+      -0.25,
+      -0.75,
+      1.0
+    ],
+    "placements": [
+      117,
+      118,
+      119,
+      121,
+      122
+    ],
+    "text": [
+      "Put the two stopped axles and blue pins through the seven-hole beam.",
+      "Før de to akslene med stopp og de blå pinnene gjennom bjelken med sju hull.",
+      "Проденьте обе оси с упором и синие штифты через балку с семью отверстиями.",
+      "Schiebe die beiden Achsen mit Anschlag und die blauen Stifte durch den Balken mit sieben Löchern."
+    ],
+    "first": 24
+  },
+  {
+    "page": 31,
+    "eye": [
+      -0.27,
+      -0.75,
+      1.0
+    ],
+    "placements": [
+      120,
+      123,
+      124,
+      125,
+      126,
+      130
+    ],
+    "text": [
+      "Sandwich the centre with the short beam and grey block. Attach the two long beams.",
+      "Klem midtpartiet mellom den korte bjelken og den grå klossen. Fest begge de lange bjelkene.",
+      "Зажмите центральную часть между короткой балкой и серым блоком. Закрепите обе длинные балки.",
+      "Klemme das Mittelstück zwischen den kurzen Balken und den grauen Block. Befestige beide langen Balken."
+    ],
+    "first": 24
+  },
+  {
+    "page": 34,
+    "eye": [
+      0.43,
+      1.0,
+      -0.61
+    ],
+    "placements": [
+      127,
+      128,
+      129,
+      131,
+      132,
+      133
+    ],
+    "text": [
+      "Seat the front bridge. Fit the rear bends over the projecting pins.",
+      "Sett den fremre tverrforbindelsen på plass. Tre de bakre vinkelstykkene på pinnene som stikker ut.",
+      "Установите переднюю перемычку. Наденьте задние изогнутые детали на выступающие штифты.",
+      "Setze die vordere Brücke ein. Stecke die hinteren Winkelstücke auf die hervorstehenden Stifte."
+    ]
+  },
+  {
+    "page": 35,
+    "eye": [
+      0.3,
       -0.85,
-      -0.55,
-      -1
+      -1.0
+    ],
+    "placements": [
+      134,
+      135,
+      136,
+      137
+    ],
+    "text": [
+      "Join the rear bends with the seven-hole and three-hole beams.",
+      "Koble sammen de bakre vinkelstykkene med bjelkene med sju og tre hull.",
+      "Соедините задние изогнутые детали балками с семью и тремя отверстиями.",
+      "Verbinde die hinteren Winkelstücke mit dem Balken mit sieben Löchern und dem mit drei Löchern."
     ]
   },
   {
     "page": 36,
-    "text": [
-      "Add the two short black supports to the centre of the grey frame.",
-      "Fest de to korte svarte støttene midt på den grå rammen.",
-      "Установите две короткие чёрные опоры в центре серой рамы.",
-      "Stecke die beiden kurzen schwarzen Stützen mittig auf den grauen Rahmen."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
+      -0.5,
+      -1.0,
+      0.45
+    ],
+    "placements": [
+      139,
+      140,
+      144,
+      145
+    ],
+    "text": [
+      "Insert four black pins in the top of the grey frame.",
+      "Sett fire svarte pinner øverst i den grå rammen.",
+      "Вставьте четыре чёрных штифта в верхнюю часть серой рамы.",
+      "Stecke vier schwarze Stifte oben in den grauen Rahmen."
+    ]
+  },
+  {
+    "page": 37,
+    "eye": [
+      0.5,
+      -1.0,
+      -0.45
+    ],
+    "placements": [
+      138,
+      141,
+      142,
+      143,
+      146,
+      147
+    ],
+    "text": [
+      "Add both five-hole beams with a pin at each end.",
+      "Monter begge bjelkene med fem hull med én pinne i hver ende.",
+      "Установите обе балки с пятью отверстиями, вставив по штифту с каждого конца.",
+      "Bringe beide Balken mit fünf Löchern an. Setze an jedem Ende einen Stift ein."
     ]
   },
   {
     "page": 38,
-    "text": [
-      "Build the medium motor carrier. Fit the two tan gears at right angles and support the cross axle.",
-      "Bygg holderen til den mellomstore motoren. Sett de to beige tannhjulene i rett vinkel og støtt tverrakslingen.",
-      "Соберите раму среднего мотора. Установите бежевые шестерни под прямым углом и закрепите поперечную ось.",
-      "Baue den Träger für den mittleren Motor. Setze die beigen Zahnräder rechtwinklig ein und stütze die Querachse."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
-    ]
+      0.56,
+      0.9,
+      -0.9
+    ],
+    "placements": [
+      148,
+      149,
+      150,
+      151,
+      155,
+      156,
+      157
+    ],
+    "text": [
+      "Fit the grey blocks alongside the lower motor lugs.",
+      "Fest de grå klossene ved siden av de nedre motorfestene.",
+      "Закрепите серые блоки рядом с нижними проушинами мотора.",
+      "Befestige die grauen Blöcke neben den unteren Motorösen."
+    ],
+    "first": 30
+  },
+  {
+    "page": 38,
+    "eye": [
+      0.16,
+      -0.57,
+      1.0
+    ],
+    "placements": [
+      152,
+      153,
+      154,
+      158,
+      159,
+      160
+    ],
+    "text": [
+      "Press the side beams on top. Insert the four front pins.",
+      "Trykk sidebjelkene på ovenfra. Sett inn de fire fremre pinnene.",
+      "Прижмите боковые балки сверху. Вставьте четыре передних штифта.",
+      "Drücke die Seitenbalken von oben auf. Setze die vier vorderen Stifte ein."
+    ],
+    "first": 30
+  },
+  {
+    "page": 39,
+    "eye": [
+      -0.8,
+      -0.38,
+      1.0
+    ],
+    "placements": [
+      161,
+      162,
+      163
+    ],
+    "text": [
+      "Fit one T-beam and put the small bevel gear on the motor axle.",
+      "Monter én T-bjelke og sett det lille koniske tannhjulet på motorakselen.",
+      "Установите одну Т-образную балку и наденьте малую коническую шестерню на ось мотора.",
+      "Bringe einen T-Balken an und stecke das kleine Kegelrad auf die Motorachse."
+    ],
+    "first": 30
+  },
+  {
+    "page": 40,
+    "eye": [
+      0.63,
+      -0.6,
+      1.0
+    ],
+    "placements": [
+      164,
+      165,
+      166,
+      167,
+      168
+    ],
+    "text": [
+      "Prepare the long axle with a yellow spacer, large bevel gear and two red bushes.",
+      "Tre en gul avstandsring, et stort konisk tannhjul og to røde bøssinger på den lange akselen.",
+      "Наденьте на длинную ось жёлтое распорное кольцо, большую коническую шестерню и две красные втулки.",
+      "Bestücke die lange Achse mit einem gelben Abstandshalter, dem großen Kegelrad und zwei roten Buchsen."
+    ],
+    "first": 33
+  },
+  {
+    "page": 42,
+    "eye": [
+      1.0,
+      -0.53,
+      1.0
+    ],
+    "placements": [
+      169
+    ],
+    "text": [
+      "Engage the gears and close the axle support with the other T-beam.",
+      "La tannhjulene gripe inn i hverandre og lukk akselstøtten med den andre T-bjelken.",
+      "Введите шестерни в зацепление и замкните опору оси второй Т-образной балкой.",
+      "Lass die Zahnräder ineinandergreifen und schließe die Achshalterung mit dem zweiten T-Balken."
+    ],
+    "first": 30
   },
   {
     "page": 44,
-    "text": [
-      "Make the front arch with two black bends and a grey axle. Seat the assembly above the drive motors.",
-      "Lag frontbøylen med to svarte vinkler og en grå aksling. Sett den på plass over drivmotorene.",
-      "Соберите переднюю арку из двух чёрных уголков и серой оси. Установите узел над ведущими моторами.",
-      "Baue den vorderen Bügel aus zwei schwarzen Winkeln und einer grauen Achse. Setze ihn über die Antriebsmotoren."
-    ],
     "eye": [
-      0.88,
-      -0.55,
+      0.08,
+      0.6,
       1
-    ]
+    ],
+    "placements": [
+      170,
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "text": [
+      "Pin both red elbows to the T-beams. Point the blue pins down.",
+      "Fest begge de røde vinkelstykkene til T-bjelkene med pinner. De blå pinnene skal peke ned.",
+      "Закрепите оба красных уголка на Т-образных балках штифтами. Направьте синие штифты вниз.",
+      "Befestige beide roten Winkel mit Stiften an den T-Balken. Die blauen Stifte zeigen nach unten."
+    ],
+    "first": 35
+  },
+  {
+    "page": 45,
+    "eye": [
+      -0.45,
+      0.8,
+      1.0
+    ],
+    "placements": [
+      176,
+      177,
+      181
+    ],
+    "text": [
+      "Turn the motor over. Add the crossbeam and two black pins.",
+      "Snu motoren. Fest tverrbjelken og sett inn to svarte pinner.",
+      "Переверните мотор. Установите поперечину и два чёрных штифта.",
+      "Drehe den Motor um. Bringe den Querbalken und zwei schwarze Stifte an."
+    ],
+    "first": 30
+  },
+  {
+    "page": 46,
+    "eye": [
+      0.42,
+      1.0,
+      0.68
+    ],
+    "placements": [
+      178,
+      179,
+      182,
+      183
+    ],
+    "text": [
+      "Press both red links onto the projecting pins. Slide the red axles outwards.",
+      "Trykk de to røde leddene på pinnene som stikker ut. Skyv de røde akslene utover.",
+      "Наденьте оба красных звена на выступающие штифты. Сдвиньте красные оси наружу.",
+      "Drücke beide roten Laschen auf die hervorstehenden Stifte. Schiebe die roten Achsen nach außen."
+    ],
+    "first": 30
+  },
+  {
+    "page": 47,
+    "eye": [
+      0.75,
+      -0.42,
+      1.0
+    ],
+    "placements": [
+      180,
+      184,
+      185
+    ],
+    "text": [
+      "Connect the two black arms with the grey axle. Seat the motor on the frame.",
+      "Koble sammen de to svarte armene med den grå akselen. Sett motoren på rammen.",
+      "Соедините два чёрных рычага серой осью. Установите мотор на раму.",
+      "Verbinde die beiden schwarzen Arme mit der grauen Achse. Setze den Motor auf den Rahmen."
+    ],
+    "first": 30
   },
   {
     "page": 49,
-    "text": [
-      "Raise four red posts and seat the EV3 with the numbered ports at the front.",
-      "Monter fire røde stolper og sett EV3 på plass med de nummererte portene foran.",
-      "Установите четыре красные стойки и поставьте EV3 пронумерованными портами вперёд.",
-      "Montiere vier rote Stützen und setze den EV3 mit den nummerierten Anschlüssen nach vorn auf."
-    ],
     "eye": [
-      -0.85,
-      -0.55,
-      -1
+      0.74,
+      -0.86,
+      -0.56
+    ],
+    "placements": [
+      186,
+      187,
+      189,
+      190,
+      192,
+      193,
+      195,
+      196
+    ],
+    "text": [
+      "Build two grey rear posts and two short red front posts.",
+      "Bygg to grå stolper bak og to korte røde stolper foran.",
+      "Соберите две серые задние стойки и две короткие красные передние стойки.",
+      "Baue zwei graue Stützen für hinten und zwei kurze rote Stützen für vorn."
+    ]
+  },
+  {
+    "page": 50,
+    "eye": [
+      0.62,
+      -0.93,
+      -0.68
+    ],
+    "placements": [
+      188,
+      191,
+      194,
+      197
+    ],
+    "text": [
+      "Fit four red stop bushes over the posts with the pins up.",
+      "Tre fire røde stoppbøssinger på stolpene med pinnene opp.",
+      "Наденьте четыре красные стопорные втулки на стойки так, чтобы штифты смотрели вверх.",
+      "Stecke vier rote Anschlagbuchsen auf die Stützen. Die Stifte zeigen nach oben."
+    ]
+  },
+  {
+    "page": 51,
+    "eye": [
+      0.18,
+      -0.45,
+      1.0
+    ],
+    "placements": [
+      198,
+      200,
+      201,
+      203,
+      204
+    ],
+    "text": [
+      "Seat the EV3 with motor sockets forward. Fit the black and blue side pins.",
+      "Sett EV3-klossen på plass med motorkontaktene vendt fremover. Sett inn de svarte og blå sidepinnene.",
+      "Установите блок EV3 разъёмами моторов вперёд. Вставьте чёрные и синие боковые штифты.",
+      "Setze den EV3-Stein mit den Motorbuchsen nach vorn ein. Stecke die schwarzen und blauen Stifte an den Seiten ein."
     ]
   },
   {
     "page": 52,
-    "text": [
-      "Clip the bent black stays between the EV3 and the motor frame on both sides.",
-      "Fest de svarte vinkelstagene mellom EV3 og motorrammen på begge sider.",
-      "Закрепите чёрные изогнутые распорки между EV3 и рамой моторов с обеих сторон.",
-      "Stecke auf beiden Seiten die schwarzen Winkelstreben zwischen EV3 und Motorrahmen."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
+      0.15,
+      -0.5,
+      1.0
+    ],
+    "placements": [
+      199,
+      202
+    ],
+    "text": [
+      "Connect each side of the EV3 to the motor frame with a bent beam.",
+      "Fest EV3-klossen til motorrammen med en bøyd bjelke på hver side.",
+      "С каждой стороны соедините блок EV3 с рамой мотора изогнутой балкой.",
+      "Verbinde den EV3-Stein auf jeder Seite durch einen gebogenen Balken mit dem Motorrahmen."
     ]
   },
   {
     "page": 53,
-    "text": [
-      "Pair one long and one short white panel on each side. Keep the smooth faces out.",
-      "Sett sammen et langt og et kort hvitt panel på hver side. La de glatte flatene vende ut.",
-      "С каждой стороны соедините длинную и короткую белые панели гладкой стороной наружу.",
-      "Verbinde je eine lange und eine kurze weiße Verkleidung pro Seite. Die glatten Flächen zeigen nach außen."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
-    ]
+      0.8,
+      0.78,
+      0.36
+    ],
+    "placements": [
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212
+    ],
+    "text": [
+      "Join a medium and a long panel. Fit four pins underneath and attach the pair.",
+      "Koble sammen et mellomlangt og et langt panel. Sett fire pinner på undersiden og fest panelparet.",
+      "Соедините среднюю и длинную панели. Вставьте снизу четыре штифта и закрепите пару панелей.",
+      "Verbinde ein mittellanges mit einem langen Paneel. Setze unten vier Stifte ein und befestige das Paneelpaar."
+    ],
+    "first": 43
+  },
+  {
+    "page": 56,
+    "eye": [
+      -0.8,
+      0.78,
+      0.36
+    ],
+    "placements": [
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220
+    ],
+    "text": [
+      "Make the opposite pair with the smooth faces out. Press onto the other rail.",
+      "Bygg det motsatte panelparet med de glatte sidene ut. Trykk det fast på den andre skinnen.",
+      "Соберите вторую пару панелей гладкими сторонами наружу. Прижмите её к другой продольной балке до фиксации.",
+      "Baue das gegenüberliegende Paneelpaar mit den glatten Flächen nach außen. Drücke es auf die andere Schiene."
+    ],
+    "first": 44
   },
   {
     "page": 59,
-    "text": [
-      "Fit the colour sensor in the front corner with its lenses down. Leave room for the plug.",
-      "Fest fargesensoren i fremre hjørne med linsene ned. La det være plass til pluggen.",
-      "Установите датчик цвета в переднем углу линзами вниз. Оставьте место для штекера.",
-      "Setze den Farbsensor mit den Linsen nach unten in die vordere Ecke. Lass Platz für den Stecker."
-    ],
     "eye": [
-      0.88,
-      -0.55,
-      1
-    ]
+      0.82,
+      0.78,
+      1.0
+    ],
+    "placements": [
+      221,
+      222,
+      223,
+      224,
+      225,
+      226
+    ],
+    "text": [
+      "Pin the sensor to the five-hole side beam with the lenses down. Check the leads on pages 61–64.",
+      "Fest sensoren med pinner til sidebjelken med fem hull. La linsene peke ned. Sjekk kabelføringen på side 61–64.",
+      "Закрепите датчик штифтами на боковой балке с пятью отверстиями линзами вниз. Сверьте прокладку кабелей со страницами 61–64.",
+      "Befestige den Sensor mit Stiften am seitlichen Balken mit fünf Löchern. Die Linsen zeigen nach unten. Prüfe die Kabelführung auf den Seiten 61–64."
+    ],
+    "first": 45
   }
 ]

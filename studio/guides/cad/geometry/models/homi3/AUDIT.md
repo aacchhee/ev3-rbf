@@ -1,6 +1,6 @@
 # HOMI3 from loose parts
 
-Read the [original instructions](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) first. Compare the [original cover](../../../../lessons/ev3lessons/homi3/1.webp) with the last stage. Page references below count the cover as page 1.
+Read the [original instructions](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) first. Compare the [original cover](../../../../lessons/ev3lessons/homi3/1.webp) with the completed model at the start of the guide. Page references below count the cover as page 1.
 
 Use the EV3 Home set (31313). Gather the EV3, two large motors, the medium motor, colour sensor, two black rims with tyres, four leads and the Technic hardware in the original parts boxes. The medium motor output and floor sensor mark the front.
 
@@ -36,7 +36,7 @@ Add the long black inner beams with their red tips toward the front. Fit a yello
 
 ### 6. Long side rails
 
-Build two outer rails with the connector blocks at the joints. Place the red strips above the long black beams. Turn one rail over to mirror the other before joining both to the motor chassis.
+Build two outer rails with the connector blocks at the joints. Place the red strips above the long black beams. Keep both strips on top. Pin the lower L-beams at the grey side brackets.
 
 [Original, PDF pages 20–23](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf#page=20) · [Illustration](../../../../lessons/ev3lessons/homi3/23.webp)
 
@@ -72,7 +72,7 @@ Fasten the red lower links and the crosspiece. Raise the two black bent beams ar
 
 ### 12. Controller
 
-Build the four red mounting posts in pairs. Seat the EV3 on the posts with the numbered sockets over the gear arch.
+Build the four red mounting posts in pairs. Seat the EV3 on the posts with the four motor sockets over the gear arch. The numbered inputs face the rear.
 
 [Original, PDF pages 49–51](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf#page=49) · [Illustration](../../../../lessons/ev3lessons/homi3/51.webp)
 
@@ -84,23 +84,29 @@ Connect each bent black stay first to the EV3 side holes and then to its lower a
 
 ### 14. Panels
 
-Join the broad ends of one long and one short panel. Fit the longer tip toward the front. Repeat on the other side with the smooth surfaces outward.
+Join the broad ends of one long and one medium panel. Fit the longer tip toward the front. Repeat on the other side with the smooth surfaces outward.
 
 [Original, PDF pages 53–58](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf#page=53) · [Illustration](../../../../lessons/ev3lessons/homi3/58.webp)
 
 ### 15. Sensor and wiring
 
-Attach the colour sensor to the front corner beside the wheel. Aim its windows at the floor. The wiring photos show the sensor on 1, the centre motor on A and the drive motors on B and C. Route the leads clear of the tyres.
+Attach the colour sensor to the front corner beside the wheel. Pass the 3L axle through the centre hole parallel to the side rail. Seat the two blue pins in holes 2 and 4 of the five-hole side beam, counting from the front. Aim the windows at the floor. The wiring photos show the sensor on 1, the centre motor on A and the drive motors on B and C. Route the leads clear of the tyres.
 
 [Original, PDF pages 59–64](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf#page=59) · [Illustration](../../../../lessons/ev3lessons/homi3/64.webp)
 
-## Scope and placement details
+## What to verify
 
-The reference follows the white panels in the cover drawing. The last three photos show blue panels instead. Leads are omitted so the socket faces remain visible. Underbody links, roller axle length, spacing between the two bevel gears, fairing pins and the four EV3 supports are approximations. Use the original views for hidden connectors and exact pin selection. The drawing has no simulated gear engagement or collision test and has not been bench built.
+The 15 sections above cover 45 illustrated stages. The white fairings follow the cover drawing. The wiring photographs show blue panels. Compare the [31313 parts list, page 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47). Use all four red eleven-hole beams, two at the roller and two on the upper rails. The 43.2 mm tyres fit the two black rims. The roller uses a bare small rim. The bevel pair uses one tan 12-tooth gear at the motor and one tan 20-tooth gear on the cross axle.
+
+In stages 39 and 40 the two grey 3L axles enter the rear stop bushes. Each front 2L axle joins two stop bushes. The round end of each upper pin points upwards. Check [pages 49 and 50](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf#page=49) before seating the brick.
+
+The reconstruction omits flexible leads. Hidden connector depths, the phase of the bevel gears and the arch position are inferred. The checks cover one digital pose. Gear engagement under load, wheel clearance in motion and sensor response need physical tests.
 
 ## Rebuild
 
-Run `python assemble.py` with Python 3.10 or newer in this folder to regenerate [model.ldr](model.ldr) and [steps.json](steps.json). Open the model with an LDraw viewer using the official parts library. Each section above corresponds to a cumulative group separated by `0 STEP`. Each group includes a recommended viewing direction and captions in English, Norwegian Bokmål, Russian and German. The model uses 20 LDraw units per Technic hole interval, +Y down and +Z forward.
+Run `python -B assemble.py` in this folder with Python 3.11 or newer. The generator places 226 parts from the editable geometry in the order given by [steps.json](steps.json). The placement numbers in that file identify the original geometry entries. Each occurs once. The captions are in English, Norwegian Bokmål, Russian and German. The model uses 20 LDraw units per Technic hole interval, +Y down and +Z forward.
+
+With NumPy and the local official parts archive, run `python -B check_fit.py path/to/ldraw-library.zip`. It checks the roller and colour sensor, the seating of 131 fasteners and the six individual 32054 joints. The strict test reports six contacts because it extends a solid pin core through the hollow end of the bush. The additional test checks the actual bore and shaft positions of each pair without changing the shared checker.
 
 ## Credits
 

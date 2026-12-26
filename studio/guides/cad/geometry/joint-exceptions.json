@@ -196,5 +196,59 @@
       289
     ],
     "reason": "ROOST3R pp. 179-183, second wing. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      188,
+      189
+    ],
+    "reason": "HOMI3 pp. 49-51, left lower front support. The 2L 32062 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      192,
+      193
+    ],
+    "reason": "HOMI3 pp. 49-51, right lower front support. The 2L 32062 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      194,
+      186
+    ],
+    "reason": "HOMI3 pp. 49-51, left upper rear support. The 3L 4519 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      195,
+      189
+    ],
+    "reason": "HOMI3 pp. 49-51, left upper front support. The 2L 32062 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      196,
+      190
+    ],
+    "reason": "HOMI3 pp. 49-51, right upper rear support. The 3L 4519 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
+  },
+  {
+    "model": "homi3/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      197,
+      193
+    ],
+    "reason": "HOMI3 pp. 49-51, right upper front support. The 2L 32062 axle seats in the hollow end of 32054 at local x=-30..-10. The core test spans the bush as well as the pin."
   }
 ]
