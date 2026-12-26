@@ -26,9 +26,18 @@ This variant uses the [45544 Education inventory](https://assets.education.lego.
 
 **Lower ties, stage 16.** This variant of page 60, step 58, keeps both 8L axles under the returning belt. Pass them through holes 2 and 5 from the rear of the nine-hole feet. Lay each thin four-hole beam flat along the outside of a foot. The [close-up](details/16.png) shows both axles. The smallest vertical gap from either strap or shaft to the lower straight run measures 29.0566 LDU in the pinned meshes.
 
-**Tray travel, stage 29.** The two attachment links are four pitches apart. Keeping one complete link flat beyond each mount gives 14 working positions over 390 LDU (156 mm), from −360 to +30 LDU relative to the drawing. At +30 the stops remain 9.4065 LDU short of the touch sensor. The [switch detail](details/29b.png) shows first contact with the unloaded button at +39.4065 LDU.
+**Tray travel, stage 29.** The two attachment links are four pitches apart. The normal stroke gives 14 working positions over 390 LDU (156 mm), from −360 to +30 LDU relative to the drawing. In that range a full free link stays flat beyond each mount. At +30 the stops remain 9.4065 LDU short of the touch sensor. The [switch detail](details/29b.png) shows nominal first contact with the unloaded button at +39.4065 LDU.
 
-Check home separately with power off. From the switch end of normal travel, slide slowly by hand to the first click, at most another 6 mm. At this upper limit (+45 LDU), half a link (15 LDU) remains flat before the turn. The stops would extend 5.5935 LDU into the unloaded button profile. That figure is a geometric allowance. Actual button travel, the click point, belt tension and lead slack need a physical check. Return to the working range. If the switch did not click, inspect the alignment before trying again.
+Check home separately with power off. From the switch end of normal travel, slide slowly by hand to the first click, at most another 6 mm. Watch from the side. Both hinges of each link pinned to the tray must stay level. The neighbouring free link can turn down, as in the [side view at the 6 mm limit](details/29c.png). Return to the working range. If the switch did not click, inspect the alignment before trying again.
+
+The 30 LDU pitch forms a chord on the ten-tooth wheel. At the start of a turn its hinges lie 15 LDU either side of the wheel centre. The free link (placement 233) starts turning at +37.4065 LDU. The next link (234) carries the tray and would only start turning at +67.4065 LDU. The check follows the shared hinge around the pitch circle and adjusts the tray height as the wheel rotates.
+
+| Position | Free link tilt | Drop across free link | Shared hinge before wheel centre | Travel before a tray link tilts |
+| --- | ---: | ---: | ---: | ---: |
+| First contact (+39.4065 LDU) | 2.466° | 1.291 LDU | 13 LDU | 28 LDU |
+| Manual limit (+45 LDU) | 9.223° | 4.809 LDU | 7.4065 LDU | 22.4065 LDU |
+
+The geometric margins describe the link motion only. Keep the 6 mm limit even if both mounts remain level. At that limit the stops would extend 5.5935 LDU into the unloaded button profile. Actual button travel, the click point, belt tension and lead slack need a physical check.
 
 The [named joint records](../../joint-exceptions.json) are limited to ten hollow stop bushes and the two swivel eyes.
 

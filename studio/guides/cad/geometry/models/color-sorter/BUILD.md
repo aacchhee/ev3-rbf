@@ -240,7 +240,7 @@ Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. In this ve
 
 ### 29 · [LEGO pp. 111-114](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltc07cd1e69ab4c867/5f8801f31e95ad78fa1e8bac/ev3-model-core-set-color-sorter.pdf?locale=en-us#page=111)
 
-Fit the last 43 links around the four sprockets under the gate. Close the belt without force. Mount the gate above the drive and connect the medium motor to A (35 cm). Keep leads clear. Normal travel spans 13 link pitches (156 mm). Leave one full link flat beyond each mount. For a separate home check, switch off. From the switch end of normal travel, slide slowly by hand towards the red button. Stop at the first click or after 6 mm more, whichever comes first. Keep at least half a link flat before the turn. Slide back into range. If there was no click, check alignment.
+Fit the last 43 links around the four sprockets under the gate. Close the belt without force. Mount the gate above the drive and connect the medium motor to A (35 cm). Keep leads clear. Normal travel spans 13 link pitches (156 mm). Leave one full link flat beyond each mount. For a separate home check, switch off. From the switch end of normal travel, slide slowly by hand towards the red button. Stop at the first click or after 6 mm more, whichever comes first. Watch from the side. Both links pinned to the tray must stay completely flat, with both hinges level on each link. The free link beside the sprocket may tilt down, as shown at the 6 mm limit. Slide back into range. If there was no click, check alignment.
 
 43 × black `57518`
 

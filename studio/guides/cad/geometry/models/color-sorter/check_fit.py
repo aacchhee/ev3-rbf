@@ -1,6 +1,6 @@
 """Read the exported Color Sorter and check the link train, gate and chute."""
 from functools import lru_cache
-from math import cos, dist, pi, sin
+from math import asin, cos, degrees, dist, pi, sin
 from pathlib import Path
 import sys
 from zipfile import ZipFile
@@ -257,31 +257,72 @@ def travel(meshes):
         dx = lo + offset * 30
         near((first+dx+17,last+dx+17), (straight[1+offset],straight[5+offset]),
              "travel link pair")
-    print(f"Fourteen indexed tray positions over {hi-lo:.1f} LDU with one link at each end")
+    # With a horizontal 30 LDU chord, the two hinges straddle the wheel
+    # centre by 15 LDU each. The free link starts turning one pitch before
+    # the mounting link. These limits move with the chain's tooth phase.
+    near((lo, hi), (-360, 30), "working stroke")
+    left, *_, right = sorted(point(r)[0] for r in rows(57519))
+    free, mount = sorted(rows(57518, 20), key=lambda r: -point(r)[0])[:2]
+    near(point(free, 0, 0, -30), point(mount), "adjacent free link")
+    near((point(mount)[0],), (last+17,), "leading mounting hinge")
+    free_turn = right + 15 - point(free)[0]
+    mount_turn = right + 15 - point(mount)[0]
+    if min(first+17-30+lo - (left-15), mount_turn-hi) < 30-.002:
+        raise ValueError("Normal stroke needs a full free link at both ends")
+    print(f"Fourteen positions over {hi-lo:.1f} LDU, free link turns at {free_turn:+.4f}, "
+          f"first mounting link at {mount_turn:+.4f} LDU")
 
-    # The red button is unloaded in the CAD file. A separate hand check
-    # may use half the last flat link. Stop at the first click in practice.
-    from manual import home_pose
-
+    # The unloaded switch and stops meet during the manual approach.
+    # Stop at the first click or 6 mm beyond the working stroke.
     sensor = one(95648)
     nose = list(surface(sensor, meshes))
     x, cy, cz = point(sensor, 0, -40, -80)
     near((min(v[0] for v in nose),), (x,), "unloaded switch face")
     stops = [max(rows(pid, 20), key=lambda r: point(r)[0]) for pid in (48989, 32140)]
-    edges = [max(px for px, py, pz in surface(r, meshes) if dist((py, pz), (cy, cz)) <= 7.5)
-             for r in stops]
+    edges = [max(v[0] for v in surface(r, meshes)) for r in stops]
     contact = x - max(edges)
     cap = hi + 15
-    flat = straight[-1] - (last + 17 + cap)
-    near(edges, [x-contact]*2, "both stops at button")
-    if not hi < contact < cap or flat < 15-.002:
-        raise ValueError(("manual switch approach", hi, contact, cap, flat))
+    if not hi < free_turn < contact < cap < mount_turn:
+        raise ValueError(("manual switch approach", hi, free_turn, contact, cap, mount_turn))
     if any(px < max(edges)+cap and (abs(py-cy) > 10 or abs(pz-cz) > 10) for px, py, pz in nose):
         raise ValueError("Stop reaches beyond button into switch body")
-    picture = home_pose([r for _, group in groups for r in group])
-    near((point(picture[-1])[0]-point(stops[-1])[0],), (contact,), "guide first contact")
-    print(f"Switch gap {contact-hi:.4f} LDU, first touch {contact:+.4f}, "
-          f"manual limit {cap:+.1f}, flat link remaining {flat:.1f} LDU")
+    print(f"Switch gap {contact-hi:.4f} LDU, first touch {contact:+.4f}, limit {cap:+.1f} LDU")
+
+    from manual import home_pose, limit_pose
+
+    flat = [r for _, group in groups for r in group]
+    radius = 15/sin(pi/10)
+    for dx in (contact, cap):
+        # In this interval the outer hinge of the mounted link travels on
+        # the pitch circle. Update the tray height as well as its X position.
+        gap = right - (point(mount)[0]+dx)
+        height = -(radius**2-gap**2)**.5
+        dy = height - point(mount)[1]
+        tilt = pi/10 - asin(gap/radius)
+        drop = 30*sin(tilt)
+        hits = [max(px for px, py, pz in surface(r, meshes)
+                    if dist((py+dy, pz), (cy, cz)) <= 7.5) for r in stops]
+        near(hits, [x-contact]*2, "both stops in the button band at moving height")
+        print(f"At {dx:+.4f} the free link tilts {degrees(tilt):.3f} degrees, "
+              f"drops {drop:.3f} LDU, hinge {gap:.4f} LDU before centre, "
+              f"{mount_turn-dx:.4f} LDU before a mounting link tilts")
+        if dx == contact:
+            stop = point(stops[-1])
+            near(point(home_pose(flat)[-1]), (stop[0]+dx, stop[1]+dy, stop[2]), "first touch")
+            continue
+        # Check the actual side-view plate at the manual limit.
+        picture = limit_pose(flat)
+        for corner, link in zip(picture[1:3], (picture[3], picture[7]), strict=True):
+            near((point(link)[1], point(link, 0, 0, -30)[1]), (height, height), "level mount")
+            match([point(corner, 0, y, -10) for y in (0, -40)],
+                  [point(link, v, -14, -17) for v in (-20, 20)], "plate attachment")
+        hinge = point(picture[3])
+        near(hinge, (right-gap, height, 0), "leading hinge on drive wheel")
+        near((point(picture[9])[1]-height,), (drop,), "turning free link")
+        for link in picture[9:]:
+            near(point(link, 0, 0, -30), hinge, "side-view hinge")
+            hinge = point(link)
+            near((dist(hinge, point(picture[0])),), (radius,), "side-view pitch radius")
 
 
 if __name__ == "__main__":
