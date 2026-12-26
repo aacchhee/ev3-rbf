@@ -14,6 +14,7 @@ STAGE = 'Stage|Trinn|Этап|Schritt'
 TRAY = 'Loose parts|Løse deler|Детали|Einzelteile'
 STOCK_LABEL = 'Parts used|Deler i bruk|Расход деталей|Teilebedarf'
 HOOKS = {
+    '19': 'tan|beige|бежевый|beige',
     '0': 'black|svart|чёрный|schwarz',
     '1': 'blue|blå|синий|blau',
     '4': 'red|rød|красный|rot',

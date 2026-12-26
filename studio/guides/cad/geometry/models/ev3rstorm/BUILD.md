@@ -1,281 +1,395 @@
-# EV3RSTORM · Mission 6
+# EV3RSTORM · Tracked torso
 
-Start with loose parts from 31313. Follow the 32 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+Build a tracked EV3RSTORM with an infrared head, two poseable shoulders and a motor-driven wrist crank.
 
-**Static reconstruction.** Read the [source record and limitations](AUDIT.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+Start with loose pieces from one 31313 set. Fit each dark part to the pale assembly. A single belt is one piece.
 
-![Assembled EV3RSTORM](overview.png)
+137 physical pieces · [LDraw](model.ldr) · [Guide](guide.qmd) · [Checks](AUDIT.md)
 
-[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+[LEGO EV3RSTORM](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [LEGO TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [31313, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
 
-## First foot and shin
+TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Adapted chassis and new mechanism by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/documentation/licenses-and-legal/legal-information).
+
+![Overview](overview.png)
+
+[Front](front.png) · [Rear](back.png) · [Side](side.png)
+
+## Tracked base
 
 ### 1
 
-Pin the three-hole spacers to the bent rails. Join each 5L beam to a 9L beam. Leave the transverse axle holes open. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.
+Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.
 
-[LEGO pp. 4-7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=4) · 2 × black `32271` · 2 × black `40490` · 2 × black `32316` · 8 × black `2780` · 3 × red `32184` · 1 × black `32523` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
+2 × 64179 · 1 × 48989 · 8 × 2780
 
-![Pin the three-hole spacers to the bent rails. Join each 5L beam to a 9L beam. Leave the transverse axle holes open. Add the long rails and red blocks. Put the rim and yellow half bush on the stop axle. Check that the yellow bush sits outside the rim.](steps/ev3rstorm-01.png)
+![Loose parts](parts/01.png)
+
+![Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.](steps/ev3rstorm-01.png)
 
 ### 2
 
-Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears. Turn the rim by hand. The belt should stay centred.
+Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.
 
-[LEGO pp. 7-9](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=7) · 1 × grey `32073` · 2 × grey `32269` · 3 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
+2 × 64178 · 4 × 48989
 
-![Seat two grey gears with a red bush between them. Fit the transverse seven-hole beam and stretch the first belt around rim and gears. Turn the rim by hand. The belt should stay centred.](steps/ev3rstorm-02.png)
+![Loose parts](parts/02.png)
+
+![Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.](steps/ev3rstorm-02.png)
 
 ### 3
 
-Fit the grey block and T-beam to the first large motor. Plug in a 25 cm lead and attach the bent support with a six-hole axle. The motor socket must remain accessible from above.
+Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.
 
-[LEGO pp. 10-12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=10) · 1 × white `95658` · 1 × black `32523` · 1 × grey `48989` · 1 × black `60484` · 3 × black `2780` · 1 × black `32271` · 1 × blue `43093` · 1 × black `3706`
+1 × 95658 · 2 × 32054 · 4 × 2780
 
-![Fit the grey block and T-beam to the first large motor. Plug in a 25 cm lead and attach the bent support with a six-hole axle. The motor socket must remain accessible from above.](steps/ev3rstorm-03.png)
+![Loose parts](parts/03.png)
+
+Seat the red pins before adding the EV3. The four black pins point up.
+
+![Detail](details/03-1.png)
+
+![Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.](steps/ev3rstorm-03.png)
 
 ### 4
 
-Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot. Check the estimated spacing before closing. Both axles should slide in without bending the rails.
+Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.
 
-[LEGO pp. 13-18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=13) · 1 × black `32526` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `32184` · 3 × black `2780` · 3 × blue `6558` · 2 × blue `43093` · 1 × red `42003` · 2 × black `32271` · 1 × black `41239`
+2 × 32054 · 1 × 95658 · 1 × 95646
 
-![Build the hip on two parallel axles. Add the 13-hole rail and the opposite brace. Couple the red hub to the first foot. Check the estimated spacing before closing. Both axles should slide in without bending the rails.](steps/ev3rstorm-04.png)
+![Loose parts](parts/04.png)
+
+View from the second motor side with the motor removed.
+
+![Detail](details/04-1.png)
+
+![Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.](steps/ev3rstorm-04.png)
+
+## First track
 
 ### 5
 
-Pin the two bent shin rails around the grey block. Insert the upper axle and put the small wheel and tyre on the lower axle. Spin the small wheel. It should clear both rails.
+Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.
 
-[LEGO pp. 19-23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=19) · 1 × black `40490` · 1 × dark grey `55013` · 1 × grey `42610` · 1 × rubber black `50951` · 1 × grey `48989` · 1 × black `32140` · 2 × black `32009` · 1 × black `32523` · 4 × black `2780` · 1 × black `60483` · 3 × blue `6558` · 1 × blue `43093` · 1 × grey `3673` · 1 × grey `4519` · 1 × black `3706`
+1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523
 
-![Pin the two bent shin rails around the grey block. Insert the upper axle and put the small wheel and tyre on the lower axle. Spin the small wheel. It should clear both rails.](steps/ev3rstorm-05.png)
+![Loose parts](parts/05.png)
+
+Place the blue pin four holes from the rear end.
+
+![Detail](details/05-1.png)
+
+![Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.](steps/ev3rstorm-05.png)
 
 ### 6
 
-Clip on the white fairings. Swing the motor upright, lock the upper axle and add the paired hip beams. Check the panel tips against the moving belt.
+Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.
 
-[LEGO pp. 24-27](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=24) · 1 × white `64393` · 1 × white `64681` · 2 × black `32524` · 1 × grey `48989` · 1 × blue `6558`
+2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695
 
-![Clip on the white fairings. Swing the motor upright, lock the upper axle and add the paired hip beams. Check the panel tips against the moving belt.](steps/ev3rstorm-06.png)
+![Loose parts](parts/06.png)
 
-## Second foot and shin
+![Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.](steps/ev3rstorm-06.png)
 
 ### 7
 
-Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor. Stand both feet together. The axle ends should face each other.
+Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.
 
-[LEGO pp. 28-31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=28) · 2 × black `32271` · 2 × black `40490` · 1 × black `32523` · 2 × black `32316` · 8 × black `2780` · 3 × red `32184` · 1 × grey `44294` · 1 × dark grey `55013` · 1 × black `56145` · 1 × yellow `32123b`
+1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713
 
-![Reverse the second pair of rails and spacers. Leave the long end of the rim axle pointing towards the other motor. Stand both feet together. The axle ends should face each other.](steps/ev3rstorm-07.png)
+![Loose parts](parts/07.png)
+
+Red bush between the two gears.
+
+![Detail](details/07-1.png)
+
+![Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.](steps/ev3rstorm-07.png)
 
 ### 8
 
-Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears. The two rim centres must be level.
+Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.
 
-[LEGO pp. 31-33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=31) · 1 × grey `32073` · 2 × grey `32269` · 3 × black `2780` · 1 × red `3713` · 1 × black `32524` · 1 × rubber track (53992)
+1 × 32073 · 1 × 32123b · 1 × 56145
 
-![Fit the other two gears and the crossbar. Centre the second belt over the rim and both gears. The two rim centres must be level.](steps/ev3rstorm-08.png)
+![Loose parts](parts/08.png)
+
+![Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.](steps/ev3rstorm-08.png)
 
 ### 9
 
-Pin the second T-beam and grey block to the other motor. Plug in its 25 cm lead and mirror the bracket. Run both leads up the inside, clear of the hubs.
+Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.
 
-[LEGO pp. 34-36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=34) · 1 × white `95658` · 1 × black `32523` · 1 × grey `48989` · 1 × black `60484` · 3 × black `2780` · 1 × black `32271` · 1 × blue `43093` · 1 × black `3706`
+1 × 41239 · 1 × 2780 · 1 × 53992
 
-![Pin the second T-beam and grey block to the other motor. Plug in its 25 cm lead and mirror the bracket. Run both leads up the inside, clear of the hubs.](steps/ev3rstorm-09.png)
+![Loose parts](parts/09.png)
+
+The black pin and two long axle ends face the body.
+
+![Detail](details/09-1.png)
+
+![Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.](steps/ev3rstorm-09.png)
+
+## Second track
 
 ### 10
 
-Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot. Check both hips from behind. The red blocks should line up.
+Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.
 
-[LEGO pp. 37-40](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=37) · 1 × black `32526` · 1 × black `32316` · 1 × black `32523` · 2 × black `3706` · 2 × red `32184` · 3 × black `2780` · 3 × blue `6558` · 2 × blue `43093` · 1 × red `42003` · 2 × black `32271`
+1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523
 
-![Build the opposite hip. Pass the two black axles through the red blocks. Seat its motor against the second foot. Check both hips from behind. The red blocks should line up.](steps/ev3rstorm-10.png)
+![Loose parts](parts/10.png)
+
+Mirror the three pins.
+
+![Detail](details/10-1.png)
+
+![Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.](steps/ev3rstorm-10.png)
 
 ### 11
 
-Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the stopped end of the axle. Check both small wheels turn freely.
+Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.
 
-[LEGO pp. 41-45](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=41) · 1 × black `40490` · 1 × dark grey `55013` · 1 × grey `42610` · 1 × rubber black `50951` · 1 × grey `48989` · 1 × black `32140` · 2 × black `32009` · 1 × black `60483` · 4 × black `2780` · 1 × black `32523` · 3 × blue `6558` · 1 × blue `43093` · 1 × grey `3673` · 1 × grey `4519` · 1 × black `3706`
+2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695
 
-![Space the other two shin rails with the grey block. Slide the small wheel and tyre onto the stopped end of the axle. Check both small wheels turn freely.](steps/ev3rstorm-11.png)
+![Loose parts](parts/11.png)
+
+![Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.](steps/ev3rstorm-11.png)
 
 ### 12
 
-Attach both white panels. Rotate this motor upright. Align the hips and press the blue pins into the bridge. Set the legs upright. Both tracks should lie flat.
+Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.
 
-[LEGO pp. 46-49](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=46) · 1 × white `64393` · 1 × white `64681`
+1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713
 
-![Attach both white panels. Rotate this motor upright. Align the hips and press the blue pins into the bridge. Set the legs upright. Both tracks should lie flat.](steps/ev3rstorm-12.png)
+![Loose parts](parts/12.png)
 
-## Brick and leads
+Secure the stack of three spacers.
+
+![Detail](details/12-1.png)
+
+![Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.](steps/ev3rstorm-12.png)
 
 ### 13
 
-Join the hips with the 13-hole beam. Face the EV3 display forward and secure the red pins. Viewed from the display, connect the right motor to B and left to C. Check the holes before pressing in the pins. Both sides should hold without spreading.
+Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.
 
-[LEGO pp. 50-52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=50) · 1 × black `41239` · 2 × red `32054` · 1 × white `95646`
+1 × 32073 · 1 × 32123b · 1 × 56145
 
-![Join the hips with the 13-hole beam. Face the EV3 display forward and secure the red pins. Viewed from the display, connect the right motor to B and left to C. Check the holes before pressing in the pins. Both sides should hold without spreading.](steps/ev3rstorm-13.png)
+![Loose parts](parts/13.png)
+
+![Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.](steps/ev3rstorm-13.png)
 
 ### 14
 
-Release the red pins to run 25 cm leads to 1 and 3 and a 35 cm lead to 4. Reseat the brick. Add the two long side panels and plug the other 35 cm lead into A. Check that the EV3 clips shut without pinching a lead.
+Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.
 
-[LEGO pp. 55-62](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=55) · 1 × white `64393` · 10 × black `2780` · 2 × blue `43093` · 2 × white `41669` · 1 × white `64681`
+1 × 41239 · 1 × 2780 · 1 × 53992
 
-![Release the red pins to run 25 cm leads to 1 and 3 and a 35 cm lead to 4. Reseat the brick. Add the two long side panels and plug the other 35 cm lead into A. Check that the EV3 clips shut without pinching a lead.](steps/ev3rstorm-14.png)
+![Loose parts](parts/14.png)
 
-## Shoulder frame
+Turn this face toward the second motor.
+
+![Detail](details/14-1.png)
+
+![Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.](steps/ev3rstorm-14.png)
+
+## Front motor
 
 ### 15
 
-Fit four pins to a 15-hole beam. Stack two bushings and a bent beam at each end. Add the grey axle supports and four red end blocks. Count seven holes from the middle to each end.
+Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.
 
-[LEGO pp. 63-66](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=63) · 1 × black `32278` · 6 × black `2780` · 4 × dark grey `87083` · 4 × red `6536` · 2 × grey `32138` · 2 × grey `63869` · 2 × black `60483` · 2 × grey `4519` · 2 × red `3713` · 2 × black `32009`
+2 × 32054
 
-![Fit four pins to a 15-hole beam. Stack two bushings and a bent beam at each end. Add the grey axle supports and four red end blocks. Count seven holes from the middle to each end.](steps/ev3rstorm-15.png)
+![Loose parts](parts/15.png)
+
+Insert the red pins from the outside.
+
+![Detail](details/15-1.png)
+
+![Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.](steps/ev3rstorm-15.png)
 
 ### 16
 
-With the display facing you, fit the touch sensor on the left and the colour sensor on the right. Enclose the supports with bent rails. The red button and colour lens must face up.
+Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.
 
-[LEGO pp. 66-68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=66) · 2 × black `32009` · 6 × blue `6558` · 2 × grey `48989` · 2 × grey `4519` · 1 × white `95650` · 2 × black `40490` · 2 × blue `43093` · 1 × white `95648`
+1 × 99455 · 1 × 32073 · 4 × 43093 · 2 × 32034 · 2 × 2780
 
-![With the display facing you, fit the touch sensor on the left and the colour sensor on the right. Enclose the supports with bent rails. The red button and colour lens must face up.](steps/ev3rstorm-16.png)
+![Loose parts](parts/16.png)
+
+Fit the short blue axle pins into the side holes first.
+
+![Detail](details/16-1.png)
+
+![Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.](steps/ev3rstorm-16.png)
 
 ### 17
 
-On each 8L stop axle, put the worm between two yellow half bushes and the round holes of the grey supports. Fit the red bush above and bevel gear below. Use two 3L cross axles in the grey blocks and one 5L axle through the black gear between them.
+Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.
 
-[LEGO pp. 69-71](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=69) · 2 × dark grey `55013` · 2 × red `3713` · 4 × grey `32068` · 4 × grey `4519` · 2 × grey `4716` · 4 × yellow `32123b` · 2 × grey `32270` · 2 × black `41239` · 2 × blue `43093` · 2 × grey `32073` · 2 × black `3648b`
+2 × 32034 · 2 × 2780 · 2 × 43093
 
-![On each 8L stop axle, put the worm between two yellow half bushes and the round holes of the grey supports. Fit the red bush above and bevel gear below. Use two 3L cross axles in the grey blocks and one 5L axle through the black gear between them.](steps/ev3rstorm-17.png)
+![Loose parts](parts/17.png)
+
+Keep the black pins accessible for the two locks.
+
+![Detail](details/17-1.png)
+
+![Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.](steps/ev3rstorm-17.png)
 
 ### 18
 
-Pin the frame to the EV3 from behind. Connect touch to 1 and colour to 3. Close the rear clamps and add two bent rails on the touch side. Move the rails gently. Both leads should stay loose.
+Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.
 
-[LEGO pp. 72-74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=72) · 2 × red `32062` · 2 × red `32291` · 2 × red `41678` · 8 × black `2780` · 2 × black `32009` · 1 × red `32054`
+1 × 44294 · 2 × 3713 · 2 × 59443
 
-![Pin the frame to the EV3 from behind. Connect touch to 1 and colour to 3. Close the rear clamps and add two bent rails on the touch side. Move the rails gently. Both leads should stay loose.](steps/ev3rstorm-18.png)
+![Loose parts](parts/18.png)
 
-## Gripper and motor
+Leave room in each joiner for a 3L axle.
+
+![Detail](details/18-1.png)
+
+![Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.](steps/ev3rstorm-18.png)
 
 ### 19
 
-Start the gripper on a T-beam. Put two short white covers around it and fit the L-beams on blue pins. Leave the two rear holes free for the elbow axle.
+Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.
 
-[LEGO pp. 75-77](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=75) · 1 × black `60484` · 4 × blue `6558` · 1 × white `64683` · 2 × black `32140` · 1 × white `64391`
+2 × 4519 · 2 × 32348 · 2 × 2780 · 2 × 41669
 
-![Start the gripper on a T-beam. Put two short white covers around it and fit the L-beams on blue pins. Leave the two rear holes free for the elbow axle.](steps/ev3rstorm-19.png)
+![Loose parts](parts/19.png)
+
+Insert the two black pins at the bends.
+
+![Detail](details/19-1.png)
+
+![Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.](steps/ev3rstorm-19.png)
 
 ### 20
 
-Slide two 5.5L stop axles through the single grey block. Fit four yellow half bushes and both layers of jaws. Loop the red band around both ball pins as on p. 78. Its unstretched circle marks the band in the plate. Fit the 5L elbow axle.
+Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.
 
-[LEGO pp. 77-79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=77) · 2 × dark grey `59426` · 4 × yellow `32123b` · 2 × grey `32138` · 4 × black `32526` · 2 × black `6628` · 1 × grey `48989` · 1 × red `32184` · 1 × red `85544` · 1 × grey `32073`
+2 × 32348 · 2 × 43093
 
-![Slide two 5.5L stop axles through the single grey block. Fit four yellow half bushes and both layers of jaws. Loop the red band around both ball pins as on p. 78. Its unstretched circle marks the band in the plate. Fit the 5L elbow axle.](steps/ev3rstorm-20.png)
+![Loose parts](parts/20.png)
+
+Join the bent beams in pairs before fitting them to the motors.
+
+![Detail](details/20-1.png)
+
+![Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.](steps/ev3rstorm-20.png)
 
 ### 21
 
-Join each pair of white shoulder panels to a short L-beam with one 3L axle and one long blue pin. Check the panel ends clear the sensors.
+Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A.
 
-[LEGO pp. 80-83](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=80) · 2 × black `32140` · 2 × grey `4519` · 2 × blue `6558` · 2 × white `64391` · 2 × white `64683`
+2 × 6587 · 2 × 3713
 
-![Join each pair of white shoulder panels to a short L-beam with one 3L axle and one long blue pin. Check the panel ends clear the sensors.](steps/ev3rstorm-21.png)
+![Loose parts](parts/21.png)
+
+Prepare two identical axles.
+
+![Detail](details/21-1.png)
+
+![Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A.](steps/ev3rstorm-21.png)
+
+## Motor face
 
 ### 22
 
-Fit one bent rail on the colour side. Fix the medium motor with its output forward, connect A and close the other rail. Leave the output free for the final attachment. Check the outer rails are parallel to the motor sides.
+Press a black 2L beam over each pair of exposed pins on the red motor mounts.
 
-[LEGO pp. 86-88](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=86) · 2 × black `32009` · 2 × black `2780` · 1 × white `99455` · 1 × grey `32073`
+2 × 74695
 
-![Fit one bent rail on the colour side. Fix the medium motor with its output forward, connect A and close the other rail. Leave the output free for the final attachment. Check the outer rails are parallel to the motor sides.](steps/ev3rstorm-22.png)
+![Loose parts](parts/22.png)
 
-## Infrared head
+Seat each black lock across both exposed pins.
+
+![Detail](details/22-1.png)
+
+![Press a black 2L beam over each pair of exposed pins on the red motor mounts.](steps/ev3rstorm-22.png)
 
 ### 23
 
-Place the red blocks on the infrared sensor. Centre the short axles and add the blue pins. Keep both dark windows clear.
+Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.
 
-[LEGO pp. 95-96](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=95) · 1 × white `95654` · 2 × grey `4519` · 2 × blue `6558` · 2 × red `32184` · 1 × black `60483` · 2 × red `42003`
+2 × 2780 · 1 × 40490
 
-![Place the red blocks on the infrared sensor. Centre the short axles and add the blue pins. Keep both dark windows clear.](steps/ev3rstorm-23.png)
+![Loose parts](parts/23.png)
+
+The two black pins flank the open centre hole.
+
+![Detail](details/23-1.png)
+
+![Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.](steps/ev3rstorm-23.png)
+
+## Shoulders and head
 
 ### 24
 
-Build the visor from mirrored white shells. Add the three red sockets and fan the saw blades upward. Fit the visor above the sensor. Look from the front. The middle blade should stand straight.
+Pin the short foot of each black T-beam to the front of the 9L beam. Put two pins at each end of the 9L, leaving its middle hole clear.
 
-[LEGO pp. 97-101](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=97) · 2 × grey `48989` · 2 × black `32523` · 2 × grey `62462` · 2 × blue `43093` · 2 × red `41669` · 1 × white `61070` · 1 × white `61071` · 1 × black `2780` · 3 × blue `6558` · 3 × red `32013` · 3 × red `98568p02`
+2 × 60484 · 4 × 2780
 
-![Build the visor from mirrored white shells. Add the three red sockets and fan the saw blades upward. Fit the visor above the sensor. Look from the front. The middle blade should stand straight.](steps/ev3rstorm-24.png)
+![Loose parts](parts/24.png)
+
+![Pin the short foot of each black T-beam to the front of the 9L beam. Put two pins at each end of the 9L, leaving its middle hole clear.](steps/ev3rstorm-24.png)
 
 ### 25
 
-Attach the head from behind with both tan 3L studded axles. Route the infrared lead to input 4. Leave slack and check visor clearance.
+Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.
 
-[LEGO pp. 102-103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=102) · 2 × tan `6587`
+1 × 32524 · 2 × 6558
 
-![Attach the head from behind with both tan 3L studded axles. Route the infrared lead to input 4. Leave slack and check visor clearance.](steps/ev3rstorm-25.png)
+![Loose parts](parts/25.png)
 
-## Final wrist attachment
+The long pins span the tip and crossbar, leaving one section for each arm.
+
+![Detail](details/25-1.png)
+
+![Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.](steps/ev3rstorm-25.png)
 
 ### 26
 
-Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Insert the other 3L axle one hole off centre in the gear. Check gear spacing against page 108 with the motor disconnected.
+Press the end hole of each 5L arm onto its blue pin. Set the arms symmetrically, angled down and away from the centre.
 
-[LEGO pp. 106-108](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=106) · 2 × black `32316` · 3 × black `2780` · 1 × grey `3673` · 2 × grey `4519` · 1 × grey `32498` · 1 × red `32034` · 2 × blue `43093` · 1 × tan `6587` · 1 × tan `6589` · 1 × yellow `32123b`
+2 × 32316
 
-![Pin two short rails together. Centre the large grey gear on its axle. Fit the small bevel gear and half bush beside the red sleeve. Insert the other 3L axle one hole off centre in the gear. Check gear spacing against page 108 with the motor disconnected.](steps/ev3rstorm-26.png)
+![Loose parts](parts/26.png)
+
+![Press the end hole of each 5L arm onto its blue pin. Set the arms symmetrically, angled down and away from the centre.](steps/ev3rstorm-26.png)
 
 ### 27
 
-Fit the fork to both red holders with a 2L axle on each side. Pass the black 6L axle down the centre of the fork and fit its red eye onto the offset gear axle. Close the rails. Use two 3L axles in each upright red block.
+Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.
 
-[LEGO pp. 109-112](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=109) · 1 × dark grey `54271` · 2 × red `32062` · 2 × red `41678` · 2 × black `32316` · 3 × black `2780` · 2 × red `42003` · 4 × grey `4519` · 1 × grey `3673` · 1 × black `3706` · 1 × red `32013` · 1 × black `60483` · 1 × tan `32556`
+2 × 2780 · 1 × 95654
 
-![Fit the fork to both red holders with a 2L axle on each side. Pass the black 6L axle down the centre of the fork and fit its red eye onto the offset gear axle. Close the rails. Use two 3L axles in each upright red block.](steps/ev3rstorm-27.png)
+![Loose parts](parts/27.png)
+
+Place the sensor pins before the sensor covers them.
+
+![Detail](details/27-1.png)
+
+![Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.](steps/ev3rstorm-27.png)
+
+## Wrist crank
 
 ### 28
 
-Close the rear bracket around the two seven-hole beams. Fit the magazine and cap. Attach this assembly to A. Only use the specified balls and keep away from faces. Check alignment with the magazine empty and power off.
+Feed the longer keyed end of the tan stop axle through the central guide into motor A. Seat the upper cross hole of the red crank on the short exposed end. Insert the ball pin sideways in the middle round hole.
 
-[LEGO pp. 113-116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=113) · 2 × black `32524` · 2 × black `2780` · 2 × blue `6558` · 2 × red `32184` · 1 × black `60484` · 1 × dark grey `53550` · 3 × red `54821` · 1 × red `32014` · 1 × grey `4519`
+1 × 99008 · 1 × 32184 · 1 × 6628
 
-![Close the rear bracket around the two seven-hole beams. Fit the magazine and cap. Attach this assembly to A. Only use the specified balls and keep away from faces. Check alignment with the magazine empty and power off.](steps/ev3rstorm-28.png)
+![Loose parts](parts/28.png)
 
-## Beacon rover
+The axle enters the motor through the middle hole of the guide.
 
-### 29
+![Detail](details/28-1.png)
 
-Start the separate rover with a bent beam and two-hole spacer. Use the last angled hole for the 9L rear axle and fit the red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.
+![Feed the longer keyed end of the tan stop axle through the central guide into motor A. Seat the upper cross hole of the red crank on the short exposed end. Insert the ball pin sideways in the middle round hole.](steps/ev3rstorm-28.png)
 
-[LEGO pp. 120-122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=120) · 1 × black `32271` · 3 × black `60483` · 4 × black `2780` · 1 × grey `60485` · 1 × red `41669` · 2 × black `32140` · 2 × tan `32556` · 2 × grey `4519` · 1 × red `42003` · 2 × blue `6558`
+The four AA-housing mounts hold the EV3 brick. Connect the two drive motors to B and C, the medium motor to A and the infrared sensor to port 4.
 
-![Start the separate rover with a bent beam and two-hole spacer. Use the last angled hole for the 9L rear axle and fit the red tooth. Add the L-bracket and axle block. The short red tooth should point backwards.](steps/ev3rstorm-29.png)
+The neutral crank points down. Start with a slow 20° swing of A to either side. Keep the leads clear of the crank and tracks. Adjust the two arms by hand.
 
-### 30
-
-Seat the tyre on the large rim. Fit two pulley wheels on one side and one on the other. Centre the red bush between the rear rims and add the second rail and tooth. Check that the tyre turns freely.
-
-[LEGO pp. 123-124](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=123) · 2 × grey `42610` · 3 × grey `4185a` · 1 × red `3713` · 1 × grey `32073` · 1 × black `56145` · 1 × rubber black `44309` · 1 × black `32271` · 1 × black `60483` · 1 × black `2780` · 1 × red `41669`
-
-![Seat the tyre on the large rim. Fit two pulley wheels on one side and one on the other. Centre the red bush between the rear rims and add the second rail and tooth. Check that the tyre turns freely.](steps/ev3rstorm-30.png)
-
-### 31
-
-With the black end facing away from the teeth, insert a ball pin in the second hole from that end on each side. Fit the two angled supports. Keep the buttons accessible and the lower edge off the tyre.
-
-[LEGO pp. 125-126](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=125) · 1 × white `72156` · 2 × black `32348` · 2 × black `2780` · 2 × blue `43093` · 2 × black `6628`
-
-![With the black end facing away from the teeth, insert a ball pin in the second hole from that end on each side. Fit the two angled supports. Keep the buttons accessible and the lower edge off the tyre.](steps/ev3rstorm-31.png)
-
-### 32
-
-Build two mirrored arms with a short beam and a bent beam on each side. Clip on two pairs of white blades. Keep the rover separate from the robot. Set the rover down. All four points must clear the table.
-
-[LEGO pp. 127-129](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf#page=127) · 2 × black `32523` · 2 × black `32348` · 2 × blue `43093` · 6 × black `2780` · 4 × white `98347`
-
-![Build two mirrored arms with a short beam and a bent beam on each side. Clip on two pairs of white blades. Keep the rover separate from the robot. Set the rover down. All four points must clear the table.](steps/ev3rstorm-32.png)
+The original EV3RSTORM program uses the original linkage. This chassis and wrist have been checked in CAD. Cable flex, motor torque and track tension need a physical build.
