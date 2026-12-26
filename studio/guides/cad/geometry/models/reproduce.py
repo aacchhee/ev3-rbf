@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 from guides import HERE, MODELS, stages
 
 COUNTS = {
+    "roost3r": (84, 302),
     "driving-bas3": (37, 128),
     "droidbot-jr": (13, 150),
     "nxt-rov3r": (39, 150),
@@ -36,10 +37,10 @@ def verify(destination, inputs):
     for key in MODELS:
         src, out = HERE/key, models/key
         out.mkdir(exist_ok=True, parents=True)
-        for name in ("assemble.py", "board.py", "steps.json"):
+        for name in ("assemble.py", "model.py", "board.py", "steps.json"):
             if (src/name).is_file():
                 shutil.copy(src/name, out)
-        command = [sys.executable, "-B", "assemble.py"]
+        command = [sys.executable, "-B", "model.py" if key == "roost3r" else "assemble.py"]
         if key == "droidbot-jr":
             command.append(str(inputs))
         subprocess.run(command, cwd=out, check=True)

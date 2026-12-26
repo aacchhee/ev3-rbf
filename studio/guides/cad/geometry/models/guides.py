@@ -10,6 +10,7 @@ from render import HERE, stages
 
 # Model name, original booklet, designer, camera for the completed assembly
 MODELS = {
+    "roost3r": ("ROOST3R", "ROOST3R.pdf", "Ahmad Sahar, Tomafuwi Productions", [.72,-.42,1]),
     "driving-bas3": ("Driving Bas3", "DrivingBas3.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
     "droidbot-jr": ("DroidBot Jr", "DroidJR.pdf", "Sanjay Seshan & Arvind Seshan · PDF by Anderson Harayashiki Moreira", [1,-.6,.78]),
     "nxt-rov3r": ("NXT Rov3r", "NXTRov3r.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
@@ -69,12 +70,14 @@ def document(key):
         lines += [f"## {n} / {len(groups)}", "", *captions(text), inventory(additions), "",
                   f"![{name} · {n}]({file})", "", source, ""]
         rows = rows + additions
-        # A detached module is illustrated from its first stage until mounting.
+        # A close-up can start with a detached unit. Highlight that unit again at installation.
         first = step.get("first", 1)
-        if type(first) is not int or not 1 <= first <= n:
-            raise ValueError((key, n, "invalid subassembly start"))
+        mount = step.get("mount", n)
+        if type(first) is not int or type(mount) is not int or not 1 <= first <= mount <= n:
+            raise ValueError((key, n, "assembly range"))
         skip = sum(len(parts) for _, parts in groups[:first-1])
-        jobs.append([f"{key}/{file}", eye, rows[skip:], len(rows)-skip-len(additions), 850])
+        previous = sum(len(parts) for _, parts in groups[first-1:mount-1])
+        jobs.append([f"{key}/{file}", eye, rows[skip:], previous, 850])
     lines += [f"© 2020 EV3Lessons.com · {by}. Brick Studio · LDraw reconstruction and new instructions · "
               f"[CC BY-NC-SA 4.0]({LICENCE}) · [Parts library](https://library.ldraw.org/)."]
     jobs.append([f"{key}/{stem}.png", final_eye, rows, 0, 1100])

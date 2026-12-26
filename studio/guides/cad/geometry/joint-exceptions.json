@@ -106,5 +106,95 @@
       158
     ],
     "reason": "Quadcopter pp. 27–29, arm 4, outer 9L hole 4. 3647 is 20 LDU thick on the 3L output shaft. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      69,
+      81
+    ],
+    "reason": "ROOST3R pp. 50-52, roller-side L. The axle passes through the hollow stop end of 32054. The checker extends the pin core through its coaxial axle socket."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      71,
+      84
+    ],
+    "reason": "ROOST3R pp. 53-55, opposite L. The axle passes through the hollow stop end of 32054. The checker extends the pin core through its coaxial axle socket."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      104,
+      116
+    ],
+    "reason": "ROOST3R pp. 75-77, second roller-side L. The axle passes through the hollow stop end of 32054. The checker extends the pin core through its coaxial axle socket."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      106,
+      119
+    ],
+    "reason": "ROOST3R pp. 78-80, second opposite L. The axle passes through the hollow stop end of 32054. The checker extends the pin core through its coaxial axle socket."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      240,
+      241
+    ],
+    "reason": "ROOST3R pp. 158-160, bottom angled blade socket. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      243,
+      244
+    ],
+    "reason": "ROOST3R pp. 158-160, lower straight blade socket. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      246,
+      247
+    ],
+    "reason": "ROOST3R pp. 158-160, top angled blade socket. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      250,
+      251
+    ],
+    "reason": "ROOST3R pp. 158-160, upper straight blade socket. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      271,
+      273
+    ],
+    "reason": "ROOST3R pp. 174-177, first wing. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
+  },
+  {
+    "model": "roost3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      287,
+      289
+    ],
+    "reason": "ROOST3R pp. 179-183, second wing. The axle passes through the transverse eye of 87082. The checker extends the pin core across the hollow eye."
   }
 ]

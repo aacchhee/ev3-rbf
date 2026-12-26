@@ -3,313 +3,472 @@
 0 Author: ev3-rbf contributors, adapted from Ahmad Sahar (Tomafuwi Productions)
 0 !LICENSE CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
 0 // https://ev3lessons.com/RobotDesigns/instructions/ROOST3R.pdf
-0 // 2-38. Large motor, lower supports, EV3 mounts and paired crank gears
+0 // PDF p. 3. Keep the motor off. Centre the 9L axle in the hub. Fit the blue pins in the outer holes on both sides.
 1 15 0 0 0 0 0 -1 0 -1 0 -1 0 0 95658.dat
 1 71 0 0 0 0 0 -1 0 1 0 1 0 0 60485.dat
-1 4 0 60 0 0 1 0 0 0 1 1 0 0 32184.dat
-1 1 40 60 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 71 -20 60 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 1 80 60 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 71 20 60 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 72 0 60 -50 0 0 -1 0 1 0 1 0 0 87083.dat
-1 72 0 60 50 0 0 1 0 1 0 -1 0 0 87083.dat
-1 72 100 -40 0 0 0 -1 0 1 0 1 0 0 55013.dat
-1 0 -100 -20 0 1 0 0 0 1 0 0 0 1 32524.dat
 1 1 140 0 -40 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 180 0 -40 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 140 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 180 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 5. Prepare both bent beams. Push each stop axle outwards and put a blue pin in the short end.
 1 0 -60 60 -20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 72 0 60 -50 0 0 -1 0 1 0 1 0 0 87083.dat
 1 1 -60 0 -40 0 0 1 0 1 0 -1 0 0 6558.dat
+1 0 -60 60 20 0 0 -1 -1 0 0 0 1 0 32009.dat
+1 72 0 60 50 0 0 1 0 1 0 -1 0 0 87083.dat
+1 1 -60 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 6. Pin the long arms to the underside of the motor. Point the short ends away from its socket.
+1 1 40 60 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 80 60 0 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 9. Trap the red block between the beams. Press both grey 3L axles flush.
+1 4 0 60 0 0 1 0 0 0 1 1 0 0 32184.dat
+1 71 -20 60 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 20 60 0 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // PDF p. 11. Fit both 15L rails. Leave the blue ends exposed.
 1 0 40 0 -40 0 0 1 1 0 0 0 1 0 32278.dat
-1 0 0 40 -60 1 0 0 0 0 -1 0 1 0 60484.dat
-1 0 -20 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 20 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 0 40 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // PDF p. 13. Start a gear support. Put the studded axle one hole up from the bottom of the 7L beam, stud inwards.
 1 0 0 80 -40 -1 0 0 0 0 1 0 1 0 32524.dat
-1 0 0 100 -60 -1 0 0 0 0 1 0 1 0 32316.dat
 1 0 0 20 -50 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 0 80 -50 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 0 140 -50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 19 0 120 -60 0 0 -1 0 1 0 1 0 0 6587.dat
-1 4 -80 0 -60 0 1 0 1 0 0 0 0 -1 42003.dat
-1 0 -80 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 1 -100 -10 -60 0 1 0 1 0 0 0 0 -1 43093.dat
-1 0 180 0 -60 0 0 -1 -1 0 0 0 1 0 32526.dat
-1 4 100 -20 -50 0 0 -1 0 1 0 1 0 0 32062.dat
-1 71 80 -40 -60 0 1 0 0 0 -1 -1 0 0 92907.dat
-1 0 0 0 -80 0 -1 0 1 0 0 0 0 1 32498.dat
-1 0 0 60 -80 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32270.dat
-1 0 0 120 -80 1 0 0 0 1 0 0 0 1 32498.dat
-1 1 140 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 180 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 -60 60 20 0 0 -1 -1 0 0 0 1 0 32009.dat
-1 1 -60 0 40 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 40 0 40 0 0 1 1 0 0 0 1 0 32278.dat
-1 0 0 40 60 1 0 0 0 0 -1 0 1 0 60484.dat
-1 0 -20 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 20 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 28 0 120 -60 0 0 -1 0 1 0 1 0 0 6587.dat
+0 STEP
+0 // PDF p. 14. Attach the T and 5L beam. Leave both T pins facing the rail.
+1 0 0 40 -60 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 -20 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 0 100 -60 -1 0 0 0 0 1 0 1 0 32316.dat
+0 STEP
+0 // PDF p. 17. Start a gear support. Put the studded axle one hole up from the bottom of the 7L beam, stud inwards.
 1 0 0 80 40 -1 0 0 0 0 1 0 1 0 32524.dat
-1 0 0 100 60 -1 0 0 0 0 1 0 1 0 32316.dat
 1 0 0 20 50 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 0 80 50 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 0 140 50 0 0 -1 0 1 0 1 0 0 2780.dat
-1 19 0 120 60 0 0 1 0 1 0 -1 0 0 6587.dat
+1 28 0 120 60 0 0 1 0 1 0 -1 0 0 6587.dat
+0 STEP
+0 // PDF p. 18. Attach the T and 5L beam. Leave both T pins facing the rail.
+1 0 0 40 60 1 0 0 0 0 -1 0 1 0 60484.dat
+1 0 -20 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 0 100 60 -1 0 0 0 0 1 0 1 0 32316.dat
+0 STEP
+0 // PDF p. 22. Seat each T on the matching rail, lining up both shafts. Pin a red tab to each rear end.
+1 4 -80 0 -60 0 1 0 1 0 0 0 0 -1 42003.dat
+1 0 -80 0 -50 0 0 -1 0 1 0 1 0 0 2780.dat
 1 4 -80 0 60 0 1 0 1 0 0 0 0 -1 42003.dat
 1 0 -80 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 25. Push the axle ends into the red tabs. Connect the blue ends with a 7L beam.
+1 1 -100 -10 -60 0 1 0 1 0 0 0 0 -1 43093.dat
 1 1 -100 -10 60 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 -100 -20 0 1 0 0 0 1 0 0 0 1 32524.dat
+0 STEP
+0 // PDF p. 27. Straddle the short arm with the grey fork. Push the red axle through its lower hole.
+1 0 180 0 -60 0 0 -1 -1 0 0 0 1 0 32526.dat
+1 4 100 -20 -50 0 0 -1 0 1 0 1 0 0 32062.dat
+1 71 80 -40 -60 0 1 0 0 0 -1 -1 0 0 92907.dat
+0 STEP
+0 // PDF p. 30. Straddle the short arm with the grey fork. Push the red axle through its lower hole.
 1 0 180 0 60 0 0 -1 -1 0 0 0 1 0 32526.dat
 1 4 100 -20 50 0 0 -1 0 1 0 1 0 0 32062.dat
 1 71 80 -40 60 0 1 0 0 0 -1 -1 0 0 92907.dat
+0 STEP
+0 // PDF p. 34. Seat the two L brackets near the socket. Push the stopped 8L axle through the upper fork holes.
+1 72 100 -40 0 0 0 -1 0 1 0 1 0 0 55013.dat
+0 STEP
+0 // PDF p. 36. Mesh three gears. Line up the top cross holes and the lower round holes horizontally.
+1 0 0 0 -80 0 -1 0 1 0 0 0 0 1 32498.dat
+1 0 0 60 -80 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32270.dat
+1 0 0 120 -80 1 0 0 0 1 0 0 0 1 32498.dat
+0 STEP
+0 // PDF p. 38. Mesh three gears. Line up the top cross holes and the lower round holes horizontally.
 1 0 0 0 80 0 -1 0 1 0 0 0 0 1 32498.dat
 1 0 0 60 80 0.965926 -0.258819 0 0.258819 0.965926 0 0 0 1 32270.dat
 1 0 0 120 80 1 0 0 0 1 0 0 0 1 32498.dat
-0 // 39-87. Opposed cranks, legs, rolling feet and black stabilisers
-1 72 20 0 -110 0 0 1 0 1 0 -1 0 0 87083.dat
-1 4 20 0 -120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 20 120 -90 0 0 -1 0 1 0 1 0 0 3673.dat
-1 4 20 100 -100 -1 0 0 0 0 1 0 1 0 32525.dat
-1 4 20 100 -140 -1 0 0 0 0 1 0 1 0 32525.dat
-1 71 20 40 -120 1 0 0 0 1 0 0 0 1 48989.dat
+0 STEP
+0 // PDF p. 41. Start a leg. Clamp the lower grey connector between two black 5L beams. Fit the blue pins.
+1 0 0 160 -120 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 40 160 -120 0 1 0 0 0 1 1 0 0 32316.dat
 1 71 20 180 -120 0 0 1 0 1 0 -1 0 0 48989.dat
 1 1 20 160 -120 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 20 200 -120 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // PDF p. 41. Fit the outer red beam. Add the upper connector, axle with stop and red bush. The stop stays outside.
+1 4 20 100 -140 -1 0 0 0 0 1 0 1 0 32525.dat
+1 71 20 40 -120 1 0 0 0 1 0 0 0 1 48989.dat
+1 72 20 0 -110 0 0 1 0 1 0 -1 0 0 87083.dat
+1 4 20 0 -120 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // PDF p. 42. Slip the small frame around the two black beams. Insert the first two red pins from outside.
 1 71 20 160 -120 1 0 0 0 0 1 0 -1 0 64179.dat
-1 71 20 220 -60 0 0 1 0 -1 0 1 0 0 64178.dat
-1 0 20 220 -80 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 0 160 -120 0 1 0 0 0 1 1 0 0 32316.dat
 1 4 -20 120 -120 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 -20 200 -120 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // PDF p. 43. Fit the opposite red pins. Check that both lower bushes point out.
+1 4 60 120 -120 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 60 200 -120 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // PDF p. 44. Put the plain grey pin in the inner rail before closing it. Its free end faces the lower gear.
+1 4 20 100 -100 -1 0 0 0 0 1 0 1 0 32525.dat
+1 71 20 120 -90 0 0 -1 0 1 0 1 0 0 3673.dat
+0 STEP
+0 // PDF p. 46. Place the two blue pins in the bottom corners, pointing inwards.
 1 1 -20 220 -100 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 60 220 -100 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 47. Slide on the flat 5 × 11 frame and trap the 5L brace inside it.
+1 71 20 220 -60 0 0 1 0 -1 0 1 0 0 64178.dat
+1 0 20 220 -80 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // PDF p. 49. Pin the little wheel inside the rear fork of the foot.
+1 71 -80 220 -40 1 0 0 0 1 0 0 0 1 42610c02.dat
+1 0 -80 220 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 52. Prepare the L with a pin and a 2L axle. Insert the axle into the red bush beside the wheel.
 1 0 -60 200 -120 0 -1 0 1 0 0 0 0 1 32140.dat
 1 4 -50 200 -120 1 0 0 0 1 0 0 0 1 32062.dat
 1 0 -50 220 -60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 40 160 -120 0 1 0 0 0 1 1 0 0 32316.dat
-1 4 60 120 -120 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 4 60 200 -120 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 1 60 220 -100 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 55. Fit the other L to the opposite bush and frame hole.
 1 0 100 200 -120 0 -1 0 1 0 0 0 0 1 32140.dat
 1 4 90 200 -120 1 0 0 0 1 0 0 0 1 32062.dat
 1 0 90 220 -60 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 -80 220 -40 1 0 0 0 1 0 0 0 1 42610c02.dat
-1 0 -80 220 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 58. Make the outer toe. Stack the 3L and 5L beams on the short arm and pin them together.
 1 0 -20 220 -140 1 0 0 0 0 1 0 -1 0 32009.dat
-1 0 -20 100 -130 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 -20 180 -130 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 40 220 -160 0 0 1 1 0 0 0 1 0 32523.dat
 1 0 60 220 -180 0 0 1 1 0 0 0 1 0 32316.dat
 1 1 20 220 -160 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 40 220 -160 0 0 1 0 1 0 -1 0 0 6558.dat
-1 72 -20 0 110 0 0 -1 0 1 0 1 0 0 87083.dat
-1 4 -20 0 120 1 0 0 0 1 0 0 0 1 3713.dat
-1 71 -20 120 90 0 0 -1 0 1 0 1 0 0 3673.dat
-1 4 -20 100 100 -1 0 0 0 0 1 0 1 0 32525.dat
-1 4 -20 100 140 -1 0 0 0 0 1 0 1 0 32525.dat
-1 71 -20 40 120 1 0 0 0 1 0 0 0 1 48989.dat
+0 STEP
+0 // PDF p. 62. Pin the toe outside. Fit the axle and grey pin one hole ahead of both gear centres, towards the motor socket.
+1 0 -20 100 -130 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -20 180 -130 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 64. Start a leg. Clamp the lower grey connector between two black 5L beams. Fit the blue pins.
+1 0 -40 160 120 0 1 0 0 0 1 1 0 0 32316.dat
+1 0 0 160 120 0 1 0 0 0 1 1 0 0 32316.dat
 1 71 -20 180 120 0 0 1 0 1 0 -1 0 0 48989.dat
 1 1 -20 160 120 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 -20 200 120 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 64. Fit the outer red beam. Add the upper connector, axle with stop and red bush. The stop stays outside.
+1 4 -20 100 140 -1 0 0 0 0 1 0 1 0 32525.dat
+1 71 -20 40 120 1 0 0 0 1 0 0 0 1 48989.dat
+1 72 -20 0 110 0 0 -1 0 1 0 1 0 0 87083.dat
+1 4 -20 0 120 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // PDF p. 66. Slip the small frame around the two black beams. Insert the first two red pins from outside.
 1 71 -20 160 120 1 0 0 0 0 1 0 -1 0 64179.dat
-1 71 -20 220 60 0 0 1 0 -1 0 1 0 0 64178.dat
-1 0 -20 220 80 0 0 1 1 0 0 0 1 0 32316.dat
-1 0 -40 160 120 0 1 0 0 0 1 1 0 0 32316.dat
 1 4 -60 120 120 1 0 0 0 1 0 0 0 1 32054.dat
 1 4 -60 200 120 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // PDF p. 67. Fit the opposite red pins. Check that both lower bushes point out.
+1 4 20 120 120 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 20 200 120 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // PDF p. 68. Put the plain grey pin in the inner rail before closing it. Its free end faces the lower gear.
+1 4 -20 100 100 -1 0 0 0 0 1 0 1 0 32525.dat
+1 71 -20 120 90 0 0 -1 0 1 0 1 0 0 3673.dat
+0 STEP
+0 // PDF p. 70. Place the two blue pins in the bottom corners, pointing inwards.
 1 1 -60 220 100 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 20 220 100 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // PDF p. 71. Slide on the flat 5 × 11 frame and trap the 5L brace inside it.
+1 71 -20 220 60 0 0 1 0 -1 0 1 0 0 64178.dat
+1 0 -20 220 80 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // PDF p. 74. Pin the little wheel inside the rear fork of the foot.
+1 71 -120 220 40 1 0 0 0 1 0 0 0 1 42610c02.dat
+1 0 -120 220 30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 77. Prepare the L with a pin and a 2L axle. Insert the axle into the red bush beside the wheel.
 1 0 -100 200 120 0 1 0 1 0 0 0 0 -1 32140.dat
 1 4 -90 200 120 1 0 0 0 1 0 0 0 1 32062.dat
 1 0 -90 220 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 0 160 120 0 1 0 0 0 1 1 0 0 32316.dat
-1 4 20 120 120 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 4 20 200 120 -1 0 0 0 1 0 0 0 -1 32054.dat
-1 1 20 220 100 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // PDF p. 80. Fit the other L to the opposite bush and frame hole.
 1 0 60 200 120 0 1 0 1 0 0 0 0 -1 32140.dat
 1 4 50 200 120 1 0 0 0 1 0 0 0 1 32062.dat
 1 0 50 220 60 1 0 0 0 1 0 0 0 1 2780.dat
-1 71 -120 220 40 1 0 0 0 1 0 0 0 1 42610c02.dat
-1 0 -120 220 30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 83. Make the outer toe. Stack the 3L and 5L beams on the short arm and pin them together.
 1 0 -60 220 140 1 0 0 0 0 1 0 -1 0 32009.dat
-1 0 -60 100 130 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 -60 180 130 0 0 -1 0 1 0 1 0 0 2780.dat
 1 0 0 220 160 0 0 1 1 0 0 0 1 0 32523.dat
 1 0 20 220 180 0 0 1 1 0 0 0 1 0 32316.dat
 1 1 -20 220 160 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 0 220 160 0 0 -1 0 1 0 1 0 0 6558.dat
-0 // 88-100. EV3 and infrared sensor. Electrical leads omitted
+0 STEP
+0 // PDF p. 87. Pin the toe outside. Mount the other leg one hole behind both gear centres. The feet face inwards.
+1 0 -60 100 130 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -60 180 130 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 89. Turn the brick over. Fit four pins at the rear and two near the buttons.
 1 15 -40 -140 0 0 0 -1 0 1 0 1 0 0 95646.dat
-1 0 -80 -40 -20 0 0 -1 0 -1 0 -1 0 0 32526.dat
 1 0 80 -50 -60 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 -100 -30 -20 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -160 -50 -20 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -160 -50 -60 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 -80 -40 20 0 0 -1 0 1 0 1 0 0 32526.dat
 1 0 80 -50 60 0 1 0 1 0 0 0 0 -1 2780.dat
-1 0 -100 -30 20 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -160 -50 20 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -160 -50 60 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // PDF p. 90. Fit a black pin to each L. Press both brackets onto the underside of the brick.
+1 0 -80 -40 -20 0 0 -1 0 -1 0 -1 0 0 32526.dat
+1 0 -100 -30 -20 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -80 -40 20 0 0 -1 0 1 0 1 0 0 32526.dat
+1 0 -100 -30 20 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // PDF p. 100. Seat the brick with its buttons towards the socket. Fit the sensor with the grey axle. Follow photos 93–100 for both leads.
 1 71 160 0 0 0 0 -1 0 1 0 1 0 0 32073.dat
 1 15 160 0 0 0 0 -1 0 1 0 1 0 0 95654.dat
-0 // 101-133. Neck rails, flanks, beak and comb
+0 STEP
+0 // PDF p. 102. Start the head with one bent beam. Fit the grey axle at the long end and leave both blue pins projecting equally.
+1 0 260 -120 0 -1 0 0 0 0 1 0 1 0 32009.dat
+1 1 260 -160 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 260 -200 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 260 -280 0 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // PDF p. 103. Pass three blue pins through the grey three-hole block. Attach the first red comb piece at the top.
+1 71 280 -320 0 0 -1 0 1 0 0 0 0 1 63869.dat
+1 1 260 -320 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 260 -340 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 260 -300 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 4 248.528471 -356.383041 -20 0.819152 0.573576 0 -0.573576 0.819152 0 0 0 1 42003.dat
+0 STEP
+0 // PDF p. 104. Join the red tooth and cheek with a 2L axle. Fit the cheek over the lower pin and the grey axle.
+1 4 260 -280 -20 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 4 280 -260 -20 0 1 0 0 0 1 1 0 0 41669.dat
+1 4 270 -260 -20 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // PDF p. 105. Stack the two white teeth on the 5L axle with the red bush below. Slide it up through the block into the angled socket.
+1 15 280 -300 0 0 0 -1 0 1 0 1 0 0 41669.dat
+1 15 280 -280 0 0 0 -1 0 -1 0 -1 0 0 41669.dat
+1 4 280 -260 0 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 280 -300 0 0 1 0 1 0 0 0 0 -1 32073.dat
+1 4 280 -360 0 0 -1 0 0 0 -1 1 0 0 32192.dat
+0 STEP
+0 // PDF p. 106. Fit the opposite cheek and comb. Leave the middle pin free for the rear beams.
+1 4 248.528471 -356.383041 20 0.819152 0.573576 0 -0.573576 0.819152 0 0 0 1 42003.dat
+1 4 260 -280 20 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 4 280 -260 20 0 1 0 0 0 1 1 0 0 41669.dat
+1 4 270 -260 20 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // PDF p. 107. Fit the grey four-pin spacer between the rear bends before pressing their short arms onto the middle pin.
+1 0 180 -320 -20 1 0 0 0 0 -1 0 1 0 32009.dat
+1 71 180 -260 0 1 0 0 0 1 0 0 0 1 48989.dat
+1 0 180 -320 20 1 0 0 0 0 -1 0 1 0 32009.dat
+0 STEP
+0 // PDF p. 111. Push a blue axle pin through each grey rim. Point the cross ends towards the head.
+1 1 240 -320 -30 0 0 -1 0 1 0 1 0 0 43093.dat
+1 71 240 -320 -40 1 0 0 0 1 0 0 0 1 42610.dat
+1 1 240 -320 30 0 0 1 0 1 0 -1 0 0 43093.dat
+1 71 240 -320 40 1 0 0 0 1 0 0 0 1 42610.dat
+0 STEP
+0 // PDF p. 114. Insert two black pins on each side below the grey spacer.
+1 0 180 -160 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 180 -200 -30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 180 -160 30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 180 -200 30 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // PDF p. 115. Fit both 9L rails. The lower ends extend past the black pins.
+1 0 180 -180 -40 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 180 -180 40 -1 0 0 0 0 1 0 1 0 40490.dat
+0 STEP
+0 // PDF p. 117. Prepare the two outside bends. Use holes 2 and 4 from the long end for the grey connectors. Put the blue axle pins at the short tips.
 1 0 180 0 -80 -1 0 0 0 0 1 0 1 0 32009.dat
 1 1 100 0 -70 0 0 1 0 1 0 -1 0 0 43093.dat
 1 0 120 0 -70 0 0 -1 0 1 0 1 0 0 2780.dat
-1 71 180 -140 -60 1 0 0 0 1 0 0 0 1 48989.dat
-1 0 180 -160 -40 -1 0 0 0 0 1 0 1 0 40490.dat
-1 0 260 -100 -20 -1 0 0 0 0 1 0 1 0 32009.dat
-1 0 180 -280 -20 1 0 0 0 0 -1 0 1 0 32009.dat
-1 0 180 -140 -30 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 180 -180 -30 0 0 -1 0 1 0 1 0 0 2780.dat
-1 4 180 -100 -60 1 0 0 0 1 0 0 0 1 3713.dat
-1 1 260 -260 -30 0 0 -1 0 1 0 1 0 0 43093.dat
-1 71 260 -260 -40 1 0 0 0 1 0 0 0 1 42610.dat
+1 71 180 -120 -60 1 0 0 0 1 0 0 0 1 48989.dat
+0 STEP
+0 // PDF p. 122. Mirror this on the other side. Press the grey connectors into the 9L rails. Fit the short arms to the motor.
 1 0 180 0 80 -1 0 0 0 0 1 0 1 0 32009.dat
 1 1 100 0 70 0 0 -1 0 1 0 1 0 0 43093.dat
 1 0 120 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
-1 71 180 -140 60 1 0 0 0 1 0 0 0 1 48989.dat
-1 0 180 -160 40 -1 0 0 0 0 1 0 1 0 40490.dat
-1 0 260 -100 20 -1 0 0 0 0 1 0 1 0 32009.dat
-1 0 180 -280 20 1 0 0 0 0 -1 0 1 0 32009.dat
-1 0 180 -140 30 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 180 -180 30 0 0 -1 0 1 0 1 0 0 2780.dat
-1 4 180 -100 60 1 0 0 0 1 0 0 0 1 3713.dat
-1 1 260 -260 30 0 0 1 0 1 0 -1 0 0 43093.dat
-1 71 260 -260 40 1 0 0 0 1 0 0 0 1 42610.dat
-1 72 180 -100 0 0 0 -1 0 1 0 1 0 0 55013.dat
-1 71 180 -220 0 1 0 0 0 1 0 0 0 1 48989.dat
-1 1 260 -140 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 260 -180 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 71 260 -220 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 1 260 -240 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 15 280 -240 0 0 0 -1 0 1 0 1 0 0 41669.dat
-1 15 280 -220 0 0 0 -1 0 -1 0 -1 0 0 41669.dat
-1 4 280 -200 0 1 0 0 0 0 -1 0 1 0 3713.dat
-1 71 280 -240 0 0 1 0 1 0 0 0 0 -1 32073.dat
-1 4 280 -300 0 0 -1 0 0 0 -1 1 0 0 32192.dat
-1 71 280 -260 0 0 -1 0 1 0 0 0 0 1 32291.dat
-1 4 228.528471 -296.383041 -40 0.819152 0.573576 0 -0.573576 0.819152 0 0 0 1 42003.dat
-1 4 260 -220 -40 1 0 0 0 -1 0 0 0 -1 42003.dat
-1 4 280 -200 -40 0 1 0 0 0 1 1 0 0 41669.dat
-1 4 270 -200 -40 1 0 0 0 1 0 0 0 1 32062.dat
-1 4 228.528471 -296.383041 40 0.819152 0.573576 0 -0.573576 0.819152 0 0 0 1 42003.dat
-1 4 260 -220 40 1 0 0 0 -1 0 0 0 -1 42003.dat
-1 4 280 -200 40 0 1 0 0 0 1 1 0 0 41669.dat
-1 4 270 -200 40 1 0 0 0 1 0 0 0 1 32062.dat
-1 1 220 -280 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 240 -280 0 0 0 -1 0 1 0 1 0 0 6558.dat
-0 // 134-142. Brick side rails and tail support
+1 71 180 -120 60 1 0 0 0 1 0 0 0 1 48989.dat
+0 STEP
+0 // PDF p. 125. Fit two pins in the end holes of the long panel’s side row. Press them into the grey block from behind.
+1 15 160 -60 -60 0 1 0 0 0 -1 -1 0 0 64681.dat
+1 0 170 -100 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -140 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 128. Fit the matching long panel on the other side. Keep both cable plugs clear.
+1 15 160 -60 60 0 1 0 0 0 -1 -1 0 0 64393.dat
+1 0 170 -100 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -140 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 131. Slide the stopped 8L axle through the grey blocks and red bushes. Check its reach against the photograph.
+1 72 180 -120 12 0 0 -1 0 1 0 1 0 0 55013.dat
+1 4 180 -120 -20 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 180 -120 20 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // PDF p. 133. Press both front panels onto the projecting blue pins. The tips point towards the beak.
+1 15 260 -120 -20 1 0 0 0 0 -1 0 1 0 64683.dat
+1 15 260 -120 20 -1 0 0 0 0 -1 0 -1 0 64391.dat
+0 STEP
+0 // PDF p. 135. Start a 15L back rail. Put the grey connector at the rear and both blue pins at the front.
 1 0 -100 -140 -100 0 0 1 1 0 0 0 1 0 32278.dat
 1 0 -80 -140 -90 0 0 -1 0 1 0 1 0 0 2780.dat
 1 1 0 -140 -100 0 0 1 0 1 0 -1 0 0 6558.dat
 1 1 40 -140 -100 0 0 1 0 1 0 -1 0 0 6558.dat
 1 71 -220 -140 -80 0 1 0 1 0 0 0 0 -1 48989.dat
+0 STEP
+0 // PDF p. 136. Fit the rail to the brick. Insert two pins from above in the grey connector for the crossbars.
 1 0 -240 -150 -80 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -200 -150 -80 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // PDF p. 138. Start a 15L back rail. Put the grey connector at the rear and both blue pins at the front.
 1 0 -100 -140 100 0 0 1 1 0 0 0 1 0 32278.dat
 1 0 -80 -140 90 0 0 -1 0 1 0 1 0 0 2780.dat
 1 1 0 -140 100 0 0 -1 0 1 0 1 0 0 6558.dat
 1 1 40 -140 100 0 0 -1 0 1 0 1 0 0 6558.dat
 1 71 -220 -140 80 0 1 0 1 0 0 0 0 -1 48989.dat
+0 STEP
+0 // PDF p. 139. Fit the rail to the brick. Insert two pins from above in the grey connector for the crossbars.
 1 0 -240 -150 80 0 1 0 1 0 0 0 0 -1 2780.dat
 1 0 -200 -150 80 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // PDF p. 142. Bridge the rear ends with both 9L crossbars. Leave one row between them.
 1 0 -240 -160 0 1 0 0 0 1 0 0 0 1 40490.dat
 1 0 -200 -160 0 1 0 0 0 1 0 0 0 1 40490.dat
-1 15 160 -40 -80 0 1 0 0 0 -1 -1 0 0 64681.dat
-1 15 260 -100 -40 1 0 0 0 0 -1 0 1 0 64683.dat
-1 0 170 -80 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 160 -40 80 0 1 0 0 0 -1 -1 0 0 64393.dat
-1 15 260 -100 40 -1 0 0 0 0 -1 0 -1 0 64391.dat
-1 0 170 -80 80 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 170 -120 80 1 0 0 0 1 0 0 0 1 2780.dat
-0 // 143-173. Layered tail frame, four linkages and four sawtooth feathers
+0 STEP
+0 // PDF p. 145. Lay the four tail arms flat. Prepare the grey shafts and blue pins before adding the first upright.
+1 0 -260 -100 -20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32271.dat
+1 71 -260 -100 0 0 0 -1 0 1 0 1 0 0 32073.dat
+1 1 -276 -112 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 -388 -256 -20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32009.dat
+1 71 -260 -160 0 0 0 -1 0 1 0 1 0 0 32073.dat
+1 0 -308 -256 -20 0.6 0 -0.8 -0.8 0 -0.6 0 1 0 32524.dat
+1 0 -260 -280 -20 -1 0 0 0 0 -1 0 -1 0 32348.dat
+1 1 -260 -340 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -260 -220 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 -260 -280 0 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // PDF p. 146. Fit one 13L rail over the four arms. Keep the longer shafts at the bottom.
+1 0 -260 -220 0 -1 0 0 0 0 1 0 1 0 41239.dat
+0 STEP
+0 // PDF p. 147. Pin the second 13L rail to the arms. Check the indicated offsets before covering the pins.
+1 0 -292 -244 0 -1 0 0 0 0 1 0 1 0 41239.dat
+1 1 -292 -124 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -292 -184 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -292 -244 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -292 -364 0 0 0 -1 0 1 0 1 0 0 6558.dat
+0 STEP
+0 // PDF p. 150. Fit the lower tip shafts and the short link on its blue pin.
+1 71 -394.4 -160.8 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 -436 -192 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 1 -356 -292 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 -353.765073 -301.747056 0 0.974706 0 0.223493 0.223493 0 -0.974706 0 1 0 43857.dat
+0 STEP
+0 // PDF p. 152. Join the bent arm to the short link. Check the pivot holes in the photo. The angle is inferred.
+1 71 -351.530146 -311.494112 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 0 -292 -304 -20 -0.124902 0 -0.992169 0.992169 0 -0.124902 0 -1 0 32271.dat
+1 71 -292 -304 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 71 -438.86921 -290.236458 0 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // PDF p. 153. Bridge the longest feather with the upper bent beam and its small L.
+1 71 -308 -376 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 0 -455.2 -366.400001 0 0.28 0 0.96 0.96 0 -0.28 0 1 0 32271.dat
+1 0 -455.2 -366.400001 -20 0.28 0 -0.96 0.96 0 0.28 0 -1 0 32140.dat
+1 71 -455.2 -366.400001 0 0 0 -1 0 1 0 1 0 0 4519.dat
+0 STEP
+0 // PDF p. 157. Turn the tail over. Cover the straight arm and the upper pivot.
+1 0 -308 -256 20 0.6 0 -0.8 -0.8 0 -0.6 0 1 0 32524.dat
+1 0 -260 -280 20 -1 0 0 0 0 -1 0 -1 0 32348.dat
+0 STEP
+0 // PDF p. 159. Build four blade mounts. Pass each red axle through the eye of a grey pin. Use angled sockets outside and straight ones in the middle.
+1 71 -356 -172 0 0 -0.96 -0.28 0 0.28 -0.96 1 0 0 87082.dat
+1 4 -365.6 -169.2 0 -0.96 0 0.28 0.28 0 0.96 0 1 0 32062.dat
+1 4 -394.4 -160.8 0 0 -0.28 -0.96 0 -0.96 0.28 -1 0 0 32192.dat
+1 71 -412 -224 0 0 -0.6 -0.8 0 0.8 -0.6 1 0 0 87082.dat
+1 4 -418 -216 0 -0.6 0 0.8 0.8 0 0.6 0 1 0 32062.dat
+1 4 -436 -192 0 0 0.8 -0.6 0 0.6 0.8 1 0 0 32034.dat
+1 71 -474.4 -360.800001 0 0 -0.96 -0.28 0 0.28 -0.96 1 0 0 87082.dat
+1 4 -484 -358.000001 0 -0.96 0 0.28 0.28 0 0.96 0 1 0 32062.dat
+1 4 -512.8 -349.600001 0 0 -0.28 -0.96 0 -0.96 0.28 -1 0 0 32192.dat
+1 1 -512.8 -349.600001 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 -411.060292 -318.988224 0 0 -0.695223 -0.718794 0 0.718794 -0.695223 1 0 0 87082.dat
+1 4 -418.012522 -311.800283 0 -0.695223 0 0.718794 0.718794 0 0.695223 0 1 0 32062.dat
+1 4 -438.86921 -290.236458 0 0 0.718794 -0.695223 0 0.695223 0.718794 1 0 0 32034.dat
+0 STEP
+0 // PDF p. 163. Fit all four mounts. Close the two lower arms over the grey pins.
+1 0 -260 -100 20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32271.dat
+1 0 -388 -256 20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32009.dat
+0 STEP
+0 // PDF p. 166. Close the remaining arms. Check that the upper blue pin passes through both short tips.
+1 0 -292 -304 20 -0.124902 0 -0.992169 0.992169 0 -0.124902 0 -1 0 32271.dat
+1 0 -455.2 -366.400001 20 0.28 0 -0.96 0.96 0 0.28 0 -1 0 32140.dat
+0 STEP
+0 // PDF p. 168. Push in all four blades with their teeth facing the same way.
+1 4 -399.208326 -152.031876 0 0 0.876812 0.480833 0 0.480833 -0.876812 -1 0 0 98568p02.dat
+1 4 -442 -184 0 0 0.8 0.6 0 0.6 -0.8 -1 0 0 98568p02.dat
+1 4 -517.608326 -340.831877 0 0 0.876812 0.480833 0 0.480833 -0.876812 -1 0 0 98568p02.dat
+1 4 -445.82144 -283.048516 0 0 0.718794 0.695223 0 0.695223 -0.718794 -1 0 0 98568p02.dat
+0 STEP
+0 // PDF p. 171. Fit two axle pins to each red tab. Pin its centre to the free end of the short L arm.
 1 1 -240 -170 -60 0 1 0 -1 0 0 0 0 1 43093.dat
 1 1 -200 -170 -60 0 1 0 -1 0 0 0 0 1 43093.dat
 1 4 -220 -180 -60 0 1 0 1 0 0 0 0 -1 32184.dat
-1 0 -220 -180 -70 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 -220 -100 -40 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 0 -220 -180 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -260 -100 -40 1 0 0 0 0 -1 0 1 0 32526.dat
+0 STEP
+0 // PDF p. 173. Make the opposite bracket. Slide both brackets over the two grey shafts. Press the axle pins into the rear crossbars.
 1 1 -240 -170 60 0 1 0 -1 0 0 0 0 1 43093.dat
 1 1 -200 -170 60 0 1 0 -1 0 0 0 0 1 43093.dat
 1 4 -220 -180 60 0 1 0 1 0 0 0 0 -1 32184.dat
-1 0 -220 -180 70 0 0 -1 0 1 0 1 0 0 2780.dat
-1 0 -220 -100 40 0 -1 0 0 0 -1 1 0 0 32526.dat
-1 0 -220 -220 0 -1 0 0 0 0 1 0 1 0 41239.dat
-1 0 -252 -244 0 -1 0 0 0 0 1 0 1 0 41239.dat
-1 71 -220 -100 0 0 0 -1 0 1 0 1 0 0 32073.dat
-1 1 -252 -124 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 -236 -112 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 -220 -100 -20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32271.dat
-1 0 -220 -100 20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32271.dat
-1 71 -316 -172 0 0 -0.96 -0.28 0 0.28 -0.96 1 0 0 87082.dat
-1 4 -325.6 -169.2 0 -0.96 0 0.28 0.28 0 0.96 0 1 0 32062.dat
-1 4 -354.4 -160.8 0 0 -0.28 -0.96 0 -0.96 0.28 -1 0 0 32192.dat
-1 71 -354.4 -160.8 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 4 -359.208326 -152.031876 0 0 0.876812 0.480833 0 0.480833 -0.876812 -1 0 0 98568p02.dat
-1 71 -220 -160 0 0 0 -1 0 1 0 1 0 0 32073.dat
-1 1 -252 -184 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 -348 -256 -20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32009.dat
-1 0 -348 -256 20 -0.6 0 -0.8 0.8 0 -0.6 0 -1 0 32009.dat
-1 71 -372 -224 0 0 -0.6 -0.8 0 0.8 -0.6 1 0 0 87082.dat
-1 4 -378 -216 0 -0.6 0 0.8 0.8 0 0.6 0 1 0 32062.dat
-1 4 -396 -192 0 0 0.8 -0.6 0 0.6 0.8 1 0 0 32034.dat
-1 71 -396 -192 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 4 -402 -184 0 0 0.8 0.6 0 0.6 -0.8 -1 0 0 98568p02.dat
-1 1 -220 -220 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 -252 -244 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 -268 -256 -20 0.6 0 -0.8 -0.8 0 -0.6 0 1 0 32524.dat
-1 0 -268 -256 20 0.6 0 -0.8 -0.8 0 -0.6 0 1 0 32524.dat
-1 1 -316 -292 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 -220 -340 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 1 -252 -364 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 0 -220 -280 -20 -1 0 0 0 0 -1 0 -1 0 32348.dat
-1 0 -220 -280 20 -1 0 0 0 0 -1 0 -1 0 32348.dat
-1 71 -268 -376 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 0 -415.2 -366.400001 0 0.28 0 0.96 0.96 0 -0.28 0 1 0 32271.dat
-1 0 -415.2 -366.400001 -20 0.28 0 -0.96 0.96 0 0.28 0 -1 0 32140.dat
-1 0 -415.2 -366.400001 20 0.28 0 -0.96 0.96 0 0.28 0 -1 0 32140.dat
-1 71 -415.2 -366.400001 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 71 -434.4 -360.800001 0 0 -0.96 -0.28 0 0.28 -0.96 1 0 0 87082.dat
-1 4 -444 -358.000001 0 -0.96 0 0.28 0.28 0 0.96 0 1 0 32062.dat
-1 4 -472.8 -349.600001 0 0 -0.28 -0.96 0 -0.96 0.28 -1 0 0 32192.dat
-1 1 -472.8 -349.600001 0 0 0 -1 0 1 0 1 0 0 6558.dat
-1 4 -477.608326 -340.831877 0 0 0.876812 0.480833 0 0.480833 -0.876812 -1 0 0 98568p02.dat
-1 0 -313.765073 -301.747056 0 0.974706 0 0.223493 0.223493 0 -0.974706 0 1 0 43857.dat
-1 71 -311.530146 -311.494112 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 0 -252 -304 -20 -0.124902 0 -0.992169 0.992169 0 -0.124902 0 -1 0 32271.dat
-1 0 -252 -304 20 -0.124902 0 -0.992169 0.992169 0 -0.124902 0 -1 0 32271.dat
-1 71 -220 -280 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 71 -252 -304 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 71 -371.060292 -318.988224 0 0 -0.695223 -0.718794 0 0.718794 -0.695223 1 0 0 87082.dat
-1 4 -378.012522 -311.800283 0 -0.695223 0 0.718794 0.718794 0 0.695223 0 1 0 32062.dat
-1 4 -398.86921 -290.236458 0 0 0.718794 -0.695223 0 0.695223 0.718794 1 0 0 32034.dat
-1 71 -398.86921 -290.236458 0 0 0 -1 0 1 0 1 0 0 4519.dat
-1 4 -405.82144 -283.048516 0 0 0.718794 0.695223 0 0.695223 -0.718794 -1 0 0 98568p02.dat
-0 // 174-184. Wing pairs with long rear panels and short front panels
-1 71 20 -140 -120 0 1 0 0 0 1 1 0 0 48989.dat
-1 15 -40 -160 -120 0 0 1 0 1 0 -1 0 0 64683.dat
-1 15 -60 -160 -120 0 0 -1 0 1 0 1 0 0 64393.dat
-1 0 -50 -160 -120 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -160 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -200 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 -40 -120 -120 0 0 1 0 -1 0 1 0 0 64391.dat
-1 15 -60 -120 -120 0 0 -1 0 -1 0 -1 0 0 64681.dat
-1 0 -50 -120 -120 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -120 -100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -80 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -220 -180 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -260 -100 40 1 0 0 0 0 -1 0 1 0 32526.dat
+0 STEP
+0 // PDF p. 175. Pass the studded axle through the red bush and grey eye into the straight socket. Fit the blade.
 1 71 -100 -140 -120 0 1 0 1 0 0 0 0 -1 87082.dat
 1 4 -80 -140 -120 0 0 1 1 0 0 0 1 0 3713.dat
-1 19 -100 -140 -120 1 0 0 0 1 0 0 0 1 6587.dat
+1 28 -100 -140 -120 1 0 0 0 1 0 0 0 1 6587.dat
 1 4 -140 -140 -120 0 0 1 0 -1 0 1 0 0 32034.dat
 1 4 -150 -140 -120 0 0 1 0 1 0 -1 0 0 98568p02.dat
-1 71 20 -140 120 0 1 0 0 0 1 1 0 0 48989.dat
-1 15 -40 -160 120 0 0 1 0 1 0 -1 0 0 64391.dat
-1 15 -60 -160 120 0 0 -1 0 1 0 1 0 0 64681.dat
-1 0 -50 -160 120 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 -40 -120 120 0 0 1 0 -1 0 1 0 0 64683.dat
-1 15 -60 -120 120 0 0 -1 0 -1 0 -1 0 0 64393.dat
-1 0 -50 -120 120 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
-1 0 -50 -80 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 176. Fit one black pin to each short panel. Join the panels around the four-pin block.
+1 71 20 -140 -120 0 1 0 0 0 1 1 0 0 48989.dat
+1 15 -40 -160 -120 0 0 1 0 1 0 -1 0 0 64683.dat
+1 0 -50 -160 -120 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -40 -120 -120 0 0 1 0 -1 0 1 0 0 64391.dat
+1 0 -50 -120 -120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 177. Fit the long upper panel over the blade mount. Seat the remaining pins in the lower short panel.
+1 15 -60 -160 -120 0 0 -1 0 1 0 1 0 0 64393.dat
+1 0 -50 -160 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -200 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -120 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -80 -100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 178. Fit the lower long panel over the exposed pins. Press the wing onto the two blue shoulder pins.
+1 15 -60 -120 -120 0 0 -1 0 -1 0 -1 0 0 64681.dat
+0 STEP
+0 // PDF p. 180. Pass the studded axle through the red bush and grey eye into the straight socket. Fit the blade.
 1 71 -100 -140 120 0 1 0 1 0 0 0 0 -1 87082.dat
 1 4 -80 -140 120 0 0 1 1 0 0 0 1 0 3713.dat
-1 19 -100 -140 120 1 0 0 0 1 0 0 0 1 6587.dat
+1 28 -100 -140 120 1 0 0 0 1 0 0 0 1 6587.dat
 1 4 -140 -140 120 0 0 1 0 -1 0 1 0 0 32034.dat
 1 4 -150 -140 120 0 0 1 0 1 0 -1 0 0 98568p02.dat
+0 STEP
+0 // PDF p. 181. Fit one black pin to each short panel. Join the panels around the four-pin block.
+1 71 20 -140 120 0 1 0 0 0 1 1 0 0 48989.dat
+1 15 -40 -160 120 0 0 1 0 1 0 -1 0 0 64391.dat
+1 0 -50 -160 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -40 -120 120 0 0 1 0 -1 0 1 0 0 64683.dat
+1 0 -50 -120 120 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 182. Fit the long upper panel over the blade mount. Seat the remaining pins in the lower short panel.
+1 15 -60 -160 120 0 0 -1 0 1 0 1 0 0 64681.dat
+1 0 -50 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -120 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -80 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // PDF p. 184. Fit the lower long panel over the exposed pins. Press the wing onto the two blue shoulder pins.
+1 15 -60 -120 120 0 0 -1 0 -1 0 -1 0 0 64393.dat
