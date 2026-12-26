@@ -23,3 +23,12 @@ and stop before the wall. Change the starting position and run the same lesson a
    wall contact, sensor offsets, both model profiles and time limits. A simulation must
    never issue a serial command. Measure real straight travel, turning, stopping distance,
    sensor response and gyro drift in a later supervised bench session before claiming accuracy.
+
+## Rotating a build
+
+Students should be able to check which side of a beam a pin enters without losing their place. This is a proposed guide feature, independent of the simulation field. The current site ships static pictures only.
+
+1. Pilot four fixed views on Triple Torque. Start with step 22 (LXF 19.4). Turn the assembly left or right by a quarter turn and offer a way to restore the instruction angle. Keep the new pieces in colour, earlier pieces pale and the parts list unchanged. Compare the opposite side with the original, including which pin ends protrude.
+2. Use the [preserved models](https://github.com/aacchhee/ev3-rbf/tree/cad/geometry/studio/guides/cad/geometry) for teacher review. Verify each model and its camera against the [drawing inventory](../studio/guides/lessons/DRAWING-AUDIT.md) before enabling new angles. A photographed joint may only have a partial reconstruction. Never complete an unseen side by guessing.
+3. If fixed views help students, try free rotation in the expanded drawing with touch, mouse, keyboard, labelled buttons, zoom and reset. Keep the original static view when rendering is unavailable. Keep instructions and controls accessible at high zoom in all four languages.
+4. Measure memory, startup and interaction on a classroom Android tablet and a Windows PC. Keep full source geometry out of the website bundle. Any future interactive version should load only the selected model on request, with an option to keep it offline. Test that rotation never changes the step, quantity, wiring, Python or connection state.

@@ -5,6 +5,9 @@ function installZoom(editor) {
   const workspace = editor.workspace, toolbox = workspace.getToolbox();
   let scale = 1, visible = true;
   const root = document.documentElement;
+  const android = Boolean(window.mobile);
+  root.classList.toggle('android-app',android);
+  const tools = $('tools'), language = $('language'), appZoom = $('scale').parentElement;
   const listeners = new AbortController();
   function menu(open) {
     root.classList.toggle('expanded',open);
@@ -12,10 +15,10 @@ function installZoom(editor) {
     if (!open) editor.resize();
   }
   $('menu').onclick = () => menu(!root.classList.contains('expanded'));
-  $('tools').addEventListener('click', e => {
-    if (e.target.closest('button')) menu(false);
+  tools.addEventListener('click', e => {
+    if (e.target.closest('button') && !appZoom.contains(e.target)) menu(false);
   }, listeners);
-  $('tools').addEventListener('change', () => menu(false), listeners);
+  tools.addEventListener('change', () => menu(false), listeners);
   $('fewer').onclick = () => workspace.zoomCenter(-1);
   $('more').onclick = () => workspace.zoomCenter(1);
   $('fit').onclick = () => workspace.zoomToFit();
@@ -48,14 +51,23 @@ function installZoom(editor) {
     const drawer = innerWidth/scale <= 1120;
     if (drawer && !root.classList.contains('drawer')) showPanel(false);
     root.classList.toggle('drawer',drawer);
-    const narrow = innerWidth/scale < 1000 || innerHeight/scale < 450;
+    const narrow = innerWidth/scale < (android ? 1100 : 1000) || innerHeight/scale < 450;
+    const androidCompact = android && narrow;
     root.classList.toggle('narrow',narrow);
-    if (narrow && $('connect').parentNode !== $('tools')) $('tools').append($('connect'),$('robotCommands'));
-    if (!narrow && $('connect').parentNode === $('tools')) $('simulate').before($('connect'),$('robotCommands'));
-    if (narrow) $('tools').prepend($('guides'));
-    else {
-      $('menu').before($('guides'));
+    root.classList.toggle('android-compact',androidCompact);
+    if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));
+    if (!narrow && $('robotCommands').parentNode === tools) $('simulate').before($('robotCommands'));
+    const guides = $('guides');
+    if (narrow && guides.parentNode !== tools) tools.prepend(guides);
+    if (!narrow) {
+      if (guides.parentNode === tools) $('menu').before(guides);
       menu(false);
+    }
+    if (androidCompact && language.parentNode !== tools) {
+      guides.after(language,appZoom);
+    } else if (!androidCompact && language.parentNode === tools) {
+      $('guides').before(language);
+      $('connect').before(appZoom);
     }
     root.classList.toggle('tiny',innerWidth/scale < 490);
     if (!$('canvas').hidden) {
@@ -67,6 +79,7 @@ function installZoom(editor) {
     if (!levels.includes(next)) return;
     const factor = next/scale;
     scale = next;
+    window.PythonEditor?.size(scale);
     document.documentElement.style.setProperty('--size',String(scale));
     $('smaller').disabled = scale === levels[0];
     $('larger').disabled = scale === levels.at(-1);

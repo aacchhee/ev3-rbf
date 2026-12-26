@@ -2,5 +2,7 @@ node_modules/
 dist/
 *.png
 !guides/lessons/*/page-*.png
+!guides/lessons/cad/*.png
+!guides/lessons/cad-*/*.png
 build/
 *.spec

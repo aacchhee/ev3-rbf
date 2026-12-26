@@ -10,7 +10,9 @@ The two editor views share one Python lesson. VS Code uses the
 1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in its own tab.
    Allow the first online download to finish. Test a reload in airplane mode
    before relying on the cache. A school browser can evict site data.
-2. Open **Build guides** and choose Enterprise or Discovery. Switch off the EV3
+2. Open **Build guides** and choose Enterprise or Discovery. To prepare for an
+   offline class, select **Download guides for offline use** from the catalogue
+   and wait for the confirmation. Switch off the EV3
    before checking the cables. The wiring table describes the classroom profile.
    Check your own model and its optional attachments.
 3. Return to **Brick Studio** and try **Examples - Two tones**. Choose **Run simulation**.
@@ -18,7 +20,7 @@ The two editor views share one Python lesson. VS Code uses the
    The progress bar, light, screen, angles and log follow the simulated timeline.
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
-4. Switch between **Blocks** and **Python** inside Brick Studio. **Save** writes a
+4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save** writes a
    UTF-8 `.py` lesson. **Load** opens it on another device. In Preview, **Check .rbf**
    checks compilation and **Test transfer** verifies a simulated upload in memory.
    Both work offline without a brick.
@@ -32,12 +34,24 @@ The two editor views share one Python lesson. VS Code uses the
    Bluetooth and choose your EV3. Confirm the pairing on both devices.
    See [LEGO's pairing instructions](https://www.lego.com/cdn/cs/set/assets/blt21a0c5c5ada89a8e/Bluetooth_Support_for_EV3.pdf).
 3. In desktop Chrome or Edge, open the classroom directly. If the site asks for
-   a reload, save your code and refresh once after the first download. Select
+   browser setup, keep the tab open online until **Reload Brick Studio** appears.
+   It saves the current lesson in the browser before reloading. Select
    **Connect EV3** and choose your paired brick or its outgoing Bluetooth COM port.
    Expect a battery percentage. Stop if the selected brick or result is unexpected.
    The operating system or browser may ask for access.
 
-After connecting, each button performs its action immediately. Only a single stack
+## Connect from Android
+
+1. Use Chrome 138 or later. Enable Bluetooth and Visibility on the EV3 and leave
+   iPhone/iPad mode off. Pair the brick in Android's Bluetooth settings. Disconnect
+   any other app or computer using the brick.
+2. Open the classroom in Chrome. **Connect EV3** stays in the top bar.
+   If browser setup is still preparing, keep the tab open online. When the
+   reload button appears, tap it and then choose **Connect EV3** again.
+3. Select your paired brick and allow access if Chrome asks. Check for the battery
+   percentage. Start with **Examples**, **Two tones**, then **Run on robot**.
+
+After connecting on either platform, each button performs its action immediately. Only a single stack
 of sound and wait commands is accepted on hardware. **Run on robot** checks the
 current program, sends it if missing or different, verifies it and starts it once.
 **Send to robot** leaves it ready to run from File Navigation, PyRBF, Lesson.
@@ -50,21 +64,32 @@ Stay connected. After an interruption check the EV3 before trying again.
 Use the chapter buttons, step picker or arrows. Tap a parts list, detail or assembly
 to enlarge it. **Full page** opens the original illustrated sheet. Browse with arrows,
 page number, slider or thumbnails. Return to the steps on the selected page.
-All eight pages per robot work offline without a picture pack. Either language
-menu updates the editor, both tabs, chapter titles and step instructions in English,
+All eight illustrated pages per robot are included. On tablets, the guide toolbar
+combines the catalogue, build, projects, language and zoom controls in one row.
+The language menu updates the editor, both tabs, chapter titles and step instructions in English,
 Norwegian Bokmål, Russian or German. The original illustrations and Python stay unchanged.
 
 Edit the [Quarto lessons](../studio/guides/lessons) once for Windows, Android and the
-website. The build embeds each drawing once in `editor/build.html`. Each `.course`
+website. Android opens the published guides in a Custom Tab and Windows opens them
+in the default browser. Updates reach both apps as soon as Pages publishes them.
+Each `.course`
 uses a catalogue ID prefixed with `guide-`. Chapters contain numbered steps with
 page and view coordinates. See the [source credits and licence](../studio/guides/lessons/README.md).
 
 ## Offline manuals
 
-The catalogue groups 208 profiles under 197 source entries. All wiring,
-source credits, search and quick help ship in the shared editor. Other manuals require an optional picture pack or a source link. The reader stores an imported pack in
-this browser profile when storage is available. Keep the file to reopen it.
-The original source opens separately, including PDFs, videos and books.
+The [model inventory](../studio/guides/INVENTORY.md) groups 208 profiles under 197 source entries. The 206 guide sections include translated build notes or companion checks. All wiring,
+source credits and search ship in the guide catalogue. The [drawing inventory](../studio/guides/lessons/DRAWING-AUDIT.md) links to the originals, assembly instructions and redraws.
+The website initially loads catalogue pictures and fetches other illustrations as
+needed. **Download guides for offline use** saves the reconstructed guides and their
+building pictures in the browser. For additional illustrated EV3Lessons manuals,
+use the download control on the individual guide. Check offline access again
+after a site update.
+
+Choose a robot by its picture. Use **Back** or **Next** for one step at a time. Select the step count to jump anywhere in the build. **View this stage** shows the entire assembly for that group of steps. Tap a drawing to enlarge it. The picture download includes the step drawings. Follow the classroom port map when wiring your robot.
+
+Triple Torque has 50 steps. Flipper has 49, including the separate remote. For example, step 22 of Triple Torque shows LXF 19.4. The original numbers help teachers compare a detail with the source model. See the [plan for rotating assemblies](SIMULATION_PLAN.md#rotating-a-build).
+Other manuals link to the original sources, including PDFs, videos and books.
 Some [FLLCasts materials](https://www.fllcasts.com/materials/554-suv-competition-box-robot-from-lego-mindstorms-ev3)
 require a subscription. Two entries (519 and 557) refer to their index pages.
 LXF models need a separate viewer or a teacher's own build images.
@@ -115,15 +140,19 @@ The browser test uses installed Edge on Windows. On Linux install Chromium
 with `node studio/node_modules/playwright/cli.js install chromium`. Visit
 [localhost](http://127.0.0.1:8000/) for local development. The
 [workflow](../.github/workflows/classroom.yml) tests the site under
-`/ev3-rbf/` with simulated serial I/O and an offline reload. GitHub Pages
-serves the tested `build/quarto/_site` over HTTPS. Only the deploy job can
-publish. Students use the URL directly. They need no GitHub account, local
+`/ev3-rbf/` with simulated serial I/O and an offline reload. To publish a revision,
+use [Preview Brick Studio](https://github.com/aacchhee/ev3-rbf/actions/workflows/preview.yml)
+on `main` and supply its full commit SHA. The manual workflow is the only route to
+GitHub Pages and can publish a tested draft before it merges.
+Students use the URL directly. They need no GitHub account, local
 Python installation or brick. Student files and imported books stay on
 the device. The information menu links to the deployed source, licences and changes.
 
-The site uses the isolation worker from the pinned
-[CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment) bundle and adds
-a versioned offline cache. The Studio iframe runs one Pyodide worker with the editor's checked
+Each web build fetches the latest published
+[CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment) bundle and logs its
+SHA-256. The site includes the bundle's source manifest and licences. The build
+checks the isolation worker's compatibility before adding a versioned offline
+cache. The Studio iframe runs one Pyodide worker with the editor's checked
 JSON methods. It parses student lessons as data. Browser serial I/O stays on
 the main thread. Only the dedicated worker waits on shared memory. Its
 in-memory ev3_dc package contains the pinned Python source for byte encoding

@@ -1,5 +1,20 @@
 # Columns are English, Norwegian Bokmål, Russian and German.
+savePictures: [Save pictures offline, Lagre bilder uten nett, Сохранить рисунки офлайн, Bilder offline speichern]
+retryPictures: [Could not save all pictures. Try again, Fikk ikke lagret alle bildene. Prøv igjen, Не все рисунки сохранены. Повторить, Nicht alle Bilder gespeichert. Erneut versuchen]
+downloadGuides: [Download guides for offline use, Last ned veiledninger for bruk uten nett, Скачать инструкции для работы офлайн, Anleitungen zur Offline-Nutzung laden]
+downloadingGuides: [Downloading guides…, Laster ned veiledninger…, Скачивание инструкций…, Anleitungen werden geladen…]
+guidesReady: [Guides ready offline, Veiledninger klare uten nett, Инструкции доступны офлайн, Anleitungen offline verfügbar]
+compare: [Compare these views, Sammenlign bildene, Сравните эти ракурсы, Ansichten vergleichen]
+description: [Original description ↗, Original beskrivelse ↗, Описание авторов ↗, Originalbeschreibung ↗]
+original: [Original picture, Originalbilde, Исходное изображение, Originalbild]
+reference: [Finished model, Ferdig modell, Готовая модель, Fertiges Modell]
+originalPicture: [Original picture ↗, Originalbilde ↗, Исходное изображение ↗, Originalbild ↗]
+companion: [Build notes, Byggetips, Подсказки по сборке, Bauhinweise]
+unavailable: [Open this page online once to see it offline., Åpne denne siden med nett én gang for å se den uten nett., Откройте страницу с интернетом один раз для просмотра офлайн., Öffne diese Seite einmal online für die Offline-Ansicht.]
 guided: [Step by step, Trinn for trinn, По шагам, Schritt für Schritt]
+finishedPose: [Finished pose, Ferdig modell, Собранная модель, Fertiges Modell]
+poseInstructions: [Use the original photo guide to build this model., Bruk den originale bildeveiledningen til å bygge modellen., Собирайте модель по оригинальной фотоинструкции., Baue dieses Modell anhand der originalen Fotoanleitung.]
+sourceOnly: [Original source, Originalkilde, Оригинальный источник, Originalquelle]
 Frame: [Frame, Ramme, Рама, Rahmen]
 Wheels: [Wheels, Hjul, Колёса, Räder]
 Front: [Front, Front, Передняя часть, Vorderseite]
@@ -10,11 +25,20 @@ enterprise-range: [Enterprise range, Enterprise med avstandssensor, Enterprise �
 enterprise-dual: [Enterprise dual, Enterprise med to fargesensorer, Enterprise с двумя датчиками цвета, Enterprise mit zwei Farbsensoren]
 discovery-range: [Discovery range, Discovery med avstandssensor, Discovery с датчиком расстояния, Discovery mit Abstandssensor]
 discovery-dual: [Discovery dual, Discovery med to fargesensorer, Discovery с двумя датчиками цвета, Discovery mit zwei Farbsensoren]
+wiringAdvice: ["The drawing shows cable ends. Use the port map below for the lesson.", "Tegningen viser kabelpluggene. Følg portoversikten nedenfor når du bruker programmet.", "На рисунке показаны штекеры. Для урока подключите кабели по схеме портов ниже.", "Die Zeichnung zeigt die Kabelstecker. Verwende für das Programm die Anschlussübersicht unten."]
+plug: [Cable end, Kabelplugg, Штекер, Kabelstecker]
+summaryView: [View this stage, Vis hele byggetrinnet, Весь этап, Bauabschnitt ansehen]
+stepBack: [Back, Tilbake, Назад, Zurück]
+stepForward: [Next, Neste, Далее, Weiter]
+added: ["Earlier pieces are pale. Fit the pieces shown in full colour.", "Delene du allerede har montert, er lyse. Fest delene som vises i full farge.", "Уже установленные детали показаны бледнее. Добавьте детали, выделенные цветом.", "Bereits verbaute Teile sind blass dargestellt. Setze die kräftig gezeichneten Teile ein."]
+moduleView: ["Build this part separately.", "Bygg denne delen for seg.", "Соберите этот узел отдельно.", "Baue diese Baugruppe separat."]
+fitModule: ["Attach the completed part.", "Fest den ferdige delen.", "Установите собранный узел.", "Bringe die fertige Baugruppe an."]
+redraw: ["Redrawn views by Brick Studio with LDraw.org parts", "Nye tegninger fra Brick Studio med deler fra LDraw.org", "Новые иллюстрации Brick Studio с деталями LDraw.org", "Neue Zeichnungen von Brick Studio mit Teilen von LDraw.org"]
 credits:
-  - "Drawings by Sanjay and Arvind Seshan · © EV3Lessons.com 2020. Pages adapted, translated and arranged by step under"
-  - "Tegninger av Sanjay og Arvind Seshan · © EV3Lessons.com 2020. Sidene er tilrettelagt, oversatt og delt inn i trinn under lisensen"
-  - "Рисунки Санжая и Арвинда Сешан · © EV3Lessons.com 2020. Страницы адаптированы, переведены и разбиты на шаги по лицензии"
-  - "Zeichnungen von Sanjay und Arvind Seshan · © EV3Lessons.com 2020. Seiten bearbeitet, übersetzt und nach Schritten geordnet unter"
+  - "Original drawings by Sanjay and Arvind Seshan · © EV3Lessons.com 2020. Pages adapted, translated and arranged by step"
+  - "Originaltegninger av Sanjay og Arvind Seshan · © EV3Lessons.com 2020. Sidene er tilrettelagt, oversatt og delt inn i trinn"
+  - "Исходные рисунки Санжая и Арвинда Сешан · © EV3Lessons.com 2020. Страницы адаптированы, переведены и разбиты на шаги"
+  - "Originalzeichnungen von Sanjay und Arvind Seshan · © EV3Lessons.com 2020. Seiten bearbeitet, übersetzt und nach Schritten geordnet"
 step: [Step, Trinn, Шаг, Schritt]
 prevStep: [Previous step, Forrige trinn, Предыдущий шаг, Vorheriger Schritt]
 nextStep: [Next step, Neste trinn, Следующий шаг, Nächster Schritt]
@@ -24,18 +48,25 @@ build: [Assembly, Montering, Сборка, Zusammenbau]
 fullPage: [Full page, Hele siden, Вся страница, Ganze Seite]
 toSteps: [Back to steps, Tilbake til trinnene, К шагам, Zurück zu den Schritten]
 close: [Close, Lukk, Закрыть, Schließen]
+buildTab: [Build, Bygg, Сборка, Bauen]
+ideasTab: [Projects, Prosjekter, Проекты, Projekte]
+projectSetup: [Set up, Gjør klart, Подготовка, Vorbereitung]
+projectTask: [Your task, Oppgave, Задание, Aufgabe]
+projectCheck: [Check the result, Sjekk resultatet, Проверка, Ergebnis prüfen]
+inspired: [Inspired by, Inspirert av, По материалам, Inspiriert von]
+resetZoom: [Reset zoom, Tilbakestill zoom, Сбросить масштаб, Zoom zurücksetzen]
 heading: [Build guides, Byggeveiledninger, Инструкции по сборке, Bauanleitungen]
 back: [Editor, Redigering, Редактор, Editor]
 find: ["Robot, kit or lesson…", "Robot, sett eller oppgave…", "Робот, набор или урок…", "Roboter, Set oder Lektion…"]
 kit: [All kits, Alle sett, Все наборы, Alle Sets]
 group: [All collections, Alle samlinger, Все коллекции, Alle Sammlungen]
-load: [Open picture pack, Åpne bildepakke, Открыть пакет схем, Bildpaket öffnen]
-only: [With offline pictures, Med bilder uten nett, С картинками офлайн, Mit Offline-Bildern]
-help: ["Enterprise and Discovery include offline drawings. Open an .ev3book for more models.", "Enterprise og Discovery har tegninger som virker uten nett. Åpne en .ev3book for flere modeller.", "Схемы Enterprise и Discovery доступны офлайн. Для других моделей откройте файл .ev3book.", "Die Bauzeichnungen für Enterprise und Discovery sind offline verfügbar. Öffne eine .ev3book für weitere Modelle."]
-error: [Could not open this file., Klarte ikke å åpne filen., Не удалось открыть файл., Datei konnte nicht geöffnet werden.]
+only: [With pictures, Med bilder, С рисунками, Mit Bildern]
 language: [Language, Språk, Язык, Sprache]
 list: [All builds, Alle modeller, Все модели, Alle Modelle]
 variant: [Version, Variant, Вариант, Variante]
+variant-base: [Base, Basis, База, Basis]
+variant-range: [Range, Avstand, Дальность, Abstand]
+variant-dual: [Dual, To farger, 2 цвета, 2 Farben]
 controller: [Controller, Kontroller, Пульт, Steuerung]
 module: [Part, Del, Часть, Teil]
 base: [Main build, Grunnmodell, Базовая модель, Grundmodell]
@@ -72,10 +103,3 @@ touch: [Touch, Trykk, Касание, Berührung]
 gyro: [Gyro, Gyro, Гироскоп, Gyro]
 infrared: [Infrared, Infrarød, Инфракрасный, Infrarot]
 ultrasonic: [Ultrasonic, Ultralyd, Ультразвук, Ultraschall]
-session: [Reopen the pack next time on this device., Åpne pakken på nytt neste gang på denne enheten., В следующий раз откройте пакет заново., Öffne das Paket auf diesem Gerät beim nächsten Mal erneut.]
-quick: [Quick start, Kom i gang, С чего начать, Schnellstart]
-steps:
-  - "Start with Two tones in Examples. Switch between Blocks and Python with Convert. Simulate first. Save a .py copy before leaving. Pair your EV3 in system settings with iPhone mode off. Choose Connect EV3, check the device and choose Run on robot for a sound and wait lesson. This replaces PyRBF/Lesson.rbf. If disconnected, check the brick before retrying. Use Load to recover your saved copy."
-  - "Velg To toner i eksemplene. Bytt mellom blokker og Python med Konverter. Simuler først. Lagre en .py-kopi før du går. Par EV3 i systeminnstillingene med iPhone-modus av. Koble til EV3 og sjekk enheten. Kjør på roboten erstatter PyRBF/Lesson.rbf. Bruk bare lyd og venting. Ved brudd må du sjekke klossen før nytt forsøk. Velg Last inn for å hente kopien."
-  - "Выберите пример с двумя тонами. Преобразуйте блоки в Python и обратно. Сначала запустите симуляцию и сохраните копию .py. Выполните сопряжение в настройках устройства, выключив режим iPhone. Подключите EV3 и проверьте устройство. Запуск на роботе заменяет PyRBF/Lesson.rbf. Используйте только звуки и ожидание. При обрыве проверьте блок перед повтором. Откройте сохранённый файл .py для восстановления."
-  - "Wähle das Beispiel mit zwei Tönen. Wechsle durch Umwandeln zwischen Blöcken und Python. Simuliere zuerst. Speichere eine .py-Kopie. Kopple den EV3 in den Systemeinstellungen mit ausgeschaltetem iPhone-Modus. Verbinde den EV3 und prüfe das Gerät. Der Start auf dem Roboter ersetzt PyRBF/Lesson.rbf. Verwende nur Töne und Wartezeiten. Prüfe bei Verbindungsabbruch vor dem nächsten Versuch den Stein. Öffne die .py-Kopie zur Wiederherstellung."

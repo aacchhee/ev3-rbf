@@ -17,10 +17,10 @@
 
 ## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#discovery-frame}
 
-[[Pin the two large motors to the frame. Match the red wheel hubs and leave a blue pin projecting at each side.]{lang="en"}
-[Fest de to store motorene til rammen med pinner. Plasser de røde hjulnavene rett overfor hverandre. La en blå pinne stikke ut på hver side.]{lang="nb"}
-[Закрепите два больших мотора на раме. Выровняйте красные ступицы колёс. С каждой стороны должен выступать один синий штифт.]{lang="ru"}
-[Befestige die beiden großen Motoren am Rahmen. Richte die roten Radnaben aufeinander aus. Auf jeder Seite steht ein blauer Stift heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="103 60 496 186" data-build="511 66 656 191"}
+[[Pin the two large motors to the frame and line up the red wheel hubs. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out.]{lang="en"}
+[Fest de to store motorene til rammen med pinner, og plasser de røde hjulnavene rett overfor hverandre. På hver side stikker du den runde enden av en blå akselpinne inn i den hule enden av den røde pinnen som vist på detaljbildet. Den blå akselenden skal stikke ut.]{lang="nb"}
+[Закрепите два больших мотора на раме и выровняйте красные ступицы колёс. С каждой стороны вставьте круглый конец синего штифта с осью в полый конец красного штифта, как на крупном плане. Синий конец с осью должен выступать наружу.]{lang="ru"}
+[Befestige die beiden großen Motoren am Rahmen und richte die roten Radnaben aufeinander aus. Stecke auf jeder Seite das runde Ende eines blauen Achsstifts in das hohle Ende des roten Stifts wie in der Detailansicht. Das blaue Achsende steht heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="103 60 496 186" data-build="511 66 656 191"}
 
 [[Add the long axle and one white angled beam beside the motor. Keep the other end of the axle clear.]{lang="en"}
 [Sett inn den lange akslingen og en hvit vinkelbjelke ved motoren. La den andre enden av akslingen være fri.]{lang="nb"}
@@ -32,10 +32,10 @@
 [Прикрепите оба чёрных уголка к раме штифтами. Поставьте раму вертикально поперёк передних концов обоих моторов.]{lang="ru"}
 [Befestige beide schwarzen Eckstücke mit Stiften am Rahmen. Stelle den Rahmen vorne quer vor den beiden Motoren auf.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="103 317 220 454" data-detail="667 324 755 492" data-build="495 328 667 463"}
 
-[[Add the three black pins to the side of the motor for the next white bracket.]{lang="en"}
-[Sett de tre svarte pinnene i siden av motoren. De skal holde den neste hvite braketten.]{lang="nb"}
-[Вставьте три чёрных штифта сбоку мотора. На них будет держаться следующий белый кронштейн.]{lang="ru"}
-[Stecke die drei schwarzen Stifte seitlich in den Motor. Sie halten später den nächsten weißen Winkel.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="103 480 137 515" data-build="495 492 671 626"}
+[[Insert one black pin in the motor and two in the front frame for the next white bracket.]{lang="en"}
+[Sett én svart pinne i motoren og to i frontrammen til den neste hvite braketten.]{lang="nb"}
+[Вставьте один чёрный штифт в мотор и два в переднюю раму для второго белого кронштейна.]{lang="ru"}
+[Stecke für den nächsten weißen Winkel einen schwarzen Stift in den Motor und zwei in den vorderen Rahmen.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="103 480 137 515" data-build="495 492 671 626"}
 
 [[Fit the second white angled beam to match the first. Secure it with the two pins.]{lang="en"}
 [Sett den andre hvite vinkelbjelken på samme måte som den første. Fest den med de to pinnene.]{lang="nb"}
@@ -73,10 +73,10 @@
 [Закрепите красные соединители на блоке EV3. Установите блок на опоры экраном вверх и прижмите.]{lang="ru"}
 [Bringe die roten Verbinder am EV3-Stein an. Drücke den Stein mit dem Bildschirm nach oben auf die Stützen.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="139 423 314 619" data-build="453 414 631 614"}
 
-[[Secure the brick with the four vertical beams. Match the beam lengths on the two sides.]{lang="en"}
-[Fest klossen med de fire loddrette bjelkene. Bruk like lange bjelker på hver side av klossen.]{lang="nb"}
-[Закрепите блок четырьмя вертикальными балками. Длины соответствующих балок с обеих сторон должны совпадать.]{lang="ru"}
-[Sichere den Stein mit den vier senkrechten Balken. Verwende auf beiden Seiten jeweils gleich lange Balken.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="139 623 256 778" data-build="453 614 631 813"}
+[[Secure the brick with the four vertical beams. On each side, put the 13-hole beam at the back and the 11-hole beam at the front.]{lang="en"}
+[Fest klossen med de fire loddrette bjelkene. På hver side skal bjelken med 13 hull stå bak og den med 11 hull foran.]{lang="nb"}
+[Закрепите блок четырьмя вертикальными балками. С каждой стороны поставьте балку с 13 отверстиями сзади, а с 11 отверстиями спереди.]{lang="ru"}
+[Sichere den Stein mit den vier senkrechten Balken. Montiere auf jeder Seite hinten den Balken mit 13 Löchern und vorne den mit 11 Löchern.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="139 623 256 778" data-build="453 614 631 813"}
 
 [[Attach the long white crossbeam to the two blue pins at the front.]{lang="en"}
 [Fest den lange hvite tverrbjelken til de to blå pinnene foran.]{lang="nb"}

@@ -487,5 +487,8 @@ Arbitrary Python source and libraries cannot run inside this VM.
 
 Original ev3-rbf code is available under the [GNU General Public License,
 version 3](LICENSE) or, at your option, any later version (GPL-3.0-or-later).
+The [model inventory](studio/guides/INVENTORY.md) lists each guide, its illustrations and its Python profiles.
+All new [building guide drawings](studio/guides/lessons/README.md#redrawn-views)
+use [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), matching the EV3Lessons source designs.
 Third-party components and linked building instructions retain their own
 licenses. See the [classroom credits](classroom/README.md).

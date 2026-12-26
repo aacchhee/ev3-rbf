@@ -15,6 +15,14 @@ async function localAsset(request) {
     return fetch(request);
   const url=new URL(request.url);
   if (url.pathname.endsWith('/')) url.pathname+='index.html';
-  const hit=await (await caches.open(key)).match(url.href,{ignoreSearch:true});
-  return hit || fetch(request);
+  const cache=await caches.open(key);
+  const hit=await cache.match(url.href,{ignoreSearch:true});
+  if (hit) return hit;
+  const response=await fetch(request);
+  const pictures=new URL('editor/illustrations/',self.registration.scope);
+  const format=url.href.startsWith(pictures.href) && url.pathname.match(/\.(png|webp)$/)?.[1];
+  if (response.ok && format && response.headers.get('Content-Type')?.startsWith('image/'+format)) {
+    try {await cache.put(url.href,response.clone());} catch {} // Storage pressure must not block reading.
+  }
+  return response;
 }

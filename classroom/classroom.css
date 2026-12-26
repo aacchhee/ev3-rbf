@@ -8,9 +8,18 @@ body { margin:0; overflow:hidden; }
 #quarto-document-content .nav-link { padding:.55rem .8rem; }
 @media (max-width:480px) { #quarto-document-content .nav-link { font-size:.94rem; padding-inline:.5rem } }
 #buildFrame, #studioFrame { width:100%; height:calc(100dvh - var(--tabs, 46px)); border:0; }
+.compact-guide:has(.tab-pane.active>#buildFrame) :is(.nav-tabs,#siteLanguage,#credits) { display:none!important; }
+.compact-guide:has(.tab-pane.active>#buildFrame) #buildFrame { height:100dvh; }
 #quarto-document-content .tab-pane:not(:has(iframe)) { max-width:58rem; padding:1rem; margin:auto; }
-#quarto-document-content .nav-tabs { padding:0 46px 0 5px; }
+#quarto-document-content .nav-tabs { padding:0 min(12.2rem,43vw) 0 5px; min-height:46px; }
 #quarto-document-content .nav-tabs .nav-link { font-weight:600; }
+#siteLanguage { position:absolute; top:3px; right:48px; min-height:39px; font:inherit; font-weight:600;
+  color:#182a48; background:#f4f7fa; border:1px solid #cbd4e2; border-radius:8px; width:min(8.6rem,calc(43vw - 54px)); padding:0 6px; }
+@media(max-width:570px) {
+  #quarto-document-content .nav-tabs { flex-wrap:nowrap; align-items:stretch; }
+  #quarto-document-content .nav-link { padding:.25rem; font-size:.88rem; overflow-wrap:anywhere; height:100%; }
+  #quarto-document-content .nav-item { min-width:0; }
+}
 #credits { position:absolute; top:0; right:6px; z-index:20; }
 #credits summary { list-style:none; font-size:1.2rem; color:#415472; text-align:center; cursor:pointer; width:40px; line-height:42px; margin-left:auto; }
 #credits div { background:white; color:#162541; padding:1rem; border:1px solid #d5dfed; box-shadow:0 8px 28px #11274422; border-radius:.7rem; font-size:.94rem; line-height:1.8; max-width:92vw; }

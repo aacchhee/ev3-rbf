@@ -4,5 +4,6 @@ __pycache__/
 /Lesson.rbf
 /*.egg-info/
 /build/
+/cad-archive/
 /dist/
 /*.spec

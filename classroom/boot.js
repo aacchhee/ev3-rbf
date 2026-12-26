@@ -1,9 +1,12 @@
 'use strict';
+const entry = new URL(location.href);
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
+  if (tabs) tabs.after(siteLanguage);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
+  if (entry.searchParams.get('view')==='guides') tabs?.querySelector('.nav-item:nth-child(2) .nav-link')?.click();
   const credits = document.getElementById('credits');
   document.addEventListener('keydown', e => { if (e.key==='Escape') credits.open=false; });
   document.addEventListener('click', e => { if (!credits.contains(e.target)) credits.open=false; });
@@ -12,15 +15,23 @@ window.addEventListener('DOMContentLoaded', () => {
 // Only these two same-origin frames can synchronize a language choice.
 const editorFrame=document.getElementById('studioFrame'),guideFrame=document.getElementById('buildFrame');
 const labels={
-  en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Illustrated manuals by'],
-  nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Illustrerte byggeveiledninger av'],
-  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Авторы инструкций с рисунками'],
-  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Illustrierte Anleitungen von']
+  en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Manuals and redraws based on'],
+  nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Byggeveiledninger og nye tegninger basert på'],
+  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
+  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
+};
+const siteLanguage=document.getElementById('siteLanguage');
+siteLanguage.onchange=()=>{
+  setLanguage(siteLanguage.value);
+  try { localStorage.setItem('lesson-language',current); } catch {}
+  for (const frame of [editorFrame,guideFrame])
+    frame.contentWindow.postMessage({studioLanguage:current},location.origin);
 };
 let current='en';
 function setLanguage(id) {
   if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
-  current=document.documentElement.lang=id;
+  siteLanguage.value=current=document.documentElement.lang=id;
+  siteLanguage.setAttribute('aria-label',{en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id]);
   const [guides,about,...links]=labels[id];
   document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
   document.querySelector('#credits summary').setAttribute('aria-label',about);
@@ -29,33 +40,83 @@ function setLanguage(id) {
     document.getElementById(key).textContent=links[i];
   });
 }
-try { setLanguage(localStorage.getItem('lesson-language')); } catch {}
+try {
+  const requested=entry.searchParams.get('lang');
+  setLanguage(requested || localStorage.getItem('lesson-language'));
+  if (requested && Object.hasOwn(labels,requested)) {
+    localStorage.setItem('lesson-language',current);
+    entry.searchParams.delete('lang');
+    history.replaceState(history.state,'',entry);
+  }
+} catch {}
 window.addEventListener('message',event=>{
   if (event.origin!==location.origin) return;
   const fromEditor=event.source===editorFrame.contentWindow;
   if (!fromEditor && event.source!==guideFrame.contentWindow) return;
+  if (!fromEditor && event.data?.guide==='compact') {
+    document.documentElement.classList.toggle('compact-guide',event.data.active===true);
+    return;
+  }
+  if (!fromEditor && event.data?.guide==='close') {
+    const editorTab=document.querySelector('.nav-tabs .nav-link');
+    editorTab.click();
+    editorTab.focus();
+    return;
+  }
   if (event.data?.guide!=='ready') setLanguage(event.data?.studioLanguage);
   const frame=event.data?.guide==='ready'||fromEditor ? guideFrame : editorFrame;
   frame.contentWindow.postMessage({studioLanguage:current},location.origin);
 });
 
+function setConnectionSetup(state) {
+  window.studioConnectionSetup = state;
+  window.dispatchEvent(new Event('studio-connection-setup'));
+}
+
 // Pages cannot set the isolation headers needed by the synchronous serial bridge.
 // Let the worker install the offline cache first. Never reload over student edits.
 if ('serviceWorker' in navigator && isSecureContext) {
+  const serviceWorker = navigator.serviceWorker;
   const retry = 'studio-isolation-reload';
-  let touched=false;
-  const mark=()=>{ touched=true; };
-  for (const target of [window,document.getElementById('studioFrame').contentWindow]) {
-    for (const name of ['keydown','pointerdown','input']) target.addEventListener(name,mark,{once:true,capture:true});
+  let touched = false;
+  const mark = () => { touched = true; };
+  for (const name of ['keydown','pointerdown','input','blur','studio-interaction']) {
+    window.addEventListener(name,mark,{once:true,capture:true});
   }
-  window.addEventListener('blur',mark,{once:true});
-  navigator.serviceWorker.register('./coi-serviceworker.js')
-    .then(()=>navigator.serviceWorker.ready)
-    .then(()=>{
-      if (crossOriginIsolated) sessionStorage.removeItem(retry);
-      else if (window===top && !touched && !sessionStorage.getItem(retry)) {
+  setConnectionSetup('preparing');
+  serviceWorker.register('./coi-serviceworker.js').then(registration=>{
+    const watch = () => {
+      const worker = registration.installing;
+      if (!worker) return;
+      worker.addEventListener('statechange',()=>{
+        if (worker.state==='redundant' && !registration.active)
+          setConnectionSetup('blocked');
+      });
+    };
+    watch();
+    registration.addEventListener('updatefound',watch);
+    return serviceWorker.ready;
+  }).then(()=>{
+    if (crossOriginIsolated) {
+      setConnectionSetup('ready');
+      try { sessionStorage.removeItem(retry); } catch {}
+      return;
+    }
+    const failedReload = performance.getEntriesByType('navigation')[0]?.type==='reload';
+    try {
+      if (failedReload && sessionStorage.getItem(retry)) {
+        setConnectionSetup('blocked');
+        return;
+      }
+      setConnectionSetup('reload');
+      if (window===top && !touched && !sessionStorage.getItem(retry)) {
         sessionStorage.setItem(retry,'1');
         location.reload();
       }
-    }).catch(()=>{}); // Connection help also covers disabled service workers.
+    } catch {
+      setConnectionSetup('reload');
+    } // If session storage is unavailable, keep the explicit reload action.
+  }).catch(()=>setConnectionSetup('blocked'));
+} else {
+  setConnectionSetup('blocked');
 }

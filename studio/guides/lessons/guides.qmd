@@ -6,3 +6,5 @@ engine: markdown
 {{< include _enterprise.qmd >}}
 
 {{< include _discovery.qmd >}}
+
+{{< include _catalogue.qmd >}}

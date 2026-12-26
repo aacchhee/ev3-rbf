@@ -1,0 +1,66 @@
+{
+  "enterprise": [
+    4,
+    "enterprise.png"
+  ],
+  "discovery": [
+    7,
+    "discovery.png"
+  ],
+  "endeavour": [
+    5,
+    "Endeavour.png",
+    "drive"
+  ],
+  "compact-bot": [
+    8,
+    "compact-bot.png",
+    "drive"
+  ],
+  "triple-torque": [
+    15,
+    "TripleTorqueBattlebot.png",
+    "drive",
+    [
+      "-5",
+      "-11",
+      "-18",
+      "-19",
+      "-28",
+      ""
+    ]
+  ],
+  "cyberbot": [
+    9,
+    "cyberbot.png",
+    "nxt"
+  ],
+  "nxtbot": [
+    11,
+    "NXTBot.png",
+    "nxt"
+  ],
+  "nxt-camp-bot": [
+    13,
+    "campbotNXT.jpg",
+    "nxt"
+  ],
+  "four-wheel-sumo": [
+    18,
+    "4WheelDriveSumoBot.png",
+    "sumo"
+  ],
+  "flipper-sumo": [
+    19,
+    "Flipper.png",
+    "sumo",
+    [
+      "",
+      "-2",
+      "-3",
+      "-4",
+      "-5",
+      "-6"
+    ]
+  ]
+}

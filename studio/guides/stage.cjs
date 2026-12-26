@@ -6,7 +6,15 @@ module.exports = function stage(dist) {
   const get = name=>fs.readFileSync('guides/'+name,'utf8');
   const labels = yaml.parse(get('labels.yml'));
   for (const row of Object.values(labels)) assert.ok(row.length===4 && row.every(v=>typeof v==='string' && v));
-  const items = JSON.parse(get('catalogue.json')), urls = {};
+  const inventory = JSON.parse(get('catalogue.json'));
+  const subscriptions = new Set(inventory.filter(item=>item.kind==='subscription').map(item=>item.id));
+  // Retain paid-source models with a build or an active reconstruction assignment.
+  const included = JSON.parse(get('subscription-guides.json'));
+  const active = new Set(included);
+  assert.equal(active.size,included.length,'Duplicate subscription guide');
+  for (const id of active) assert.ok(subscriptions.has(id),'Unknown subscription guide: '+id);
+  const excluded = new Set([...subscriptions].filter(id=>!active.has(id)));
+  const items = inventory.filter(item=>!excluded.has(item.id)), urls = {};
   for (const item of items) {
     urls[item.id]=item.url;
     for (const [part,url] of Object.entries(item.modules||{})) urls[item.id+'/'+part]=url;
@@ -15,18 +23,93 @@ module.exports = function stage(dist) {
   // Render the guide content once. Quarto embeds each sheet once for offline use.
   const python = ['../.venv/Scripts/python.exe','../.venv/bin/python'].find(s=>fs.existsSync(s))
     || (process.platform==='win32' ? 'python' : 'python3');
-  execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const dir = '../build/quarto-guides/';
+  const supplements = require('./catalogue.cjs')(get,urls,dir,dist,excluded);
+  execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const html = fs.readFileSync(dir+'guides.html','utf8');
   const parts = html.match(/^([\s\S]*?)<\/head>\s*<body>([\s\S]*?)<\/body>\s*<\/html>\s*$/);
   assert.ok(parts, 'Unexpected Quarto layout');
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
-  const courses = [...parts[2].matchAll(/<div id="guide-([\w-]+)" class="course"/g)].map(m=>m[1]);
+  const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  for (const id of courses) assert.ok(items.some(item=>item.id===id),id);
-  const data = JSON.stringify({items,labels}).replaceAll('<','\\u003c');
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).sort());
+  const pieces=require('./cad/step-parts.json'), details={};
+  for (const id of Object.keys(pieces)) {
+    for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
+      details[id+'-'+n]=Math.max(1,views.length-1);
+  }
+  execFileSync(process.execPath,['guides/cad/inventory.cjs','--check'],{stdio:'inherit'});
+  const models=require('./cad/models.json');
+  for (const [id,[,,folder,sequence=['']]] of Object.entries(models)) {
+    if (!folder) continue;
+    for (const suffix of sequence) {
+      const src='guides/lessons/cad-'+folder+'/'+id+suffix+'.png';
+      assert.ok(fs.statSync(src).size>0);
+      fs.copyFileSync(src,dist+'/illustrations/cad/'+id+suffix+'.png');
+    }
+  }
+  fs.copyFileSync('guides/lessons/cad-nxt/cyberbot-color-module.png',dist+'/illustrations/cad/cyberbot-color-module.png');
+  const related=require('./related.json');
+  for (const [id,pages] of Object.entries(related))
+    for (const [page,nearby] of Object.entries(pages))
+      assert.ok([+page,...nearby].every(n=>n>0 && n<=supplements[id].pages),id);
+  const {pageViews,sequences,trays}=require('./cad/stage.cjs')(dist,supplements,models);
+  // Each illustrated model has either a complete CAD cover or a viewport
+  // onto a licensed page. Keep the original page intact in the reader.
+  const covers=require('./card-pages.json');
+  const posters='guides/lessons/cad-covers';
+  require('./cad/credits.cjs').check(posters);
+  fs.cpSync(posters,dist+'/illustrations/covers',{recursive:true});
+  for (const id of Object.keys(pieces).concat(Object.keys(supplements).filter(id=>supplements[id].pages && !id.includes('/')))) {
+    const cad=fs.existsSync(posters+'/'+id+'.png');
+    assert.ok(cad!==!!covers[id],'Expected one catalogue picture for '+id);
+    if(cad) continue;
+    const [page,w,h,x,y,width,height]=covers[id];
+    assert.ok(page>0 && page<=supplements[id].pages && width>0 && height>0 &&
+      x>=0 && y>=0 && x+width<=w && y+height<=h,id);
+  }
+  // Related robots can share a challenge without copying four translations.
+  const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
+  const introductions={};
+  const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
+  const projectFields=['setup','task','check'];
+  for (const [id,project] of Object.entries(activities)) {
+    assert.deepEqual(Object.keys(project).sort(),['check','setup','task'],id);
+    for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
+  }
+  const used=new Set();
+  for (const {models,summary,projects} of robots) {
+    assert.ok(translated(summary),String(models));
+    assert.ok(projects.length>=3 && projects.length<=5 && new Set(projects).size===projects.length,String(models));
+    for (const key of projects) {
+      assert.ok(Object.hasOwn(activities,key),key);
+      used.add(key);
+    }
+    for (let lang=0;lang<4;lang++)
+      assert.equal(new Set(projects.map(k=>projectFields.map(field=>activities[k][field][lang]).join('\n'))).size,projects.length,String(models));
+    for (const id of models) {
+      assert.ok(!introductions[id],id);
+      introductions[id]={summary,projects};
+    }
+  }
+  assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
+  assert.deepEqual([...used].sort(),Object.keys(activities).sort());
+  for (const [key,[author,url]] of Object.entries(sources)) {
+    assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
+  }
+  for (const id of excluded) delete introductions[id];
+  const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
+  for (const key of used) {
+    if (!publishedProjects.has(key)) {
+      delete activities[key];
+      delete sources[key];
+    } else if (Object.hasOwn(sources,key)) {
+      urls['project/'+key]=sources[key][1];
+    }
+  }
+  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

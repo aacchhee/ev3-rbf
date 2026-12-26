@@ -1,0 +1,1288 @@
+# English, Norwegian Bokmål, Russian and German. Sources and original links are keyed by ID in catalogue.json.
+# The first check describes the model. Named aliases share subsequent checks across related mechanisms.
+
+fll-3:
+  credit: &credit_fll ["Build notes based on the public FLLCasts description. The full instructions may require a subscription.", "Byggetips basert på den åpne beskrivelsen hos FLLCasts. Du kan trenge abonnement for å se hele veiledningen.", "Советы по сборке основаны на открытом описании FLLCasts. Для доступа к полной инструкции может понадобиться подписка.", "Bauhinweise zur öffentlichen Beschreibung auf FLLCasts. Für die vollständige Anleitung brauchst du eventuell ein Abo."]
+  chapters:
+    - title: &title_base ["Chassis and wheels", "Understell og hjul", "Шасси и колёса", "Fahrgestell und Räder"]
+      steps:
+        - plate: fll-3-joint
+          text: ["In this proposed caster mount, both grey eyes fit over the downward pegs on the four-pin block. Seat both eyes against the block and face the cup opening down. The public preview leaves the mounting holes hidden.", "I dette forslaget til kulefeste tres begge de grå øynene på pinnene som peker ned fra firepinnekoblingen. Trykk begge øynene inn mot koblingen, med åpningen i holderen ned. Festehullene er skjult i den åpne forhåndsvisningen.", "В предложенном креплении опоры наденьте оба серых ушка на направленные вниз штифты блока с четырьмя штифтами. Посадите ушки вплотную к блоку и направьте отверстие чашки вниз. На открытом изображении крепёжные отверстия скрыты.", "Bei dieser vorgeschlagenen Rollenhalterung kommen beide grauen Ösen auf die nach unten gerichteten Stifte des Vierstiftverbinders. Schiebe die Ösen bis an den Verbinder und richte die Öffnung der Schale nach unten. In der öffentlichen Vorschau sind die Befestigungslöcher verdeckt."]
+        - text: ["Locate the two front wheels. Compare the third wheel and its support with the original.", "Finn de to forhjulene. Sammenlign det tredje hjulet og festet med originalen.", "Найдите два передних колеса. Сверьте третье колесо и его опору с оригиналом.", "Finde die beiden Vorderräder. Vergleiche das dritte Rad und seine Halterung mit dem Original."]
+        - text: &check_sides ["Look from behind the robot in its direction of travel. Identify the left and right motors from this view before comparing their cables.", "Se bakfra i kjøreretningen. Finn venstre og høyre motor fra denne vinkelen før du sammenligner kablene.", "Посмотрите на робота сзади, по ходу движения. Определите левый и правый моторы и только потом сверяйте кабели.", "Schau von hinten in Fahrtrichtung. Bestimme aus dieser Sicht den linken und rechten Motor, bevor du die Kabel vergleichst."]
+        - text: &check_flat ["Set the chassis on a flat surface. Both drive wheels should touch the surface at the same time.", "Sett understellet på et flatt underlag. Begge drivhjulene skal ha kontakt med underlaget samtidig.", "Поставьте шасси на ровную поверхность. Оба ведущих колеса должны касаться её одновременно.", "Stell das Fahrgestell auf eine ebene Fläche. Beide Antriebsräder sollen gleichzeitig aufliegen."]
+
+fll-263:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["On Easy Bot 263, locate the motor mounts beside the EV3. Count the mounting holes from the same end on both sides.", "Finn motorfestene ved EV3-klossen på Easy Bot 263. Tell festehullene fra samme ende på begge sider.", "Найдите крепления моторов у блока EV3 в модели Easy Bot 263. С обеих сторон отсчитайте отверстия от одного и того же края.", "Suche am Easy Bot 263 die Motorhalterungen am EV3-Stein. Zähle die Befestigungslöcher auf beiden Seiten vom selben Ende aus."]
+        - text: &check_case ["Compare the screen and port rows with the drawing. This makes it easier to spot a brick fitted backwards.", "Sammenlign skjermen og portrekkene med tegningen. Da ser du lettere om EV3-klossen står bak frem.", "Сверьте положение экрана и рядов разъёмов с рисунком. Так легче заметить, если блок EV3 установлен задом наперёд.", "Vergleiche das Display und die Anschlussreihen mit der Abbildung. So erkennst du einen verkehrt herum eingebauten EV3-Stein."]
+        - text: &check_roll ["With power off, check the gaps between the wheels and the frame. A wheel pressed against the frame can drag.", "Slå av strømmen og sjekk klaringen mellom hjulene og rammen. Et hjul som ligger inntil rammen, kan bremse roboten.", "При выключенном питании проверьте зазоры между колёсами и рамой. Если колесо прижато к раме, оно будет тормозить.", "Prüfe bei ausgeschaltetem EV3 den Abstand zwischen Rädern und Rahmen. Ein Rad, das am Rahmen schleift, bremst den Roboter."]
+
+fll-265:
+  credit: *credit_fll
+  chapters:
+    - title: &title_parallel ["Wheels and support", "Hjul og støtte", "Колёса и опора", "Räder und Abstützung"]
+      steps:
+        - plate: fll-265-joint
+          text: ["In this proposed caster support, place the blue pins through the side holes of the two grey double pins. Compare the mirrored sides before fitting the caster. The public preview leaves these joints hidden.", "I dette forslaget til kulestøtte tres de blå pinnene gjennom sidehullene på de to grå dobbeltpinnene. Sammenlign de speilvendte sidene før du setter på kulestøtten. Festene er skjult i den åpne forhåndsvisningen.", "В предложенной опоре проденьте синие штифты через боковые отверстия двух серых двойных штифтов. Сравните зеркальные стороны перед установкой опоры. На открытом изображении эти соединения скрыты.", "Bei dieser vorgeschlagenen Rollenstütze steckst du die blauen Stifte durch die seitlichen Löcher der beiden grauen Doppelstifte. Vergleiche beide gespiegelten Seiten vor der Montage der Stütze. Die öffentliche Vorschau verdeckt diese Verbindungen."]
+        - text: ["Check the caster position. Moving it farther back shifts more weight onto the tyres.", "Sjekk plasseringen av støttehjulet. Når det sitter lenger bak, hviler mer av vekten på dekkene.", "Проверьте положение поворотного колеса. Чем оно дальше сзади, тем больше нагрузка на шины.", "Prüfe die Position der Lenkrolle. Je weiter hinten sie sitzt, desto mehr Gewicht liegt auf den Reifen."]
+        - text: *check_flat
+        - text: &check_route ["Trace each motor cable back to the brick. Secure loose loops away from the wheels.", "Følg hver motorkabel tilbake til EV3-klossen. Fest løse kabelsløyfer unna hjulene.", "Проследите путь каждого кабеля от мотора до блока EV3. Закрепите провисающие петли подальше от колёс.", "Verfolge jedes Motorkabel bis zum EV3-Stein. Befestige lose Schlaufen in sicherem Abstand zu den Rädern."]
+
+fll-282:
+  credit: *credit_fll
+  chapters:
+    - title: *title_parallel
+      steps:
+        - text: ["Check that the caster ball sits securely in its holder and can roll in any direction.", "Sjekk at støttekulen sitter godt i holderen og kan rulle i alle retninger.", "Убедитесь, что опорный шар держится в обойме и свободно катится в любую сторону.", "Prüfe, ob die Stützkugel fest in der Halterung sitzt und in alle Richtungen rollen kann."]
+        - text: *check_flat
+        - text: *check_roll
+
+fll-337:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - plate: fll-337-joint
+          text: ["In this proposed caster support, turn both grey eyes towards the rear. Seat one short blue pin end in each eye. The public preview leaves these joints hidden.", "I dette forslaget til kulestøtte vender begge de grå øynene bakover. Sett den korte enden av én blå pinne i hvert øye. Festene er skjult i den åpne forhåndsvisningen.", "В предложенной опоре направьте оба серых ушка назад. Вставьте в каждое короткий конец синего штифта. На открытом изображении эти соединения скрыты.", "Richte bei der vorgeschlagenen Rollenstütze beide grauen Ösen nach hinten. Stecke je ein kurzes blaues Stiftende in jede Öse. In der öffentlichen Vorschau sind diese Verbindungen verdeckt."]
+        - text: ["Use the v2 drawing throughout. Compare the motor positions relative to the screen before joining the two sides.", "Bruk v2-tegningen hele veien. Sjekk hvor motorene sitter i forhold til skjermen før du setter sidene sammen.", "Следуйте рисункам версии v2. Перед соединением сторон сверьте положение моторов относительно экрана.", "Bleib bei der Zeichnung für v2. Prüfe die Lage der Motoren zum Display, bevor du beide Seiten verbindest."]
+        - text: &check_holes ["Count holes from the same end on each side. A difference of one hole can twist the frame.", "Tell hull fra samme ende på begge sider. Ett hull feil kan gjøre rammen skjev.", "Считайте отверстия с одного и того же конца с обеих сторон. Смещение на одно отверстие может перекосить раму.", "Zähle auf beiden Seiten die Löcher vom selben Ende aus. Ein Loch Versatz kann den Rahmen verdrehen."]
+        - text: *check_sides
+
+fll-338:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Check the simple EasyBotEV3 chassis from the front. Look for matching gaps between each wheel and its motor housing.", "Se på det enkle EasyBotEV3-understellet forfra. Sjekk at avstanden mellom hjul og motorhus er lik på begge sider.", "Посмотрите спереди на простое шасси EasyBotEV3. Сравните зазоры между колёсами и корпусами моторов с обеих сторон.", "Schau von vorne auf das einfache EasyBotEV3-Fahrgestell. Prüfe, ob die Abstände zwischen Rad und Motorgehäuse auf beiden Seiten gleich sind."]
+        - text: *check_case
+        - text: *check_flat
+
+fll-360:
+  credit: *credit_fll
+  chapters:
+    - title: &title_cargo ["Space for the load", "Plass til lasten", "Место для груза", "Platz für die Ladung"]
+      steps:
+        - text: ["The design leaves the wheels to you. Choose a matching pair and check the chassis without cargo.", "Her velger du hjulene selv. Bruk to like hjul og sjekk understellet uten last.", "В этой модели колёса выбираете вы. Подберите одинаковую пару и проверьте шасси без груза.", "Hier wählst du die Räder selbst. Nimm ein gleiches Paar und prüfe das Fahrgestell ohne Ladung."]
+        - text: *check_flat
+        - text: *check_roll
+
+fll-363:
+  credit: *credit_fll
+  chapters:
+    - title: &title_collect ["From intake to container", "Fra åpning til beholder", "От входа до контейнера", "Vom Einlass zum Behälter"]
+      steps:
+        - text: ["Compare the opening with a loose LEGO tyre lying flat. It should fit between the sides of the collector.", "Sammenlign åpningen med et løst LEGO-dekk som ligger flatt. Det skal få plass mellom sidene på oppsamleren.", "Положите шину LEGO плашмя у входа. Она должна помещаться между стенками сборника.", "Lege einen losen LEGO-Reifen flach vor die Öffnung. Er soll zwischen die Seiten des Sammlers passen."]
+        - text: &check_path ["With the mechanism empty and unpowered, look through the opening. Check for pins or cables projecting into the path of the load.", "La mekanismen være tom og strømmen av. Se gjennom åpningen etter pinner eller kabler som stikker inn der lasten skal passere.", "Отключите питание и уберите груз. Загляните в проём и проверьте, не выступают ли штифты или кабели на пути груза.", "Schau bei leerem Mechanismus und ausgeschaltetem EV3 durch die Öffnung. Prüfe, ob Stifte oder Kabel in den Weg der Ladung ragen."]
+        - text: *check_roll
+
+fll-366:
+  credit: *credit_fll
+  chapters:
+    - title: &title_sensors ["Sensor positions", "Plassering av sensorer", "Расположение датчиков", "Position der Sensoren"]
+      steps:
+        - text: ["Find both touch sensors and the ultrasonic sensor. Follow the two button cables separately.", "Finn begge trykksensorene og ultralydsensoren. Følg de to knappkablene hver for seg.", "Найдите два датчика касания и ультразвуковой датчик. Проследите каждый кабель кнопок отдельно.", "Suche beide Berührungssensoren und den Ultraschallsensor. Verfolge die beiden Tasterkabel einzeln."]
+        - text: &check_touch ["With power off, check that the touch sensor button has room to return when released.", "Slå av strømmen og sjekk at knappen på trykksensoren har plass til å gå tilbake når du slipper den.", "Отключите питание и проверьте, достаточно ли места для возврата кнопки датчика касания после отпускания.", "Prüfe bei ausgeschaltetem EV3, ob der Taster des Berührungssensors nach dem Loslassen zurückfedern kann."]
+        - text: &check_view ["Look straight at the two round openings of the ultrasonic sensor. Keep beams and cables out of its field of view.", "Se rett mot de to runde åpningene på ultralydsensoren. Hold bjelker og kabler utenfor synsfeltet.", "Посмотрите прямо на два круглых отверстия ультразвукового датчика. Убедитесь, что балки и кабели не закрывают обзор.", "Schau direkt auf die beiden runden Öffnungen des Ultraschallsensors. Halte Balken und Kabel aus seinem Sichtfeld."]
+
+fll-370:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Check the direct motor mounts on the brick. Both motors should sit firmly before you add the wheels.", "Sjekk motorfestene på klossen. Begge motorene skal sitte fast før du setter på hjulene.", "Проверьте крепления моторов на блоке. Оба мотора должны держаться прочно до установки колёс.", "Prüfe die Motorhalterungen direkt am EV3-Stein. Beide Motoren sollen vor der Radmontage fest sitzen."]
+        - text: *check_case
+        - text: *check_sides
+
+fll-377:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Stand the EV3 brick and both motors upright as shown. Check which way the ultrasonic sensor faces.", "Plasser EV3-klossen og begge motorene stående som vist. Sjekk hvilken vei ultralydsensoren peker.", "Установите блок EV3 и оба мотора вертикально по рисунку. Сверьте направление ультразвукового датчика.", "Stelle den EV3-Stein und beide Motoren wie gezeigt hochkant. Prüfe die Blickrichtung des Ultraschallsensors."]
+        - text: *check_view
+        - text: *check_route
+
+fll-394:
+  credit: *credit_fll
+  chapters:
+    - title: &title_frame ["Frame and mounting points", "Ramme og festepunkter", "Рама и точки крепления", "Rahmen und Befestigungspunkte"]
+      steps:
+        - text: ["Locate all three motors on the frame. Leave the top mounting points clear for attachments.", "Finn de tre motorene på rammen. Hold festepunktene på toppen frie for tilleggsutstyr.", "Найдите три мотора на раме. Оставьте верхние точки крепления свободными для насадок.", "Suche die drei Motoren am Rahmen. Lass die oberen Befestigungspunkte für Anbauten frei."]
+        - text: *check_holes
+        - text: &check_ports ["Before closing the frame, check that you can reach the plugs and release their clips.", "Før du lukker rammen, sjekk at du kan nå pluggene og trykke inn låseklipsene.", "Прежде чем закрыть раму, убедитесь, что до штекеров можно добраться и нажать на их защёлки.", "Prüfe vor dem Schließen des Rahmens, ob du die Stecker und ihre Rastnasen erreichst."]
+
+fll-406:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Sort the wheels by size. Fit the large pair at the rear and the small pair at the front.", "Sorter hjulene etter størrelse. Sett de store bak og de små foran.", "Разложите колёса по размеру. Большие установите сзади, а маленькие спереди.", "Sortiere die Räder nach Größe. Montiere das große Paar hinten und das kleine vorne."]
+        - text: *check_roll
+        - text: *check_route
+
+fll-412:
+  credit: *credit_fll
+  chapters:
+    - title: &title_gear ["Motor and gears", "Motor og tannhjul", "Мотор и шестерни", "Motor und Zahnräder"]
+      steps:
+        - text: ["Version 3 uses bare rims. Check that the larger gear drives the smaller gear to increase speed.", "Versjon 3 har felger uten dekk. Sjekk at det store tannhjulet driver det lille for å øke farten.", "У версии 3 колёса без шин. Проверьте, что большая шестерня вращает малую, повышая скорость.", "Version 3 fährt auf Felgen ohne Reifen. Prüfe, ob das größere Zahnrad das kleinere antreibt und so die Drehzahl erhöht."]
+        - text: &check_mesh ["Look along the axles. The gear teeth should mesh across their width without the sides rubbing against nearby beams.", "Se langs akslingene. Tennene skal gripe inn i hverandre over hele bredden uten at sidene gnisser mot bjelkene.", "Посмотрите вдоль осей. Зубья должны входить в зацепление по всей ширине, а боковины шестерён не должны тереться о балки.", "Schau entlang der Achsen. Die Zähne sollen über die ganze Breite ineinandergreifen, ohne dass die Seiten an Balken schleifen."]
+        - text: *check_sides
+
+fll-429:
+  credit: *credit_fll
+  chapters:
+    - title: *title_collect
+      steps:
+        - text: ["Follow the opening into the body of Talus. Keep the space inside clear for collected objects.", "Følg åpningen inn i kroppen på Talus. Hold plassen innenfor fri til gjenstandene den samler opp.", "Проследите путь от входа внутрь корпуса Talus. Оставьте внутри место для собранных предметов.", "Folge der Öffnung ins Innere von Talus. Lass dort Platz für eingesammelte Gegenstände."]
+        - text: *check_path
+        - text: *check_route
+
+fll-433:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Use the nose of the snowmobile as your reference when the drawing turns. Check the underside before covering it.", "Bruk fronten på snøscooteren som holdepunkt når tegningen snur. Sjekk undersiden før du dekker den til.", "Следите за носом снегохода при смене ракурса. Проверьте нижнюю часть до того, как она скроется за другими деталями.", "Orientiere dich beim Perspektivwechsel an der Spitze des Schneemobils. Prüfe die Unterseite, solange sie noch sichtbar ist."]
+        - text: *check_holes
+        - text: *check_ports
+
+fll-519:
+  credit: &credit_index ["Look up the material number in the FLLCasts catalogue. Access to the instructions may require a subscription.", "Finn materialnummeret i katalogen til FLLCasts. Du kan trenge abonnement for å se veiledningen.", "Найдите материал по номеру в каталоге FLLCasts. Для доступа к инструкции может понадобиться подписка.", "Suche die Materialnummer im Katalog von FLLCasts. Für die Anleitung brauchst du eventuell ein Abo."]
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Find Rollo – LEGO Military SUV, material 519. Check the gaps between the tyres and the body on both sides.", "Finn Rollo – LEGO Military SUV, nummer 519. Sjekk klaringen mellom dekk og karosseri på begge sider.", "Найдите Rollo – LEGO Military SUV, материал 519. Проверьте зазоры между шинами и кузовом с обеих сторон.", "Suche Rollo – LEGO Military SUV, Nummer 519. Prüfe auf beiden Seiten den Abstand zwischen Reifen und Karosserie."]
+        - text: *check_case
+        - text: *check_roll
+
+fll-728:
+  credit: *credit_fll
+  chapters:
+    - title: *title_gear
+      steps:
+        - text: ["Trace each large motor to its gears. The ultrasonic sensor forms the front of the ram’s head.", "Følg drivverket fra hver av de store motorene til tannhjulene. Ultralydsensoren sitter foran på hodet til væren.", "Проследите передачу от каждого большого мотора. Ультразвуковой датчик расположен спереди на голове барана.", "Verfolge den Antrieb von jedem großen Motor zu seinen Zahnrädern. Der Ultraschallsensor sitzt vorne am Widderkopf."]
+        - text: *check_mesh
+        - text: *check_view
+
+fll-741:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Check the open frame for add-ons. The pair of rear wheels in the original is optional.", "Sjekk den åpne rammen for tilleggsutstyr. De to bakhjulene i originalen er valgfrie.", "Проверьте открытую раму для навесных устройств. Два задних колеса в оригинале необязательны.", "Prüfe den offenen Rahmen für Anbauten. Das hintere Räderpaar im Original ist optional."]
+        - text: *check_holes
+        - text: *check_ports
+
+fll-975:
+  credit: *credit_fll
+  chapters:
+    - title: *title_cargo
+      steps:
+        - text: ["Check the holder with the empty model cup. It should sit upright between the supports.", "Sjekk holderen med den tomme modellkoppen. Den skal stå rett mellom støttene.", "Проверьте держатель с пустой игрушечной чашкой. Она должна стоять прямо между опорами.", "Prüfe die Halterung mit dem leeren Modellbecher. Er soll aufrecht zwischen den Stützen stehen."]
+        - text: *check_flat
+        - text: *check_route
+
+fll-1044:
+  credit: *credit_fll
+  chapters:
+    - title: &title_wheels ["Wheels and rails", "Hjul og skinner", "Колёса и направляющие", "Räder und Schienen"]
+      steps:
+        - text: ["Follow both rails from end to end. Compare the spacing at the front and back with the original.", "Følg begge skinnene fra ende til ende. Sjekk avstanden foran og bak mot originalen.", "Осмотрите обе направляющие по всей длине. Сверьте расстояние между ними спереди и сзади с оригиналом.", "Prüfe beide Schienen auf ganzer Länge. Vergleiche den Abstand vorne und hinten mit dem Original."]
+        - text: *check_holes
+        - text: *check_route
+
+fll-17:
+  credit: *credit_fll
+  chapters:
+    - title: *title_collect
+      steps:
+        - text: ["Trace the route of a ping-pong ball into the large container. Check where the container rests on the chassis.", "Følg veien til en bordtennisball inn i den store beholderen. Sjekk hvor beholderen hviler på understellet.", "Проследите путь мячика для настольного тенниса в большой контейнер. Проверьте, где контейнер опирается на шасси.", "Verfolge den Weg eines Tischtennisballs in den großen Behälter. Prüfe, wo der Behälter auf dem Fahrgestell aufliegt."]
+        - text: *check_path
+        - text: *check_holes
+
+fll-45:
+  credit: *credit_fll
+  chapters:
+    - title: *title_collect
+      steps:
+        - text: ["Gather parts from sets 45544 and 45560. Align both collecting chains with the entrance to the container.", "Finn frem deler fra sett 45544 og 45560. Rett begge oppsamlingskjedene inn mot åpningen i beholderen.", "Подготовьте детали из наборов 45544 и 45560. Выровняйте обе цепи сборника относительно входа в контейнер.", "Lege Teile aus den Sets 45544 und 45560 bereit. Richte beide Förderketten auf den Behältereingang aus."]
+        - text: &check_chain ["Follow each chain around its entire loop. Check that the links sit on the teeth and no link is twisted.", "Følg hvert kjede hele veien rundt. Sjekk at leddene ligger på tennene, og at ingen ledd er vridd.", "Осмотрите каждую цепь по всей длине. Проверьте, что звенья легли на зубья без перекосов.", "Verfolge jede Kette einmal rundherum. Prüfe, ob die Glieder richtig auf den Zähnen sitzen und keines verdreht ist."]
+        - text: *check_path
+
+fll-51:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Use Mic Lowne’s revised design. Compare the front corners and motor mounts before joining the sides.", "Bruk den reviderte modellen til Mic Lowne. Sjekk hjørnene foran og motorfestene før du setter sidene sammen.", "Используйте доработанную модель Мика Лоуна. Сверьте передние углы и крепления моторов до соединения боковин.", "Nutze die überarbeitete Version von Mic Lowne. Vergleiche die vorderen Ecken und Motorhalterungen, bevor du die Seiten verbindest."]
+        - text: *check_case
+        - text: *check_ports
+
+fll-94:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Follow the Light version, number 94. Use its view from above to check the width of the base.", "Følg Light-versjonen, nummer 94. Bruk bildet ovenfra til å sjekke bredden på understellet.", "Следуйте облегчённой версии 94. Сверьте ширину основания с видом сверху.", "Folge der Light-Version mit der Nummer 94. Prüfe die Breite des Fahrgestells anhand der Draufsicht."]
+        - text: *check_holes
+        - text: *check_roll
+
+fll-114:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Check the top of the Sputnik chassis. This light version is complete without the upper lift.", "Sjekk toppen av Sputnik-understellet. Denne lette versjonen er komplett uten løftemekanismen på toppen.", "Осмотрите верх шасси Sputnik. В облегчённой версии верхний подъёмник не нужен.", "Prüfe die Oberseite des Sputnik-Fahrgestells. Diese leichte Version ist ohne den oberen Lift vollständig."]
+        - text: &check_free ["Check the space around the load from the front and above. Keep loose cables clear of the pickup area.", "Sjekk plassen rundt lasten forfra og ovenfra. Hold løse kabler unna området der lasten tas opp.", "Осмотрите место для груза спереди и сверху. Уберите свободные кабели из зоны захвата.", "Prüfe den Platz für die Ladung von vorne und oben. Halte lose Kabel vom Aufnahmebereich fern."]
+        - text: *check_ports
+
+fll-126:
+  credit: *credit_fll
+  chapters:
+    - title: &title_lift ["Lift and supports", "Løftemekanisme og støtter", "Подъёмник и опоры", "Hubwerk und Stützen"]
+      steps:
+        - text: ["Look for the lift above the WRO chassis. Check that its supports sit at the height shown for the full version.", "Finn løftemekanismen over WRO-understellet. Sjekk at støttene sitter i høyden som vises for fullversjonen.", "Найдите подъёмник над шасси WRO. Сверьте высоту его опор с рисунком полной версии.", "Suche den Lift über dem WRO-Fahrgestell. Prüfe die Höhe seiner Stützen anhand der vollständigen Version."]
+        - text: *check_free
+        - text: &check_lift ["Support the empty lifting arm while checking its mounting points. Leave the motor disconnected.", "Støtt den tomme løftearmen mens du sjekker festepunktene. La motoren være frakoblet.", "Придерживайте подъёмный рычаг без груза, пока проверяете крепления. Оставьте мотор отключённым.", "Stütze den unbeladenen Hubarm ab, während du seine Befestigungen prüfst. Lass den Motor abgesteckt."]
+
+fll-159:
+  credit: *credit_fll
+  chapters:
+    - title: *title_collect
+      steps:
+        - text: ["Place a ping-pong ball in front of the collector. Check its height against the lower edge of the intake.", "Legg en bordtennisball foran oppsamleren. Sammenlign høyden på ballen med den nederste kanten av åpningen.", "Положите мячик для настольного тенниса перед сборником. Сравните его высоту с нижним краем входа.", "Lege einen Tischtennisball vor den Sammler. Vergleiche seine Höhe mit der Unterkante der Öffnung."]
+        - text: *check_path
+        - text: *check_route
+
+fll-166:
+  credit: *credit_fll
+  chapters:
+    - title: &title_out ["Chains and ball outlet", "Kjeder og ballutløp", "Цепи и выход для мячиков", "Ketten und Ballauslass"]
+      steps:
+        - text: ["Find the exit of the container. Check how the chains carry the balls out over its edge.", "Finn utgangen på beholderen. Sjekk hvordan kjedene fører ballene ut over kanten.", "Найдите выход из контейнера. Проверьте, как цепи переносят мячики через край.", "Suche den Auslass des Behälters. Prüfe, wie die Ketten die Bälle über den Rand nach außen führen."]
+        - text: *check_chain
+        - text: *check_path
+
+fll-185:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Compare the width of the WRO Junior collector with the object in the original before securing the outer frame.", "Sammenlign bredden på WRO Junior-oppsamleren med gjenstanden i originalen før du fester ytterrammen.", "Сравните ширину сборника WRO Junior с предметом в оригинале, прежде чем закреплять внешнюю раму.", "Vergleiche die Breite des WRO-Junior-Sammlers mit dem Objekt im Original, bevor du den Außenrahmen befestigst."]
+        - text: *check_holes
+        - text: *check_free
+
+fll-234:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Refer to Competition Full, number 234. Check the mounting holes at the front before adding the last pieces.", "Bruk Competition Full, nummer 234. Sjekk festehullene foran før du setter på de siste delene.", "Используйте Competition Full, номер 234. Проверьте передние крепёжные отверстия перед установкой последних деталей.", "Nutze Competition Full, Nummer 234. Prüfe die vorderen Befestigungslöcher, bevor du die letzten Teile montierst."]
+        - text: *check_ports
+        - text: *check_sides
+
+fll-257:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["View Box Robot Two from above. Each side of the box should meet the next at a right angle.", "Se på Box Robot Two ovenfra. Sidene i kassen skal møtes i rette vinkler.", "Посмотрите на Box Robot Two сверху. Соседние стороны коробчатой рамы должны сходиться под прямым углом.", "Betrachte Box Robot Two von oben. Die benachbarten Rahmenseiten sollen rechtwinklig aufeinandertreffen."]
+        - text: *check_holes
+        - text: *check_ports
+
+fll-552:
+  credit: *credit_fll
+  chapters:
+    - title: &title_sport ["Ball and mechanism", "Ball og mekanisme", "Мяч и механизм", "Ball und Mechanik"]
+      steps:
+        - text: ["Identify the ball handling end of the striker. Check that the ball can reach it without meeting a wheel first.", "Finn siden spissen håndterer ballen med. Sjekk at ballen kommer inn uten å treffe et hjul først.", "Найдите сторону нападающего, которая принимает мяч. Убедитесь, что колёса не мешают мячу попасть туда.", "Suche die Seite des Stürmers, die den Ball aufnimmt. Prüfe, ob der Ball dorthin gelangt, ohne vorher ein Rad zu treffen."]
+        - text: *check_path
+        - text: *check_sides
+
+fll-553:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sport
+      steps:
+        - text: ["Face the goalkeeper towards the field. Compare its blocking width on both sides with the original.", "Vend målvakten mot banen. Sammenlign med originalen og sjekk hvor mye av målet den dekker på hver side.", "Поверните вратаря лицом к полю. Сверьте с оригиналом, насколько он перекрывает ворота с каждой стороны.", "Richte den Torwart zum Spielfeld aus. Vergleiche die Abwehrbreite auf beiden Seiten mit dem Original."]
+        - text: *check_route
+        - text: *check_roll
+
+fll-755:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Locate the seams between Carnival’s modules. Check which fasteners belong to the base before fitting an add-on.", "Finn skjøtene mellom modulene på Carnival. Sjekk hvilke fester som hører til basen før du monterer tilleggsutstyr.", "Найдите стыки модулей Carnival. Перед установкой насадки проверьте, какие крепления относятся к основанию.", "Suche die Übergänge zwischen den Modulen von Carnival. Prüfe vor der Montage eines Anbaus, welche Befestigungen zur Basis gehören."]
+        - text: *check_holes
+        - text: *check_ports
+
+fll-756:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Use the Brazilian Son box frame as your reference. Compare the front and rear crosspieces before joining the sides.", "Bruk kasserammen til Brazilian Son som mal. Sammenlign tverrstykkene foran og bak før du setter sidene sammen.", "Ориентируйтесь на коробчатую раму Brazilian Son. Сравните переднюю и заднюю поперечины перед соединением боковин.", "Orientiere dich am Kastenrahmen von Brazilian Son. Vergleiche die Querstreben vorne und hinten, bevor du die Seiten verbindest."]
+        - text: *check_case
+        - text: *check_holes
+
+fll-554:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Keep both colour sensors high as shown. They help the SUV align with a cross line while leaving room to pass over obstacles.", "La begge fargesensorene sitte høyt som vist. Bakkeklaringen hjelper bilen over hindringer, og sensorene brukes til å rette den inn.", "Сохраните высокое расположение обоих датчиков цвета. Так внедорожнику легче преодолевать препятствия. Датчики служат для выравнивания.", "Montiere beide Farbsensoren wie gezeigt weit oben. Die Bodenfreiheit hilft dem SUV über Hindernisse. Die Sensoren dienen zum Ausrichten."]
+        - text: &check_gyro ["Compare the arrow on the gyro sensor with the original. The sensor should sit firmly in its mount.", "Sammenlign pilen på gyrosensoren med originalen. Sensoren skal sitte stødig i festet.", "Сверьте направление стрелки на гиродатчике с оригиналом. Датчик должен плотно сидеть в креплении.", "Vergleiche den Pfeil auf dem Gyrosensor mit dem Original. Der Sensor muss fest in seiner Halterung sitzen."]
+        - text: &check_line ["Rest the model on its wheels. Check the gap under the sensor from the side, with the weight of the brick on the chassis.", "Sett modellen på hjulene. Sjekk avstanden under sensoren fra siden mens vekten av EV3-klossen hviler på understellet.", "Поставьте модель на колёса. Глядя сбоку, проверьте зазор под датчиком, когда вес блока EV3 приходится на шасси.", "Stell das Modell auf die Räder. Prüfe den Abstand unter dem Sensor von der Seite, wenn das Gewicht des EV3-Steins auf dem Fahrgestell liegt."]
+
+fll-882:
+  credit: *credit_fll
+  chapters:
+    - title: &title_axis ["Moving platform", "Bevegelig plattform", "Подвижная платформа", "Bewegliche Plattform"]
+      steps:
+        - text: ["Compare Kiddo’s two axes separately. The empty plate needs room to move left and right as well as up and down.", "Sjekk de to aksene på Kiddo hver for seg. Den tomme platen trenger plass både sideveis og opp og ned.", "Сверьте обе оси Kiddo по отдельности. Пустой платформе нужен свободный ход влево и вправо, вверх и вниз.", "Prüfe die beiden Achsen von Kiddo einzeln. Die leere Platte braucht Platz nach links und rechts sowie nach oben und unten."]
+        - text: &check_platform ["Use the fixed frame as a reference. Compare the starting height of the two ends of the plate before adding any attachment.", "Bruk den faste rammen som holdepunkt. Sjekk starthøyden i begge ender av platen før du setter på tilleggsutstyr.", "Ориентируйтесь на неподвижную раму. До установки насадки сравните исходную высоту обоих краёв платформы.", "Nimm den festen Rahmen als Bezug. Vergleiche vor der Montage eines Anbaus die Ausgangshöhe beider Plattenenden."]
+        - text: *check_ports
+
+fll-1059:
+  credit: *credit_fll
+  chapters:
+    - title: *title_axis
+      steps:
+        - text: ["The light sensors travel with the front plate. Trace their cables for both sideways and vertical movement.", "Lyssensorene følger frontplaten. Sjekk kabelføringen både for bevegelse sideveis og opp og ned.", "Датчики света движутся вместе с передней платформой. Проверьте запас кабелей для движения по горизонтали и вертикали.", "Die Lichtsensoren bewegen sich mit der Frontplatte. Prüfe die Kabelführung für seitliche und senkrechte Bewegungen."]
+        - text: *check_platform
+        - text: &check_slack ["Leave a little slack where the cable crosses a moving joint. Keep the loop clear of the gap that closes.", "Gi kabelen litt slakk der den går over et bevegelig ledd. Hold sløyfen unna spalten som lukkes.", "Оставьте небольшой запас кабеля у подвижного соединения. Отведите петлю от зазора, который закрывается при движении.", "Lass am beweglichen Gelenk etwas Kabelspiel. Halte die Schlaufe von dem Spalt fern, der sich beim Bewegen schließt."]
+
+fll-327:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Locate all three light sensors in Box Robot Three. Compare the centre sensor with the outer pair before routing the cables.", "Finn alle tre lyssensorene på Box Robot Three. Sammenlign den midterste med de to ytterste før du legger kablene.", "Найдите три датчика света на Box Robot Three. До прокладки кабелей сравните средний датчик с двумя крайними.", "Suche alle drei Lichtsensoren von Box Robot Three. Vergleiche vor dem Verkabeln den mittleren Sensor mit den beiden äußeren."]
+        - text: *check_gyro
+        - text: &check_wire ["Follow each cable from the device to the EV3. Check the connections in the original before using any suggested port layout.", "Følg hver kabel fra enheten til EV3-klossen. Sjekk tilkoblingen mot originalen før du bruker et forslag til portfordeling.", "Проследите каждый кабель до блока EV3. Сверьте подключение с оригиналом, прежде чем использовать предложенную схему портов.", "Verfolge jedes Kabel bis zum EV3-Stein. Vergleiche den Anschluss mit dem Original, bevor du eine vorgeschlagene Portbelegung übernimmst."]
+
+fll-336:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Use the large wheels for this version. Recheck the height of all three light sensors after fitting them.", "Bruk de store hjulene til denne versjonen. Sjekk høyden på alle tre lyssensorene igjen når hjulene er på.", "Установите большие колёса этой версии. Затем ещё раз проверьте высоту всех трёх датчиков света.", "Nimm für diese Version die großen Räder. Prüfe nach der Radmontage erneut die Höhe aller drei Lichtsensoren."]
+        - text: *check_line
+        - text: *check_gyro
+
+fll-341:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Identify the large NXT wheels by matching their rims with the illustration. Check the clearance above both tyres.", "Finn de store NXT-hjulene ved å sammenligne felgene med bildet. Sjekk klaringen over begge dekkene.", "Подберите большие колёса NXT, сверив диски с рисунком. Проверьте зазор над обеими шинами.", "Erkenne die großen NXT-Räder an den abgebildeten Felgen. Prüfe den Freiraum über beiden Reifen."]
+        - text: *check_roll
+        - text: *check_flat
+
+fll-7:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Identify the three colour sensors at the front. Follow their cables in order from left to right.", "Finn de tre fargesensorene foran. Følg kablene i rekkefølge fra venstre mot høyre.", "Найдите три передних датчика цвета. Проследите их кабели по порядку слева направо.", "Suche die drei Farbsensoren an der Vorderseite. Verfolge ihre Kabel der Reihe nach von links nach rechts."]
+        - text: *check_line
+        - text: *check_wire
+
+fll-414:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - plate: fll-414-joint
+          text: ["In this proposed bridge, place one black pin vertically in each grey eye. Both pins point upwards to receive the crossbeam. The public preview leaves the sockets hidden.", "I dette forslaget til bro setter du én svart pinne loddrett i hvert grå øye. Begge pinnene peker opp, slik at tverrbjelken kan settes på. Festehullene er skjult i den åpne forhåndsvisningen.", "В предложенной перемычке вставьте по одному чёрному штифту вертикально в каждое серое ушко. Оба выступающих конца направлены вверх для установки поперечины. На открытом изображении отверстия скрыты.", "Stecke bei dieser vorgeschlagenen Brücke je einen schwarzen Stift senkrecht in jede graue Öse. Beide Stifte zeigen nach oben und nehmen den Querbalken auf. Die öffentliche Vorschau verdeckt die Aufnahmen."]
+        - text: ["Centre the front sensor between the drive wheels. The beams act as supports in place of a third wheel.", "Sentrer sensoren foran mellom drivhjulene. Bjelkene støtter roboten i stedet for et tredje hjul.", "Выровняйте передний датчик по центру между ведущими колёсами. Опорой вместо третьего колеса служат балки.", "Richte den vorderen Sensor mittig zwischen den Antriebsrädern aus. Balken übernehmen die Aufgabe des dritten Rades."]
+        - text: *check_line
+        - text: *check_flat
+
+fll-626:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Check the relay robot from two angles. The colour sensor looks down at the line and the ultrasonic sensor looks ahead.", "Sjekk stafettroboten fra to vinkler. Fargesensoren peker ned mot linjen og ultralydsensoren fremover.", "Осмотрите эстафетного робота с двух сторон. Датчик цвета смотрит вниз на линию, а ультразвуковой датчик направлен вперёд.", "Prüfe den Staffelroboter aus zwei Blickwinkeln. Der Farbsensor schaut nach unten zur Linie, der Ultraschallsensor nach vorne."]
+        - text: *check_touch
+        - text: *check_view
+
+fll-69:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Check the two light sensors against the compact WRO 2014 base. Keep the space for collecting pieces clear.", "Sjekk de to lyssensorene mot den kompakte WRO-basen fra 2014. La det være plass til å samle opp deler.", "Сверьте оба датчика света с рисунком компактной базы WRO 2014. Оставьте место для собираемых деталей.", "Vergleiche die beiden Lichtsensoren mit der kompakten WRO-Basis von 2014. Halte den Platz zum Einsammeln der Teile frei."]
+        - text: *check_wire
+        - text: *check_free
+
+fll-747:
+  credit: *credit_fll
+  chapters:
+    - title: &title_dry ["Hull and drive", "Skrog og framdrift", "Корпус и привод", "Rumpf und Antrieb"]
+      steps:
+        - text: ["Compare the four arms of each paddle with the original. Check the starting angle on both large motors.", "Sammenlign de fire armene på hvert skovlhjul med originalen. Sjekk startvinkelen på begge de store motorene.", "Сверьте четыре луча каждого гребного колеса с оригиналом. Проверьте начальные углы обоих больших моторов.", "Vergleiche die vier Arme jedes Schaufelrads mit dem Original. Prüfe den Startwinkel an beiden großen Motoren."]
+        - text: *check_gyro
+        - text: &check_dry ["Place the model on a dry, level surface. Keep the EV3 and its motors away from water.", "Sett modellen på et tørt og flatt underlag. Hold EV3-klossen og motorene unna vann.", "Поставьте модель на сухую ровную поверхность. Берегите блок EV3 и моторы от воды.", "Stell das Modell auf eine trockene, ebene Fläche. Halte den EV3-Stein und die Motoren von Wasser fern."]
+
+fll-750:
+  credit: *credit_fll
+  chapters:
+    - title: *title_dry
+      steps:
+        - text: ["Match the Technic panels to the outline of the sails. Locate the gyro sensor at the stern before routing the cables.", "Få Technic-panelene til å følge formen på seilene. Finn gyrosensoren akter før du legger kablene.", "Сверьте контуры парусов из панелей Technic. Найдите гиродатчик на корме до прокладки кабелей.", "Vergleiche die Technic-Verkleidungen mit dem Umriss der Segel. Suche vor dem Verkabeln den Gyrosensor am Heck."]
+        - text: *check_gyro
+        - text: *check_dry
+
+fll-794:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["This Light version includes a gyro sensor. Check its mounting point against the illustration in material 794.", "Denne Light-versjonen har gyrosensor. Sjekk festet på understellet mot illustrasjonen i veiledning 794.", "В этой облегчённой версии есть гиродатчик. Сверьте его крепление на шасси с инструкцией 794.", "Diese Light-Version hat einen Gyrosensor. Prüfe seinen Befestigungspunkt am Fahrgestell in Anleitung 794."]
+        - text: *check_gyro
+        - text: *check_ports
+
+fll-773:
+  credit: *credit_fll
+  chapters:
+    - title: *title_dry
+      steps:
+        - text: ["Use the pointed bow to orient the yacht. Find the colour sensor at the bow and the gyro at the stern.", "Bruk den spisse baugen til å orientere yachten. Finn fargesensoren i baugen og gyrosensoren akter.", "Определите перед яхты по заострённому носу. Найдите датчик цвета на носу и гиродатчик на корме.", "Orientiere dich am spitzen Bug der Jacht. Suche den Farbsensor am Bug und den Gyrosensor am Heck."]
+        - text: *check_line
+        - text: *check_gyro
+        - text: *check_dry
+
+fll-393:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Set aside the two small Technic tyres needed for the narrow chassis. Check the sensors on top.", "Legg til side de to små Technic-dekkene til det smale understellet. Sjekk sensorene på toppen.", "Подготовьте две маленькие шины Technic для узкого шасси. Сверьте расположение датчиков сверху.", "Lege die zwei kleinen Technic-Reifen für das schmale Fahrgestell bereit. Prüfe die Sensoren an der Oberseite."]
+        - text: *check_gyro
+        - text: *check_view
+
+fll-639:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Use the turtle’s head to identify the front. Check the positions of the ultrasonic sensor and gyro relative to the body.", "Bruk hodet til skilpadden for å finne fronten. Sjekk plasseringen av ultralydsensoren og gyrosensoren i forhold til kroppen.", "Определите перед по голове черепахи. Сверьте расположение ультразвукового датчика и гиродатчика относительно корпуса.", "Am Kopf der Schildkröte erkennst du die Vorderseite. Prüfe die Lage des Ultraschallsensors und des Gyrosensors am Körper."]
+        - text: *check_view
+        - text: *check_gyro
+
+fll-77:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["Keep the two motor housings facing opposite ways as shown. Check each mount separately against the picture.", "La motorhusene vende hver sin vei som vist. Sjekk hvert feste for seg mot bildet.", "Разверните корпуса моторов в противоположные стороны по рисунку. Сверьте каждое крепление отдельно.", "Die Motorgehäuse zeigen wie abgebildet in entgegengesetzte Richtungen. Prüfe jede Halterung einzeln."]
+        - text: *check_sides
+        - text: *check_roll
+
+fll-361:
+  credit: *credit_fll
+  chapters:
+    - title: *title_base
+      steps:
+        - text: ["One motor faces forward, the other backward. For straight travel the shafts turn in opposite directions.", "Én motor vender fremover, den andre bakover. For å kjøre rett frem må akslingene rotere hver sin vei.", "Один мотор смотрит вперёд, другой назад. Для прямого хода валы вращаются в противоположных направлениях.", "Ein Motor zeigt nach vorne, der andere nach hinten. Für die Geradeausfahrt drehen sich die Wellen gegensinnig."]
+        - text: *check_sides
+        - text: *check_route
+
+fll-367:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Use the outline of the Spy Vehicle to locate the ultrasonic sensor. Check its angle against the bodywork.", "Bruk formen på spionbilen til å finne ultralydsensoren. Sjekk vinkelen mot karosseriet.", "Найдите ультразвуковой датчик на силуэте Spy Vehicle. Сверьте его наклон относительно кузова.", "Suche den Ultraschallsensor am Umriss des Spionagefahrzeugs. Prüfe seinen Winkel zur Karosserie."]
+        - text: *check_view
+        - text: *check_roll
+
+fll-415:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Use the FLLCasts Puppy drawing. Check that the ultrasonic sensor can see past the muzzle to follow an object.", "Bruk tegningen av Puppy fra FLLCasts. Sjekk at ultralydsensoren har fri sikt forbi snuten for å følge en gjenstand.", "Используйте рисунок Puppy от FLLCasts. Проверьте, что мордочка не мешает ультразвуковому датчику следить за предметом.", "Nutze die Puppy-Abbildung von FLLCasts. Prüfe, ob der Ultraschallsensor an der Schnauze vorbei ein Objekt erfassen kann."]
+        - text: *check_view
+        - text: *check_wire
+
+fll-354:
+  credit: *credit_fll
+  chapters:
+    - title: &title_tracks ["Track alignment", "Plassering av beltene", "Установка гусениц", "Ausrichtung der Ketten"]
+      steps:
+        - text: ["Check the directions of all three ultrasonic sensors. Trace each cable separately to the brick above the tracks.", "Sjekk retningen på alle tre ultralydsensorene. Følg hver kabel for seg til klossen over beltene.", "Сверьте направления всех трёх ультразвуковых датчиков. Проследите каждый кабель до блока над гусеницами.", "Prüfe die Ausrichtung aller drei Ultraschallsensoren. Verfolge jedes Kabel einzeln zum EV3-Stein über den Ketten."]
+        - text: *check_view
+        - text: &check_loops ["Check both the upper and lower runs of each track. Keep cable ends and protruding pins clear of the links.", "Sjekk både oversiden og undersiden av hvert belte. Hold kabelender og utstikkende pinner unna leddene.", "Проверьте верхнюю и нижнюю ветви обеих гусениц. Уберите от звеньев концы кабелей и выступающие штифты.", "Prüfe den oberen und unteren Lauf beider Ketten. Halte Kabelenden und vorstehende Stifte von den Gliedern fern."]
+
+fll-344:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Lay the two track loops side by side before fitting them. Compare the link counts if one hangs lower.", "Legg beltene ved siden av hverandre før montering. Tell leddene hvis det ene henger lenger ned.", "Перед установкой положите гусеницы рядом. Если одна провисает сильнее, сравните число звеньев.", "Lege die beiden Ketten vor der Montage nebeneinander. Zähle die Glieder, falls eine stärker durchhängt."]
+        - text: *check_chain
+        - text: &check_treads ["Look along each track from the front. The wheels inside a track should line up so the links stay in place.", "Se langs hvert belte forfra. Hjulene i samme belte skal stå på linje så leddene holder seg på plass.", "Посмотрите спереди вдоль каждой гусеницы. Чтобы звенья не соскакивали, колёса одной гусеницы должны стоять в ряд.", "Schau von vorne an jeder Kette entlang. Die Räder einer Kette müssen in einer Flucht liegen, damit die Glieder in der Spur bleiben."]
+
+fll-355:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Find where Space Cleaner picks up objects. Check that the load clears both tracks as it rises.", "Finn enden av Space Cleaner som løfter lasten. Sjekk at lasten går klar av belteleddene.", "Найдите подъёмную часть Space Cleaner. Убедитесь, что груз не задевает звенья гусениц.", "Suche die Hubseite des Space Cleaner. Prüfe, ob die Ladung an den beweglichen Kettengliedern vorbeikommt."]
+        - text: *check_treads
+        - text: *check_free
+
+fll-368:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Follow the tracked Spy Bot drawing. Keep the mounting points above the tracks accessible for later attachments.", "Følg tegningen av Spy Bot med belter. Hold festene over beltene tilgjengelige for tilleggsutstyr.", "Следуйте рисунку гусеничного Spy Bot. Сохраните доступ к креплениям над гусеницами для будущих насадок.", "Nutze die Zeichnung des Spy Bot mit Ketten. Lass die Befestigungspunkte über den Ketten für spätere Anbauten zugänglich."]
+        - text: *check_loops
+        - text: *check_ports
+
+fll-369:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Sight across the underside of Guard Tank. Check that no fixed part hangs below the two track surfaces.", "Se langs undersiden av Guard Tank. Sjekk at ingen fast del stikker lenger ned enn beltene.", "Осмотрите Guard Tank снизу. Убедитесь, что неподвижные детали не выступают ниже гусениц.", "Schau an der Unterseite von Guard Tank entlang. Kein festes Teil darf tiefer als die beiden Ketten hängen."]
+        - text: *check_treads
+        - text: *check_loops
+
+fll-465:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Keep Norbit’s EV3 brick upright. Compare both lower corners of the brick with the track mounts.", "La EV3-klossen på Norbit stå oppreist. Sammenlign de to nederste hjørnene med beltefestene.", "Блок EV3 у Norbit стоит вертикально. Сверьте положение его нижних углов относительно креплений гусениц.", "Der EV3-Stein von Norbit steht hochkant. Vergleiche die beiden unteren Ecken mit den Kettenhalterungen."]
+        - text: *check_case
+        - text: *check_loops
+
+fll-512:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Check the gap under the racing body of Iqazator. Look especially where each track curves up at the ends.", "Sjekk klaringen under racerkarosseriet på Iqazator, særlig der beltene bøyer opp i endene.", "Проверьте зазор под гоночным кузовом Iqazator, особенно на изгибах гусениц у краёв.", "Prüfe den Abstand unter der Rennwagenkarosserie von Iqazator, besonders an den Rundungen der Kettenenden."]
+        - text: *check_chain
+        - text: *check_loops
+
+fll-520:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Use the simplified Freedom base. Its tracked chassis is complete without the three ultrasonic sensors of version 354.", "Bruk det forenklede Freedom-understellet. Belteunderstellet er komplett uten de tre ultralydsensorene fra versjon 354.", "Следуйте упрощённой версии Freedom. Для её гусеничного шасси не нужны три ультразвуковых датчика версии 354.", "Nutze die vereinfachte Freedom-Basis. Ihr Kettenfahrgestell ist ohne die drei Ultraschallsensoren von Version 354 vollständig."]
+        - text: *check_treads
+        - text: *check_loops
+
+fll-345:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Check the sumo robot from above against a 15 × 15 cm square. Include projecting pins and cable loops.", "Se sumoroboten ovenfra og sammenlign med et kvadrat på 15 × 15 cm. Ta med utstikkende pinner og kabelsløyfer.", "Сравните контур сумо-робота сверху с квадратом 15 × 15 см. Учтите выступающие штифты и петли кабелей.", "Vergleiche den Sumoroboter von oben mit einem Quadrat von 15 × 15 cm. Berücksichtige abstehende Stifte und Kabelschlaufen."]
+        - text: *check_holes
+        - text: *check_ports
+
+fll-591:
+  credit: *credit_fll
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Set aside the extra open Technic frames measuring 7 × 5. Use their corners to check Squmo’s square outline.", "Finn frem de ekstra åpne Technic-rammene på 7 × 5. Bruk hjørnene til å sjekke den kvadratiske formen på Squmo.", "Подготовьте дополнительные открытые рамки Technic 7 × 5. По их углам проверьте квадратный контур Squmo.", "Lege zusätzliche offene Technic-Rahmen in der Größe 7 × 5 bereit. Prüfe an den Ecken die quadratische Form von Squmo."]
+        - text: *check_holes
+        - text: *check_case
+
+fll-951:
+  credit: *credit_fll
+  chapters:
+    - title: *title_tracks
+      steps:
+        - text: ["Support the heavy Chester chassis from below. Check that its weight rests evenly on both tracks.", "Støtt det tunge Chester-understellet nedenfra. Sjekk at vekten er jevnt fordelt på begge beltene.", "Поддерживайте тяжёлое шасси Chester снизу. Проверьте, равномерно ли вес распределён между гусеницами.", "Stütze das schwere Fahrgestell von Chester von unten. Prüfe, ob beide Ketten gleichmäßig belastet sind."]
+        - text: *check_treads
+        - text: *check_loops
+
+fll-365:
+  credit: *credit_fll
+  chapters:
+    - title: *title_gear
+      steps:
+        - text: ["Locate the right-angle gear pair on the lift. Trace the motion from each gear to the lifting levers.", "Finn tannhjulsparet som står i rett vinkel på løftet. Følg bevegelsen fra hvert tannhjul til løftearmene.", "Найдите пару шестерён подъёмника с осями под прямым углом. Проследите передачу движения к подъёмным рычагам.", "Suche das rechtwinklige Zahnradpaar am Hubwerk. Verfolge die Bewegung von jedem Zahnrad zu den Hubhebeln."]
+        - text: *check_mesh
+        - text: *check_lift
+
+fll-413:
+  credit: *credit_fll
+  chapters:
+    - title: *title_sport
+      steps:
+        - text: ["Dotty kicks sideways. Check the space beside the track on the side where the kicking arm swings out.", "Dotty sparker sidelengs. Sjekk plassen ved beltet på den siden der sparkearmen svinger ut.", "Dotty бьёт вбок. Проверьте свободное место у гусеницы со стороны, куда выходит ударный рычаг.", "Dotty schießt zur Seite. Prüfe den Platz neben der Kette auf der Seite, zu der der Schussarm ausschwenkt."]
+        - text: *check_loops
+        - text: &check_empty ["Keep the mechanism empty and the motors disconnected. Check the travel in the original without loading or triggering the model.", "La mekanismen være tom og motorene frakoblet. Se på bevegelsen i originalen uten å lade eller utløse modellen.", "Оставьте механизм пустым, а моторы отключёнными. Проследите движение по оригиналу, не заряжая и не запуская модель.", "Lass den Mechanismus leer und die Motoren abgesteckt. Verfolge die Bewegung im Original, ohne das Modell zu laden oder auszulösen."]
+
+fll-442:
+  credit: *credit_fll
+  chapters:
+    - title: *title_gear
+      steps:
+        - text: ["Follow the medium motor’s gears to the head and both hands. The hands move in opposite directions.", "Følg tannhjulene fra den mellomstore motoren til hodet og begge hendene. Hendene går hver sin vei.", "Проследите передачу от среднего мотора к голове и обеим рукам. Руки движутся в противоположных направлениях.", "Verfolge die Zahnräder vom mittleren Motor zum Kopf und zu beiden Händen. Die Hände bewegen sich gegensinnig."]
+        - text: *check_mesh
+        - text: *check_loops
+
+fll-577:
+  credit: *credit_fll
+  chapters:
+    - title: &title_mount ["Mounting the mechanism", "Montering av mekanismen", "Установка механизма", "Einbau des Mechanismus"]
+      steps:
+        - text: ["Check the link from the medium motor to the tipping bed. Keep the colour sensor’s view of the load clear.", "Sjekk forbindelsen fra den mellomstore motoren til tippkassen. La fargesensoren ha fri sikt til lasten.", "Проверьте соединение среднего мотора с самосвальным кузовом. Датчику цвета должен быть виден груз.", "Prüfe die Verbindung vom mittleren Motor zur Kippmulde. Halte den Blick des Farbsensors auf die Ladung frei."]
+        - text: &check_pivot ["With power off, compare the resting angle with the original. Never force an arm against its stop.", "Slå av strømmen og sammenlign hvilevinkelen med originalen. Press aldri en arm mot endestoppen.", "Отключите питание и сверьте угол в исходном положении с оригиналом. Не давите на рычаг, если он дошёл до упора.", "Vergleiche bei ausgeschaltetem EV3 die Ruhestellung mit dem Original. Drücke einen Arm nie mit Kraft gegen den Anschlag."]
+        - text: *check_wire
+
+fll-403:
+  credit: &credit_fll_more ["Build notes based on the public FLLCasts description. The full instructions may require a subscription.", "Byggetips basert på den åpne beskrivelsen hos FLLCasts. Du kan trenge abonnement for å se hele veiledningen.", "Советы по сборке основаны на открытом описании FLLCasts. Для доступа к полной инструкции может понадобиться подписка.", "Bauhinweise zur öffentlichen Beschreibung auf FLLCasts. Für die vollständige Anleitung brauchst du eventuell ein Abo."]
+  chapters:
+    - title: &title_steer ["Drive and steering", "Drift og styring", "Привод и рулевое управление", "Antrieb und Lenkung"]
+      steps:
+        - text: ["Each rear wheel has its own large motor. Trace both drives separately to distinguish Boomer from Small Boomer.", "Hvert bakhjul har sin egen store motor. Følg begge drivlinjene hver for seg for å skille Boomer fra Small Boomer.", "У каждого заднего колеса свой большой мотор. Проследите оба привода по отдельности, чтобы отличить Boomer от Small Boomer.", "Jedes Hinterrad hat einen eigenen großen Motor. Verfolge beide Antriebe einzeln, um Boomer von Small Boomer zu unterscheiden."]
+        - text: &check_steering ["Check the straight-ahead position from above. Both front wheels should point along the chassis without pulling the steering to one side.", "Se ovenfra når hjulene står rett frem. Begge forhjulene skal peke langs understellet uten at styringen trekkes til én side.", "Посмотрите сверху на колёса в положении для прямого хода. Оба передних колеса должны смотреть вдоль шасси без перекоса рулевого механизма.", "Prüfe die Geradeausstellung von oben. Beide Vorderräder sollen entlang des Fahrgestells zeigen, ohne die Lenkung zur Seite zu ziehen."]
+        - text: *check_sides
+
+fll-461:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["The EV3 sits at the front of Clank. Trace the medium motor to the steering and each large motor to its rear wheel.", "EV3-klossen sitter foran på Clank. Følg den mellomstore motoren til styringen og de store motorene til hvert sitt bakhjul.", "Блок EV3 у Clank расположен спереди. Проследите связь среднего мотора с рулевым механизмом, а каждого большого мотора со своим задним колесом.", "Der EV3-Stein sitzt bei Clank vorne. Verfolge die Verbindung vom mittleren Motor zur Lenkung und von jedem großen Motor zu seinem Hinterrad."]
+        - text: *check_steering
+        - text: *check_route
+
+fll-625:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Identify Comet’s steering motor by its smaller housing. Keep the cables of the two large drive motors clear of the steering.", "Finn styremotoren på Comet ved å se etter det mindre motorhuset. Hold kablene til de to store drivmotorene unna styringen.", "Найдите рулевой мотор Comet по меньшему корпусу. Уберите кабели двух больших приводных моторов от рулевого механизма.", "Erkenne den Lenkmotor von Comet am kleineren Gehäuse. Halte die Kabel der beiden großen Antriebsmotoren von der Lenkung fern."]
+        - text: *check_steering
+        - text: *check_roll
+
+fll-404:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Follow the single large motor to both rear wheels. The medium motor steers the front pair.", "Følg den ene store motoren til begge bakhjulene. Den mellomstore motoren styrer forhjulene.", "Проследите передачу от одного большого мотора к обоим задним колёсам. Средний мотор поворачивает передние колёса.", "Verfolge den Antrieb vom einzelnen großen Motor zu beiden Hinterrädern. Der mittlere Motor lenkt die Vorderräder."]
+        - text: *check_steering
+        - text: *check_route
+
+fll-430:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Check which rear wheel is connected to Mack’s large motor. Only one rear wheel is driven.", "Sjekk hvilket bakhjul som er koblet til den store motoren på Mack. Bare ett bakhjul har drift.", "Уточните, какое заднее колесо Mack соединено с большим мотором. Привод есть только у одного заднего колеса.", "Prüfe, welches Hinterrad mit dem großen Motor von Mack verbunden ist. Nur ein Hinterrad wird angetrieben."]
+        - text: *check_steering
+        - text: *check_roll
+
+fll-642:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["FLLCasts flags a build error. Leave the motors disconnected and compare the two inclined tracks and steering before proceeding.", "FLLCasts varsler om en byggefeil. La motorene være frakoblet og sjekk begge skråbeltene og styringen før du går videre.", "FLLCasts предупреждает об ошибке в конструкции. Оставьте моторы отключёнными и сверьте обе наклонные гусеницы и рулевой механизм.", "FLLCasts weist auf einen Baufehler hin. Lass die Motoren abgesteckt und prüfe zuerst beide schrägen Ketten und die Lenkung."]
+        - text: *check_treads
+        - text: *check_loops
+
+fll-676:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Trace the medium motor to the shark’s tail for steering. Distinguish the jaw motor from the motor driving both tyres.", "Følg den mellomstore motoren til halen som styrer haien. Skill kjevemotoren fra motoren som driver begge hjulene.", "Проследите связь среднего мотора с хвостом, который поворачивает акулу. Отличите мотор челюстей от привода двух колёс.", "Verfolge die Verbindung vom mittleren Motor zur steuernden Schwanzflosse. Unterscheide den Kiefermotor vom Antrieb der beiden Räder."]
+        - text: *check_view
+        - text: *check_wire
+        - text: *check_dry
+
+fll-860:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["On the Mack drawing for material 860, trace the medium motor to the steering and the large motor to just one rear wheel.", "På Mack-tegningen i veiledning 860 følger du den mellomstore motoren til styringen og den store til bare ett bakhjul.", "На рисунке Mack из материала 860 проследите связь среднего мотора с рулевым механизмом, а большого с одним задним колесом.", "Verfolge bei Mack in Anleitung 860 die Verbindung vom mittleren Motor zur Lenkung und vom großen Motor zu nur einem Hinterrad."]
+        - text: *check_route
+        - text: *check_steering
+
+fll-405:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Check the motor sizes carefully. The large motor steers while the medium motor drives the rear differential.", "Sjekk motorstørrelsene nøye. Den store motoren styrer, mens den mellomstore driver differensialen bak.", "Внимательно сверьте размеры моторов. Большой отвечает за поворот, а средний приводит в движение задний дифференциал.", "Prüfe die Motorgrößen genau. Der große Motor lenkt, der mittlere treibt das hintere Differenzial an."]
+        - text: *check_mesh
+        - text: *check_steering
+
+fll-861:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Leave the space beside the rear differential clear. Francesco 2 reserves it for an optional differential lock.", "La det være ledig plass ved differensialen bak. På Francesco 2 er den satt av til en valgfri differensialsperre.", "Оставьте место рядом с задним дифференциалом. У Francesco 2 оно предусмотрено для дополнительной блокировки.", "Lass den Platz neben dem hinteren Differenzial frei. Bei Francesco 2 ist er für eine optionale Differenzialsperre vorgesehen."]
+        - text: *check_mesh
+        - text: *check_route
+
+fll-383:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_steer
+      steps:
+        - text: ["Prepare two medium motors. Trace one to the rear differential and the other to the front steering assembly.", "Finn frem to mellomstore motorer. Følg den ene til differensialen bak og den andre til styringen foran.", "Подготовьте два средних мотора. Проследите связь одного с задним дифференциалом, другого с передним рулевым механизмом.", "Lege zwei mittlere Motoren bereit. Verfolge die Verbindung des einen zum hinteren Differenzial und die des anderen zur vorderen Lenkung."]
+        - text: *check_steering
+        - text: *check_mesh
+
+fll-390:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_bike ["Wheels and balance", "Hjul og balanse", "Колёса и равновесие", "Räder und Gleichgewicht"]
+      steps:
+        - text: ["Compare the positions of Welder’s large and medium motors. Check the space around the front wheel where it turns.", "Sammenlign plasseringen av den store og den mellomstore motoren på Welder. Sjekk plassen rundt forhjulet når det svinger.", "Сверьте расположение большого и среднего моторов Welder. Проверьте, есть ли место для поворота переднего колеса.", "Vergleiche die Positionen des großen und des mittleren Motors von Welder. Prüfe den Platz zum Einschlagen des Vorderrads."]
+        - text: &check_fork ["Support the motorcycle upright. Look along the rear tyre and check that the front wheel lines up with it when pointing straight ahead.", "Hold motorsykkelen oppreist. Se langs bakdekket og sjekk at forhjulet står på linje med det når styret står rett frem.", "Удерживайте мотоцикл вертикально. Посмотрите вдоль задней шины и убедитесь, что при прямом руле оба колеса стоят на одной линии.", "Halte das Motorrad aufrecht. Schau am Hinterreifen entlang und prüfe, ob das Vorderrad bei geradem Lenker in derselben Spur steht."]
+        - text: *check_route
+
+fll-400:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Compare the heights of Forger’s stabiliser wheels. They should support the bike when it leans without lifting the main wheels.", "Sammenlign høyden på støttehjulene på Forger. De skal støtte ved helling uten å løfte hovedhjulene.", "Сравните высоту боковых колёс Forger. Они должны поддерживать мотоцикл при наклоне, не поднимая основные колёса.", "Vergleiche die Höhe der Stützräder von Forger. Sie sollen den Chopper beim Kippen abstützen, ohne die Haupträder anzuheben."]
+        - text: *check_fork
+        - text: *check_roll
+
+fll-401:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Match the angle of the chopper’s front fork to the side view. Check the large and medium motor mounts separately.", "Sjekk vinkelen på forgaffelen til chopperen mot sidebildet. Sjekk festene til den store og mellomstore motoren hver for seg.", "Сверьте наклон передней вилки чоппера с видом сбоку. Отдельно проверьте крепления большого и среднего моторов.", "Vergleiche den Winkel der Vorderradgabel des Choppers mit der Seitenansicht. Prüfe die Halterungen der beiden Motorgrößen einzeln."]
+        - text: *check_fork
+        - text: *check_route
+
+fll-407:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Set Buffalo on level ground. The sidecar wheel and both motorcycle wheels should touch the ground together.", "Sett Buffalo på flatt underlag. Sidevognshjulet og begge motorsykkelhjulene skal berøre underlaget samtidig.", "Поставьте Buffalo на ровную поверхность. Колесо коляски и оба колеса мотоцикла должны касаться её одновременно.", "Stell Buffalo auf eine ebene Fläche. Das Rad des Beiwagens und beide Motorradräder sollen gleichzeitig aufliegen."]
+        - text: *check_fork
+        - text: *check_roll
+
+fll-410:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Compare the sidecar mounts with Rider’s drawing. From above, check the alignment of its wheel with the motorcycle.", "Sammenlign sidevognfestene med tegningen av Rider. Se ovenfra og sjekk retningen på sidevognshjulet i forhold til motorsykkelen.", "Сверьте крепления коляски с рисунком Rider. Посмотрите сверху, как направлено её колесо относительно мотоцикла.", "Vergleiche die Beiwagenhalterungen mit der Zeichnung von Rider. Prüfe von oben die Ausrichtung des Beiwagenrads zum Motorrad."]
+        - text: *check_fork
+        - text: *check_route
+
+fll-395:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Prepare the extra medium motor for Shotgun. Check that the small support wheels leave the main tyres in contact with the ground.", "Finn frem den ekstra mellomstore motoren til Shotgun. Sjekk at støttehjulene lar hoveddekkene ha kontakt med bakken.", "Подготовьте дополнительный средний мотор для Shotgun. Проверьте, что боковые колёса не приподнимают основные шины над полом.", "Lege den zusätzlichen mittleren Motor für Shotgun bereit. Die kleinen Stützräder sollen die Hauptreifen am Boden lassen."]
+        - text: *check_fork
+        - text: *check_wire
+
+fll-396:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_bike
+      steps:
+        - text: ["Ninja needs two medium motors. Match their cable sockets to the drawing before closing the narrow frame.", "Ninja trenger to mellomstore motorer. Sjekk plasseringen av kabelkontaktene på tegningen før du lukker den smale rammen.", "Для Ninja нужны два средних мотора. Сверьте положение разъёмов с рисунком перед закрытием узкой рамы.", "Ninja braucht zwei mittlere Motoren. Vergleiche ihre Kabelbuchsen mit der Zeichnung, bevor du den schmalen Rahmen schließt."]
+        - text: *check_fork
+        - text: *check_route
+
+fll-372:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_gait ["Legs and balance", "Bein og balanse", "Ноги и равновесие", "Beine und Gleichgewicht"]
+      steps:
+        - text: ["Anty moves without wheels. Look under the body and check which leg ends support the ant in its starting position.", "Anty beveger seg uten hjul. Se under kroppen og sjekk hvilke bein mauren hviler på i startstillingen.", "Anty передвигается без колёс. Загляните под корпус и проверьте, на какие ноги опирается муравей в исходном положении.", "Anty bewegt sich ohne Räder. Schau unter den Körper und prüfe, welche Beine die Ameise in der Ausgangsstellung tragen."]
+        - text: &check_joints ["Compare the two sides at the same stage of assembly. Check which holes form the pivots and which hold parts rigidly together.", "Sammenlign sidene på samme trinn i byggingen. Sjekk hvilke hull som danner ledd, og hvilke som holder delene fast sammen.", "Сравните обе стороны на одном этапе сборки. Проверьте, какие отверстия служат шарнирами, а какие нужны для жёсткого крепления.", "Vergleiche beide Seiten beim selben Bauschritt. Prüfe, welche Löcher als Drehpunkte dienen und welche die Teile fest verbinden."]
+        - text: &check_legs ["Check the angles of the legs against the same view in the instructions. A pair of legs may start at different angles.", "Sjekk vinklene på beina mot samme bilde i veiledningen. To bein i et par kan ha ulik startvinkel.", "Сверьте углы ног с одним и тем же рисунком в инструкции. У ног одной пары могут быть разные начальные углы.", "Vergleiche die Beinstellungen mit derselben Ansicht der Anleitung. Die Beine eines Paares können in unterschiedlichen Winkeln starten."]
+
+fll-373:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Support the penguin upright. Check the space between the feet for its side-to-side rocking motion.", "Hold pingvinen oppreist. Sjekk plassen mellom føttene når pingvinen vagger fra side til side.", "Придерживайте пингвина вертикально. Проверьте зазор между лапами для раскачивания из стороны в сторону.", "Halte den Pinguin aufrecht. Prüfe zwischen den Füßen den Platz für die seitliche Watschelbewegung."]
+        - text: *check_joints
+        - text: *check_legs
+
+fll-416:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Trace the camel’s gears to the leg joints. Compare the angle where each leg connects to its drive.", "Følg tannhjulene på kamelen til beinleddene. Sjekk vinkelen der hvert bein er koblet til drivverket.", "Проследите передачу от шестерён верблюда к суставам ног. Сверьте угол крепления каждой ноги к приводу.", "Verfolge die Zahnräder des Kamels bis zu den Beingelenken. Vergleiche den Winkel, in dem jedes Bein am Antrieb sitzt."]
+        - text: *check_mesh
+        - text: *check_legs
+
+fll-431:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Identify the front paws from the position of the bear’s head. Check the front and rear pairs separately.", "Finn forlabbene ved å se hvor bjørnehodet sitter. Sjekk forbeina og bakbeina hver for seg.", "По положению головы медведя определите передние лапы. Сверьте переднюю и заднюю пары отдельно.", "Orientiere dich am Kopf des Bären, um die Vorderpfoten zu finden. Prüfe Vorder- und Hinterbeine paarweise."]
+        - text: *check_legs
+        - text: *check_joints
+
+fll-579:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Look down at the wide snowshoes. Check the gap between their inside edges where they pass each other.", "Se ned på de brede trugene. Sjekk avstanden mellom innerkantene der trugene passerer hverandre.", "Посмотрите сверху на широкие снегоступы. Проверьте зазор между внутренними краями там, где они проходят рядом.", "Schau von oben auf die breiten Schneeschuhe. Prüfe den Abstand der Innenkanten an der Stelle, wo sie aneinander vorbeilaufen."]
+        - text: *check_joints
+        - text: *check_legs
+
+fll-646:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["The rooster’s head is a medium motor driving both wings. Check how each wing connects to it.", "Hodet til hanen er en mellomstor motor som driver begge vingene. Sjekk hvordan hver vinge er koblet til motoren.", "Голова петуха — средний мотор, который приводит в движение оба крыла. Проверьте, как каждое крыло соединено с мотором.", "Der Kopf des Hahns ist ein mittlerer Motor, der beide Flügel bewegt. Prüfe, wie jeder Flügel mit ihm verbunden ist."]
+        - text: *check_joints
+        - text: *check_wire
+
+fll-647:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["The large motors form the forearms that support GorillaBot. Check whether the eyebrows cover the ultrasonic sensor.", "De store motorene danner underarmene som bærer GorillaBot. Sjekk om øyenbrynene dekker ultralydsensoren.", "Большие моторы служат предплечьями, на которые опирается GorillaBot. Проверьте, не закрывают ли брови ультразвуковой датчик.", "Die großen Motoren bilden die tragenden Unterarme von GorillaBot. Prüfe, ob die Augenbrauen den Ultraschallsensor verdecken."]
+        - text: *check_view
+        - text: *check_slack
+
+fll-674:
+  credit: &credit_lego ["LEGO design listed by FLLCasts. Follow the original LEGO drawings alongside these checks.", "LEGO-modell hos FLLCasts. Bruk sjekkpunktene sammen med de originale LEGO-tegningene.", "Модель LEGO из каталога FLLCasts. Сверяйте сборку с оригинальными рисунками LEGO.", "LEGO-Modell im Katalog von FLLCasts. Nutze diese Hinweise zusammen mit den Originalzeichnungen von LEGO."]
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Gather parts from sets 45544 and 45560. Use the trunk to identify the front pair of legs when the view changes.", "Finn frem deler fra sett 45544 og 45560. Bruk snabelen til å finne forbeina når bildet skifter vinkel.", "Подготовьте детали наборов 45544 и 45560. При смене ракурса находите передние ноги по положению хобота.", "Lege Teile aus den Sets 45544 und 45560 bereit. Am Rüssel erkennst du bei einem Perspektivwechsel die Vorderbeine."]
+        - text: *check_joints
+        - text: *check_legs
+
+fll-744:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_dry
+      steps:
+        - text: ["Remilo paddles on land. Compare each paddle’s angle on its large motor and check the clearance under the hull.", "Remilo padler på land. Sjekk vinkelen på hver åre ved den store motoren og klaringen under skroget.", "Remilo гребёт на суше. Сверьте угол крепления каждого весла к большому мотору и зазор под корпусом.", "Remilo paddelt an Land. Vergleiche den Winkel jedes Paddels am großen Motor und prüfe den Abstand unter dem Rumpf."]
+        - text: *check_gyro
+        - text: *check_dry
+
+fll-746:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Count Sebastian’s six legs. Check that the feet have room to move sideways past the neighbouring legs.", "Tell de seks beina på Sebastian. Sjekk at føttene har plass til å bevege seg sidelengs forbi nabobeina.", "Пересчитайте шесть ног Себастьяна. Проверьте, хватает ли места для движения лап вбок мимо соседних ног.", "Zähle die sechs Beine von Sebastian. Prüfe, ob die Füße seitlich an den Nachbarbeinen vorbeikommen."]
+        - text: *check_legs
+        - text: *check_joints
+
+fll-715:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_animal ["Body and moving parts", "Kropp og bevegelige deler", "Корпус и подвижные детали", "Körper und bewegliche Teile"]
+      steps:
+        - text: ["The medium motor operates the vertical pincers. Trace the two large motors separately to the horizontal pincers and the sting.", "Den mellomstore motoren driver den loddrette kloa. Følg de to store motorene til henholdsvis den vannrette kloa og brodden.", "Средний мотор двигает вертикальную клешню. Проследите приводы двух больших моторов к горизонтальной клешне и жалу.", "Der mittlere Motor bewegt die senkrechte Schere. Verfolge die beiden großen Motoren getrennt zur waagerechten Schere und zum Stachel."]
+        - text: *check_view
+        - text: *check_pivot
+
+fll-576:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_lift
+      steps:
+        - text: ["Find the counterweight at the back of Cron’s boom. Check its placement in the original before adding anything to the gripper.", "Finn motvekten bak på kranarmen til Cron. Sjekk plasseringen i originalen før du legger noe i griperen.", "Найдите противовес в задней части стрелы Cron. Сверьте его положение с оригиналом, прежде чем нагружать захват.", "Suche das Gegengewicht hinten am Ausleger von Cron. Prüfe seine Position im Original, bevor du den Greifer belastest."]
+        - text: *check_lift
+        - text: &check_rest ["Place the base on a flat surface. Check that it rests on its supports and no cable is trapped underneath.", "Sett basen på et flatt underlag. Sjekk at den hviler på støttene og at ingen kabel ligger i klem under.", "Поставьте основание на ровную поверхность. Убедитесь, что оно стоит на опорах и под ним нет зажатых кабелей.", "Stell die Basis auf eine ebene Fläche. Prüfe, ob sie auf den Stützen ruht und kein Kabel darunter eingeklemmt ist."]
+
+fll-976:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_lift
+      steps:
+        - text: ["Check the cup holder’s angle relative to the lift. Use the empty model cup to see how it stays upright.", "Sjekk vinkelen på koppholderen i forhold til løftet. Bruk den tomme modellkoppen til å se hvordan den holder seg oppreist.", "Сверьте угол держателя чашки относительно подъёмника. На пустой модели чашки посмотрите, как она сохраняет вертикальное положение.", "Prüfe den Winkel der Becherhalterung zum Hubarm. Schau am leeren Modellbecher, wie er aufrecht bleibt."]
+        - text: *check_lift
+        - text: *check_rest
+
+fll-205:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_link ["Lever travel", "Spakens bevegelse", "Ход рычага", "Bewegungsweg des Hebels"]
+      steps:
+        - text: ["In the full catapult drawing, locate the motor and touch sensor. Trace their cables separately without moving the arm.", "Finn motoren og trykksensoren på tegningen av den komplette katapulten. Følg kablene hver for seg uten å bevege armen.", "Найдите мотор и датчик касания на рисунке полной катапульты. Проследите каждый кабель отдельно, не двигая рычаг.", "Suche Motor und Berührungssensor in der Zeichnung des vollständigen Katapults. Verfolge beide Kabel einzeln, ohne den Arm zu bewegen."]
+        - text: *check_empty
+        - text: *check_rest
+
+fll-557:
+  credit: *credit_index
+  chapters:
+    - title: *title_animal
+      steps:
+        - text: ["Find Real Steel Boxing Robot, material 557. Check the boxer’s shoulder joints against the robot drawing. The joystick has separate instructions.", "Finn Real Steel Boxing Robot, nummer 557. Sjekk skulderleddene mot tegningen av bokseren. Styrespaken har egen veiledning.", "Найдите Real Steel Boxing Robot, материал 557. Сверьте плечевые суставы с рисунком боксёра. Для джойстика есть отдельная инструкция.", "Suche Real Steel Boxing Robot, Nummer 557. Prüfe die Schultergelenke am Bild des Boxers. Für den Joystick gibt es eine eigene Anleitung."]
+        - text: *check_pivot
+        - text: *check_joints
+
+fll-641:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_sensor ["Sensor and mechanism", "Sensor og mekanisme", "Датчик и механизм", "Sensor und Mechanik"]
+      steps:
+        - text: ["Locate the door stop and the touch sensor. Check how the edge of the door meets each one.", "Finn dørstopperen og trykksensoren. Sjekk hvor dørkanten møter hver av dem.", "Найдите ограничитель двери и датчик касания. Проверьте, где край двери соприкасается с каждым из них.", "Suche den Türanschlag und den Berührungssensor. Prüfe, wo die Türkante jeweils anliegt."]
+        - text: *check_touch
+        - text: *check_rest
+
+fll-644:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["Locate the single touch sensor under the pressure plate. Check that the plate sits level above its button.", "Finn trykksensoren under trykkplaten. Sjekk at platen ligger vannrett over knappen.", "Найдите единственный датчик касания под нажимной площадкой. Убедитесь, что площадка лежит ровно над кнопкой.", "Suche den einzelnen Berührungssensor unter der Druckplatte. Prüfe, ob die Platte waagerecht über dem Taster liegt."]
+        - text: *check_touch
+        - text: *check_rest
+
+fll-662:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_link
+      steps:
+        - text: ["Check the point where the returning arm meets the switch. The arm needs a clear path back into the machine.", "Sjekk punktet der armen treffer bryteren. Armen må ha fri vei tilbake inn i maskinen.", "Проверьте, где рычаг касается переключателя. На обратном пути внутрь машины рычагу ничто не должно мешать.", "Prüfe, wo der Arm auf den Schalter trifft. Der Rückweg des Arms ins Gehäuse muss frei bleiben."]
+        - text: *check_pivot
+        - text: *check_rest
+
+fll-742:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["Compare Devi’s button with the part that presses it back. Check that their centres line up.", "Sammenlign knappen på Devi med delen som trykker på den igjen. Sjekk at de treffer hverandre på midten.", "Сравните кнопку Devi с деталью, которая нажимает на неё в ответ. Проверьте, совпадают ли их центры.", "Vergleiche den Taster von Devi mit dem Teil, das ihn erneut drückt. Prüfe, ob beide mittig aufeinandertreffen."]
+        - text: *check_touch
+        - text: *check_pivot
+
+fll-634:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sport
+      steps:
+        - text: ["Identify both touch sensors for turning the turret. The colour sensor controls the shot, so keep its window unobstructed.", "Finn de to trykksensorene som styrer dreiningen av tårnet. Fargesensoren utløser skuddet, så hold vinduet fritt.", "Найдите оба датчика касания, отвечающих за поворот башни. Датчик цвета управляет броском, поэтому оставьте его окошко открытым.", "Suche die beiden Berührungssensoren zum Drehen des Turms. Der Farbsensor löst den Wurf aus. Lass sein Fenster frei."]
+        - text: *check_empty
+        - text: &check_double ["Trace the two button cables separately. Keep the left and right controls in the same order as in the original.", "Følg de to knappkablene hver for seg. Behold samme rekkefølge på venstre og høyre knapp som i originalen.", "Проследите кабели обеих кнопок по отдельности. Сохраните расположение левой и правой кнопок как в оригинале.", "Verfolge die beiden Tasterkabel einzeln. Ordne die linke und rechte Taste wie im Original an."]
+
+fll-726:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_control ["Controls and cables", "Betjening og kabler", "Органы управления и кабели", "Bedienelemente und Kabel"]
+      steps:
+        - text: ["Compare the goalkeeper’s position with the goalposts. Keep both controller cables clear of the goal opening.", "Sjekk plasseringen av målvakten i forhold til stolpene. Legg begge kablene fra kontrollen utenfor målåpningen.", "Сверьте положение вратаря относительно штанг. Уберите кабели пульта с двумя кнопками из проёма ворот.", "Prüfe die Position des Torwarts zwischen den Pfosten. Halte die Kabel der Steuerung mit zwei Tastern aus der Toröffnung."]
+        - text: *check_double
+        - text: *check_touch
+
+fll-417:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gear
+      steps:
+        - text: ["Locate the scissor linkage at the back. Compare the crossing point of its levers and the gears driving the sting.", "Finn saksemekanismen bak. Sjekk krysningspunktet mellom armene og tannhjulene som driver brodden.", "Найдите сзади ножничный механизм. Сверьте точку пересечения рычагов и положение шестерён привода жала.", "Suche den Scherenmechanismus hinten. Prüfe den Kreuzungspunkt der Hebel und die Zahnräder für den Stachel."]
+        - text: *check_empty
+        - text: *check_view
+
+fll-518:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sport
+      steps:
+        - text: ["The medium motor turns the whole assembly. Distinguish its cable from those of the two large motors on the launcher.", "Den mellomstore motoren dreier hele mekanismen. Skill kabelen fra kablene til de to store motorene på utskyteren.", "Средний мотор поворачивает весь узел. Отличите его кабель от кабелей двух больших моторов пускового механизма.", "Der mittlere Motor dreht die gesamte Baugruppe. Unterscheide sein Kabel von denen der beiden großen Motoren an der Wurfvorrichtung."]
+        - text: *check_empty
+        - text: *check_view
+
+fll-636:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sport
+      steps:
+        - text: ["Identify which large motor moves Mintonet in a straight line and which belongs to the ball mechanism.", "Finn ut hvilken stor motor som flytter Mintonet rett frem og tilbake, og hvilken som hører til ballmekanismen.", "Определите, какой большой мотор перемещает Mintonet по прямой, а какой относится к механизму броска.", "Prüfe, welcher große Motor Mintonet geradeaus bewegt und welcher zum Wurfmechanismus gehört."]
+        - text: *check_empty
+        - text: *check_view
+
+fll-590:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["The colour wheel goes at the front. Keep the sensor at the rear facing outwards to read another robot’s wheel.", "Fargehjulet skal sitte foran. La sensoren bak vende utover for å lese av hjulet på en annen robot.", "Цветовой круг находится спереди. Задний датчик направьте наружу, чтобы он видел круг другого робота.", "Das Farbrad sitzt vorne. Richte den hinteren Sensor nach außen, damit er das Rad eines anderen Roboters erfassen kann."]
+        - text: &check_lens ["Check the sensor from the object’s side. The small window should face the surface it needs to read.", "Se på sensoren fra siden der gjenstanden kommer. Det lille vinduet skal vende mot flaten som skal leses av.", "Посмотрите на датчик со стороны предмета. Маленькое окошко должно быть направлено на считываемую поверхность.", "Schau von der Seite des Gegenstands auf den Sensor. Das kleine Fenster soll auf die abzulesende Fläche zeigen."]
+        - text: *check_wire
+
+fll-649:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["Count 56 chain links for Whitiki’s conveyor. Check where the colour sensor looks at each incoming ball.", "Tell opp 56 kjedeledd til transportbåndet på Whitiki. Sjekk hvor fargesensoren ser hver ball som kommer inn.", "Отсчитайте 56 звеньев цепи для конвейера Whitiki. Проверьте, где датчик цвета видит поступающий мячик.", "Zähle 56 Kettenglieder für das Förderband von Whitiki ab. Prüfe, wo der Farbsensor den ankommenden Ball erfasst."]
+        - text: *check_chain
+        - text: *check_lens
+
+fll-418:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["Trace the path of a ball or cube. The ultrasonic sensor locates it first and the colour sensor reads it inside the gripper.", "Følg veien til en ball eller kube. Først finner ultralydsensoren den, så leser fargesensoren den av i griperen.", "Проследите путь мячика или кубика. Сначала его обнаруживает ультразвуковой датчик, затем датчик цвета считывает его в захвате.", "Verfolge den Weg eines Balls oder Würfels. Zuerst findet ihn der Ultraschallsensor, dann erfasst der Farbsensor ihn im Greifer."]
+        - text: *check_view
+        - text: *check_lens
+
+fll-737:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_read ["Read head and feed", "Lesehode og innmating", "Считыватель и подача", "Lesekopf und Einzug"]
+      steps:
+        - text: ["Keep the model card handy. It supports the reader during assembly. Check the path from the slot to the colour sensor.", "Ha modellkortet klart. Det støtter kortleseren under byggingen. Sjekk veien fra sporet til fargesensoren.", "Держите под рукой макет карты. При сборке он служит опорой для считывателя. Проверьте путь от щели до датчика цвета.", "Halte die Modellkarte bereit. Sie stützt den Leser beim Zusammenbau. Prüfe den Weg vom Schlitz zum Farbsensor."]
+        - text: *check_touch
+        - text: *check_lens
+
+fll-640:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensor
+      steps:
+        - text: ["Check that the plate rests on the rubber wheel. Leave a clear gap for the colour sensor to detect the change in height.", "Sjekk at platen hviler på gummihjulet. La fargesensoren ha fri sikt så den kan registrere høydeendringen.", "Убедитесь, что площадка лежит на резиновом колесе. Оставьте просвет, чтобы датчик цвета мог заметить изменение высоты.", "Prüfe, ob die Platte auf dem Gummirad liegt. Lass dem Farbsensor freie Sicht, damit er Höhenänderungen erfassen kann."]
+        - text: *check_rest
+        - text: *check_lens
+
+fll-717:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Find the gyro that detects vibrations. The ultrasonic sensor sits on the rotating motor above it and needs a clear view.", "Finn gyrosensoren som registrerer vibrasjoner. Ultralydsensoren på motoren som dreier øverst, trenger fri sikt.", "Найдите гиродатчик, улавливающий вибрации. Оставьте свободный обзор ультразвуковому датчику на поворотном моторе сверху.", "Suche den Gyrosensor für die Erschütterungen. Der Ultraschallsensor auf dem drehbaren Motor oben braucht freie Sicht."]
+        - text: *check_gyro
+        - text: &check_centre ["Compare the view from above. A cable pulled tight across the centre can stop the mechanism from turning.", "Sammenlign med bildet ovenfra. En stram kabel over midten kan hindre mekanismen i å dreie.", "Сверьте сборку с видом сверху. Натянутый поперёк центра кабель может помешать повороту механизма.", "Vergleiche den Aufbau mit der Draufsicht. Ein quer über die Mitte gespanntes Kabel kann die Drehung blockieren."]
+
+fll-752:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_tilt ["Gyro and moving parts", "Gyrosensor og bevegelige deler", "Гиродатчик и подвижные детали", "Gyrosensor und bewegliche Teile"]
+      steps:
+        - text: ["Locate the lightweight flap in Laboratory 2.0. This version uses a gyro sensor in place of the earlier motor.", "Finn den lette klaffen på Laboratory 2.0. Her sitter en gyrosensor i stedet for motoren i første versjon.", "Найдите лёгкую створку Laboratory 2.0. В этой версии вместо мотора первой модели установлен гиродатчик.", "Suche die leichte Klappe von Laboratory 2.0. Hier ersetzt ein Gyrosensor den Motor der ersten Version."]
+        - text: *check_gyro
+        - text: *check_slack
+
+fll-758:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_tilt
+      steps:
+        - text: ["Check the two piston arms on the wave machine. Their starting positions differ by a quarter turn. The ship sits on the turntable.", "Sjekk de to stempelarmene på bølgemaskinen. De er forskjøvet en kvart omdreining. Skipet står på dreieskiven.", "Сверьте положения двух поршневых рычагов волновой машины. Они смещены на четверть оборота. Корабль стоит на поворотной платформе.", "Prüfe die beiden Kolbenarme der Wellenmaschine. Sie sind um eine Vierteldrehung versetzt. Das Schiff sitzt auf dem Drehteller."]
+        - text: *check_gyro
+        - text: *check_slack
+        - text: *check_dry
+
+fll-783:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_tilt
+      steps:
+        - text: ["Check which holes connect the sliding door to the gyro arm. Changing the holes changes the angle measured for each coin.", "Sjekk hvilke hull som forbinder skyvedøren med gyroarmen. Andre hull gir en annen målt vinkel for samme mynt.", "Сверьте отверстия, соединяющие сдвижную дверцу с рычагом гиродатчика. От их выбора зависит измеряемый угол для монеты.", "Prüfe, welche Löcher die Schiebetür mit dem Gyrohebel verbinden. Andere Löcher ändern den gemessenen Winkel für dieselbe Münze."]
+        - text: *check_gyro
+        - text: *check_slack
+
+fll-785:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_dry
+      steps:
+        - text: ["Start at the rear mast with its medium motor and gyro. Follow the link to the second mast and check the limited turning space.", "Start ved aktermasten med den mellomstore motoren og gyrosensoren. Følg forbindelsen til den andre masten og sjekk plassen for dreining.", "Начните с задней мачты со средним мотором и гиродатчиком. Проследите связь со второй мачтой и проверьте место для ограниченного поворота.", "Beginne am hinteren Mast mit mittlerem Motor und Gyrosensor. Verfolge die Verbindung zum zweiten Mast und prüfe den begrenzten Schwenkbereich."]
+        - text: *check_gyro
+        - text: *check_slack
+        - text: *check_dry
+
+fll-978:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_hands ["Hands and motors", "Visere og motorer", "Стрелки и моторы", "Zeiger und Motoren"]
+      steps:
+        - text: ["Trace each clock hand to its own motor. Look from the side to check that the hands can pass one another between the motors.", "Følg hver viser til sin egen motor. Se fra siden at viserne kan passere hverandre mellom motorene.", "Проследите связь каждой стрелки со своим мотором. Посмотрите сбоку, смогут ли стрелки проходить друг мимо друга между моторами.", "Verfolge jeden Zeiger bis zu seinem Motor. Prüfe von der Seite, ob die Zeiger zwischen den Motoren aneinander vorbeikommen."]
+        - text: *check_wire
+        - text: *check_rest
+
+fll-723:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_mount
+      steps:
+        - text: ["One large motor moves Susan the dinosaur. Follow the other to Mark, the four-wheeled car. Keep the cables clear of the gap between them.", "Én stor motor flytter dinosauren Susan. Følg den andre til Mark, bilen med fire hjul. Hold kablene unna mellomrommet mellom dem.", "Один большой мотор двигает динозавра Сьюзен. Проследите второй до четырёхколёсной машины Марка. Уберите кабели из промежутка между ними.", "Ein großer Motor bewegt den Dinosaurier Susan, der andere das vierrädrige Auto Mark. Halte die Kabel aus dem Zwischenraum."]
+        - text: *check_wire
+        - text: *check_roll
+
+fll-788:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_sensors
+      steps:
+        - text: ["Both wheels share a motor. Find the colour sensor behind that motor and check its line of sight to the barcode below.", "Begge hjulene deler én motor. Finn fargesensoren bak motoren og sjekk at den har fri sikt til strekkoden under.", "Оба колеса приводит один мотор. Найдите за ним датчик цвета и проверьте, виден ли ему штрихкод внизу.", "Ein Motor treibt beide Räder an. Suche den Farbsensor hinter dem Motor und prüfe seine freie Sicht auf den Strichcode darunter."]
+        - text: *check_line
+        - text: *check_flat
+
+fll-869:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_station ["Base and moving parts", "Sokkel og bevegelige deler", "Основание и подвижные детали", "Grundplatte und bewegliche Teile"]
+      steps:
+        - text: ["Sort the seven modules before joining them. Set the base, lever and medium motor beside the touch, ultrasonic, gyro and colour modules.", "Sorter de sju modulene før montering. Legg basen, spaken og den mellomstore motoren ved siden av modulene for trykk, ultralyd, gyro og farge.", "Разложите семь модулей перед сборкой. Рядом с основанием, рычагом и средним мотором положите модули с гиродатчиком, ультразвуковым датчиком и датчиками касания и цвета.", "Sortiere die sieben Module. Lege die Basis, den Hebel und den mittleren Motor neben die Module für Berührung, Ultraschall, Gyro und Farbe."]
+        - text: *check_ports
+        - text: *check_wire
+
+fll-434:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_safe ["Dial, latch and lid", "Tallskive, lås og lokk", "Диск, засов и крышка", "Drehrad, Riegel und Deckel"]
+      steps:
+        - text: ["Trace the dial to the medium motor. Check the two large motors separately, one for the latch and one for the lid.", "Følg tallskiven til den mellomstore motoren. Sjekk de to store motorene hver for seg, én til låsen og én til lokket.", "Проследите соединение диска со средним мотором. Проверьте два больших мотора по отдельности. Один двигает засов, другой открывает крышку.", "Verfolge die Verbindung vom Drehrad zum mittleren Motor. Prüfe beide großen Motoren einzeln. Einer bewegt den Riegel, der andere den Deckel."]
+        - text: *check_wire
+        - text: &check_lock ["With power off, compare the position of the latch with the edge of the lid. Keep the lid open while checking the fit.", "Slå av strømmen og sjekk låsen mot kanten av lokket. La lokket stå åpent mens du sjekker at delene passer sammen.", "При выключенном питании сверьте положение засова относительно края крышки. Оставьте крышку открытой до конца проверки.", "Vergleiche bei ausgeschaltetem EV3 die Lage des Riegels mit der Deckelkante. Lass den Deckel während der Prüfung offen."]
+
+fll-748:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_station
+      steps:
+        - text: ["Locate the valve on the first Laboratory model. Check that the frame leaves room to reach it once the balloon is in place.", "Finn ventilen på den første Laboratory-modellen. Sjekk at rammen gir plass til å nå den når ballongen er på plass.", "Найдите клапан первой версии Laboratory. Убедитесь, что рама оставляет доступ к нему после установки шарика.", "Suche das Ventil am ersten Laboratory-Modell. Prüfe, ob es trotz Rahmen auch mit eingesetztem Ballon erreichbar bleibt."]
+        - text: &check_air ["Check where the balloon fits using the original illustration. Leave the balloon empty while checking the frame.", "Se på originalbildet for å finne plasseringen av ballongen. La ballongen være tom mens du sjekker rammen.", "Сверьте положение воздушного шарика с рисунком в оригинале. При проверке рамы оставьте шарик ненадутым.", "Prüfe die Lage des Ballons anhand der Originalabbildung. Lass den Ballon beim Prüfen des Rahmens leer."]
+        - text: *check_rest
+
+fll-757:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_measure ["Handle and measuring wheel", "Håndtak og målehjul", "Рукоятка и измерительное колесо", "Griff und Messrad"]
+      steps:
+        - text: ["Check the right-handed grip shown for Rollbar. The measuring wheel should meet the line directly below the device.", "Sjekk høyrehåndsgrepet som vises for Rollbar. Målehjulet skal treffe linjen rett under måleren.", "Сверьте хват правой рукой по рисунку Rollbar. Измерительное колесо должно касаться линии прямо под прибором.", "Vergleiche den abgebildeten Rechtshändergriff von Rollbar. Das Messrad soll die Linie direkt unter dem Gerät berühren."]
+        - text: &check_grip ["Hold the device as shown. Check that your fingers leave the measuring wheel free to roll.", "Hold måleren som vist. Sjekk at fingrene ikke hindrer målehjulet i å rulle.", "Возьмите прибор, как показано на рисунке. Проверьте, не мешают ли пальцы вращению измерительного колеса.", "Halte das Gerät wie gezeigt. Prüfe, ob sich das Messrad frei drehen kann, ohne deine Finger zu berühren."]
+        - text: *check_roll
+
+fll-734:
+  credit: *credit_lego
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Use the DINOR3X drawings for set 31313. Orient the legs relative to the dinosaur’s jaws when the body turns over in the picture.", "Bruk DINOR3X-tegningene for sett 31313. Se på kjevene for å plassere beina riktig når kroppen snus på bildet.", "Используйте рисунки DINOR3X для набора 31313. При перевороте корпуса на рисунке ориентируйтесь по челюстям динозавра, чтобы установить ноги.", "Nutze die DINOR3X-Abbildungen für Set 31313. Orientiere die Beine am Kiefer des Dinosauriers, wenn der Körper im Bild gedreht wird."]
+        - text: *check_legs
+        - text: *check_joints
+
+fll-223:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_link
+      steps:
+        - text: ["This catapult has EV3 and NXT instructions. Follow the EV3 mounting details and check the pivot position in the side view.", "Denne katapulten har veiledning for både EV3 og NXT. Følg EV3-festene og sjekk dreiepunktet fra siden.", "Для катапульты есть инструкции EV3 и NXT. Используйте крепления для EV3 и сверьте ось поворота с видом сбоку.", "Für dieses Katapult gibt es Hinweise für EV3 und NXT. Folge den EV3-Befestigungen und prüfe den Drehpunkt in der Seitenansicht."]
+        - text: *check_empty
+        - text: *check_rest
+
+fll-371:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_gait
+      steps:
+        - text: ["Keep Frog Bot unpowered. Compare the folded legs with the resting frog and check where the feet meet the ground.", "La Frog Bot være avslått. Sammenlign de bøyde beina med frosken i hvilestilling og sjekk hvor føttene treffer underlaget.", "Оставьте Frog Bot выключенным. Сверьте согнутые ноги с позой лягушки в покое и проверьте точки опоры лап.", "Lass Frog Bot ausgeschaltet. Vergleiche die angewinkelten Beine mit der Ruhestellung des Froschs und prüfe die Auflagepunkte der Füße."]
+        - text: *check_joints
+        - text: *check_legs
+
+fll-789:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_mount
+      steps:
+        - text: ["Identify the wheels on either side of the runway. The side lever carries the gyro sensor that triggers the launcher. Leave it untouched.", "Finn hjulene på hver side av rullebanen. Sidespaken har gyrosensoren som utløser utskyteren. La spaken stå urørt.", "Найдите колёса по бокам взлётной полосы. На боковом рычаге стоит гиродатчик запуска. Не трогайте рычаг.", "Suche die Räder beiderseits der Startbahn. Am seitlichen Hebel sitzt der Gyrosensor, der den Start auslöst. Lass den Hebel unberührt."]
+        - text: *check_empty
+        - text: *check_gyro
+
+fll-633:
+  credit: *credit_fll_more
+  chapters:
+    - title: &title_range ["Measuring direction", "Måleretning", "Направление измерения", "Messrichtung"]
+      steps:
+        - text: ["Identify the side of Radarford that faces the approaching car. Keep the space between the sensor and the lane clear.", "Finn siden av Radarford som vender mot bilen som nærmer seg. Hold plassen mellom sensoren og banen fri.", "Определите, какой стороной Radarford обращён к подъезжающей машине. Оставьте пространство между датчиком и дорожкой свободным.", "Suche die Seite von Radarford, die zum herannahenden Auto zeigt. Lass den Raum zwischen Sensor und Fahrbahn frei."]
+        - text: &check_distance ["If your build uses an ultrasonic sensor, check that neither the frame nor a cable blocks its two openings.", "Hvis modellen din bruker en ultralydsensor, sjekk at rammen og kablene går klar av de to åpningene.", "Если в вашей модели есть ультразвуковой датчик, убедитесь, что оба его отверстия свободны и их не загораживают рама или кабели.", "Falls dein Modell einen Ultraschallsensor hat, prüfe, ob Rahmen und Kabel seine beiden Öffnungen frei lassen."]
+        - text: *check_rest
+
+fll-761:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_range
+      steps:
+        - text: ["Check Voli from the side. The measuring direction should lead past the body towards the wall of the room.", "Se på Voli fra siden. Måleretningen skal gå klar av karosseriet og peke mot veggen i rommet.", "Посмотрите на Voli сбоку. Проверьте, что корпус не перекрывает направление измерения до стены комнаты.", "Betrachte Voli von der Seite. Die Messrichtung soll am Gehäuse vorbei zur Zimmerwand zeigen."]
+        - text: *check_distance
+        - text: *check_wire
+
+fll-680:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_animal
+      steps:
+        - text: ["Check the position of the EV3 before finishing the mantis. The finished build covers the USB port, so the original calls for Bluetooth.", "Sjekk plasseringen av EV3-klossen før du fullfører kneleren. Modellen dekker USB-porten, så originalen bruker Bluetooth.", "Сверьте положение блока EV3 перед окончательной сборкой богомола. Корпус закрывает порт USB, поэтому в оригинале используется Bluetooth.", "Prüfe vor dem Fertigstellen der Gottesanbeterin die Lage des EV3-Steins. Das Modell verdeckt den USB-Anschluss, daher sieht das Original Bluetooth vor."]
+        - text: *check_joints
+        - text: *check_case
+
+fll-1330:
+  credit: *credit_fll_more
+  chapters:
+    - title: *title_frame
+      steps:
+        - text: ["Use the trumpet to identify the front of Ane. Compare it with the musician’s face and check the space left at the side for a phone.", "Bruk trompeten til å finne forsiden av Ane. Sjekk plasseringen mot ansiktet til musikeren og se hvor det er gjort plass til en telefon på siden.", "Определите перед Ane по трубе. Сверьте её положение относительно лица музыканта и проверьте, где сбоку оставлено место для телефона.", "Die Trompete zeigt dir die Vorderseite von Ane. Prüfe ihre Lage zum Gesicht der Musikerfigur und den Platz für ein Handy an der Seite."]
+        - text: *check_rest
+        - text: *check_case
+
+telegraph:
+  sourceOnly: true
+  credit: &credit_jk ["Video by Jason Allemann, JK Brickworks. Use these checks alongside the demonstration.", "Video av Jason Allemann, JK Brickworks. Bruk sjekkpunktene mens du ser demonstrasjonen.", "Видео Джейсона Аллеманна, JK Brickworks. Сверяйте сборку с демонстрацией.", "Video von Jason Allemann, JK Brickworks. Vergleiche dein Modell mit der Vorführung."]
+  chapters:
+    - title: &title_video ["What to look for in the video", "Se etter dette i videoen", "На что обратить внимание в видео", "Worauf du im Video achten kannst"]
+      steps:
+        - text: ["Watch the telegraph key first. Then follow the pen as it lifts and moves across the sheet, and the paper as it feeds forward.", "Se først på telegrafnøkkelen. Følg så pennen når den løftes og flyttes over arket, og se hvordan papiret mates frem.", "Сначала проследите за телеграфным ключом. Затем посмотрите, как ручка поднимается и перемещается поперёк листа, а бумага подаётся вперёд.", "Beobachte zuerst die Morsetaste. Achte dann darauf, wie sich der Stift hebt und quer über das Blatt bewegt und wie das Papier vorrückt."]
+        - text: &check_video ["Pause before and after the movement. Compare the two positions on screen with the clearance on your unpowered model.", "Sett videoen på pause før og etter bevegelsen. Sjekk at modellen har plass til begge stillingene med strømmen av.", "Поставьте видео на паузу до и после движения. При отключённом питании проверьте, хватит ли места для обоих положений.", "Halte das Video vor und nach der Bewegung an. Prüfe am ausgeschalteten Modell, ob genug Platz für beide Stellungen ist."]
+        - text: &check_paper ["Look along the paper path from the feed side. Check that the guide leaves room for the paper to pass under the raised pen.", "Se langs papirbanen fra innmatingssiden. Sjekk at arket kan passere under den løftede pennen.", "Посмотрите вдоль пути бумаги со стороны подачи. Проверьте, проходит ли лист по направляющей под поднятой ручкой.", "Schau von der Einzugsseite entlang des Papierwegs. Prüfe, ob das Blatt in der Führung unter dem angehobenen Stift hindurchpasst."]
+        - text: *check_touch
+
+luuma:
+  sourceOnly: true
+  credit: *credit_jk
+  chapters:
+    - title: *title_video
+      steps:
+        - text: ["Watch the lid open before the arm reaches for the switch. Compare the position of the inner mechanism with the edges of the box.", "Se hvordan lokket åpnes før armen når bryteren. Sammenlign plasseringen av mekanismen inni med kantene på kassen.", "Проследите, как крышка открывается до того, как рычаг дотянется до переключателя. Сверьте положение внутреннего механизма относительно стенок коробки.", "Beobachte, wie sich der Deckel öffnet, bevor der Arm den Schalter erreicht. Vergleiche die Lage der inneren Mechanik mit den Kanten des Kastens."]
+        - text: *check_video
+        - text: &check_switch ["Locate the point where the arm meets the switch. Keep the inside of the lid clear of cable loops.", "Finn punktet der armen møter bryteren. Hold kabelsløyfene unna innsiden av lokket.", "Найдите точку соприкосновения рычага с переключателем. Уберите петли кабелей от внутренней стороны крышки.", "Suche die Stelle, an der der Arm den Schalter berührt. Halte Kabelschlaufen von der Innenseite des Deckels fern."]
+        - text: *check_rest
+
+egg-decorator:
+  credit: ["Video by Filipp Sudanov. Follow the version for the EV3 Education set 45544.", "Video av Filipp Sudanov. Følg versjonen for EV3 Education-sett 45544.", "Видео Филиппа Суданова. Используйте версию для набора EV3 Education 45544.", "Video von Filipp Sudanov. Folge der Version für das EV3 Education Set 45544."]
+  chapters:
+    - title: *title_video
+      steps:
+        - text: ["Watch the egg turn between the supports. Follow the pen’s sideways sweep separately from the movement that lifts its tip.", "Se hvordan egget roterer mellom støttene. Følg pennen sidelengs og se deretter på bevegelsen som løfter spissen.", "Посмотрите, как яйцо вращается между опорами. Отдельно проследите за боковым движением ручки и подъёмом её кончика.", "Beobachte, wie sich das Ei zwischen den Stützen dreht. Verfolge die seitliche Bewegung des Stifts getrennt vom Anheben der Spitze."]
+        - text: *check_video
+        - text: &check_pen ["Check the pen’s resting position with the egg holder empty. The tip needs clearance from both supports.", "Sjekk pennens hvilestilling med tom eggholder. Spissen skal gå klar av begge støttene.", "Проверьте исходное положение ручки при пустом держателе яйца. Кончик не должен задевать ни одну из опор.", "Prüfe die Ruhestellung des Stifts bei leerem Eierhalter. Die Spitze braucht Abstand zu beiden Stützen."]
+        - text: &check_egg_axis ["Check the side view of the holder. Both supports should line up with the egg’s long axis.", "Se på holderen fra siden. Begge støttene skal ligge langs eggets lengdeakse.", "Осмотрите держатель сбоку. Обе опоры должны лежать на продольной оси яйца.", "Schau seitlich auf den Halter. Beide Stützen sollen auf der Längsachse des Eis liegen."]

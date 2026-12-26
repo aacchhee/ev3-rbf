@@ -46,7 +46,7 @@ jobs:
           version: "1.9.35"
       - run: npm --prefix studio run build
       - run: npm --prefix studio test
-      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/editor:studio/dist/editor" windows_launcher.py
+      - run: python -m PyInstaller --noconfirm --windowed --onedir --name BrickStudio --copy-metadata ev3_dc --add-data "studio/dist/native-editor:studio/dist/editor" windows_launcher.py
       - name: Compile the chime in the packaged WebView2 app
         timeout-minutes: 2
         run: |
@@ -81,6 +81,18 @@ jobs:
           version: "1.9.35"
       - run: npm --prefix studio run build
       - run: gradle -p android --no-daemon testDebugUnitTest assembleDebug
+      - name: Check the Android package contains the local editor only
+        shell: python
+        run: |
+          from pathlib import Path
+          from zipfile import ZipFile
+          apk, = Path("android/build/outputs/apk/debug").glob("*.apk")
+          with ZipFile(apk) as archive:
+              files = archive.namelist()
+              assert "assets/index.html" in files
+              assert "assets/build.html" not in files
+              assert not any(name.startswith("assets/illustrations/") for name in files)
+          print(f"Android APK: {apk.stat().st_size / 1_000_000:.1f} MB")
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: BrickStudio-Android

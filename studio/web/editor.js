@@ -7,7 +7,7 @@ const samples = {
   message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)",
   empty:"pass"
 };
-let editor, python = false, busy = false, ticket = 0, connected = false;
+let editor, python = false, busy = false, ticket = 0, connected = null;
 const requests = new Map();
 window.complete = (id, result) => {
   requests.get(id)?.(result);
@@ -30,6 +30,22 @@ async function send(method, args={}) {
   }
   return data;
 }
+function renderConnection() {
+  const button = $('connect');
+  button.classList.toggle('connected',Boolean(connected));
+  $('brickName').textContent = connected?.device || t('connect');
+  $('brickPercent').textContent = connected ? ' · '+connected.battery+'%' : '';
+  if (connected) {
+    const level = t('batteryLevel',{level:connected.battery});
+    $('brickGauge').style.setProperty('--charge',connected.battery+'%');
+    button.title = connected.device+' · '+level;
+    button.setAttribute('aria-label',t('connect')+' · '+button.title);
+  } else {
+    button.title = t(window.browserStudio || window.mobile ? 'connect' : 'pair');
+    button.removeAttribute('aria-label');
+  }
+  for (const control of document.querySelectorAll('[data-robot]')) control.disabled = !connected;
+}
 function status(message, error=false) {
   const bar = document.querySelector('footer');
   bar.textContent = message;
@@ -42,7 +58,11 @@ function active() {
 function persist() {
   try {
     localStorage.setItem('lesson-v1', JSON.stringify({python, code:$('code').value, blocks:editor.snapshot()}));
-  } catch { status(t('local'),true); }
+    return true;
+  } catch {
+    status(t('local'),true);
+    return false;
+  }
 }
 function showPanel(open) {
   if (!open) stopReplay();
@@ -59,6 +79,7 @@ function switchTo(py) {
   }
   $('palette').hidden = py;
   $('code').hidden = !py;
+  window.PythonEditor?.display(py,t('code'));
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
   $('convert').textContent = t(py ? 'toBlocks' : 'toCode');
@@ -88,8 +109,13 @@ let pendingCheck, revision = 0;
 async function checkSource() {
   const ticket = ++revision;
   const source = $('code').value;
-  const {issue,warnings} = await send('check',{source});
-  if (ticket === revision && python && source === $('code').value) warning(issue,warnings);
+  const {issue,warnings=[],indent} = await send('check',{source});
+  if (ticket === revision && python && source === $('code').value) {
+    const help=t('indent');
+    window.PythonEditor?.annotate(issue,indent,help);
+    if (indent) warnings.unshift(t('line',{number:indent})+' · '+help);
+    warning(issue,warnings);
+  }
   return issue;
 }
 function scheduleCheck() {
@@ -247,8 +273,7 @@ async function start() {
   });
   $('language').onchange = changeLanguage;
   window.addEventListener('message',event=>{
-    if (!(window!==parent && event.source===parent) &&
-        !($('book').open && event.source===$('manual').contentWindow)) return;
+    if (window===parent || event.source!==parent || event.origin!==location.origin) return;
     const id=event.data?.studioLanguage;
     if (typeof id!=='string' || !Object.hasOwn(Languages.names,id) || id===language) return;
     const apply=()=>{
@@ -342,11 +367,8 @@ async function start() {
       $('pair').showModal();
       if (await answer !== 'ok') return;
     }
-    const result = await send('connect',{address:$('address').value});
-    $('connect').querySelector('span').textContent = result.device+' · '+result.battery+'%';
-    $('connect').classList.add('connected');
-    connected = true;
-    for (const button of document.querySelectorAll('[data-robot]')) button.disabled=false;
+    connected = await send('connect',{address:$('address').value});
+    renderConnection();
     status(t('battery'));
   });
   for (const [method,done] of Object.entries({play:'played',upload:'uploaded',direct:'streamed'})) $(method).onclick = action(async () => {

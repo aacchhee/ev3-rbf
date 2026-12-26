@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Brick Studio</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="python-editor.css">
   <script defer src="blockly_compressed.js"></script>
   <script defer src="languages.js"></script>
   <script defer src="locale.js"></script>
@@ -12,6 +13,7 @@
   <script defer src="zoom.js"></script>
   <script defer src="guides.js"></script>
   <script defer src="simulation.js"></script>
+  <script defer src="python-editor.js"></script>
   <script defer src="editor.js"></script>
 </head>
 <body>
@@ -22,6 +24,7 @@
     </svg>
     <strong>Brick Studio</strong><span id="runtime" role="status" aria-label="Python" title="Python"></span>
     <span class="spacer"></span>
+    <select id="language" aria-label="Language"></select>
     <button id="guides">Build guides</button>
     <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
     <div class="scale" role="group" aria-label="App zoom">
@@ -29,7 +32,7 @@
       <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
       <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
     </div>
-    <button id="connect"><i></i><span>Connect EV3</span></button>
+    <button id="connect"><i aria-hidden="true"></i><span id="brickLabel"><span id="brickName">Connect EV3</span><span id="brickPercent"></span></span><span id="brickGauge" aria-hidden="true"></span></button>
     <div id="robotCommands">
       <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
       <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
@@ -38,7 +41,6 @@
     <button id="play" data-robot class="go" disabled>▶ <span>Run on robot</span></button>
   </header>
   <nav id="tools" aria-label="Lesson tools">
-    <select id="language" aria-label="Language"></select>
     <div class="mode">
       <button id="blocks" aria-pressed="true">Blocks</button>
       <button id="python" aria-pressed="false">Python</button>
@@ -67,6 +69,7 @@
     <section id="workbench">
       <div id="surface"><div id="canvas"></div></div>
       <input id="pan" type="range" min="0" value="0" hidden aria-label="Scroll the block drawer sideways">
+      <div id="pythonEditor" hidden></div>
       <textarea id="code" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Lesson Python" hidden></textarea>
       <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button></div>
     </section>
@@ -96,12 +99,14 @@
     </aside>
   </main>
   <footer role="status">Starting the offline editor…</footer>
-  <dialog id="book"><iframe title="EV3" id="manual"></iframe></dialog>
   <dialog id="connecting" aria-labelledby="connectionTitle">
     <form method="dialog">
       <h2 id="connectionTitle">Connect EV3</h2>
-      <p id="reason"></p><p id="stepsToConnect"></p>
-      <button>OK</button>
+      <p id="reason" aria-live="polite"></p><p id="stepsToConnect"></p>
+      <div class="actions">
+        <button id="connectionReload" type="button" hidden>Reload Brick Studio</button>
+        <button id="connectionClose">OK</button>
+      </div>
     </form>
   </dialog>
   <dialog id="pair">

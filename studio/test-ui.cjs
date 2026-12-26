@@ -12,13 +12,15 @@ const proc = spawn(fs.existsSync(venv) ? venv : 'python', ['-u', '-c',
   {cwd:'..', stdio:['pipe','pipe','inherit'], env:{...process.env, PYTHONIOENCODING:'utf-8'}});
 const waiting = [];
 const methods = [];
+const guideLanguages = [];
 createInterface({input:proc.stdout}).on('line',line => waiting.shift()(line));
 let browser, page, file;
 (async () => {
   browser = await chromium.launch({channel:process.platform === 'win32' ? 'msedge' : 'chromium',
                                    args:['--disable-background-networking']});
   const errors = [];
-  page = await browser.newPage({viewport:{width:1250,height:800}});
+  const context = await browser.newContext({viewport:{width:1250,height:800}});
+  page = await context.newPage();
   page.setDefaultTimeout(7000);
   page.on('pageerror',e => { console.error(e); errors.push(e.message); });
   page.on('dialog', dialog => dialog.accept());
@@ -29,6 +31,7 @@ let browser, page, file;
   await page.exposeFunction('nativeRequest', raw => {
     const req = JSON.parse(raw);
     methods.push(req.method);
+    if (req.method === 'guide') { guideLanguages.push(req.language); return '{}'; }
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
     assert.ok(['init','check','convert','compile','simulate','practice'].includes(req.method));
@@ -59,7 +62,15 @@ let browser, page, file;
   await click('compile');
   assert.match(await status(),/84 bytes/);
   await page.screenshot({path:'desktop.png'});
-  await require('./test-guides.cjs')({page,click});
+  const beforeGuide = await page.evaluate(()=>JSON.stringify(editor.read()));
+  await click('guides');
+  assert.deepEqual(guideLanguages,['en']);
+  assert.equal(await page.evaluate(()=>JSON.stringify(editor.read())),beforeGuide);
+  const book = await context.newPage();
+  try {
+    await book.goto(pathToFileURL(path.resolve('dist/editor/build.html')).href);
+    await require('./test-guides.cjs')(book);
+  } finally { await book.close(); }
   await require('./test-review.cjs')({page, click, methods});
   const dimensions = () => page.evaluate(() => {
     const rect = s => document.querySelector(s).getBoundingClientRect();
@@ -115,11 +126,28 @@ let browser, page, file;
   await click('convert');
   const initial = await page.inputValue('#code');
   assert.match(initial,/from studio import classroom/);
-  await page.fill('#code','import os');
+  await page.locator('#pythonEditor .view-line').first().waitFor();
+  assert.ok(await page.locator('#pythonEditor .view-line span').evaluateAll(spans=>
+    new Set(spans.map(span=>getComputedStyle(span).color)).size>=3));
+  await require('./type-python.cjs')(page,'if robot.pressed(1):');
+  await page.keyboard.press('End');
+  await page.keyboard.press('Enter');
+  const indented=await page.inputValue('#code');
+  assert.equal(indented,'if robot.pressed(1):\n    ');
+  // One paste creates one undo stop. IME input can split a line at punctuation.
+  await require('./type-python.cjs')(page,'robot.wait(0.1)',false);
+  assert.equal(await page.inputValue('#code'),'if robot.pressed(1):\n    robot.wait(0.1)');
+  await page.keyboard.press('Control+z');
+  assert.equal(await page.inputValue('#code'),indented);
+  await require('./type-python.cjs')(page,'if robot.pressed(1):\n  robot.wait(0.1)');
+  await page.locator('#warning').filter({hasText:'four spaces'}).waitFor();
+  await page.locator('#pythonEditor .squiggly-warning').first().waitFor();
+  assert.match(await page.inputValue('#code'),/\n  robot\.wait/);
+  await require('./type-python.cjs')(page,'import os');
   await click('convert');
   assert.equal(await page.inputValue('#code'),'import os');
   assert.match(await page.textContent('#warning'),/no matching block/);
-  await page.fill('#code',initial.replace('523','600'));
+  await require('./type-python.cjs')(page,initial.replace('523','600'));
   await click('convert');
   await click('simulate');
   assert.match(await page.textContent('#events'),/600 Hz/);
@@ -162,7 +190,7 @@ let browser, page, file;
   const asPython = async () => page.inputValue('#code');
   await click('python');
   const edited = '# Føler · Датчик · Gerät\n'+initial.replace('523, 0.15)','523, 0.15)  # пуск');
-  await page.fill('#code',edited);
+  await require('./type-python.cjs')(page,edited);
   await click('save');
   assert.equal(file,edited);
   await language('ru');
@@ -188,7 +216,7 @@ let browser, page, file;
   assert.equal(await asPython(),edited.replace('523','629').replace('    robot.volume(20)\n',''));
   const beforeError = await page.evaluate(() => editor.read());
   const complex = '# keep\nimport math\nx = math.pi\n';
-  await page.fill('#code',complex);
+  await require('./type-python.cjs')(page,complex);
   await page.waitForSelector('#warning:not([hidden])');
   await language('de');
   await click('blocks');
@@ -197,7 +225,7 @@ let browser, page, file;
   assert.deepEqual(await page.evaluate(() => editor.read()),beforeError);
   await click('save');
   assert.equal(file,complex);
-  await page.fill('#code',initial);
+  await require('./type-python.cjs')(page,initial);
   await click('blocks');
   assert.equal(await page.isVisible('#warning'),false);
   const sweep = () => page.evaluate(async () => {
