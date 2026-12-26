@@ -71,31 +71,47 @@ def crank(s):
     beam(9, black, 60*s, -20*sin(pitch), -40*s - 20*cos(pitch), degrees(pitch))
 
 def leg(s):
-    # Each pair of parallel thigh beams uses the same 160 LDU pivot spacing.
+    # The first studded axle hangs the leg from the rail. The second
+    # retains the other thigh at the rod end, five holes below its top.
     angle = leg_angle(s)
     rise = 160*sin(radians(angle))
     run = 160*cos(radians(angle))
-    for start in (60, 100):
-        beam(9, black, 80*s, -100, start, angle)
-        pin(6587, dark_tan, 80*s, -100, start)
-        pin(2780, black, 90*s, -100 + rise/8, start + run/8)
-    beam(3, black, 100*s, -100 + rise/8, 60 + run/8)
+    pitch = atan2(-100 + rise*.625, 60 + run*.625 + 40*s)
+    dy, dz = sin(pitch), cos(pitch)
+    roll = degrees(pitch)
+    for i in (0, 1):
+        y = -100 + 40*i*dy
+        z = 60 + 40*i*dz
+        beam(9, black, 80*s, y, z, angle)
+        py, pz = y + i*rise*.625, z + i*run*.625
+        pin(6587, dark_tan, 60*s, py, pz)
+        retainers.append((40*s, py, pz))
+        pin(2780, black, 90*s, y + rise/8, z + run/8)
+    # Holes 2 and 4 take the two round pins. The cross hole stays free.
+    part(32140, black, 100*s, -100 + rise/8 - 20*dy, 60 + run/8 - 20*dz,
+         tilt('Yxz', -roll))
     pin(32556, tan, s*80, -100 + rise*.625, 60 + run*.625)
     part(43093, blue, s*90, -100 + rise*.5, 60 + run*.5,
          'xyz' if s > 0 else tilt('XyZ', -angle))
     part(60483, black, s*100, -100 + rise*.5, 60 + run*.5, tilt('yXz', -angle))
-    for start in (60, 100):
-        z, y = start + run, -100 + rise
-        beam(7, black, s*60, y, z, 90)
+    # Both knees, the upper tie and the feet follow the same two-pitch
+    # separation as the two connections on the moving rod.
+    knee_y, knee_z = -100 + rise, 60 + run
+    for i in (0, 1):
+        y, z = knee_y + 40*i*dy, knee_z + 40*i*dz
+        beam(7, black, s*60, y, z, 90 + roll)
         part(4519, grey, s*70, y, z)
         for x in (45, 95):
             part('32123b', yellow, s*x, y, z, 'Zyx')
+    heel_y, heel_z = knee_y + 120*dz, knee_z - 120*dy
     for x in (40, 80):
-        part(32140, black, s*x, y+120, run+120, 'YXZ')
-    for z in (run+60, run+100):
-        pin(6558, blue, s*60, y+120, z)
-    pin(6558, blue, s*60, y+100, run+60)
+        part(32140, black, s*x, heel_y + 60*dy, heel_z + 60*dz, tilt('YXZ', -roll))
+    for i in (0, 1):
+        pin(6558, blue, s*60, heel_y + 40*i*dy, heel_z + 40*i*dz)
+    pin(6558, blue, s*60, heel_y - 20*dz, heel_z + 20*dy)
 
+
+retainers = []
 # Geometry from page 7. Large motor, brackets, upper rails and first crank.
 part(95658, white, 0, 0, 0, 'xZy')
 for s in (-1, 1):
@@ -192,11 +208,16 @@ part(3706, black, 0, 60, 540)
 # Geometry from page 13. Small steering roller and upper axle rails.
 part(3705, black, 0, 20, 590, 'Zyx')
 part('6538b', red, 0, 20, 630)
+# The sleeve has an internal stop. The red axle seats from the other end.
+part(32062, red, 0, 20, 650, 'Zyx')
 part(42003, red, 0, 0, 660, 'zYx')
-for s, y in ((-1,-20),(1,0)):
-    pin(3749, tan, s*10, y, 660)
-    part(42610, grey, s*20, y, 660, 'Zyx')
-    part(3641, black, s*20, y, 660, 'Zyx')
+# Print 63 starts in the middle hole. Use the page 16 end hole now so
+# both rims go onto one shared 3L pin before the large wheels are fitted.
+part(32556, tan, 0, -20, 660)
+for s in (-1, 1):
+    # The two separate parts share the transform from LDraw 42610c02.
+    part(42610, grey, s*20, -20, 660, 'Zyx')
+    part(50951, black, s*20, -20, 660, 'Zyx')
 for s in (-1, 1):
     part(3708, black, s*120, -160, 410, 'Zyx')
     part(32034, red, s*120, -160, 540)
@@ -241,15 +262,15 @@ for s in (-1, 1):
 for s in (1, -1):
     pin(2780, black, 30*s, 0, -20*s)
 
-# Printed step 62. The red joiner has a central divider. A separate 2L
-# axle enters the exposed half and carries the roller arm.
-part(32062, red, 0, 20, 650, 'Zyx')
+# Four inner bushes for the studded thigh axles, prints 7–13 and 24–26.
+for centre in retainers:
+    part(3713, red, *centre, 'Zyx')
 
 # Keep the ordered placement numbers independent of the viewpoint and caption.
 # They refer to the parts emitted above, starting with the large motor at number 1.
 steps = json.loads(Path(__file__).with_name("steps.json").read_text(encoding="utf8"))
-assert len(placements) == 225 and len(steps) == 47
-assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 226))
+assert len(placements) == 228 and len(steps) == 47
+assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 229))
 for stage, step in enumerate(steps, 1):
     assert len(step["text"]) == 4 and all(s.strip() for s in step["text"])
     if stage > 1:

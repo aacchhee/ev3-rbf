@@ -122,43 +122,45 @@
   {
     "page": 3,
     "eye": [
-      1.0,
-      -0.23,
-      0.43
+      0.26,
+      -0.58,
+      0.96
     ],
     "placements": [
       24,
       25,
+      225,
       26,
       31,
       32
     ],
     "text": [
-      "Continue at print 7. Hang the first thigh beam and connect the rod.",
-      "Fortsett med figur 7. Heng opp den første lårbjelken og koble til veivstangen.",
-      "Продолжите с рисунка 7. Подвесьте первую балку бедра и присоедините шатун.",
-      "Fahre mit Abbildung 7 fort. Hänge den ersten Oberschenkelbalken ein und verbinde ihn mit der Schubstange."
+      "Hang the first thigh from the rail with a studded axle and red bush. Pin the connecting rod to the thigh.",
+      "Heng den første lårbjelken på skinnen med en aksel med knott og en rød bøssing. Fest veivstangen til lårbjelken med en pinne.",
+      "Подвесьте первую балку бедра к продольной балке с помощью оси с шипом и красной втулки. Штифтом закрепите шатун на балке бедра.",
+      "Hänge den ersten Oberschenkelbalken mit einer Achse mit Noppe und einer roten Buchse an die Schiene. Befestige die Schubstange mit einem Stift am Oberschenkelbalken."
     ]
   },
   {
     "page": 3,
     "eye": [
-      1.0,
-      -0.4,
-      -0.24
+      0.54,
+      -0.24,
+      0.92
     ],
     "placements": [
       27,
       28,
+      226,
       29,
       30,
       33
     ],
     "text": [
-      "Hang the parallel link. Close both short braces outside the leg.",
-      "Heng opp det parallelle leddet. Fest begge de korte stagene på utsiden av beinet.",
-      "Подвесьте параллельное звено. Закрепите обе короткие распорки с внешней стороны ноги.",
-      "Hänge die parallele Strebe ein. Befestige die beiden kurzen Stützen außen am Bein."
+      "Join the second thigh to the rod end with another studded axle and red bush. Fit the outer links.",
+      "Fest den andre lårbjelken til enden av veivstangen med enda en aksel med knott og en rød bøssing. Monter de ytre leddene.",
+      "Соедините вторую балку бедра с концом шатуна ещё одной осью с шипом и красной втулкой. Установите наружные звенья.",
+      "Verbinde den zweiten Oberschenkelbalken mit dem Ende der Schubstange. Verwende dafür eine weitere Achse mit Noppe und eine rote Buchse. Bringe die äußeren Streben an."
     ]
   },
   {
@@ -323,43 +325,45 @@
   {
     "page": 5,
     "eye": [
-      -1.0,
-      -0.23,
-      0.6
+      -0.26,
+      -0.58,
+      0.96
     ],
     "placements": [
       64,
       65,
+      227,
       66,
       71,
       72
     ],
     "text": [
-      "Pivot the next thigh beam forward to meet the rod.",
-      "Sving den neste lårbjelken frem til den møter veivstangen.",
-      "Поверните следующую балку бедра вперёд до совмещения с шатуном.",
-      "Schwenke den nächsten Oberschenkelbalken nach vorn, bis er die Schubstange erreicht."
+      "Pivot the first thigh forward on a studded axle with a red bush. Connect the rod.",
+      "Sving den første lårbjelken fremover på en aksel med knott og rød bøssing. Koble til veivstangen.",
+      "Поверните первую балку бедра вперёд на оси с шипом и красной втулкой. Присоедините шатун.",
+      "Schwenke den ersten Oberschenkelbalken auf einer Achse mit Noppe und roter Buchse nach vorn. Verbinde ihn mit der Schubstange."
     ]
   },
   {
     "page": 6,
     "eye": [
-      -1.0,
-      -0.41,
-      0.33
+      -0.54,
+      -0.24,
+      0.92
     ],
     "placements": [
       67,
       68,
+      228,
       69,
       70,
       73
     ],
     "text": [
-      "Add the matching parallel link and the outside braces.",
-      "Fest det tilsvarende parallelle leddet og de ytre stagene.",
-      "Добавьте такое же параллельное звено и наружные распорки.",
-      "Bringe die passende parallele Strebe und die äußeren Stützen an."
+      "Attach the parallel thigh to the rod end with a studded axle and a red bush. Add the outer links.",
+      "Fest den parallelle lårbjelken til enden av veivstangen med en aksel med knott og en rød bøssing. Monter de ytre leddene.",
+      "Закрепите параллельную балку бедра на конце шатуна с помощью оси с шипом и красной втулки. Добавьте наружные звенья.",
+      "Befestige den parallelen Oberschenkelbalken mit einer Achse mit Noppe und einer roten Buchse am Ende der Schubstange. Bringe die äußeren Streben an."
     ]
   },
   {
@@ -623,16 +627,14 @@
       138,
       140,
       141,
-      144,
       146,
-      147,
-      150
+      147
     ],
     "text": [
-      "Prepare the first thirteen-hole beam with six bearing pins. Turn the inner pair across the others.",
-      "Sett seks lagertapper i den første bjelken med 13 hull. Vri det innerste paret på tvers av de andre.",
-      "Установите шесть опорных штифтов в первую балку с 13 отверстиями. Поверните внутреннюю пару поперёк остальных.",
-      "Bestücke den ersten Balken mit 13 Löchern mit sechs Lagerstiften. Drehe das innere Paar quer zu den übrigen."
+      "Fit four grey bearings to the first thirteen-hole beam. Leave the two motor mounts off for now.",
+      "Fest fire grå lagre til den første bjelken med 13 hull. Vent med å montere de to motorfestene.",
+      "Установите четыре серые опоры осей на первую балку с 13 отверстиями. Два крепления мотора пока отложите.",
+      "Befestige vier graue Lager am ersten Balken mit 13 Löchern. Lege die beiden Motorhalter vorerst beiseite."
     ],
     "first": 30
   },
@@ -650,10 +652,10 @@
       149
     ],
     "text": [
-      "Pass each stopped axle through its bearings with a red bush between them.",
-      "Før hver aksel med stopp gjennom lagrene med en rød bøssing mellom dem.",
-      "Проденьте каждую ось с упором через её опоры, поместив между ними красную втулку.",
-      "Führe jede Achse mit Anschlag durch ihre Lager. Setze dazwischen jeweils eine rote Buchse."
+      "Slide each stopped axle outwards from the centre through the two bearings. Slip a red bush between the bearings as you go.",
+      "Skyv hver aksel med stopp fra midten og utover gjennom de to lagrene. Tre en rød bøssing på akselen mellom lagrene underveis.",
+      "Продвиньте каждую ось с упором от центра наружу через две опоры. Пройдя первую опору, наденьте на ось красную втулку, затем проведите ось через вторую опору.",
+      "Schiebe jede Achse mit Anschlag von der Mitte nach außen durch die beiden Lager. Stecke nach dem ersten Lager eine rote Buchse auf die Achse und schiebe sie dann durch das zweite Lager."
     ],
     "first": 30
   },
@@ -665,15 +667,17 @@
       -0.86
     ],
     "placements": [
+      144,
+      150,
       139,
       145,
       151
     ],
     "text": [
-      "Close the assembly with the other beam. Add two black pins towards the motor.",
-      "Lukk enheten med den andre bjelken. Sett inn to svarte pinner som peker mot motoren.",
-      "Закройте узел второй балкой. Вставьте два чёрных штифта в направлении мотора.",
-      "Schließe die Baugruppe mit dem zweiten Balken. Setze zwei schwarze Stifte so ein, dass sie zum Motor zeigen."
+      "Fit the two inner supports with their holes facing the motor. Close the beam and insert both black mounting pins.",
+      "Fest de to indre støttene med hullene vendt mot motoren. Sett på den andre bjelken og sett inn begge de svarte festepinnene.",
+      "Установите две внутренние опоры отверстиями к мотору. Закройте узел второй балкой и вставьте оба чёрных крепёжных штифта.",
+      "Montiere die beiden inneren Stützen mit den Löchern zum Motor hin. Setze den zweiten Balken auf und stecke beide schwarzen Befestigungsstifte ein."
     ],
     "first": 30
   },
@@ -752,7 +756,7 @@
       1.0
     ],
     "placements": [
-      225
+      168
     ],
     "text": [
       "Insert the red 2L axle from the other side of the joiner.",
@@ -770,7 +774,6 @@
       1.0
     ],
     "placements": [
-      168,
       169,
       170,
       171,
@@ -779,10 +782,10 @@
       174
     ],
     "text": [
-      "Fit the roller arm and its two small wheels in the raised position.",
-      "Monter rullearmen med de to små hjulene i løftet stilling.",
-      "Установите рычаг с двумя маленькими колёсами в поднятом положении.",
-      "Montiere den Rollenarm mit seinen beiden kleinen Rädern in angehobener Stellung."
+      "Fit the red arm. Use the final position from page 16. Slide a tan 3L pin through the top hole and fit a rim and smooth tyre on each end.",
+      "Fest den røde armen. Bruk sluttstillingen på side 16. Skyv en beige 3L-pinne gjennom det øverste hullet og sett en felg med glatt dekk på hver ende.",
+      "Установите красный рычаг. Ориентируйтесь на конечное положение на странице 16. Проденьте бежевый штифт 3L через верхнее отверстие и наденьте на каждый конец по ободу с гладкой шиной.",
+      "Montiere den roten Arm. Richte dich nach der Endposition auf Seite 16. Schiebe einen beigefarbenen 3L-Stift durch das oberste Loch und stecke auf jedes Ende eine Felge mit einem glatten Reifen."
     ],
     "first": 37
   },
@@ -827,10 +830,10 @@
       193
     ],
     "text": [
-      "Slide the cart onto the two handles. Pin the upright brackets beside them.",
-      "Skyv vognen inn på de to håndtakene. Fest de stående brakettene ved siden av dem med pinner.",
-      "Надвиньте тележку на обе ручки. Рядом с ними закрепите вертикальные кронштейны штифтами.",
-      "Schiebe den Wagen auf die beiden Griffe. Befestige die aufrechten Halter daneben mit Stiften."
+      "Lift the red handles off their pins. Align the walker and cart. Press each handle onto its pins from the side, then attach the uprights.",
+      "Løft de røde håndtakene av pinnene. Rett inn gangroboten og vognen i forhold til hverandre. Trykk hvert håndtak inn på pinnene fra siden og fest deretter de stående brakettene.",
+      "Снимите красные ручки со штифтов. Совместите шагающего робота с тележкой. Наденьте каждую ручку на её штифты сбоку, затем закрепите вертикальные кронштейны.",
+      "Hebe die roten Griffe von den Stiften ab. Richte den Laufroboter und den Wagen aneinander aus. Drücke jeden Griff von der Seite auf seine Stifte und befestige dann die aufrechten Halter."
     ]
   },
   {

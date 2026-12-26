@@ -110,15 +110,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 7 / 47
 
-**EN** · Continue at print 7. Hang the first thigh beam and connect the rod.
+**EN** · Hang the first thigh from the rail with a studded axle and red bush. Pin the connecting rod to the thigh.
 
-**NB** · Fortsett med figur 7. Heng opp den første lårbjelken og koble til veivstangen.
+**NB** · Heng den første lårbjelken på skinnen med en aksel med knott og en rød bøssing. Fest veivstangen til lårbjelken med en pinne.
 
-**RU** · Продолжите с рисунка 7. Подвесьте первую балку бедра и присоедините шатун.
+**RU** · Подвесьте первую балку бедра к продольной балке с помощью оси с шипом и красной втулки. Штифтом закрепите шатун на балке бедра.
 
-**DE** · Fahre mit Abbildung 7 fort. Hänge den ersten Oberschenkelbalken ein und verbinde ihn mit der Schubstange.
+**DE** · Hänge den ersten Oberschenkelbalken mit einer Achse mit Noppe und einer roten Buchse an die Schiene. Befestige die Schubstange mit einem Stift am Oberschenkelbalken.
 
-1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
+1 × `40490` · 1 × `6587` · 1 × `3713` · 1 × `2780` · 1 × `32556` · 1 × `43093`
 
 ![Porter Robot · 7](steps/porter-reference-07.png)
 
@@ -126,15 +126,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 8 / 47
 
-**EN** · Hang the parallel link. Close both short braces outside the leg.
+**EN** · Join the second thigh to the rod end with another studded axle and red bush. Fit the outer links.
 
-**NB** · Heng opp det parallelle leddet. Fest begge de korte stagene på utsiden av beinet.
+**NB** · Fest den andre lårbjelken til enden av veivstangen med enda en aksel med knott og en rød bøssing. Monter de ytre leddene.
 
-**RU** · Подвесьте параллельное звено. Закрепите обе короткие распорки с внешней стороны ноги.
+**RU** · Соедините вторую балку бедра с концом шатуна ещё одной осью с шипом и красной втулкой. Установите наружные звенья.
 
-**DE** · Hänge die parallele Strebe ein. Befestige die beiden kurzen Stützen außen am Bein.
+**DE** · Verbinde den zweiten Oberschenkelbalken mit dem Ende der Schubstange. Verwende dafür eine weitere Achse mit Noppe und eine rote Buchse. Bringe die äußeren Streben an.
 
-1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
+1 × `40490` · 1 × `6587` · 1 × `3713` · 1 × `2780` · 1 × `32140` · 1 × `60483`
 
 ![Porter Robot · 8](steps/porter-reference-08.png)
 
@@ -270,15 +270,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 17 / 47
 
-**EN** · Pivot the next thigh beam forward to meet the rod.
+**EN** · Pivot the first thigh forward on a studded axle with a red bush. Connect the rod.
 
-**NB** · Sving den neste lårbjelken frem til den møter veivstangen.
+**NB** · Sving den første lårbjelken fremover på en aksel med knott og rød bøssing. Koble til veivstangen.
 
-**RU** · Поверните следующую балку бедра вперёд до совмещения с шатуном.
+**RU** · Поверните первую балку бедра вперёд на оси с шипом и красной втулкой. Присоедините шатун.
 
-**DE** · Schwenke den nächsten Oberschenkelbalken nach vorn, bis er die Schubstange erreicht.
+**DE** · Schwenke den ersten Oberschenkelbalken auf einer Achse mit Noppe und roter Buchse nach vorn. Verbinde ihn mit der Schubstange.
 
-1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
+1 × `40490` · 1 × `6587` · 1 × `3713` · 1 × `2780` · 1 × `32556` · 1 × `43093`
 
 ![Porter Robot · 17](steps/porter-reference-17.png)
 
@@ -286,15 +286,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 18 / 47
 
-**EN** · Add the matching parallel link and the outside braces.
+**EN** · Attach the parallel thigh to the rod end with a studded axle and a red bush. Add the outer links.
 
-**NB** · Fest det tilsvarende parallelle leddet og de ytre stagene.
+**NB** · Fest den parallelle lårbjelken til enden av veivstangen med en aksel med knott og en rød bøssing. Monter de ytre leddene.
 
-**RU** · Добавьте такое же параллельное звено и наружные распорки.
+**RU** · Закрепите параллельную балку бедра на конце шатуна с помощью оси с шипом и красной втулки. Добавьте наружные звенья.
 
-**DE** · Bringe die passende parallele Strebe und die äußeren Stützen an.
+**DE** · Befestige den parallelen Oberschenkelbalken mit einer Achse mit Noppe und einer roten Buchse am Ende der Schubstange. Bringe die äußeren Streben an.
 
-1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
+1 × `40490` · 1 × `6587` · 1 × `3713` · 1 × `2780` · 1 × `32140` · 1 × `60483`
 
 ![Porter Robot · 18](steps/porter-reference-18.png)
 
@@ -478,15 +478,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 30 / 47
 
-**EN** · Prepare the first thirteen-hole beam with six bearing pins. Turn the inner pair across the others.
+**EN** · Fit four grey bearings to the first thirteen-hole beam. Leave the two motor mounts off for now.
 
-**NB** · Sett seks lagertapper i den første bjelken med 13 hull. Vri det innerste paret på tvers av de andre.
+**NB** · Fest fire grå lagre til den første bjelken med 13 hull. Vent med å montere de to motorfestene.
 
-**RU** · Установите шесть опорных штифтов в первую балку с 13 отверстиями. Поверните внутреннюю пару поперёк остальных.
+**RU** · Установите четыре серые опоры осей на первую балку с 13 отверстиями. Два крепления мотора пока отложите.
 
-**DE** · Bestücke den ersten Balken mit 13 Löchern mit sechs Lagerstiften. Drehe das innere Paar quer zu den übrigen.
+**DE** · Befestige vier graue Lager am ersten Balken mit 13 Löchern. Lege die beiden Motorhalter vorerst beiseite.
 
-1 × `41239` · 6 × `87082`
+1 × `41239` · 4 × `87082`
 
 ![Porter Robot · 30](steps/porter-reference-30.png)
 
@@ -494,13 +494,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 31 / 47
 
-**EN** · Pass each stopped axle through its bearings with a red bush between them.
+**EN** · Slide each stopped axle outwards from the centre through the two bearings. Slip a red bush between the bearings as you go.
 
-**NB** · Før hver aksel med stopp gjennom lagrene med en rød bøssing mellom dem.
+**NB** · Skyv hver aksel med stopp fra midten og utover gjennom de to lagrene. Tre en rød bøssing på akselen mellom lagrene underveis.
 
-**RU** · Проденьте каждую ось с упором через её опоры, поместив между ними красную втулку.
+**RU** · Продвиньте каждую ось с упором от центра наружу через две опоры. Пройдя первую опору, наденьте на ось красную втулку, затем проведите ось через вторую опору.
 
-**DE** · Führe jede Achse mit Anschlag durch ihre Lager. Setze dazwischen jeweils eine rote Buchse.
+**DE** · Schiebe jede Achse mit Anschlag von der Mitte nach außen durch die beiden Lager. Stecke nach dem ersten Lager eine rote Buchse auf die Achse und schiebe sie dann durch das zweite Lager.
 
 2 × `32209` · 2 × `3713`
 
@@ -510,15 +510,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 32 / 47
 
-**EN** · Close the assembly with the other beam. Add two black pins towards the motor.
+**EN** · Fit the two inner supports with their holes facing the motor. Close the beam and insert both black mounting pins.
 
-**NB** · Lukk enheten med den andre bjelken. Sett inn to svarte pinner som peker mot motoren.
+**NB** · Fest de to indre støttene med hullene vendt mot motoren. Sett på den andre bjelken og sett inn begge de svarte festepinnene.
 
-**RU** · Закройте узел второй балкой. Вставьте два чёрных штифта в направлении мотора.
+**RU** · Установите две внутренние опоры отверстиями к мотору. Закройте узел второй балкой и вставьте оба чёрных крепёжных штифта.
 
-**DE** · Schließe die Baugruppe mit dem zweiten Balken. Setze zwei schwarze Stifte so ein, dass sie zum Motor zeigen.
+**DE** · Montiere die beiden inneren Stützen mit den Löchern zum Motor hin. Setze den zweiten Balken auf und stecke beide schwarzen Befestigungsstifte ein.
 
-1 × `41239` · 2 × `2780`
+2 × `87082` · 1 × `41239` · 2 × `2780`
 
 ![Porter Robot · 32](steps/porter-reference-32.png)
 
@@ -590,15 +590,15 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 37 / 47
 
-**EN** · Fit the roller arm and its two small wheels in the raised position.
+**EN** · Fit the red arm. Use the final position from page 16. Slide a tan 3L pin through the top hole and fit a rim and smooth tyre on each end.
 
-**NB** · Monter rullearmen med de to små hjulene i løftet stilling.
+**NB** · Fest den røde armen. Bruk sluttstillingen på side 16. Skyv en beige 3L-pinne gjennom det øverste hullet og sett en felg med glatt dekk på hver ende.
 
-**RU** · Установите рычаг с двумя маленькими колёсами в поднятом положении.
+**RU** · Установите красный рычаг. Ориентируйтесь на конечное положение на странице 16. Проденьте бежевый штифт 3L через верхнее отверстие и наденьте на каждый конец по ободу с гладкой шиной.
 
-**DE** · Montiere den Rollenarm mit seinen beiden kleinen Rädern in angehobener Stellung.
+**DE** · Montiere den roten Arm. Richte dich nach der Endposition auf Seite 16. Schiebe einen beigefarbenen 3L-Stift durch das oberste Loch und stecke auf jedes Ende eine Felge mit einem glatten Reifen.
 
-1 × `42003` · 2 × `3749` · 2 × `42610` · 2 × `3641`
+1 × `42003` · 1 × `32556` · 2 × `42610` · 2 × `50951`
 
 ![Porter Robot · 37](steps/porter-reference-37.png)
 
@@ -622,13 +622,13 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ## 39 / 47
 
-**EN** · Slide the cart onto the two handles. Pin the upright brackets beside them.
+**EN** · Lift the red handles off their pins. Align the walker and cart. Press each handle onto its pins from the side, then attach the uprights.
 
-**NB** · Skyv vognen inn på de to håndtakene. Fest de stående brakettene ved siden av dem med pinner.
+**NB** · Løft de røde håndtakene av pinnene. Rett inn gangroboten og vognen i forhold til hverandre. Trykk hvert håndtak inn på pinnene fra siden og fest deretter de stående brakettene.
 
-**RU** · Надвиньте тележку на обе ручки. Рядом с ними закрепите вертикальные кронштейны штифтами.
+**RU** · Снимите красные ручки со штифтов. Совместите шагающего робота с тележкой. Наденьте каждую ручку на её штифты сбоку, затем закрепите вертикальные кронштейны.
 
-**DE** · Schiebe den Wagen auf die beiden Griffe. Befestige die aufrechten Halter daneben mit Stiften.
+**DE** · Hebe die roten Griffe von den Stiften ab. Richte den Laufroboter und den Wagen aneinander aus. Drücke jeden Griff von der Seite auf seine Stifte und befestige dann die aufrechten Halter.
 
 2 × `32140` · 4 × `2780`
 

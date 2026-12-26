@@ -255,8 +255,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      143,
-      149
+      147,
+      151
     ],
     "reason": "Porter p. 11, printed steps 49-51. The left inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
@@ -264,8 +264,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      144,
-      149
+      148,
+      151
     ],
     "reason": "Porter p. 11, printed steps 49-51. The left outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
@@ -273,8 +273,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      146,
-      151
+      149,
+      153
     ],
     "reason": "Porter p. 11, printed steps 49-51. The right inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
@@ -282,8 +282,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      147,
-      151
+      150,
+      153
     ],
     "reason": "Porter p. 11, printed steps 49-51. The right outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
@@ -291,8 +291,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      145,
-      154
+      155,
+      158
     ],
     "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the left motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
   },
@@ -300,8 +300,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      148,
-      155
+      156,
+      159
     ],
     "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the right motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
   }

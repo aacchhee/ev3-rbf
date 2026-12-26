@@ -33,35 +33,96 @@ def cross_bore(library, shaft, socket):
     raise AssertionError((shaft, socket))
 
 
+def wheel_access(library, by_id):
+    # Start the leading tip at x=70 on the inner bearing. At that
+    # point the opposite end must clear the other installed half axle.
+    for axle, opposite, mount in ((142, 148, 144), (148, 142, 150)):
+        stage, name, pose = by_id[axle]
+        assert name == "32209.dat" and stage == 31
+        assert by_id[mount][0] > stage
+        direction = np.sign(pose[0, 3])
+        ends = direction * placed(library.pin_axis(name), pose)[:, 0]
+        _, other, transform = by_id[opposite]
+        far_end = max(direction * placed(library.pin_axis(other), transform)[:, 0])
+        assert 70 - np.ptp(ends) > far_end
+    assert all(by_id[i][0] == 30 for i in (140, 141, 146, 147))
+    assert [by_id[i][0] for i in (144, 150, 139)] == [32, 32, 32]
+
+
+def roller(library, by_id, offset):
+    # LDraw's 42610c02 assembly has a shared origin and basis. The
+    # catalogue number 50945 is an identity alias of the 50951 tyre.
+    reference = dict(library.refs("42610c02.dat"))
+    assert set(reference) == {"42610.dat", "50951.dat"}
+    assert all(np.allclose(pose, np.eye(4)) for pose in reference.values())
+    alias, = library.refs("50945.dat")
+    assert alias[0] == "50951.dat" and np.allclose(alias[1], np.eye(4))
+    _, name, pin = by_id[170]
+    assert name == "32556.dat"
+    _, _, arm = by_id[169]
+    centre = (pin[:3, 3] - arm[:3, 3]) @ arm[:3, :3]
+    assert np.allclose(centre, [0., offset, 0.], atol=.001)
+    assert abs(pin[:3, 0] @ arm[:3, 2]) > .99999
+    segment = placed(library.pin_axis(name), pin)
+    for wheel in (171, 173):
+        _, name, rim = by_id[wheel]
+        _, tyre, rubber = by_id[wheel+1]
+        assert (name, tyre) == ("42610.dat", "50951.dat")
+        assert np.allclose(rim, rubber)
+        local = (segment - rim[:3, 3]) @ rim[:3, :3]
+        assert np.max(np.abs(local[:, :2])) < .001
+        assert local[:, 2].min() <= -9.99 and local[:, 2].max() >= 9.99
+
+    # A cylinder about the shaft contains the roller and red arm at
+    # all angles. Exclude only the steering train itself. Each other
+    # part lies beyond the cylinder's ends or clears its outer radius.
+    def points(i):
+        _, part, pose = by_id[i]
+        world = placed(library.triangles(part), pose).reshape(-1, 3)
+        return world @ rotation(-15) - [0., 20., 660.]
+    sweep = np.concatenate([points(i) for i in range(169, 175)])
+    radius = np.linalg.norm(sweep[:, :2], axis=1).max()
+    z0, z1 = sweep[:, 2].min(), sweep[:, 2].max()
+    for i in by_id:
+        if 166 <= i <= 174:
+            continue
+        mesh = points(i)
+        lo, hi = mesh.min(axis=0), mesh.max(axis=0)
+        if hi[2] < z0 or lo[2] > z1:
+            continue
+        distance = np.linalg.norm(np.maximum(np.maximum(lo, -hi), 0)[:2])
+        assert distance > radius, (i, distance, radius)
+
+
 def check(library):
     base = model(library, HERE / "model.ldr")
     steps = json.loads((HERE / 'steps.json').read_text(encoding="utf8"))
     order = [i for s in steps for i in s["placements"]]
-    assert len(base) == len(order) == 225 and base[-1][0] == len(steps) == 47
-    assert sorted(order) == list(range(1, 226))
+    assert len(base) == len(order) == 228 and base[-1][0] == len(steps) == 47
+    assert sorted(order) == list(range(1, 229))
 
-    for pin, brace in ((55, 53), (56, 54), (106, 104), (107, 105)):
+    for pin, brace in ((57, 55), (58, 56), (110, 108), (111, 109)):
         cross_bore(library, base[pin-1], base[brace-1])
-    assert np.allclose(base[68][2][:3, 1], base[73][2][:3, 0], atol=1e-5)
-    for position in (96, 97, 98):
+    assert np.allclose(base[71][2][:3, 1], base[77][2][:3, 0], atol=1e-5)
+    for position in (100, 101, 102):
         assert np.allclose(base[position-1][2][:3, 1], [0, 1, 0])
 
     # Printed steps 49-52. LDraw 87082 has a central round through hole.
     # The stock checker models the full length as a solid pin. These IDs
     # refer to the final placement order, counting from one in model.ldr.
     expected = {
-        (143, 149): "left inner bearing on stopped axle",
-        (144, 149): "left outer bearing on stopped axle",
-        (145, 154): "left motor attachment",
-        (146, 151): "right inner bearing on stopped axle",
-        (147, 151): "right outer bearing on stopped axle",
-        (148, 155): "right motor attachment",
+        (147, 151): "left inner bearing on stopped axle",
+        (148, 151): "left outer bearing on stopped axle",
+        (149, 153): "right inner bearing on stopped axle",
+        (150, 153): "right outer bearing on stopped axle",
+        (155, 158): "left motor attachment",
+        (156, 159): "right motor attachment",
     }
     for i, j in expected:
         _, name, a = base[i-1]
         _, member, b = base[j-1]
         assert name == "87082.dat"
-        assert member == ("2780.dat" if j in (154, 155) else "32209.dat")
+        assert member == ("2780.dat" if j in (158, 159) else "32209.dat")
         (bore,) = library.holes(name)
         assert np.allclose(bore, [[0., -10., 0.], [0., 10., 0.]])
         segment = placed(library.pin_axis(member), b)
@@ -72,7 +133,13 @@ def check(library):
     # The CAD takes a 15-degree lean. Turn the entire tray around the two
     # 5L pivots, including its two underside brackets and all panel pins.
     pivot = rotation(-15) @ [0., -160., 280.]
-    for pitch in (0, 45):
+    # Print 63 shows the first, middle mounting. Page 16 asks to move
+    # the pin to the end. Turning the shaft then swings the whole arm.
+    shaft = rotation(-15) @ [0., 20., 660.]
+    turn = rotation(-15) @ np.diag([-1., -1., 1.]) @ rotation(15)
+    for pitch, offset, down in ((0, 20, False), (45, 20, False),
+                                (0, 0, False), (0, 20, True)):
+
         rot = rotation(pitch)
         rows = []
         for (step, name, m), number in zip(base, order, strict=True):
@@ -80,6 +147,13 @@ def check(library):
                 m = m.copy()
                 m[:3, 3] = pivot + rot @ (m[:3, 3]-pivot)
                 m[:3, :3] = rot @ m[:3, :3]
+            if 166 <= number <= 174:
+                m = m.copy()
+                if 170 <= number <= 174 and offset == 0:
+                    m[:3, 3] += rotation(-15) @ [0., 20., 0.]
+                if down:
+                    m[:3, 3] = shaft + turn @ (m[:3, 3] - shaft)
+                    m[:3, :3] = turn @ m[:3, :3]
             rows.append((step, name, m))
         by_id = dict(zip(order, rows, strict=True))
         for number in (183, 190):
@@ -87,9 +161,12 @@ def check(library):
             assert name == "32073.dat"
             assert np.allclose(m[1:3, 3], pivot[1:3], atol=.001)
             assert abs(m[0, 0]) == 1
+        wheel_access(library, by_id)
+        roller(library, by_id, offset)
         check_fasteners(library, by_id)
         problems = list(issues(library, rows))
-        print(f"Tray {pitch} degrees, {len(rows)} parts, {len(problems)} raw findings")
+        print(f"Tray {pitch} degrees, roller offset {offset}, arm down {down}, "
+              f"{len(rows)} parts, {len(problems)} raw findings")
         found = set()
         for kind, ids, reason in problems:
             pair = tuple(int(i)+1 for i in ids)
@@ -120,7 +197,7 @@ def check_fasteners(library, by_id):
         mask = (owners != i) & (d < 1) & (np.abs(axes @ u) > .99985) & (span > 3)
         attached[i] = set(owners[mask])
         assert len(attached[i]) >= 2, (i, part, attached[i])
-    assert len(attached) == 126
+    assert len(attached) == 125
     # Both ends of the steering bar and the two red mounting brackets.
     assert {140, 141, 143, 217} <= attached[142]
     assert {146, 147, 149, 219} <= attached[148]
@@ -150,7 +227,7 @@ def check_fasteners(library, by_id):
         assert by_id[rod][0] == stage + 2
     # The divided sleeves receive separate shafts on opposite sides.
     assert attached[166] == {152, 167}
-    assert attached[225] == {167, 168}
+    assert attached[168] == {167, 169}
     assert attached[137] == {116, 129}
     assert {115, 116} == attached[117]
     assert {128, 129} == attached[130]
@@ -159,7 +236,7 @@ def check_fasteners(library, by_id):
     # The 6538b end bores terminate at the two faces of a 0.5 LDU
     # divider. Check the actual projected shaft ends, even when the
     # checker treats both halves as a single open hole.
-    for sleeve, lower, upper in ((116, 117, 137), (129, 137, 130), (167, 166, 225)):
+    for sleeve, lower, upper in ((116, 117, 137), (129, 137, 130), (167, 166, 168)):
         _, name, pose = by_id[sleeve]
         assert name == "6538b.dat"
         for fastener, sign in ((lower, -1), (upper, 1)):
@@ -169,6 +246,21 @@ def check_fasteners(library, by_id):
             assert np.max(np.abs(local[:, :2])) < .001
             reach = sign * local[:, 2]
             assert abs(reach.min() - .5) < .001 and reach.max() > 20
+    assert attached[170] == {169, 171, 173}
+    # Each first thigh hangs from the upper rail. The other hangs at
+    # the last rod hole. Three parallel links keep the pair one fixed
+    # vector apart without a second, incompatible rail constraint.
+    for n, rail, retainer in ((0, 17, 225), (40, 8, 227)):
+        def centre(i):
+            return by_id[n+i][2][1:3, 3]
+        assert attached[n+25] == {rail, n+24, retainer}
+        assert attached[n+28] == {n+23, n+27, retainer+1}
+        assert attached[n+26] == {n+24, n+30}
+        assert attached[n+29] == {n+27, n+30}
+        rod = centre(31) - centre(22)
+        assert abs(np.linalg.norm(rod) - 100) < .001
+        for i, j in ((31, 28), (26, 29), (35, 39), (44, 45)):
+            assert np.allclose(centre(j) - centre(i), .4 * rod, atol=.001)
     # Both moving links engage their respective crank rods.
     assert {23, 24, 33} <= attached[31]
     assert {63, 64, 73} <= attached[71]
