@@ -118,20 +118,20 @@ root = add([.81,.6,-1],
 arms = add(flank,
     [p(32525,71,d*40,60,-280,'Yxz') for d in sides] +
     [p(32271,15,d*60,60,-160,'YXZ') for d in sides],
-    "Slide grey 11L beams over the hub fasteners. Fit white bent tusks outside, leaving each rear cross free and both tips up. In this design the tusks rise with the trunk.",
-    "Skyv grå 11L-bjelker på navfestene. Sett hvite støttenner ytterst med bakre kryss frie og tuppene opp. Her løftes støttennene sammen med snabelen.",
-    "Наденьте серые балки 11L на крепления ступицы. Снаружи поставьте белые изогнутые бивни концами вверх. Оставьте задние кресты свободными. Здесь бивни поднимаются вместе с хоботом.",
-    "Schiebe graue 11L-Träger über die Nabenbefestigungen. Setze außen weiße Stoßzähne mit den Spitzen nach oben auf und halte die hinteren Kreuze frei. Beide bewegen sich mit dem Rüssel.",
+    "Lay out the two grey 11L arms and white tusks, tips up. Leave all four pieces off the hub until the trunk tip is assembled in step 13.",
+    "Legg frem de to grå 11L-armene og de hvite støttennene med spissene opp. Vent med å feste alle fire til snabelspissen er bygd i trinn 13.",
+    "Разложите две серые балки 11L и белые бивни концами вверх. До сборки кончика хобота на шаге 13 не надевайте эти детали на ступицу.",
+    "Lege beide grauen 11L-Arme und die weißen Stoßzähne mit den Spitzen nach oben bereit. Setze sie erst nach dem Bau der Rüsselspitze in Schritt 13 auf die Nabe.",
     root, [-.13,.5,-1])
 add([-.92,.3,-1],
     [p(2780,0,d*30,60,z) for d in sides for z in (-380,-340)] +
     [p(32526,71,d*20,-20,-380,'zxy') for d in sides] +
     [p(32523,72,0,0,-380,'zxy')] +
     [p(6558,1,0,y,-380) for y in (-20,20)],
-    "Pin the short legs of the L beams inside the trunk at the first and third holes from the tip. Join the upturned ends through a dark 3L beam.",
-    "Fest de korte armene på L-bjelkene på innsiden i hull 1 og 3 fra spissen. Koble endene som peker opp, gjennom en mørk 3L-bjelke.",
-    "Закрепите короткие плечи уголков внутри хобота в первом и третьем отверстиях от кончика. Соедините поднятые концы через тёмную балку 3L.",
-    "Befestige die kurzen Arme der Winkel innen im ersten und dritten Loch ab der Spitze. Verbinde die hochstehenden Enden durch einen dunklen 3L-Träger.",
+    "Centre the blue pins in the dark 3L. Press both upright L beams onto it. Fit black pins facing out. Press each 11L onto the tip pins at holes 1 and 3 and the hub fasteners together. Add the tusks, rear crosses free.",
+    "Sentrer de blå pinnene i den mørke 3L. Press de to stående L-bjelkene på. Sett svarte pinner utover. Trykk hver 11L samtidig på spissens pinner i hull 1 og 3 og på navfestene. Sett på støttennene med bakre krysshull åpne.",
+    "Вставьте синие штифты в тёмную балку 3L по центру. Наденьте оба уголка длинными концами вверх. Установите чёрные штифты наружу. Наденьте каждую балку 11L сразу на штифты кончика отверстиями 1 и 3 и на крепления ступицы. Добавьте бивни, оставив задние кресты свободными.",
+    "Zentriere die blauen Stifte im dunklen 3L-Träger. Setze beide L-Träger aufrecht darauf. Stecke die schwarzen Stifte nach außen. Drücke jeden 11L-Arm gleichzeitig mit Loch 1 und 3 auf die Spitzenstifte und auf die Nabenbefestigungen. Setze die Stoßzähne auf. Hintere Kreuzlöcher bleiben frei.",
     arms[:2], [.7,-.3,-1])
 add(rear, [p(64782,0,d*120,-140,-80,'yxZ') for d in sides],
     "Before fitting the ears, lead the sensor cable towards input 4 and the motor cable towards A at the tail. Pin each black panel through its two lower corner holes.",

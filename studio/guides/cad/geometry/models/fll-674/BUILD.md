@@ -218,13 +218,13 @@ Original design by ev3-rbf contributors · inspired by FLLCasts 674
 
 ## 12 / 15
 
-**EN** · Slide grey 11L beams over the hub fasteners. Fit white bent tusks outside, leaving each rear cross free and both tips up. In this design the tusks rise with the trunk.
+**EN** · Lay out the two grey 11L arms and white tusks, tips up. Leave all four pieces off the hub until the trunk tip is assembled in step 13.
 
-**NB** · Skyv grå 11L-bjelker på navfestene. Sett hvite støttenner ytterst med bakre kryss frie og tuppene opp. Her løftes støttennene sammen med snabelen.
+**NB** · Legg frem de to grå 11L-armene og de hvite støttennene med spissene opp. Vent med å feste alle fire til snabelspissen er bygd i trinn 13.
 
-**RU** · Наденьте серые балки 11L на крепления ступицы. Снаружи поставьте белые изогнутые бивни концами вверх. Оставьте задние кресты свободными. Здесь бивни поднимаются вместе с хоботом.
+**RU** · Разложите две серые балки 11L и белые бивни концами вверх. До сборки кончика хобота на шаге 13 не надевайте эти детали на ступицу.
 
-**DE** · Schiebe graue 11L-Träger über die Nabenbefestigungen. Setze außen weiße Stoßzähne mit den Spitzen nach oben auf und halte die hinteren Kreuze frei. Beide bewegen sich mit dem Rüssel.
+**DE** · Lege beide grauen 11L-Arme und die weißen Stoßzähne mit den Spitzen nach oben bereit. Setze sie erst nach dem Bau der Rüsselspitze in Schritt 13 auf die Nabe.
 
 - **2 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 - **2 ×** Technic Beam 3 x 7 Liftarm Bent 53.13 · White · `32271`
@@ -237,13 +237,13 @@ Original design by ev3-rbf contributors · inspired by FLLCasts 674
 
 ## 13 / 15
 
-**EN** · Pin the short legs of the L beams inside the trunk at the first and third holes from the tip. Join the upturned ends through a dark 3L beam.
+**EN** · Centre the blue pins in the dark 3L. Press both upright L beams onto it. Fit black pins facing out. Press each 11L onto the tip pins at holes 1 and 3 and the hub fasteners together. Add the tusks, rear crosses free.
 
-**NB** · Fest de korte armene på L-bjelkene på innsiden i hull 1 og 3 fra spissen. Koble endene som peker opp, gjennom en mørk 3L-bjelke.
+**NB** · Sentrer de blå pinnene i den mørke 3L. Press de to stående L-bjelkene på. Sett svarte pinner utover. Trykk hver 11L samtidig på spissens pinner i hull 1 og 3 og på navfestene. Sett på støttennene med bakre krysshull åpne.
 
-**RU** · Закрепите короткие плечи уголков внутри хобота в первом и третьем отверстиях от кончика. Соедините поднятые концы через тёмную балку 3L.
+**RU** · Вставьте синие штифты в тёмную балку 3L по центру. Наденьте оба уголка длинными концами вверх. Установите чёрные штифты наружу. Наденьте каждую балку 11L сразу на штифты кончика отверстиями 1 и 3 и на крепления ступицы. Добавьте бивни, оставив задние кресты свободными.
 
-**DE** · Befestige die kurzen Arme der Winkel innen im ersten und dritten Loch ab der Spitze. Verbinde die hochstehenden Enden durch einen dunklen 3L-Träger.
+**DE** · Zentriere die blauen Stifte im dunklen 3L-Träger. Setze beide L-Träger aufrecht darauf. Stecke die schwarzen Stifte nach außen. Drücke jeden 11L-Arm gleichzeitig mit Loch 1 und 3 auf die Spitzenstifte und auf die Nabenbefestigungen. Setze die Stoßzähne auf. Hintere Kreuzlöcher bleiben frei.
 
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Beam 3 x 5 Bent 90 · Light Bluish Grey · `32526`

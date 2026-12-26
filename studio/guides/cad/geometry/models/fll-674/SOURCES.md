@@ -18,3 +18,7 @@ Run `python -B fll-674/assemble.py SCRATCH` from the models directory with the p
 ## Illustrated guide
 
 Open [guide.qmd](guide.qmd) with Quarto or read [the illustrated sequence](BUILD.md). See the [kit comparison](kit.md) for counts and additional parts. From the parent directory run `python -B wildlife.py fll-674` after rebuilding the plates. Preview with `quarto preview fll-674/guide.qmd`.
+
+## Assembly order
+
+The pictures show the position of each part in the finished joint. Where a caption asks you to keep a layer loose, set the parts aside in the illustrated orientation. Press the sides together only at the step specified. Seat a collared pin in one layer before adding the next. Never force the stop ring through a hole. This sequence still needs a physical fit check.

@@ -123,13 +123,13 @@
 1 1 40 60 -180 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 40 60 -220 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Slide grey 11L beams over the hub fasteners. Fit white bent tusks outside, leaving each rear cross free and both tips up. In this design the tusks rise with the trunk.
+0 // Lay out the two grey 11L arms and white tusks, tips up. Leave all four pieces off the hub until the trunk tip is assembled in step 13.
 1 71 -40 60 -280 0 1 0 -1 0 0 0 0 1 32525.dat
 1 71 40 60 -280 0 1 0 -1 0 0 0 0 1 32525.dat
 1 15 -60 60 -160 0 -1 0 -1 0 0 0 0 -1 32271.dat
 1 15 60 60 -160 0 -1 0 -1 0 0 0 0 -1 32271.dat
 0 STEP
-0 // Pin the short legs of the L beams inside the trunk at the first and third holes from the tip. Join the upturned ends through a dark 3L beam.
+0 // Centre the blue pins in the dark 3L. Press both upright L beams onto it. Fit black pins facing out. Press each 11L onto the tip pins at holes 1 and 3 and the hub fasteners together. Add the tusks, rear crosses free.
 1 0 -30 60 -380 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -30 60 -340 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 60 -380 1 0 0 0 1 0 0 0 1 2780.dat
