@@ -82,8 +82,10 @@ part(32184, R, (0, 3, 0), Z, X)
 for i in sides:
     long((3+i, 3, 0))
     axis(4519, G, (i, 3, 0))
+# The stopped axles and the 12-tooth gears share one cross-hole orientation.
+gear_phase = 15
 for s in sides:
-    axis(87083, DG, (0, 3, 2.5*s), mul(-s, Z))
+    part(87083, DG, (0, 3, 2.5*s), mul(-s, Z), vec(90 + gear_phase))
 axis(55013, DG, (5, -2, 0))
 beam(7, (-5, -1, 0), Z, Y)
 for s in sides:
@@ -108,7 +110,7 @@ for s in sides:
     axis(32062, R, (5, -1, 2.5*s))
     part(92907, G, (4, -2, 3*s), neg(Z), X)
     part(32498, B, (0, 0, 4*s), Y, neg(X))
-    part(32270, B, (0, 3, 4*s), vec(15), vec(105))
+    part(32270, B, (0, 3, 4*s), vec(gear_phase), vec(90 + gear_phase))
     part(32498, B, (0, 6, 4*s))
 
 section("39-87. Opposed cranks, legs, rolling feet and black stabilisers")
@@ -244,8 +246,11 @@ def layer(p, z):
     return (p[0], p[1], z)
 
 
-def shaft(p, length=3):
-    axis(4519 if length == 3 else 32073, G, p)
+def shaft(p, length=3, angle=0):
+    # Both opposite keyed bores follow the local arm direction. A cross
+    # repeats every quarter turn, so use the nearest equivalent orientation.
+    phase = (angle + 45) % 90 - 45
+    part(4519 if length == 3 else 32073, G, p, Z, vec(90 + phase))
 
 
 def blade(p, d):
@@ -266,7 +271,7 @@ def feather(p, angle, bend=0, blue=False):
     if blue:
         long(q)
     else:
-        shaft(q)
+        shaft(q, angle=angle)
     blade(q, vec(angle + 45*bend))
 
 
@@ -283,7 +288,7 @@ for y in (-5, -8, -11, -17):
     home = (-13, y, 0)
     joint = xy(home, d, 2)
     if y in (-5, -8):
-        shaft(home, 5)
+        shaft(home, 5, a)
     else:
         long(home)
     long(joint)
@@ -308,13 +313,13 @@ for y in (-5, -8, -11, -17):
         tip = xy(home, d, 3)
         for s in sides:
             curved(32348, (-13, -14, 0), 270, -1, s)
-        shaft(tip)
+        shaft(tip, angle=a)
         fore = xy(tip, d, 2)
         q = xy(fore, vec(a-53.130102), 6)
         curved(32271, q, a-53.130102+180, 1, 0)
         for s in sides:
             curved(32140, q, a-53.130102, -1, s)
-        shaft(q)
+        shaft(q, angle=a-53.130102)
         feather(xy(q, vec(a-53.130102)), a-53.130102, -1, True)
 
 # Solve the short link by intersecting the two pivot circles.
@@ -330,7 +335,7 @@ shaft(join)
 for s in sides:
     curved(32271, pivot, theta, -1, s)
 shaft((-13, -14, 0))
-shaft(pivot)
+shaft(pivot, angle=theta)
 feather(xy(pivot, arm, 6), theta-53.130102)
 
 section("174-184. Wing pairs with long rear panels and short front panels")

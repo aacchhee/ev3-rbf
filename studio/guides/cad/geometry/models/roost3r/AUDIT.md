@@ -27,6 +27,8 @@ The 302 records use 50 LDraw part filenames. Each 42610c02 includes a rim and ty
 
 ## Joints to inspect
 
+- Stages 2 and 15–16, pages 4–5 and 35–38. Turn the stopped shafts to match the 12-tooth gears. In this pose both cross slots are 15° from vertical. Keep the crank holes on the 36-tooth gears horizontal.
+- Stages 64–74, pages 143–168. Align the cross on each grey axle with the end hole of its bent beam. The two ends of a bent beam may have different slot angles. Check the exposed axle ends against the opposite beam before closing each pair.
 - Stages 25–26 and 37–38, pages 50–55 and 75–80. The four red 2L axles enter the socket ends of 32054. The model uses the actual coaxial bores. A pin-axis collision test counts the empty socket as solid.
 - Stages 44–58, pages 101–133. Three 32009 beams carry the head. One is central and the other two sandwich the 48989 spacer. A 63869 takes all three blue pins. The outer supports use the second and fourth holes from the long end. Pins through the end holes of the large panels enter the grey connectors from the rear.
 - Stages 64–76, pages 143–173. The two 32526 long arms take the pair of parallel shafts. The short arms pin to the red tabs. Centre each red axle in its 87082 eye before adding the socket.
