@@ -33,7 +33,7 @@ own-order:
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
-  models: []
+  models: [simple-sugo-standard]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]

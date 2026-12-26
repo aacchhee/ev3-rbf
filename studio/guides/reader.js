@@ -155,7 +155,7 @@ function assembly(step) {
 const closeUps=(path,count)=>Array.from({length:count},(_,i)=>path+'-d'+(i ? i+1 : '')+'.webp');
 function ownAssembly(n) {
   const [parts,detail]=supplements[section].own[n-1], path='illustrations/own/'+section+'/'+n;
-  const views=[drawing(partTray(parts,'own/parts','.webp'),'parts',n)];
+  const views=parts ? [drawing(partTray(parts,'own/parts','.webp'),'parts',n)] : [];
   if (detail===1) views.push(drawing(plateView(closeUps(path,1)[0],t('detail')+' '+n),'detail',n));
   else if (detail) {
     const strip=node('span','');
@@ -325,7 +325,7 @@ el('savePictures').onclick=async()=>{
     if (info.own) {
       const path='illustrations/own/';
       files.push(path+id+'/cover.webp',...new Set(info.own.flatMap(([parts,detail],i)=>[path+id+'/'+(i+1)+'.webp',
-        ...closeUps(path+id+'/'+(i+1),detail),...parts.split(' ').map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
+        ...closeUps(path+id+'/'+(i+1),detail),...(parts ? parts.split(' ') : []).map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
     }
     for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
     for(const file of files) {
@@ -372,20 +372,30 @@ function numberLines(step) {
   step.dataset.lined='yes';
   const spans=[...step.querySelectorAll(':scope>span[lang]')], english=spans.find(span=>span.lang==='en');
   const plan=english && lines(english.textContent);
-  if (!plan) return;
+  const show=(span,before,texts,numbered)=>{
+    const list=node('span','');
+    list.setAttribute('role','list');
+    list.className=numbered ? 'lines numbered' : 'lines';
+    list.append(...texts.flatMap((text,i)=>{
+      const row=node('span',text);
+      row.className='line';
+      row.setAttribute('role','listitem');
+      return i ? [' ',row] : [row];
+    }));
+    span.replaceChildren(...(before ? [before+' '] : []),list);
+  };
   for (const span of spans) {
-    if (span.children.length) continue;
+    // Line breaks in the text itself are the author's own lines.
+    if (span.querySelector(':scope>br')) {
+      show(span,'',[...span.childNodes].filter(part=>part.nodeType===3).map(part=>part.textContent.trim()),true);
+      continue;
+    }
+    if (!plan || span.children.length) continue;
     const all=sentences(span.textContent);
     // Where a translation has other sentence breaks, each of its sentences gets a line.
     const starts=all.length===plan.count ? plan.starts : all.map((_,i)=>i);
     if (starts.length<2) continue;
-    const rows=starts.map((from,i)=>node('span',all.slice(from,starts[i+1]).join(' ')));
-    for (const row of rows) { row.className='line'; row.setAttribute('role','listitem'); }
-    const list=node('span','');
-    list.setAttribute('role','list');
-    list.className=plan.numbered ? 'lines numbered' : 'lines';
-    list.append(...rows.flatMap((row,i)=>i ? [' ',row] : [row]));
-    span.replaceChildren(...(starts[0] ? [all.slice(0,starts[0]).join(' ')+' '] : []),list);
+    show(span,all.slice(0,starts[0]).join(' '),starts.map((from,i)=>all.slice(from,starts[i+1]).join(' ')),plan.numbered);
   }
 }
 function showCourse() {
@@ -399,11 +409,11 @@ function showCourse() {
   const info=supplements[section];
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course.querySelector('[data-plate]');
-  const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own && !info.license ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
   el('licence').hidden=!!info && !info.license && !info.own;
-  el('licence').href=info?.own ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
-  el('licence').textContent=info?.own ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
+  el('licence').href=info?.own && !info.license ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+  el('licence').textContent=info?.own && !info.license ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
   el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
@@ -586,7 +596,8 @@ function drawCards() {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
     if (el('colour').value && colourOf(item.id) !== el('colour').value) continue;
-    if (el('kit').value && !sets[item.id]?.includes(el('kit').value)) continue;
+    const fitting=item.profiles.find(p=>sets[p.id]?.includes(el('kit').value));
+    if (el('kit').value && !fitting) continue;
     if (el('local').checked && !hasPictures(item.id)) continue;
     const words = [item.group,item.author,...item.profiles.flatMap(p=>
       [p.name,profileName(p),...(variants[p.id]?.name || []),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
@@ -612,7 +623,8 @@ function drawCards() {
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
-      version = item.id;
+      // With a set chosen, open the version that set can build.
+      version = (fitting || profile).id;
       options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
       view(true);
       selectTab(el('buildTab'));
@@ -663,9 +675,9 @@ function showVersions() {
     const {name,about}=variants[p.id], button=node('button','');
     button.dataset.version=p.id;
     button.setAttribute('aria-pressed',String(p.id===version));
-    if (p.guide) button.append(cataloguePicture(p.guide));
+    if (profiles.some(p=>p.guide)) button.append(cataloguePicture(p.guide || selected.id));
     button.append(node('b',name[locale]),node('span',about?.[locale] || ''),
-      node('small',[p.id===version && '✓ '+t('variantNow'),p.kit].filter(Boolean).join(' · ')));
+      node('small',[p.id===version && '✓ '+t('variantNow'),p.kit!=='EV3' && p.kit].filter(Boolean).join(' · ')));
     button.onclick=()=>{
       version=p.id;
       show();
@@ -676,7 +688,7 @@ function showVersions() {
   }));
 }
 function introduction(id) {
-  const {summary,projects,use=[]}=introductions[id];
+  const {summary,projects}=introductions[id], use=(introductions[guide] || introductions[id]).use || [];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
@@ -765,11 +777,12 @@ function show() {
   section = p.guide || el('module').value;
   el('module').hidden = !selected.modules || !!p.guide;
   showVersions();
-  el('title').textContent = profileName(p);
+  el('title').textContent = p.guide ? profileName(selected.profiles[0])+' · '+variants[p.id].name[locale] : profileName(p);
+  if (selected.profiles.some(p=>p.guide)) el('portrait').replaceChildren(cataloguePicture(guide));
   introduction(selected.id);
   sure();
   el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,selected.own?'':p.id].filter(Boolean))].join(' · ');
-  el('link').href = guides.get(section) || '#';
+  el('link').href = guides.get(section) || guides.get(selected.id) || '#';
   document.querySelector('.source').hidden=!!selected.own;
   document.querySelector('#detail article').hidden=!!selected.own && !Object.keys(p.ports).length;
   el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');

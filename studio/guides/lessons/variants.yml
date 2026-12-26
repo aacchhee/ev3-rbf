@@ -48,3 +48,9 @@ mindcub3r:
   name: ["Standard", "Standard", "Обычная", "Standard"]
 mindcub3r-white:
   name: ["White", "Hvit", "Белая", "Weiß"]
+simple-sugo:
+  name: ["The author's robot", "Forfatterens robot", "Робот автора", "Der Roboter des Autors"]
+  about: ["Needs a second colour sensor and a yellow wheel rim that no EV3 set has.", "Trenger en ekstra fargesensor og en gul felg som ikke finnes i noe EV3-sett.", "Нужны второй датчик цвета и жёлтый обод, которого нет ни в одном наборе EV3.", "Braucht einen zweiten Farbsensor und eine gelbe Felge, die in keinem EV3-Set liegt."]
+simple-sugo-standard:
+  name: ["Standard parts", "Vanlige deler", "Обычные детали", "Standardteile"]
+  about: ["One core set is enough. The steel ball replaces the roller at the back.", "Ett grunnsett er nok. Stålkulen erstatter rullen bak.", "Хватит одного базового набора. Сзади вместо ролика стоит стальной шарик.", "Ein Basis-Set reicht. Die Stahlkugel ersetzt die Rolle hinten."]

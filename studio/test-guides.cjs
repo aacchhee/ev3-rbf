@@ -32,20 +32,25 @@ async function checkReports(book) {
   await book.locator('#list').click();
   const link=async ()=>new URL(await book.locator('#reportOpen').getAttribute('href')).searchParams;
   for (const id of own) {
-    await book.locator('[data-id="'+id+'"]').click();
     const model=require('./guides/own/'+id+'/model.json'), steps=book.locator('#stepNumber');
+    await book.locator('[data-id="'+(model.variantOf || id)+'"]').click();
+    if (model.variantOf) {
+      await book.locator('#variantsTab').click();
+      await book.locator('[data-version="'+id+'"]').click();
+    }
     assert.equal(await steps.locator('option').count(),model.steps.length,id);
     // A redrawn LEGO robot names its designer and keeps the link to LEGO's guide.
-    assert.equal(await book.locator('.source').isVisible(),!!model.designer);
+    assert.equal(await book.locator('.source').isVisible(),!!(model.designer || model.variantOf));
     if (model.designer) assert.ok((await book.locator('#credits').textContent()).startsWith(model.designer+' · LEGO · '));
+    else if (model.license) assert.ok((await book.locator('#credits').textContent()).startsWith(model.credit[0]));
     else assert.match(await book.locator('#credits').textContent(),/^Model inspired by Fllcasts .*LDraw\.org/);
-    assert.match(await book.locator('#licence').getAttribute('href'),/^https:\/\/library\.ldraw\.org\//);
+    assert.ok((await book.locator('#licence').getAttribute('href')).startsWith(model.license || 'https://library.ldraw.org/'));
     for (let i=0;i<model.steps.length;i++) {
       await steps.selectOption(String(i));
-      assert.equal(await book.locator('.step:visible span[lang]:visible').textContent(),model.steps[i].text[0]);
-      assert.equal(await book.locator('.drawing').count(),model.steps[i].detail?3:2);
+      assert.equal(await book.locator('.step:visible span[lang]:visible').textContent(),model.steps[i].text[0].replaceAll('\n',' '));
+      assert.equal(await book.locator('.drawing').count(),(model.steps[i].detail?3:2)-(model.boxed?1:0));
       if (model.steps[i].detail>1) assert.equal(await book.locator('#drawings .insets img').count(),model.steps[i].detail);
-      assert.equal(await book.locator('.inventory strong').count(),model.steps[i].parts.split(' ').length);
+      assert.equal(await book.locator('.inventory strong').count(),model.boxed ? 0 : model.steps[i].parts.split(' ').length);
       await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
     }
     assert.deepEqual(await book.locator('#use p').allTextContents(),(model.use||[]).map(text=>text[0]),id);
@@ -96,7 +101,7 @@ module.exports=async book=>{
   assert.equal(await book.locator('#back').isVisible(),false);
   assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
-  assert.equal(await portraits.count(),28+own.length);
+  assert.equal(await portraits.count(),28+own.filter(id=>!require('./guides/own/'+id+'/model.json').variantOf).length);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
   assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
   const pages=require('./guides/card-pages.json');
@@ -148,7 +153,7 @@ module.exports=async book=>{
   });
   const inventory=require('./guides/catalogue.json');
   const active=new Set(require('./guides/subscription-guides.json'));
-  const publicIds=[...new Set(inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own))];
+  const publicIds=[...new Set(inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own.filter(id=>!require('./guides/own/'+id+'/model.json').variantOf)))];
   assert.deepEqual(published.sort(),publicIds.sort());
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
@@ -226,7 +231,7 @@ module.exports=async book=>{
   }
   await checkReports(book);
   await checkLines(book);
-  assert.equal(await book.locator('#guideContent .course').count(),202-(inventory.length-published.length));
+  assert.equal(await book.locator('#guideContent .course').count(),203-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
     await book.locator('[data-id="'+id+'"]').click();
     assert.equal(await book.locator('#workshop').isVisible(),false);

@@ -124,15 +124,20 @@ module.exports = function stage(dist) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
   }
   for (const id of excluded) delete introductions[id];
-  for (const [id,{summary,projects,use,designer}] of Object.entries(own)) {
-    if (designer || own[id].variantOf) continue;
+  for (const [id,{summary,projects,use,designer,variantOf}] of Object.entries(own)) {
+    if (designer) continue;
+    if (variantOf) {
+      assert.ok(use.every(translated),id);
+      introductions[id]={projects:introductions[variantOf].projects,use};
+      continue;
+    }
     assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
     introductions[id]={summary,projects,use};
   }
   const needs=yaml.parse(get('lessons/needs.yml')), variants=yaml.parse(get('lessons/variants.yml'));
   const sets=Object.fromEntries(Object.entries(yaml.parse(get('lessons/sets.yml'))).map(([id,list])=>[id,list.split(' ')]));
   for (const [id,list] of Object.entries(sets))
-    assert.ok(items.some(item=>item.id===id) && list.every(set=>['core','home','two','more'].includes(set)),id);
+    assert.ok(items.some(item=>item.profiles.some(p=>p.id===id)) && list.every(set=>['core','home','two','more'].includes(set)),id);
   const versions=items.filter(item=>item.profiles.length>1).flatMap(item=>item.profiles.map(p=>p.id));
   for (const id of versions) assert.ok(translated(variants[id]?.name) && (!variants[id].about || translated(variants[id].about)),id);
   assert.equal(Object.keys(variants).length,versions.length);

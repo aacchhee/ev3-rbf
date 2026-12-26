@@ -368,7 +368,7 @@ async function checkFirstMobileConnection(browser,root) {
     await page.locator('.nav-link').filter({hasText:'Инструкции'}).waitFor();
     await app.waitForFunction(()=>!busy && language==='ru');
     assert.match(await book.locator('#ideasTab').innerText(),/Проекты/);
-    assert.match(await book.locator('#ideas').innerText(),/восьмёрка/);
+    assert.match(await book.locator('#ideas').innerText(),/восьмёрка/i);
     await book.locator('#buildTab').click();
     assert.match(await book.locator('.step:visible').innerText(),/балки/);
     assert.equal(await book.locator('#stepNumber').inputValue(),reached);

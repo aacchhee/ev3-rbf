@@ -1,0 +1,316 @@
+{
+ "name": "Simple SuGO, standard parts",
+ "variantOf": "simple-sugo",
+ "kit": "45544",
+ "lesson": "simple-sugo",
+ "ports": {
+  "B": "large",
+  "C": "large",
+  "3": "color",
+  "4": "ultrasonic"
+ },
+ "optional": "",
+ "use": [
+  [
+   "This version of Simple SuGO needs only the parts of one LEGO Education EV3 core set (45544).",
+   "Denne versjonen av Simple SuGO trenger bare delene i ett LEGO Education EV3-grunnsett (45544).",
+   "Для этой версии Simple SuGO хватает деталей одного базового набора LEGO Education EV3 (45544).",
+   "Diese Version von Simple SuGO kommt mit den Teilen eines LEGO Education EV3 Basis-Sets (45544) aus."
+  ],
+  [
+   "The author's robot uses A and D. This version uses B (left) and C (right).",
+   "Forfatterens robot bruker A og D. Denne versjonen bruker B (venstre) og C (høyre).",
+   "Робот автора использует порты A и D. В этой версии — B (левый) и C (правый).",
+   "Der Roboter des Autors nutzt A und D. Diese Version nutzt B (links) und C (rechts)."
+  ],
+  [
+   "The distance sensor sits about 10 cm above the floor. It can miss lower objects.",
+   "Avstandssensoren sitter omtrent 10 cm over gulvet. Den kan overse lavere gjenstander.",
+   "Датчик расстояния находится примерно в 10 см над полом. Более низкие предметы он может не заметить.",
+   "Der Abstandssensor sitzt etwa 10 cm über dem Boden. Niedrigere Gegenstände kann er übersehen."
+  ],
+  [
+   "Start slowly. The blue beams under the front are very close to the floor. They may touch it and catch on edges.",
+   "Start sakte. De blå bjelkene foran er svært nær gulvet. De kan komme borti det og hekte seg i kanter.",
+   "Начинайте на малой скорости. Синие балки спереди находятся очень близко к полу. Они могут касаться его и цепляться за края.",
+   "Fahre langsam los. Die blauen Balken vorn sind sehr nah am Boden. Sie können ihn berühren und an Kanten hängen bleiben."
+  ],
+  [
+   "With a second colour sensor from another set you can watch both edges, as the author's robot does. It is an extra, steps 26 to 28.",
+   "Med en ekstra fargesensor fra et annet sett kan du følge med på begge kantene, slik forfatterens robot gjør. Den er valgfri, trinn 26 til 28.",
+   "Со вторым датчиком цвета из другого набора можно следить за обоими краями, как робот автора. Это дополнение, шаги 26–28.",
+   "Mit einem zweiten Farbsensor aus einem anderen Set kannst du beide Ränder überwachen, wie der Roboter des Autors. Das ist ein Zusatz, Schritte 26 bis 28."
+  ]
+ ],
+ "credit": [
+  "After Simple SuGo by Phil Malone, GEARS · © 2020 EV3Lessons.com · Changed to use core set parts · Drawings by Brick Studio with LDraw.org parts",
+  "Etter Simple SuGo av Phil Malone, GEARS · © 2020 EV3Lessons.com · Endret til deler fra grunnsettet · Tegninger fra Brick Studio med deler fra LDraw.org",
+  "По модели Simple SuGo, автор Phil Malone, GEARS · © 2020 EV3Lessons.com · Переделано под детали базового набора · Рисунки Brick Studio с деталями LDraw.org",
+  "Nach Simple SuGo von Phil Malone, GEARS · © 2020 EV3Lessons.com · Für Teile des Basis-Sets geändert · Zeichnungen von Brick Studio mit Teilen von LDraw.org"
+ ],
+ "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+ "boxed": true,
+ "extra": [
+  "Extra: a second colour sensor",
+  "Ekstra: en fargesensor til",
+  "Дополнительно: второй датчик цвета",
+  "Extra: ein zweiter Farbsensor"
+ ],
+ "steps": [
+  {
+   "text": [
+    "Push two long blue pins and one short blue pin into each motor. The short end of the long pins goes into the motor. So does the cross-shaped end of the short pin.\nPress a white L beam onto the pins.",
+    "Skyv to lange blå pinner og én kort blå pinne inn i hver motor. Den korte enden på de lange pinnene skal inn i motoren. Det skal også den kryssformede enden på den korte pinnen.\nTrykk en hvit L-bjelke på pinnene.",
+    "В каждый мотор вставьте два длинных синих штифта и один короткий. Длинные штифты вставляются в мотор коротким концом, а короткий штифт — крестовым концом.\nНаденьте на штифты белую Г-образную балку.",
+    "Stecke in jeden Motor zwei lange blaue Stifte und einen kurzen. Bei den langen Stiften kommt das kurze Ende in den Motor, beim kurzen Stift das kreuzförmige Ende.\nDrücke einen weißen L-Balken auf die Stifte."
+   ],
+   "parts": "95658-15:2 6558-1:4 43093-1:2 32526-15:2"
+  },
+  {
+   "text": [
+    "Press both motors onto the EV3. The long arms of the L beams point forward, the same way as ports 1 to 4.",
+    "Trykk begge motorene på EV3-en. De lange armene på L-bjelkene peker fremover, samme vei som port 1 til 4.",
+    "Прижмите оба мотора к блоку EV3. Длинные плечи Г-образных балок смотрят вперёд, в сторону портов 1–4.",
+    "Drücke beide Motoren an den EV3. Die langen Arme der L-Balken zeigen nach vorn, in Richtung der Anschlüsse 1 bis 4."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Push six black pins into the top of each motor.\nPress two white 15-hole beams across them.",
+    "Skyv seks svarte pinner ned i toppen av hver motor.\nTrykk to hvite bjelker med 15 hull på tvers over dem.",
+    "Вставьте по шесть чёрных штифтов сверху в каждый мотор.\nНаденьте на них поперёк две белые балки на 15 отверстий.",
+    "Stecke oben in jeden Motor sechs schwarze Stifte.\nDrücke zwei weiße 15-Loch-Balken quer darauf."
+   ],
+   "parts": "2780-0:12 32278-15:2"
+  },
+  {
+   "text": [
+    "Build this wheel twice, both the same.\nPut the tyre on the rim.",
+    "Bygg dette hjulet to ganger, begge likt.\nSett dekket på felgen.",
+    "Соберите два одинаковых колеса.\nНаденьте шину на обод.",
+    "Baue dieses Rad zweimal, beide gleich.\nZieh den Reifen auf die Felge."
+   ],
+   "parts": "56908-71:2 41897-0:2"
+  },
+  {
+   "text": [
+    "Look at the cross in the middle of the rim. Leave the two holes in line with the orange line empty.\nPush black pins into the other four holes, and the black axle of length 6 into the cross.",
+    "Se på krysset midt i felgen. La de to hullene på linje med den oransje streken stå tomme.\nSkyv svarte pinner inn i de fire andre hullene og den svarte akselen med lengde 6 inn i krysset.",
+    "Посмотрите на крестовое отверстие в середине обода. Два отверстия на оранжевой линии оставьте пустыми.\nВ остальные четыре вставьте чёрные штифты, а в крестовое — чёрную ось длиной 6.",
+    "Sieh dir das Kreuz in der Mitte der Felge an. Lass die beiden Löcher auf der orangen Linie frei.\nStecke schwarze Stifte in die anderen vier Löcher und die schwarze Achse der Länge 6 in das Kreuz."
+   ],
+   "parts": "2780-0:8 3706-0:2"
+  },
+  {
+   "text": [
+    "Slide the grey disc over the axle and onto the black pins.\nPush two long blue pins through the two free holes.\nDo the same with the second wheel.",
+    "Skyv den grå skiven over akselen og på de svarte pinnene.\nSkyv to lange blå pinner gjennom de to ledige hullene.\nGjør det samme med det andre hjulet.",
+    "Наденьте серый диск на ось и на чёрные штифты.\nПроденьте два длинных синих штифта через два свободных отверстия.\nПовторите со вторым колесом.",
+    "Schiebe die graue Scheibe über die Achse und auf die schwarzen Stifte.\nStecke zwei lange blaue Stifte durch die beiden freien Löcher.\nMach dasselbe mit dem zweiten Rad."
+   ],
+   "parts": "4185b-72:2 6558-1:4"
+  },
+  {
+   "text": [
+    "Check first: the blue pins must be in line with one bar of the cross, as in the picture with the green mark. If not, go back to step 5.\nThen press the wheels onto the red motor hubs.",
+    "Sjekk først: De blå pinnene skal stå på linje med en av armene i krysset, som på bildet med det grønne merket. Hvis ikke, gå tilbake til trinn 5.\nTrykk så hjulene på de røde motornavene.",
+    "Сначала проверьте: синие штифты должны стоять на одной линии с одной из перекладин креста, как на рисунке с зелёной отметкой. Если это не так, вернитесь к шагу 5.\nЗатем наденьте колёса на красные ступицы моторов.",
+    "Prüfe zuerst: Die blauen Stifte müssen auf einer Linie mit einem Balken des Kreuzes liegen, wie im Bild mit dem grünen Zeichen. Wenn nicht, geh zurück zu Schritt 5.\nDrücke dann die Räder auf die roten Motornaben."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Now build the holder for the steel ball on the table. Lay two red L beams with the short arms towards each other.\nThe short blue pins go into the cross-shaped holes.",
+    "Bygg nå holderen til stålkulen på bordet. Legg to røde L-bjelker med de korte armene mot hverandre.\nDe korte blå pinnene skal i de kryssformede hullene.",
+    "Теперь соберите на столе держатель стального шарика. Положите две красные Г-образные балки короткими плечами друг к другу.\nКороткие синие штифты вставляются в крестовые отверстия.",
+    "Baue jetzt auf dem Tisch den Halter für die Stahlkugel. Lege zwei rote L-Balken mit den kurzen Armen zueinander.\nDie kurzen blauen Stifte kommen in die kreuzförmigen Löcher."
+   ],
+   "parts": "32140-4:2 2780-0:4 6558-1:2 43093-1:2"
+  },
+  {
+   "text": [
+    "Press a yellow 3-hole beam onto the blue pins on each side.",
+    "Trykk en gul bjelke med 3 hull på de blå pinnene på hver side.",
+    "С каждой стороны наденьте на синие штифты жёлтую балку на 3 отверстия.",
+    "Drücke auf jeder Seite einen gelben 3-Loch-Balken auf die blauen Stifte."
+   ],
+   "parts": "32523-14:2"
+  },
+  {
+   "text": [
+    "Press the grey 5-hole beam onto the two long blue pins.",
+    "Trykk den grå bjelken med 5 hull på de to lange blå pinnene.",
+    "Наденьте серую балку на 5 отверстий на два длинных синих штифта.",
+    "Drücke den grauen 5-Loch-Balken auf die beiden langen blauen Stifte."
+   ],
+   "parts": "32316-71:1"
+  },
+  {
+   "text": [
+    "Push a black pin into the middle of the grey beam from below.\nPress the ball holder onto it, then snap the steel ball into the holder.\nThe ball must roll freely.",
+    "Skyv en svart pinne inn midt i den grå bjelken nedenfra.\nTrykk kuleholderen på den, og klikk stålkulen inn.\nKulen skal rulle lett.",
+    "Снизу вставьте чёрный штифт в середину серой балки.\nНаденьте на него держатель и защёлкните в нём стальной шарик.\nШарик должен свободно крутиться.",
+    "Stecke von unten einen schwarzen Stift in die Mitte des grauen Balkens.\nDrücke den Kugelhalter darauf und lass die Stahlkugel einrasten.\nDie Kugel muss leicht rollen."
+   ],
+   "parts": "2780-0:1 92911-72:1 99948-494:1"
+  },
+  {
+   "text": [
+    "Turn the robot over.\nPress the holder under the EV3, at the end with ports A to D. The four black pins go into the two inner holes on each side.",
+    "Snu roboten opp ned.\nTrykk holderen fast under EV3-en, i enden med port A til D. De fire svarte pinnene skal i de to innerste hullene på hver side.",
+    "Переверните робота.\nПрижмите держатель снизу к EV3 со стороны портов A–D. Четыре чёрных штифта входят в два внутренних отверстия с каждой стороны.",
+    "Drehe den Roboter um.\nDrücke den Halter unter den EV3, am Ende mit den Anschlüssen A bis D. Die vier schwarzen Stifte kommen auf jeder Seite in die beiden inneren Löcher."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "At the other end, under ports 1 to 4, push black pins into the two outer holes on each side.\nPress the short arms of two white L beams onto them. The long arms point forward.",
+    "I den andre enden, under port 1 til 4, skyver du svarte pinner inn i de to ytterste hullene på hver side.\nTrykk de korte armene på to hvite L-bjelker på dem. De lange armene peker fremover.",
+    "С другой стороны, под портами 1–4, вставьте чёрные штифты в два внешних отверстия с каждой стороны.\nНаденьте на них короткие плечи двух белых Г-образных балок. Длинные плечи смотрят вперёд.",
+    "Stecke am anderen Ende, unter den Anschlüssen 1 bis 4, auf jeder Seite schwarze Stifte in die beiden äußeren Löcher.\nDrücke die kurzen Arme von zwei weißen L-Balken darauf. Die langen Arme zeigen nach vorn."
+   ],
+   "parts": "2780-0:4 32526-15:2"
+  },
+  {
+   "text": [
+    "Build the front bar on the table. Push three black pins into each grey L beam.\nPress the white 15-hole beam onto the front pins with its second and fourth hole from each end.",
+    "Bygg frontbjelken på bordet. Skyv tre svarte pinner inn i hver grå L-bjelke.\nTrykk den hvite bjelken med 15 hull på de fremste pinnene, med det andre og fjerde hullet fra hver ende.",
+    "Соберите переднюю балку на столе. Вставьте по три чёрных штифта в каждую серую Г-образную балку.\nНаденьте белую балку на 15 отверстий на передние штифты вторым и четвёртым отверстиями от каждого конца.",
+    "Baue den Frontbalken auf dem Tisch. Stecke in jeden grauen L-Balken drei schwarze Stifte.\nDrücke den weißen 15-Loch-Balken mit dem zweiten und vierten Loch von jedem Ende auf die vorderen Stifte."
+   ],
+   "parts": "32526-71:2 2780-0:6 32278-15:1"
+  },
+  {
+   "text": [
+    "Turn the front bar over and pin a blue 3-hole beam under each grey beam. They catch the robot when it leans forward.",
+    "Snu frontbjelken og fest en blå bjelke med 3 hull under hver grå bjelke. De støtter roboten når den vipper fremover.",
+    "Переверните переднюю балку и закрепите под каждой серой балкой синюю балку на 3 отверстия. Они поддерживают робота, когда он наклоняется вперёд.",
+    "Drehe den Frontbalken um und befestige unter jedem grauen Balken einen blauen 3-Loch-Balken. Sie stützen den Roboter, wenn er sich nach vorn neigt."
+   ],
+   "parts": "2780-0:4 32523-1:2"
+  },
+  {
+   "text": [
+    "Press the front bar onto the white L beams from below. The two free black pins go into the front holes.",
+    "Trykk frontbjelken på de hvite L-bjelkene nedenfra. De to ledige svarte pinnene skal i de fremste hullene.",
+    "Снизу прижмите переднюю балку к белым Г-образным балкам. Два свободных чёрных штифта входят в крайние передние отверстия.",
+    "Drücke den Frontbalken von unten an die weißen L-Balken. Die beiden freien schwarzen Stifte kommen in die vordersten Löcher."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Turn the robot upright.\nOn the side of port 4, pin a red L beam to the outside of the white beam. The long blue pin goes in front of the black pin. The long arm hangs down.",
+    "Sett roboten på hjulene.\nPå siden ved port 4 fester du en rød L-bjelke utenpå den hvite bjelken. Den lange blå pinnen skal foran den svarte. Den lange armen henger ned.",
+    "Поставьте робота на колёса.\nСо стороны порта 4 закрепите красную Г-образную балку снаружи на белой. Длинный синий штифт стоит впереди чёрного. Длинное плечо смотрит вниз.",
+    "Stelle den Roboter auf die Räder.\nBefestige auf der Seite von Anschluss 4 einen roten L-Balken außen am weißen Balken. Der lange blaue Stift sitzt vor dem schwarzen. Der lange Arm hängt nach unten."
+   ],
+   "parts": "6558-1:1 2780-0:1 32140-4:1"
+  },
+  {
+   "text": [
+    "Push the black pin into the third hole of the red beam from the top, and the short red axle into the cross-shaped hole below it.\nPress on the colour sensor so that it looks at the floor.",
+    "Skyv den svarte pinnen inn i det tredje hullet ovenfra på den røde bjelken, og den korte røde akselen i det kryssformede hullet under.\nTrykk fargesensoren fast slik at den ser ned i gulvet.",
+    "Вставьте чёрный штифт в третье сверху отверстие красной балки, а короткую красную ось — в крестовое отверстие под ним.\nНаденьте датчик цвета так, чтобы он смотрел в пол.",
+    "Stecke den schwarzen Stift in das dritte Loch des roten Balkens von oben und die kurze rote Achse in das kreuzförmige Loch darunter.\nDrücke den Farbsensor so an, dass er auf den Boden schaut."
+   ],
+   "parts": "2780-0:1 32062-4:1 95650-15:1"
+  },
+  {
+   "text": [
+    "Hold the distance sensor upside down.\nPush the grey 3-long axle through one dark grey block, the middle hole of the sensor and the other block.",
+    "Hold avstandssensoren opp ned.\nSkyv den grå akselen med lengde 3 gjennom en mørkegrå kloss, det midterste hullet i sensoren og den andre klossen.",
+    "Держите датчик расстояния вверх ногами.\nПроденьте серую ось длиной 3 через тёмно-серый блок, среднее отверстие датчика и второй блок.",
+    "Halte den Abstandssensor kopfüber.\nSchiebe die graue Achse der Länge 3 durch einen dunkelgrauen Block, das mittlere Loch des Sensors und den anderen Block."
+   ],
+   "parts": "95652-15:1 4519-71:1 42003-72:2"
+  },
+  {
+   "text": [
+    "Push a black pin into the last hole of each block from above.",
+    "Skyv en svart pinne ovenfra inn i det siste hullet på hver kloss.",
+    "Сверху вставьте чёрный штифт в последнее отверстие каждого блока.",
+    "Stecke von oben einen schwarzen Stift in das letzte Loch jedes Blocks."
+   ],
+   "parts": "2780-0:2"
+  },
+  {
+   "text": [
+    "Look at the two white beams on top of the motors.\nPress the sensor under the front one from below. The pins go into the holes on each side of the middle hole. The sensor looks forward.",
+    "Se på de to hvite bjelkene oppå motorene.\nTrykk sensoren fast under den fremste av dem. Pinnene skal i hullene på hver side av det midterste hullet. Sensoren ser fremover.",
+    "Найдите две белые балки сверху на моторах.\nПрижмите датчик снизу к передней из них. Штифты входят в отверстия по обе стороны от среднего. Датчик смотрит вперёд.",
+    "Sieh dir die beiden weißen Balken oben auf den Motoren an.\nDrücke den Sensor von unten an den vorderen. Die Stifte kommen in die Löcher links und rechts vom mittleren Loch. Der Sensor schaut nach vorn."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "At the back, push two long blue pins into each side of the EV3, short end first.",
+    "Bak skyver du to lange blå pinner inn i hver side av EV3-en, med den korte enden først.",
+    "Сзади вставьте с каждой стороны EV3 по два длинных синих штифта коротким концом вперёд.",
+    "Stecke hinten in jede Seite des EV3 zwei lange blaue Stifte, das kurze Ende voran."
+   ],
+   "parts": "6558-1:4"
+  },
+  {
+   "text": [
+    "Connect the motors with the two 35 cm cables: left motor to B, right motor to C, seen from behind.\nLead each cable down between the two grey tabs on the back of the motor, then between the two blue pins on the EV3.",
+    "Koble til motorene med de to kablene på 35 cm: venstre motor til B og høyre motor til C, sett bakfra.\nFør hver kabel ned mellom de to grå festene bak på motoren, og så mellom de to blå pinnene på EV3-en.",
+    "Подключите моторы двумя кабелями длиной 35 см: левый — к порту B, правый — к порту C, если смотреть сзади.\nПроведите каждый кабель вниз между двумя серыми выступами сзади мотора, а затем между двумя синими штифтами на EV3.",
+    "Schließe die Motoren mit den beiden 35-cm-Kabeln an: linker Motor an B, rechter Motor an C, von hinten gesehen.\nFühre jedes Kabel zwischen den beiden grauen Laschen hinten am Motor nach unten und dann zwischen den beiden blauen Stiften am EV3 hindurch."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Lock the cables in place. Press a red 3-hole beam onto the outer ends of the blue pins on each side and leave a gap for the cable.",
+    "Lås kablene på plass. Trykk en rød bjelke med 3 hull på de ytre endene av de blå pinnene på hver side, og la det være plass til kabelen.",
+    "Закрепите кабели. С каждой стороны наденьте на наружные концы синих штифтов красную балку на 3 отверстия, оставив зазор для кабеля.",
+    "Sichere die Kabel. Drücke auf jeder Seite einen roten 3-Loch-Balken auf die äußeren Enden der blauen Stifte und lass Platz für das Kabel."
+   ],
+   "parts": "32523-4:2"
+  },
+  {
+   "text": [
+    "Connect the sensors with 25 cm cables. The colour sensor goes to port 3 and the distance sensor to port 4. The socket of the distance sensor is on its back.\nKeep the cables away from the wheels and the lenses.",
+    "Koble til sensorene med kabler på 25 cm. Fargesensoren skal til port 3 og avstandssensoren til port 4. Kontakten på avstandssensoren er på baksiden.\nHold kablene unna hjulene og linsene.",
+    "Подключите датчики кабелями длиной 25 см. Датчик цвета — к порту 3, датчик расстояния — к порту 4. Разъём датчика расстояния находится сзади.\nКабели не должны касаться колёс и закрывать датчики.",
+    "Schließe die Sensoren mit 25-cm-Kabeln an. Der Farbsensor kommt an Anschluss 3, der Abstandssensor an Anschluss 4. Die Buchse des Abstandssensors ist hinten.\nHalte die Kabel von den Rädern und Linsen fern."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Optional, only if you have a second colour sensor from another set.\nPin a red L beam to the white beam on the side of port 1, as in step 17.",
+    "Valgfritt, bare hvis du har en ekstra fargesensor fra et annet sett.\nFest en rød L-bjelke på den hvite bjelken på siden ved port 1, som i trinn 17.",
+    "По желанию, только если есть второй датчик цвета из другого набора.\nЗакрепите красную Г-образную балку на белой со стороны порта 1, как в шаге 17.",
+    "Optional, nur wenn du einen zweiten Farbsensor aus einem anderen Set hast.\nBefestige auf der Seite von Anschluss 1 einen roten L-Balken am weißen Balken, wie in Schritt 17."
+   ],
+   "parts": "6558-1:1 2780-0:1 32140-4:1",
+   "optional": true
+  },
+  {
+   "text": [
+    "Push in the black pin and the short red axle, then press on the sensor, as in step 18.",
+    "Skyv inn den svarte pinnen og den korte røde akselen, og trykk sensoren fast, som i trinn 18.",
+    "Вставьте чёрный штифт и короткую красную ось, затем наденьте датчик, как в шаге 18.",
+    "Stecke den schwarzen Stift und die kurze rote Achse hinein und drücke dann den Sensor an, wie in Schritt 18."
+   ],
+   "parts": "2780-0:1 32062-4:1 95650-15:1",
+   "optional": true
+  },
+  {
+   "text": [
+    "Connect the second sensor to port 1 with a 25 cm cable.",
+    "Koble den andre sensoren til port 1 med en kabel på 25 cm.",
+    "Подключите второй датчик к порту 1 кабелем длиной 25 см.",
+    "Schließe den zweiten Sensor mit einem 25-cm-Kabel an Anschluss 1 an."
+   ],
+   "parts": "",
+   "optional": true
+  }
+ ]
+}
