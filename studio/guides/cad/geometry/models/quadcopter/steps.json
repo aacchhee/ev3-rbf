@@ -1,13 +1,277 @@
 [
-  {"page":7,"text":["Stack the three grey outer beams. Pin the long white beam and inner grey beam to them.","Legg de tre ytre grå bjelkene sammen. Fest den lange hvite og den indre grå bjelken.","Соедините три серые наружные балки. Добавьте длинную белую и внутреннюю серую балки.","Staple die drei äußeren grauen Balken. Befestige den langen weißen und den inneren grauen Balken."],"eye":[1,-0.85,-0.45]},
-  {"page":9,"text":["Fit the corners and EV3. Join the corners at both ends with grey beams.","Sett på hjørnene og EV3. Forbind hjørnene i begge ender med grå bjelker.","Установите уголки и EV3. Соедините уголки серыми балками с обоих торцов.","Setze die Eckstücke und den EV3 ein. Verbinde die Ecken an beiden Enden mit grauen Balken."],"eye":[-1,-1.25,-0.55]},
-  {"page":15,"text":["Make a mirrored side rail and close the frame.","Lag en speilvendt side og lukk rammen.","Соберите вторую сторону зеркально и замкните раму.","Baue die zweite Seite spiegelverkehrt und schließe den Rahmen."],"eye":[-1,-1.25,-0.55]},
-  {"page":23,"text":["Pin a frame to the large motor. Add the red bracket, hub axle, first upright and two black guides.","Fest en ramme til den store motoren. Monter den røde vinkelen, navakslingen, første stolpe og to svarte føringer.","Закрепите раму на большом моторе. Добавьте красный уголок, ось ступицы, стойку и две чёрные направляющие.","Befestige einen Rahmen am großen Motor. Montiere den roten Winkel, die Nabenachse, den ersten Pfosten und zwei schwarze Führungen."],"eye":[0.76,-0.45,-1]},
-  {"page":30,"text":["Fit the vertical axle with opposing blades, both knob gears, the second upright and the three spur gears. Mount the arm.","Monter loddrett aksling med motsatte blader, begge knastdrevene, den andre stolpen og de tre tannhjulene. Fest armen.","Установите вертикальную ось с противоположными лопастями, две кулачковые шестерни, вторую стойку и три зубчатых колеса. Закрепите луч.","Setze die senkrechte Achse mit gegenläufig ausgerichteten Blättern, beide Knopfräder, den zweiten Pfosten und die drei Zahnräder ein. Montiere den Arm."],"eye":[0.76,-0.45,-1]},
-  {"page":31,"text":["Build arm 2 from another large motor. Repeat the frame, upright, gear and blade assembly, then attach it as shown.","Bygg arm 2 med en ny stor motor. Gjenta rammen, stolpene, tannhjulene og bladene. Fest armen som vist.","Соберите луч 2 с ещё одним большим мотором. Повторите сборку рамы, стоек, шестерён и лопастей. Установите луч по рисунку.","Baue Arm 2 mit einem weiteren großen Motor. Wiederhole Rahmen, Pfosten, Zahnräder und Blätter. Montiere den Arm wie gezeigt."],"eye":[-0.83,-0.82,-1]},
-  {"page":32,"text":["Build arm 3 from another large motor. Repeat the frame, upright, gear and blade assembly, then attach it as shown.","Bygg arm 3 med en ny stor motor. Gjenta rammen, stolpene, tannhjulene og bladene. Fest armen som vist.","Соберите луч 3 с ещё одним большим мотором. Повторите сборку рамы, стоек, шестерён и лопастей. Установите луч по рисунку.","Baue Arm 3 mit einem weiteren großen Motor. Wiederhole Rahmen, Pfosten, Zahnräder und Blätter. Montiere den Arm wie gezeigt."],"eye":[-0.83,-0.82,1]},
-  {"page":33,"text":["Build arm 4 from another large motor. Repeat the frame, upright, gear and blade assembly, then attach it as shown.","Bygg arm 4 med en ny stor motor. Gjenta rammen, stolpene, tannhjulene og bladene. Fest armen som vist.","Соберите луч 4 с ещё одним большим мотором. Повторите сборку рамы, стоек, шестерён и лопастей. Установите луч по рисунку.","Baue Arm 4 mit einem weiteren großen Motor. Wiederhole Rahmen, Pfosten, Zahnräder und Blätter. Montiere den Arm wie gezeigt."],"eye":[0.83,-0.82,1]},
-  {"page":35,"text":["Insert four black pins and fit the two red beams with their connectors in the middle.","Sett inn fire svarte pinner og monter de to røde bjelkene med koblingene i midten.","Вставьте четыре чёрных штифта и установите две красные балки с соединителями в центре.","Stecke vier schwarze Stifte ein und setze die beiden roten Balken mit ihren Verbindern in die Mitte."],"eye":[-1,-1.25,-0.55]},
-  {"page":36,"text":["Press the long frame onto the pins and add four red stop pins.","Trykk den lange rammen på pinnene og sett inn fire røde stopppinner.","Наденьте длинную раму на штифты и вставьте четыре красных штифта с упором.","Drücke den langen Rahmen auf die Stifte und setze vier rote Stifte mit Anschlag ein."],"eye":[-1,-1.25,-0.55]},
-  {"page":42,"text":["Fit the two short beams to the gyro. Add the red braces and clip the brackets to the frame. Leave the display model unpowered.","Fest de to korte bjelkene til gyrosensoren. Legg til de røde støttene og fest brakettene til rammen. La utstillingsmodellen være avslått.","Закрепите на гиродатчике две короткие балки. Добавьте красные опоры и установите узел на раму. Не включайте демонстрационную модель.","Befestige die beiden kurzen Balken am Gyrosensor. Füge die roten Streben hinzu und stecke die Halter auf den Rahmen. Lass das Schaustück ausgeschaltet."],"eye":[-1,-1.25,-0.55]}
+  {
+    "page": 4,
+    "eye": [
+      1,
+      -0.85,
+      -0.45
+    ],
+    "text": [
+      "Centre the grey 9L, 11L and 13L beams in a stepped stack, shortest outside. Put the long blue pins through the 11L at one hole in from both ends. Insert the next pair through its end holes from the other side.",
+      "Legg de grå bjelkene på 9L, 11L og 13L sentrert oppå hverandre som en trapp, med den korteste ytterst. Før de lange blå pinnene gjennom det nest ytterste hullet i hver ende av 11L-bjelken. Sett det neste paret i endehullene fra motsatt side.",
+      "Сложите серые балки 9L, 11L и 13L ступенькой, совместив середины. Самая короткая балка должна быть снаружи. Вставьте длинные синие штифты во вторые отверстия от обоих концов балки 11L. Следующую пару вставьте в крайние отверстия с другой стороны.",
+      "Lege die grauen Balken mit 9L, 11L und 13L mittig und stufenförmig übereinander. Der kürzeste liegt außen. Stecke die langen blauen Stifte an beiden Enden des 11L-Balkens jeweils durch das zweite Loch. Stecke das nächste Paar von der anderen Seite durch die äußersten Löcher."
+    ]
+  },
+  {
+    "page": 6,
+    "eye": [
+      1,
+      -0.66,
+      -0.38
+    ],
+    "text": [
+      "Add the white 15L with black pins at each end and in the middle. Fit the inner grey 9L. Leave blue pins at its ends and black pins in holes 3 and 7 pointing inwards.",
+      "Sett på den hvite 15L-bjelken med svarte pinner i begge ender og på midten. Fest den grå 9L-bjelken på innsiden. La blå pinner i endehullene og svarte pinner i hull 3 og 7 peke innover.",
+      "Добавьте белую балку 15L с чёрными штифтами на концах и в центре. С внутренней стороны установите серую балку 9L. Направьте внутрь синие штифты на её концах и чёрные штифты в отверстиях 3 и 7.",
+      "Setze den weißen 15L-Balken mit schwarzen Stiften an beiden Enden und in der Mitte auf. Bringe innen den grauen 9L-Balken an. Die blauen Stifte an seinen Enden und die schwarzen Stifte in Loch 3 und 7 zeigen nach innen."
+    ]
+  },
+  {
+    "page": 9,
+    "eye": [
+      -1,
+      -1.25,
+      -0.55
+    ],
+    "text": [
+      "Fit the first two corners flat. Put each end pin of the white beam through the middle of a corner leg. One integral peg projects past the beam. Fit the EV3 screen up, then add both 13L end rails and the other two corners.",
+      "Legg de to første vinkelstykkene flatt. Før hver endepinne på den hvite bjelken gjennom midten av en av vinkelstykkets armer. Én fast tapp stikker ut forbi bjelken. Sett inn EV3-klossen med skjermen opp. Fest så begge 13L-endebjelkene og de to siste vinkelstykkene.",
+      "Установите первые два уголка плашмя. Пропустите каждый крайний штифт белой балки через середину одного из плеч уголка. Один встроенный выступ выходит за край балки. Установите блок EV3 экраном вверх, затем добавьте обе торцевые балки 13L и оставшиеся два уголка.",
+      "Lege die ersten beiden Winkel flach hin. Führe die Stifte an den Enden des weißen Balkens jeweils durch die Mitte eines Winkelschenkels. Ein fest angeformter Zapfen ragt über den Balken hinaus. Setze den EV3-Stein mit dem Display nach oben ein. Ergänze beide 13L-Endstreben und die beiden übrigen Winkel."
+    ]
+  },
+  {
+    "page": 15,
+    "eye": [
+      -1,
+      -1.25,
+      -0.55
+    ],
+    "text": [
+      "Build a mirror of the first rail from loose parts. Press it onto the exposed corner pegs and brick sockets.",
+      "Bygg en speilvendt utgave av den første sideskinnen av løse deler. Trykk den fast på de synlige hjørnetappene og inn i festehullene på EV3-klossen.",
+      "Соберите из отдельных деталей зеркальную копию первой боковины. Наденьте её на выступающие штифты уголков и закрепите в отверстиях блока EV3.",
+      "Baue die erste Seitenstrebe aus losen Teilen spiegelverkehrt nach. Drücke sie auf die freien Eckzapfen und in die Befestigungslöcher des EV3-Steins."
+    ]
+  },
+  {
+    "page": 17,
+    "eye": [
+      -0.85,
+      -0.54,
+      0.82
+    ],
+    "first": 5,
+    "text": [
+      "Start a separate arm. Fit four black pins around the motor socket. Seat a 5 × 7 frame on the upper pair and leave the lower pair free.",
+      "Bygg en arm for seg. Sett fire svarte pinner rundt motorkontakten. Fest en ramme på 5 × 7 på det øverste paret og la det nederste paret være fritt.",
+      "Соберите луч отдельно. Вставьте четыре чёрных штифта вокруг разъёма мотора. Наденьте раму 5 × 7 на верхнюю пару и оставьте нижнюю пару свободной.",
+      "Baue einen Arm separat. Stecke vier schwarze Stifte rund um die Motorbuchse ein. Setze einen 5 × 7-Rahmen auf das obere Paar. Lass das untere Paar frei."
+    ]
+  },
+  {
+    "page": 20,
+    "eye": [
+      1,
+      -0.58,
+      -0.6
+    ],
+    "first": 5,
+    "text": [
+      "Fit a red 2L axle and a black pin above the hub. Press the red elbow onto them. Add the next two pins and pass a black 6L axle through the hub, leaving more length on the gear side.",
+      "Sett en rød 2L-aksel og en svart pinne over navet. Trykk det røde vinkelstykket på dem. Sett inn de neste to pinnene og før en svart 6L-aksel gjennom navet. La den lengste enden stikke ut på tannhjulsiden.",
+      "Над ступицей вставьте красную ось 2L и чёрный штифт. Наденьте на них красный уголок. Добавьте ещё два штифта и проденьте чёрную ось 6L через ступицу так, чтобы со стороны шестерни она выступала сильнее.",
+      "Setze über der Nabe eine rote 2L-Achse und einen schwarzen Stift ein. Drücke den roten Winkel darauf. Setze die nächsten beiden Stifte ein und schiebe eine schwarze 6L-Achse durch die Nabe. Lass sie auf der Zahnradseite weiter herausragen."
+    ]
+  },
+  {
+    "page": 23,
+    "eye": [
+      -1,
+      -0.46,
+      -0.45
+    ],
+    "first": 5,
+    "text": [
+      "Fit the first 9L upright, hub axle through hole 8 from the top. Use blue axle pins in holes 1 and 2 to hold the two black guides. Fit the opposite blue pair with round ends out.",
+      "Fest den første loddrette 9L-bjelken med navakselen gjennom hull 8 regnet ovenfra. Bruk blå akselpinner i hull 1 og 2 til å feste de to svarte føringene. Sett inn det andre blå paret på motsatt side med de runde endene ut.",
+      "Установите первую вертикальную балку 9L, пропустив ось ступицы через восьмое отверстие сверху. Синими штифтами с полуосью в отверстиях 1 и 2 закрепите две чёрные направляющие. С противоположной стороны вставьте вторую синюю пару круглыми концами наружу.",
+      "Befestige die erste senkrechte 9L-Strebe. Führe die Nabenachse durch Loch 8 von oben. Halte die beiden schwarzen Führungen mit blauen Achsstiften in Loch 1 und 2 fest. Setze das gegenüberliegende blaue Paar mit den runden Enden nach außen ein."
+    ]
+  },
+  {
+    "page": 25,
+    "eye": [
+      1,
+      -0.78,
+      -0.64
+    ],
+    "first": 5,
+    "text": [
+      "Fit the knob gear below the guides on a grey 5L axle. Slide it up through both guides. Add the bent blades facing opposite ways, one above the other.",
+      "Sett knasthjulet på en grå 5L-aksel under føringene. Skyv akselen opp gjennom begge føringene. Monter de bøyde bladene over hverandre slik at de peker i motsatte retninger.",
+      "Установите кулачковое колесо на серую ось 5L под направляющими. Продвиньте ось вверх через обе направляющие. Установите изогнутые лопасти одну над другой, направив их в разные стороны.",
+      "Setze das Knopfrad unterhalb der Führungen auf eine graue 5L-Achse. Schiebe die Achse nach oben durch beide Führungen. Montiere die gebogenen Blätter übereinander, sodass sie in entgegengesetzte Richtungen zeigen."
+    ]
+  },
+  {
+    "page": 26,
+    "eye": [
+      1,
+      -0.75,
+      -0.42
+    ],
+    "first": 5,
+    "text": [
+      "Fit the other knob gear to the 3L axle. Hold its knobs between the first gear’s knobs while closing the side.",
+      "Sett det andre knasthjulet på 3L-akselen. Hold knastene mellom knastene på det første hjulet mens du lukker siden.",
+      "Наденьте второе кулачковое колесо на ось 3L. Закрывая боковину, удерживайте его кулачки между кулачками первого колеса.",
+      "Setze das zweite Knopfrad auf die 3L-Achse. Halte seine Noppen zwischen denen des ersten Rades, während du die Seite schließt."
+    ]
+  },
+  {
+    "page": 28,
+    "eye": [
+      1,
+      -0.42,
+      -0.4
+    ],
+    "first": 5,
+    "text": [
+      "Thread the 3L and 6L shafts through holes 4 and 8 in the second upright. Press holes 1 and 2 onto the blue pins. Put the tan pin into hole 5 with its axle end out.",
+      "Før 3L- og 6L-akslene gjennom henholdsvis hull 4 og 8 i den andre loddrette bjelken. Trykk hull 1 og 2 på de blå pinnene. Sett den beige pinnen i hull 5 med akselenden ut.",
+      "Проденьте валы 3L и 6L через отверстия 4 и 8 второй вертикальной балки соответственно. Наденьте балку отверстиями 1 и 2 на синие штифты. Вставьте бежевый штифт в отверстие 5 концом с полуосью наружу.",
+      "Schiebe die 3L-Welle durch Loch 4 und die 6L-Welle durch Loch 8 der zweiten senkrechten Strebe. Drücke Loch 1 und 2 auf die blauen Stifte. Setze den beigefarbenen Stift mit dem Achsende nach außen in Loch 5."
+    ]
+  },
+  {
+    "page": 29,
+    "eye": [
+      1,
+      -0.35,
+      -0.35
+    ],
+    "first": 5,
+    "text": [
+      "Seat the 8-tooth gears on the short shaft and tan pin, then the 40-tooth gear on the hub shaft. Keep all three on the outside in one plane. Mount the arm on the numbered-port end, socket inwards.",
+      "Sett tannhjulene med 8 tenner på den korte akselen og den beige pinnen. Sett så tannhjulet med 40 tenner på navakselen. Alle tre skal ligge i samme plan på utsiden. Fest armen ved de nummererte portene med kontakten vendt innover.",
+      "Наденьте шестерни с 8 зубьями на короткий вал и бежевый штифт, затем шестерню с 40 зубьями на вал ступицы. Все три должны находиться снаружи в одной плоскости. Закрепите луч со стороны пронумерованных портов разъёмом внутрь.",
+      "Setze die Zahnräder mit 8 Zähnen auf die kurze Welle und den beigefarbenen Stift, dann das Zahnrad mit 40 Zähnen auf die Nabenwelle. Alle drei liegen außen in einer Ebene. Befestige den Arm am Ende mit den nummerierten Anschlüssen. Die Buchse zeigt nach innen."
+    ]
+  },
+  {
+    "page": 31,
+    "eye": [
+      -0.83,
+      -0.82,
+      -1
+    ],
+    "text": [
+      "Repeat stages 5–11 from loose parts. Turn the whole arm a quarter turn and fit its lower pair of pins to the side rail. Keep the large gear on the same local side.",
+      "Gjenta trinn 5–11 med løse deler. Drei hele armen en kvart omdreining og fest det nederste pinneparet i sideskinnen. Det store tannhjulet skal sitte på samme side av armen som før.",
+      "Повторите шаги 5–11 с отдельными деталями. Поверните весь луч на четверть оборота и закрепите нижнюю пару штифтов в боковине. Большая шестерня должна оставаться на той же стороне самого луча.",
+      "Wiederhole die Schritte 5–11 mit losen Teilen. Drehe den ganzen Arm um eine Vierteldrehung und befestige sein unteres Stiftpaar an der Seitenstrebe. Das große Zahnrad bleibt auf derselben Seite des Arms."
+    ]
+  },
+  {
+    "page": 32,
+    "eye": [
+      -0.83,
+      -0.82,
+      1
+    ],
+    "text": [
+      "Build the third arm as in stages 5–11. Point its socket towards ports A–D. Keep the centre ends of both opposing frames accessible for the locks.",
+      "Bygg den tredje armen som i trinn 5–11. Vend kontakten mot portene A–D. La det være plass til låsene ved de innerste endene av begge rammene som står mot hverandre.",
+      "Соберите третий луч по шагам 5–11. Направьте его разъём к портам A–D. Оставьте доступ к внутренним концам обеих противоположных рам для установки фиксаторов.",
+      "Baue den dritten Arm wie in den Schritten 5–11. Richte die Buchse zu den Anschlüssen A–D aus. Lass die inneren Enden der beiden gegenüberliegenden Rahmen für die Verriegelungen zugänglich."
+    ]
+  },
+  {
+    "page": 33,
+    "eye": [
+      0.83,
+      -0.82,
+      1
+    ],
+    "text": [
+      "Build the fourth arm as in stages 5–11. Fit it opposite the second, with the hub pointing out and shaft upright.",
+      "Bygg den fjerde armen som i trinn 5–11. Fest den rett overfor den andre med navet vendt utover og akselen loddrett.",
+      "Соберите четвёртый луч по шагам 5–11. Установите его напротив второго так, чтобы ступица смотрела наружу, а вал стоял вертикально.",
+      "Baue den vierten Arm wie in den Schritten 5–11. Befestige ihn gegenüber dem zweiten Arm. Die Nabe zeigt nach außen und die Welle steht senkrecht."
+    ]
+  },
+  {
+    "page": 35,
+    "eye": [
+      0.25,
+      -1,
+      0.5
+    ],
+    "first": 15,
+    "text": [
+      "Press a red 3L beam onto one pair of pegs on each grey block. Slide the other pegs into the two end-arm frames from inside. If necessary, seat the locks on those frames before closing the arms.",
+      "Trykk en rød 3L-bjelke på ett par tapper på hver grå kloss. Skyv de andre tappene inn i rammene til de to endearmene fra innsiden. Fest om nødvendig låsene på disse rammene før du lukker armene.",
+      "На одну пару выступов каждого серого блока наденьте красную балку 3L. Остальные выступы вставьте изнутри в рамы двух торцевых лучей. При необходимости установите фиксаторы на эти рамы до закрытия лучей.",
+      "Drücke auf jedes graue Bauteil einen roten 3L-Balken über ein Zapfenpaar. Schiebe die übrigen Zapfen von innen in die Rahmen der beiden Arme an den Stirnseiten. Befestige die Verriegelungen bei Bedarf an diesen Rahmen, bevor du die Arme schließt."
+    ]
+  },
+  {
+    "page": 34,
+    "eye": [
+      -1,
+      -1.25,
+      -0.55
+    ],
+    "text": [
+      "Fit four black pins upright in the inner corner holes of the side-arm frames. Check that the red beams lie parallel and the grey blocks have two open holes facing up.",
+      "Sett fire svarte pinner loddrett i de innerste hjørnehullene i rammene på sidearmene. Sjekk at de røde bjelkene er parallelle og at to ledige hull i hver grå kloss vender opp.",
+      "Вставьте четыре чёрных штифта вертикально во внутренние угловые отверстия рам боковых лучей. Проверьте, что красные балки параллельны, а у каждого серого блока два свободных отверстия направлены вверх.",
+      "Stecke vier schwarze Stifte senkrecht in die inneren Ecklöcher der Rahmen an den Seitenarmen. Prüfe, ob die roten Balken parallel liegen und an jedem grauen Block zwei freie Löcher nach oben zeigen."
+    ]
+  },
+  {
+    "page": 36,
+    "eye": [
+      -1,
+      -1.25,
+      -0.55
+    ],
+    "text": [
+      "Press the 5 × 11 frame down over all four black pins. Lock it to the grey blocks with four red stop pins, heads up.",
+      "Trykk rammen på 5 × 11 ned på alle fire svarte pinner. Lås den til de grå klossene med fire røde pinner med stopp. Hodene skal vende opp.",
+      "Наденьте раму 5 × 11 сверху на все четыре чёрных штифта. Закрепите её на серых блоках четырьмя красными штифтами с упором головками вверх.",
+      "Drücke den 5 × 11-Rahmen von oben auf alle vier schwarzen Stifte. Befestige ihn mit vier roten Stiften mit Anschlag an den grauen Blöcken. Die Köpfe zeigen nach oben."
+    ]
+  },
+  {
+    "page": 40,
+    "eye": [
+      1,
+      -0.67,
+      -0.4
+    ],
+    "first": 18,
+    "text": [
+      "Work separately. Use two long blue pins to fit a grey 5L beam on each side of the gyro. Count from the cable socket and put short black pins in holes 1 and 3 on both sides.",
+      "Bygg denne delen for seg. Bruk to lange blå pinner til å feste en grå 5L-bjelke på hver side av gyrosensoren. Tell fra kabelkontakten og sett korte svarte pinner i hull 1 og 3 på begge sider.",
+      "Соберите этот узел отдельно. Двумя длинными синими штифтами закрепите по серой балке 5L с обеих сторон гиродатчика. Считая от кабельного разъёма, вставьте короткие чёрные штифты в отверстия 1 и 3 с обеих сторон.",
+      "Baue diese Einheit separat. Befestige mit zwei langen blauen Stiften je einen grauen 5L-Balken auf jeder Seite des Gyrosensors. Zähle von der Kabelbuchse aus und stecke auf beiden Seiten kurze schwarze Stifte in Loch 1 und 3."
+    ]
+  },
+  {
+    "page": 42,
+    "eye": [
+      -1,
+      -1.25,
+      -0.55
+    ],
+    "text": [
+      "Fit a grey four-peg block on each side. Put red 3L beams on the upper pegs. Seat the lower pegs in the frame above the display, gyro socket towards the centre. Leave the aircraft unpowered.",
+      "Fest en grå kloss med fire tapper på hver side. Sett røde 3L-bjelker på de øvre tappene. Fest de nedre tappene i rammen over skjermen med kontakten på gyrosensoren vendt mot midten. La strømmen til modellen være av.",
+      "Закрепите с каждой стороны по серому блоку с четырьмя выступами. На верхние выступы наденьте красные балки 3L. Вставьте нижние выступы в раму над экраном разъёмом гиродатчика к центру. Не включайте питание квадрокоптера.",
+      "Befestige auf jeder Seite einen grauen Block mit vier Zapfen. Setze rote 3L-Balken auf die oberen Zapfen. Drücke die unteren Zapfen in den Rahmen über dem Display. Die Buchse des Gyrosensors zeigt zur Mitte. Lass die Stromversorgung des Quadcopters ausgeschaltet."
+    ]
+  }
 ]

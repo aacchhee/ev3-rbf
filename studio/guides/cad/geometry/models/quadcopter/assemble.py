@@ -66,6 +66,8 @@ def rail(s):
     for t in (-1, 1):
         part(6558, blue, s*160, 20, t*80, 'xyz' if s == 1 else 'XyZ')
         part(6558, blue, s*140, 20, t*100, 'XyZ' if s == 1 else 'xyz')
+    if s == -1:
+        stage(6, 'Add the white beam, then the inner 9L.', [1,-.66,-.38])
     part(32278, white, s*120, 20, 0, 'yXz')
     for z in (-140, 0, 140):
         part(2780, black, s*110, 20, z)
@@ -75,33 +77,37 @@ def rail(s):
         part(6558, blue, s*100, 20, t*80, 'XyZ' if s == 1 else 'xyz')
 
 
-stage(7, 'Make the first layered rail.', [1, -.85, -.45])
+stage(4, 'Make the first layered rail.', [1, -.85, -.45])
 rail(-1)
 stage(9, 'Corners, EV3 and end beams.', deck)
 # The short pins at Z = +/-40 fit only the top row of EV3 side holes.
 part(95646, white, 0, 20, 0)
 for t in (-1, 1):
-    part(32525, grey, 0, 20, t*160, 'yzx')
+    part(41239, grey, 0, 20, t*180, 'yzx')
     for s in (-1, 1):
         axes = {(1, 1): 'YzX', (-1, 1): 'yzx', (1, -1): 'yZX', (-1, -1): 'YZx'}
-        part(55615, grey, s*100, 20, t*140, axes[s, t])
+        part(55615, grey, s*100, 20, t*160, axes[s, t])
 stage(15, 'Make the opposite rail and close the centre.', deck)
 rail(1)
 
 
-def drive():
+def drive(detail=False):
     p = arm_part
     p(95658, white, 0, 0, 0)
     for x in (-20, 20):
         for y in (-20, -100):
             p(2780, black, x, y, -210, 'Zyx')
     p(64179, grey, 0, -100, -280)
+    if detail:
+        stage(20, 'Fit the red bracket, its pins and the hub axle.', [1,-.58,-.6])
     p(32062, red, 10, -60, -60)
     p(2780, black, 10, -60, -40)
     p(32140, red, 20, -60, -60, 'Yxz')
     for y in (-60, -80):
         p(2780, black, 30, y, 0)
     p(3706, black, -10, 0, 0)
+    if detail:
+        stage(23, 'Fit one upright and the two guides.', [-1,-.46,-.45])
     # On page 29 the hub runs through the second hole from the bottom.
     p(40490, grey, 40, -60, 0, 'zxy')
     for y in (-120, -140):
@@ -110,41 +116,49 @@ def drive():
         p(43093, blue, -30, y, 0)
 
 
-def rotor():
+def rotor(detail=False):
     p = arm_part
     p(32073, grey, 0, -140, 0, 'yXz')
     p(32072, black, 0, -100, 0, 'xZy')
     p(32271, black, 0, -160, 0, 'Zyx')
     p(32271, black, 0, -180, 0, 'zyX')
+    if detail:
+        stage(26, 'Install the sideways knob gear before the second upright.', [1,-.75,-.42])
     p(4519, grey, -40, -80, 0, tilt('xyz', 45))
     p(32072, black, -20, -80, 0, tilt('Zyx', 45))
+    if detail:
+        stage(28, 'Close the bearing and add the idler pin.', [1,-.42,-.4])
     p(40490, grey, -40, -60, 0, 'zxy')
     # Turn the idler half a tooth relative to the adjacent spur gears.
     p(3749, tan, -50, -60, 0, tilt('XyZ', 22.5))
+    if detail:
+        stage(29, 'Mesh the three spur gears outside the bearing.', [1,-.35,-.35])
     p(3647, dark, -60, -60, 0, tilt('Zyx', 22.5))
     p(3647, dark, -60, -80, 0, tilt('Zyx', 45))
     p(3649, grey, -60, 0, 0, 'Zyx')
 
 
-origin, rotation = (0, 40, -380), 'XyZ'
-stage(23, 'Build the first motor, bracket and axle guides.', front)
-drive()
-stage(30, 'Rotor, second upright, gears and mounting.', front)
-rotor()
+origin, rotation = (0, 40, -400), 'XyZ'
+stage(17, 'Seat four pins around the socket and fit the motor frame.', [-.85,-.54,.82])
+drive(detail=True)
+stage(25, 'Fit the vertical shaft and the opposed blades.', [1,-.78,-.64])
+rotor(detail=True)
 for page, origin, rotation, eye in (
         (31, (-400, 40, 0), 'zyX', [-.83, -.82, -1]),
-        (32, (0, 40, 380), 'xyz', [-.83, -.82, 1]),
+        (32, (0, 40, 400), 'xyz', [-.83, -.82, 1]),
         (33, (400, 40, 0), 'Zyx', [.83, -.82, 1])):
     stage(page, 'Repeat the entire motor and rotor unit.', eye)
     drive()
     rotor()
 
-stage(35, 'Lock the central opening.', deck)
+stage(35, 'Build two centre locks and seat the outer pegs.', [0.25,-1,.5])
+for s in (-1, 1):
+    part(48989, grey, 0, -60, s*40, 'yXz')
+    part(32523, red, 0, -60, s*20, 'yzx')
+stage(34, 'Seat the four upright pins in the other two frames.', deck)
 for s in (-1, 1):
     for t in (-1, 1):
         part(2780, black, s*60, -70, t*40, 'yXz')
-    part(48989, grey, s*40, -60, 0, 'yzx')
-    part(32523, red, s*20, -60, 0, 'yXz')
 
 
 def check_centre_links():
@@ -173,20 +187,22 @@ for s in (-1, 1):
     for t in (-1, 1):
         part(32054, red, s*20, -80, t*40, 'yXz')
 
-stage(42, 'Gyro and twin brackets.', deck)
+stage(40, 'Gyro beams and mounting pins.', [1,-.67,-.4])
 # Page 38 from the cable end: black, blue, black, blue, empty.
-# The bracket's two lower pegs seat in the +Z motor frame at Z=80 and 120.
-gyro_z = 120
-bracket_z = 100
+# The bracket's two lower pegs seat in the +Z motor frame at Z=60 and 100.
+gyro_z = 100
+bracket_z = 80
 beam_holes = [gyro_z + offset for offset in (-40, -20, 0, 20, 40)]
-assert beam_holes[0] > 60  # Cross brace at Z=40 and red stop heads.
-assert beam_holes[::2][:2] == [bracket_z - 20, bracket_z + 20] == [80, 120]
+assert beam_holes[0] > 40  # Clear the narrow edge of the bridge.
+assert beam_holes[::2][:2] == [bracket_z - 20, bracket_z + 20] == [60, 100]
 part(99380, white, 0, -80, gyro_z, 'XyZ')
 for s in (-1, 1):
     part(6558, blue, 0, -80, gyro_z+s*20)
     part(32316, grey, s*20, -80, gyro_z, 'yXz')
     for z in (bracket_z - 20, bracket_z + 20):
         part(2780, black, s*30, -80, z)
+stage(42, 'Add the two gyro brackets and fit the assembly.', deck)
+for s in (-1, 1):
     part(48989, grey, s*40, -80, bracket_z, 'xZy')
     part(32523, red, s*40, -100, bracket_z)
 

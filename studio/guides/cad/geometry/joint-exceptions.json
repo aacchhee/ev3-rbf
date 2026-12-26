@@ -34,5 +34,77 @@
     "finding": "solid-plastic",
     "placements": [36, 29],
     "reason": "The proposed 48989 pegs seat coaxially in the two transverse eyes of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      65,
+      67
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 1, outer 9L hole 5. 3647 is 20 LDU thick on the tan idler pin. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      65,
+      68
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 1, outer 9L hole 4. 3647 is 20 LDU thick on the 3L output shaft. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      95,
+      97
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 2, outer 9L hole 5. 3647 is 20 LDU thick on the tan idler pin. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      95,
+      98
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 2, outer 9L hole 4. 3647 is 20 LDU thick on the 3L output shaft. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      125,
+      127
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 3, outer 9L hole 5. 3647 is 20 LDU thick on the tan idler pin. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      125,
+      128
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 3, outer 9L hole 4. 3647 is 20 LDU thick on the 3L output shaft. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      155,
+      157
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 4, outer 9L hole 5. 3647 is 20 LDU thick on the tan idler pin. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
+  },
+  {
+    "model": "quadcopter/model.ldr",
+    "finding": "overlap",
+    "placements": [
+      155,
+      158
+    ],
+    "reason": "Quadcopter pp. 27–29, arm 4, outer 9L hole 4. 3647 is 20 LDU thick on the 3L output shaft. Its centre is 20 LDU outboard of the 20 LDU beam. The mesh stops at local Z=10, but the end-face axlehol2 primitive is read as a socket through Z=30. The faces meet without volume overlap."
   }
 ]

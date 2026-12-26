@@ -48,8 +48,7 @@ def document(key):
     lines = [f"# {name}", "", f"{by} · [PDF]({BASE}{pdf}) · [LDraw](model.ldr) · [Source notes](AUDIT.md)", "",
              *captions(INTRO), f"![{name}]({stem}.png)", ""]
     if key == "quadcopter":
-        lines += ["**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**", "",
-                  "[Controller · Kontrollenhet · Пульт · Fernsteuerung](controller/BUILD.md)", ""]
+        lines += ["**Keep unpowered · Ikke slå på strømmen · Не включайте питание · Strom ausgeschaltet lassen**", ""]
     jobs, rows = [], []
     for n, ((_, additions), step) in enumerate(zip(groups, steps, strict=True), 1):
         eye, page, text = step["eye"], step["page"], step["text"]

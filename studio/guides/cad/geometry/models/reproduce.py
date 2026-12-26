@@ -18,7 +18,7 @@ COUNTS = {
     "im-possible-too": (16, 231),
     "cor3": (11, 174),
     "homi3": (15, 195),
-    "quadcopter": (11, 185),
+    "quadcopter": (19, 185),
     "quadcopter/controller": (8, 51),
     "porter": (12, 195),
     "seesaw": (10, 182),
