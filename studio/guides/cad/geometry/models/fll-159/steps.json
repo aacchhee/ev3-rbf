@@ -1,0 +1,1029 @@
+[
+  {
+    "text": [
+      "Stand the display upright, A–D below. On each side add a black pin at each end of the front row. Add a third black pin just above the lower one.",
+      "Reis skjermen med A–D nederst. Sett svarte pinner øverst og nederst i fremre rad på hver side. Sett en tredje svart pinne rett over den nederste.",
+      "Поставьте экран вертикально, A–D снизу. По краям переднего ряда с каждой стороны поставьте чёрные штифты. Над нижним вставьте третий чёрный штифт.",
+      "Stelle die Anzeige aufrecht, A–D unten. Setze beidseits schwarze Stifte an die Enden der vorderen Reihe. Direkt über den unteren kommt ein dritter schwarzer Stift."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 1,
+    "last": 7
+  },
+  {
+    "text": [
+      "Fit the grey uprights and hold a white one two holes behind each. Bridge them with a red upper and a long grey lower bar. Leave the lower blue tips facing out for the motors.",
+      "Fest de grå stolpene og hold en hvit to hull bak hver. Koble dem sammen med rødt øverst og grått nederst. La de nedre blå endene peke ut mot motorene.",
+      "Поставьте серые стойки и за каждой через два шага белую. Соедините красной балкой сверху и серой снизу. Нижние синие концы направьте наружу к моторам.",
+      "Setze die grauen Pfosten auf und halte zwei Löcher dahinter je einen weißen. Verbinde sie oben mit Rot und unten mit Grau. Die unteren blauen Enden zeigen außen zu den Motoren."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "detail_eye": [
+      -1,
+      -0.3,
+      0.5
+    ],
+    "first": 8,
+    "last": 23
+  },
+  {
+    "text": [
+      "Push both motor tabs over the lower blue pairs. Insert the 5L axles from outside, halfway into each hub.",
+      "Press motorfestene på de nedre blå parene. Sett 5L-akslene inn fra utsiden til midten av navene.",
+      "Насадите крепления моторов на нижние синие пары. Вставьте оси 5L снаружи до середины ступиц.",
+      "Drücke die Motorlaschen auf die unteren blauen Paare. Schiebe die 5L-Achsen von außen bis zur Nabenmitte ein."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 24,
+    "last": 27
+  },
+  {
+    "text": [
+      "Seat each rim inside its tyre, deep side out. Leave a narrow gap at the motor.",
+      "Sett felgen i dekket med fordypningen ut. La det være litt klaring ved motoren.",
+      "Вставьте диски в шины углублениями наружу. Оставьте зазор у мотора.",
+      "Lege die Felgen mit der tiefen Seite nach außen in die Reifen. Lasse etwas Abstand zum Motor."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 28,
+    "last": 31
+  },
+  {
+    "text": [
+      "Hang short red bars under the projecting grey tips with two grey links each. Leave the last holes for the sensor frame.",
+      "Heng korte røde bjelker under de grå endene med to grå bjelker på hver side. Hold de siste hullene åpne for sensorrammen.",
+      "Подвесьте короткие красные балки под серыми концами на двух серых перемычках с каждой стороны. Оставьте последние отверстия под рамки датчика.",
+      "Hänge die kurzen roten Balken mit je zwei grauen Streben unter die grauen Enden. Die letzten Löcher bleiben für den Sensorrahmen frei."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 32,
+    "last": 45
+  },
+  {
+    "text": [
+      "Aim the colour sensor down. Centre two blue pins in its outer holes and close the two frames from opposite sides over the blue and black ends.",
+      "Pek fargesensoren ned. Sentrer to blå pinner i ytterhullene. Før rammene inn fra begge sider på de blå og svarte endene.",
+      "Направьте датчик цвета вниз. Поставьте синие штифты по центру крайних отверстий. Сдвиньте рамки с обеих сторон на синие и чёрные концы.",
+      "Richte den Farbsensor nach unten. Setze zwei blaue Stifte mittig in seine äußeren Löcher. Schiebe die Rahmen von beiden Seiten auf die blauen und schwarzen Enden."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 46,
+    "last": 54
+  },
+  {
+    "text": [
+      "Put the short blue ends into the inner motor tabs at holes 1 and 3. Slide two white rails per side over the long ends.",
+      "Sett de korte blå endene i hull 1 og 3 på de indre motorfestene. Tre to hvite skinner på de lange endene på hver side.",
+      "Вставьте короткие синие концы в отверстия 1 и 3 внутренних креплений моторов. Наденьте по две белые рейки на длинные концы.",
+      "Stecke die kurzen blauen Enden in Loch 1 und 3 der inneren Motorlaschen. Schiebe je zwei weiße Schienen über die langen Enden."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 55,
+    "last": 62
+  },
+  {
+    "text": [
+      "Pin two caster cups outside the rails, centred on hole 8. Seat a steel ball in each. This design needs a second caster set.",
+      "Fest to kuleholdere utenpå skinnene, sentrert ved hull 8. Sett en stålkule i hver. Du trenger et ekstra kulesett.",
+      "Прикрепите снаружи две чашки с центром на восьмом отверстии. Вставьте стальные шары. Нужна дополнительная шаровая опора.",
+      "Befestige die Kugelhalter außen mit der Mitte an Loch 8. Setze je eine Stahlkugel ein. Ein zweiter Kugelhaltersatz wird benötigt."
+    ],
+    "source": "[#159](https://www.fllcasts.com/materials/159-wro-better-robot-for-collecting-ping-pong-balls) · proposed chassis mounts",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 63,
+    "last": 70
+  },
+  {
+    "text": [
+      "Build the central drive separately. Point the motor output back. Pin a grey cheek across each pair of side holes and fit a black pin in each middle hole.",
+      "Bygg midtdrevet separat med motorutgangen bakover. Fest en grå bjelke over hvert par sidehull og sett en svart pinne i hvert midtre hull.",
+      "Отдельно соберите привод, направив выход мотора назад. Поставьте серые планки на пары боковых отверстий и чёрные штифты посередине.",
+      "Baue den Mittelantrieb separat mit dem Abtrieb nach hinten. Verbinde die seitlichen Lochpaare mit grauen Balken und setze je einen schwarzen Stift in die Mitte."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 71,
+    "last": 79
+  },
+  {
+    "text": [
+      "Attach white posts to the cheeks. Add shorter rear supports four holes back. Slide blue pins through the rails and both pairs of feet.",
+      "Fest hvite stolper til de grå bjelkene. Sett kortere støtter fire hull bak. Før blå pinner gjennom skinnene og fest begge stolpeparene.",
+      "Закрепите белые стойки на планках. Через четыре отверстия сзади поставьте короткие опоры. Синими штифтами соедините обе пары с рейками.",
+      "Setze weiße Pfosten an die Seitenbalken. Vier Löcher weiter hinten folgen kürzere Stützen. Verbinde beide Paare mit den Schienen durch blaue Stifte."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 80,
+    "last": 87
+  },
+  {
+    "text": [
+      "Double the uprights outside, leaving the white beams one hole higher. Add blue pins level with the motor output before closing the bearings.",
+      "Bygg et lag utenpå stolpene. La de hvite bjelkene stå ett hull høyere. Sett inn blå pinner i høyde med motorutgangen før lagrene monteres.",
+      "Добавьте снаружи второй слой стоек. Белые балки поднимите на одно отверстие. Вставьте синие штифты на уровне выхода мотора до установки опор.",
+      "Verstärke die Pfosten außen. Setze die weißen Balken ein Loch höher. Bringe blaue Stifte auf Höhe des Abtriebs an, bevor du die Lager aufsetzt."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 88,
+    "last": 103
+  },
+  {
+    "text": [
+      "Press two 13L rails over each blue pair. Put the grey 3L axle into the motor and seat a four-knob wheel at the outer end.",
+      "Press to 13L-skinner på hvert blått par. Sett den grå 3L-akselen i motoren og et firknasthjul ytterst.",
+      "Насадите две рейки 13L на каждую пару штифтов. В мотор вставьте серую ось 3L, на конец наденьте четырёхкулачковое колесо.",
+      "Drücke je zwei 13L-Schienen auf jedes blaue Paar. Setze die graue 3L-Achse in den Motor und ein Rad mit vier Nocken auf das äußere Ende."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 104,
+    "last": 109
+  },
+  {
+    "text": [
+      "Use hole 7 from the rear. Slide the left 12L axle through the bearing and grey 5405 wheel. Its knobs sit between the black ones. Centre the red sleeve and insert the right axle until the two ends meet.",
+      "Bruk hull 7 bakfra. Skyv venstre 12L-aksel gjennom lageret og det grå hjulet 5405. Knastene passer mellom de svarte. Sentrer den røde skjøten. Skyv inn høyre aksel til endene møtes.",
+      "Используйте седьмое отверстие сзади. Проведите левую ось 12L через опору и серое колесо 5405. Серые кулачки входят между чёрными. Выровняйте красную муфту по центру и вставьте правую ось до упора в левую.",
+      "Nutze Loch 7 von hinten. Schiebe die linke 12L-Achse durch das Lager und das graue Rad 5405. Seine Nocken greifen zwischen die schwarzen. Zentriere die rote Hülse. Schiebe die rechte Achse ein, bis sich beide Enden berühren."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 110,
+    "last": 113
+  },
+  {
+    "text": [
+      "Insert the 7L idlers through the end holes. On all four ends slide on two bushes, a ten-pocket sprocket and one more bush. Align the two rows.",
+      "Sett 7L-friløpsakslene i endehullene. På hver av de fire endene trer du to bøssinger, et beltehjul med ti inngrep og én bøssing til. Rett inn radene.",
+      "Вставьте ведомые оси 7L в крайние отверстия. На все четыре конца наденьте по две втулки, звёздочку на десять звеньев и ещё одну втулку. Выровняйте ряды.",
+      "Setze die freien 7L-Achsen in die Endlöcher. Schiebe auf alle vier Enden je zwei Buchsen, ein Kettenrad mit zehn Taschen und eine weitere Buchse. Richte beide Reihen aus."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 114,
+    "last": 131
+  },
+  {
+    "text": [
+      "Snap 18 links around the left pair. Before closing, attach a red and a yellow paddle nine links apart with tan short pins. Start with red on top.",
+      "Legg 18 ledd rundt venstre hjulpar. Fest en rød og en gul medbringer ni ledd fra hverandre med korte beige pinner før du lukker. Start med rød øverst.",
+      "Охватите левую пару цепью из 18 звеньев. Перед замыканием закрепите красную и жёлтую планки короткими бежевыми штифтами с шагом девять звеньев. Красная сверху.",
+      "Lege 18 Glieder um das linke Paar. Befestige vor dem Schließen einen roten und einen gelben Mitnehmer neun Glieder auseinander mit kurzen beigen Stiften. Rot liegt oben."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154
+    ],
+    "detail_eye": [
+      -1,
+      -0.3,
+      -0.45
+    ],
+    "first": 132,
+    "last": 155
+  },
+  {
+    "text": [
+      "Fit a second 18-link loop on the right. Count three links towards the rear from the left starting position for the blue paddle. Red goes nine links farther.",
+      "Sett en ny løkke med 18 ledd til høyre. Tell tre ledd bakover fra venstre startpunkt til den blå medbringeren. Rød følger ni ledd senere.",
+      "Поставьте справа вторую цепь из 18 звеньев. От левого начального положения отсчитайте три звена назад до синей планки. Красную поставьте ещё через девять звеньев.",
+      "Lege rechts eine zweite Kette aus 18 Gliedern auf. Zähle vom linken Startpunkt drei Glieder nach hinten für Blau. Rot folgt neun Glieder weiter."
+    ],
+    "source": "[#168](https://www.fllcasts.com/tutorials/168-contain-and-release-ping-pong-balls-wro-elementary-2015-part-3) · proposed right-angle drive",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      -0.45
+    ],
+    "first": 156,
+    "last": 179
+  },
+  {
+    "text": [
+      "Build two separate lanes. Put five grey slats underneath each pair of white rails at holes 1, 5, 9, 12 and 15 from the low end.",
+      "Bygg to separate baner. Fest fem grå spiler under hvert par hvite skinner i hull 1, 5, 9, 12 og 15 fra den lave enden.",
+      "Соберите два отдельных лотка. Под каждой парой белых реек закрепите пять серых планок в отверстиях 1, 5, 9, 12 и 15 от нижнего края.",
+      "Baue zwei getrennte Bahnen. Befestige fünf graue Streben unter jedem weißen Schienenpaar an Loch 1, 5, 9, 12 und 15 vom tiefen Ende."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      -0.35,
+      -1,
+      0.35
+    ],
+    "focus": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 180,
+    "last": 213
+  },
+  {
+    "text": [
+      "Insert four black pins in each rail before adding the walls. Use holes 2, 6, 10 and 14.",
+      "Sett fire svarte pinner i hver skinne før veggene monteres. Bruk hull 2, 6, 10 og 14.",
+      "До установки стенок вставьте в каждую рейку четыре чёрных штифта в отверстия 2, 6, 10 и 14.",
+      "Setze vor den Seitenwänden vier schwarze Stifte in jede Schiene, in Loch 2, 6, 10 und 14."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      -0.35,
+      -1,
+      0.35
+    ],
+    "focus": [
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 214,
+    "last": 229
+  },
+  {
+    "text": [
+      "Stand two 5 × 7 frames on each rail. Their pin pairs go in holes 2 and 6, then 10 and 14. Leave one empty row between frames.",
+      "Sett to 5 × 7-rammer på hver skinne. Fest dem i hull 2 og 6, deretter 10 og 14. La det stå én tom rad mellom rammene.",
+      "Поставьте на каждую рейку две рамки 5 × 7. Штифты вставьте в отверстия 2 и 6, затем 10 и 14. Между рамками оставьте один пустой ряд.",
+      "Stelle zwei Rahmen 5 × 7 auf jede Schiene. Setze die Stiftpaare in Loch 2 und 6, dann 10 und 14. Zwischen den Rahmen bleibt eine Reihe frei."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 230,
+    "last": 237
+  },
+  {
+    "text": [
+      "Tie each pair of frame tops together on the side away from the balls. Put all sixteen pins in before closing the sides.",
+      "Bind sammen rammene på utsiden av hver bane. Sett inn alle seksten pinnene før du lukker sidene.",
+      "Соедините верх каждой пары рамок со стороны, обращённой от мячей. Перед установкой реек вставьте все шестнадцать штифтов.",
+      "Verbinde die oberen Rahmenkanten auf der von den Bällen abgewandten Seite. Setze alle sechzehn Stifte ein, bevor du die Seiten schließt."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256
+    ],
+    "detail_eye": [
+      -0.35,
+      -1,
+      0.35
+    ],
+    "first": 238,
+    "last": 257
+  },
+  {
+    "text": [
+      "Join the lanes underneath using two 11L crossbars. Count holes 4 and 11 on the inner white rails from the low end.",
+      "Koble banene sammen nedenfra med to 11L-bjelker. Tell hull 4 og 11 på de indre hvite skinnene fra den lave enden.",
+      "Соедините лотки снизу двумя перекладинами 11L через отверстия 4 и 11 внутренних белых реек от нижнего края.",
+      "Verbinde die Bahnen unten mit zwei 11L-Querbalken an Loch 4 und 11 der inneren weißen Schienen vom tiefen Ende."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 258,
+    "last": 263
+  },
+  {
+    "text": [
+      "Support the high ends above the display. Align the lower inner corners with the rear supports and fit two red retainers, bushes outside. Trace both top feeds to the paddles without energising the robot.",
+      "Støtt de høye endene over skjermen. Rett inn de indre nedre hjørnene mot bakstøttene og sett inn to røde pinner med bøssingene ut. Følg begge banene ovenfra frem til medbringerne uten strøm.",
+      "Поддерживайте верхние концы над экраном. Совместите нижние внутренние углы с задними опорами и вставьте два красных фиксатора втулками наружу. Проследите путь сверху к планкам без питания.",
+      "Stütze die hohen Enden über der Anzeige. Richte die inneren unteren Ecken an den hinteren Stützen aus und setze zwei rote Halter mit den Buchsen außen ein. Verfolge beide Wege von oben zu den Mitnehmern ohne Strom."
+    ],
+    "source": "[#160](https://www.fllcasts.com/materials/160-wro-better-robot-attachment) · proposed removable twin chute",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 264,
+    "last": 265
+  }
+]
