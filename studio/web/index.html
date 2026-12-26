@@ -79,9 +79,11 @@
         <canvas id="screen" width="178" height="128" aria-label="Simulated EV3 screen"></canvas>
         <output id="cue" hidden></output>
         <progress id="timeline" value="0" hidden></progress>
-        <div class="keypad"><span id="led"></span></div>
+        <div class="keypad" role="group" aria-label="Brick button"><span id="led"></span><button type="button" data-key="4" aria-pressed="false"></button><button type="button" data-key="1" aria-pressed="false"></button><button type="button" data-key="2" aria-pressed="false"></button><button type="button" data-key="3" aria-pressed="false"></button><button type="button" data-key="5" aria-pressed="false"></button></div>
       </div>
       <div id="angles"></div>
+      <div class="title"><h2 id="logHeading">Run log</h2><span id="elapsed"></span></div>
+      <div id="events">Press Simulate to try your lesson.</div>
       <details>
         <summary>Sensor inputs</summary>
         <label>Port <select id="port"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
@@ -89,8 +91,6 @@
         <label>Brick button <select id="button"></select></label>
         <label>Preview length (s) <input id="limit" type="number" value="10" min="1" max="60"></label>
       </details>
-      <div class="title"><h2 id="logHeading">Run log</h2><span id="elapsed"></span></div>
-      <div id="events">Press Simulate to try your lesson.</div>
       <div class="actions">
         <button id="compile">Check .rbf</button>
         <button id="practice">Test transfer</button>

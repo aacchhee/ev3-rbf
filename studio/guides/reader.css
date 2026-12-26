@@ -251,3 +251,80 @@ h2{font-size:1.2rem;margin:0}
 #savePictures{margin-top:.7rem}
 #compare{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem;margin:.4rem 0}
 @media(min-height:34rem) and (min-width:44rem){html:not(.tabbed) body:not(.reading) #reader .bar{top:3.6rem}}
+
+/* Mint is the next action, violet is the current place. The editor uses the same pair. */
+:root{--zoom:1;--screen:calc(100dvh / var(--zoom))}
+#back{background:white;color:#172541}
+#chapters [aria-current],#guideNav [aria-selected=true]{background:#5142be;border-color:#5142be;color:white}
+#stepNext{background:#8be6cf;border-color:#8be6cf;color:#103a33}
+#stepNext:hover{background:#b3ffed;border-color:#8be6cf}
+.stepBar::before{content:'';position:absolute;inset:-1px 0 auto;height:3px;border-radius:2px;
+  background:linear-gradient(90deg,#5142be calc(100% * var(--done,0)),#e3e8f1 0)}
+
+/* Library: robots first, then plain rows for guides that live elsewhere. */
+#cards h2{grid-column:1/-1;margin:.5rem 0 0}
+#cards h2:not(:first-child){margin-top:1.6rem}
+#cards button.guided{background:white;border-color:#cbd4e3}
+#cards button:hover,#cards button.guided:hover{border-color:#5142be;background:white}
+#cards button{box-shadow:none}
+#cards .chip{align-self:flex-start}
+#cards .chip:not(.ready){background:none;color:#475874;padding:0;font-weight:500}
+#cards .linked{padding:.7rem .9rem;gap:.15rem;border-radius:.65rem}
+#cards .linked b{font-size:1.02rem}
+
+/* A step is one screen: the drawing leads, words and parts stay beside it. */
+#intro{flex-wrap:nowrap;gap:1rem}
+#portrait{flex:0 0 min(10rem,30%);margin:0}
+#portrait .portrait{height:7.4rem;padding:.3rem}
+#portrait .portrait>img{height:6.8rem}
+#portrait .cutout{max-width:calc(6.8rem * var(--ratio))}
+#summary{margin-bottom:0}
+.stepping:has(#projects[hidden]) #intro :is(#portrait,#summary),
+.stepping:has(#projects[hidden]) #portrait{display:none}
+.stepping:has(#projects[hidden]) #intro h1{font-size:1rem;letter-spacing:0;color:#475874}
+#detail{max-width:78rem}
+#workshop{margin-top:.6rem;padding:.7rem clamp(.7rem,2vw,1.2rem)}
+#chapters{margin-bottom:.4rem}
+#chapters button{flex-grow:0}
+#guideContent,#frameHint,#workshop .bar,.stepBar,#drawings{max-width:none}
+#guideContent p{max-width:70ch}
+#frameHint{margin-top:.4rem;font-size:.92rem}
+#drawings,#drawings:has(>:nth-child(3)),#drawings:has(.sheetPreview.drawing){display:flex;flex-direction:column;gap:.6rem;margin-top:.6rem}
+#drawings .drawing{border-color:transparent;padding:.6rem;border-radius:.65rem}
+#drawings .drawing:hover,#drawings .drawing:focus-visible{border-color:#5142be}
+#drawings .drawing b,#drawings .drawing[data-kind=build] b{color:#37516a}
+#drawings .drawing:not(.lead){background:#eef2f8}
+#drawings .drawing:not(.lead) img{mix-blend-mode:multiply}
+#drawings .lead .plate{height:clamp(15rem,calc(var(--screen) - 29rem),46rem);max-height:none}
+#drawings .inventory{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:.4rem 1.1rem}
+#drawings .inventory>span{flex:0 0 auto;text-align:center}
+#drawings .inventory img{width:4.6rem;height:3.6rem}
+#drawings .insets img{height:clamp(8rem,calc(var(--screen) * .2),13rem)}
+.stepBar{margin-top:.6rem}
+
+/* .side is set by the reader, because media queries do not see the guide zoom. */
+.side .stepping:has(#projects[hidden]) #intro{height:1.4rem}
+.side #workshop{display:grid;grid-template-columns:minmax(0,1fr) clamp(15rem,31%,23rem);grid-template-rows:repeat(6,auto) minmax(0,1fr) auto;column-gap:1.4rem}
+.side #workshop>#chapters,.side #workshop>.stepBar{grid-column:1/-1}
+.side #workshop>.stepBar{grid-row:8;margin-inline:0}
+.side #workshop>:is(#guideContent,#frameHint,#references),.side #drawings>*{grid-column:2;margin-inline:0;min-width:0}
+.side #drawings,.side #drawings:has(>:nth-child(3)),.side #drawings:has(.sheetPreview.drawing){display:contents}
+.side #drawings>*{margin-top:.6rem;align-self:start}
+.side #drawings>.lead{grid-column:1;grid-row:2/8;margin-top:0;align-self:stretch}
+.side #workshop>#references{align-self:end;justify-content:flex-start}
+.side #workshop #references button{padding-inline:0}
+.side #drawings .lead .plate{height:clamp(11rem,calc(var(--screen) - 19.5rem),48rem)}
+.side #drawings .lead.sheetPreview img{max-height:calc(var(--screen) - 19rem)}
+html:not(.side) #drawings .drawing[data-kind=parts]{grid-template:auto/auto minmax(0,1fr);align-items:center;padding-block:.3rem}
+html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
+html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
+@media(max-width:580px){
+  #portrait{flex-basis:min(6rem,28%)}
+  #portrait .portrait{height:5.2rem}
+  #portrait .portrait>img{height:4.6rem}
+  #portrait .cutout{max-width:calc(4.6rem * var(--ratio))}
+  .guideChoice{flex:1 1 auto}
+  #drawings .lead .plate{height:clamp(13rem,calc(var(--screen) - 33rem),30rem)}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+@media(max-height:29.99rem){.stepBar{position:relative}}

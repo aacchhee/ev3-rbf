@@ -51,6 +51,9 @@ function localize(id) {
   ['none','left','center','right','up','down'].forEach((v,i) =>
     $('button').add(new Option(choice(v),i)));
   $('button').value = String(inputs.button0 || 0);
+  q('.keypad').setAttribute('aria-label',t('button'));
+  for (const key of document.querySelectorAll('.keypad button'))
+    key.title = key.ariaLabel = $('button').options[key.dataset.key].text;
   fields();
 }
 

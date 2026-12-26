@@ -159,6 +159,7 @@ window.browserStudio = true;
   }
   // The Quarto page already has the same guide as a top-level tab.
   if (parent!==window) {
+    document.documentElement.classList.add('embedded');
     document.getElementById('guides').hidden=true;
     document.getElementById('language').hidden=true;
   }

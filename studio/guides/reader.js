@@ -40,7 +40,11 @@ function placeGuideNav() {
   if (focused!==document.activeElement && focused.getClientRects().length)
     focused.focus({preventScroll:true});
 }
-window.addEventListener('resize',placeGuideNav);
+// Put words beside the drawing when the zoomed page is wide and low enough.
+function placeStep() {
+  root.classList.toggle('side',innerWidth>innerHeight && innerWidth*100/scale>=700);
+}
+window.addEventListener('resize',()=>{ placeGuideNav(); placeStep(); });
 function sourceFor(key,index) {
   if (sheets.has(key)) return sheets.get(key)[index].src;
   if (supplements[key]?.pages) return 'illustrations/ev3lessons/'+key+'/'+(index+1)+'.webp';
@@ -55,11 +59,14 @@ for (const item of items) {
 function zoom(value) {
   scale = Math.max(100,Math.min(300,Number(value) || 100));
   document.documentElement.style.zoom = scale/100;
+  // Viewport units ignore the zoom above, so drawings divide by it.
+  document.documentElement.style.setProperty('--zoom',String(scale/100));
   el('scale').textContent = scale+'%';
   el('scale').setAttribute('aria-label',t('resetZoom')+' · '+scale+'%');
   el('less').disabled = scale === 100;
   el('more').disabled = scale === 300;
   placeGuideNav();
+  placeStep();
 }
 function node(tag,text) {
   const child = document.createElement(tag);
@@ -296,6 +303,7 @@ function showCourse() {
   downloadControl();
   el('workshop').hidden = !course;
   el('toSteps').hidden = el('attribution').hidden = !course;
+  el('detail').classList.remove('stepping');
   if (!course) return;
   for (const item of courses.values()) item.hidden = item!==course;
   const info=supplements[section];
@@ -335,12 +343,15 @@ function showCourse() {
   select.parentElement.hidden=route.length<2;
   options('stepNumber',route.map((r,i)=>[String(i),t('step')+' '+(i+1)+' / '+route.length]));
   select.onchange=()=>choose(select.selectedIndex);
-  el('stepPrev').onclick=()=>choose(select.selectedIndex-1);
-  el('stepNext').onclick=()=>choose(select.selectedIndex+1);
-  function choose(position,focus=false) {
+  el('stepPrev').onclick=()=>choose(select.selectedIndex-1,false,true);
+  el('stepNext').onclick=()=>choose(select.selectedIndex+1,false,true);
+  function choose(position,focus=false,move=false) {
     if (!route[position]) return;
     const {step,index,frame}=route[position];
     progress.set(section,position);
+    // The introduction has done its job once building starts.
+    el('detail').classList.toggle('stepping',position>0);
+    select.parentElement.style.setProperty('--done',(position+1)/route.length);
     const active=step.closest('.chapter');
     chapters.forEach((chapter,i)=>{
       chapter.hidden=chapter!==active;
@@ -414,6 +425,11 @@ function showCourse() {
       }
       choose(page===current ? position : route.findIndex(r=>r.index===Math.max(start,0)),true);
     };
+    // One drawing leads. Parts, close-ups and source pages support it.
+    const views=[...el('drawings').children];
+    const lead=views.find(v=>['build','reference'].includes(v.dataset.kind)) || views[0];
+    lead?.classList.add('lead');
+    if (move && el('workshop').getBoundingClientRect().top<0) el('workshop').scrollIntoView();
     if (focus) {
       const heading=active.querySelector('h2');
       heading.tabIndex=-1;
@@ -462,7 +478,7 @@ function variantOptions(item) {
 }
 function drawCards() {
   const term = el('find').value.toLowerCase().trim().split(/\s+/);
-  const cards = [];
+  const cards = [], links = [];
   for (const item of catalogue) {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
@@ -500,11 +516,16 @@ function drawCards() {
       el('title').focus();
       scrollTo(0,0);
     };
-    cards.push(button);
+    if (ready) cards.push(button);
+    else {
+      button.classList.add('linked');
+      links.push(button);
+    }
   }
   el('cards').querySelectorAll('img').forEach(img=>URL.revokeObjectURL(img.src));
-  el('cards').replaceChildren(...cards);
-  el('count').textContent = cards.length+' / '+items.length;
+  const group = (key,rows)=>rows.length ? [node('h2',t(key)+' · '+rows.length),...rows] : [];
+  el('cards').replaceChildren(...group('withPictures',cards),...group('elsewhere',links));
+  el('count').textContent = cards.length+links.length+' / '+items.length;
 }
 function selectTab(active) {
   for (const tab of [el('buildTab'),el('ideasTab')]) {

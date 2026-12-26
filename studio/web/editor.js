@@ -291,7 +291,16 @@ async function start() {
     switchTo(saved.python);
   } else editor.load(initial.program);
 
-  $('button').onchange = () => inputs.button0 = Number($('button').value);
+  // The keys on the virtual brick and the menu below it hold the same input.
+  const keys = document.querySelectorAll('.keypad button');
+  function hold(value) {
+    inputs.button0 = value;
+    $('button').value = String(value);
+    for (const key of keys) key.setAttribute('aria-pressed',String(Number(key.dataset.key) === value));
+  }
+  $('button').onchange = () => hold(Number($('button').value));
+  for (const key of keys) key.onclick = () =>
+    hold(key.getAttribute('aria-pressed') === 'true' ? 0 : Number(key.dataset.key));
   $('port').onchange = fields;
   $('code').oninput = () => { stopReplay(); persist(); scheduleCheck(); };
   let tabNavigates = false;

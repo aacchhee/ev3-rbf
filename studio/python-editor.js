@@ -9,6 +9,11 @@ import 'monaco-editor/esm/vs/editor/contrib/hover/browser/hover.js';
 monaco.languages.register({id:'python'});
 monaco.languages.setLanguageConfiguration('python',conf);
 monaco.languages.setMonarchTokensProvider('python',language);
+// The code sits on the same ink as the command bar.
+monaco.editor.defineTheme('brick',{base:'vs-dark',inherit:true,
+  rules:[{token:'comment',foreground:'9fc7a8'}],
+  colors:{'editor.background':'#172541','editorLineNumber.foreground':'#8494b3',
+    'editorLineNumber.activeForeground':'#e9edf6','editor.lineHighlightBorder':'#2b3d61'}});
 let view, setting=false;
 const input=document.getElementById('code'), host=document.getElementById('pythonEditor');
 
@@ -21,7 +26,7 @@ export function display(active,label){
     try {
       host.hidden=false;
       view=monaco.editor.create(host,{
-        value:input.value, language:'python', theme:'vs-dark', ariaLabel:label,
+        value:input.value, language:'python', theme:'brick', ariaLabel:label,
         automaticLayout:true, minimap:{enabled:false}, contextmenu:false,
         fontFamily:'Consolas, "Cascadia Mono", monospace', lineNumbersMinChars:2,
         detectIndentation:false,insertSpaces:true,tabSize:4,indentSize:4,autoIndent:'full',

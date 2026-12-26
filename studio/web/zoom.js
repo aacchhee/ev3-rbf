@@ -52,9 +52,11 @@ function installZoom(editor) {
     if (drawer && !root.classList.contains('drawer')) showPanel(false);
     root.classList.toggle('drawer',drawer);
     const narrow = innerWidth/scale < (android ? 1100 : 1000) || innerHeight/scale < 450;
-    const androidCompact = android && narrow;
+    const tiny = innerWidth/scale < 490;
+    // Phones get the same single command row in the browser and in the apps.
+    const compact = narrow && (android || tiny);
     root.classList.toggle('narrow',narrow);
-    root.classList.toggle('android-compact',androidCompact);
+    root.classList.toggle('android-compact',compact);
     if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));
     if (!narrow && $('robotCommands').parentNode === tools) $('simulate').before($('robotCommands'));
     const guides = $('guides');
@@ -63,13 +65,13 @@ function installZoom(editor) {
       if (guides.parentNode === tools) $('menu').before(guides);
       menu(false);
     }
-    if (androidCompact && language.parentNode !== tools) {
+    if (compact && language.parentNode !== tools) {
       guides.after(language,appZoom);
-    } else if (!androidCompact && language.parentNode === tools) {
+    } else if (!compact && language.parentNode === tools) {
       $('guides').before(language);
       $('connect').before(appZoom);
     }
-    root.classList.toggle('tiny',innerWidth/scale < 490);
+    root.classList.toggle('tiny',tiny);
     if (!$('canvas').hidden) {
       editor.resize();
       sizeDrawer();
