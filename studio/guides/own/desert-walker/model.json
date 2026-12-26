@@ -1,0 +1,211 @@
+{
+ "name": "Desert Walker",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "Two geared motors move long legs. Keep both motors in step. Extra parts beyond the two sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
+  "To motorer med tannhjul beveger lange bein. La motorene gå i takt. Deler i tillegg til de to settene: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
+  "Два мотора с шестернями двигают длинные ноги. Моторы должны работать в такт. Детали сверх двух наборов: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
+  "Zwei Motoren mit Zahnrädern bewegen lange Beine. Beide Motoren müssen im Takt laufen. Teile zusätzlich zu den beiden Sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265."
+ ],
+ "projects": [
+  "tracks",
+  "stride",
+  "phase",
+  "speed"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Invert the brick with A–D facing the nose.",
+    "Snu klossen opp ned med A–D mot snuten.",
+    "Переверните блок портами A–D к морде.",
+    "Drehe den Stein um. A–D zeigen zur Schnauze."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Use the middle hole in each group of three. Fit two cross rails.",
+    "Bruk midthullet i hver treergruppe. Fest to tverrbjelker.",
+    "Используйте среднее отверстие в каждой тройке. Установите две поперечины.",
+    "Nutze das mittlere Loch jeder Dreiergruppe. Setze zwei Querträger auf."
+   ],
+   "parts": "2780-0:4 40490-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Aim the four axle holes across the body, inboard of the cross rails.",
+    "Rett de fire akselhullene på tvers, innenfor tverrbjelkene.",
+    "Направьте четыре осевых отверстия поперёк корпуса с внутренней стороны поперечин.",
+    "Die vier Achslöcher liegen quer zum Körper, innen an den Querträgern."
+   ],
+   "parts": "6536-71:4 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Stand four short red beams outside the blocks. Put the cross ends inward.",
+    "Reis fire korte røde bjelker utenfor festene. Vend kryssendene inn.",
+    "Поставьте четыре красные балки снаружи. Крестовые концы направьте внутрь.",
+    "Stelle vier kurze rote Balken außen an die Verbinder. Die Kreuzenden zeigen nach innen."
+   ],
+   "parts": "32523-4:4 43093-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Reverse one motor. Each red hub faces the socket end of the opposite motor.",
+    "Snu den ene motoren. Hvert røde nav ligger ved kontakten på den andre motoren.",
+    "Разверните один мотор. Каждая красная ступица находится у разъёма другого мотора.",
+    "Drehe einen Motor um. Jede rote Nabe liegt neben der Buchse des anderen Motors."
+   ],
+   "parts": "95658-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit a 3L axle through the middle of each loose white rail. Put a half bush flush with the inner end. Join the red posts with the rails, long pins at the motor tabs.",
+    "Sett en 3L-aksel midt i hver løse hvite bjelke. Sett en halv foring ytterst på innsiden. Fest bjelkene på de røde stolpene med lange pinner ved motorfestene.",
+    "Вставьте ось 3L в центр каждой свободной белой балки. Установите полувтулку заподлицо с внутренним концом. Соедините красные стойки балками, у моторов используйте длинные штифты.",
+    "Setze eine 3L-Achse mittig in jeden losen weißen Träger. Schiebe eine halbe Buchse bündig aufs innere Ende. Verbinde die roten Stützen mit den Trägern, lange Stifte an den Motorlaschen."
+   ],
+   "parts": "32278-15:2 2780-0:4 6558-1:2 4519-71:2 4265c-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Couple the two motor shafts first. Put three short shafts through each remaining set of bearings.",
+    "Koble motorakslene først. Sett tre korte aksler i de andre lagrene på hver side.",
+    "Сначала соедините валы моторов. Поставьте ещё по три короткие оси с каждой стороны.",
+    "Kopple zuerst die Motorwellen. Setze je drei kurze Achsen in die übrigen Lager."
+   ],
+   "parts": "32073-71:2 32062-4:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Set the four large gears per side four pitches apart. Align the offset holes within each pair.",
+    "Sett fire store tannhjul på hver side med fire hulls avstand. Rett inn de forskjøvne hullene parvis.",
+    "Установите по четыре больших шестерни с шагом в четыре модуля. Совместите смещённые отверстия каждой пары.",
+    "Setze je vier große Zahnräder im Abstand von vier Lochrastern auf. Richte die versetzten Löcher paarweise aus."
+   ],
+   "parts": "3648b-72:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit red 2L axles in the four empty gaps. Mesh the six 8-tooth gears. Secure each middle gear with a half bush outside.",
+    "Sett røde 2L-aksler i de fire tomme åpningene. Monter de seks 8-tanns hjulene. Lås hvert midtre hjul med en halv foring utenpå.",
+    "В четыре свободных места вставьте красные оси 2L. Установите шесть шестерён на 8 зубьев. На средние оси снаружи наденьте полувтулки.",
+    "Setze rote 2L-Achsen in die vier freien Lücken. Bringe die sechs 8er-Räder in Eingriff. Sichere jedes mittlere Rad außen mit einer halben Buchse."
+   ],
+   "parts": "32062-4:4 10928-72:6 4265c-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Place the links outside the gears. Opposite corners have the same offset. Check both pin seats before adding legs.",
+    "Legg forbindelsene utenpå tannhjulene. Motsatte hjørner har samme forskyvning. Sjekk begge tappene før bena monteres.",
+    "Установите тяги снаружи шестерён. На диагонали смещения совпадают. Проверьте оба штифта перед установкой ног.",
+    "Lege die Koppeln außen auf die Zahnräder. Diagonal gegenüber ist der Versatz gleich. Prüfe beide Stifte vor dem Anbau der Beine."
+   ],
+   "parts": "32316-71:4 3673-71:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin each black cross block to the middle of a link with both axle holes vertical.",
+    "Fest de svarte kryssklossene midt på hver forbindelse med begge akselhull loddrett.",
+    "Закрепите чёрные соединители посередине тяг осевыми отверстиями по вертикали.",
+    "Setze jeden schwarzen Kreuzverbinder mittig an eine Koppel. Beide Achslöcher stehen senkrecht."
+   ],
+   "parts": "32184-0:4 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide two grey shafts down each leg. Leave one bush above each socket.",
+    "Skyv to grå aksler ned i hvert ben. Sett én bøssing over hvert feste.",
+    "Вставьте сверху по две серые оси в каждую ногу. Над каждым гнездом оставьте втулку.",
+    "Schiebe pro Bein zwei graue Achsen nach unten. Über jedem Lager sitzt eine Buchse."
+   ],
+   "parts": "32073-71:8 3713-71:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Align the red sleeves in pairs. Insert the longer black shafts from below.",
+    "Rett inn de røde skjøtene parvis. Før de lange svarte akslene inn nedenfra.",
+    "Выровняйте красные муфты попарно. Снизу вставьте длинные чёрные оси.",
+    "Richte die roten Hülsen paarweise aus. Führe die längeren schwarzen Achsen von unten ein."
+   ],
+   "parts": "6538b-4:8 3707-0:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide one bush onto each shaft. Leave 30 LDU (12 mm) below each bush for the rim and its retainer.",
+    "Sett en bøssing på hver aksel. La 12 mm stå igjen under hver bøssing til felg og lås.",
+    "Наденьте втулку на каждую ось. Под каждой втулкой оставьте 12 мм для обода и фиксатора.",
+    "Schiebe auf jede Achse eine Buchse. Lasse darunter 12 mm für Felge und Sicherung frei."
+   ],
+   "parts": "3713-71:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Set each bare rim flat. Line up two opposite spoke holes with the two shafts. Check the proposed retention separately.",
+    "Legg hver felg flatt uten dekk. Rett to motsatte hull inn etter akslene. Sjekk låsingen separat.",
+    "Положите ободы без шин плашмя. Совместите противоположные отверстия с осями. Отдельно проверьте фиксацию.",
+    "Lege die Felgen ohne Reifen flach. Richte zwei gegenüberliegende Löcher an den Achsen aus. Prüfe die Sicherung gesondert."
+   ],
+   "parts": "56908-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold each rim against the grey bushes. Slide two yellow half bushes into the recess from below.",
+    "Hold felgen mot de grå bøssingene. Fest to gule halvbøssinger fra undersiden.",
+    "Прижмите каждый обод к серым втулкам. Снизу установите по две жёлтые полувтулки.",
+    "Halte jede Felge an die grauen Buchsen. Setze von unten je zwei gelbe Halbbuchsen ein."
+   ],
+   "parts": "32123a-14:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Place a white neck rail on each side of the high motor rib. Fit blue pins through holes 1 and 3 from the rear end of each rail. Leave the middle cross hole clear and keep both plugs accessible.",
+    "Legg en hvit halsbjelke på hver side av den øvre motorribben. Sett blå pinner i hull 1 og 3 bakfra på begge bjelkene. La krysshullet mellom dem stå åpent. Hold begge kontaktene frie.",
+    "Расположите белые балки шеи по обе стороны верхнего ребра мотора. Вставьте синие штифты в отверстия 1 и 3 от заднего края балок. Оставьте среднее крестовое отверстие пустым, а разъёмы доступными.",
+    "Lege die weißen Halsträger beidseits der oberen Motorrippe an. Stecke blaue Stifte durch Loch 1 und 3 vom hinteren Ende beider Träger. Lass das mittlere Kreuzloch und beide Anschlüsse frei."
+   ],
+   "parts": "32278-15:2 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn the two short red arms back along the neck. The uprights flank the head.",
+    "Vend de to røde kortarmene bakover langs halsen. Stolpene står på hver side av hodet.",
+    "Поверните короткие красные плечи назад вдоль шеи. Стойки находятся по бокам головы.",
+    "Drehe beide kurzen roten Arme am Hals nach hinten. Die Stützen liegen seitlich am Kopf."
+   ],
+   "parts": "32140-4:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin the outer red brackets with their tips forward and the blue axle ends inward. Centre the button. Add two bushes on each side of the front hole and one each at the rear. Lock both 8L axles with half bushes.",
+    "Fest de ytre røde vinklene med spissene frem og de blå akselendene inn. Sentrer knappen. Sett to bøssinger på hver side foran og én på hver side bak. Lås begge 8L-akslene med halve bøssinger.",
+    "Закрепите наружные уголки концами вперёд, синие полуоси направьте внутрь. Расположите кнопку по центру. Спереди установите по две втулки с каждой стороны, сзади по одной. Обе оси 8L закрепите полувтулками.",
+    "Befestige die äußeren Winkel mit Spitzen nach vorne und blauen Achsenden nach innen. Zentriere den Taster. Setze vorne je zwei und hinten je eine Buchse pro Seite ein. Sichere beide 8L-Achsen mit Halbbuchsen."
+   ],
+   "parts": "95648-15:1 32140-4:2 43093-1:2 3713-71:6 3707-0:2 4265c-14:4",
+   "detail": true
+  }
+ ]
+}

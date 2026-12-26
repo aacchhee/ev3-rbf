@@ -1,0 +1,151 @@
+{
+ "name": "Open Rocker",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "A mechanical arm answers a button press by pressing back.",
+  "En mekanisk arm svarer på et knappetrykk med et nytt trykk.",
+  "Механическая рука отвечает нажатием на нажатие кнопки.",
+  "Ein mechanischer Arm antwortet auf einen Tastendruck mit einem Gegendruck."
+ ],
+ "projects": [
+  "tap",
+  "cycle",
+  "story"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Point the hub forward. Insert the short ends in the left rear flange and slip a black spacer over the pair.",
+    "Vend navet frem. Stikk kortendene i venstre flens bak og tre på en svart avstandsbjelke.",
+    "Направьте ступицу вперёд. Вставьте короткие концы в левый задний фланец и наденьте чёрную проставку.",
+    "Nabe nach vorn. Stecke die kurzen Enden hinten links in den Flansch und schiebe den schwarzen Abstandhalter auf."
+   ],
+   "parts": "95658-15:1 6558-1:2 32523-0:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Sandwich the narrow rib between two 13L rails. Put blue pins in the first and third holes from the back.",
+    "Sett den smale ribben mellom to 13L-skinner. Plasser blå pinner i første og tredje hull bakfra.",
+    "Охватите узкое ребро двумя балками 13L. Синие штифты поставьте в первое и третье отверстия сзади.",
+    "Lege den schmalen Steg zwischen zwei 13L-Träger. Blau sitzt im ersten und dritten Loch von hinten."
+   ],
+   "parts": "6558-1:2 41239-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press each 7L finger rail onto two pins beside the hub cross. Leave the front ends level.",
+    "Trykk hver 7L-bjelke på to pinner ved navkrysset. Hold fronten vannrett.",
+    "Поставьте балки 7L на два штифта по бокам от креста ступицы. Выровняйте концы.",
+    "Befestige jeden 7L-Arm mit zwei Stiften am Nabenkreuz. Halte die Spitzen waagerecht."
+   ],
+   "parts": "32524-71:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pass a 7L axle through the finger tips and three grey roller bushes. Retain it with bushes on both sides.",
+    "Tre en 7L-aksel gjennom fingertuppene og tre grå bøssinger. Lås med bøssinger på begge sider.",
+    "Пропустите ось 7L через концы рычагов и три серые втулки. Закрепите втулками с обеих сторон.",
+    "Führe eine 7L-Achse durch die Spitzen und drei graue Buchsen. Sichere sie beidseits mit Buchsen."
+   ],
+   "parts": "44294-71:1 3713-71:5",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the switch stand separately. Point the button up and the short legs forward. The socket points down. Leave it unplugged on a flat table. For cable space, bridge a gap with both feet supported.",
+    "Bygg bryterstativet separat. Rett knappen opp og de korte beina frem. Kontakten vender ned. La kabelen være frakoblet på flatt bord. Gi kabelen plass i en åpning med støtte under begge føttene.",
+    "Соберите стойку отдельно. Направьте кнопку вверх, короткие плечи вперёд. Разъём направлен вниз. На ровном столе кабель не подключайте. Для кабеля оставьте зазор, подперев обе ножки.",
+    "Baue den Schalterständer separat. Der Taster zeigt nach oben, die kurzen Schenkel nach vorn. Die Buchse zeigt nach unten. Auf einer ebenen Platte bleibt sie frei von Kabeln. Lasse für das Kabel eine Lücke und stütze beide Füße ab."
+   ],
+   "parts": "95648-15:1 32526-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lock the cross with a 3L axle. Fit the blue pin one hole above it.",
+    "Lås krysset med en 3L-aksel. Sett den blå pinnen ett hull høyere.",
+    "Вставьте ось 3L в крест. Синий штифт ставится на одно отверстие выше.",
+    "Stecke eine 3L-Achse ins Kreuz. Setze Blau ein Loch darüber."
+   ],
+   "parts": "4519-71:1 6558-1:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Connect the stand to both 11L extensions at holes 1 and 3 from the front. Overlap the main rails by four holes.",
+    "Fest stativet til begge 11L-forlengere i hull 1 og 3 forfra. La fire hull overlappe hovedskinnene.",
+    "Соедините стойку с удлинителями 11L через отверстия 1 и 3 спереди. Перекройте основные балки на четыре отверстия.",
+    "Verbinde den Ständer mit beiden 11L-Verlängerungen an Loch 1 und 3 von vorn. Überlappe die Hauptträger um vier Löcher."
+   ],
+   "parts": "32525-71:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn the short legs towards the motor. Tie all three layers together at the elbows and tips.",
+    "Vend de korte beina mot motoren. Lås alle tre lag ved vinklene og endene.",
+    "Поверните короткие плечи к мотору. Соедините три слоя на сгибах и концах.",
+    "Drehe die kurzen Schenkel zum Motor. Verbinde alle drei Lagen am Knick und an den Spitzen."
+   ],
+   "parts": "32526-15:2 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre a 7L rocker under the grey roller. Its front tip sits above the button. Line up two spacers on each side.",
+    "Sentrer en 7L-vippe under den grå rullen. Fremre ende ligger over knappen. Rett inn to bøssinger på hver side.",
+    "Выровняйте качалку 7L под серым роликом. Передний конец над кнопкой. Совместите по две втулки по бокам.",
+    "Zentriere eine 7L-Wippe unter der grauen Rolle. Die vordere Spitze liegt über dem Taster. Richte je zwei Buchsen aus."
+   ],
+   "parts": "32524-71:1 3713-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Thread a 12L pivot through the loose spacers. Slide the two open guards on from the sides and pin their rear edges.",
+    "Tre en 12L-aksel gjennom bøssingene. Skyv de åpne vernene inn fra sidene og fest bakkantene.",
+    "Проведите ось 12L через втулки. Наденьте открытые ограждения с боков и зафиксируйте задние края.",
+    "Fädle die 12L-Achse durch die Buchsen. Schiebe die offenen Schutzrahmen seitlich auf und stecke die hinteren Kanten fest."
+   ],
+   "parts": "3708-0:1 64179-71:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Retain the pivot. Thread the top tie across the front of the open cover. Check that the grey roller remains visible.",
+    "Sikre akselen. Tre toppstaget gjennom fronten av det åpne dekselet. Sjekk at den grå rullen er synlig.",
+    "Закрепите ось. Вставьте верхнюю стяжку спереди открытого кожуха. Серая втулка должна оставаться видимой.",
+    "Sichere die Achse. Schiebe die obere Strebe vorn durch die offene Abdeckung. Die graue Rolle bleibt sichtbar."
+   ],
+   "parts": "3713-71:4 3708-0:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the EV3 on the two exposed blue tips with the numbered sockets towards the switch.",
+    "Fest EV3 på de to blå tappene med tallportene mot bryteren.",
+    "Наденьте EV3 на синие концы, направив порты с цифрами к переключателю.",
+    "Setze den EV3 auf die beiden blauen Enden. Die nummerierten Buchsen zeigen zum Schalter."
+   ],
+   "parts": "95646c01-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit two 9L legs through holes 2 and 4 from the top. Trace the return from finger to rocker with both leads disconnected.",
+    "Fest to 9L-bein i hull 2 og 4 ovenfra. Følg returen fra finger til vippe med begge kabler frakoblet.",
+    "Закрепите ножки 9L через отверстия 2 и 4 сверху. Проследите возврат от пальца к качалке при отключённых кабелях.",
+    "Befestige zwei 9L-Beine an Loch 2 und 4 von oben. Verfolge die Rückstellung vom Finger zur Wippe bei abgezogenen Kabeln."
+   ],
+   "parts": "2780-0:4 40490-71:2",
+   "detail": true
+  }
+ ]
+}

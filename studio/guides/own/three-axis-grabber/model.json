@@ -1,0 +1,251 @@
+{
+ "name": "Three-axis Grabber",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "Fingers grip in front while an arm lifts at the back. Extra parts beyond the two sets: 14× 4265.",
+  "Fingrer griper foran mens en arm løfter bak. Deler i tillegg til de to settene: 14× 4265.",
+  "Спереди захват сжимает пальцы, а сзади поднимается рычаг. Детали сверх двух наборов: 14× 4265.",
+  "Vorn greifen Finger, hinten hebt sich ein Arm. Teile zusätzlich zu den beiden Sets: 14× 4265."
+ ],
+ "projects": [
+  "shadow",
+  "mock",
+  "phase"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Set the EV3 screen up, inputs forward. Put a pair of black pins in the upper two holes of each side column.",
+    "Legg EV3 med skjermen opp og inngangene frem. Sett to svarte pinner i de to øverste hullene i hver siderekke.",
+    "Положите EV3 экраном вверх, входами вперёд. Вставьте чёрные штифты в два верхних отверстия каждой боковой колонки.",
+    "Lege den EV3 mit dem Display nach oben und den Eingängen nach vorn. Stecke schwarze Stifte in die oberen beiden Löcher jeder Seitenspalte."
+   ],
+   "parts": "95646-15:1 2780-0:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit four blocks with the cross holes below the pins. Point the red 2L axles forward. Centre grey 3L axles in the rear blocks.",
+    "Fest fire klosser med krysshullene under pinnene. La røde 2L-aksler peke frem. Sentrer grå 3L-aksler i de bakre klossene.",
+    "Закрепите четыре блока крестами вниз. Направьте красные оси 2L вперёд. Отцентрируйте серые оси 3L в задних блоках.",
+    "Setze vier Blöcke mit den Kreuzlöchern unter den Stiften auf. Die roten 2L-Achsen zeigen nach vorn. Zentriere graue 3L-Achsen in den hinteren Blöcken."
+   ],
+   "parts": "42003-71:4 32062-4:2 4519-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide one bent leg onto each red axle. At each rear block fit only the forward leg on the grey axle. Keep the other leg loose. Point all short ends down.",
+    "Tre ett bøyd bein på hver rød aksel. På hver bakre grå aksel setter du bare på det fremste beinet. La det andre ligge løst. Vend alle korte ender ned.",
+    "Наденьте на каждую красную ось по изогнутой ноге. На задних серых осях установите только передние ноги каждой пары. Вторые пока отложите. Направьте короткие концы вниз.",
+    "Stecke auf jede rote Achse ein Winkelbein. Setze an jedem hinteren Block nur das vordere Bein auf die graue Achse. Lass das zweite Bein lose. Alle kurzen Enden zeigen nach unten."
+   ],
+   "parts": "32009-15:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin a 9L behind each front leg. Centre two blue pins in the top two holes of each rear 9L. Press them into the first leg. Slide the second leg over the pins and grey axle together. Level all four feet.",
+    "Fest en 9L bak hvert forbein. Sentrer to blå pinner i de to øverste hullene på hver bakre 9L. Trykk dem inn i første bein. Tre det andre beinet over pinnene og den grå akselen samtidig. Still alle fire føtter plant.",
+    "Закрепите по балке 9L за каждой передней ногой. Вставьте по два синих штифта в два верхних отверстия каждой задней балки 9L по центру. Прижмите к первой ноге. Наденьте вторую сразу на штифты и серую ось. Выровняйте четыре стопы.",
+    "Befestige je eine 9L-Strebe hinter den Vorderbeinen. Zentriere zwei blaue Stifte in den oberen beiden Löchern jeder hinteren 9L-Strebe. Drücke sie ins erste Bein. Setze das zweite gleichzeitig auf Stifte und graue Achse. Richte die vier Füße eben aus."
+   ],
+   "parts": "40490-71:4 2780-0:4 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Under the front edge, set two L beams end to end. Both short arms point back. Fit one blue pin through the left bracket into the EV3. Put two blue pins in the opposite short arm, long ends down.",
+    "Sett to L-bjelker ende mot ende under forkanten. Begge korte armer peker bakover. Fest venstre vinkel til EV3 med én blå pinne. Sett to i motsatt kortarm med de lange endene ned.",
+    "Установите два угольника встык под передним краем. Короткие плечи направлены назад. Левый угольник закрепите синим штифтом на EV3. В противоположное короткое плечо вставьте два синих штифта длинными концами вниз.",
+    "Setze unter der Vorderkante zwei Winkel aneinander. Beide kurzen Arme zeigen nach hinten. Verbinde den linken Winkel mit einem blauen Stift mit dem EV3. Stecke zwei blaue Stifte mit den langen Enden nach unten in den anderen kurzen Arm."
+   ],
+   "parts": "32526-71:2 2780-0:3 6558-1:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit a 3L spacer on the two long ends. Press the upper fork tab of the large motor onto the same pins. The hub axis must be vertical.",
+    "Sett en 3L-bjelke på de to lange endene. Fest øvre motorfeste på de samme pinnene. Navaksen skal stå loddrett.",
+    "Наденьте проставку 3L на два длинных конца. Установите верхнюю проушину большого мотора на те же штифты. Ось ступицы вертикальна.",
+    "Stecke einen 3L-Träger als Abstandhalter auf die beiden langen Enden. Drücke die obere Motorlasche auf dieselben Stifte. Die Nabenachse steht senkrecht."
+   ],
+   "parts": "32523-71:1 95658-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put two pins in each hub face, one ahead of the centre and one behind. Keep the cross clear.",
+    "Sett to pinner på hver side av navet, én foran og én bak midten. Hold krysset fritt.",
+    "Вставьте по два штифта с обеих сторон ступицы, перед центром и за ним. Оставьте крест свободным.",
+    "Setze je zwei Stifte in beide Nabenseiten, einen vor und einen hinter der Mitte. Lass das Kreuz frei."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit matching white L jaws above and below the hub. Point their tips inwards. Hang an 11L rail on the other long pin under the EV3.",
+    "Sett like hvite L-kjever over og under navet. Vend spissene innover. Heng en 11L-bjelke på den andre lange pinnen under EV3.",
+    "Поставьте белые угольники над и под ступицей концами внутрь. Подвесьте балку 11L на другой длинный штифт под EV3.",
+    "Setze gleiche weiße Winkel über und unter die Nabe. Die Spitzen zeigen nach innen. Hänge einen 11L-Träger an den anderen langen Stift unter dem EV3."
+   ],
+   "parts": "32526-15:2 32525-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "On each 6L axle stack the top jaw, rail, two bushes and bottom jaw. Lock both ends. The fixed jaws sit one pitch above the matching moving jaws.",
+    "Tre øvre kjeve, bjelken, to bøssinger og nedre kjeve på hver 6L-aksel. Lås endene. De faste kjevene sitter én hullavstand høyere enn de bevegelige.",
+    "На каждую ось 6L наденьте верхнюю губку, балку, две втулки и нижнюю губку. Закрепите концы. Неподвижные губки на один шаг выше подвижных.",
+    "Schiebe auf jede 6L-Achse die obere Backe, den Träger, zwei Buchsen und die untere Backe. Sichere beide Enden. Die festen Backen sitzen einen Lochabstand höher als die beweglichen."
+   ],
+   "parts": "3706-0:2 32526-15:2 3713-71:4 4265c-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "At each tip pass a 6L axle through both jaws and three red bushes between them. Lock the ends. These two vertical posts overlap in height.",
+    "Før en 6L-aksel gjennom begge kjevene og tre røde bøssinger mellom dem ved hver spiss. Lås endene. Stolpene overlapper i høyden.",
+    "На каждом конце проведите ось 6L через обе губки и три красные втулки между ними. Закрепите концы. По высоте стойки перекрываются.",
+    "Führe an jeder Spitze eine 6L-Achse durch beide Backen und drei rote Buchsen dazwischen. Sichere die Enden. Die beiden Pfosten überlappen in der Höhe."
+   ],
+   "parts": "3706-0:2 3713-4:6 4265c-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "On the other short arm, fit two blocks underneath. Blue cross ends point down. Put the black pins in the round ends facing outwards.",
+    "Fest to klosser under den andre korte armen. Blå kryssender peker ned. Sett svarte pinner utover i de runde hullene.",
+    "Под другим коротким плечом установите два блока. Синие крестовые концы направлены вниз. В круглые отверстия вставьте чёрные штифты наружу.",
+    "Setze zwei Blöcke unter den anderen kurzen Arm. Blaue Kreuzenden zeigen nach unten. Setze schwarze Stifte nach außen in die runden Löcher."
+   ],
+   "parts": "6536-71:2 43093-1:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide the medium motor onto the pins. Turn its connector towards the rear. Push a red axle into the forward drive cross.",
+    "Skyv den mellomstore motoren inn på pinnene. Vend kontakten bakover. Sett en rød aksel inn i krysset foran.",
+    "Наденьте средний мотор на штифты разъёмом назад. Вставьте красную ось в выходное отверстие спереди.",
+    "Schiebe den mittleren Motor auf die Stifte. Die Buchse zeigt nach hinten. Schiebe eine rote Achse ins vordere Antriebskreuz."
+   ],
+   "parts": "99455-15:1 32062-4:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push the long end of the black jaw onto the red axle. The bend rises at the outside. Keep the front leg behind its plane.",
+    "Skyv den lange enden av den svarte kjeven på den røde akselen. Vinkelen peker opp ytterst. Hold det fremre benet bak kjeven.",
+    "Наденьте длинный конец чёрной губки на красную ось. Поднимите внешний изгиб вверх. Передняя нога остаётся позади губки.",
+    "Stecke das lange Ende der schwarzen Backe auf die rote Achse. Die äußere Biegung zeigt nach oben. Das Vorderbein bleibt dahinter."
+   ],
+   "parts": "32009-0:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Bridge from the cradle to the white 11L stop with a short beam. The stop sits above the black jaw. Sight along their front edges.",
+    "Koble festet til den hvite 11L-stoppen med en kort bjelke. Stoppen ligger over den svarte kjeven. Se langs forkantene.",
+    "Соедините опору с белым упором 11L короткой балкой. Упор находится над чёрной губкой. Сравните их передние кромки.",
+    "Verbinde den Träger über einen kurzen Balken mit dem weißen 11L-Anschlag. Er liegt über der schwarzen Backe. Prüfe die Vorderkanten."
+   ],
+   "parts": "32523-71:1 2780-0:2 32525-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Tie the long rail to the cradle with two short beams at right angles. The black beam runs front to back. Do not drive the finger into the stop. The model shows contact by 10 degrees.",
+    "Lås den lange bjelken til festet med to korte bjelker i rett vinkel. Den svarte går forfra og bakover. Ikke kjør fingeren mot anslaget. Modellen viser kontakt senest ved 10 grader.",
+    "Свяжите длинную балку с опорой двумя короткими балками под прямым углом. Чёрная идёт спереди назад. Не прижимайте рычаг к упору мотором. В модели при 10 градусах уже есть контакт.",
+    "Verbinde den langen Träger und die Halterung mit zwei kurzen Balken im rechten Winkel. Der schwarze verläuft längs. Fahre den Finger nicht gegen den Anschlag. Im Modell berühren sie sich spätestens bei 10 Grad."
+   ],
+   "parts": "32523-0:1 32523-71:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "On the rear side holes, stand white L beams with the short arms pointing forward. Both posts stand four pitches above the pins.",
+    "Fest hvite L-bjelker i de bakre sidehullene med korte armer fremover. Stolpene når fire hullavstander over pinnene.",
+    "На задних боковых отверстиях установите белые угольники короткими плечами вперёд. Верх стоек на четыре шага выше штифтов.",
+    "Stelle weiße Winkel mit den kurzen Armen nach vorn auf die hinteren Seitenlöcher. Die Stützen ragen vier Lochabstände über die Stifte."
+   ],
+   "parts": "32526-15:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin a grey L inside each white post. Long arms point forward above the screen. Keep both top corner holes open.",
+    "Fest en grå L innenfor hver hvite stolpe. De lange armene peker frem over skjermen. Hold begge øvre hjørnehull åpne.",
+    "Изнутри каждой стойки прикрепите серый угольник длинным плечом вперёд над экраном. Оставьте верхние угловые отверстия свободными.",
+    "Setze innen an jede weiße Stütze einen grauen Winkel. Die langen Arme zeigen über dem Display nach vorn. Lass die oberen Ecklöcher frei."
+   ],
+   "parts": "32526-71:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide the other large motor between the brackets. Its hub points back. On each 12L axle, place one black 2L sleeve on each side of the fork. Lock the back one with half bushes and the front one with full bushes.",
+    "Sett den andre store motoren mellom vinklene med navet bak. Sett en svart 2L-hylse på hver side av gaffelen på begge 12L-akslene. Lås den bakre med halve bøssinger og den fremre med hele.",
+    "Установите второй большой мотор между угольниками ступицей назад. На обе оси 12L наденьте по чёрной муфте 2L с каждой стороны вилки. Закрепите заднюю полувтулками, переднюю целыми втулками.",
+    "Setze den zweiten großen Motor mit der Nabe nach hinten zwischen die Winkel. Setze auf beide 12L-Achsen je eine schwarze 2L-Hülse auf jeder Seite der Gabel. Sichere die hintere mit halben und die vordere mit ganzen Buchsen."
+   ],
+   "parts": "95658-15:1 3708-0:2 6538a-0:4 4265c-14:2 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit two black pins to each hub face, above and below the centre cross. This pivot runs across the body.",
+    "Sett to svarte pinner i hver navside over og under krysset. Dreieaksen går på tvers av kroppen.",
+    "Поставьте по два чёрных штифта с обеих сторон ступицы над и под крестом. Ось проходит поперёк корпуса.",
+    "Setze auf beiden Seiten der Nabe je einen schwarzen Stift über und unter das Kreuz. Diese Achse verläuft quer."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lay out the two long links beside the hub. Leave them loose. Turn the red tips forward and down. Put one black pin in each red elbow pointing out.",
+    "Legg de to lange stagene løst ved navet. Vend de røde spissene frem og ned. Sett en svart pinne utover i hver røde vinkel.",
+    "Положите обе длинные тяги рядом со ступицей, пока не закрепляя. Разверните красные концы вперёд и вниз. Вставьте в угол каждой красной детали по чёрному штифту наружу.",
+    "Lege beide langen Streben lose neben die Nabe. Richte die roten Spitzen nach vorn und unten. Setze in jede rote Ecke einen schwarzen Stift nach außen."
+   ],
+   "parts": "32525-71:2 32526-4:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the two blue pins to one red tip. Add the black spacer and the other tip. Press each long link onto its tip pin and both hub pins from outside. Check clearance to the motor.",
+    "Sett to blå pinner i den ene røde spissen. Fest det svarte mellomstykket og den andre spissen. Trykk hvert langt stag utenfra på pinnen i spissen og de to navpinnene. Sjekk avstanden til motoren.",
+    "Вставьте два синих штифта в одну красную деталь. Добавьте чёрную проставку и вторую деталь. Снаружи наденьте каждую длинную тягу сразу на штифт наконечника и два штифта ступицы. Проверьте зазор до мотора.",
+    "Setze beide blauen Stifte in eine rote Spitze. Ergänze den schwarzen Abstandhalter und die zweite Spitze. Drücke jede lange Strebe von außen auf den Stift der Spitze und die beiden Nabenstifte. Prüfe den Abstand zum Motor."
+   ],
+   "parts": "32523-0:1 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin the two 9L rails inside the grey brackets. Seven holes project towards the jaws. Keep the motor socket accessible.",
+    "Fest to 9L-bjelker innenfor de grå vinklene. Sju hull stikker frem mot kjevene. Hold motorkontakten fri.",
+    "Закрепите две балки 9L внутри серых угольников. Семь отверстий выступают к губкам. Сохраните доступ к разъёму мотора.",
+    "Setze die beiden 9L-Träger innen an die grauen Winkel. Sieben Löcher ragen nach vorn zu den Backen. Lass die Motorbuchse frei."
+   ],
+   "parts": "40490-15:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre the ultrasonic head with two bushes on either side of the cross hole. Pass two 8L axles through the rails and rib. Fit four half bushes outside. Leave the jaws and tail unloaded.",
+    "Sentrer ultralydhodet med to bøssinger på hver side av krysshullet. Før to 8L-aksler gjennom bjelker og ribbe. Sett fire halve bøssinger utenpå. La kjever og hale være uten last.",
+    "Отцентрируйте датчик двумя втулками с каждой стороны крестового отверстия. Проведите две оси 8L через балки и ребро. Снаружи поставьте четыре полувтулки. Не нагружайте губки и хвост.",
+    "Zentriere den Ultraschallkopf mit je zwei Buchsen auf beiden Seiten des Kreuzlochs. Führe zwei 8L-Achsen durch Träger und Steg. Setze außen vier halbe Buchsen auf. Lass Backen und Schwanz unbelastet."
+   ],
+   "parts": "95652-15:1 3707-0:2 4265c-14:4 3713-71:4",
+   "detail": true
+  }
+ ]
+}

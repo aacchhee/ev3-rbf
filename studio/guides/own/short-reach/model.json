@@ -1,0 +1,140 @@
+{
+ "name": "Short Reach",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "A lifting arm keeps a model cup upright as it rises.",
+  "En løftearm holder en modellkopp rett mens den løftes.",
+  "Подъёмный рычаг сохраняет вертикальное положение чашки.",
+  "Ein Hubarm hält einen Modellbecher beim Anheben aufrecht."
+ ],
+ "projects": [
+  "lift",
+  "phase",
+  "shadow"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Set the large motor upside down with its red hub at the front. Leave the brick aside.",
+    "Legg den store motoren opp ned med det røde navet foran. Vent med klossen.",
+    "Переверните большой мотор красной ступицей вперёд. Блок пока отложите.",
+    "Lege den großen Motor umgedreht mit der roten Nabe nach vorn hin. Lass den Stein beiseite."
+   ],
+   "parts": "95658-15:1"
+  },
+  {
+   "text": [
+    "Put two black pins in the inner rear flange. Fit holes 2 and 4 of a grey 5L beam.",
+    "Sett to svarte pinner i den indre flensen bak. Bruk hull 2 og 4 i en grå 5L-bjelke.",
+    "Вставьте два чёрных штифта во внутренний задний фланец. Наденьте серую балку 5L отверстиями 2 и 4.",
+    "Stecke zwei schwarze Stifte in den hinteren Innenflansch. Setze einen grauen 5L-Träger mit Loch 2 und 4 darauf."
+   ],
+   "parts": "2780-0:2 32316-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Join the second 5L beam at holes 1, 3 and 5. Leave two pins facing the brick in the gaps.",
+    "Fest den andre 5L-bjelken i hull 1, 3 og 5. La to pinner peke mot klossen i mellomrommene.",
+    "Закрепите вторую балку 5L через отверстия 1, 3 и 5. В соседних отверстиях оставьте два штифта для блока.",
+    "Verbinde den zweiten 5L-Träger an Loch 1, 3 und 5. Stecke zwei Stifte für den Stein in die Lücken."
+   ],
+   "parts": "2780-0:5 32316-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put a black pin on either side of the cross on each red disc. Leave the centre free.",
+    "Sett en svart pinne på hver side av krysset på begge røde skiver. La midten være åpen.",
+    "Вставьте чёрные штифты с двух сторон от креста на каждом красном диске. Центр оставьте свободным.",
+    "Setze auf jeder roten Scheibe je einen schwarzen Stift vor und hinter das Kreuz. Die Mitte bleibt frei."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit two grey 13L arms over both pin pairs. Count holes 1 and 3 from the motor end.",
+    "Trykk to grå 13L-armer på pinneparene. Tell hull 1 og 3 fra motorenden.",
+    "Поставьте серые рычаги 13L на обе пары штифтов. Считайте отверстия 1 и 3 от мотора.",
+    "Drücke zwei graue 13L-Arme auf die Stiftpaare. Zähle Loch 1 und 3 vom Motorende."
+   ],
+   "parts": "41239-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre a 7L axle in the front hole of the lower row. Slide one bush against each side of the lug.",
+    "Sentrer en 7L-aksel i fremste hull i nedre rad. Skyv en bøssing inntil hver side av festet.",
+    "Вставьте ось 7L по центру переднего отверстия нижнего ряда. С обеих сторон прижмите втулки к выступу.",
+    "Zentriere eine 7L-Achse im vorderen Loch der unteren Reihe. Schiebe beidseits eine Buchse bis an den Steg."
+   ],
+   "parts": "44294-71:1 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide hole 2 of each lower arm onto the shaft. Add outer bushes without squeezing the arms.",
+    "Tre hull 2 i hver nedre arm på akselen. Sett på ytre bøssinger uten å klemme armene.",
+    "Наденьте нижние рычаги вторым отверстием на ось. Поставьте наружные втулки без зажима.",
+    "Schiebe Loch 2 der unteren Arme auf die Achse. Sichere außen mit Buchsen, ohne die Arme zu klemmen."
+   ],
+   "parts": "41239-71:2 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press the EV3 onto the two exposed pins with numbered ports towards the arms. Keep the cable loose and disconnected.",
+    "Trykk EV3 på de to frie pinnene med tallportene mot armene. La kabelen ligge frakoblet.",
+    "Прижмите EV3 к двум штифтам, направив пронумерованные порты к рычагам. Кабель не подключайте.",
+    "Drücke den EV3 auf die zwei freien Stifte. Die nummerierten Buchsen zeigen zu den Armen. Lass das Kabel abgezogen."
+   ],
+   "parts": "95646c01-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the carrier separately. Space two 7L beams four pitches apart. Centre long blue pins at holes 1, 5 and 6 from the cup end.",
+    "Bygg holderen separat. Legg to 7L-bjelker med fire hullavstanders mellomrom. Sentrer lange blå pinner i hull 1, 5 og 6 fra koppen.",
+    "Соберите держатель отдельно. Разнесите балки 7L на четыре шага. Установите синие штифты по центру отверстий 1, 5 и 6 от чашки.",
+    "Baue den Halter separat. Lege zwei 7L-Träger im Abstand von vier Lochmitten aus. Zentriere lange blaue Stifte in Loch 1, 5 und 6 vom Becherende."
+   ],
+   "parts": "32524-71:2 6558-1:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a 5 × 7 frame on each side at holes 1 and 5. These two upright frames represent the decorative cup.",
+    "Sett en 5 × 7-ramme på hver side i hull 1 og 5. De stående rammene utgjør pyntekoppen.",
+    "Установите рамки 5 × 7 по бокам на штифты в отверстиях 1 и 5. Вертикальные рамки изображают декоративную чашку.",
+    "Stecke beidseits einen 5 × 7-Rahmen auf Loch 1 und 5. Die stehenden Rahmen bilden den Schaubecher."
+   ],
+   "parts": "64179-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press two L beams onto the remaining tips. Point their short legs back along the lower arms.",
+    "Trykk to L-bjelker på de siste tappene. Vend de korte armene bakover langs de nedre bjelkene.",
+    "Наденьте два уголка на свободные концы. Направьте короткие плечи назад вдоль нижних рычагов.",
+    "Drücke zwei Winkel auf die übrigen Enden. Die kurzen Schenkel weisen an den unteren Armen nach hinten."
+   ],
+   "parts": "32526-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Nest the carrier between the arms. Fit four smooth pins from outside at the tips. Check the cup stays vertical in the drawing. No power, real cup or liquid.",
+    "Sett holderen mellom armene. Trykk inn fire glatte pinner utenfra ytterst. Sjekk at koppen står loddrett på tegningen. Ingen strøm, ekte kopp eller væske.",
+    "Вложите держатель между рычагами. Снаружи вставьте четыре гладких штифта в концы. Проверьте вертикаль чашки по рисунку. Без питания, настоящей чашки и жидкости.",
+    "Setze den Halter zwischen die Arme. Stecke vier glatte Stifte von außen durch die Spitzen. Prüfe den senkrechten Becher in der Zeichnung. Kein Strom, echter Becher oder Flüssigkeit."
+   ],
+   "parts": "3673-71:4",
+   "detail": true
+  }
+ ]
+}

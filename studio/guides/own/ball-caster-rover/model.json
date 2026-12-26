@@ -1,0 +1,164 @@
+{
+ "name": "Ball Caster Rover",
+ "kit": "45544 + 45560",
+ "lesson": "fll-drive",
+ "ports": {
+  "B": "large",
+  "C": "large"
+ },
+ "optional": "",
+ "summary": [
+  "A quick two-motor build for drawing routes on the floor with wheel movements.",
+  "En lettbygd robot med to motorer som kan kjøre mønstre på gulvet.",
+  "Простая модель с двумя моторами рисует траектории колёсами на полу.",
+  "Ein einfacher Roboter mit zwei Motoren fährt Muster auf dem Boden."
+ ],
+ "projects": [
+  "square",
+  "initial",
+  "eight",
+  "return"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Lay the EV3 screen up. Turn the lettered ports towards you. Build matching sides with the drive hubs at the screen end.",
+    "Legg EV3-en med skjermen opp og bokstavportene mot deg. Bygg to speilvendte sider med drivnavene ved skjermenden.",
+    "Положите EV3 экраном вверх и буквенными портами к себе. Соберите стороны зеркально, ведущие ступицы у экрана.",
+    "Lege den EV3 mit dem Display nach oben und den Buchstabenanschlüssen zu dir. Baue beide Seiten spiegelbildlich mit den Antriebsnaben am Displayende."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Put black pins into the first and third holes of each horizontal side row nearest the display. Leave the centre holes open.",
+    "Sett svarte pinner i første og tredje hull i hver vannrette hullrekke nærmest skjermen. La midthullene stå åpne.",
+    "Вставьте чёрные штифты в первое и третье отверстия горизонтальных боковых рядов у экрана. Оставьте средние отверстия свободными.",
+    "Stecke schwarze Stifte in das erste und dritte Loch jeder waagerechten Seitenreihe am Display. Lass die mittleren Löcher frei."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the short arms of two white L beams onto the pairs. The long arms hang down beside the lettered ports. Seat the hidden pins fully.",
+    "Tre de korte armene på to hvite L-bjelker over pinneparene. De lange armene henger ned ved bokstavportene. Trykk de skjulte pinnene helt inn.",
+    "Наденьте короткие плечи двух белых уголков на пары штифтов. Длинные плечи свисают у буквенных портов. Вдавите скрытые штифты до упора.",
+    "Setze die kurzen Schenkel der weißen Winkel auf die Stiftpaare. Die langen Schenkel hängen neben den Buchstabenanschlüssen nach unten. Drücke die verdeckten Stifte ganz ein."
+   ],
+   "parts": "32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Count from each top corner. Insert three black pins from outside in holes 2, 3 and 4. Keep both end holes clear of these new pins.",
+    "Tell fra øverste hjørne. Sett tre svarte pinner utenfra i hull 2, 3 og 4. De to endehullene skal være fri for nye pinner.",
+    "Считайте от верхнего угла. Вставьте снаружи по три чёрных штифта в отверстия 2, 3 и 4. В крайние отверстия новые штифты не ставьте.",
+    "Zähle von der oberen Ecke. Stecke von außen drei schwarze Stifte in Loch 2, 3 und 4. An den Enden kommen keine weiteren Stifte hinzu."
+   ],
+   "parts": "2780-0:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit a second white L over the three pins. Its short leg runs along the bottom towards ports 1–4. Put black pins in the two end holes of that leg.",
+    "Tre en ny hvit L-bjelke på de tre pinnene. Den korte armen går nederst mot portene 1–4. Sett svarte pinner i begge endehullene på denne armen.",
+    "Наденьте второй белый уголок на три штифта. Его короткое плечо проходит снизу к портам 1–4. Поставьте чёрные штифты в крайние отверстия этого плеча.",
+    "Stecke einen zweiten weißen Winkel auf die drei Stifte. Sein kurzer Schenkel verläuft unten zu den Anschlüssen 1–4. Stecke schwarze Stifte in die beiden äußeren Löcher dieses Schenkels."
+   ],
+   "parts": "32526-15:2 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the outer holes of the upper motor tabs onto the two black pins on each side. Red hubs face A–D, cable sockets face 1–4. Support both motors until the bridge is in place.",
+    "Fest ytterhullene i de øvre motorfestene på de to svarte pinnene på hver side. De røde navene skal være ved A–D og kabelkontaktene ved 1–4. Støtt motorene til broen er på plass.",
+    "Установите крайние отверстия верхних креплений моторов на пары чёрных штифтов. Красные ступицы у A–D, разъёмы моторов у 1–4. Поддерживайте моторы до установки перемычки.",
+    "Stecke die äußeren Löcher der oberen Motorlaschen auf die schwarzen Stiftpaare. Die roten Naben liegen bei A–D, die Kabelbuchsen bei 1–4. Stütze die Motoren, bis die Brücke sitzt."
+   ],
+   "parts": "95658-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn over. Lay a white 15L beam across the motor ends below the cable sockets. Pin its outer two holes at each end to the motors.",
+    "Snu modellen. Legg en hvit bjelke på 15L på tvers av motorendene under kabelkontaktene. Fest de to ytterste hullene på hver side til motorene.",
+    "Переверните модель. Положите белую балку 15L поперёк торцов моторов под разъёмами. Два крайних отверстия с каждой стороны закрепите на моторах.",
+    "Drehe das Modell um. Lege einen weißen 15L-Balken quer über die Motorenden unterhalb der Kabelbuchsen. Verbinde die beiden äußeren Löcher an jedem Ende mit den Motoren."
+   ],
+   "parts": "32278-15:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "First build the small unit separately. Pin the four-peg block to holes 3 and 5 of a grey 7L beam. Slide it onto holes 7 and 9 of the white beam with the 7L against the EV3.",
+    "Bygg først en egen liten del. Fest blokken med fire tapper i hull 3 og 5 på en grå bjelke på 7L. Skyv tappene inn i hull 7 og 9 på den hvite bjelken med 7L mot EV3-en.",
+    "Сначала соберите узел отдельно. Прикрепите блок с четырьмя штырями к отверстиям 3 и 5 серой балки 7L. Вставьте штыри в отверстия 7 и 9 белой балки, прижав балку 7L к EV3.",
+    "Baue zuerst die kleine Einheit separat. Befestige den Vierstiftblock in Loch 3 und 5 eines grauen 7L-Balkens. Schiebe die Zapfen in Loch 7 und 9 des weißen Balkens. Der 7L-Balken liegt am EV3 an."
+   ],
+   "parts": "32524-71:1 48989-71:1 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "From below, push two red stop pins through holes 1 and 7 of the grey 7L beam into the EV3. Leave the stops on the underside of the beam. Check that neither motor can pivot.",
+    "Skyv to røde stoppinner nedenfra gjennom hull 1 og 7 i den grå 7L-bjelken og inn i EV3-en. Kragene skal ligge mot undersiden av bjelken. Sjekk at ingen av motorene kan vippe.",
+    "Вставьте снизу два красных штифта с упором через отверстия 1 и 7 серой балки 7L в блок EV3. Упоры должны прилегать к балке снизу. Проверьте, что моторы не качаются.",
+    "Drücke zwei rote Stifte mit Anschlag von unten durch Loch 1 und 7 des grauen 7L-Balkens in den EV3. Die Anschläge liegen unten am Balken an. Prüfe, ob beide Motoren fest sitzen."
+   ],
+   "parts": "32054-4:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push the outer holes of the dark socket onto the two remaining pegs. Its circular opening must face the floor.",
+    "Trykk de ytterste hullene i den mørke holderen på de to ledige tappene. Den runde åpningen skal vende mot gulvet.",
+    "Наденьте крайние отверстия тёмного держателя на два оставшихся штыря. Круглое отверстие должно смотреть в пол.",
+    "Drücke die äußeren Löcher der dunklen Fassung auf die freien Zapfen. Die runde Öffnung zeigt zum Boden."
+   ],
+   "parts": "92911-72:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press in the steel ball until it stays behind the lip. Check that it rolls freely in every direction.",
+    "Trykk stålkulen inn til kanten holder den på plass. Kontroller at den ruller fritt i alle retninger.",
+    "Вдавите стальной шар за кромку держателя. Убедитесь, что он свободно вращается во все стороны.",
+    "Drücke die Stahlkugel über den Rand, bis sie hält. Prüfe, ob sie sich in alle Richtungen frei drehen lässt."
+   ],
+   "parts": "99948-494:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a grey 7L axle through each motor until flush inside. Slide on a full grey bush from outside, leaving 3L exposed.",
+    "Skyv en grå aksel på 7L gjennom hver motor til den flukter på innsiden. Skyv en hel grå bøssing inn fra utsiden. La 3L stikke ut.",
+    "Вставьте в каждый мотор серую ось 7L заподлицо с внутренней стороной. Снаружи наденьте полную серую втулку. Оставьте снаружи 3L.",
+    "Schiebe je eine graue 7L-Achse innen bündig durch den Motor. Schiebe von außen eine ganze graue Buchse auf. 3L bleiben frei."
+   ],
+   "parts": "44294-71:2 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the two 56 mm tyres on their rims. Turn the cross-shaped sockets inwards. Push the wheels onto the axles until the sleeves meet the bushes.",
+    "Sett de to dekkene på 56 mm på felgene. Vend de korsformede åpningene innover. Skyv hjulene på akslene til navene møter bøssingene.",
+    "Наденьте шины 56 мм на обода. Поверните крестообразные отверстия внутрь. Надвиньте колёса на оси до втулок.",
+    "Ziehe die beiden 56-mm-Reifen auf die Felgen. Die kreuzförmigen Öffnungen zeigen nach innen. Schiebe die Räder bis an die Buchsen."
+   ],
+   "parts": "56908-71:2 41897-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit one full grey bush outside each hub. Leave a hair of end play. Turn each wheel and check the tyre clears the motor all the way round.",
+    "Fest en hel grå bøssing utenfor hvert nav. La det være litt slark langs akselen. Drei hjulene og se at dekkene går klar av motorene hele veien.",
+    "Наденьте снаружи на каждую ось полную серую втулку. Оставьте небольшой осевой люфт. Прокрутите колёса и проверьте зазор между шинами и моторами.",
+    "Setze außen auf jede Nabe eine ganze graue Buchse. Lass etwas Axialspiel. Drehe jedes Rad und prüfe, ob der Reifen rundum frei läuft."
+   ],
+   "parts": "3713-71:2",
+   "detail": true
+  }
+ ]
+}

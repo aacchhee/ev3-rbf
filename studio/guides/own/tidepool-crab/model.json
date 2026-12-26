@@ -1,0 +1,250 @@
+{
+ "name": "Tidepool Crab",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "Six legs move from one motor. Turn it by hand first. Extra parts beyond the two sets: 12× 3648, 3× 3649, 3× 3706, 1× 40490, 4× 6536, 6× 6587.",
+  "Én motor beveger seks bein. Drei den for hånd først. Deler i tillegg til de to settene: 12× 3648, 3× 3649, 3× 3706, 1× 40490, 4× 6536, 6× 6587.",
+  "Один мотор двигает шесть ног. Сначала проверните его рукой. Детали сверх двух наборов: 12× 3648, 3× 3649, 3× 3706, 1× 40490, 4× 6536, 6× 6587.",
+  "Ein Motor bewegt sechs Beine. Drehe ihn zuerst von Hand. Teile zusätzlich zu den beiden Sets: 12× 3648, 3× 3649, 3× 3706, 1× 40490, 4× 6536, 6× 6587."
+ ],
+ "projects": [
+  "tracks",
+  "stride",
+  "reverse"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Start the six-legged rocker. Lay the two 15L rails six holes apart. Place three pins under each rail, at holes 1, 9 and 15 from the output end.",
+    "Start med rammen til de seks beina. Legg de to 15L-bjelkene med seks hulls avstand. Sett pinner under hver bjelke i hull 1, 9 og 15 fra motorportene.",
+    "Начните со схемы для шести ног. Разнесите балки 15L на шесть шагов. Вставьте штифты снизу в отверстия 1, 9 и 15 от края с портами моторов.",
+    "Beginne mit dem Rahmen für sechs Beine. Lege die 15L-Träger sechs Lochabstände auseinander. Setze von unten Stifte in Loch 1, 9 und 15 ab der Motorseite."
+   ],
+   "parts": "32278-15:2 2780-0:6"
+  },
+  {
+   "text": [
+    "Fit three 11L ties. Pin through the third hole from each end. The middle tie sits one hole behind the centre.",
+    "Fest tre 11L-tverrbjelker i tredje hull fra hver ende. Den midterste ligger ett hull bak midten.",
+    "Поставьте три поперечины 11L на третьи отверстия от краёв. Средняя балка смещена на один шаг назад.",
+    "Stecke die drei 11L-Querträger auf die jeweils dritten Löcher von außen. Der mittlere Träger sitzt ein Loch hinter der Mitte."
+   ],
+   "parts": "32525-71:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put axle pins through holes 2 and 4 from each end, cross ends down. Keep the blocks loose until step 6. Their eyes face outward below holes 1 and 3.",
+    "Bruk hull 2 og 4 fra hver ende av alle tre tverrbjelkene. Sett blå pinner med akselendene ned. Hold klossene løse til trinn 6, med hullene utover under hull 1 og 3.",
+    "Вставьте синие штифты полуосями вниз в отверстия 2 и 4 от обоих краёв каждой из трёх перекладин. Оставьте блоки свободными до шага 6. Проушины направлены наружу под отверстиями 1 и 3.",
+    "Nutze an allen drei Querträgern Loch 2 und 4 von jedem Ende. Setze die blauen Stifte mit den Achsenden nach unten ein. Lass die Verbinder bis Schritt 6 lose. Richte die Ösen nach außen unter Loch 1 und 3."
+   ],
+   "parts": "43093-1:12 6536-71:12",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build six loose brackets. On each L point the short arm in. Attach a 7L behind it at holes 2 and 3 counting from the corner, extending down. Put a black pin in the short tip. Keep all brackets off the frame.",
+    "Bygg seks løse fester. Vend den korte L-armen inn. Fest en 7L bak den i hull 2 og 3 regnet fra hjørnet, med enden ned. Sett en svart pinne i den korte spissen. Vent med rammen.",
+    "Соберите шесть отдельных опор. Направьте короткое плечо внутрь. Закрепите сзади балку 7L вниз в отверстиях 2 и 3, считая от угла. В короткий конец вставьте чёрный штифт. К раме пока не крепите.",
+    "Baue sechs lose Halter. Kurzer L-Arm nach innen. Befestige hinten einen 7L-Träger nach unten in Loch 2 und 3, ab der Ecke gezählt. Setze einen schwarzen Stift ins kurze Ende. Halte die Halter getrennt."
+   ],
+   "parts": "32526-71:6 2780-0:18 32524-71:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Insert a studded 3L through the lowest hole of each 7L, stud behind. Fit a bush in front.",
+    "Tre en 3L med knott gjennom nederste hull i hver 7L, knotten bak. Sett på foringen foran.",
+    "Вставьте ось 3L с выступом сзади в нижнее отверстие каждой 7L. Спереди наденьте втулку.",
+    "Stecke je eine 3L-Achse mit Noppe hinten ins unterste Loch jeder 7L und vorne eine Buchse auf. Befestige die Halter an den inneren Ösen."
+   ],
+   "parts": "6587-69:6 3713-71:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Join both loose blocks to each bracket. Use its black pin and a 6L axle through the corner. Fit bushes at the back and against the outer eye. Press the six units up under the ties. Free ends face A–D in front and middle, inputs at the rear.",
+    "Fest begge løse klosser til hvert feste med den svarte pinnen og en 6L-aksel i hjørnet. Sett foringer bak og mot ytre øye. Trykk enhetene opp under tverrbjelkene. Frie ender mot A–D foran og i midten, mot inngangene bak.",
+    "Соедините каждую опору с двумя свободными блоками чёрным штифтом и осью 6L через угол. Поставьте втулки сзади и у внешней проушины. Наденьте узлы снизу на поперечины. Свободные концы спереди и в центре к A–D, сзади к входам.",
+    "Befestige zwei lose Blöcke mit schwarzem Stift und 6L-Achse durch die Ecke an jedem Halter. Buchsen hinten und an der äußeren Öse aufstecken. Drücke die Einheiten von unten an die Querträger. Freie Enden vorn und mittig zu A–D, hinten zu den Eingängen."
+   ],
+   "parts": "3706-0:6 3713-71:12",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit blue axle pins in holes 5 and 7 of both rails. Keep the four blocks loose. Point their round eyes one hole back. Push black pins into the eyes from inside.",
+    "Sett blå akselpinner i hull 5 og 7 på begge bjelkene. Hold de fire festene løse. Vend de runde hullene ett hakk bak og sett inn svarte pinner fra innsiden.",
+    "Вставьте синие полуоси со штифтами в отверстия 5 и 7 обеих балок. Четыре блока пока не крепите. Направьте проушины на шаг назад. Вставьте чёрные штифты изнутри.",
+    "Setze blaue Achsstifte in Loch 5 und 7 beider Träger. Lass die vier Verbinder lose. Richte die Ösen ein Loch nach hinten und stecke die schwarzen Stifte von innen ein."
+   ],
+   "parts": "43093-1:4 6536-71:4 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "With the output towards A–D, pin both 5L hangers to the motor in black. Push the blue axle ends into the lower crosses from both sides. Seat the round ends in hole 2 from below on both 9L hangers. Add the loose blocks at the tops, then press the unit up onto all four axle ends.",
+    "Rett motoren mot A–D. Fest begge 5L-oppheng med svarte pinner. Før de blå akselendene inn i de nedre krysshullene fra hver side. Fest de runde endene i hull 2 nedenfra på 9L-opphengene. Sett de løse festene øverst. Press enheten opp på de fire akselendene.",
+    "Направьте выход мотора к A–D. Закрепите подвески 5L чёрными штифтами. Вставьте синие полуоси в нижние кресты с обеих сторон. На круглые концы наденьте подвески 9L через отверстия 2 снизу. Закрепите блоки сверху на подвесках и наденьте весь узел снизу на четыре полуоси.",
+    "Richte den Motor auf A–D. Befestige die 5L-Hänger mit schwarzen Stiften. Drücke die blauen Achsenden von beiden Seiten in die unteren Kreuze. Die runden Enden kommen in Loch 2 von unten der 9L-Hänger. Setze die losen Verbinder oben an die Hänger und drücke die Einheit von unten auf alle vier Achsenden."
+   ],
+   "parts": "99455-15:1 2780-0:2 43093-1:2 32316-71:2 40490-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a 3L axle into the output. Seat a 40-tooth gear on the end with a half-module gap to the motor. Centre a tooth opposite a gap on either side.",
+    "Sett en 3L-aksel i motoren. Monter et 40-tannshjul ytterst med en halv modul til motoren. La tennene møte mellomrommene på begge sider.",
+    "Вставьте ось 3L в мотор. Поставьте шестерню на 40 зубьев на конце, оставив зазор в полмодуля. Совместите зубцы с впадинами с обеих сторон.",
+    "Stecke eine 3L-Achse in den Ausgang. Lasse zwischen dem Motor und dem 40-Zahn-Rad ein halbes Modul frei. Auf beiden Seiten trifft Zahn auf Lücke."
+   ],
+   "parts": "4519-71:1 3649-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "From the inputs thread each 9L through the rear pair of bearings, a bush and both middle bearings. Add a 24T wheel, bush and coupler. Feed a 6L from A–D through both bearings and the 40T wheel into the coupler.",
+    "Tre hver 9L fra inngangene gjennom bakre lagerpar, en foring og begge midtre lagre. Sett på et 24T-hjul, foring og skjøt. Før en 6L fra A–D gjennom begge lagre og 40T-hjulet inn i skjøten.",
+    "Со стороны входов проведите каждую ось 9L через заднюю пару опор, втулку и обе средние опоры. Добавьте шестерню 24T, втулку и муфту. Со стороны A–D вставьте ось 6L через обе опоры и шестерню 40T в муфту.",
+    "Führe jede 9L-Achse von den Eingängen durch beide hinteren Lager, eine Buchse und beide mittleren Lager. Ergänze 24T-Rad, Buchse und Verbinder. Schiebe von A–D eine 6L-Achse durch beide Lager und das 40T-Rad in den Verbinder."
+   ],
+   "parts": "60485-71:2 3713-71:4 3648b-72:2 59443-71:2 3706-0:2 3649-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press four 24T wheels onto the open ends. Check the upper row from each end.",
+    "Trykk fire 24T-hjul på de åpne endene. Sjekk øvre rad fra begge ender.",
+    "Наденьте четыре шестерни 24T на свободные концы. Проверьте верхний ряд с обоих торцов.",
+    "Drücke vier 24T-Räder auf die freien Enden. Prüfe die obere Reihe von beiden Enden aus."
+   ],
+   "parts": "3648b-72:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Mesh a 24T on each lower shaft. Turn the shaft and bush with the gear. Keep the axle tip inside the cross.",
+    "Sett et 24T-hjul på hver nedre aksel i inngrep. Vri aksel og foring sammen med hjulet. Akseltuppen skal være inne i krysset.",
+    "Установите шестерню 24T на каждую нижнюю ось. Поворачивайте ось со втулкой вместе с шестернёй. Конец оси должен остаться в крестовом отверстии.",
+    "Setze je ein 24T-Rad unten in Eingriff. Drehe Achse und Buchse mit dem Rad. Die Achsspitze bleibt im Kreuzloch."
+   ],
+   "parts": "3648b-72:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Look from A–D for all six pins. Choose the upper right hole on the four end wheels and the opposite hole on both middle wheels. Use smooth grey pins on the free faces.",
+    "Se fra A–D for alle seks pinner. Velg øvre høyre hull på de fire endehjulene og motsatt hull på begge midthjulene. Bruk glatte grå pinner på de frie sidene.",
+    "Смотрите со стороны A–D. Выберите верхнее правое отверстие на четырёх крайних шестернях и противоположное на двух средних. Вставьте гладкие серые штифты со свободных сторон.",
+    "Blicke für alle sechs Stifte von A–D aus. Wähle an den vier Endrädern das Loch oben rechts und an den beiden mittleren Rädern das gegenüberliegende. Setze glatte graue Stifte auf den freien Seiten ein."
+   ],
+   "parts": "3673-71:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit one white 9L onto each crank pin through hole 1. Spread the rods out to both sides. Leave the last three holes accessible.",
+    "Fest en hvit 9L på hver sveivpinne i hull 1. Spre stagene til begge sider. Hold de tre siste hullene tilgjengelige.",
+    "Наденьте по белой тяге 9L отверстием 1 на каждый штифт кривошипа. Разведите тяги в стороны. Оставьте доступ к трём последним отверстиям.",
+    "Stecke je eine weiße 9L-Strebe mit Loch 1 auf den Kurbelstift. Spreize die Stangen zu beiden Seiten. Halte die letzten drei Löcher zugänglich."
+   ],
+   "parts": "40490-15:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put a black pin in the short tip of each red L and a tan pin in the corner, long end out. Press them into holes 7 and 9 of the rod from behind. The long arm hangs down.",
+    "Sett en svart pinne i den korte spissen av hver røde L og en beige i hjørnet, lang ende ut. Trykk dem inn bakfra i hull 7 og 9. Lang arm henger ned.",
+    "Вставьте чёрный штифт в короткий конец красного уголка, бежевый в угол длинным концом наружу. Прижмите сзади к отверстиям 7 и 9 тяги. Длинное плечо вниз.",
+    "Setze einen schwarzen Stift ins kurze Ende jedes roten Winkels und einen beigen in die Ecke, langes Ende nach außen. Drücke beide von hinten in Loch 7 und 9 der Stange. Der lange Arm hängt unten."
+   ],
+   "parts": "32526-4:6 2780-0:6 32556a-19:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit each grey 11L over the tan pin and the exposed top axle together. Work from the middle out.",
+    "Tre hver grå 11L over den beige pinnen og øvre aksel samtidig. Begynn i midten.",
+    "Наденьте каждую серую 11L одновременно на бежевый штифт и верхнюю ось. Начните с середины.",
+    "Schiebe jede graue 11L-Strebe zugleich auf den beigen Stift und die obere Achse. Beginne in der Mitte."
+   ],
+   "parts": "32525-72:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Retain each grey link with a bush. Leave enough play for free rotation.",
+    "Lås hvert grått stag med en foring. La det dreie fritt.",
+    "Закрепите каждую серую тягу втулкой. Оставьте зазор для свободного вращения.",
+    "Sichere jede graue Strebe mit einer Buchse. Lass Spiel zum Drehen."
+   ],
+   "parts": "3713-71:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "Extend the three red elbows shown with white 9L beams. Pin holes 1 and 3 to holes 3 and 5 counting the red corner as 1.",
+    "Forleng de tre viste røde vinklene med hvite 9L. Fest hull 1 og 3 i hull 3 og 5 fra det røde hjørnet som er hull 1.",
+    "Удлините три показанных красных уголка белыми балками 9L. Соедините отверстия 1 и 3 с отверстиями 3 и 5, считая красный угол за 1.",
+    "Verlängere die drei gezeigten roten Winkel mit weißen 9L-Trägern. Verbinde Loch 1 und 3 mit Loch 3 und 5, die rote Ecke zählt als 1."
+   ],
+   "parts": "2780-0:6 40490-15:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Attach the red toes at holes 7 and 9 of each white leg. Cross holes up, short tips inward. Compare the two end toes from A–D.",
+    "Fest røde tær i hull 7 og 9 på hvert hvitt bein. Krysshull opp, korte spisser inn. Sammenlign endetærne fra A–D.",
+    "Закрепите красные лапки в отверстиях 7 и 9 каждой белой ноги. Крестовые отверстия вверх, короткие концы внутрь. Сравните крайние лапки со стороны A–D.",
+    "Befestige die roten Zehen in Loch 7 und 9 jedes weißen Beins. Kreuzlöcher nach oben, kurze Spitzen nach innen. Vergleiche die Enden von A–D aus."
+   ],
+   "parts": "2780-0:6 32140-4:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Extend the three red elbows shown with white 9L beams. Pin holes 1 and 3 to holes 3 and 5 counting the red corner as 1.",
+    "Forleng de tre viste røde vinklene med hvite 9L. Fest hull 1 og 3 i hull 3 og 5 fra det røde hjørnet som er hull 1.",
+    "Удлините три показанных красных уголка белыми балками 9L. Соедините отверстия 1 и 3 с отверстиями 3 и 5, считая красный угол за 1.",
+    "Verlängere die drei gezeigten roten Winkel mit weißen 9L-Trägern. Verbinde Loch 1 und 3 mit Loch 3 und 5, die rote Ecke zählt als 1."
+   ],
+   "parts": "2780-0:6 40490-15:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Attach the red toes at holes 7 and 9 of each white leg. Cross holes up, short tips inward. Compare the two end toes from A–D.",
+    "Fest røde tær i hull 7 og 9 på hvert hvitt bein. Krysshull opp, korte spisser inn. Sammenlign endetærne fra A–D.",
+    "Закрепите красные лапки в отверстиях 7 и 9 каждой белой ноги. Крестовые отверстия вверх, короткие концы внутрь. Сравните крайние лапки со стороны A–D.",
+    "Befestige die roten Zehen in Loch 7 und 9 jedes weißen Beins. Kreuzlöcher nach oben, kurze Spitzen nach innen. Vergleiche die Enden von A–D aus."
+   ],
+   "parts": "2780-0:6 32140-4:3",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin the second holes from both ends of each rail. Bring the motor lead up on the input side. Keep it clear of the moving rods.",
+    "Sett pinner i nest ytterste hull i hver ende. Før motorkabelen opp på inngangssiden, unna stagene.",
+    "Вставьте штифты во вторые отверстия с каждого конца. Выведите кабель мотора вверх со стороны входов, вдали от тяг.",
+    "Stecke Stifte in die zweiten Löcher von beiden Enden. Führe das Motorkabel an den Eingängen nach oben, weg von den Streben."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lower the EV3 onto the pins. Route the lead to A. This original rocker has no claws. Check the crank path and foot contact before applying a load. Walking is untested.",
+    "Senk EV3-klossen ned på pinnene. Før kabelen til A. Denne varianten har ingen klør. Sjekk sveivbanen og fotfestet før belastning. Gangen er uprøvd.",
+    "Поставьте EV3 на штифты. Подведите кабель к A. В этой версии нет клешней. До нагрузки проверьте ход кривошипов и контакт стоп. Ходьба не испытана.",
+    "Senke den EV3 auf die Stifte. Führe das Kabel zu A. Diese Variante hat keine Scheren. Prüfe Kurbelweg und Bodenkontakt vor jeder Belastung. Das Gehen ist ungetestet."
+   ],
+   "parts": "95646-15:1",
+   "detail": true
+  }
+ ]
+}

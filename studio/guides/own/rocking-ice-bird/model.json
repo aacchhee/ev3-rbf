@@ -1,0 +1,151 @@
+{
+ "name": "Rocking Ice Bird",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "Broad feet support the walker as its weight shifts from side to side. Extra parts beyond the two sets: 2× 32039, 4× 4265, 1× 64392.",
+  "Brede føtter støtter roboten mens vekten flyttes fra side til side. Deler i tillegg til de to settene: 2× 32039, 4× 4265, 1× 64392.",
+  "Широкие ступни поддерживают шагающего робота при переносе веса. Детали сверх двух наборов: 2× 32039, 4× 4265, 1× 64392.",
+  "Breite Füße stützen den Läufer, wenn er sein Gewicht verlagert. Teile zusätzlich zu den beiden Sets: 2× 32039, 4× 4265, 1× 64392."
+ ],
+ "projects": [
+  "stride",
+  "tracks",
+  "cycle"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Lay the 13-hole soles parallel. Point both cross holes forward.",
+    "Legg sålene med 13 hull parallelt. Vend begge tverrhullene frem.",
+    "Положите полозья на 13 отверстий параллельно. Направьте поперечные отверстия вперёд.",
+    "Lege die Sohlen mit 13 Löchern parallel. Beide Querbohrungen zeigen nach vorn."
+   ],
+   "parts": "41239-71:2 32039-0:2 43093-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin each toe bar through hole 4 from its inner end. Leave three holes between the pin and that end.",
+    "Fest hver tåbjelke i hull 4 fra innsiden. La tre hull stå igjen innenfor pinnen.",
+    "Закрепите каждую поперечину в четвёртом отверстии от внутреннего края. До края остаются три отверстия.",
+    "Befestige jeden Zehenbalken im vierten Loch von innen. Drei Löcher bleiben innen frei."
+   ],
+   "parts": "43093-1:2 32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put a black pin in the middle hole of each short white arm. Keep both angles loose until step 6. Their short arms face the toes.",
+    "Sett en svart pinne i midterste hull i hver korte hvite arm. Hold vinklene løse til trinn 6. De korte armene skal peke mot tærne.",
+    "Вставьте по чёрному штифту в среднее отверстие каждого короткого белого плеча. До шага 6 не крепите уголки к подошвам. Короткие плечи направьте к носкам.",
+    "Stecke je einen schwarzen Stift ins mittlere Loch der kurzen weißen Schenkel. Lass beide Winkel bis Schritt 6 lose. Die kurzen Schenkel zeigen zu den Zehen."
+   ],
+   "parts": "32526-15:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold both red rotors in the same phase. Use the lower round holes for the blue pins.",
+    "Hold de røde rotorene i samme fase. Sett de blå pinnene i de nederste runde hullene.",
+    "Совместите фазы красных роторов. Вставьте синие штифты в нижние круглые отверстия.",
+    "Richte beide roten Rotoren gleich aus. Setze die blauen Stifte in die unteren runden Löcher."
+   ],
+   "parts": "95658-15:2 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lock each ankle to its rotor with a five-hole splint. Fit the centre axle and the lower black pin.",
+    "Lås hver ankel til rotoren med en femhullsbjelke. Sett inn midtakselen og den nederste svarte pinnen.",
+    "Зафиксируйте голеностоп балкой на пять отверстий. Вставьте центральную ось и нижний чёрный штифт.",
+    "Fixiere jedes Fußgelenk mit einem Fünflochbalken am Rotor. Setze die Mittelachse und den unteren schwarzen Stift ein."
+   ],
+   "parts": "32316-71:2 2780-0:2 87083-72:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Add one black pin ahead of each first heel pin. Press the pairs into holes 1 and 2 from the back of each sole. Leave the space above the heels clear for rocking.",
+    "Sett en svart pinne foran hver hælpinne. Trykk parene inn i hull 1 og 2 bakfra på hver såle. Hold plassen over hælene fri så kroppen kan gynge.",
+    "Добавьте по чёрному штифту перед первым штифтом пятки. Вставьте пары в отверстия 1 и 2 от заднего края каждой подошвы. Оставьте место над пятками для наклона корпуса.",
+    "Setze vor jeden Fersenstift einen weiteren schwarzen Stift. Drücke die Paare von hinten gezählt in Loch 1 und 2 jeder Sohle. Lass über den Fersen Platz zum Wippen."
+   ],
+   "parts": "2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Bring the side rails forward from the top motor tabs. Use blue axle pins below the black pins to stop the motors turning on their mounts.",
+    "Før sidebjelkene frem fra de øverste motorfestene. Sett blå akselpinner under de svarte pinnene så motorene ikke vrir seg.",
+    "Направьте боковые балки вперёд от верхних ушек моторов. Ниже чёрных штифтов вставьте синие полуоси, чтобы моторы не поворачивались.",
+    "Führe die Seitenträger von den oberen Motorlaschen nach vorn. Setze blaue Achsstifte unter die schwarzen Stifte, damit sich die Motoren nicht verdrehen."
+   ],
+   "parts": "32524-71:4 43093-1:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold the brick upright with A–D above the screen. Fit the black pins, press the left assembly on from the side, then press on the right. Keep the display forward.",
+    "Hold klossen loddrett med A–D over skjermen. Sett i svarte pinner. Trykk først på venstre halvdel fra siden, så høyre. La skjermen vende frem.",
+    "Держите блок вертикально, порты A–D над экраном. Установите чёрные штифты. Сбоку присоедините сначала левую половину, затем правую. Экран направьте вперёд.",
+    "Halte den Stein aufrecht, A–D über dem Display. Setze schwarze Stifte ein. Drücke zuerst die linke Hälfte von der Seite an, dann die rechte. Das Display zeigt nach vorn."
+   ],
+   "parts": "95646-15:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Use opposite fairings for the flippers. Run the stop axles through the shoulders. Both tips hang down.",
+    "Bruk speilvendte paneler til vingene. Før de grå akslene gjennom skuldrene. Begge spissene peker ned.",
+    "Для крыльев возьмите парные панели. Проведите серые оси через плечи. Оба конца смотрят вниз.",
+    "Nimm die spiegelbildlichen Verkleidungen als Flügel. Führe die grauen Achsen durch die Schultern. Beide Spitzen zeigen nach unten."
+   ],
+   "parts": "64682-0:1 64392-0:1 87083-72:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fix the two neck sockets to the upper back, one on either side. Keep the top ports clear.",
+    "Fest halsfestene øverst på ryggen, ett på hver side. Hold portene øverst åpne.",
+    "Закрепите две опоры шеи вверху спины по обеим сторонам. Оставьте верхние порты доступными.",
+    "Befestige die Halslager oben am Rücken, eines je Seite. Halte die oberen Buchsen frei."
+   ],
+   "parts": "6536-71:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lay out the two neck beams, the 8L axle and the centre bush. Keep them separate until the sensor goes in at step 13.",
+    "Legg frem begge nakkebjelkene, 8L-akselen og midtforingen. Hold dem adskilt til sensoren settes inn i trinn 13.",
+    "Подготовьте обе балки шеи, ось 8L и центральную втулку. До установки датчика на шаге 13 держите детали отдельно.",
+    "Lege die beiden Halsstreben, die 8L-Achse und die mittlere Buchse bereit. Lass sie bis zum Einbau des Sensors in Schritt 13 getrennt."
+   ],
+   "parts": "40490-71:2 3707-0:1 3713-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Prepare two loose lower brackets. Put two blue pins in each red angle, long ends inward. Add the grey 3L spacers. Save the half bushes. Keep the neck open.",
+    "Lag to løse nedre fester. Sett to blå pinner i hver rød vinkel med lange ender innover. Tre på de grå 3L-mellomstykkene. Spar halvforingene. Hold halsen åpen.",
+    "Подготовьте два нижних крепления. Вставьте в каждый красный уголок по два синих штифта длинными концами внутрь. Наденьте серые проставки 3L. Отложите полувтулки. Пока не замыкайте шею.",
+    "Bereite zwei lose untere Halter vor. Setze je zwei blaue Stifte mit langen Enden nach innen in die roten Winkel. Stecke die grauen 3L-Abstandhalter auf. Lege die Halbbuchsen beiseite. Lass den Hals offen."
+   ],
+   "parts": "32523-71:2 32140-4:2 6558-1:4 4265c-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre the blue pin in the rear sensor hole. Press the neck beams onto it. Slip the base between the sockets. Feed the 8L axle through with the bush between the beams. Fit the lower brackets and half bushes. Pin the upper angles at holes 2 and 3 from the top, tips forward. Fit the 6L axle with a bush beside each eye cross face. Cap both ends.",
+    "Sentrer den blå pinnen i bakre sensorhull. Press nakkebjelkene på. Sett foten mellom festene. Tre 8L-akselen gjennom med foringen mellom bjelkene. Fest nedre vinkler og halvforinger. Fest øvre vinkler i hull 2 og 3 ovenfra med spissene frem. Tre 6L-akselen gjennom med en foring på hver side av sensorens krysshull. Lås begge ender.",
+    "Установите синий штифт по центру заднего отверстия датчика. Наденьте балки шеи. Вставьте основание между блоками. Проденьте ось 8L со втулкой между балками. Установите нижние крепления и полувтулки. Закрепите верхние уголки в отверстиях 2 и 3 сверху концами вперёд. Вставьте ось 6L со втулками по бокам крестового отверстия датчика. Закрепите концы.",
+    "Zentriere den blauen Stift im hinteren Sensorloch. Drücke die Halsstreben darauf. Schiebe die Basis zwischen die Blöcke. Führe die 8L-Achse mit der Buchse zwischen den Streben ein. Setze die unteren Halter und Halbbuchsen auf. Befestige die oberen Winkel in Loch 2 und 3 von oben mit den Spitzen nach vorn. Schiebe die 6L-Achse mit je einer Buchse neben dem Sensorkreuz ein. Sichere beide Enden."
+   ],
+   "parts": "95652-15:1 6558-1:1 32140-4:2 2780-0:4 3713-71:2 3706-0:1 4265c-14:2",
+   "detail": true
+  }
+ ]
+}

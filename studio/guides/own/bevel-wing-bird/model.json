@@ -1,0 +1,211 @@
+{
+ "name": "Bevel-wing Bird",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "One motor in the rooster’s head drives both wings. Extra parts beyond the two sets: 4× 3648, 2× 3649, 4× 4265, 2× 60935.",
+  "Én motor i hodet på hanen driver begge vingene. Deler i tillegg til de to settene: 4× 3648, 2× 3649, 4× 4265, 2× 60935.",
+  "Один мотор в голове петуха двигает оба крыла. Детали сверх двух наборов: 4× 3648, 2× 3649, 4× 4265, 2× 60935.",
+  "Ein Motor im Kopf des Hahns bewegt beide Flügel. Teile zusätzlich zu den beiden Sets: 4× 3648, 2× 3649, 4× 4265, 2× 60935."
+ ],
+ "projects": [
+  "pose",
+  "cycle",
+  "story"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Make two separate drives. On each outer fork fit blue pins in the two round holes. Leave a beam-width gap for the spacers.",
+    "Bygg to separate drev. Sett blå pinner i de to runde hullene på hver ytre gaffel. La det stå en bjelkebredde til avstandsstykkene.",
+    "Соберите два отдельных привода. Вставьте синие штифты в круглые отверстия внешних вилок. Оставьте зазор шириной в балку для втулок.",
+    "Baue zwei einzelne Antriebe. Stecke blaue Stifte in beide runden Löcher der äußeren Gabeln. Lass eine Balkenbreite für die Buchsen frei."
+   ],
+   "parts": "95658-15:2 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Work on the loose grey 11L rails. Count from the fork. Put a 6L axle in hole 10 with a bush inside. Keep the outer end one stud proud.",
+    "Arbeid på de løse grå 11L-bjelkene. Tell fra gaffelen. Sett en 6L-aksel i hull 10 med foring innenfor. La én enhet stikke ut.",
+    "Возьмите свободные серые балки 11L. Считая от вилки, вставьте ось 6L в отверстие 10, втулкой внутрь. Оставьте снаружи одно деление.",
+    "Arbeite an den losen grauen 11L-Trägern. Zähle von der Gabel. Stecke eine 6L-Achse in Loch 10 mit einer Buchse innen. Lass außen eine Einheit frei."
+   ],
+   "parts": "32525-71:2 3706-0:2 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put 3L axles in holes 2 and 6 with bushes inside. Press each rail onto the fork pins and feed the long axle into the red hub at the same time.",
+    "Sett 3L-aksler i hull 2 og 6 med foringer innenfor. Trykk bjelken på gaffelpinnene og før samtidig langakselen inn i det røde navet.",
+    "Вставьте оси 3L в отверстия 2 и 6, втулками внутрь. Надевайте балку на штифты вилки, одновременно вводя длинную ось в красную ступицу.",
+    "Setze 3L-Achsen mit Buchsen innen in Loch 2 und 6. Schiebe den Träger auf die Gabelstifte und führe zugleich die lange Achse in die rote Nabe."
+   ],
+   "parts": "4519-71:4 3713-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide two 24-tooth gears onto each rail’s end shafts. Mesh a 40-tooth gear between them. Line up the four-hole patterns on both small gears.",
+    "Skyv to 24-tanns hjul på endeakslene på hver bjelke. Sett et 40-tanns hjul mellom dem. Rett inn hullmønstrene på småhjulene likt.",
+    "На крайние оси каждой балки наденьте шестерни на 24 зуба. Между ними введите в зацепление колесо на 40 зубьев. Совместите рисунок отверстий малых шестерён.",
+    "Schiebe zwei 24er-Zahnräder auf die äußeren Achsen jedes Trägers. Setze ein 40er dazwischen. Richte beide kleinen Lochbilder gleich aus."
+   ],
+   "parts": "3648b-72:4 3649-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Look from the same side for both legs. Use matching holes on each pair, upper front on one leg and lower rear on the other. Press the white 11L onto the smooth pins at holes 2 and 10.",
+    "Se fra samme side på begge ben. Bruk like hull i hvert par, øverst foran på ett ben og nederst bak på det andre. Trykk hvit 11L på glatte pinner i hull 2 og 10.",
+    "Смотрите на обе ноги с одной стороны. Выберите одинаковые отверстия в каждой паре, спереди вверху на одной ноге и сзади внизу на другой. Наденьте белую балку 11L на гладкие штифты отверстиями 2 и 10.",
+    "Betrachte beide Beine von derselben Seite. Wähle je Paar gleiche Löcher, vorne oben auf einem Bein und hinten unten am anderen. Drücke die weiße 11L mit Loch 2 und 10 auf die glatten Stifte."
+   ],
+   "parts": "3673-71:4 32525-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Count from the front of each white link. Hang red 11L beams by their second holes at positions 1 and 7, on the outside.",
+    "Tell forfra på hvert hvite stag. Heng røde 11L utenpå ved hull 1 og 7 gjennom det andre hullet.",
+    "Считайте от переднего конца каждой белой тяги. В отверстиях 1 и 7 снаружи закрепите красные балки 11L через второе отверстие.",
+    "Zähle von vorne an jeder weißen Stange. Hänge rote 11L außen an Loch 1 und 7 jeweils durch ihr zweites Loch."
+   ],
+   "parts": "32525-4:4 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin a white 15L inside each rear leg at hole 4 from the back. Rest its tenth hole against the other leg.",
+    "Fest en hvit 15L innenfor hvert bakben i hull 4 bakfra. Legg hull 10 mot det andre benet.",
+    "Изнутри прикрепите белую балку 15L к задней стойке через отверстие 4 сзади. Совместите отверстие 10 с другой стойкой.",
+    "Befestige eine weiße 15L innen am hinteren Bein in Loch 4 von hinten. Lege Loch 10 am anderen Bein an."
+   ],
+   "parts": "32278-15:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Brace each rectangle outside with a grey 11L. Fit a black pin at the third hole from the top of the rear leg. Use a blue pin through all three layers at the front foot joint.",
+    "Stiv av hver ramme med grå 11L utenpå. Sett svart pinne i tredje hull ovenfra på bakbenet. Fest alle tre lag foran nederst med blå pinne.",
+    "Снаружи укрепите рамы серыми диагоналями 11L. Вставьте чёрный штифт в третье отверстие сверху задней стойки. Спереди внизу соедините три слоя синим штифтом.",
+    "Verstrebe die Rahmen außen mit grauen 11L. Setze einen schwarzen Stift ins dritte Loch von oben am hinteren Bein. Verbinde vorne unten alle drei Lagen mit einem blauen Stift."
+   ],
+   "parts": "32525-71:2 2780-0:2 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the dark blocks in pairs inside each runner with crosses pointing down. Count from the rear. Put the crosses at 1 and 12 on the high foot, 5 and 15 on the low foot. Match the direction shown.",
+    "Fest de mørke klossene parvis innenfor hver såle med kryssene ned. Tell bakfra. Sett kryssene ved 1 og 12 på høy fot, 5 og 15 på lav fot. Følg bildet.",
+    "Внутри каждой подошвы попарно закрепите тёмные блоки крестами вниз. Считайте сзади. Кресты у делений 1 и 12 на поднятой ноге, 5 и 15 на нижней. Соблюдайте направление на рисунке.",
+    "Setze die dunklen Verbinder paarweise innen an die Sohlen, Kreuze nach unten. Zähle von hinten. Kreuze auf 1 und 12 am hohen Fuß, 5 und 15 am tiefen. Beachte die Ausrichtung."
+   ],
+   "parts": "42003-72:8 6558-1:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press blue axle ends up into the blocks. Clip the yellow 15L toes on by their end two holes. Interleave the toes before joining the drives. Keep them parallel.",
+    "Trykk de blå akselendene opp i klossene. Fest gule 15L-tær i de to ytterste hullene. Flett tærne før drevene kobles sammen. Hold dem parallelle.",
+    "Вставьте синие полуоси снизу в блоки. Защёлкните жёлтые пальцы 15L двумя крайними отверстиями. Перед соединением приводов расположите пальцы в шахматном порядке параллельно друг другу.",
+    "Drücke die blauen Achsenden von unten in die Verbinder. Stecke die gelben 15L-Zehen mit den zwei Endlöchern auf. Verschränke die Zehen vor dem Zusammenbau der Antriebe. Halte sie parallel."
+   ],
+   "parts": "43093-1:8 32278-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold the EV3 between the motors with the display underneath. Put black pins in the two ends of each front column.",
+    "Hold EV3 mellom motorene med skjermen ned. Sett svarte pinner i endene av hver fremre hullrekke.",
+    "Удерживайте EV3 между моторами экраном вниз. Установите чёрные штифты в крайние отверстия каждой передней колонки.",
+    "Halte den EV3 mit dem Display nach unten zwischen den Motoren. Setze schwarze Stifte an beide Enden jeder vorderen Lochreihe."
+   ],
+   "parts": "95646-15:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit a 5L between each motor fork and the EV3. The inset shows the two loose spacers. Match holes 2 and 4. Trap the blue pins between the inner fork tabs and the brick as you bring them together.",
+    "Legg en 5L mellom hver motorgaffel og EV3. Detaljbildet viser de to løse avstandsstykkene. Bruk hull 2 og 4. Sett i de blå pinnene før du presser de indre gaflene mot klossen.",
+    "Установите балку 5L между каждой вилкой и EV3. На врезке показаны обе проставки отдельно. Используйте отверстия 2 и 4. Вставьте синие штифты до соединения внутренних проушин с блоком.",
+    "Setze je einen 5L-Träger zwischen Motorgabel und EV3. Die Detailansicht zeigt beide Abstandhalter einzeln. Nutze Loch 2 und 4. Stecke die blauen Stifte ein, bevor du die inneren Laschen und den Stein zusammendrückst."
+   ],
+   "parts": "32316-71:2 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the white 9L uprights to the front pins. Place a grey 3L inside each post, one hole below the top. Leave the lowest hole in each 3L open.",
+    "Sett hvite 9L-stolper på pinnene foran. Legg en grå 3L innenfor hver stolpe ett hull fra toppen. Hold nederste hull i hver 3L fritt.",
+    "Поставьте белые стойки 9L на передние штифты. Установите серую балку 3L изнутри, на одно отверстие ниже верха. Оставьте её нижнее отверстие свободным.",
+    "Stecke die weißen 9L-Stützen auf die vorderen Stifte. Setze innen je einen grauen 3L-Träger ein Loch unter der Spitze an. Lass dessen unteres Loch frei."
+   ],
+   "parts": "40490-15:2 32523-71:2 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Set the white angles beside their blue pins with the short arms down and the long arms back. Leave them loose until the motor is between them in step 16.",
+    "Legg de hvite vinklene ved siden av de blå pinnene med korte armer ned og lange bakover. La dem være løse til motoren er mellom dem i trinn 16.",
+    "Положите белые угольники рядом с синими штифтами короткими плечами вниз, длинными назад. Закрепите их только на шаге 16, когда между ними будет мотор.",
+    "Lege die weißen Winkel neben ihre blauen Stifte. Die kurzen Schenkel zeigen nach unten, die langen nach hinten. Lass die Winkel lose, bis in Schritt 16 der Motor dazwischen liegt."
+   ],
+   "parts": "32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn the medium motor socket forward. Attach a black 3L upright to each side of the drive end. Red collars face out at the top.",
+    "Vend kontakten på den mellomstore motoren frem. Fest en loddrett svart 3L på hver side av drivenden. Røde krager vender ut øverst.",
+    "Разверните средний мотор разъёмом вперёд. По бокам выходного вала закрепите вертикальные чёрные балки 3L. Красные втулки сверху смотрят наружу.",
+    "Richte die Buchse des mittleren Motors nach vorn. Setze beidseits am Abtrieb einen schwarzen 3L-Träger senkrecht an. Die roten Kragen zeigen oben nach außen."
+   ],
+   "parts": "99455-15:1 32523-0:2 32054-4:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin each black upright to its white bracket before pressing the sides together. Slide the 12L axle through both posts and the lower motor tabs. Cap both ends.",
+    "Fest de svarte stolpene i de hvite vinklene før du presser sidene sammen. Skyv 12L-akselen gjennom stolpene og de nedre motorfestene. Lås begge ender.",
+    "Соедините чёрные стойки с белыми угольниками перед сжатием боковин. Проведите ось 12L через стойки и нижние проушины мотора. Закрепите концы.",
+    "Stifte die schwarzen Streben an die weißen Winkel, bevor du die Seiten zusammendrückst. Schiebe die 12L-Achse durch beide Stützen und die unteren Motorlaschen. Sichere beide Enden."
+   ],
+   "parts": "2780-0:2 3708-0:1 4265c-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide the 3L axle into the motor cross. Add one full bush and a black 12-tooth double bevel gear. Leave the space behind it open.",
+    "Skyv 3L-akselen inn i motorkrysset. Sett på en hel bøssing og et svart dobbelt konisk tannhjul med 12 tenner. La plassen bak stå fri.",
+    "Вставьте ось 3L в крестовину мотора. Наденьте полную втулку и чёрную двойную коническую шестерню с 12 зубьями. Оставьте место за ней.",
+    "Schiebe die 3L-Achse ins Motorkreuz. Setze eine ganze Buchse und ein schwarzes Doppelkegelrad mit 12 Zähnen auf. Lass dahinter Platz."
+   ],
+   "parts": "4519-71:1 3713-71:1 32270-0:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Thread the 10L shaft across the brackets. Seat a bush inside each bracket. Place the second 12-tooth gear beside the bush on the left in the rear view. Check that a tooth faces a gap.",
+    "Tre 10L-akselen gjennom vinklene. Sett en bøssing innenfor hver vinkel. Sett det andre 12-tannshjulet ved bøssingen til venstre sett bakfra. Sjekk at en tann møter et mellomrom.",
+    "Проведите ось 10L через угольники. Поставьте втулки изнутри. Вторую шестерню с 12 зубьями установите у левой втулки, если смотреть сзади. Совместите зуб с впадиной.",
+    "Schiebe die 10L-Achse quer durch die Winkel. Setze innen je eine Buchse auf. Platziere das zweite 12er-Rad von hinten gesehen neben der linken Buchse. Ein Zahn zeigt in eine Lücke."
+   ],
+   "parts": "3737-0:1 32270-0:1 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide both wing crosses onto the shaft. Keep the free round holes behind the shaft and both tips high. Fit the half bushes. Check the gap over the EV3 before trying any movement.",
+    "Skyv krysshullene i vingene på akselen. La de runde hullene vende bakover og begge spissene opp. Sett på halve bøssinger. Sjekk klaringen over EV3 før du beveger vingene.",
+    "Наденьте крылья крестовыми отверстиями на ось. Оставьте круглые отверстия сзади, а кончики вверху. Закрепите полувтулками. Проверьте зазор над блоком EV3 до движения.",
+    "Schiebe beide Flügel mit den Kreuzlöchern auf die Achse. Die runden Löcher zeigen nach hinten, beide Spitzen nach oben. Setze halbe Buchsen auf. Prüfe vor jeder Bewegung den Abstand zum EV3."
+   ],
+   "parts": "60935-0:2 4265c-14:2",
+   "detail": true
+  }
+ ]
+}
