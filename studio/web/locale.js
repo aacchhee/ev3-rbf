@@ -24,11 +24,11 @@ function localize(id) {
   const q = selector => document.querySelector(selector);
   for (const [selector,key] of Object.entries({
     '#menu span':'menu','#codeGroup h2':'groupCode','#modeGroup h2':'groupMode','#robotGroup h2':'groupRobot',
-    '#guideGroup h2':'groupGuides','#viewGroup h2':'groupView','#blocks':'blocks','#open':'open','#save':'save',
+    '#guideGroup h2':'groupGuides','#viewGroup h2':'groupView','#blocks':'blocks','#new':'newFile','#open':'open','#save':'save',
     '#inspect':'inspect','#compile':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
     '#connectionTitle':'connect','#stepsToConnect':'portHelp','#connectionReload':'reloadPage',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
-    '#playable':'onlySound','#checks h2':'checks','#compileHelp':'compileHelp','#pair h2':'pair','#pair p':'addressHint',
+    '#checks h2':'checks','#compileHelp':'compileHelp','#pair h2':'pair','#pair p':'addressHint',
     '#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
   })) {
     q(selector).textContent = t(key);
@@ -43,9 +43,9 @@ function localize(id) {
   $('guides').textContent = t('guides');
   if (window.browserStudio && window!==parent) parent.postMessage({studioLanguage:id},location.origin);
   renderConnection();
+  files?.render();
   q('#simulate span').textContent = '  '+t('simulate');
-  $('convert').textContent = t(python ? 'toBlocks':'toCode');
-  ['examples','chime','touchDemo','loops','message','empty'].forEach((key,i) =>
+  ['examples','chime','touchDemo','loops','message'].forEach((key,i) =>
     $('sample').options[i].text = t(key));
   q('#sample optgroup').label = t('readyMade');
   for (const key of ['port','button','limit']) $(key).parentNode.firstChild.nodeValue = t(key)+' ';

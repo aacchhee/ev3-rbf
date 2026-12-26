@@ -27,7 +27,6 @@ button:disabled { cursor:default; opacity:.54 }
 .mode { display:flex; padding:4px; background:#eff1f8; border-radius:12px }
 .mode button { background:none; color:#505f7b; border:none; min-height:35px }
 .mode button[aria-pressed=true] { color:white; background:var(--accent); box-shadow:0 1px 3px #2a205436 }
-#convert { color:var(--accent); border-color:#dad5fa; background:#f6f4ff }
 main { position:relative; display:flex; flex:1; min-height:0 }
 #workbench { flex:1; min-width:0; position:relative; background:#f6f8fc }
 #canvas,#code,#pythonEditor { position:absolute; inset:0; height:100%; width:100% }
@@ -200,7 +199,16 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #checks { margin:14px 0 10px }
 #checks button { display:block; width:100%; margin-top:9px; white-space:normal }
 #checks small { display:block; margin:3px 2px 0 }
-#playable { display:block; border-top:1px solid var(--line); padding-top:9px }
+/* Tabs appear with the second open program. */
+#tabs { display:flex; gap:4px; padding:5px 12px 0; overflow-x:auto; flex-shrink:0; background:#eef1f8; border-bottom:1px solid var(--line); zoom:var(--size) }
+#tabs[hidden] { display:none }
+.tab { display:flex; flex:none; align-items:center; border:1px solid transparent; border-bottom:0; border-radius:9px 9px 0 0 }
+.tab.current { background:white; border-color:var(--line); box-shadow:inset 0 3px var(--accent) }
+.tab button { border:0; background:none; font-weight:500; padding:0 4px 0 12px; max-width:15rem; overflow:hidden; text-overflow:ellipsis }
+.tab.current button:first-child { font-weight:650 }
+.tab .closeTab { padding:0; width:32px; font-size:17px; color:#52617c }
+.tab button:hover { background:#dfe5f2 }
+.tab input { width:11rem; min-height:32px; margin:3px }
 #mismatch { width:30rem; color:var(--ink); line-height:1.5 }
 #mismatch button { white-space:normal; min-height:44px }
 #mismatch #mismatchStay { background:var(--accent); border-color:var(--accent); color:white }

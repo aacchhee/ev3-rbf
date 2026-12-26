@@ -38,7 +38,7 @@ module.exports = async function review({page, click, methods}) {
     if (kind === 'disabled') assert.ok(restored.disabled);
     else assert.equal(restored.note,'Behold dette! ü');
     assert.ok(JSON.stringify(snapshot).includes(kind === 'disabled' ? 'MANUALLY_DISABLED' : 'Behold dette!'));
-    for (const id of ['simulate','compile','save','convert']) {
+    for (const id of ['simulate','compile','save','python']) {
       const index = methods.length;
       await click(id);
       const invoked = methods.slice(index);

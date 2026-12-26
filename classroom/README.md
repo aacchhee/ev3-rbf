@@ -51,8 +51,9 @@ The two editor views share one Python lesson. VS Code uses the
 3. Select your paired brick and allow access if Chrome asks. Check for the battery
    percentage. Choose **Try an example**, **Play two tones**, then **Run on robot**.
 
-After connecting on either platform, each button performs its action immediately. Only a single stack
-of sound and wait commands is accepted on hardware. **Run on robot** checks the
+After connecting on either platform, each button performs its action immediately. Any program
+that **Check program** accepts can run, motors included. Clear the path first, and
+press **Back** on the EV3 to stop. **Run on robot** checks the
 current program, sends it if missing or different, verifies it and starts it once.
 **Send to robot** leaves it ready to run from File Navigation, PyRBF, Lesson.
 Both use the same reserved file `PyRBF/Lesson.rbf`. Keep a copy of anything you

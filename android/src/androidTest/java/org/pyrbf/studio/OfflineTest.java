@@ -138,7 +138,7 @@ public final class OfflineTest {
             eval(app, "document.getElementById('scale').click();document.getElementById('larger').click()");
             until(app, "document.getElementById('scale').textContent === '125%' && " +
                     "parseFloat(getComputedStyle(document.querySelector('.blocklyToolboxCategoryLabel')).fontSize) > 18");
-            eval(app, "document.getElementById('convert').click()");
+            eval(app, "document.getElementById('python').click()");
             until(app, "document.getElementById('code').value.includes('robot.beep(523')");
             eval(app, "document.getElementById('simulate').click()");
             until(app, "document.getElementById('events').textContent.includes('784 Hz')");

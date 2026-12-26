@@ -102,11 +102,13 @@ class StudioLink(unittest.TestCase):
             link.exchange = lambda request: malformed
             self.assertIn("error", json.loads(request_json('{"method":"battery"}', link)))
 
-    def test_motion_cannot_enter_playback(self):
+    def test_programs_that_cannot_be_sent_never_reach_the_link(self):
         link = MemoryChannel()
-        for source in ("robot.move('forward', 1, 'seconds')",
-                       "for _ in range(2):\n    robot.beep(500, .1)", "robot.led('red')"):
-            for method in ("play", "direct", "upload"):
+        for source, methods in (("robot.move('forward', 1, 'seconds')", ("direct",)),
+                                ("for _ in range(2):\n    robot.beep(500, .1)", ("direct",)),
+                                ("robot.motor_start('B', 'clockwise')", ("play", "direct", "upload")),
+                                ("while True:\n    robot.beep(500, .1)", ("play", "direct", "upload"))):
+            for method in methods:
                 result = json.loads(request_json(json.dumps(dict(method=method, source=source)), link))
                 self.assertIn("error", result)
         self.assertEqual(link.commands, [])

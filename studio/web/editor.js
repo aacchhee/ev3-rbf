@@ -4,10 +4,9 @@ const panel = document.querySelector('aside');
 const samples = {
   touch:"if robot.pressed(1):\n    robot.write('Hello!', 1)\n    robot.beep(660, 0.2)\nelse:\n    robot.write('Try touch 1', 1)",
   loops:"robot.move_speed(20)\nfor _ in range(3):\n    robot.move('forward', 1, 'seconds')\n    robot.steer(100, 0.5, 'rotations')",
-  message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)",
-  empty:"pass"
+  message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)"
 };
-let editor, python = false, busy = false, ticket = 0, connected = null;
+let editor, files, python = false, busy = false, ticket = 0, connected = null;
 const requests = new Map();
 window.complete = (id, result) => {
   requests.get(id)?.(result);
@@ -54,9 +53,20 @@ function active() {
   if (python) editor.checkWorkspace();
   return python ? {source:$('code').value} : {program:editor.read()};
 }
+const capture = () => ({python, code:$('code').value, blocks:editor.snapshot()});
+// What the blocks say, leaving out where they stand. Moving a block is not an unsaved change.
+let known;
+function meaning() {
+  try { return JSON.stringify(editor.read(true))+editor.loose().length; } catch { return ''; }
+}
+function fill({program,source}) {
+  editor.load(program);
+  $('code').value = source;
+  switchTo(false);
+}
 function persist() {
   try {
-    localStorage.setItem('lesson-v1', JSON.stringify({python, code:$('code').value, blocks:editor.snapshot()}));
+    localStorage.setItem('lesson-v1', JSON.stringify(capture()));
     return true;
   } catch {
     status(t('local'),true);
@@ -81,11 +91,11 @@ function switchTo(py) {
   window.PythonEditor?.display(py,t('code'));
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
-  $('convert').textContent = t(py ? 'toBlocks' : 'toCode');
   warning(null);
   scheduleCheck();
   if (!py) editor.resize();
   showPanel(false);
+  known = meaning();
   persist();
 }
 function action(fn) {
@@ -93,14 +103,13 @@ function action(fn) {
     if (busy || !editor) return;
     stopReplay();
     busy = true;
-    document.querySelector('nav').inert = true;
-    $('workbench').inert = true;
+    const parts = ['tools','lesson','tabs','workbench'].map($);
+    for (const part of parts) part.inert = true;
     try { await fn(); }
     catch (e) { status(e.message,true); }
     finally {
       busy = false;
-      document.querySelector('nav').inert = false;
-      $('workbench').inert = false;
+      for (const part of parts) part.inert = false;
     }
   };
 }
@@ -279,9 +288,19 @@ async function start() {
       // Leave current advice in place until the next check finishes.
       if (!python) scheduleCheck();
       if (document.querySelector('#canvas .loose')) editor.markLoose(true);
+      const now = meaning();
+      if (known !== undefined && now !== known) files.touch();
+      known = now;
       persist();
     });
   }
+  files = installFiles({capture, renamed:name => status(name), show(state) {
+    editor.restore(state.blocks);
+    $('code').value = state.code;
+    switchTo(state.python);
+    welcome();
+    status(files.name);
+  }});
   create();
   // The banner and footer can both wrap without a window resize.
   new ResizeObserver(() => {
@@ -325,7 +344,13 @@ async function start() {
     editor.restore(saved.blocks);
     $('code').value = saved.code;
     switchTo(saved.python);
-  } else editor.load(initial.program);
+    if (!localStorage.getItem('lesson-tabs')) files.restored();
+  } else {
+    editor.load(initial.program);
+    known = meaning();
+    files.starter();
+  }
+  files.render();
 
   // The keys on the virtual brick and the menu below it hold the same input.
   const keys = document.querySelectorAll('.keypad button');
@@ -338,12 +363,13 @@ async function start() {
   for (const key of keys) key.onclick = () =>
     hold(key.getAttribute('aria-pressed') === 'true' ? 0 : Number(key.dataset.key));
   $('port').onchange = fields;
-  $('code').oninput = () => { stopReplay(); persist(); scheduleCheck(); };
+  $('code').oninput = () => { stopReplay(); files.touch(); persist(); scheduleCheck(); };
   let tabNavigates = false;
   $('code').onkeydown = e => {
     if (e.key === 'Tab' && !tabNavigates && !e.shiftKey) {
       e.preventDefault();
       e.target.setRangeText('    ',e.target.selectionStart,e.target.selectionEnd,'end');
+      files.touch();
       persist();
       scheduleCheck();
     }
@@ -355,31 +381,36 @@ async function start() {
   $('close').onclick = () => showPanel(false);
   $('blocks').onclick = action(() => python && convert());
   $('python').onclick = action(() => !python && convert());
-  $('convert').onclick = action(convert);
   $('sample').onchange = action(async () => {
     const choice = $('sample').value;
     $('sample').value = '';
-    if (!choice || !confirm(t('replace'))) return;
+    if (!choice) return;
     const result = await send('convert',choice === 'chime' ? {program:initial.program} : {source:samples[choice]});
-    editor.load(result.program);
-    $('code').value = result.source;
-    switchTo(false);
+    files.add(choice,() => fill(result));
     status(t('example'));
+  });
+  $('new').onclick = action(async () => {
+    const result = await send('convert',{source:'pass'});
+    files.add('my_lesson.py',() => fill(result));
+    status(t('newReady'));
   });
   $('save').onclick = action(async () => {
     editor.checkWorkspace();
     const raw = python && await checkSource();
     const source = raw ? $('code').value : (await generate()).source;
-    await send('export',{source});
+    const {name} = await send('export',{source,name:files.name});
+    files.saved(name);
     status(t(raw ? 'original' : 'saved'));
   });
   $('open').onclick = action(async () => {
-    const source = (await send('open')).source.replace(/^\uFEFF/,'');
-    if (!confirm(t('replace'))) return;
+    const file = await send('open'), source = file.source.replace(/^\uFEFF/,'');
     const {issue,warnings} = await send('check',{source});
-    if (!issue) editor.load((await send('convert',{source})).program);
-    $('code').value = source;
-    switchTo(true);
+    const program = issue ? [] : (await send('convert',{source})).program;
+    files.add(file.name || '',() => {
+      editor.load(program);
+      $('code').value = source;
+      switchTo(true);
+    });
     warning(issue,warnings);
     status(t(issue ? issue.kind : 'opened'));
   });
@@ -415,8 +446,8 @@ async function start() {
     if (!connected) return;
     const lesson = active();
     const result = await send('compile',lesson);
-    if (!result.playable) throw Error(t('onlySound'));
-    status(t(method+'Hint'));
+    if (method === 'direct' && !result.tones) throw Error(t('onlySound'));
+    status(t(method === 'play' && result.mask ? 'moving' : method+'Hint'));
     await send(method,lesson);
     status(t(done));
   });
@@ -425,7 +456,7 @@ async function start() {
   $('play').onclick = () => connected ? run() : $('connect').click();
   $('runtime').classList.add('ready');
   $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
-  $('convert').disabled = $('simulate').disabled = $('play').disabled = false;
+  $('simulate').disabled = $('play').disabled = false;
   function welcome() {
     display({angles:{A:0,B:0,C:0,D:0},led:'off',display:{'18,46':['Brick Studio','large'],'18,72':[t('ready'),'normal']},
              seconds:0,events:[],variables:{},lists:{}});

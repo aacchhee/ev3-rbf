@@ -57,7 +57,7 @@ window.browserStudio = true;
         if (file.size>160003) return resolve({error:'tooLarge'});
         try {
           const source=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
-          resolve(Array.from(source).length>40000?{error:'tooLarge'}:{source});
+          resolve(Array.from(source).length>40000?{error:'tooLarge'}:{source,name:file.name});
         } catch {resolve({error:'file'});}
       };
       input.click();
@@ -120,7 +120,7 @@ window.browserStudio = true;
     const req=JSON.parse(raw);
     if (req.method==='open') return JSON.stringify(await open());
     if (req.method==='export') {
-      download(req.source,'my_lesson.py');
+      download(req.source,req.name || 'my_lesson.py');
       return '{}';
     }
     if (['connect','upload','play','direct'].includes(req.method)) {

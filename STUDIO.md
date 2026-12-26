@@ -8,9 +8,9 @@ A student can start with blocks on an Android tablet, convert the lesson to Pyth
 
 1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. **Build guides** includes the interactive Enterprise and Discovery lessons. For native apps, use the [Windows or Android build](https://github.com/aacchhee/ev3-rbf/actions/workflows/studio.yml). On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
 2. The first lesson plays two tones. Tap **Run simulation** beside the virtual brick. On a small screen it is under **Preview**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check program** should report 84 bytes without using the brick.
-3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
+3. Tap **Python**, change 523 to 600, then tap **Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
 4. Pick **Try an example → React to a touch sensor**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
-5. Use **Save code** before switching lessons. **Open code** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
+5. **New**, **Open code** and an example each open in their own tab. Tabs appear with the second program. A dot marks changes not saved to a file. Select the open tab again to rename it. **Save code** saves the open tab under its name. **Open code** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
 
 Save lesson files as UTF-8 and keep them within 40,000 characters. Windows and Android refuse oversized files and invalid UTF-8 before replacing the editor text. If a file is refused, keep the original and use a separate copy to change its encoding or shorten it.
 
@@ -109,13 +109,14 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 | --- | --- |
 | **Run simulation** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
 | **Check program** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
-| **Run on robot** | Checks the current sound lesson, uploads if missing or different, verifies the copy and starts it once. |
+| **Run on robot** | Checks any program that **Check program** accepts, motors included. Uploads if missing or different, verifies the copy, starts it once and reports the step if the brick stops it. |
 | **Send to robot** | Checks or replaces the same file without starting it. |
 | **Run from PC** | Sends finite tones directly over Bluetooth. On Android this is **Run from tablet**. No file transfer. |
 
 After **Connect EV3** (the brick symbol, which then shows the battery level), the physical buttons act immediately. The first two use
-`../prjs/PyRBF/Lesson.rbf` and can overwrite it. Only one sound and wait stack
-is accepted. None of the three can send motor lessons. See the
+`../prjs/PyRBF/Lesson.rbf` and can overwrite it. **Run from PC** only plays
+sounds and waits. Clear the path before running motors, and press **Back** on the EV3 to stop.
+Motor lessons sent from Brick Studio have not been tested on a real brick yet. See the
 [connection guide](classroom/README.md#connect-from-windows).
 
 ### How long can Repeat until run?

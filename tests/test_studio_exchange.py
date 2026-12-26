@@ -96,5 +96,5 @@ robot.wait(.1)
             path = Path(tmp) / "lesson.py"
             window.create_file_dialog.return_value = str(path)
             result = api.request(json.dumps(dict(method="export", source=LESSON, lang="nb")))
-            self.assertEqual(json.loads(result), {})
+            self.assertEqual(json.loads(result), {"name": "lesson.py"})
             self.assertEqual(path.read_bytes(), LESSON.encode("utf-8"))

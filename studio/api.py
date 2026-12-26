@@ -83,17 +83,20 @@ def respond(request, brick=None):
         if method == "download":
             from base64 import b64encode
             return dict(image=b64encode(image).decode("ascii"), size=len(image), mask=robot.motor_mask)
-        playable = (not robot.motor_mask and len(project.program) == 1 and
-                    all(b["op"] in ("volume", "beep", "wait", "note", "sound")
-                        for b in project.program[0]["body"]))
+        # Whatever compiles may be sent and started. Tones over Bluetooth stay sound only.
+        tones = (not robot.motor_mask and
+                 all(b["op"] in ("volume", "beep", "wait", "note", "sound")
+                     for b in project.program[0]["body"]))
         if method in ("practice", "play", "upload", "direct"):
-            if not playable:
-                raise ValueError("Only a sound and wait stack can be sent in this preview")
+            if method in ("practice", "direct") and not tones:
+                raise ValueError("onlySound")
             if method == "practice":
                 from .practice import SimulatedBrick
                 return SimulatedBrick().rehearse(image)
             if method == "play":
-                robot.run_live(brick)
+                # Run on robot is the explicit go-ahead for motion. The brick's own
+                # deadlines still apply, and its Back button stops the lesson.
+                _run(robot, brick, lang)
             else:
                 from runner import _check_timeout, wait_idle
                 _check_timeout(brick)
@@ -106,10 +109,22 @@ def respond(request, brick=None):
         limits = robot._loop_limits()
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
                     warnings=polling_warnings(project.program, lang),
-                    mask=robot.motor_mask, playable=playable,
+                    mask=robot.motor_mask, tones=tones,
                     untilLimit=next(iter(limits.values())) if len(set(limits.values())) == 1 else None,
                     untilLimits=[dict(step=i, limit=n) for i, n in limits.items()])
     raise ValueError("Unknown editor action")
+
+
+def _run(robot, brick, lang):
+    try:
+        robot.run_live(brick, allow_motion=True)
+    except RuntimeError as error:
+        # "step 3: No motor on B" means little without the step it names.
+        found = re.match(r"step (\d+): (.*)", str(error), re.S)
+        if not found:
+            raise
+        step = robot.steps(lang=lang)[int(found[1]) - 1].split(". ", 1)[1].strip()
+        raise RuntimeError(f"{found[2]} ({step})") from error
 
 
 def _stream_sound(brick, image):

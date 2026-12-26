@@ -14,6 +14,7 @@
   <script defer src="guides.js"></script>
   <script defer src="simulation.js"></script>
   <script defer src="python-editor.js"></script>
+  <script defer src="files.js"></script>
   <script defer src="editor.js"></script>
 </head>
 <body>
@@ -70,14 +71,13 @@
   </div>
   <div id="lesson" role="toolbar" aria-label="Lesson tools">
     <div id="files">
-      <button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
+      <button id="new">New</button><button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
     </div>
     <div id="view">
       <div class="mode">
         <button id="blocks" aria-pressed="true">Blocks</button>
         <button id="python" aria-pressed="false">Python</button>
       </div>
-      <button id="convert" disabled>Convert to Python →</button>
     </div>
     <div class="spacer"></div>
     <select id="sample" aria-label="Try an example">
@@ -88,9 +88,9 @@
       <option value="loops">Drive and turn three times</option>
       <option value="message">Send a message between scripts</option>
       </optgroup>
-      <option value="empty">Empty program</option>
     </select>
   </div>
+  <div id="tabs" role="group" aria-label="Open programs" hidden></div>
   <div id="warning" role="alert" hidden></div>
   <main>
     <section id="workbench">
@@ -123,7 +123,6 @@
         <h2>Check without a robot</h2>
         <button id="compile" aria-describedby="compileHelp">Check program</button><small id="compileHelp"></small>
       </div>
-      <small id="playable">EV3 playback accepts sound and wait blocks only.</small>
     </aside>
   </main>
   <footer role="status">Starting the offline editor…</footer>

@@ -243,7 +243,7 @@ async function checkFirstMobileConnection(browser,root) {
     assert.match(await status(),/read-back mismatch/i);
     assert.match(await editor.locator('#connect').getAttribute('aria-label'),/93%/);
     assert.deepEqual(dialogs,[]);
-    await click('convert');
+    await click('python');
     const lesson=await editor.locator('#code').inputValue();
     assert.match(lesson,/robot.beep/);
     const sample='# \u00e5 \u00fc \u0434\n'+lesson;
@@ -256,9 +256,9 @@ async function checkFirstMobileConnection(browser,root) {
     const download=page.waitForEvent('download');
     await click('save');
     const saved=await download;
-    assert.equal(saved.suggestedFilename(),'my_lesson.py');
+    assert.equal(saved.suggestedFilename(),'student.py');
     assert.deepEqual(fs.readFileSync(await saved.path()),file);
-    await click('convert');
+    await click('blocks');
     const book=page.frameLocator('#buildFrame');
     await page.setViewportSize({width:820,height:390});
     await editor.locator('html.narrow #redo').waitFor();
