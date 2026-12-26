@@ -1,0 +1,1370 @@
+[
+  {
+    "name": "C drive",
+    "refs": "167 179 181 180 168",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [],
+    "text": [
+      "Set out eight 25 cm leads. Mark both ends C on the first one. Plug it into the loose right motor. Point the hub down. Fit the axle pins, toggle joint and 3L axle. Leave the bevel gear off.",
+      "Legg fram åtte kabler på 25 cm. Merk begge ender av den første med C. Koble den til den løse høyre drivmotoren. Vend navet ned. Monter akselpinnene, leddet og 3L-akselen. Vent med å sette på det koniske tannhjulet.",
+      "Подготовьте восемь кабелей по 25 см. Отметьте оба конца первого буквой C. Подключите его к правому ходовому мотору, пока тот не закреплён. Направьте ступицу вниз. Установите штифты с полуосью, шарнир и ось 3L. Коническую шестерню пока не ставьте.",
+      "Lege acht 25-cm-Kabel bereit. Markiere beide Enden des ersten Kabels mit C. Schließe es am losen rechten Fahrmotor an. Richte die Nabe nach unten. Setze die Achsstifte, das Gelenk und die 3L-Achse ein. Lass das Kegelrad vorerst weg."
+    ],
+    "first": 1,
+    "last": 6,
+    "panels": [
+      "pins"
+    ],
+    "ports": [
+      "C"
+    ]
+  },
+  {
+    "name": "B drive",
+    "refs": "171-172 182 184 183 196",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      167,
+      180
+    ],
+    "text": [
+      "Press the four-pin block into the right motor. On the bench, label and connect B to the left motor. Repeat the joint and axle. Bring the motors together from opposite sides of the block.",
+      "Trykk klossen med fire pinner inn i høyre motor. Merk en kabel med B på arbeidsbordet og koble den til venstre motor. Monter samme ledd og aksel. Før motorene sammen fra hver sin side av klossen.",
+      "Вставьте блок с четырьмя штифтами в правый мотор. На рабочем столе пометьте кабель буквой B и подключите его к левому мотору. Установите такой же шарнир и ось. Сведите моторы с противоположных сторон блока.",
+      "Drücke den Vierstiftblock in den rechten Motor. Markiere auf der Arbeitsfläche ein Kabel mit B und schließe es am linken Motor an. Montiere auch hier Gelenk und Achse. Führe die Motoren von gegenüberliegenden Seiten des Blocks zusammen."
+    ],
+    "first": 7,
+    "last": 13,
+    "panels": [
+      "bench"
+    ],
+    "ports": [
+      "B"
+    ]
+  },
+  {
+    "name": "Lower axle",
+    "refs": "170 178 173 276 307",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      167,
+      172,
+      180,
+      183
+    ],
+    "text": [
+      "Slide a 7L beam into each fork from the end opposite the display. Line up the lower holes and thread the 12L axle across. Insert the two long pins from the sides.",
+      "Skyv en 7L-bjelke inn i hver gaffel fra enden motsatt skjermen. Rett inn de nedre hullene og før 12L-akselen på tvers gjennom dem. Sett inn de to lange pinnene fra sidene.",
+      "Вдвиньте по балке 7L в каждую вилку со стороны, противоположной экрану. Совместите нижние отверстия и проденьте через них ось 12L поперёк. Вставьте два длинных штифта с боков.",
+      "Schiebe von der dem Display gegenüberliegenden Seite je einen 7L-Balken in jede Gabel. Richte die unteren Löcher aufeinander aus und führe die 12L-Achse quer hindurch. Setze die beiden langen Stifte von den Seiten ein."
+    ],
+    "first": 14,
+    "last": 18,
+    "panels": [
+      "fit"
+    ]
+  },
+  {
+    "name": "Crossbeams",
+    "refs": "299 301-303 305-306 300 304 169 197",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      167,
+      168,
+      171,
+      172,
+      180,
+      183,
+      196
+    ],
+    "text": [
+      "From below, seat the six short pins and both 5L crossbeams. Only then press a 12-tooth bevel onto each drive axle.",
+      "Sett inn de seks korte pinnene og begge 5L-tverrbjelkene fra undersiden. Først da trykker du et konisk tannhjul med 12 tenner på hver drivaksel.",
+      "Установите снизу шесть коротких штифтов и обе поперечные балки 5L. Только после этого наденьте на каждую ведущую ось коническую шестерню на 12 зубьев.",
+      "Setze die sechs kurzen Stifte und beide 5L-Querbalken von unten ein. Drücke erst dann auf jede Antriebsachse ein Kegelrad mit 12 Zähnen."
+    ],
+    "first": 19,
+    "last": 28,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Gyro",
+    "refs": "108 99 101 103-106 100 102 109",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      167,
+      172,
+      180,
+      183
+    ],
+    "text": [
+      "Label and connect lead 2 to the loose gyro. Turn it upside down. Pair the thin beams between the sensor and each 9L rail. Thread all three 5L axles. Offer this unit from below and hold it in place.",
+      "Merk kabelen med 2 og koble den til den løse gyrosensoren. Snu sensoren opp ned. Legg de tynne bjelkene parvis mellom sensoren og hver 9L-skinne. Før alle tre 5L-akslene gjennom. Løft enheten på plass nedenfra og hold den der.",
+      "Пометьте кабель цифрой 2 и подключите его к незакреплённому гироскопу. Переверните датчик вверх дном. Между датчиком и каждой направляющей 9L поместите по паре тонких балок. Проденьте все три оси 5L. Подведите узел снизу и удерживайте на месте.",
+      "Markiere ein Kabel mit 2 und schließe es am losen Gyrosensor an. Drehe ihn auf den Kopf. Lege die dünnen Balken paarweise zwischen den Sensor und jede 9L-Schiene. Führe alle drei 5L-Achsen hindurch. Hebe die Baugruppe von unten an ihren Platz und halte sie dort."
+    ],
+    "first": 29,
+    "last": 38,
+    "panels": [
+      "bench"
+    ],
+    "ports": [
+      "2"
+    ]
+  },
+  {
+    "name": "Wheel shafts",
+    "refs": "86 279 89 277 87 278",
+    "eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "detail": [
+      105,
+      106,
+      168,
+      169,
+      180,
+      183,
+      196,
+      197
+    ],
+    "text": [
+      "From the open display end, slip a half bush between each fork and rail. Lift both 20-tooth gears in from below. Mesh the teeth and slide the 7L axles inward from the sides to hold the stack.",
+      "Skyv en halvbøssing mellom hver gaffel og skinne fra den åpne enden ved skjermen. Løft begge tannhjulene med 20 tenner inn nedenfra. La tennene gripe inn i hverandre og skyv 7L-akslene inn fra sidene for å holde delene på plass.",
+      "С открытого торца со стороны экрана вставьте по полувтулке между каждой вилкой и направляющей. Подведите снизу обе шестерни на 20 зубьев. Введите зубья в зацепление и вдвиньте оси 7L с боков к центру, чтобы закрепить детали.",
+      "Schiebe vom offenen Displayende aus je eine Halbbuchse zwischen Gabel und Schiene. Hebe beide Zahnräder mit 20 Zähnen von unten ein. Lass die Zähne ineinandergreifen und schiebe die 7L-Achsen von den Seiten nach innen, um die Teile zu sichern."
+    ],
+    "first": 39,
+    "last": 44,
+    "panels": [
+      "gap",
+      "joint"
+    ]
+  },
+  {
+    "name": "Upright blocks",
+    "refs": "110 115 111 114",
+    "eye": [
+      1,
+      -0.35,
+      0.42
+    ],
+    "detail": [
+      105,
+      106
+    ],
+    "text": [
+      "Put the axle pins into the free rail ends from outside. Add the two upright blocks. Keep the centre opening clear.",
+      "Sett akselpinnene inn i de frie skinneendene fra utsiden. Monter de to stående klossene. Hold åpningen i midten fri.",
+      "Снаружи вставьте штифты с полуосью в свободные концы направляющих. Установите два вертикальных блока. Оставьте центральный проём свободным.",
+      "Stecke die Achsstifte von außen in die freien Schienenenden. Setze die beiden senkrechten Blöcke ein. Lass die mittlere Öffnung frei."
+    ],
+    "first": 45,
+    "last": 48,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Sensor brackets",
+    "refs": "321 327 320 322 325-326 328 331 323 329 324 330",
+    "eye": [
+      0.5,
+      -1,
+      -0.5
+    ],
+    "detail": [],
+    "text": [
+      "On the bench, build two matching stepped supports. Stagger each pair of 3L beams by one hole. Leave both end pins projecting on opposite faces. Keep these supports loose.",
+      "Bygg to like trinnformede støtter på arbeidsbordet. Forskyv de to 3L-bjelkene i hvert par ett hull i forhold til hverandre. La endepinnene stikke ut på hver sin side. Vent med å montere støttene.",
+      "Соберите на рабочем столе две одинаковые ступенчатые опоры. В каждой паре сместите балки 3L на одно отверстие относительно друг друга. Концевые штифты должны выступать с противоположных сторон. Опоры пока не устанавливайте.",
+      "Baue auf der Arbeitsfläche zwei gleiche, stufenförmige Stützen. Versetze die beiden 3L-Balken jedes Paars um ein Loch gegeneinander. Lass die beiden Endstifte auf gegenüberliegenden Seiten herausragen. Baue die Stützen noch nicht ein."
+    ],
+    "first": 49,
+    "last": 60,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Ultrasonic",
+    "refs": "120 117-118 113 116 112",
+    "eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "detail": [
+      105,
+      106,
+      110,
+      111,
+      114,
+      115,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331
+    ],
+    "text": [
+      "Plug lead 3 into the loose ultrasonic sensor. Slide it onto the two lower pins from the display side. Bring this assembly in from that end. Position both bushes and outer blocks, then pass the 7L axle through the blocks, bushes and sensor.",
+      "Koble kabel 3 til den løse ultralydsensoren. Skyv sensoren på de to nedre pinnene fra skjermsiden. Før enheten inn fra samme ende. Plasser begge bøssingene og de ytre klossene, og før deretter 7L-akselen gjennom klossene, bøssingene og sensoren.",
+      "Подключите кабель 3 к незакреплённому ультразвуковому датчику. Со стороны экрана наденьте датчик на два нижних штифта. Введите узел с того же торца. Установите обе втулки и наружные блоки, затем проденьте ось 7L через блоки, втулки и датчик.",
+      "Schließe Kabel 3 am losen Ultraschallsensor an. Schiebe ihn von der Displayseite auf die beiden unteren Stifte. Führe die Baugruppe von diesem Ende her ein. Richte beide Buchsen und die äußeren Blöcke aus und schiebe dann die 7L-Achse durch Blöcke, Buchsen und Sensor."
+    ],
+    "first": 61,
+    "last": 66,
+    "panels": [
+      "bench",
+      "joint"
+    ],
+    "ports": [
+      "3"
+    ]
+  },
+  {
+    "name": "Nose gears",
+    "refs": "406 123 125 122 124 121 404-405 403",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      112,
+      113,
+      116,
+      117,
+      118,
+      120
+    ],
+    "text": [
+      "Start the long pin in the sensor before adding the two elbows and outer blocks. Thread the 5L axle. Put two bevels back to back between the elbows and slide the 3L axle across while the sides are open.",
+      "Sett den lange pinnen et stykke inn i sensoren før du monterer de to vinkelstykkene og de ytre klossene. Før 5L-akselen gjennom. Sett to koniske tannhjul rygg mot rygg mellom vinkelstykkene og skyv 3L-akselen på tvers mens sidene er åpne.",
+      "Частично вставьте длинный штифт в датчик до установки двух уголков и наружных блоков. Проденьте ось 5L. Поместите между уголками две конические шестерни тыльными сторонами друг к другу и вставьте поперёк ось 3L, пока боковины открыты.",
+      "Stecke den langen Stift ein Stück in den Sensor, bevor du die beiden Winkelstücke und die äußeren Blöcke anbringst. Führe die 5L-Achse hindurch. Setze zwei Kegelräder Rücken an Rücken zwischen die Winkelstücke und schiebe bei offenen Seiten die 3L-Achse quer hindurch."
+    ],
+    "first": 67,
+    "last": 75,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Centre roller",
+    "refs": "367 369 379 381 368 380",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      105,
+      106
+    ],
+    "text": [
+      "On the bench, trap the small rim and the grey cross block between the elbows on separate 3L axles. Bring the unit in from the end opposite the display. Hold it for the next step.",
+      "Arbeid på bordet. Fest den lille felgen og den grå tverrkoblingen mellom vinkelstykkene på hver sin 3L-aksel. Før enheten inn fra enden motsatt skjermen. Hold den på plass til neste trinn.",
+      "На рабочем столе закрепите маленький обод и серый поперечный соединитель между уголками, каждый на отдельной оси 3L. Введите узел с торца, противоположного экрану. Удерживайте его на месте до следующего шага.",
+      "Befestige auf der Arbeitsfläche die kleine Felge und den grauen Kreuzverbinder auf je einer eigenen 3L-Achse zwischen den Winkelstücken. Führe die Baugruppe vom Ende gegenüber dem Display ein. Halte sie für den nächsten Schritt fest."
+    ],
+    "first": 76,
+    "last": 81,
+    "panels": [
+      "bench"
+    ]
+  },
+  {
+    "name": "Fork cheeks",
+    "refs": "366 370 363 375 364 376 365 371",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      105,
+      106,
+      367,
+      368,
+      369,
+      379,
+      380,
+      381
+    ],
+    "text": [
+      "Insert the two long pins through the rails into the elbows. Hold the two lower cross blocks in place and add the axle pins. Seat the outer angle beams from the sides.",
+      "Sett de to lange pinnene gjennom skinnene og inn i vinkelstykkene. Hold de to nedre tverrkoblingene på plass og sett inn akselpinnene. Monter de ytre vinkelbjelkene fra sidene.",
+      "Вставьте два длинных штифта через направляющие в уголки. Удерживая на месте два нижних поперечных соединителя, вставьте штифты с полуосью. Установите наружные угловые балки с боков.",
+      "Stecke die beiden langen Stifte durch die Schienen in die Winkelstücke. Halte die beiden unteren Kreuzverbinder fest und setze die Achsstifte ein. Bringe die äußeren Winkelbalken von den Seiten an."
+    ],
+    "first": 82,
+    "last": 89,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Lower sandwich",
+    "refs": "127 358 128 359 361-362 377-378 390 393 399-400",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      105,
+      106,
+      113,
+      116,
+      363,
+      365,
+      371,
+      375
+    ],
+    "text": [
+      "Slide both 7L rails in from the roller end. Press in the double pins and the eight long pins from below, through the blocks into the rails. Leave the 15L floor beams off.",
+      "Skyv begge 7L-skinnene inn fra enden med rullen. Trykk dobbeltpinnene og de åtte lange pinnene nedenfra gjennom klossene og inn i skinnene. Vent med å montere de nederste 15L-bjelkene.",
+      "Вдвиньте обе направляющие 7L со стороны ролика. Вставьте двойные штифты и восемь длинных штифтов снизу через блоки в направляющие. Нижние балки 15L пока не устанавливайте.",
+      "Schiebe beide 7L-Schienen vom Rollenende her ein. Drücke die Doppelstifte und die acht langen Stifte von unten durch die Blöcke in die Schienen. Lass die 15L-Bodenbalken vorerst weg."
+    ],
+    "first": 90,
+    "last": 101,
+    "panels": [
+      "gap",
+      "pins"
+    ]
+  },
+  {
+    "name": "End frame",
+    "refs": "46 230 227",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      105,
+      106,
+      365,
+      367,
+      369,
+      371,
+      381
+    ],
+    "text": [
+      "On the bench, put connector 1 inside the large frame and feed a 3L axle down into it. Bring the frame straight in from the roller end, between the side supports.",
+      "Legg den store rammen på arbeidsbordet. Sett kobling 1 inni rammen og før en 3L-aksel ned i koblingen. Skyv rammen rett inn mellom sidestøttene fra enden med rullen.",
+      "На рабочем столе поместите соединитель № 1 внутрь большой рамки и вставьте в него ось 3L сверху вниз. Вдвиньте рамку прямо между боковыми опорами со стороны ролика.",
+      "Setze auf der Arbeitsfläche Verbinder 1 in den großen Rahmen und schiebe eine 3L-Achse von oben hinein. Führe den Rahmen vom Rollenende her gerade zwischen die Seitenstützen."
+    ],
+    "first": 102,
+    "last": 104,
+    "panels": [
+      "bench"
+    ]
+  },
+  {
+    "name": "Frame locks",
+    "refs": "382 48 52 49 53 47 51 50 54",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      46,
+      105,
+      106,
+      367,
+      369,
+      381
+    ],
+    "text": [
+      "Push the long pin up through the frame into the roller support. Add the two axle pins from outside. Stack two thin beams on each side. Insert the stopped axles from the sides.",
+      "Skyv den lange pinnen opp gjennom rammen og inn i rullestøtten. Sett inn de to akselpinnene fra utsiden. Legg to tynne bjelker oppå hverandre på hver side. Sett inn akslene med stopp fra sidene.",
+      "Вставьте длинный штифт снизу вверх через рамку в опору ролика. Вставьте снаружи два штифта с полуосью. С каждой стороны сложите по две тонкие балки одну на другую. Вставьте оси с упором с боков.",
+      "Schiebe den langen Stift von unten durch den Rahmen in die Rollenstütze. Setze beide Achsstifte von außen ein. Staple auf jeder Seite zwei dünne Balken. Schiebe die Achsen mit Anschlag von den Seiten ein."
+    ],
+    "first": 105,
+    "last": 113,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Bevel pairs",
+    "refs": "372 374 384-385 373 383",
+    "eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "detail": [
+      365,
+      371
+    ],
+    "text": [
+      "Hold a pair of opposing bevels against each short arm. Slide the two 3L axles inward through the gears. Leave the outer ends exposed.",
+      "Hold to motstående koniske tannhjul inntil hver korte arm. Skyv de to 3L-akslene innover gjennom tannhjulene. La de ytre endene stikke ut.",
+      "Прижмите к каждому короткому плечу по паре встречных конических шестерён. Вдвиньте обе оси 3L через шестерни к центру. Оставьте наружные концы выступающими.",
+      "Halte an jeden kurzen Arm ein Paar gegenüberliegender Kegelräder. Schiebe die beiden 3L-Achsen durch die Zahnräder nach innen. Lass die äußeren Enden herausragen."
+    ],
+    "first": 114,
+    "last": 119,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Axle supports",
+    "refs": "61 63 62 386 388 387",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      365,
+      371,
+      372,
+      373,
+      374,
+      383,
+      384,
+      385
+    ],
+    "text": [
+      "Join each three-hole block to a 2L beam with a short axle. Slide the two assemblies onto the projecting gear axles from opposite sides.",
+      "Koble hver kloss med tre hull til en 2L-bjelke med en kort aksel. Skyv de to enhetene inn fra hver sin side på de utstikkende tannhjulsakslene.",
+      "Соедините каждый блок с тремя отверстиями с балкой 2L короткой осью. Наденьте оба узла на выступающие оси шестерён с противоположных сторон.",
+      "Verbinde jeden Dreilochblock über eine kurze Achse mit einem 2L-Balken. Schiebe die beiden Baugruppen von gegenüberliegenden Seiten auf die herausragenden Zahnradachsen."
+    ],
+    "first": 120,
+    "last": 125,
+    "panels": [
+      "bench"
+    ]
+  },
+  {
+    "name": "Brace pins",
+    "refs": "56 59 64 389",
+    "eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "detail": [
+      46,
+      61,
+      62,
+      63,
+      386,
+      387,
+      388
+    ],
+    "text": [
+      "Feed the two small elbows into the frame from the sides. Press a long pin up through each cross block into its elbow. Keep the collars below the blocks and the lower corners open.",
+      "Før de to små vinkelstykkene inn i rammen fra sidene. Trykk en lang pinne opp gjennom hver tverrkobling og inn i vinkelstykket. La kragene sitte under tverrkoblingene og hold de nedre hjørnene åpne.",
+      "Вставьте два маленьких уголка в рамку с боков. Через каждый поперечный соединитель вставьте снизу вверх длинный штифт в уголок. Буртики должны остаться под соединителями, а нижние углы — открытыми.",
+      "Führe die beiden kleinen Winkelstücke von den Seiten in den Rahmen ein. Drücke durch jeden Kreuzverbinder einen langen Stift von unten ins Winkelstück. Die Kragen bleiben unter den Verbindern und die unteren Ecken offen."
+    ],
+    "first": 126,
+    "last": 129,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Left wheel",
+    "refs": "91-98 88 90",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      86,
+      87,
+      89,
+      106,
+      183
+    ],
+    "text": [
+      "Stretch the tyre over the left rim. Fit the six short pins from the inner face and press the pulley onto them. Slide the wheel onto the left shaft, pulley inward. Seat the bush in the outer recess.",
+      "Tre dekket på venstre felg. Sett inn de seks korte pinnene fra innsiden og trykk remskiven på pinnene. Skyv hjulet på venstre aksel med remskiven innover. Sett bøssingen i fordypningen på utsiden.",
+      "Натяните шину на левый обод. Вставьте шесть коротких штифтов с внутренней стороны и наденьте на них шкив. Надвиньте колесо на левую ось шкивом внутрь. Вставьте втулку в наружное углубление.",
+      "Ziehe den Reifen auf die linke Felge. Setze die sechs kurzen Stifte von innen ein und drücke die Riemenscheibe darauf. Schiebe das Rad mit der Riemenscheibe nach innen auf die linke Welle. Setze die Buchse in die äußere Vertiefung."
+    ],
+    "first": 130,
+    "last": 139,
+    "panels": [
+      "pins",
+      "bench"
+    ]
+  },
+  {
+    "name": "Right wheel",
+    "refs": "282-283 293-298 281 280",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      105,
+      180,
+      277,
+      278,
+      279
+    ],
+    "text": [
+      "Build the right wheel on the bench in the same order. Slide it onto the right shaft, pulley inward. Fit the outer bush. Check that both bevel pairs remain engaged.",
+      "Bygg høyre hjul i samme rekkefølge på arbeidsbordet. Skyv det på høyre aksel med remskiven innover. Sett på den ytre bøssingen. Sjekk at begge parene med koniske tannhjul fortsatt griper inn i hverandre.",
+      "На рабочем столе соберите правое колесо в том же порядке. Надвиньте его на правую ось шкивом внутрь. Установите наружную втулку. Убедитесь, что обе пары конических шестерён остаются в зацеплении.",
+      "Baue das rechte Rad auf der Arbeitsfläche in derselben Reihenfolge. Schiebe es mit der Riemenscheibe nach innen auf die rechte Welle. Setze die äußere Buchse auf. Prüfe, ob beide Kegelradpaare noch ineinandergreifen."
+    ],
+    "first": 140,
+    "last": 149,
+    "panels": [
+      "pins",
+      "bench"
+    ]
+  },
+  {
+    "name": "Left wall",
+    "refs": "80 82 84 81 83 77 79 85 407-408",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      87,
+      90,
+      91
+    ],
+    "text": [
+      "On the bench, sandwich the axle support between two 5L beams. Thread both 3L axles before setting this stack into the left wall frame. Lock with the four pin bushes. Slide the whole wall onto the left shaft.",
+      "Legg akselstøtten mellom to 5L-bjelker på arbeidsbordet. Før begge 3L-akslene gjennom før du setter delene samlet inn i rammen til venstre sidevegg. Lås dem med de fire lange pinnene med bøssing. Skyv hele veggen på venstre aksel.",
+      "На рабочем столе поместите опору оси между двумя балками 5L. Проденьте обе оси 3L, затем вставьте узел в рамку левой стенки. Закрепите его четырьмя длинными штифтами со втулками. Надвиньте всю стенку на левую ось.",
+      "Lege die Achsstütze auf der Arbeitsfläche zwischen zwei 5L-Balken. Schiebe beide 3L-Achsen hindurch, bevor du das Paket in den Rahmen der linken Seitenwand einsetzt. Sichere es mit den vier langen Stiften mit Buchse. Schiebe die ganze Wand auf die linke Welle."
+    ],
+    "first": 150,
+    "last": 159,
+    "panels": [
+      "bench",
+      "joint"
+    ]
+  },
+  {
+    "name": "Right wall",
+    "refs": "284 286 288 285 287 150 289-292",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      278,
+      280,
+      282
+    ],
+    "text": [
+      "Repeat for the right wall. Fit both axles before surrounding the stack with the frame. Seat the four pins with bushes. Slide the wall onto the right shaft. Support both walls until the next step.",
+      "Gjenta for høyre sidevegg. Sett inn begge akslene før du legger rammen rundt de stablede delene. Trykk inn de fire pinnene med bøssing. Skyv veggen på høyre aksel. Støtt begge veggene frem til neste trinn.",
+      "Повторите сборку для правой стенки. Вставьте обе оси, прежде чем надеть рамку на узел. Установите четыре штифта со втулками. Надвиньте стенку на правую ось. Поддерживайте обе стенки до следующего шага.",
+      "Wiederhole den Aufbau für die rechte Seitenwand. Setze beide Achsen ein, bevor du den Rahmen um die gestapelten Teile legst. Drücke die vier Stifte mit Buchse ein. Schiebe die Wand auf die rechte Welle. Stütze beide Wände bis zum nächsten Schritt ab."
+    ],
+    "first": 160,
+    "last": 169,
+    "panels": [
+      "bench",
+      "joint"
+    ]
+  },
+  {
+    "name": "Wall corners",
+    "refs": "73 75-76 78 151 332-334 74 152",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      46,
+      77,
+      150
+    ],
+    "text": [
+      "Insert four pins per side from above into the end frame and walls. Lower a corner beam onto each set of pins.",
+      "Sett inn fire pinner på hver side ovenfra i enderammen og veggene. Senk en vinkelbjelke ned på hver gruppe pinner.",
+      "С каждой стороны вставьте сверху по четыре штифта в торцевую рамку и стенки. Опустите на каждую группу штифтов по угловой балке.",
+      "Setze auf jeder Seite vier Stifte von oben in den Endrahmen und die Wände ein. Senke auf jede Stiftgruppe einen Winkelbalken ab."
+    ],
+    "first": 170,
+    "last": 179,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Upright sockets",
+    "refs": "154 243 153 242",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      74,
+      152
+    ],
+    "text": [
+      "Fit an axle pin into each new corner near the centre. Push the two number 1 connectors down over the exposed axle ends.",
+      "Sett en akselpinne i hvert nytt hjørne nær midten. Trykk de to koblingene merket 1 ned på de utstikkende akselendene.",
+      "Вставьте по штифту с полуосью в каждый новый уголок ближе к центру. Наденьте два соединителя № 1 сверху на выступающие концы осей.",
+      "Setze in jeden neuen Winkel nahe der Mitte einen Achsstift ein. Drücke die beiden Verbinder Nr. 1 von oben auf die herausragenden Achsenden."
+    ],
+    "first": 180,
+    "last": 183,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Lower corners",
+    "refs": "45 72 347-348 409-410 57 60 55 58",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      46,
+      56,
+      59,
+      61,
+      64,
+      77,
+      150,
+      386,
+      389
+    ],
+    "text": [
+      "From below, insert the six short pins into the frame and walls. Lift both bottom corners onto them and the long pins from step 18. Add the two studded axles from below.",
+      "Sett inn de seks korte pinnene nedenfra i rammen og veggene. Løft de to nedre vinkelstykkene på plass på disse pinnene og de lange pinnene fra trinn 18. Sett inn begge akslene med knott nedenfra.",
+      "Вставьте шесть коротких штифтов снизу в рамку и стенки. Подведите оба нижних уголка снизу и наденьте на эти штифты и длинные штифты из шага 18. Вставьте снизу две оси с выступом.",
+      "Setze die sechs kurzen Stifte von unten in Rahmen und Wände ein. Hebe beide unteren Winkel auf diese Stifte und die langen Stifte aus Schritt 18. Setze die beiden Noppenachsen von unten ein."
+    ],
+    "first": 184,
+    "last": 193,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Rear rollers",
+    "refs": "65 67-71 412-417 66 411",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      56,
+      57,
+      59,
+      60,
+      74,
+      152
+    ],
+    "text": [
+      "At each corner, put one bush and four pulleys between the upper two arms. Place the second bush in the lower gap. Thread a 7L axle through all three levels.",
+      "Legg én bøssing og fire remskiver mellom de to øvre armene i hvert hjørne. Sett den andre bøssingen i den nedre åpningen. Før en 7L-aksel gjennom alle tre nivåene.",
+      "В каждом углу поместите одну втулку и четыре шкива между двумя верхними рычагами. Вставьте вторую втулку в нижний промежуток. Проденьте ось 7L через все три уровня.",
+      "Setze an jeder Ecke eine Buchse und vier Riemenscheiben zwischen die beiden oberen Arme. Lege die zweite Buchse in die untere Lücke. Führe eine 7L-Achse durch alle drei Ebenen."
+    ],
+    "first": 194,
+    "last": 207,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Spine coupler",
+    "refs": "228",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      46,
+      227,
+      230
+    ],
+    "text": [
+      "Slide straight connector 2 down onto the 3L axle projecting from the centre of the end frame.",
+      "Skyv den rette koblingen merket 2 ned på 3L-akselen som stikker ut fra midten av enderammen.",
+      "Наденьте прямой соединитель № 2 сверху на ось 3L, выступающую из центра торцевой рамки.",
+      "Schiebe den geraden Verbinder Nr. 2 von oben auf die 3L-Achse, die aus der Mitte des Endrahmens ragt."
+    ],
+    "first": 208,
+    "last": 208,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Upper frame",
+    "refs": "218 231 229 219 222-223 236 245 249 220 237",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [],
+    "text": [
+      "On the bench, place connector 1 inside the small frame. Feed its axle up from below. Fit three pins on each side, then press the two uprights on from the sides. Keep this unit loose.",
+      "Legg den lille rammen på arbeidsbordet. Sett kobling 1 inni rammen og før akselen opp nedenfra. Sett inn tre pinner på hver side og trykk deretter de to stolpene på fra sidene. Vent med å montere enheten.",
+      "На рабочем столе поместите соединитель № 1 внутрь малой рамки. Вставьте его ось снизу вверх. Установите по три штифта с каждой стороны, затем наденьте на них обе стойки с боков. Узел пока не устанавливайте.",
+      "Setze auf der Arbeitsfläche Verbinder 1 in den kleinen Rahmen. Schiebe seine Achse von unten hinein. Setze auf jeder Seite drei Stifte ein und drücke dann die beiden Stützen von den Seiten auf. Baue diese Baugruppe noch nicht ein."
+    ],
+    "first": 209,
+    "last": 219,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Uprights",
+    "refs": "224 247 225 246 226 248",
+    "eye": [
+      -1,
+      -0.3,
+      0.34
+    ],
+    "detail": [
+      74,
+      152,
+      153,
+      154,
+      218,
+      219,
+      220,
+      222,
+      223,
+      228,
+      229,
+      231,
+      236,
+      237,
+      242,
+      243,
+      245,
+      249
+    ],
+    "text": [
+      "Insert the two side axle pins and add the two axle connectors. Put the last two axle pins into these connectors from below. Lower the unit onto the central connector and the two corners at the same time.",
+      "Sett inn de to akselpinnene på sidene og monter de to akselkoblingene. Sett de to siste akselpinnene inn i koblingene nedenfra. Senk enheten ned på midtkoblingen og begge hjørnene samtidig.",
+      "Вставьте два боковых штифта с полуосью и установите две муфты для осей. Вставьте два последних штифта с полуосью в эти муфты снизу. Опустите узел одновременно на центральный соединитель и оба уголка.",
+      "Setze die beiden seitlichen Achsstifte ein und bringe die beiden Achsverbinder an. Stecke die letzten beiden Achsstifte von unten in diese Verbinder. Senke die Baugruppe gleichzeitig auf den mittleren Verbinder und die beiden Ecken ab."
+    ],
+    "first": 220,
+    "last": 225,
+    "panels": [
+      "bench",
+      "joint"
+    ]
+  },
+  {
+    "name": "Spine",
+    "refs": "233 232 234-235",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      46,
+      218,
+      227,
+      228,
+      229,
+      230,
+      231
+    ],
+    "text": [
+      "Fit three pins to the 9L spine. Lower it from above one hole pitch toward the display from its final position, pins facing the roller end. At hole height, push it back one pitch into all three connectors.",
+      "Sett tre pinner i 9L-lengdebjelken. Senk bjelken ovenfra, ett hull nærmere skjermen enn der den skal sitte, med pinnene mot rullen. Når pinnene er på høyde med hullene, skyver du bjelken ett hull tilbake slik at pinnene går inn i alle tre koblingene.",
+      "Вставьте три штифта в продольную балку 9L. Опустите её сверху, сместив на один шаг отверстий к экрану относительно конечного положения. Направьте штифты к ролику. На уровне отверстий сдвиньте балку на один шаг обратно, чтобы штифты вошли во все три соединителя.",
+      "Setze drei Stifte in den 9L-Längsbalken ein. Senke ihn von oben um einen Lochabstand zum Display hin versetzt ab. Die Stifte zeigen zum Rollenende. Schiebe den Balken auf Lochhöhe um einen Lochabstand zurück, sodass die Stifte in alle drei Verbinder greifen."
+    ],
+    "first": 226,
+    "last": 229,
+    "panels": [
+      "bench",
+      "offset",
+      "joint"
+    ]
+  },
+  {
+    "name": "Attachment drives",
+    "refs": "189 192 188 186 190 193",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      167,
+      170,
+      172,
+      178,
+      218,
+      233
+    ],
+    "text": [
+      "Plug A into the loose left upper motor and D into the right one. Point both outputs up. Close the motors sideways onto the two inner blocks. Fit the two outer blocks. Lower the unit onto the drive pair, keeping the cables outside the gyro rails.",
+      "Koble A til den løse venstre øvre motoren og D til den høyre. Vend begge akseluttakene opp. Trykk motorene inn fra sidene på de to indre klossene. Monter de to ytre klossene. Senk enheten ned på drivmotorene og hold kablene utenfor skinnene til gyrosensoren.",
+      "Подключите A к незакреплённому левому верхнему мотору, а D — к правому. Направьте оба выхода валов вверх. Наденьте моторы с боков на два внутренних блока. Установите два наружных блока. Опустите узел на пару ходовых моторов, оставив кабели снаружи направляющих гироскопа.",
+      "Schließe A am losen linken oberen Motor und D am rechten an. Richte beide Abtriebe nach oben. Drücke die Motoren von den Seiten auf die beiden inneren Blöcke. Setze die beiden äußeren Blöcke auf. Senke die Baugruppe auf das Fahrmotorenpaar und halte die Kabel außerhalb der Schienen des Gyrosensors."
+    ],
+    "first": 230,
+    "last": 235,
+    "panels": [
+      "bench"
+    ],
+    "ports": [
+      "AD"
+    ]
+  },
+  {
+    "name": "Bent braces",
+    "refs": "200 311 313-314 187 174 176",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      167,
+      170,
+      172,
+      173,
+      178,
+      186,
+      188,
+      192,
+      276,
+      307
+    ],
+    "text": [
+      "Fit the four long pins from outside. Thread the second 12L axle. Slide both bent braces sideways over the two axle ends and the projecting pins before adding any outer rails.",
+      "Sett inn de fire lange pinnene fra utsiden. Før den andre 12L-akselen gjennom. Skyv de to bøyde støttene fra sidene over akselendene og de utstikkende pinnene før du monterer noen av de ytre skinnene.",
+      "Вставьте четыре длинных штифта снаружи. Проденьте вторую ось 12L. Наденьте обе изогнутые распорки с боков на концы оси и выступающие штифты до установки наружных направляющих.",
+      "Setze die vier langen Stifte von außen ein. Führe die zweite 12L-Achse hindurch. Schiebe beide gebogenen Streben seitlich über die Achsenden und die herausragenden Stifte, bevor du die äußeren Schienen montierst."
+    ],
+    "first": 236,
+    "last": 242,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Side elbows",
+    "refs": "221 244 310 312 191 194",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      174,
+      176,
+      187,
+      190,
+      193,
+      220,
+      237
+    ],
+    "text": [
+      "Fit two short pins per side into the upright and brace. Slide the outer elbows over the axle and pins. Keep the display end clear.",
+      "Sett to korte pinner i stolpen og støtten på hver side. Skyv de ytre vinkelstykkene over akselen og pinnene. Hold enden ved skjermen fri.",
+      "С каждой стороны вставьте два коротких штифта в стойку и распорку. Наденьте наружные уголки на ось и штифты. Оставьте торец со стороны экрана свободным.",
+      "Setze auf jeder Seite zwei kurze Stifte in Stütze und Strebe ein. Schiebe die äußeren Winkelstücke über die Achse und die Stifte. Halte das Displayende frei."
+    ],
+    "first": 243,
+    "last": 248,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "EV3",
+    "refs": "159",
+    "eye": [
+      1,
+      -0.35,
+      0.42
+    ],
+    "detail": [
+      321,
+      327,
+      320,
+      326
+    ],
+    "text": [
+      "Hold the loose EV3 with its display upright. Plug in all eight labelled ends, including leads 1 and 4 for the next step. Leave slack. Slide the EV3 horizontally from the display end onto the two pins from step 8.",
+      "Hold den løse EV3-klossen med skjermen loddrett. Koble til alle åtte merkede kabelender, også kablene 1 og 4 til neste trinn. La kablene ha litt slakk. Skyv EV3-klossen vannrett inn fra skjermenden og inn på de to pinnene fra trinn 8.",
+      "Держите незакреплённый блок EV3 так, чтобы экран стоял вертикально. Подключите все восемь помеченных концов кабелей, включая кабели 1 и 4 для следующего шага. Оставьте запас длины. Со стороны экрана горизонтально надвиньте блок EV3 на два штифта из шага 8.",
+      "Halte den losen EV3 mit senkrechtem Display. Schließe alle acht markierten Kabelenden an, auch die Kabel 1 und 4 für den nächsten Schritt. Lass den Kabeln etwas Spiel. Schiebe den EV3 vom Displayende her waagerecht auf die beiden Stifte aus Schritt 8."
+    ],
+    "first": 249,
+    "last": 249,
+    "panels": [
+      "approach",
+      "joint"
+    ],
+    "ports": [
+      "1234",
+      "ABCD"
+    ]
+  },
+  {
+    "name": "Colour sensors",
+    "refs": "131 349 351 353 355 352 356 350 354",
+    "eye": [
+      1,
+      -0.35,
+      0.42
+    ],
+    "detail": [
+      159
+    ],
+    "text": [
+      "Plug the loose ends of 1 and 4 into the left and right colour sensors. On the loose frame, insert four long pins, add both spacers and push the sensors on from outside. Keep lenses down. Slide this frame in from the display end.",
+      "Koble den frie enden av kabel 1 til venstre fargesensor og kabel 4 til høyre fargesensor. Sett fire lange pinner i den løse rammen, monter begge avstandsstykkene og trykk sensorene på fra utsiden. Vend linsene ned. Skyv rammen inn fra skjermenden.",
+      "Подключите свободный конец кабеля 1 к левому датчику цвета, а кабеля 4 — к правому. Вставьте четыре длинных штифта в незакреплённую рамку, установите обе проставки и наденьте датчики снаружи. Направьте линзы вниз. Вдвиньте рамку со стороны экрана.",
+      "Schließe das freie Ende von Kabel 1 am linken Farbsensor und das von Kabel 4 am rechten an. Setze vier lange Stifte in den losen Rahmen ein, bringe beide Abstandshalter an und drücke die Sensoren von außen auf. Die Linsen zeigen nach unten. Schiebe den Rahmen vom Displayende her ein."
+    ],
+    "first": 250,
+    "last": 258,
+    "panels": [
+      "pins",
+      "bench"
+    ],
+    "ports": [
+      "14"
+    ]
+  },
+  {
+    "name": "Floor rails",
+    "refs": "126 130 357 391-392 394 401-402 129 360",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      46,
+      113,
+      116,
+      122,
+      124,
+      127,
+      128,
+      131,
+      358,
+      359,
+      361,
+      362,
+      363,
+      375,
+      377,
+      378,
+      390,
+      393,
+      399,
+      400
+    ],
+    "text": [
+      "Seat all eight short pins in the frames and sensor supports from below. Lift the two 15L floor beams onto the projecting pins together. Check that each collar lies between layers.",
+      "Sett inn alle de åtte korte pinnene nedenfra i rammene og sensorstøttene. Løft begge de nederste 15L-bjelkene samtidig opp på de utstikkende pinnene. Sjekk at hver krage ligger mellom lagene.",
+      "Вставьте все восемь коротких штифтов снизу в рамки и опоры датчиков. Одновременно поднимите обе нижние балки 15L и наденьте их на выступающие штифты. Проверьте, что каждый буртик находится между слоями.",
+      "Stecke alle acht kurzen Stifte von unten in die Rahmen und Sensorhalter. Hebe beide 15L-Bodenbalken gleichzeitig auf die herausragenden Stifte. Prüfe, ob jeder Kragen zwischen den Lagen sitzt."
+    ],
+    "first": 259,
+    "last": 268,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Skids",
+    "refs": "395 397 396 398 0 44",
+    "eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "detail": [
+      129,
+      131,
+      360
+    ],
+    "text": [
+      "Pin the two skid arms under the display end. Add a black dish to each arm. Keep the sensor windows clear.",
+      "Fest de to glidearmene med pinner på undersiden ved skjermen. Sett en svart skål på hver arm. Hold sensorvinduene frie.",
+      "Закрепите два рычага полозьев штифтами снизу со стороны экрана. Установите на каждый рычаг по чёрной тарелке. Не закрывайте окна датчиков.",
+      "Befestige die beiden Kufenarme mit Stiften unten am Displayende. Setze auf jeden Arm eine schwarze Schale. Halte die Sensorfenster frei."
+    ],
+    "first": 269,
+    "last": 274,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Lower stops",
+    "refs": "155 238 156 239 157 240-241 319",
+    "eye": [
+      -0.35,
+      -0.45,
+      -1
+    ],
+    "detail": [
+      153,
+      159,
+      173,
+      174,
+      176,
+      220,
+      237,
+      242
+    ],
+    "text": [
+      "Feed the long pins through the rear uprights. Slide each lower side rail onto the projecting axle and pin. With the EV3 seated, press in the four side stops from outside.",
+      "Før de lange pinnene gjennom de bakre stolpene. Skyv hver nedre sideskinne på den utstikkende akselen og pinnen. Når EV3-klossen er på plass, trykker du inn de fire sidestopperne fra utsiden.",
+      "Проденьте длинные штифты через задние стойки. Наденьте каждую нижнюю боковую направляющую на выступающие ось и штифт. Убедившись, что блок EV3 на месте, вставьте снаружи четыре боковых упора.",
+      "Führe die langen Stifte durch die hinteren Stützen. Schiebe jede untere Seitenschiene auf die herausragende Achse und den Stift. Sobald der EV3 sitzt, drücke die vier seitlichen Anschläge von außen ein."
+    ],
+    "first": 275,
+    "last": 282,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Upper stops",
+    "refs": "166 175 177 203 317-318 185 195 165 273-275",
+    "eye": [
+      -0.35,
+      -0.45,
+      1
+    ],
+    "detail": [
+      159,
+      174,
+      176
+    ],
+    "text": [
+      "Fit two short pins and an axle pin to each upper brace. Slide the upper side beams over them. Seat the four remaining EV3 stops from the sides.",
+      "Sett to korte pinner og en akselpinne i hver øvre støtte. Skyv de øvre sidebjelkene på pinnene. Sett inn de fire siste stopperne til EV3-klossen fra sidene.",
+      "Вставьте в каждую верхнюю распорку два коротких штифта и один штифт с полуосью. Наденьте на них верхние боковые балки. С боков установите четыре оставшихся упора блока EV3.",
+      "Setze zwei kurze Stifte und einen Achsstift in jede obere Strebe ein. Schiebe die oberen Seitenbalken darauf. Setze die vier übrigen EV3-Anschläge von den Seiten ein."
+    ],
+    "first": 283,
+    "last": 294,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Sleeves",
+    "refs": "308 315 309 316",
+    "eye": [
+      1,
+      -0.35,
+      0.42
+    ],
+    "detail": [
+      185,
+      195
+    ],
+    "text": [
+      "Insert the long pins from outside near the upper rails. Push the round joiners onto their projecting ends.",
+      "Sett inn de lange pinnene fra utsiden ved de øvre skinnene. Trykk de runde koblingene på de utstikkende endene.",
+      "Вставьте длинные штифты снаружи у верхних направляющих. Наденьте круглые соединители на выступающие концы.",
+      "Setze die langen Stifte bei den oberen Schienen von außen ein. Drücke die runden Verbinder auf die herausragenden Enden."
+    ],
+    "first": 295,
+    "last": 298,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Front corners",
+    "refs": "132 141-143 145-147 149 335 337 345-346 133 140 148 336",
+    "eye": [
+      0.5,
+      -1,
+      -0.5
+    ],
+    "detail": [
+      77,
+      131,
+      150,
+      350,
+      354
+    ],
+    "text": [
+      "Fit the twelve short pins into the walls and the colour sensor frame, six above and six below. Press on the four corner beams. Keep the end holes open for the roller shafts.",
+      "Sett de tolv korte pinnene i veggene og rammen til fargesensorene, seks oppe og seks nede. Trykk på de fire vinkelbjelkene. Hold endehullene åpne til rulleakslene.",
+      "Вставьте двенадцать коротких штифтов в стенки и рамку датчиков цвета, шесть сверху и шесть снизу. Наденьте четыре угловые балки. Оставьте крайние отверстия свободными для осей роликов.",
+      "Setze die zwölf kurzen Stifte in die Wände und den Farbsensorrahmen ein, sechs oben und sechs unten. Drücke die vier Winkelbalken auf. Lass die Endlöcher für die Rollenachsen frei."
+    ],
+    "first": 299,
+    "last": 314,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Front rollers",
+    "refs": "134 136-139 144 338 340-344 135 339",
+    "eye": [
+      1,
+      -0.35,
+      0.42
+    ],
+    "detail": [
+      131,
+      133,
+      140,
+      148,
+      336,
+      350,
+      354
+    ],
+    "text": [
+      "At each corner, put both sleeves and two pulleys inside the arms. Add two more pulleys above. Thread the stopped axle up from below. Check both stacks for free rotation.",
+      "Legg begge hylsene og to remskiver mellom armene i hvert hjørne. Legg to remskiver til oppå. Før akselen med stopp opp nedenfra. Sjekk at begge stablene roterer fritt.",
+      "В каждом углу поместите обе муфты и два шкива между рычагами. Сверху добавьте ещё два шкива. Проденьте ось с упором снизу вверх. Убедитесь, что обе стопки свободно вращаются.",
+      "Lege an jeder Ecke beide Hülsen und zwei Riemenscheiben zwischen die Arme. Lege zwei weitere Riemenscheiben oben auf. Schiebe die Achse mit Anschlag von unten hindurch. Prüfe, ob sich beide Stapel frei drehen."
+    ],
+    "first": 315,
+    "last": 328,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Deck",
+    "refs": "211 217 250 252 254 256-258 263-264 266-272 204 210 215 253",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      186,
+      188,
+      189,
+      190,
+      193,
+      218
+    ],
+    "text": [
+      "Seat the three long centre pins and all fourteen short pins before adding any deck beams. Lower the four 11L beams onto them. Leave the three centre tips projecting for the top bridge.",
+      "Sett inn de tre lange pinnene i midten og alle de fjorten korte pinnene før du monterer noen av toppbjelkene. Senk de fire 11L-bjelkene ned på pinnene. La de tre endene i midten stikke opp til den øvre broen.",
+      "Вставьте три длинных центральных штифта и все четырнадцать коротких штифтов до установки балок верхней площадки. Опустите на них четыре балки 11L. Оставьте три центральных конца выступающими для крепления верхней перемычки.",
+      "Setze die drei langen Stifte in der Mitte und alle vierzehn kurzen Stifte ein, bevor du die Balken der oberen Plattform montierst. Senke die vier 11L-Balken auf die Stifte. Lass die drei mittleren Spitzen für die obere Brücke herausragen."
+    ],
+    "first": 329,
+    "last": 349,
+    "panels": [
+      "pins",
+      "joint"
+    ]
+  },
+  {
+    "name": "Outputs",
+    "refs": "198 201 199 202",
+    "eye": [
+      0.5,
+      -1,
+      -0.5
+    ],
+    "detail": [
+      186,
+      188,
+      204
+    ],
+    "text": [
+      "Insert both 3L axles from above into the motor hubs. Fit one four-knob gear per axle. Keep the spaces around the outputs clear.",
+      "Sett begge 3L-akslene inn i motornavene ovenfra. Sett ett hjul med fire knotter på hver aksel. Hold området rundt akseluttakene fritt.",
+      "Вставьте обе оси 3L сверху в ступицы моторов. Наденьте на каждую ось по колесу с четырьмя кулачками. Оставьте пространство вокруг выходов валов свободным.",
+      "Stecke beide 3L-Achsen von oben in die Motornaben. Setze auf jede Achse ein Knopfrad mit vier Knöpfen. Halte den Bereich um die Abtriebe frei."
+    ],
+    "first": 350,
+    "last": 353,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Guide beams",
+    "refs": "205 209 212 214 216 255 259 262 265 206 213 251",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      204,
+      210,
+      215,
+      250,
+      252,
+      253,
+      263
+    ],
+    "text": [
+      "Fit the five short pins and four long pins first. Then lower the two side beams and the central 5L bridge onto the waiting pins.",
+      "Sett først inn de fem korte og de fire lange pinnene. Senk deretter de to sidebjelkene og den midtre 5L-broen ned på pinnene.",
+      "Сначала вставьте пять коротких и четыре длинных штифта. Затем опустите на них две боковые балки и центральную перемычку 5L.",
+      "Setze zuerst die fünf kurzen und vier langen Stifte ein. Senke dann die beiden Seitenbalken und die mittlere 5L-Brücke auf die Stifte."
+    ],
+    "first": 354,
+    "last": 365,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Upper guides",
+    "refs": "207 261 208 260",
+    "eye": [
+      0.5,
+      -1,
+      -0.5
+    ],
+    "detail": [
+      206,
+      209,
+      212,
+      213,
+      255,
+      259
+    ],
+    "text": [
+      "Add the two short pins and close the top with the last pair of guide beams. Check clearance around both outputs.",
+      "Sett inn de to korte pinnene og lukk toppen med det siste paret styrebjelker. Sjekk at det er klaring rundt begge akseluttakene.",
+      "Вставьте два коротких штифта и закройте верх последней парой направляющих балок. Проверьте зазоры вокруг обоих выходов валов.",
+      "Setze die beiden kurzen Stifte ein und schließe die Oberseite mit dem letzten Paar Führungsbalken. Prüfe den Freiraum um beide Abtriebe."
+    ],
+    "first": 366,
+    "last": 369,
+    "panels": [
+      "pins"
+    ]
+  },
+  {
+    "name": "Motor cable check",
+    "refs": "158 160-162",
+    "eye": [
+      -0.6,
+      -1,
+      0.5
+    ],
+    "detail": [
+      159,
+      167,
+      172,
+      186,
+      188
+    ],
+    "text": [
+      "Check the four installed motor leads against the table. A and D go to the upper motors, B and C to the drives. These leads are counted here once. Keep loops away from gears.",
+      "Kontroller de fire monterte motorkablene mot tabellen. A og D går til de øvre motorene, B og C til drivmotorene. Disse kablene telles én gang i dette trinnet. Hold kabelsløyfene unna tannhjulene.",
+      "Сверьте четыре уже подключённых кабеля моторов с таблицей. A и D идут к верхним моторам, B и C — к ходовым. На этом шаге каждый из этих кабелей учитывается один раз. Держите петли кабелей вдали от шестерён.",
+      "Prüfe die vier angeschlossenen Motorleitungen anhand der Tabelle. A und D führen zu den oberen Motoren, B und C zu den Fahrmotoren. Diese Kabel werden hier jeweils einmal gezählt. Halte die Kabelschlaufen von den Zahnrädern fern."
+    ],
+    "first": 370,
+    "last": 377,
+    "panels": [
+      "joint"
+    ]
+  },
+  {
+    "name": "Sensor cable check",
+    "refs": "107 119 163-164",
+    "eye": [
+      -0.48,
+      1,
+      0.45
+    ],
+    "detail": [
+      108,
+      120,
+      159,
+      350,
+      354
+    ],
+    "text": [
+      "Check all four sensor leads. Match 1 and 4 to the colour sensors, 2 to the gyro and 3 to the ultrasonic sensor. Check the lenses, centre roller and wheels. All eight leads are now counted.",
+      "Kontroller alle fire sensorkablene. Sjekk at 1 og 4 går til fargesensorene, 2 til gyrosensoren og 3 til ultralydsensoren. Sjekk linsene, midtrullen og hjulene. Nå er alle åtte kablene telt med.",
+      "Проверьте все четыре кабеля датчиков. Убедитесь, что 1 и 4 подключены к датчикам цвета, 2 — к гироскопу, а 3 — к ультразвуковому датчику. Проверьте линзы, центральный ролик и колёса. Теперь учтены все восемь кабелей.",
+      "Prüfe alle vier Sensorleitungen. Kontrolliere, ob 1 und 4 zu den Farbsensoren, 2 zum Gyrosensor und 3 zum Ultraschallsensor führen. Prüfe die Linsen, die mittlere Rolle und die Räder. Jetzt sind alle acht Kabel gezählt."
+    ],
+    "first": 378,
+    "last": 385,
+    "panels": [
+      "joint"
+    ]
+  }
+]

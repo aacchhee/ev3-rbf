@@ -34,5 +34,29 @@
     "finding": "solid-plastic",
     "placements": [15, 23],
     "reason": "The proposed pin is coaxial with the transverse eye of 87082. The flagged line represents the bounding stem axis across the empty eye. The original public preview does not show this joint."
+  },
+  {
+    "model": "fllt-medium-motor-robot/model.ldr",
+    "finding": "overlap",
+    "placements": [130, 139],
+    "reason": "FLL Tutorials V5 LXF brick refs 91/90. 32020.dat line with axlehol2 at -20 extends the checker axis to -46. Actual central material stops at -20. The 6590 bush spans -40 to -20 in rim-local Z, inside the recess."
+  },
+  {
+    "model": "fllt-medium-motor-robot/model.ldr",
+    "finding": "overlap",
+    "placements": [130, 151],
+    "reason": "FLL Tutorials V5 LXF brick refs 91/82. 32020.dat line with axlehol2 at -20 extends the checker axis to -46. Actual central material stops at -20. The 32184 support ends at -40 in rim-local Z. The entire outer rim stops at -32."
+  },
+  {
+    "model": "fllt-medium-motor-robot/model.ldr",
+    "finding": "overlap",
+    "placements": [140, 149],
+    "reason": "FLL Tutorials V5 LXF brick refs 282/280. 32020.dat line with axlehol2 at -20 extends the checker axis to -46. Actual central material stops at -20. The 6590 bush spans -40 to -20 in rim-local Z, inside the recess."
+  },
+  {
+    "model": "fllt-medium-motor-robot/model.ldr",
+    "finding": "overlap",
+    "placements": [140, 161],
+    "reason": "FLL Tutorials V5 LXF brick refs 282/286. 32020.dat line with axlehol2 at -20 extends the checker axis to -46. Actual central material stops at -20. The 32184 support ends at -40 in rim-local Z. The entire outer rim stops at -32."
   }
 ]
