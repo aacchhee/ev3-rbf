@@ -1,0 +1,153 @@
+0 Snow scout · 431
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/431-polar-bear-lego-mindstorms-ev3-robot-that-looks-like-a-polar-bear
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Face both red hubs forward. Allow room at the rear for leads B and C.
+1 15 -60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 60 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+0 STEP
+0 // Place the three-hole bearings against the motor tabs. Keep the rear holes open.
+1 0 -100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 100 0 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -90 0 160 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 0 160 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Align the long rails with the hubs. Insert the two long pins from outside at the third hole from the rear.
+1 15 -120 0 40 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 120 0 40 0 1 0 -1 0 0 0 0 1 32278.dat
+1 1 -100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 0 140 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Run the long shafts into the red hubs. The two short rear axles turn independently. Fit four inner bushes.
+1 0 -110 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 110 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 -130 0 180 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 130 0 180 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -135 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -135 0 180 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 135 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 135 0 180 0 0 1 1 0 0 0 1 0 32123a.dat
+0 STEP
+0 // Set each recessed face outward. Push an outer bush to the end of each axle.
+1 71 -170 0 0 0 0 -1 1 0 0 0 -1 0 56908.dat
+1 71 -170 0 180 0 0 -1 1 0 0 0 -1 0 56908.dat
+1 71 170 0 0 0 0 1 1 0 0 0 1 0 56908.dat
+1 71 170 0 180 0 0 1 1 0 0 0 1 0 56908.dat
+1 14 -180 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 -180 0 180 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 180 0 0 0 0 1 1 0 0 0 1 0 32123a.dat
+1 14 180 0 180 0 0 1 1 0 0 0 1 0 32123a.dat
+0 STEP
+0 // Seat four tyres in their grooves. Check that all four treads meet one level surface.
+1 0 -170 0 0 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 -170 0 180 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 170 0 0 0 0 1 1 0 0 0 1 0 41897.dat
+1 0 170 0 180 0 0 1 1 0 0 0 1 0 41897.dat
+0 STEP
+0 // Set two uprights inside each side rail. Keep them clear of the tyres.
+1 71 -100 -100 -80 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 -100 -100 80 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 100 -100 -80 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 100 -100 80 0 1 0 0 0 1 1 0 0 32525.dat
+1 0 -110 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Set the screen up and ports 1–4 forward. Pin holes 1 and 3 at the top of each upright. Leave the middle holes open.
+1 15 0 -200 0 1 0 0 0 1 0 0 0 1 95646.dat
+1 0 -90 -200 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -200 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -160 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -200 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -160 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Join a 15L rail end to end with a 5L on each side. Place a 7L on the outside with black pins in holes 2, 4, 5 and 7 from the back. Save the blue pins for step 14.
+1 15 -120 -180 -60 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 120 -180 -60 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 -120 -180 -260 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 120 -180 -260 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 -140 -180 -200 0 1 0 -1 0 0 0 0 1 32524.dat
+1 71 140 -180 -200 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 -130 -180 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -180 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -180 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 -180 -260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -180 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -180 -200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -180 -220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 130 -180 -260 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 -180 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -100 -180 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -180 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -180 80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Place the two crossbars below the muzzle. Put the black pins in the bars. Prepare eight loose blocks with their crosses facing sideways. Keep all blocks off the bars until step 14.
+1 71 0 -160 -220 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -160 -300 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 -60 -180 -240 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 -60 -180 -280 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -100 -180 -240 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 -100 -180 -280 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 60 -180 -240 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 60 -180 -280 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 100 -180 -240 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 100 -180 -280 1 0 0 0 0 1 0 -1 0 6536.dat
+1 0 -60 -170 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -170 -300 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -170 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -170 -300 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -170 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -170 -300 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -170 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -170 -300 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Pin the four loose inner blocks to the red angles, long arms down. Fit the four outer blocks with the round pin ends pointing out. Leave the shoulders and crossbars separate.
+1 1 -110 -180 -240 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -110 -180 -280 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 110 -180 -240 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 110 -180 -280 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 4 -40 -100 -240 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 4 40 -100 -240 0 1 0 0 0 -1 -1 0 0 32526.dat
+1 1 -50 -180 -240 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -50 -180 -280 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 50 -180 -240 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 50 -180 -280 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // Pin each 9L nose support inside its red angle at holes 2 and 4 from the top. Keep both halves apart for the sensors.
+1 71 -20 -100 -240 0 1 0 0 0 1 1 0 0 40490.dat
+1 71 20 -100 -240 0 1 0 0 0 1 1 0 0 40490.dat
+1 0 -30 -160 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -120 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -160 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -120 -240 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pin the small angles at holes 2 and 3 from below with tips back. Keep the button and both 6L axles loose until the eyes are pinned in step 14. The button faces forward with its housing below the axles. Place a bush on each side of its rear hole.
+1 15 0 -20 -240 -1 0 0 0 -1 0 0 0 1 95648.dat
+1 4 -40 -80 -240 0 1 0 0 0 1 1 0 0 32140.dat
+1 4 40 -80 -240 0 1 0 0 0 1 1 0 0 32140.dat
+1 0 -30 -60 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -40 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -60 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -20 -20 -220 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 20 -20 -220 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 0 -20 -240 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 0 -20 -220 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -55 -20 -240 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 -55 -20 -220 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 55 -20 -240 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 55 -20 -220 0 0 1 0 1 0 -1 0 0 4265c.dat
+0 STEP
+0 // Centre the blue pin in the rear eye hole. Press the supports onto it. Fit bushes beside the eye cross. Fit the button and secure all three axles with half bushes. Raise the bars onto the blocks. Slide both shoulders over the muzzle and post pins together. Connect button to 1 and eyes to 4.
+1 15 0 -180 -260 1 0 0 0 1 0 0 0 1 95652.dat
+1 1 0 -180 -240 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -20 -180 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 20 -180 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 0 -180 -260 1 0 0 0 1 0 0 0 1 3706.dat
+1 14 -55 -180 -260 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 55 -180 -260 0 0 1 0 1 0 -1 0 0 4265c.dat
