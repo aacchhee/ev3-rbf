@@ -129,6 +129,48 @@ def head_support(library, by_id):
     assert sorted(installed) == sorted(points)
 
 
+def thigh_clearance(library, by_id):
+    """Check each outer stud against the complete upper L-beam sweep."""
+    for n in (0, 40):
+        def centre(i):
+            return by_id[n+i][2][1:3, 3]
+
+        # P is the fixed hip, C the crank pin, Q their shared rod joint.
+        p, c, q = centre(25), centre(22), centre(31)
+        thigh, rod = q-p, q-c
+        assert np.allclose([np.linalg.norm(thigh), np.linalg.norm(rod)], 100, atol=.001)
+        assert np.allclose(centre(26), p + .4*thigh, atol=.001)
+        assert np.allclose(centre(29), p + .4*thigh + .4*rod, atol=.001)
+        _, tie, pose = by_id[n+30]
+        assert tie == "32140.dat"
+        assert np.allclose(centre(30), centre(26) - .2*rod, atol=.001)
+        assert np.allclose(pose[1:3, 2], rod / 100, atol=.001)
+        assert (p - centre(26)) @ pose[1:3, 0] > 0
+
+        # In the tie's XZ plane the stud axis is at
+        # (40 sin A, 20 - 40 cos A), where A is the angle at Q.
+        # Project on (3,-1) so the bound includes the short return
+        # of the L. The projected distance has its only interior
+        # maximum at tan A = 3. Its minimum is at one of the limits.
+        origin = centre(20)
+        crank = np.linalg.norm(c-origin)
+        assert abs(crank - 40) < .001
+        distance = np.linalg.norm(p-origin) + np.array([-crank, crank])
+        cosine = 1 - distance**2 / (2 * 100**2)
+        assert np.all(np.abs(cosine) < 1)
+        sine = np.sqrt(1-cosine**2)
+        offsets = (40 * (3*sine + cosine) - 20) / np.sqrt(10)
+        vertices = library.triangles(tie).reshape(-1, 3)
+        edge = (vertices @ np.array([3., 0., -1.])).max() / np.sqrt(10)
+        _, axle, matrix = by_id[n+25]
+        assert axle == "6587.dat"
+        points = placed(library.triangles(axle), matrix).reshape(-1, 3)
+        radius = np.linalg.norm(points[:, 1:] - p, axis=1).max()
+        gap = offsets.min() - edge - radius
+        assert gap > 0, (n+25, n+30, gap)
+        print(f"Upper stud {n+25} to tie {n+30}, projected clearance at least {gap:.3f} LDU")
+
+
 def wheel_access(library, by_id):
     # Start the leading tip at x=70 on the inner bearing. At that
     # point the opposite end must clear the other installed half axle.
@@ -200,7 +242,9 @@ def check(library):
     for pin, brace in ((57, 55), (58, 56), (115, 113), (116, 114)):
         cross_bore(library, base[pin-1], base[brace-1])
     assert np.allclose(base[71][2][:3, 1], base[77][2][:3, 0], atol=1e-5)
-    head_support(library, dict(zip(order, base, strict=True)))
+    assembled = dict(zip(order, base, strict=True))
+    head_support(library, assembled)
+    thigh_clearance(library, assembled)
 
     # Printed steps 49-52. LDraw 87082 has a central round through hole.
     # The stock checker models the full length as a solid pin. These IDs

@@ -36,7 +36,9 @@ def part(number, color, x, y, z, orientation='xyz'):
 black, blue, green, red, yellow, white, tan, dark_tan, grey, dark = 0, 1, 2, 4, 14, 15, 19, 28, 71, 72
 rows = ['0 Porter - reconstructed reference assembly',
         '0 Name: model.ldr', '0 Author: Brick Studio, after Young-jun Yi, Funers / JUNA Studio',
-        '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
+        '0 Original design by Young-jun Yi, Funers / JUNA Studio. Hosted by EV3Lessons.com.',
+        '0 Brick Studio adaptation under CC BY-NC-SA 4.0. See AUDIT.md for changes.',
+        '0 https://archive.ev3lessons.com/web/ev3lessons-v4.9.0/contributorfaq.html',
         '0 https://creativecommons.org/licenses/by-nc-sa/4.0/',
         '0 https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf',
         '0 See AUDIT.md for placement assumptions. +Y down.']
@@ -79,6 +81,9 @@ def leg(s):
     pitch = atan2(-100 + rise*.625, 60 + run*.625 + 40*s)
     dy, dz = sin(pitch), cos(pitch)
     roll = degrees(pitch)
+    # Lower both outer pins to thigh hole 3 so the tie clears the top
+    # stud as the leg folds. Two pitches along each eight-pitch thigh.
+    tie_y, tie_z = rise/4, run/4
     for i in (0, 1):
         y = -100 + 40*i*dy
         z = 60 + 40*i*dz
@@ -86,9 +91,9 @@ def leg(s):
         py, pz = y + i*rise*.625, z + i*run*.625
         pin(6587, dark_tan, 60*s, py, pz)
         retainers.append((40*s, py, pz))
-        pin(2780, black, 90*s, y + rise/8, z + run/8)
-    # Holes 2 and 4 take the two round pins. The cross hole stays free.
-    part(32140, black, 100*s, -100 + rise/8 - 20*dy, 60 + run/8 - 20*dz,
+        pin(2780, black, 90*s, y + tie_y, z + tie_z)
+    # On the L-beam itself use round holes 2 and 4, counted from the cross hole.
+    part(32140, black, 100*s, -100 + tie_y - 20*dy, 60 + tie_z - 20*dz,
          tilt('Yxz', -roll))
     pin(32556, tan, s*80, -100 + rise*.625, 60 + run*.625)
     part(43093, blue, s*90, -100 + rise*.5, 60 + run*.5,

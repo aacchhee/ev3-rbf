@@ -1,7 +1,9 @@
 0 Porter - reconstructed reference assembly
 0 Name: model.ldr
 0 Author: Brick Studio, after Young-jun Yi, Funers / JUNA Studio
-0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.
+0 Original design by Young-jun Yi, Funers / JUNA Studio. Hosted by EV3Lessons.com.
+0 Brick Studio adaptation under CC BY-NC-SA 4.0. See AUDIT.md for changes.
+0 https://archive.ev3lessons.com/web/ev3lessons-v4.9.0/contributorfaq.html
 0 https://creativecommons.org/licenses/by-nc-sa/4.0/
 0 https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf
 0 See AUDIT.md for placement assumptions. +Y down.
@@ -41,20 +43,20 @@
 0 Page 7. Attach the nine-hole connecting rod to the grey pivot.
 1 0 60 5.176381 19.318517 0 -1 0 0.965926 0 0.258819 -0.258819 0 0.965926 40490.dat
 0 STEP
-0 Page 3. Hang the first thigh from the rail with a studded axle and red bush. Pin the connecting rod to the thigh.
+0 Page 3. Hang the first thigh on the studded axle and red bush. Pin the rod. To clear the stud, use hole 3 from the top for the black pin, one hole lower than shown in print 10.
 1 0 80 -3.789374 63.13193 0 -1 0 -0.258819 0 0.965926 -0.965926 0 -0.258819 40490.dat
 1 28 60 -81.06344 83.837454 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 6587.dat
 1 4 40 -81.06344 83.837454 0 0 1 -0.258819 0.965926 0 -0.965926 -0.258819 0 3713.dat
-1 0 90 -61.744923 78.661073 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
+1 0 90 -42.426407 73.484692 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
 1 19 80 15.529143 57.95555 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 32556.dat
 1 1 90 -3.789374 63.13193 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 43093.dat
 0 STEP
-0 Page 3. Join the second thigh to the rod end with another studded axle and red bush. Fit the outer links.
+0 Page 3. Attach the second thigh to the rod end with a studded axle and red bush. Put the black pin in hole 3 from the top. Fit the L-beam to both pins and add the short outer link.
 1 0 80 6.563388 101.768964 0 -1 0 -0.258819 0 0.965926 -0.965926 0 -0.258819 40490.dat
 1 28 60 25.881905 96.592583 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 6587.dat
 1 4 40 25.881905 96.592583 0 0 1 -0.258819 0.965926 0 -0.965926 -0.258819 0 3713.dat
-1 0 90 -51.392162 117.298106 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
-1 0 100 -66.921304 59.342557 0 1 0 -0.965926 0 0.258819 0.258819 0 0.965926 32140.dat
+1 0 90 -32.073645 112.121725 1 0 0 0 0.965926 0.258819 0 -0.258819 0.965926 2780.dat
+1 0 100 -47.602788 54.166176 0 1 0 -0.965926 0 0.258819 0.258819 0 0.965926 32140.dat
 1 0 100 -3.789374 63.13193 0 -1 0 -0.258819 0 0.965926 -0.965926 0 -0.258819 60483.dat
 0 STEP
 0 Page 4. Join the two shin beams at the knee axles. Retain both ends with yellow spacers.
@@ -103,20 +105,20 @@
 0 Page 5. Fit the second connecting rod to the grey pivot. Keep the two cranks half a turn apart.
 1 0 -60 5.804577 98.464402 0 -1 0 0.997123 0 -0.075803 0.075803 0 0.997123 40490.dat
 0 STEP
-0 Page 5. Pivot the first thigh forward on a studded axle with a red bush. Connect the rod.
+0 Page 5. Swing the first thigh forward on its studded axle and fit the red bush. Connect the rod. Again put the black pin in hole 3 from the top to clear the stud.
 1 0 -80 -13.994725 127.446942 0 -1 0 0.545119 0 0.838359 -0.838359 0 0.545119 40490.dat
 1 28 -60 -81.06344 83.837454 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 6587.dat
 1 4 -40 -81.06344 83.837454 0 0 1 -0.258819 0.965926 0 -0.965926 -0.258819 0 3713.dat
-1 0 -90 -64.296261 94.739826 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 2780.dat
+1 0 -90 -47.529082 105.642198 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 2780.dat
 1 19 -80 2.772454 138.349314 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 32556.dat
 1 1 -90 -13.994725 127.446942 -1 0 0 0 0.545119 -0.838359 0 -0.838359 -0.545119 43093.dat
 0 STEP
-0 Page 6. Attach the parallel thigh to the rod end with a studded axle and a red bush. Add the outer links.
+0 Page 6. Fit the parallel thigh to the rod end with the studded axle and red bush. Put the black pin in hole 3 from the top. Press the L-beam onto both pins and fit the outer link.
 1 0 -80 -17.026848 167.331854 0 -1 0 0.545119 0 0.838359 -0.838359 0 0.545119 40490.dat
 1 28 -60 -0.259669 178.234226 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 6587.dat
 1 4 -40 -0.259669 178.234226 0 0 1 -0.258819 0.965926 0 -0.965926 -0.258819 0 3713.dat
-1 0 -90 -67.328384 134.624738 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 2780.dat
-1 0 -100 -62.7802 74.79737 0 1 0 -0.997123 0 -0.075803 -0.075803 0 0.997123 32140.dat
+1 0 -90 -50.561205 145.52711 -1 0 0 0 0.965926 -0.258819 0 -0.258819 -0.965926 2780.dat
+1 0 -100 -46.013021 85.699742 0 1 0 -0.997123 0 -0.075803 -0.075803 0 0.997123 32140.dat
 1 0 -100 -13.994725 127.446942 0 -1 0 0.545119 0 0.838359 -0.838359 0 0.545119 60483.dat
 0 STEP
 0 Page 6. Attach both shins to the bent leg. Check the four yellow spacers.
