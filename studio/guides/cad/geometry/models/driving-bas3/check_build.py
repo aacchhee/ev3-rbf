@@ -39,3 +39,25 @@ assert transverse(-80, 160, {'32073': 5, '3706': 6}) == [(-110, 10), (10, 110)]
 assert sorted(pos for pid, pos, rot in parts if pid == '6538b' and abs(rot[2]) == 1) == [
     (-30, -60, -80), (10, -80, 160), (30, -60, -80)]
 print('Driving Bas3: 37 stages, 128 placements, three sleeve joints and selected Home counts checked')
+
+# The four axle pins must follow the keyed bores in the two bent links.
+# Axles, sleeves and fork arms can differ by full quarter turns only.
+def key(index, expected_part, direction):
+    pid, _, r = parts[index-1]
+    assert pid == expected_part, (index, pid)
+    # The local y direction is a cross arm on axles and bushes. On the
+    # fork beams local y is the bore axis and the arm points down local z.
+    col = 2 if pid == '32009' else 1
+    u, v = r[col+3], r[col+6]
+    dy, dz = direction
+    norm = (dy*dy+dz*dz)**0.5
+    assert abs(abs(u*dy+v*dz) - norm) < 1e-5 or abs(u*dy+v*dz) < 1e-5, index
+    assert abs(u*u+v*v-1) < 1e-5
+
+for i in (6, 16, 31, 41):
+    key(i, '43093', (4, 3))
+for i, pid in enumerate(('32073','6538b','32123a','3706','32072'), 109):
+    key(i, pid, (1, 1))
+for i, pid in enumerate(('32123a','32009','32073','32073','32034','32009'), 121):
+    key(i, pid, (1, 1))
+print('Checked cross sections at four axle pins and throughout the fork')

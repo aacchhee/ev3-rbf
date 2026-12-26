@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 from functools import partial
-from math import sin, cos, atan2, degrees
+from math import sin, cos, atan2, degrees, radians
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -32,6 +32,10 @@ def out(s):
     return 'xyz' if s == 1 else 'XyZ'
 
 
+# The end holes of 32271 and 32348 lie on a 3:4 slope.
+rail_angle = degrees(atan2(3, 4))
+
+
 def side(s, photos):
     rail, sleeve, elbow, hub, foot = photos
     step(rail, 'Motor rail')
@@ -47,7 +51,7 @@ def side(s, photos):
     assert shaft - half_shaft == 30 and shaft + half_shaft - 90 == 40
     part(32073, grey, s*shaft, -60, -80)
     part('6538b', red, s*divider, -60, -80, 'zyX')
-    part(43093, blue, s*90, -28, 64, out(-s))
+    part(43093, blue, s*90, -28, 64, tilt(out(-s), rail_angle))
     part(2780, black, s*90, -60, 0)
     for z in (20, 40):
         part(6558, blue, s*80, -60, z, out(s))
@@ -60,7 +64,7 @@ def side(s, photos):
     part(32523, black, s*120, 0, 0, 'zxy')
     step(foot, 'Bent support and stop axle')
     part(32348, black, s*100, 4, 148, 'YXZ')
-    part(43093, blue, s*90, -44, 52, out(s))
+    part(43093, blue, s*90, -44, 52, tilt(out(s), rail_angle))
     part(87083, dark, s*130, 4, 148, out(-s))
 
 
@@ -149,26 +153,29 @@ def pivot(s, hinge, frame):
 
 
 pivot(1, 102, 106)
+# Rotate the complete keyed train together, including the tips. Offset
+# the driven knob by half a tooth relative to the medium motor gear.
+fork_angle = 45
 step(109, 'Short lift shaft')
-part(32073, grey, 60, -80, 160)
-part('6538b', red, 10, -80, 160, 'Zyx')
-part('32123a', yellow, 75, -80, 160, 'Zyx')
+part(32073, grey, 60, -80, 160, tilt('xyz', fork_angle))
+part('6538b', red, 10, -80, 160, tilt('Zyx', fork_angle))
+part('32123a', yellow, 75, -80, 160, tilt('Zyx', fork_angle))
 step(111, 'Long shaft and second knob gear')
-part(3706, black, -50, -80, 160)
-part(32072, black, -20, -80, 160, tilt('Zyx', 45))
+part(3706, black, -50, -80, 160, tilt('xyz', fork_angle))
+part(32072, black, -20, -80, 160, tilt('Zyx', fork_angle))
 pivot(-1, 116, 118)
 step(122, 'Second spacer and first fork arm')
-part('32123a', yellow, -75, -80, 160, 'Zyx')
+part('32123a', yellow, -75, -80, 160, tilt('Zyx', fork_angle))
 
 # Illustrative intermediate fork angle, not a measured end stop.
-pitch = atan2(1, 2)
+pitch = radians(fork_angle)
 y0, z0 = -80 + 80*cos(pitch), 160 + 80*sin(pitch)
 y, z = y0 - 160*sin(pitch), z0 + 160*cos(pitch)
 part(32009, black, 90, y0, z0, tilt('YXZ', degrees(pitch)))
 step(124, 'Fork tip')
 for s in (-1, 1):
-    part(32073, grey, s*60, y, z)
-part(32034, red, 0, y, z, 'Zyx')
+    part(32073, grey, s*60, y, z, tilt('xyz', fork_angle))
+part(32034, red, 0, y, z, tilt('Zyx', fork_angle))
 step(126, 'Close the fork')
 part(32009, black, -90, y0, z0, tilt('YXZ', degrees(pitch)))
 step(131, 'Mount and lock the lift')
