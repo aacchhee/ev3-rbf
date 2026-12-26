@@ -1,0 +1,14 @@
+{
+  "variant": [
+    "This 45544 variant has retained wheels and a braced ball caster. Allow extra time for the rear bridge.",
+    "Denne 45544-varianten har hjullåser og en avstivet kuleholder. Sett av litt ekstra tid til broen bak.",
+    "В этом варианте для 45544 есть фиксаторы колёс и усиленная шаровая опора. Оставьте время на заднюю перемычку.",
+    "Diese 45544-Variante hat Radsicherungen und eine abgestützte Kugelrolle. Plane etwas Zeit für die hintere Brücke ein."
+  ],
+  "check": [
+    "Check both tyres and the ball touch the table. The controller should slope down gently towards the ball. Rock each motor to check both mounts hold.",
+    "Sjekk at begge dekkene og kulen berører bordet. EV3-en skal helle litt ned mot kulen. Vipp forsiktig på motorene for å sjekke at begge festene holder.",
+    "Проверьте, что обе шины и шар касаются стола. Блок должен быть слегка наклонён к шару. Слегка покачайте моторы, чтобы проверить оба крепления.",
+    "Beide Reifen und die Kugel sollen den Tisch berühren. Der EV3 neigt sich leicht zur Kugel. Bewege die Motoren vorsichtig, um beide Befestigungen zu prüfen."
+  ]
+}
