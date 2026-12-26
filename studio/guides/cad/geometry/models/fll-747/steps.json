@@ -1,0 +1,678 @@
+[
+  {
+    "eye": [
+      1,
+      -0.5,
+      0.8
+    ],
+    "text": [
+      "Keep the gyro face up. Flank its rib with two red 3L beams.",
+      "Vend gyroen opp. Sett to røde 3L-bjelker rundt festet.",
+      "Направьте гироскоп вверх. Поставьте по бокам крепления красные балки 3L.",
+      "Richte den Gyrosensor nach oben. Lege zwei rote 3L-Balken an den Steg."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "first": 1,
+    "last": 3
+  },
+  {
+    "eye": [
+      1,
+      -0.8,
+      -0.55
+    ],
+    "text": [
+      "Place both large motors upside down. Set the rear forks against the red beams.",
+      "Legg begge store motorer opp ned med bakgaflene mot de røde bjelkene.",
+      "Переверните оба больших мотора. Прижмите задние вилки к красным балкам.",
+      "Drehe beide großen Motoren um. Lege die hinteren Gabeln an die roten Balken."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "detail_eye": [
+      1,
+      -0.8,
+      -0.55
+    ],
+    "first": 4,
+    "last": 5
+  },
+  {
+    "eye": [
+      0.8,
+      -0.9,
+      0.6
+    ],
+    "text": [
+      "Centre two 12L axles through the outer holes of both forks and the gyro rib.",
+      "Sentrer to 12L-aksler gjennom ytterhullene i begge gaflene og gyrofestet.",
+      "Пропустите две оси 12L через крайние отверстия обеих вилок и крепления гироскопа.",
+      "Zentriere zwei 12L-Achsen in den äußeren Löchern der Gabeln und des Sensorstegs."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      0,
+      1,
+      2,
+      5,
+      6
+    ],
+    "detail_eye": [
+      0.6,
+      -0.9,
+      -0.6
+    ],
+    "first": 6,
+    "last": 7
+  },
+  {
+    "eye": [
+      1,
+      -0.45,
+      -0.6
+    ],
+    "text": [
+      "Push one bush against each fork on both axles. Leave equal tips.",
+      "Sett en bøssing mot hver gaffel på begge akslene. La endene stikke like langt ut.",
+      "Прижмите втулки к вилкам с двух сторон. Выровняйте концы осей.",
+      "Schiebe auf beiden Achsen je eine Buchse an die Gabeln. Richte die Enden gleich aus."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "detail_eye": [
+      -1,
+      -0.35,
+      -0.6
+    ],
+    "first": 8,
+    "last": 11
+  },
+  {
+    "eye": [
+      -1,
+      0.6,
+      0.9
+    ],
+    "text": [
+      "Centre two long pins in the narrow rib below each motor.",
+      "Sentrer to lange pinner i det smale festet under hver motor.",
+      "Вставьте по два длинных штифта в узкое ребро под каждым мотором.",
+      "Zentriere zwei lange Stifte im schmalen Steg unter jedem Motor."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      3,
+      4,
+      11,
+      12,
+      13,
+      14
+    ],
+    "detail_eye": [
+      1,
+      0.75,
+      0.9
+    ],
+    "first": 12,
+    "last": 15
+  },
+  {
+    "eye": [
+      1,
+      0.9,
+      0.8
+    ],
+    "text": [
+      "Fit the inner and outer 11L rails on each side using holes 1 and 3.",
+      "Sett på indre og ytre 11L-bjelke på hver side. Bruk hull 1 og 3.",
+      "Наденьте внутреннюю и внешнюю балки 11L с каждой стороны через отверстия 1 и 3.",
+      "Setze innen und außen je einen 11L-Träger mit Loch 1 und 3 auf."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "detail_eye": [
+      -1,
+      0.7,
+      0.6
+    ],
+    "first": 16,
+    "last": 19
+  },
+  {
+    "eye": [
+      0.6,
+      -0.9,
+      1
+    ],
+    "text": [
+      "Insert two blocks between each pair. Push 3L axles through holes 8 and 10. The eyes sit at 9 and 11.",
+      "Legg to klosser mellom hvert par. Før 3L-aksler gjennom hull 8 og 10. Øynene er ved 9 og 11.",
+      "Положите между балками по два блока. Вставьте оси 3L в отверстия 8 и 10. Проушины у 9 и 11.",
+      "Lege zwei Blöcke zwischen jedes Paar. Schiebe 3L-Achsen durch Loch 8 und 10. Die Ösen liegen bei 9 und 11."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "detail_eye": [
+      0.6,
+      -0.9,
+      1
+    ],
+    "first": 20,
+    "last": 27
+  },
+  {
+    "eye": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "text": [
+      "Line up each 13L runner below the eyes. Place a black 3L shoe beneath the far end.",
+      "Legg en 13L-meie under hvert øyepar med en svart 3L-kloss under den andre enden.",
+      "Выровняйте полозья 13L под проушинами. Под дальние концы положите чёрные балки 3L.",
+      "Lege eine 13L-Kufe unter jedes Ösenpaar und einen schwarzen 3L-Schuh unter das freie Ende."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "detail_eye": [
+      0.7,
+      0.75,
+      0.8
+    ],
+    "first": 28,
+    "last": 31
+  },
+  {
+    "eye": [
+      -1,
+      -0.65,
+      0.4
+    ],
+    "text": [
+      "Add red spacers at the far end. Fit blue pins in holes 1 and 13, black pins in 3, 10, 11 and 12. Four tips face the brick.",
+      "Legg røde avstandsstykker i enden. Bruk blå pinner i hull 1 og 13, svarte i 3, 10, 11 og 12. Fire spisser peker mot klossen.",
+      "Добавьте красные проставки в конце. Вставьте синие штифты в отверстия 1 и 13, чёрные в 3, 10, 11 и 12. Четыре конца обращены к блоку.",
+      "Setze rote Abstandshalter ans Ende. Stecke blaue Stifte in Loch 1 und 13, schwarze in 3, 10, 11 und 12. Vier Spitzen zeigen zum Stein."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "detail_eye": [
+      1,
+      0.6,
+      -0.35
+    ],
+    "first": 32,
+    "last": 45
+  },
+  {
+    "eye": [
+      1,
+      -0.7,
+      1
+    ],
+    "text": [
+      "Lower the brick onto the four tips. Route all three leads between the motor housings, clear of both hubs.",
+      "Senk klossen på de fire spissene. Før alle tre ledningene mellom motorene, unna navene.",
+      "Опустите блок на четыре штифта. Проложите три кабеля между моторами в стороне от ступиц.",
+      "Senke den Stein auf die vier Spitzen. Führe alle drei Kabel mittig zwischen den Motoren an den Naben vorbei."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      27,
+      28,
+      45
+    ],
+    "detail_eye": [
+      -1,
+      0.6,
+      0.6
+    ],
+    "first": 46,
+    "last": 46
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Fit the 8L shaft flush inside and a bush outside.",
+      "Sett 8L-akselen i flukt på innsiden og en bøssing utenpå.",
+      "Вставьте ось 8L заподлицо изнутри. Снаружи наденьте втулку.",
+      "Setze die 8L-Achse innen bündig ein. Schiebe außen eine Buchse auf."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      3,
+      46,
+      47
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "first": 47,
+    "last": 48
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Slide on the 40-tooth disc. Use its four inner holes. Its teeth stay free.",
+      "Skyv på hjulet med 40 tenner. Bruk de fire innerste hullene. Tennene går fritt.",
+      "Наденьте диск с 40 зубьями. Используйте четыре внутренних отверстия. Зубья остаются свободными.",
+      "Schiebe die Scheibe mit 40 Zähnen auf. Nutze die vier inneren Löcher. Die Zähne bleiben frei."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      46,
+      47,
+      48
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "first": 49,
+    "last": 49
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.",
+      "Sett korte pinner over og under akselen og lange foran og bak. Merk loddrett start.",
+      "Поставьте короткие штифты сверху и снизу, длинные спереди и сзади. Отметьте вертикаль.",
+      "Stecke kurze Stifte oben und unten ein, lange vorn und hinten. Markiere die Senkrechte."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "first": 50,
+    "last": 53
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Use the middle holes of two 13L beams. Seat the vertical arm first. The cross has four equal legs.",
+      "Bruk midthullene i to 13L-bjelker. Sett den loddrette armen på først. Alle fire bein er like lange.",
+      "Используйте центральные отверстия двух балок 13L. Сначала поставьте вертикальную. Все четыре плеча равны.",
+      "Nutze die Mittellöcher zweier 13L-Balken. Setze zuerst den senkrechten Arm auf. Alle vier Arme sind gleich lang."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      49,
+      50,
+      51,
+      52,
+      48,
+      53,
+      54
+    ],
+    "detail_eye": [
+      -1,
+      -0.15,
+      -0.3
+    ],
+    "first": 54,
+    "last": 55
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Lock the shaft with a bush. Insert two pins per tip, leaving one hole between them.",
+      "Lås akselen med en bøssing. Sett to pinner i hver ende med ett ledig hull mellom.",
+      "Закрепите ось втулкой. На каждом конце вставьте два штифта через одно отверстие.",
+      "Sichere die Achse mit einer Buchse. Setze an jede Spitze zwei Stifte mit einem freien Loch dazwischen."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "first": 56,
+    "last": 64
+  },
+  {
+    "eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Fit red feet vertically and blue feet horizontally. Matching colours mark zero phase only. The two rotors turn independently.",
+      "Sett røde føtter loddrett og blå vannrett. Like farger viser bare nullstilling. Rotorene dreier uavhengig.",
+      "Красные опоры поставьте вертикально, синие горизонтально. Совпадение цветов отмечает нулевую фазу. Роторы независимы.",
+      "Setze rote Füße senkrecht und blaue waagerecht auf. Gleiche Farben markieren nur die Nullstellung. Beide Rotoren drehen unabhängig."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      0.56
+    ],
+    "first": 65,
+    "last": 68
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Fit the 8L shaft flush inside and a bush outside.",
+      "Sett 8L-akselen i flukt på innsiden og en bøssing utenpå.",
+      "Вставьте ось 8L заподлицо изнутри. Снаружи наденьте втулку.",
+      "Setze die 8L-Achse innen bündig ein. Schiebe außen eine Buchse auf."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      4,
+      68,
+      69
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "first": 69,
+    "last": 70
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Slide on the 40-tooth disc. Use its four inner holes. Its teeth stay free.",
+      "Skyv på hjulet med 40 tenner. Bruk de fire innerste hullene. Tennene går fritt.",
+      "Наденьте диск с 40 зубьями. Используйте четыре внутренних отверстия. Зубья остаются свободными.",
+      "Schiebe die Scheibe mit 40 Zähnen auf. Nutze die vier inneren Löcher. Die Zähne bleiben frei."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      68,
+      69,
+      70
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "first": 71,
+    "last": 71
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Set short pins above and below the shaft, long pins fore and aft. Mark the upright start.",
+      "Sett korte pinner over og under akselen og lange foran og bak. Merk loddrett start.",
+      "Поставьте короткие штифты сверху и снизу, длинные спереди и сзади. Отметьте вертикаль.",
+      "Stecke kurze Stifte oben und unten ein, lange vorn und hinten. Markiere die Senkrechte."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "first": 72,
+    "last": 75
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Use the middle holes of two 13L beams. Seat the vertical arm first. The cross has four equal legs.",
+      "Bruk midthullene i to 13L-bjelker. Sett den loddrette armen på først. Alle fire bein er like lange.",
+      "Используйте центральные отверстия двух балок 13L. Сначала поставьте вертикальную. Все четыре плеча равны.",
+      "Nutze die Mittellöcher zweier 13L-Balken. Setze zuerst den senkrechten Arm auf. Alle vier Arme sind gleich lang."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      71,
+      72,
+      73,
+      74,
+      70,
+      75,
+      76
+    ],
+    "detail_eye": [
+      1,
+      -0.15,
+      -0.3
+    ],
+    "first": 76,
+    "last": 77
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Lock the shaft with a bush. Insert two pins per tip, leaving one hole between them.",
+      "Lås akselen med en bøssing. Sett to pinner i hver ende med ett ledig hull mellom.",
+      "Закрепите ось втулкой. На каждом конце вставьте два штифта через одно отверстие.",
+      "Sichere die Achse mit einer Buchse. Setze an jede Spitze zwei Stifte mit einem freien Loch dazwischen."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "first": 78,
+    "last": 86
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "text": [
+      "Fit red feet vertically and blue feet horizontally. Matching colours mark zero phase only. The two rotors turn independently.",
+      "Sett røde føtter loddrett og blå vannrett. Like farger viser bare nullstilling. Rotorene dreier uavhengig.",
+      "Красные опоры поставьте вертикально, синие горизонтально. Совпадение цветов отмечает нулевую фазу. Роторы независимы.",
+      "Setze rote Füße senkrecht und blaue waagerecht auf. Gleiche Farben markieren nur die Nullstellung. Beide Rotoren drehen unabhängig."
+    ],
+    "source": "FLLCasts 747 · inspiration · independent variant",
+    "focus": [
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      0.56
+    ],
+    "first": 87,
+    "last": 90
+  }
+]
