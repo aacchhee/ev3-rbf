@@ -18,6 +18,7 @@
   "sprint",
   "cargo"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -82,20 +83,20 @@
   },
   {
    "text": [
-    "Hold a black 3L beam against the outer side of each lower motor tab. Its three holes match the three holes of the tab. Press a black pin through the front hole into the motor.",
-    "Hold en svart 3L-bjelke mot yttersiden av hver nedre motorflik. De tre hullene passer til de tre hullene i fliken. Trykk en svart pinne gjennom det fremre hullet og inn i motoren.",
-    "Приложите чёрную балку 3L к наружной стороне каждого нижнего ушка мотора. Три её отверстия совпадают с тремя отверстиями ушка. Вставьте чёрный штифт через переднее отверстие в мотор.",
-    "Halte einen schwarzen 3L-Balken außen an jede untere Motorlasche. Seine drei Löcher passen zu den drei Löchern der Lasche. Drücke einen schwarzen Stift durch das vordere Loch in den Motor."
+    "Press a black pin into the front hole of each black 3L beam, from the inner side. Press the beams with these pins onto the outer side of the lower motor tabs. The three holes of beam and tab line up.",
+    "Trykk en svart pinne i det fremre hullet i hver svarte 3L-bjelke, fra innsiden. Trykk bjelkene med disse pinnene på yttersiden av de nedre motorflikene. De tre hullene i bjelke og flik ligger rett overfor hverandre.",
+    "Вставьте чёрный штифт в переднее отверстие каждой чёрной балки 3L с внутренней стороны. Этими штифтами закрепите балки снаружи на нижних ушках моторов. Три отверстия балки и ушка совпадают.",
+    "Drücke von der Innenseite einen schwarzen Stift in das vordere Loch jedes schwarzen 3L-Balkens. Drücke die Balken mit diesen Stiften außen auf die unteren Motorlaschen. Die drei Löcher von Balken und Lasche liegen übereinander."
    ],
    "parts": "2780-0:2 32523-0:2",
    "detail": true
   },
   {
    "text": [
-    "Put the short end of a long blue pin into the middle hole of each white foot. The foot is the short straight end. Hold the white bent beam outside the robot with the foot low and pointing forward. Press it on from the side. Hole 3 from the top goes onto the blue axle pin. The foot pin goes through the middle hole of the black beam into the motor.",
-    "Sett kortenden av en lang blå pinne i midthullet på hver hvite fot. Foten er den korte, rette enden. Hold den hvite bøyde bjelken utenfor roboten med foten nede og pekende fremover. Trykk den på fra siden. Hull 3 ovenfra går på den blå akselpinnen. Pinnen i foten går gjennom midthullet i den svarte bjelken og inn i motoren.",
-    "Вставьте короткий конец длинного синего штифта в среднее отверстие каждой белой лапки. Лапка это короткий прямой конец балки. Держите белую изогнутую балку сбоку от робота, лапкой вниз и вперёд. Наденьте её сбоку. Третье отверстие сверху садится на синий осевой штифт. Штифт лапки проходит через среднее отверстие чёрной балки в мотор.",
-    "Stecke das kurze Ende eines langen blauen Stifts in das mittlere Loch jedes weißen Fußes. Der Fuß ist das kurze gerade Ende. Halte den weißen gebogenen Balken außen neben den Roboter, der Fuß liegt unten und zeigt nach vorn. Drücke ihn von der Seite auf. Das dritte Loch, von oben gezählt, kommt auf den blauen Achsstift. Der Stift im Fuß geht durch das mittlere Loch des schwarzen Balkens in den Motor."
+    "Put the short end of a long blue pin into the middle hole of each white foot. The foot is the short straight end. Hold the white bent beam outside the robot with the foot low and pointing forward. Press it on from the side. Hole 3 from the top goes onto the blue axle pin. The foot pin goes through the rear hole of the black beam into the motor.",
+    "Sett kortenden av en lang blå pinne i midthullet på hver hvite fot. Foten er den korte, rette enden. Hold den hvite bøyde bjelken utenfor roboten med foten nede og pekende fremover. Trykk den på fra siden. Hull 3 ovenfra går på den blå akselpinnen. Pinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren.",
+    "Вставьте короткий конец длинного синего штифта в среднее отверстие каждой белой лапки. Лапка это короткий прямой конец балки. Держите белую изогнутую балку сбоку от робота, лапкой вниз и вперёд. Наденьте её сбоку. Третье отверстие сверху садится на синий осевой штифт. Штифт лапки проходит через заднее отверстие чёрной балки в мотор.",
+    "Stecke das kurze Ende eines langen blauen Stifts in das mittlere Loch jedes weißen Fußes. Der Fuß ist das kurze gerade Ende. Halte den weißen gebogenen Balken außen neben den Roboter, der Fuß liegt unten und zeigt nach vorn. Drücke ihn von der Seite auf. Das dritte Loch, von oben gezählt, kommt auf den blauen Achsstift. Der Stift im Fuß geht durch das hintere Loch des schwarzen Balkens in den Motor."
    ],
    "parts": "32009-15:2 6558-1:2",
    "detail": true

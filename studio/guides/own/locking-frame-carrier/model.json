@@ -18,14 +18,15 @@
   "sprint",
   "dock"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
    "text": [
-    "You need the sets 45544 and 45560. Fit the battery first. You can still change it later. Lay the EV3 down with the display up and ports A–D towards you. Ports A–D are the front. Left and right are as you see them from behind, so port D is on the right. Push the short ends of two blue 3L pins into the top and bottom holes of the front vertical row on each side.",
-    "Du trenger settene 45544 og 45560. Sett i batteriet først. Du kan fortsatt bytte det senere. Legg EV3 med skjermen opp og port A–D mot deg. Port A–D er foran. Venstre og høyre er sett bakfra, så port D er til høyre. Trykk kortendene av to blå 3L-pinner i det øverste og det nederste hullet i den fremre loddrette raden på hver side.",
-    "Нужны наборы 45544 и 45560. Сначала вставьте аккумулятор или батарейки. Потом их тоже можно заменить. Положите EV3 экраном вверх, портами A–D к себе. Порты A–D находятся спереди. Лево и право указаны, если смотреть сзади, поэтому порт D справа. С каждой стороны вставьте короткие концы двух синих штифтов 3L в верхнее и нижнее отверстия переднего вертикального ряда.",
-    "Du brauchst die Sets 45544 und 45560. Setze zuerst den Akku oder die Batterien ein. Du kannst sie auch später wechseln. Lege den EV3 mit dem Display nach oben und den Anschlüssen A–D zu dir. Die Anschlüsse A–D sind vorn. Links und rechts gelten von hinten gesehen, Anschluss D ist also rechts. Stecke auf jeder Seite die kurzen Enden von zwei blauen 3L-Stiften in das oberste und das unterste Loch der vorderen senkrechten Reihe."
+    "You need the sets 45544 and 45560. Fit the battery first. Later the right motor covers the battery latch. To change the battery, pull the right motor with its wheel off to the side. A battery pack can still be charged in the robot. Lay the EV3 down with the display up and ports A–D towards you. Ports A–D are the front. Left and right are as you see them from behind, so port D is on the right. Push the short ends of two blue 3L pins into the top and bottom holes of the front vertical row on each side.",
+    "Du trenger settene 45544 og 45560. Sett i batteriet først. Senere dekker høyre motor låsen på batteriet. For å bytte batteri må du trekke av høyre motor med hjulet til siden. En batteripakke kan fortsatt lades i roboten. Legg EV3 med skjermen opp og port A–D mot deg. Port A–D er foran. Venstre og høyre er sett bakfra, så port D er til høyre. Trykk kortendene av to blå 3L-pinner i det øverste og det nederste hullet i den fremre loddrette raden på hver side.",
+    "Нужны наборы 45544 и 45560. Сначала вставьте аккумулятор или батарейки. Позже правый мотор закроет защёлку батареи. Чтобы заменить батарею, снимите правый мотор с колесом вбок. Аккумулятор можно заряжать прямо в роботе. Положите EV3 экраном вверх, портами A–D к себе. Порты A–D находятся спереди. Лево и право указаны, если смотреть сзади, поэтому порт D справа. С каждой стороны вставьте короткие концы двух синих штифтов 3L в верхнее и нижнее отверстия переднего вертикального ряда.",
+    "Du brauchst die Sets 45544 und 45560. Setze zuerst den Akku oder die Batterien ein. Später verdeckt der rechte Motor den Verschluss. Zum Wechseln ziehst du den rechten Motor mit seinem Rad zur Seite ab. Ein Akku lässt sich weiterhin im Roboter laden. Lege den EV3 mit dem Display nach oben und den Anschlüssen A–D zu dir. Die Anschlüsse A–D sind vorn. Links und rechts gelten von hinten gesehen, Anschluss D ist also rechts. Stecke auf jeder Seite die kurzen Enden von zwei blauen 3L-Stiften in das oberste und das unterste Loch der vorderen senkrechten Reihe."
    ],
    "parts": "6558-1:4 95646-15:1",
    "detail": true
@@ -112,20 +113,20 @@
   },
   {
    "text": [
-    "Turn the robot the right way up. Push a grey 5L axle into each red hub. About 3½ studs stay outside. Plug in the motors with 35 cm cables. The left motor goes to port B, the right motor to port C. Lead the cables forward over the motors, beside the EV3. They must stay away from the wheels.",
-    "Snu roboten riktig vei. Skyv en grå 5L-aksel inn i hvert røde nav. Omtrent 3½ knott skal være utenfor. Koble til motorene med kabler på 35 cm. Venstre motor går til port B, høyre motor til port C. Før kablene fremover over motorene, ved siden av EV3. De må holde seg unna hjulene.",
-    "Поставьте робота правильно. В каждую красную ступицу вставьте серую ось 5L. Снаружи остаётся около 3½ модуля. Подключите моторы кабелями 35 см. Левый мотор идёт к порту B, правый к порту C. Проведите кабели вперёд над моторами, рядом с EV3. Они не должны касаться колёс.",
-    "Drehe den Roboter wieder richtig herum. Schiebe eine graue 5L-Achse in jede rote Nabe. Etwa 3½ Noppen bleiben außen. Schließe die Motoren mit 35-cm-Kabeln an. Der linke Motor kommt an Anschluss B, der rechte an Anschluss C. Führe die Kabel über den Motoren nach vorn, neben dem EV3. Sie müssen von den Rädern wegbleiben."
+    "Turn the robot the right way up. Push a grey 5L axle into each red hub from outside until it is flush on the inner side. Two studs stay outside. Plug in the motors with 35 cm cables. The left motor goes to port B, the right motor to port C. Lead the cables forward over the motors, beside the EV3. They must stay away from the wheels.",
+    "Snu roboten riktig vei. Skyv en grå 5L-aksel utenfra inn i hvert røde nav til den er i flukt på innsiden. To knotter er utenfor. Koble til motorene med kabler på 35 cm. Venstre motor går til port B, høyre motor til port C. Før kablene fremover over motorene, ved siden av EV3. De må holde seg unna hjulene.",
+    "Поставьте робота правильно. Снаружи вставьте серую ось 5L в каждую красную ступицу так, чтобы изнутри она была заподлицо. Снаружи остаются два модуля. Подключите моторы кабелями 35 см. Левый мотор идёт к порту B, правый к порту C. Проведите кабели вперёд над моторами, рядом с EV3. Они не должны касаться колёс.",
+    "Drehe den Roboter wieder richtig herum. Schiebe von außen eine graue 5L-Achse in jede rote Nabe, bis sie innen bündig ist. Zwei Noppen bleiben außen. Schließe die Motoren mit 35-cm-Kabeln an. Der linke Motor kommt an Anschluss B, der rechte an Anschluss C. Führe die Kabel über den Motoren nach vorn, neben dem EV3. Sie müssen von den Rädern wegbleiben."
    ],
    "parts": "32073-71:2",
    "detail": true
   },
   {
    "text": [
-    "Press a 56 mm tyre onto each six-spoke rim. Push the wheels onto the axles, deep side out. Turn both wheels by hand. The tyres must not touch the motors or the cables.",
-    "Trykk et dekk på 56 mm på hver felg med seks eiker. Trykk hjulene på akslene med den dype siden ut. Drei begge hjulene for hånd. Dekkene skal ikke være borti motorene eller kablene.",
-    "Наденьте шину 56 мм на каждый шестиспицевый обод. Наденьте колёса на оси глубокой стороной наружу. Прокрутите оба колеса рукой. Шины не должны касаться моторов и кабелей.",
-    "Drücke einen 56-mm-Reifen auf jede Felge mit sechs Speichen. Drücke die Räder auf die Achsen, tiefe Seite nach außen. Drehe beide Räder von Hand. Die Reifen dürfen weder Motoren noch Kabel berühren."
+    "Press a 56 mm tyre onto each six-spoke rim. Push the wheels onto the axles, deep side out, until the axle tip is level with the hub of the rim. Turn both wheels by hand. The tyres must not touch the motors or the cables.",
+    "Trykk et dekk på 56 mm på hver felg med seks eiker. Trykk hjulene på akslene med den dype siden ut, til akselspissen er i flukt med navet i felgen. Drei begge hjulene for hånd. Dekkene skal ikke være borti motorene eller kablene.",
+    "Наденьте шину 56 мм на каждый шестиспицевый обод. Наденьте колёса на оси глубокой стороной наружу, пока конец оси не сравняется со втулкой обода. Прокрутите оба колеса рукой. Шины не должны касаться моторов и кабелей.",
+    "Drücke einen 56-mm-Reifen auf jede Felge mit sechs Speichen. Drücke die Räder auf die Achsen, tiefe Seite nach außen, bis die Achsspitze bündig mit der Felgennabe ist. Drehe beide Räder von Hand. Die Reifen dürfen weder Motoren noch Kabel berühren."
    ],
    "parts": "41897-0:2 56908-71:2",
    "detail": true

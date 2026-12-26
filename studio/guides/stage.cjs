@@ -113,9 +113,9 @@ module.exports = function stage(dist) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
   }
   for (const id of excluded) delete introductions[id];
-  for (const [id,{summary,projects}] of Object.entries(own)) {
-    assert.ok(translated(summary) && projects.every(key=>Object.hasOwn(activities,key)),id);
-    introductions[id]={summary,projects};
+  for (const [id,{summary,projects,use}] of Object.entries(own)) {
+    assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
+    introductions[id]={summary,projects,use};
   }
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
   for (const key of used) {

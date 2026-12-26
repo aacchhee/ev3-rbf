@@ -30,6 +30,7 @@ async function checkReports(book) {
       assert.equal(await book.locator('.inventory strong').count(),model.steps[i].parts.split(' ').length);
       await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
     }
+    assert.deepEqual(await book.locator('#use p').allTextContents(),model.use.map(text=>text[0]),id);
     if (id==='curve-gauge') {
       await steps.selectOption('6');
       await book.locator('#problem').click();

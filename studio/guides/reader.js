@@ -610,10 +610,14 @@ for (const tab of [el('buildTab'),el('ideasTab')]) {
   };
 }
 function introduction(id) {
-  const {summary,projects}=introductions[id];
+  const {summary,projects,use=[]}=introductions[id];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
+  // Limits and motor directions of our own models belong beside the tasks, where the program is written.
+  el('use').hidden=!use.length;
+  el('useTitle').textContent=t('useTitle');
+  el('use').replaceChildren(el('useTitle'),...use.map(text=>node('p',text[locale])));
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');

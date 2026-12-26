@@ -5,10 +5,10 @@
  "ports": {},
  "optional": "",
  "summary": [
-  "Gears move six feet, so this robot shuffles forward. Extra parts beyond the two sets: 6× 3649.",
-  "Tannhjul beveger seks føtter, så roboten skyver seg framover. Deler i tillegg til de to settene: 6× 3649.",
-  "Шестерни двигают шесть ног, и робот семенит вперёд. Детали сверх двух наборов: 6× 3649.",
-  "Zahnräder bewegen sechs Füße, so schiebt sich der Roboter vorwärts. Teile zusätzlich zu den beiden Sets: 6× 3649."
+  "Gears move four feet while two soles stand still. So the robot shuffles forward.",
+  "Tannhjul beveger fire føtter mens to såler står stille. Slik skyver roboten seg framover.",
+  "Шестерни двигают четыре ноги, а две подошвы стоят на месте. Так робот семенит вперёд.",
+  "Zahnräder bewegen vier Füße, während zwei Sohlen stillstehen. So schiebt sich der Roboter vorwärts."
  ],
  "projects": [
   "tracks",
@@ -16,155 +16,145 @@
   "phase",
   "speed"
  ],
+ "use": [
+  [
+   "Each large motor moves the two white feet on its side. The grey sole in the middle of each side stays still. The white feet come down lower than the sole, push the robot along and lift again. For the other half of the turn that side stands on its sole. The two sides take turns, so the nose swings a little to the left and right.",
+   "Hver store motor beveger de to hvite føttene på sin side. Den grå sålen midt på hver side står stille. De hvite føttene går lavere enn sålen, skyver roboten fremover og løftes igjen. Den andre halvdelen av runden står den siden på sålen. De to sidene bytter på, så nesen svinger litt til venstre og høyre.",
+   "Каждый большой мотор двигает две белые ноги на своей стороне. Серая подошва посередине каждой стороны неподвижна. Белые ноги опускаются ниже подошвы, толкают робота и снова поднимаются. Вторую половину оборота эта сторона стоит на подошве. Стороны работают по очереди, поэтому нос немного качается влево и вправо.",
+   "Jeder große Motor bewegt die zwei weißen Füße seiner Seite. Die graue Sohle in der Mitte jeder Seite bleibt fest. Die weißen Füße gehen tiefer als die Sohle, schieben den Roboter weiter und heben sich wieder. Die andere Hälfte der Umdrehung steht diese Seite auf der Sohle. Die zwei Seiten wechseln sich ab, deshalb schwenkt die Nase ein wenig nach links und rechts."
+  ],
+  [
+   "The gears turn the feet the other way round. Use a negative speed on B and C to walk forward. One turn of both motors moves the robot about 1.5 cm. This is calculated, not measured.",
+   "Tannhjulene snur retningen. Bruk negativ fart på B og C for å gå fremover. Én runde på begge motorene flytter roboten omtrent 1,5 cm. Dette er regnet ut, ikke målt.",
+   "Шестерни меняют направление. Чтобы идти вперёд, задайте для B и C отрицательную скорость. Один оборот обоих моторов перемещает робота примерно на 1,5 см. Это расчёт, а не измерение.",
+   "Die Zahnräder kehren die Richtung um. Nimm für B und C eine negative Geschwindigkeit, um vorwärtszugehen. Eine Umdrehung beider Motoren bewegt den Roboter etwa 1,5 cm. Das ist gerechnet, nicht gemessen."
+  ],
+  [
+   "Charge the rechargeable battery through the socket below ports 1–4. To change AA cells, pull the two yellow half bushes off the left ends of the 10L axles. Then pull the whole left side off the EV3.",
+   "Lad det oppladbare batteriet gjennom kontakten under portene 1–4. For å bytte AA-batterier trekker du de to gule halvbøssingene av de venstre endene på 10L-akslene. Trekk så hele venstre side av EV3-klossen.",
+   "Аккумулятор заряжайте через разъём под портами 1–4. Чтобы сменить батарейки AA, снимите две жёлтые полувтулки с левых концов осей 10L. Затем снимите с блока EV3 всю левую сторону.",
+   "Lade den Akku über die Buchse unter den Anschlüssen 1–4. Zum Wechseln der AA-Batterien ziehst du die zwei gelben Halbbuchsen von den linken Enden der 10L-Achsen. Ziehe dann die ganze linke Seite vom EV3 ab."
+  ]
+ ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
    "text": [
-    "Place the four numbered ports toward the head.",
-    "Vend de fire nummererte portene mot hodet.",
-    "Поверните четыре нумерованных порта к голове.",
-    "Drehe die vier nummerierten Buchsen zum Kopf."
+    "You need sets 45544 and 45560 and three 25 cm leads. No extra parts. The rechargeable battery and the cover for six AA cells both fit. Put the battery into the EV3 now. Turn ports 1–4 to the front. Left and right always mean the robot's own left and right, seen from behind.",
+    "Du trenger settene 45544 og 45560 og tre kabler på 25 cm. Ingen ekstra deler. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Sett batteriet i EV3-klossen nå. Vend portene 1–4 fremover. Venstre og høyre betyr alltid robotens egen venstre og høyre side, sett bakfra.",
+    "Нужны наборы 45544 и 45560 и три кабеля по 25 см. Других деталей не требуется. Подходят и аккумулятор, и крышка для шести батареек AA. Вставьте батарею в блок EV3 сейчас. Поверните порты 1–4 вперёд. Левая и правая стороны всегда указаны для самого робота, если смотреть сзади.",
+    "Du brauchst die Sets 45544 und 45560 und drei Kabel mit 25 cm. Keine weiteren Teile. Der Akku und der Deckel für sechs AA-Batterien passen beide. Setze die Batterien oder den Akku jetzt in den EV3 ein. Drehe die Anschlüsse 1–4 nach vorn. Links und rechts meint immer die Seite des Roboters, von hinten gesehen."
    ],
    "parts": "95646-15:1"
   },
   {
    "text": [
-    "Keep both neck blocks off the EV3. Put the black pins in the blocks, pointing up. The cross holes face sideways.",
-    "Hold begge nakkeblokkene av EV3. Sett de svarte pinnene opp i blokkene. Krysshullene peker til sidene.",
-    "Пока не крепите блоки шеи к EV3. Вставьте чёрные штифты в блоки концами вверх. Крестовые отверстия смотрят в стороны.",
-    "Lass beide Halsblöcke vom EV3 getrennt. Setze die schwarzen Stifte nach oben in die Blöcke. Die Kreuzlöcher zeigen zur Seite."
+    "Each side of the EV3 has two upright rows of three holes. Push a black pin into the top and the bottom hole of every row. Press a grey 11L beam onto each pair of pins. Count from the top: use holes 1 and 3. Push a black pin from outside into the lowest hole of each beam, so that half sticks out.",
+    "Hver side av EV3-klossen har to loddrette rader med tre hull. Skyv en svart pinne inn i det øverste og det nederste hullet i hver rad. Trykk en grå 11L-bjelke på hvert par pinner. Tell ovenfra: Bruk hull 1 og 3. Skyv en svart pinne utenfra inn i det nederste hullet i hver bjelke, så halvparten stikker ut.",
+    "На каждой стороне блока EV3 есть два вертикальных ряда по три отверстия. Вставьте чёрный штифт в верхнее и нижнее отверстие каждого ряда. На каждую пару штифтов наденьте серую балку 11L. Считайте сверху: используйте отверстия 1 и 3. В самое нижнее отверстие каждой балки вставьте снаружи чёрный штифт, чтобы половина торчала.",
+    "Jede Seite des EV3 hat zwei senkrechte Reihen mit drei Löchern. Stecke einen schwarzen Stift in das obere und das untere Loch jeder Reihe. Drücke auf jedes Stiftpaar einen grauen 11L-Balken. Zähle von oben: Nimm Loch 1 und 3. Stecke von außen einen schwarzen Stift in das unterste Loch jedes Balkens, sodass die Hälfte herausschaut."
    ],
-   "parts": "6536-71:2 2780-0:2",
+   "parts": "2780-0:12 32525-71:4",
    "detail": true
   },
   {
    "text": [
-    "Fit each block to its white rail with the blue cross end out. Point the rails forward. Keep these two halves apart.",
-    "Fest hver blokk til sin hvite skinne med den blå korsenden ut. Rett skinnene frem. Hold halvdelene fra hverandre.",
-    "Закрепите каждый блок на белой балке синим крестовым концом наружу. Направьте балки вперёд. Пока не соединяйте половины.",
-    "Verbinde jeden Block mit einer weißen Schiene. Das blaue Kreuzende zeigt nach außen. Richte die Schienen nach vorn und lass sie getrennt."
+    "Work on the two front beams and count the holes from the top. Push a black pin into holes 7 and 8 from the inner side. Press a grey L beam onto each pair: its corner hole goes onto pin 7 and the next hole of the short arm onto pin 8. The long arms point forward.",
+    "Arbeid på de to fremre bjelkene og tell hullene ovenfra. Skyv en svart pinne inn i hull 7 og 8 fra innsiden. Trykk en grå L-bjelke på hvert par: Hjørnehullet går på pinne 7 og det neste hullet i kortarmen på pinne 8. Langarmene peker fremover.",
+    "Работайте на двух передних балках и считайте отверстия сверху. С внутренней стороны вставьте чёрные штифты в отверстия 7 и 8. На каждую пару наденьте серую угловую балку: угловое отверстие на штифт 7, соседнее отверстие короткого плеча на штифт 8. Длинные плечи смотрят вперёд.",
+    "Arbeite an den zwei vorderen Balken und zähle die Löcher von oben. Stecke von innen je einen schwarzen Stift in Loch 7 und 8. Drücke auf jedes Paar einen grauen Winkelbalken: Das Eckloch kommt auf Stift 7, das nächste Loch des kurzen Arms auf Stift 8. Die langen Arme zeigen nach vorn."
    ],
-   "parts": "32278-15:2 43093-1:2",
+   "parts": "2780-0:4 32526-71:2",
    "detail": true
   },
   {
    "text": [
-    "Seat both long blue pins in the sensor rib first. Press the rails on from opposite sides. Lift the neck onto the EV3. Route the lead to port 4.",
-    "Sett først begge lange blå pinner i sensorribben. Trykk skinnene på fra hver side. Løft halsen opp mot EV3. Før ledningen til port 4.",
-    "Сначала вставьте оба длинных синих штифта в ребро датчика. Наденьте балки с двух сторон. Закрепите шею снизу на EV3. Проведите кабель к порту 4.",
-    "Setze zuerst beide langen blauen Stifte in den Sensorsteg. Drücke die Schienen von beiden Seiten an. Setze den Hals von unten an den EV3. Führe das Kabel zu Anschluss 4."
+    "Hold the ultrasonic sensor upside down between the long arms, eyes to the front. Push a 10L axle through the last hole of the left arm, three grey bushes, the cross hole of the sensor, three more bushes and the right arm. Push the second 10L axle through the next hole of both arms and the round hole behind the cross hole. Push a yellow half bush onto each of the four axle ends. Plug a 25 cm lead into the sensor and into port 4.",
+    "Hold ultralydsensoren opp ned mellom langarmene med øynene fremover. Skyv en 10L-aksel gjennom det siste hullet i venstre arm, tre grå bøssinger, krysshullet i sensoren, tre bøssinger til og høyre arm. Skyv den andre 10L-akselen gjennom det neste hullet i begge armene og det runde hullet bak krysshullet. Skyv en gul halvbøssing på hver av de fire akselendene. Sett en kabel på 25 cm i sensoren og i port 4.",
+    "Держите ультразвуковой датчик вверх дном между длинными плечами, глазами вперёд. Проденьте ось 10L через последнее отверстие левого плеча, три серые втулки, крестовое отверстие датчика, ещё три втулки и правое плечо. Вторую ось 10L проденьте через соседнее отверстие обоих плеч и круглое отверстие за крестовым. На все четыре конца осей наденьте по жёлтой полувтулке. Вставьте кабель 25 см в датчик и в порт 4.",
+    "Halte den Ultraschallsensor kopfüber zwischen die langen Arme, die Augen nach vorn. Schiebe eine 10L-Achse durch das letzte Loch des linken Arms, drei graue Buchsen, das Kreuzloch des Sensors, drei weitere Buchsen und den rechten Arm. Schiebe die zweite 10L-Achse durch das nächste Loch beider Arme und das runde Loch hinter dem Kreuzloch. Stecke auf jedes der vier Achsenden eine gelbe Halbbuchse. Stecke ein 25-cm-Kabel in den Sensor und in Anschluss 4."
    ],
-   "parts": "95652-15:1 6558-1:2",
+   "parts": "95652-15:1 3737-0:2 3713-71:6 32123a-14:4",
    "detail": true
   },
   {
    "text": [
-    "Hang two pillars on each face. Match the bottom holes across the body.",
-    "Heng to stolper på hver side. Rett inn de nederste hullene på tvers.",
-    "Закрепите две стойки с каждой стороны. Совместите нижние отверстия попарно.",
-    "Hänge an jede Seite zwei Stützen. Richte die unteren Löcher quer zueinander aus."
+    "Build two motor units on the table, mirrored, one for each side. The drawing shows how they lie in step 8. Push a 7L axle through the red hub until 1L sticks out on the inner side. Push a grey bush onto that end. Close to the socket the motor has three holes in a row on its side: round, cross, round. On the outer side push a blue axle pin into the cross hole, cross end first, and a black pin into the hole next to the socket. Press a red 3L beam onto both. Push a long blue pin from outside through the free hole into the motor. 1L sticks out.",
+    "Bygg to motorenheter på bordet, speilvendt, én til hver side. Tegningen viser hvordan de ligger i trinn 8. Skyv en 7L-aksel gjennom det røde navet til 1L stikker ut på innsiden. Skyv en grå bøssing på den enden. Nær kabelkontakten har motoren tre hull på rad på siden: rundt, kryss, rundt. På yttersiden skyver du en blå akselpinne inn i krysshullet med kryssenden først, og en svart pinne inn i hullet nærmest kontakten. Trykk en rød 3L-bjelke på begge. Skyv en lang blå pinne utenfra gjennom det ledige hullet inn i motoren. 1L stikker ut.",
+    "Соберите на столе два узла с моторами, зеркально, по одному для каждой стороны. На рисунке показано, как они лежат на шаге 8. Вставьте ось 7L в красную ступицу так, чтобы с внутренней стороны торчал 1L. Наденьте на этот конец серую втулку. Сбоку у разъёма на моторе три отверстия в ряд: круглое, крестовое, круглое. С наружной стороны вставьте синий осевой штифт крестовым концом в крестовое отверстие, а чёрный штифт в отверстие у самого разъёма. Наденьте на оба красную балку 3L. В свободное отверстие вставьте снаружи длинный синий штифт до мотора. Торчит 1L.",
+    "Baue auf dem Tisch zwei Motoreinheiten, spiegelbildlich, eine für jede Seite. Die Zeichnung zeigt, wie sie in Schritt 8 liegen. Schiebe eine 7L-Achse durch die rote Nabe, bis innen 1L herausschaut. Stecke eine graue Buchse auf dieses Ende. Nahe am Kabelanschluss hat der Motor seitlich drei Löcher in einer Reihe: rund, Kreuz, rund. Stecke außen einen blauen Achsstift mit dem Kreuzende voran in das Kreuzloch und einen schwarzen Stift in das Loch direkt am Kabelanschluss. Drücke einen roten 3L-Balken auf beide. Stecke einen langen blauen Stift von außen durch das freie Loch in den Motor. 1L schaut heraus."
    ],
-   "parts": "32525-71:4 2780-0:8",
+   "parts": "95658-15:2 44294-71:2 3713-71:2 32523-4:2 43093-1:2 2780-0:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Position both red hubs at the middle station. The motor leads exit toward the tail.",
-    "Plasser begge røde nav i midten. Motorkablene går mot halen.",
-    "Установите обе красные ступицы по центру. Выведите кабели к хвосту.",
-    "Setze beide roten Naben in die Mitte. Die Motorleitungen zeigen zum Schwanz."
+    "Build the two side frames on the table, mirrored. Count the holes of a white 15L beam from the front. Push black pins into holes 5, 6 and 11 from the inner side. Press a grey L beam onto pins 5 and 6: the corner goes onto pin 5, the short arm points back and the long arm hangs down. Press the end hole of a grey 5L beam onto pin 11. It hangs down too.",
+    "Bygg de to siderammene på bordet, speilvendt. Tell hullene i en hvit 15L-bjelke forfra. Skyv svarte pinner inn i hull 5, 6 og 11 fra innsiden. Trykk en grå L-bjelke på pinne 5 og 6: Hjørnet går på pinne 5, kortarmen peker bakover, og langarmen henger ned. Trykk endehullet i en grå 5L-bjelke på pinne 11. Den henger også ned.",
+    "Соберите на столе две боковые рамы, зеркально. Считайте отверстия белой балки 15L спереди. С внутренней стороны вставьте чёрные штифты в отверстия 5, 6 и 11. На штифты 5 и 6 наденьте серую угловую балку: угол на штифт 5, короткое плечо смотрит назад, длинное вниз. На штифт 11 наденьте крайним отверстием серую балку 5L. Она тоже смотрит вниз.",
+    "Baue die zwei Seitenrahmen auf dem Tisch, spiegelbildlich. Zähle die Löcher eines weißen 15L-Balkens von vorn. Stecke von innen schwarze Stifte in Loch 5, 6 und 11. Drücke einen grauen Winkelbalken auf Stift 5 und 6: Die Ecke kommt auf Stift 5, der kurze Arm zeigt nach hinten, der lange nach unten. Drücke das Endloch eines grauen 5L-Balkens auf Stift 11. Er zeigt auch nach unten."
    ],
-   "parts": "95658-15:2",
+   "parts": "32278-15:2 32526-71:2 32316-71:2 2780-0:6",
    "detail": true
   },
   {
    "text": [
-    "Brace the motor tails with the red beams. Leave the forward hole free.",
-    "Avstiv motorene bak med røde bjelker. La fremste hull stå åpent.",
-    "Укрепите моторы сзади красными балками. Оставьте переднее отверстие свободным.",
-    "Stütze die Motorenden mit roten Balken. Lasse das vordere Loch frei."
+    "Push a black pin from outside into the lowest hole of both legs. Press a grey 7L beam onto the pins with its end holes. This is the sole that stands on the floor. Push a 3L axle from outside through holes 4 and 12 of the white beam. Push a grey bush onto each inner end. 1L sticks out on the outside for the gear.",
+    "Skyv en svart pinne utenfra inn i det nederste hullet i begge beina. Trykk endehullene i en grå 7L-bjelke på pinnene. Dette er sålen som står på gulvet. Skyv en 3L-aksel utenfra gjennom hull 4 og 12 i den hvite bjelken. Skyv en grå bøssing på hver indre ende. 1L stikker ut på utsiden til tannhjulet.",
+    "Снаружи вставьте чёрный штифт в нижнее отверстие обеих стоек. Наденьте на штифты крайними отверстиями серую балку 7L. Это подошва, она стоит на полу. Снаружи вставьте оси 3L в отверстия 4 и 12 белой балки. На каждый внутренний конец наденьте серую втулку. Снаружи торчит 1L для шестерни.",
+    "Stecke von außen einen schwarzen Stift in das unterste Loch beider Beine. Drücke einen grauen 7L-Balken mit den Endlöchern auf die Stifte. Das ist die Sohle, sie steht auf dem Boden. Schiebe von außen je eine 3L-Achse durch Loch 4 und 12 des weißen Balkens. Stecke auf jedes innere Ende eine graue Buchse. Außen schaut 1L für das Zahnrad heraus."
    ],
-   "parts": "32523-4:2 43093-1:2 2780-0:2",
+   "parts": "2780-0:4 32524-71:2 4519-71:4 3713-71:4",
    "detail": true
   },
   {
    "text": [
-    "Work away from the motors. Pin a grey skid inside each white 15L rail at holes 5 and 6 from the front. Point the short arms back. Keep both units loose.",
-    "Bygg løst ved siden av motorene. Fest grå meier innenfor hver hvite 15L i hull 5 og 6 forfra. Korte armer peker bakover. Vent med monteringen.",
-    "Собирайте отдельно от моторов. Закрепите серые полозья изнутри на белых балках 15L в отверстиях 5 и 6 спереди. Короткие плечи направьте назад. Отложите оба узла.",
-    "Baue getrennt von den Motoren. Befestige innen an jeder weißen 15L eine graue Kufe in Loch 5 und 6 von vorn. Kurze Arme nach hinten. Lass beide Einheiten noch lose."
-   ],
-   "parts": "32278-15:2 32526-71:2 2780-0:4",
-   "detail": true
-  },
-  {
-   "text": [
-    "Fit black pins on the pillars and long blue pins through the red tail tabs. Press each complete rail and skid straight on from outside.",
-    "Sett svarte pinner på stolpene og lange blå pinner gjennom de røde bakfestene. Trykk hver skinne med meien rett på utenfra.",
-    "Установите чёрные штифты в стойки, длинные синие в красные задние крепления. Наденьте каждую балку вместе с полозом прямо снаружи.",
-    "Setze schwarze Stifte in die Stützen und lange blaue Stifte durch die roten Hecklaschen. Drücke jede Schiene mitsamt Kufe gerade von außen auf."
-   ],
-   "parts": "2780-0:4 6558-1:2",
-   "detail": true
-  },
-  {
-   "text": [
-    "Slide the long axles into the motors. Capture the four short shafts with bushes on the inside.",
-    "Skyv de lange akslene inn i motorene. Lås de fire korte akslene med bøssinger på innsiden.",
-    "Вставьте длинные оси в моторы. Зафиксируйте четыре короткие оси втулками изнутри.",
-    "Schiebe die langen Achsen in die Motoren. Sichere die vier kurzen Achsen innen mit Buchsen."
-   ],
-   "parts": "3706-0:2 4519-71:4 3713-71:4",
-   "detail": true
-  },
-  {
-   "text": [
-    "Turn each free centre shaft with its gear, half a tooth from vertical. Align the crosses and mesh both neighbours. Keep the end cranks in phase.",
-    "Vri hver frie midtaksel sammen med tannhjulet en halv tann fra loddrett. Rett inn korsene og få inngrep på begge sider. Behold samme fase på endesveivene.",
-    "Поверните каждую свободную среднюю ось вместе с шестернёй на ползуба от вертикали. Совместите кресты и зацепите обе соседние шестерни. Сохраните фазу крайних кривошипов.",
-    "Drehe jede freie Mittelachse mit ihrem Zahnrad einen halben Zahn aus der Senkrechten. Richte die Kreuze aus und bringe beide Nachbarräder in Eingriff. Lass die äußeren Kurbeln gleichphasig."
+    "Turn the EV3 upside down. Lay both motor units between the grey beams: red hubs to the front, sockets to the rear, red 3L beams outside. Press a side frame on from outside. The axle goes through hole 8, the black pins of the grey beams into holes 2 and 10 and the long blue pin into hole 15. Do the same on the other side. Push a 40-tooth gear onto each axle, up to the white beam. Turn the robot the right way up. Plug a 25 cm lead into each motor: the left one goes to port B, the right one to port C.",
+    "Snu EV3-klossen opp ned. Legg begge motorenhetene mellom de grå bjelkene: røde nav fremover, kabelkontakter bakover, røde 3L-bjelker ytterst. Trykk på en sideramme utenfra. Akselen går gjennom hull 8, de svarte pinnene i de grå bjelkene i hull 2 og 10, og den lange blå pinnen i hull 15. Gjør det samme på den andre siden. Skyv et tannhjul med 40 tenner på hver aksel, helt inn til den hvite bjelken. Snu roboten riktig vei. Sett en kabel på 25 cm i hver motor: den venstre til port B, den høyre til port C.",
+    "Переверните блок EV3. Положите оба узла с моторами между серыми балками: красные ступицы вперёд, разъёмы назад, красные балки 3L снаружи. Наденьте снаружи боковую раму. Ось проходит через отверстие 8, чёрные штифты серых балок входят в отверстия 2 и 10, длинный синий штифт в отверстие 15. Повторите с другой стороны. На каждую ось наденьте шестерню с 40 зубьями вплотную к белой балке. Поставьте робота правильно. Вставьте в каждый мотор кабель 25 см: левый ведёт в порт B, правый в порт C.",
+    "Drehe den EV3 um. Lege beide Motoreinheiten zwischen die grauen Balken: rote Naben nach vorn, Kabelanschlüsse nach hinten, rote 3L-Balken außen. Drücke einen Seitenrahmen von außen auf. Die Achse geht durch Loch 8, die schwarzen Stifte der grauen Balken in Loch 2 und 10 und der lange blaue Stift in Loch 15. Mache es auf der anderen Seite genauso. Schiebe auf jede Achse ein Zahnrad mit 40 Zähnen, bis an den weißen Balken. Stelle den Roboter richtig herum hin. Stecke in jeden Motor ein 25-cm-Kabel: links in Anschluss B, rechts in Anschluss C."
    ],
    "parts": "3649-71:2",
    "detail": true
   },
   {
    "text": [
-    "Point the tan axle ends into the gears. From the nose, put both pivots on one side above their axles and both on the other side below.",
-    "Vend de beige akselendene inn i tannhjulene. Sett fra snuten skal begge tappene på én side stå over akslene og begge på den andre siden under.",
-    "Крестовые концы бежевых штифтов вставьте в шестерни. Если смотреть от носа, оба штифта с одной стороны находятся над осями, с другой стороны оба под осями.",
-    "Stecke die beigen Kreuzenden in die Zahnräder. Von der Nase aus liegen beide Zapfen einer Seite über den Achsen, beide der anderen Seite darunter."
+    "Push a 24-tooth gear onto each of the four short axles. Turn the axle until the teeth mesh with the big gear.",
+    "Skyv et tannhjul med 24 tenner på hver av de fire korte akslene. Drei akselen til tennene griper inn i det store tannhjulet.",
+    "Наденьте на каждую из четырёх коротких осей шестерню с 24 зубьями. Поворачивайте ось, пока зубья не войдут в зацепление с большой шестернёй.",
+    "Schiebe auf jede der vier kurzen Achsen ein Zahnrad mit 24 Zähnen. Drehe die Achse, bis die Zähne in das große Zahnrad greifen."
    ],
-   "parts": "3649-71:4 3749-19:4",
+   "parts": "3648b-72:4",
    "detail": true
   },
   {
    "text": [
-    "Connect holes 2 and 12 to the pivots. The long links stay parallel to the white rails.",
-    "Sett tappene i hull 2 og 12. Langbjelkene ligger parallelt med de hvite bjelkene.",
-    "Соедините отверстия 2 и 12 со штифтами. Тяги параллельны белым балкам.",
-    "Verbinde die Zapfen mit Loch 2 und 12. Die Koppeln bleiben parallel zu den weißen Balken."
+    "Each small gear has four round holes around its axle. Turn the gears as in the drawings. Left side: push a grey smooth pin into the lower rear hole of both gears. Right side: push one into the upper front hole of both gears. Press a grey 13L beam onto each pair with holes 3 and 11. Each 13L beam must lie parallel to the white beam.",
+    "Hvert lite tannhjul har fire runde hull rundt akselen. Drei tannhjulene som på tegningene. Venstre side: Skyv en grå glatt pinne inn i det nedre, bakre hullet i begge tannhjulene. Høyre side: Skyv en inn i det øvre, fremre hullet i begge tannhjulene. Trykk en grå 13L-bjelke på hvert par med hull 3 og 11. Hver 13L-bjelke skal ligge parallelt med den hvite bjelken.",
+    "У каждой малой шестерни вокруг оси четыре круглых отверстия. Поверните шестерни, как на рисунках. Левая сторона: вставьте серый гладкий штифт в нижнее заднее отверстие обеих шестерён. Правая сторона: в верхнее переднее отверстие обеих шестерён. На каждую пару наденьте серую балку 13L отверстиями 3 и 11. Каждая балка 13L должна быть параллельна белой балке.",
+    "Jedes kleine Zahnrad hat vier runde Löcher um die Achse. Drehe die Zahnräder wie in den Zeichnungen. Linke Seite: Stecke einen grauen glatten Stift in das untere hintere Loch beider Zahnräder. Rechte Seite: Stecke einen in das obere vordere Loch beider Zahnräder. Drücke auf jedes Paar einen grauen 13L-Balken mit Loch 3 und 11. Jeder 13L-Balken muss parallel zum weißen Balken liegen."
    ],
-   "parts": "41239-71:2",
+   "parts": "3673-71:4 41239-71:2",
    "detail": true
   },
   {
    "text": [
-    "Point the front elbows forward. Keep the pivots exposed.",
-    "Vend fremre vinkler fremover. Hold tappene synlige.",
-    "Передние уголки направьте вперёд. Оставьте оси шарниров видимыми.",
-    "Drehe die vorderen Winkel nach vorn. Lasse die Drehpunkte sichtbar."
+    "Now the front feet. Count the holes of each 13L beam from the front. Push black pins into holes 1 and 2 from outside. Press a white L beam on: the corner goes onto pin 1, the short arm points back and covers hole 3, the long arm hangs down.",
+    "Nå kommer de fremre føttene. Tell hullene i hver 13L-bjelke forfra. Skyv svarte pinner inn i hull 1 og 2 utenfra. Trykk på en hvit L-bjelke: Hjørnet går på pinne 1, kortarmen peker bakover og dekker hull 3, og langarmen henger ned.",
+    "Теперь передние ноги. Считайте отверстия каждой балки 13L спереди. Снаружи вставьте чёрные штифты в отверстия 1 и 2. Наденьте белую угловую балку: угол на штифт 1, короткое плечо смотрит назад и закрывает отверстие 3, длинное смотрит вниз.",
+    "Jetzt kommen die vorderen Füße. Zähle die Löcher jedes 13L-Balkens von vorn. Stecke von außen schwarze Stifte in Loch 1 und 2. Drücke einen weißen Winkelbalken auf: Die Ecke kommt auf Stift 1, der kurze Arm zeigt nach hinten und verdeckt Loch 3, der lange Arm zeigt nach unten."
    ],
-   "parts": "32526-15:2 2780-0:4",
+   "parts": "2780-0:4 32526-15:2",
    "detail": true
   },
   {
    "text": [
-    "Point the rear elbows back. Check the two moving feet on each side are level.",
-    "Vend bakre vinkler bakover. Sjekk at begge bevegelige føtter på hver side er i samme høyde.",
-    "Задние уголки направьте назад. Проверьте одинаковую высоту подвижных ног каждой стороны.",
-    "Drehe die hinteren Winkel nach hinten. Prüfe die gleiche Höhe beider beweglicher Füße je Seite."
+    "Do the same at the rear. Push black pins into holes 12 and 13 from outside. The corner of the white L beam goes onto pin 13, the short arm points forward and covers hole 11. Lift the robot and turn both big gears slowly by hand through one full turn. Nothing may rub. Keep the leads away from the gears.",
+    "Gjør det samme bak. Skyv svarte pinner inn i hull 12 og 13 utenfra. Hjørnet på den hvite L-bjelken går på pinne 13, og kortarmen peker fremover og dekker hull 11. Løft roboten, og drei begge de store tannhjulene sakte en hel runde for hånd. Ingenting skal skrape. Hold kablene unna tannhjulene.",
+    "Повторите сзади. Снаружи вставьте чёрные штифты в отверстия 12 и 13. Угол белой угловой балки идёт на штифт 13, короткое плечо смотрит вперёд и закрывает отверстие 11. Поднимите робота и медленно поверните рукой обе большие шестерни на полный оборот. Ничто не должно тереться. Держите кабели подальше от шестерён.",
+    "Mache hinten dasselbe. Stecke von außen schwarze Stifte in Loch 12 und 13. Die Ecke des weißen Winkelbalkens kommt auf Stift 13, der kurze Arm zeigt nach vorn und verdeckt Loch 11. Hebe den Roboter an und drehe beide großen Zahnräder langsam von Hand einmal ganz herum. Nichts darf schleifen. Halte die Kabel von den Zahnrädern fern."
    ],
-   "parts": "32526-15:2 2780-0:4",
+   "parts": "2780-0:4 32526-15:2",
    "detail": true
   }
  ]

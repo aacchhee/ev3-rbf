@@ -14,9 +14,23 @@
   "Zwei Ketten treiben dieses Fahrzeug an, Skier lenken es. Drehe die Ketten zuerst von Hand."
  ],
  "projects": [
-  "mock",
-  "shadow",
-  "reverse"
+  "centre",
+  "circle",
+  "grip"
+ ],
+ "use": [
+  [
+   "One large motor drives both tracks at the same speed. A medium motor turns both skis.",
+   "Én stor motor driver begge beltene like fort. En mellomstor motor svinger begge skiene.",
+   "Один большой мотор вращает обе гусеницы с одинаковой скоростью. Средний мотор поворачивает обе лыжи.",
+   "Ein großer Motor treibt beide Ketten gleich schnell an. Ein mittlerer Motor lenkt beide Ski."
+  ],
+  [
+   "There are no steering stops. Start with the skis straight. Limit the program to 20° to each side. The motor must hold the angle.",
+   "Styringen har ingen stoppere. Start med skiene rett frem. Begrens programmet til 20° til hver side. Motoren må holde vinkelen.",
+   "У руля нет упоров. Начинайте с прямым положением лыж. Ограничьте поворот в программе до 20° в каждую сторону. Мотор должен удерживать угол.",
+   "Die Lenkung hat keine Anschläge. Starte mit geraden Skiern. Begrenze das Programm auf 20° je Seite. Der Motor muss den Winkel halten."
+  ]
  ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
@@ -91,6 +105,16 @@
   },
   {
    "text": [
+    "Push a black pin upright into the round hole of each grey block, half sticking up. Press a grey 11L beam across the front pair and one across the rear pair: holes 2 and 10 go onto the pins. Push black pins into holes 4 and 8 from above, half sticking up.",
+    "Skyv en svart pinne loddrett ned i det runde hullet i hver grå kloss, så halvparten stikker opp. Trykk en grå 11L-bjelke på tvers over de to fremre og én over de to bakre: Hull 2 og 10 går på pinnene. Skyv svarte pinner ovenfra i hull 4 og 8, så halvparten stikker opp.",
+    "Вставьте в круглое отверстие каждого серого блока чёрный штифт вертикально, чтобы половина торчала вверх. Наденьте поперёк серую балку 11L на переднюю пару и ещё одну на заднюю: на штифты идут отверстия 2 и 10. Сверху вставьте чёрные штифты в отверстия 4 и 8, чтобы половина торчала вверх.",
+    "Stecke in das runde Loch jedes grauen Blocks einen schwarzen Stift senkrecht, sodass die Hälfte nach oben steht. Drücke einen grauen 11L-Balken quer auf das vordere und einen auf das hintere Paar: Loch 2 und 10 kommen auf die Stifte. Stecke schwarze Stifte von oben in Loch 4 und 8, sodass die Hälfte nach oben steht."
+   ],
+   "parts": "2780-0:8 32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
     "Left side, seen from the rear. Slide two grey bushes onto each axle.",
     "Venstre side, sett bakfra. Skyv to grå bøssinger på hver aksel.",
     "Левая сторона, если смотреть сзади. Наденьте на каждую ось по две серые втулки.",
@@ -101,10 +125,10 @@
   },
   {
    "text": [
-    "Lay two sprockets on the table, their centres nine holes apart. You close the track around them there in the next steps, because it is easier. Do not put them on the axles yet. The pictures show where everything ends up.",
-    "Legg to beltehjul på bordet med ni hull mellom sentrene. Der lukker du beltet rundt dem i de neste trinnene, for det er lettest. Ikke sett dem på akslene ennå. Bildene viser hvor alt skal sitte til slutt.",
-    "Положите на стол две звёздочки, между центрами девять отверстий. На следующих шагах вы замкнёте вокруг них гусеницу прямо на столе, так легче. Пока не надевайте их на оси. На рисунках показано конечное положение.",
-    "Lege zwei Kettenräder auf den Tisch, ihre Mitten neun Löcher auseinander. Dort schließt du in den nächsten Schritten die Kette um sie, das ist leichter. Stecke sie noch nicht auf die Achsen. Die Bilder zeigen die Endlage."
+    "Lay two sprockets on the table, their centres 9L apart (72 mm). You close the track around them there in the next steps, because it is easier. Do not put them on the axles yet. The pictures show where everything ends up.",
+    "Legg to beltehjul på bordet. Sentrene skal være 9L (72 mm) fra hverandre. Der lukker du beltet rundt dem i de neste trinnene, for det er lettest. Ikke sett dem på akslene ennå. Bildene viser hvor alt skal sitte til slutt.",
+    "Положите на стол две звёздочки. Расстояние между центрами — 9L (72 мм). На следующих шагах вы замкнёте вокруг них гусеницу прямо на столе, так легче. Пока не надевайте их на оси. На рисунках показано конечное положение.",
+    "Lege zwei Kettenräder auf den Tisch, ihre Mitten 9L (72 mm) auseinander. Dort schließt du in den nächsten Schritten die Kette um sie, das ist leichter. Stecke sie noch nicht auf die Achsen. Die Bilder zeigen die Endlage."
    ],
    "parts": "57519-0:2",
    "detail": true
@@ -131,10 +155,10 @@
   },
   {
    "text": [
-    "Add six links along the bottom and five around the rear sprocket. Close the loop of 22 links. Slide both sprockets onto the two axles together, then push the two yellow half bushes on. Turn the track by hand. It has 0.8 mm of room beside the motor. If it rubs, check that both grey bushes are on each axle and the sprocket sits tight between them and the half bush. The track slopes on purpose. On a hard floor only its rear end touches.",
-    "Legg til seks ledd langs bunnen og fem rundt det bakre beltehjulet. Lukk beltet med 22 ledd. Skyv begge beltehjulene på de to akslene samtidig, og trykk så på de to gule halvbøssingene. Drei beltet for hånd. Det har 0,8 mm plass ved siden av motoren. Hvis det skraper, sjekker du at begge de grå bøssingene er på hver aksel, og at beltehjulet sitter tett mellom dem og halvbøssingen. Beltet skal stå skrått. På hardt gulv er det bare bakenden som berører.",
-    "Добавьте шесть звеньев снизу и пять вокруг задней звёздочки. Замкните гусеницу из 22 звеньев. Наденьте обе звёздочки на две оси одновременно, затем наденьте две жёлтые полувтулки. Поверните гусеницу рукой. Зазор до мотора — 0,8 мм. Если она трётся, проверьте, что на каждой оси стоят обе серые втулки, а звёздочка плотно зажата между ними и полувтулкой. Наклон гусеницы сделан специально. На твёрдом полу она касается только задним концом.",
-    "Füge unten sechs Glieder und um das hintere Kettenrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Schiebe beide Kettenräder gleichzeitig auf die zwei Achsen und stecke dann die zwei gelben Halbbuchsen auf. Drehe die Kette von Hand. Neben dem Motor hat sie 0,8 mm Platz. Schleift sie, prüfe, ob auf jeder Achse beide grauen Buchsen sitzen und das Kettenrad dicht zwischen ihnen und der Halbbuchse steckt. Die Kette steht absichtlich schräg. Auf hartem Boden berührt nur ihr hinteres Ende."
+    "Add six links along the bottom and five around the rear sprocket. Close the loop of 22 links. Slide both sprockets onto the two axles together, then push the two yellow half bushes on. Turn the track by hand. It must run evenly, without jamming. It has 0.8 mm of room beside the motor. If it rubs, check that both grey bushes are on each axle and the sprocket sits tight between them and the half bush. The track slopes on purpose. On a hard floor only its rear end touches.",
+    "Legg til seks ledd langs bunnen og fem rundt det bakre beltehjulet. Lukk beltet med 22 ledd. Skyv begge beltehjulene på de to akslene samtidig, og trykk så på de to gule halvbøssingene. Drei beltet for hånd. Det skal gå jevnt, uten å låse seg. Det har 0,8 mm plass ved siden av motoren. Hvis det skraper, sjekker du at begge de grå bøssingene er på hver aksel, og at beltehjulet sitter tett mellom dem og halvbøssingen. Beltet skal stå skrått. På hardt gulv er det bare bakenden som berører.",
+    "Добавьте шесть звеньев снизу и пять вокруг задней звёздочки. Замкните гусеницу из 22 звеньев. Наденьте обе звёздочки на две оси одновременно, затем наденьте две жёлтые полувтулки. Поверните гусеницу рукой. Она должна идти ровно, без заеданий. Зазор до мотора — 0,8 мм. Если она трётся, проверьте, что на каждой оси стоят обе серые втулки, а звёздочка плотно зажата между ними и полувтулкой. Наклон гусеницы сделан специально. На твёрдом полу она касается только задним концом.",
+    "Füge unten sechs Glieder und um das hintere Kettenrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Schiebe beide Kettenräder gleichzeitig auf die zwei Achsen und stecke dann die zwei gelben Halbbuchsen auf. Drehe die Kette von Hand. Sie muss gleichmäßig laufen, ohne zu klemmen. Neben dem Motor hat sie 0,8 mm Platz. Schleift sie, prüfe, ob auf jeder Achse beide grauen Buchsen sitzen und das Kettenrad dicht zwischen ihnen und der Halbbuchse steckt. Die Kette steht absichtlich schräg. Auf hartem Boden berührt nur ihr hinteres Ende."
    ],
    "parts": "57518-0:11",
    "detail": true
@@ -151,10 +175,10 @@
   },
   {
    "text": [
-    "Lay two sprockets on the table, their centres nine holes apart. You close the track around them there in the next steps, because it is easier. Do not put them on the axles yet. The pictures show where everything ends up.",
-    "Legg to beltehjul på bordet med ni hull mellom sentrene. Der lukker du beltet rundt dem i de neste trinnene, for det er lettest. Ikke sett dem på akslene ennå. Bildene viser hvor alt skal sitte til slutt.",
-    "Положите на стол две звёздочки, между центрами девять отверстий. На следующих шагах вы замкнёте вокруг них гусеницу прямо на столе, так легче. Пока не надевайте их на оси. На рисунках показано конечное положение.",
-    "Lege zwei Kettenräder auf den Tisch, ihre Mitten neun Löcher auseinander. Dort schließt du in den nächsten Schritten die Kette um sie, das ist leichter. Stecke sie noch nicht auf die Achsen. Die Bilder zeigen die Endlage."
+    "Lay two sprockets on the table, their centres 9L apart (72 mm). You close the track around them there in the next steps, because it is easier. Do not put them on the axles yet. The pictures show where everything ends up.",
+    "Legg to beltehjul på bordet. Sentrene skal være 9L (72 mm) fra hverandre. Der lukker du beltet rundt dem i de neste trinnene, for det er lettest. Ikke sett dem på akslene ennå. Bildene viser hvor alt skal sitte til slutt.",
+    "Положите на стол две звёздочки. Расстояние между центрами — 9L (72 мм). На следующих шагах вы замкнёте вокруг них гусеницу прямо на столе, так легче. Пока не надевайте их на оси. На рисунках показано конечное положение.",
+    "Lege zwei Kettenräder auf den Tisch, ihre Mitten 9L (72 mm) auseinander. Dort schließt du in den nächsten Schritten die Kette um sie, das ist leichter. Stecke sie noch nicht auf die Achsen. Die Bilder zeigen die Endlage."
    ],
    "parts": "57519-0:2",
    "detail": true
@@ -181,30 +205,20 @@
   },
   {
    "text": [
-    "Add six links along the bottom and five around the rear sprocket. Close the loop of 22 links. Slide both sprockets onto the two axles together, then push the two yellow half bushes on. Turn the track by hand. It has 0.8 mm of room beside the motor. If it rubs, check that both grey bushes are on each axle and the sprocket sits tight between them and the half bush. The track slopes on purpose. On a hard floor only its rear end touches.",
-    "Legg til seks ledd langs bunnen og fem rundt det bakre beltehjulet. Lukk beltet med 22 ledd. Skyv begge beltehjulene på de to akslene samtidig, og trykk så på de to gule halvbøssingene. Drei beltet for hånd. Det har 0,8 mm plass ved siden av motoren. Hvis det skraper, sjekker du at begge de grå bøssingene er på hver aksel, og at beltehjulet sitter tett mellom dem og halvbøssingen. Beltet skal stå skrått. På hardt gulv er det bare bakenden som berører.",
-    "Добавьте шесть звеньев снизу и пять вокруг задней звёздочки. Замкните гусеницу из 22 звеньев. Наденьте обе звёздочки на две оси одновременно, затем наденьте две жёлтые полувтулки. Поверните гусеницу рукой. Зазор до мотора — 0,8 мм. Если она трётся, проверьте, что на каждой оси стоят обе серые втулки, а звёздочка плотно зажата между ними и полувтулкой. Наклон гусеницы сделан специально. На твёрдом полу она касается только задним концом.",
-    "Füge unten sechs Glieder und um das hintere Kettenrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Schiebe beide Kettenräder gleichzeitig auf die zwei Achsen und stecke dann die zwei gelben Halbbuchsen auf. Drehe die Kette von Hand. Neben dem Motor hat sie 0,8 mm Platz. Schleift sie, prüfe, ob auf jeder Achse beide grauen Buchsen sitzen und das Kettenrad dicht zwischen ihnen und der Halbbuchse steckt. Die Kette steht absichtlich schräg. Auf hartem Boden berührt nur ihr hinteres Ende."
+    "Add six links along the bottom and five around the rear sprocket. Close the loop of 22 links. Slide both sprockets onto the two axles together, then push the two yellow half bushes on. Turn the track by hand. It must run evenly, without jamming. It has 0.8 mm of room beside the motor. If it rubs, check that both grey bushes are on each axle and the sprocket sits tight between them and the half bush. The track slopes on purpose. On a hard floor only its rear end touches.",
+    "Legg til seks ledd langs bunnen og fem rundt det bakre beltehjulet. Lukk beltet med 22 ledd. Skyv begge beltehjulene på de to akslene samtidig, og trykk så på de to gule halvbøssingene. Drei beltet for hånd. Det skal gå jevnt, uten å låse seg. Det har 0,8 mm plass ved siden av motoren. Hvis det skraper, sjekker du at begge de grå bøssingene er på hver aksel, og at beltehjulet sitter tett mellom dem og halvbøssingen. Beltet skal stå skrått. På hardt gulv er det bare bakenden som berører.",
+    "Добавьте шесть звеньев снизу и пять вокруг задней звёздочки. Замкните гусеницу из 22 звеньев. Наденьте обе звёздочки на две оси одновременно, затем наденьте две жёлтые полувтулки. Поверните гусеницу рукой. Она должна идти ровно, без заеданий. Зазор до мотора — 0,8 мм. Если она трётся, проверьте, что на каждой оси стоят обе серые втулки, а звёздочка плотно зажата между ними и полувтулкой. Наклон гусеницы сделан специально. На твёрдом полу она касается только задним концом.",
+    "Füge unten sechs Glieder und um das hintere Kettenrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Schiebe beide Kettenräder gleichzeitig auf die zwei Achsen und stecke dann die zwei gelben Halbbuchsen auf. Drehe die Kette von Hand. Sie muss gleichmäßig laufen, ohne zu klemmen. Neben dem Motor hat sie 0,8 mm Platz. Schleift sie, prüfe, ob auf jeder Achse beide grauen Buchsen sitzen und das Kettenrad dicht zwischen ihnen und der Halbbuchse steckt. Die Kette steht absichtlich schräg. Auf hartem Boden berührt nur ihr hinteres Ende."
    ],
    "parts": "57518-0:11",
    "detail": true
   },
   {
    "text": [
-    "Push a black pin upright into the round hole of each grey block, half sticking up. Press a grey 11L beam across the front pair and one across the rear pair: holes 2 and 10 go onto the pins. Push black pins into holes 4 and 8 from above, half sticking up.",
-    "Skyv en svart pinne loddrett ned i det runde hullet i hver grå kloss, så halvparten stikker opp. Trykk en grå 11L-bjelke på tvers over de to fremre og én over de to bakre: Hull 2 og 10 går på pinnene. Skyv svarte pinner ovenfra i hull 4 og 8, så halvparten stikker opp.",
-    "Вставьте в круглое отверстие каждого серого блока чёрный штифт вертикально, чтобы половина торчала вверх. Наденьте поперёк серую балку 11L на переднюю пару и ещё одну на заднюю: на штифты идут отверстия 2 и 10. Сверху вставьте чёрные штифты в отверстия 4 и 8, чтобы половина торчала вверх.",
-    "Stecke in das runde Loch jedes grauen Blocks einen schwarzen Stift senkrecht, sodass die Hälfte nach oben steht. Drücke einen grauen 11L-Balken quer auf das vordere und einen auf das hintere Paar: Loch 2 und 10 kommen auf die Stifte. Stecke schwarze Stifte von oben in Loch 4 und 8, sodass die Hälfte nach oben steht."
-   ],
-   "parts": "2780-0:8 32525-71:2",
-   "detail": true
-  },
-  {
-   "text": [
-    "Put the battery into the EV3 now. Later you must lift the EV3 off to reach it. Turn ports A–D to the front and press the EV3 onto the four black pins. Plug the 35 cm lead into the large motor at the rear. Run it forward along the left side, above the track, and into port B. It must not hang onto the track.",
-    "Sett batteriet i EV3-klossen nå. Senere må du løfte av klossen for å komme til. Vend portene A–D fremover, og trykk klossen på de fire svarte pinnene. Sett kabelen på 35 cm i den store motoren bak. Før den fremover langs venstre side, over beltet, og inn i port B. Den må ikke henge ned på beltet.",
-    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять блок. Поверните порты A–D вперёд и наденьте блок на четыре чёрных штифта. Вставьте кабель 35 см в большой мотор сзади. Проведите его вперёд вдоль левой стороны, над гусеницей, в порт B. Кабель не должен свисать на гусеницу.",
-    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du den EV3 dafür abnehmen. Drehe die Anschlüsse A–D nach vorn und drücke den EV3 auf die vier schwarzen Stifte. Stecke das 35-cm-Kabel hinten in den großen Motor. Führe es an der linken Seite über der Kette nach vorn in Anschluss B. Es darf nicht auf die Kette hängen."
+    "Put the battery into the EV3 now. Later you must lift the EV3 off to reach it. Turn ports A–D to the front and press the EV3 onto the four black pins until it sits flat. Plug the 35 cm lead into the large motor at the rear. Run it forward along the left side, above the track, and into port B. Fold up the spare lead and tie it, so that it cannot touch the track.",
+    "Sett batteriet i EV3-klossen nå. Senere må du løfte av klossen for å komme til. Vend portene A–D fremover, og trykk klossen helt ned på de fire svarte pinnene. Sett kabelen på 35 cm i den store motoren bak. Før den fremover langs venstre side, over beltet, og inn i port B. Brett sammen resten av kabelen og bind den opp, så den ikke kan komme bort i beltet.",
+    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять блок. Поверните порты A–D вперёд и наденьте блок до упора на четыре чёрных штифта. Вставьте кабель 35 см в большой мотор сзади. Проведите его вперёд вдоль левой стороны, над гусеницей, в порт B. Сложите и свяжите лишний кабель, чтобы он не касался гусеницы.",
+    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du den EV3 dafür abnehmen. Drehe die Anschlüsse A–D nach vorn und drücke den EV3 ganz auf die vier schwarzen Stifte. Stecke das 35-cm-Kabel hinten in den großen Motor. Führe es an der linken Seite über der Kette nach vorn in Anschluss B. Lege das übrige Kabel zusammen und binde es fest, damit es die Kette nicht berührt."
    ],
    "parts": "95646-15:1",
    "detail": true
@@ -271,22 +285,22 @@
   },
   {
    "text": [
-    "Left ski. Hold a 7L beam on each side of the leg. Count from the rear. Push a tan smooth pin through hole 4 of both beams and the lowest hole of the leg. Put a red 3L beam between the 7L beams at the front. Lock it with long blue pins through holes 5 and 7. The ski must tip freely.",
-    "Venstre ski. Hold en 7L-bjelke på hver side av beinet. Tell bakfra. Skyv en lysebrun glatt pinne gjennom hull 4 i begge bjelkene og det nederste hullet i beinet. Legg en rød 3L-bjelke mellom 7L-bjelkene foran. Lås den med lange blå pinner gjennom hull 5 og 7. Skien skal vippe fritt.",
-    "Левая лыжа. Держите по балке 7L с каждой стороны стойки. Считайте сзади. Вставьте бежевый гладкий штифт через отверстие 4 обеих балок и нижнее отверстие стойки. Спереди вложите между балками 7L красную балку 3L. Закрепите её длинными синими штифтами через отверстия 5 и 7. Лыжа должна свободно качаться.",
-    "Linke Kufe. Halte auf jeder Seite des Beins einen 7L-Balken. Zähle von hinten. Schiebe einen beigen glatten Stift durch Loch 4 beider Balken und das unterste Loch des Beins. Lege vorn einen roten 3L-Balken zwischen die 7L-Balken. Sichere ihn mit langen blauen Stiften durch Loch 5 und 7. Die Kufe muss frei kippen."
+    "Left ski. Count holes from the rear. Hold one 7L beam against the inner side of the leg. From outside push a tan smooth pin, long end first, through the lowest hole of the leg into hole 4 of the beam. Place a red 3L beam in front of the leg and one behind it. From outside push long blue pins, long end first, through the end holes of the red beams into holes 1, 3, 5 and 7 of the 7L beam. Press the second 7L beam onto the five short ends. The ski must tip freely until a red beam touches the leg.",
+    "Venstre ski. Tell hullene bakfra. Hold en 7L-bjelke mot innsiden av beinet. Skyv en lysebrun glatt pinne inn utenfra med langenden først, gjennom det nederste hullet i beinet og inn i hull 4 i bjelken. Legg en rød 3L-bjelke foran beinet og en bak. Skyv lange blå pinner inn utenfra med langenden først, gjennom endehullene i de røde bjelkene og inn i hull 1, 3, 5 og 7 i 7L-bjelken. Trykk den andre 7L-bjelken på de fem kortendene. Skien skal vippe fritt til en rød bjelke berører beinet.",
+    "Левая лыжа. Считайте отверстия сзади. Приложите одну балку 7L к внутренней стороне стойки. Снаружи вставьте бежевый гладкий штифт длинным концом вперёд через нижнее отверстие стойки в отверстие 4 балки. Поставьте красную балку 3L перед стойкой и ещё одну за ней. Снаружи вставьте длинные синие штифты длинным концом вперёд через крайние отверстия красных балок в отверстия 1, 3, 5 и 7 балки 7L. Наденьте вторую балку 7L на пять коротких концов. Лыжа должна свободно качаться, пока красная балка не коснётся стойки.",
+    "Linker Ski. Zähle die Löcher von hinten. Halte einen 7L-Balken an die Innenseite des Beins. Stecke von außen einen beigen glatten Stift, das lange Ende zuerst, durch das unterste Loch des Beins in Loch 4 des Balkens. Setze einen roten 3L-Balken vor das Bein und einen dahinter. Stecke von außen lange blaue Stifte, das lange Ende zuerst, durch die Endlöcher der roten Balken in Loch 1, 3, 5 und 7 des 7L-Balkens. Drücke den zweiten 7L-Balken auf die fünf kurzen Enden. Der Ski muss frei kippen, bis ein roter Balken das Bein berührt."
    ],
-   "parts": "32524-71:2 32556a-19:1 32523-4:1 6558-1:2",
+   "parts": "32524-71:2 32556a-19:1 32523-4:2 6558-1:4",
    "detail": true
   },
   {
    "text": [
-    "Right ski. Hold a 7L beam on each side of the leg. Count from the rear. Push a tan smooth pin through hole 4 of both beams and the lowest hole of the leg. Put a red 3L beam between the 7L beams at the front. Lock it with long blue pins through holes 5 and 7. The ski must tip freely. Both skis and the rear ends of both tracks must stand on the table. Both tracks always run at the same speed, so make wide turns.",
-    "Høyre ski. Hold en 7L-bjelke på hver side av beinet. Tell bakfra. Skyv en lysebrun glatt pinne gjennom hull 4 i begge bjelkene og det nederste hullet i beinet. Legg en rød 3L-bjelke mellom 7L-bjelkene foran. Lås den med lange blå pinner gjennom hull 5 og 7. Skien skal vippe fritt. Begge skiene og bakenden av begge beltene skal stå på bordet. Begge beltene går alltid like fort, så ta vide svinger.",
-    "Правая лыжа. Держите по балке 7L с каждой стороны стойки. Считайте сзади. Вставьте бежевый гладкий штифт через отверстие 4 обеих балок и нижнее отверстие стойки. Спереди вложите между балками 7L красную балку 3L. Закрепите её длинными синими штифтами через отверстия 5 и 7. Лыжа должна свободно качаться. Обе лыжи и задние концы обеих гусениц должны стоять на столе. Обе гусеницы всегда идут с одной скоростью, поэтому поворачивайте широко.",
-    "Rechte Kufe. Halte auf jeder Seite des Beins einen 7L-Balken. Zähle von hinten. Schiebe einen beigen glatten Stift durch Loch 4 beider Balken und das unterste Loch des Beins. Lege vorn einen roten 3L-Balken zwischen die 7L-Balken. Sichere ihn mit langen blauen Stiften durch Loch 5 und 7. Die Kufe muss frei kippen. Beide Kufen und die hinteren Enden beider Ketten müssen auf dem Tisch stehen. Beide Ketten laufen immer gleich schnell, fahre deshalb weite Kurven."
+    "Right ski, built the same way. Count holes from the rear. Hold one 7L beam against the inner side of the leg. From outside push a tan smooth pin, long end first, through the lowest hole of the leg into hole 4 of the beam. Place a red 3L beam in front of the leg and one behind it. From outside push long blue pins, long end first, through the end holes of the red beams into holes 1, 3, 5 and 7 of the 7L beam. Press the second 7L beam onto the five short ends. The ski must tip freely until a red beam touches the leg. Both skis and the rear ends of both tracks must stand on the table. Carry the model by the frame, not by the skis. Lift it once and check that the steering unit stays on. Both tracks always run at the same speed, so make wide turns.",
+    "Høyre ski, bygd på samme måte. Tell hullene bakfra. Hold en 7L-bjelke mot innsiden av beinet. Skyv en lysebrun glatt pinne inn utenfra med langenden først, gjennom det nederste hullet i beinet og inn i hull 4 i bjelken. Legg en rød 3L-bjelke foran beinet og en bak. Skyv lange blå pinner inn utenfra med langenden først, gjennom endehullene i de røde bjelkene og inn i hull 1, 3, 5 og 7 i 7L-bjelken. Trykk den andre 7L-bjelken på de fem kortendene. Skien skal vippe fritt til en rød bjelke berører beinet. Begge skiene og bakenden av begge beltene skal stå på bordet. Bær modellen i rammen, ikke i skiene. Løft den én gang og sjekk at styringen sitter. Begge beltene går alltid like fort, så ta vide svinger.",
+    "Правая лыжа, всё так же. Считайте отверстия сзади. Приложите одну балку 7L к внутренней стороне стойки. Снаружи вставьте бежевый гладкий штифт длинным концом вперёд через нижнее отверстие стойки в отверстие 4 балки. Поставьте красную балку 3L перед стойкой и ещё одну за ней. Снаружи вставьте длинные синие штифты длинным концом вперёд через крайние отверстия красных балок в отверстия 1, 3, 5 и 7 балки 7L. Наденьте вторую балку 7L на пять коротких концов. Лыжа должна свободно качаться, пока красная балка не коснётся стойки. Обе лыжи и задние концы обеих гусениц должны стоять на столе. Переносите модель за раму, а не за лыжи. Один раз поднимите её и проверьте, что рулевой узел не сползает. Обе гусеницы всегда идут с одной скоростью, поэтому поворачивайте широко.",
+    "Rechter Ski, genauso gebaut. Zähle die Löcher von hinten. Halte einen 7L-Balken an die Innenseite des Beins. Stecke von außen einen beigen glatten Stift, das lange Ende zuerst, durch das unterste Loch des Beins in Loch 4 des Balkens. Setze einen roten 3L-Balken vor das Bein und einen dahinter. Stecke von außen lange blaue Stifte, das lange Ende zuerst, durch die Endlöcher der roten Balken in Loch 1, 3, 5 und 7 des 7L-Balkens. Drücke den zweiten 7L-Balken auf die fünf kurzen Enden. Der Ski muss frei kippen, bis ein roter Balken das Bein berührt. Beide Ski und die hinteren Enden beider Ketten müssen auf dem Tisch stehen. Trage das Modell am Rahmen, nicht an den Skiern. Hebe es einmal an und prüfe, ob die Lenkung hält. Beide Ketten laufen immer gleich schnell, fahre deshalb weite Kurven."
    ],
-   "parts": "32524-71:2 32556a-19:1 32523-4:1 6558-1:2",
+   "parts": "32524-71:2 32556a-19:1 32523-4:2 6558-1:4",
    "detail": true
   }
  ]

@@ -15,6 +15,20 @@
   "circle",
   "eight"
  ],
+ "use": [
+  [
+   "Each rear wheel has its own large motor. A medium motor steers both front wheels with three arms and one bar.",
+   "Hvert bakhjul har sin egen store motor. En mellomstor motor styrer begge forhjulene med tre armer og én stang.",
+   "У каждого заднего колеса свой большой мотор. Средний мотор поворачивает оба передних колеса тремя рычагами и одной тягой.",
+   "Jedes Hinterrad hat einen eigenen großen Motor. Ein mittlerer Motor lenkt beide Vorderräder mit drei Armen und einer Stange."
+  ],
+  [
+   "There are no steering stops. Start with the front wheels straight. Limit the program to 12° to each side. The motor must hold the angle.",
+   "Styringen har ingen stoppere. Start med forhjulene rett frem. Begrens programmet til 12° til hver side. Motoren må holde vinkelen.",
+   "У руля нет упоров. Начинайте с прямым положением передних колёс. Ограничьте поворот в программе до 12° в каждую сторону. Мотор должен удерживать угол.",
+   "Die Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern. Begrenze das Programm auf 12° je Seite. Der Motor muss den Winkel halten."
+  ]
+ ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -38,10 +52,10 @@
   },
   {
    "text": [
-    "Press a long white 15L beam onto the black pins on each side: holes 11 and 13, counted from the tail. Push a 7L axle through hole 4 into each motor. The two axles do not touch each other. 4L stay outside. Slide a grey bush onto each axle, tight against the white beam.",
-    "Trykk en lang hvit 15L-bjelke på de svarte pinnene på hver side: hull 11 og 13, telt bakfra. Skyv en 7L-aksel gjennom hull 4 inn i hver motor. De to akslene berører ikke hverandre. 4L blir stående utenfor. Skyv en grå bøssing på hver aksel, helt inn mot den hvite bjelken.",
-    "Наденьте с каждой стороны длинную белую балку 15L на чёрные штифты: отверстия 11 и 13, считая сзади. Вставьте через отверстие 4 в каждый мотор ось 7L. Оси не касаются друг друга. Снаружи остаётся 4L. Наденьте на каждую ось серую втулку вплотную к белой балке.",
-    "Drücke auf jeder Seite einen langen weißen 15L-Balken auf die schwarzen Stifte: Loch 11 und 13, von hinten gezählt. Schiebe durch Loch 4 je eine 7L-Achse in jeden Motor. Die beiden Achsen berühren sich nicht. 4L bleiben außen. Schiebe auf jede Achse eine graue Buchse dicht an den weißen Balken."
+    "Press a long white 15L beam onto the black pins on each side: holes 11 and 13, counted from the tail. Push a 7L axle through hole 4 into each motor. The two axles do not touch each other. 4L stay outside. Slide a grey bush onto each axle, tight against the white beam. Turn both red hubs by hand. They must not rub on the white beams. If one does, pull that beam out a little.",
+    "Trykk en lang hvit 15L-bjelke på de svarte pinnene på hver side: hull 11 og 13, telt bakfra. Skyv en 7L-aksel gjennom hull 4 inn i hver motor. De to akslene berører ikke hverandre. 4L blir stående utenfor. Skyv en grå bøssing på hver aksel, helt inn mot den hvite bjelken. Drei begge de røde navene for hånd. De skal ikke skrape mot de hvite bjelkene. Skraper et nav, drar du den bjelken litt utover.",
+    "Наденьте с каждой стороны длинную белую балку 15L на чёрные штифты: отверстия 11 и 13, считая сзади. Вставьте через отверстие 4 в каждый мотор ось 7L. Оси не касаются друг друга. Снаружи остаётся 4L. Наденьте на каждую ось серую втулку вплотную к белой балке. Поверните обе красные ступицы рукой. Они не должны тереться о белые балки. Если ступица трётся, немного сдвиньте эту балку наружу.",
+    "Drücke auf jeder Seite einen langen weißen 15L-Balken auf die schwarzen Stifte: Loch 11 und 13, von hinten gezählt. Schiebe durch Loch 4 je eine 7L-Achse in jeden Motor. Die beiden Achsen berühren sich nicht. 4L bleiben außen. Schiebe auf jede Achse eine graue Buchse dicht an den weißen Balken. Drehe beide roten Naben von Hand. Sie dürfen nicht an den weißen Balken schleifen. Schleift eine, ziehe diesen Balken etwas nach außen."
    ],
    "parts": "32278-15:2 44294-71:2 3713-71:2",
    "detail": true
@@ -68,10 +82,10 @@
   },
   {
    "text": [
-    "Add two more 5L beams on each side. Lock each group of three with long pins through both ends. Keep the two middle attachment points accessible.",
-    "Legg til to 5L-bjelker på hver side. Lås hver gruppe på tre med lange pinner gjennom begge ender. Hold de to indre festepunktene åpne.",
-    "Добавьте по две балки 5L с каждой стороны. Соедините каждую тройку длинными штифтами с обоих концов. Оставьте доступ к двум внутренним точкам крепления.",
-    "Ergänze auf jeder Seite zwei 5L-Balken. Verbinde jede Dreiergruppe an beiden Enden mit langen Stiften. Halte die beiden inneren Befestigungspunkte frei."
+    "Do this for each side. Hold two loose grey 5L beams together. Push a long blue pin through each end hole, long end first, until it stops. Turn the short ends towards the sensor and press them into the end holes of the inner beam. Holes 2 and 4 of the outer beam stay free.",
+    "Gjør dette for hver side. Hold to løse grå 5L-bjelker sammen. Skyv en lang blå pinne gjennom hvert endehull med langenden først, til den stopper. Vend kortendene mot sensoren, og trykk dem inn i endehullene på den innerste bjelken. Hull 2 og 4 på den ytterste bjelken skal være ledige.",
+    "Сделайте это для каждой стороны. Сложите две серые балки 5L. В каждое крайнее отверстие вставьте длинный синий штифт длинным концом вперёд, до упора. Поверните короткие концы к датчику и вставьте их в крайние отверстия внутренней балки. Отверстия 2 и 4 внешней балки остаются свободными.",
+    "Mache das für jede Seite. Halte zwei lose graue 5L-Balken zusammen. Schiebe durch jedes Endloch einen langen blauen Stift, das lange Ende zuerst, bis zum Anschlag. Drehe die kurzen Enden zum Sensor und drücke sie in die Endlöcher des inneren Balkens. Loch 2 und 4 des äußeren Balkens bleiben frei."
    ],
    "parts": "32316-71:4 6558-1:4",
    "detail": true
@@ -178,10 +192,10 @@
   },
   {
    "text": [
-    "Put the battery into the EV3 now. Later you must take the uprights off to reach it. Lower the steering unit onto the car and hold the EV3 above it, ports A–D to the rear. Bring the sensor lead forward under the EV3 and up in front of it into port 1, the outer port on the right. Press four grey 9L beams on from outside. Count down: holes 1 and 3 go onto the EV3, hole 6 onto the level 9L beam and hole 9 onto the lower rail. Pull spare sensor lead back between the motors so that nothing hangs below the car. Lift the car at both ends. If the middle sags, press all rail pins in again.",
-    "Sett batteriet i EV3-klossen nå. Senere må du ta av stolpene for å komme til. Senk styringen ned på bilen, og hold klossen over den med portene A–D bakover. Før sensorkabelen fremover under klossen og opp foran den til port 1, den ytterste porten til høyre. Trykk fire grå 9L-bjelker på utenfra. Tell ovenfra: Hull 1 og 3 går på klossen, hull 6 på den vannrette 9L-bjelken og hull 9 på den nedre bjelken. Trekk ekstra sensorkabel bakover mellom motorene, så ingenting henger under bilen. Løft bilen i begge ender. Hvis midten siger, trykker du alle pinnene i bjelkene inn igjen.",
-    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять стойки. Опустите рулевой узел на машину и держите над ним EV3 портами A–D назад. Проведите кабель датчика вперёд под EV3 и вверх перед ним в порт 1, крайний справа. Наденьте снаружи четыре серые балки 9L. Считайте сверху: отверстия 1 и 3 идут на EV3, 6 — на горизонтальную балку 9L, 9 — на нижнюю балку. Лишний кабель датчика оттяните назад между моторами, чтобы под машиной ничего не висело. Поднимите машину за оба конца. Если середина провисает, ещё раз прижмите все штифты балок.",
-    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du dafür die Stützen abnehmen. Senke die Lenkung auf das Auto und halte den EV3 darüber, die Anschlüsse A–D nach hinten. Führe das Sensorkabel unter dem EV3 nach vorn und vor ihm nach oben in Anschluss 1, den äußeren rechts. Drücke vier graue 9L-Balken von außen auf. Zähle von oben: Loch 1 und 3 kommen auf den EV3, Loch 6 auf den waagerechten 9L-Balken und Loch 9 auf den unteren Träger. Ziehe übriges Sensorkabel zwischen die Motoren zurück, damit unter dem Auto nichts hängt. Hebe das Auto an beiden Enden an. Hängt die Mitte durch, drücke alle Stifte der Träger noch einmal fest."
+    "Put the battery into the EV3 now. Later you must take the uprights off to reach it. A second pair of hands helps now. Lower the steering unit onto the car and hold the EV3 above it, ports A–D to the rear. Bring the sensor lead forward under the EV3 and up in front of it into port 1, the outer port on the right. Press four grey 9L beams on from outside. Count down: holes 1 and 3 go onto the EV3, hole 6 onto the level 9L beam and hole 9 onto the lower rail. Pull spare sensor lead back between the motors so that nothing hangs below the car. Lift the car at both ends. If the middle sags, press all rail pins in again.",
+    "Sett batteriet i EV3-klossen nå. Senere må du ta av stolpene for å komme til. Nå er det fint å være to. Senk styringen ned på bilen, og hold klossen over den med portene A–D bakover. Før sensorkabelen fremover under klossen og opp foran den til port 1, den ytterste porten til høyre. Trykk fire grå 9L-bjelker på utenfra. Tell ovenfra: Hull 1 og 3 går på klossen, hull 6 på den vannrette 9L-bjelken og hull 9 på den nedre bjelken. Trekk ekstra sensorkabel bakover mellom motorene, så ingenting henger under bilen. Løft bilen i begge ender. Hvis midten siger, trykker du alle pinnene i bjelkene inn igjen.",
+    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять стойки. Сейчас удобнее работать вдвоём. Опустите рулевой узел на машину и держите над ним EV3 портами A–D назад. Проведите кабель датчика вперёд под EV3 и вверх перед ним в порт 1, крайний справа. Наденьте снаружи четыре серые балки 9L. Считайте сверху: отверстия 1 и 3 идут на EV3, 6 — на горизонтальную балку 9L, 9 — на нижнюю балку. Лишний кабель датчика оттяните назад между моторами, чтобы под машиной ничего не висело. Поднимите машину за оба конца. Если середина провисает, ещё раз прижмите все штифты балок.",
+    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du dafür die Stützen abnehmen. Jetzt geht es zu zweit leichter. Senke die Lenkung auf das Auto und halte den EV3 darüber, die Anschlüsse A–D nach hinten. Führe das Sensorkabel unter dem EV3 nach vorn und vor ihm nach oben in Anschluss 1, den äußeren rechts. Drücke vier graue 9L-Balken von außen auf. Zähle von oben: Loch 1 und 3 kommen auf den EV3, Loch 6 auf den waagerechten 9L-Balken und Loch 9 auf den unteren Träger. Ziehe übriges Sensorkabel zwischen die Motoren zurück, damit unter dem Auto nichts hängt. Hebe das Auto an beiden Enden an. Hängt die Mitte durch, drücke alle Stifte der Träger noch einmal fest."
    ],
    "parts": "40490-71:4",
    "detail": true
@@ -248,10 +262,10 @@
   },
   {
    "text": [
-    "Push a yellow half bush into the deep side of each wheel. Turn all wheels by hand. No tyre may touch the frame. Set the front wheels straight ahead. Plug the left large motor into port B and the right one into port C with 25 cm leads. Right means seen from the rear. Lay the third 25 cm lead from the medium motor over the right edge of the EV3, beside the screen, into port A.",
-    "Skyv en gul halvbøssing inn i den dype siden av hvert hjul. Drei alle hjulene for hånd. Ingen dekk skal berøre rammen. Still forhjulene rett frem. Koble den venstre store motoren til port B og den høyre til port C med kabler på 25 cm. Høyre er sett bakfra. Legg den tredje kabelen på 25 cm fra den mellomstore motoren over høyre kant av klossen, ved siden av skjermen, inn i port A.",
-    "Вставьте жёлтую полувтулку в углубление каждого колеса. Поверните все колёса рукой. Шины не должны касаться рамы. Поставьте передние колёса прямо. Левый большой мотор подключите к порту B, правый — к порту C кабелями 25 см. Правая сторона — если смотреть сзади. Третий кабель 25 см проложите от среднего мотора по правому краю EV3, рядом с экраном, в порт A.",
-    "Stecke eine gelbe Halbbuchse in die tiefe Seite jedes Rads. Drehe alle Räder von Hand. Kein Reifen darf den Rahmen berühren. Stelle die Vorderräder gerade. Verbinde den linken großen Motor mit Anschluss B und den rechten mit C, jeweils mit einem 25-cm-Kabel. Rechts gilt von hinten gesehen. Lege das dritte 25-cm-Kabel vom mittleren Motor über die rechte Kante des EV3, neben dem Display, in Anschluss A."
+    "Push a yellow half bush into the deep side of each wheel. Turn all wheels by hand. Press down on the nose. No tyre may touch the frame. Set the front wheels straight ahead. Plug the left large motor into port B and the right one into port C with 25 cm leads. Right means seen from the rear. Tuck the spare leads in above the motors, away from the wheels. Lay the third 25 cm lead from the medium motor over the right edge of the EV3, beside the screen, into port A.",
+    "Skyv en gul halvbøssing inn i den dype siden av hvert hjul. Drei alle hjulene for hånd. Trykk ned på fronten. Ingen dekk skal berøre rammen. Still forhjulene rett frem. Koble den venstre store motoren til port B og den høyre til port C med kabler på 25 cm. Høyre er sett bakfra. Legg resten av kablene over motorene, unna hjulene. Legg den tredje kabelen på 25 cm fra den mellomstore motoren over høyre kant av klossen, ved siden av skjermen, inn i port A.",
+    "Вставьте жёлтую полувтулку в углубление каждого колеса. Поверните все колёса рукой. Нажмите сверху на переднюю часть. Шины не должны касаться рамы. Поставьте передние колёса прямо. Левый большой мотор подключите к порту B, правый — к порту C кабелями 25 см. Правая сторона — если смотреть сзади. Лишний кабель уложите над моторами, подальше от колёс. Третий кабель 25 см проложите от среднего мотора по правому краю EV3, рядом с экраном, в порт A.",
+    "Stecke eine gelbe Halbbuchse in die tiefe Seite jedes Rads. Drehe alle Räder von Hand. Drücke vorn auf das Auto. Kein Reifen darf den Rahmen berühren. Stelle die Vorderräder gerade. Verbinde den linken großen Motor mit Anschluss B und den rechten mit C, jeweils mit einem 25-cm-Kabel. Rechts gilt von hinten gesehen. Lege die übrigen Kabel über die Motoren, weg von den Rädern. Lege das dritte 25-cm-Kabel vom mittleren Motor über die rechte Kante des EV3, neben dem Display, in Anschluss A."
    ],
    "parts": "32123b-14:4",
    "detail": true

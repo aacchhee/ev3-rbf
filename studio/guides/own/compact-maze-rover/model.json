@@ -20,6 +20,7 @@
   "gyro",
   "park"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -33,22 +34,22 @@
   },
   {
    "text": [
-    "Push two black pins into each upper side row. Hold the white bends against them to see the position. The short legs hang behind the brick and two holes stick out past the display. Take both bends off again for step 3.",
-    "Trykk to svarte pinner inn i hver øvre siderad. Hold de hvite vinklene mot pinnene så du ser plasseringen. Kortarmene henger bak klossen, og to hull stikker ut forbi skjermen. Ta av begge vinklene igjen til trinn 3.",
-    "Вставьте по два чёрных штифта в каждый верхний боковой ряд. Приложите к ним белые уголки, чтобы увидеть положение. Короткие плечи свисают за блоком, два отверстия выступают за экран. Снимите оба уголка до шага 3.",
-    "Stecke zwei schwarze Stifte in jede obere Seitenreihe. Halte die weißen Winkel daran, um die Lage zu sehen. Die kurzen Schenkel hängen hinter dem Stein, zwei Löcher ragen über das Display hinaus. Nimm beide Winkel bis Schritt 3 wieder ab."
+    "Each side of the EV3 has an upper row of three holes that runs from the display to the back. Push black pins into the first and the third hole of this row, on both sides.",
+    "Hver side av EV3 har en øvre rad med tre hull som går fra skjermen og bakover. Trykk svarte pinner i det første og det tredje hullet i denne raden, på begge sider.",
+    "На каждом боку EV3 есть верхний ряд из трёх отверстий, он идёт от экрана назад. С обеих сторон вставьте чёрные штифты в первое и третье отверстия этого ряда.",
+    "Jede Seite des EV3 hat eine obere Reihe mit drei Löchern, die vom Display nach hinten läuft. Stecke auf beiden Seiten schwarze Stifte in das erste und das dritte Loch dieser Reihe."
    ],
-   "parts": "2780-0:4 32009-15:2",
+   "parts": "2780-0:4",
    "detail": true
   },
   {
    "text": [
-    "Hold the motors upright, sockets up and red hubs down. Join each hanging white leg to the outer tab of its motor. Use a black pin in the top hole and a blue axle pin in the middle hole, cross end in the motor. Leave the lowest hole empty. Press both units onto the black pins from the sides.",
-    "Hold motorene loddrett med kontaktene opp og de røde navene ned. Fest hver hengende hvite arm til den ytre fliken på motoren. Bruk en svart pinne i øverste hull og en blå akselpinne i midthullet, med kryssenden i motoren. La det nederste hullet være tomt. Trykk begge enhetene på de svarte pinnene fra sidene.",
-    "Держите моторы вертикально, разъёмами вверх, красными ступицами вниз. Соедините каждое свисающее белое плечо с наружным ушком мотора. В верхнее отверстие вставьте чёрный штифт, в среднее синий осевой штифт крестовым концом в мотор. Нижнее отверстие оставьте пустым. Наденьте оба узла на чёрные штифты с боков.",
-    "Halte die Motoren senkrecht, Buchsen oben, rote Naben unten. Verbinde jeden hängenden weißen Schenkel mit der äußeren Lasche seines Motors. Nimm für das oberste Loch einen schwarzen Stift und für das mittlere einen blauen Achsstift, Kreuzende im Motor. Lass das unterste Loch leer. Drücke beide Einheiten von den Seiten auf die schwarzen Stifte."
+    "Build two mirror-image units on the table. Hold each motor upright, socket up and red hub down. Join the short leg of a white bend to the outer tab of the motor. Use a black pin in the top hole and a blue axle pin in the middle hole, cross end in the motor. Leave the lowest hole empty. The long leg points to the display. Press both units from the sides onto the black pins of the EV3. Use holes 3 and 5 of the long leg, counted from the display end.",
+    "Bygg to speilvendte enheter på bordet. Hold hver motor loddrett med kontakten opp og det røde navet ned. Fest kortarmen på en hvit vinkel til den ytre fliken på motoren. Bruk en svart pinne i øverste hull og en blå akselpinne i midthullet, med kryssenden i motoren. La det nederste hullet være tomt. Langarmen peker mot skjermen. Trykk begge enhetene fra sidene på de svarte pinnene på EV3. Bruk hull 3 og 5 i langarmen, telt fra enden ved skjermen.",
+    "Соберите на столе два зеркальных узла. Держите каждый мотор вертикально, разъёмом вверх, красной ступицей вниз. Соедините короткое плечо белой балки с наружным ушком мотора. В верхнее отверстие вставьте чёрный штифт, в среднее синий осевой штифт крестовым концом в мотор. Нижнее отверстие оставьте пустым. Длинное плечо направлено к экрану. Наденьте оба узла с боков на чёрные штифты EV3 отверстиями 3 и 5 длинного плеча, считая от конца у экрана.",
+    "Baue auf dem Tisch zwei spiegelbildliche Einheiten. Halte jeden Motor senkrecht, Buchse oben, rote Nabe unten. Verbinde den kurzen Schenkel eines weißen Winkels mit der äußeren Lasche des Motors. Nimm für das oberste Loch einen schwarzen Stift und für das mittlere einen blauen Achsstift, Kreuzende im Motor. Lass das unterste Loch leer. Der lange Schenkel zeigt zum Display. Drücke beide Einheiten von den Seiten auf die schwarzen Stifte des EV3. Nimm Loch 3 und 5 des langen Schenkels, vom Ende am Display gezählt."
    ],
-   "parts": "2780-0:2 43093-1:2 95658-15:2",
+   "parts": "2780-0:2 32009-15:2 43093-1:2 95658-15:2",
    "detail": true
   },
   {
@@ -143,40 +144,40 @@
   },
   {
    "text": [
-    "Press a narrow tyre onto each six-spoke rim. Push a black 4L axle into each red hub until about 12 mm stick out. Slide the rims on with the deep side out, until the axle tip is flush with the inner hub of the rim. Turn both wheels by hand. They must not touch the grey angles. In a hard stop the robot dips about 2° onto the small front wheels. That is normal.",
-    "Trykk et smalt dekk på hver felg med seks eiker. Skyv en svart 4L-aksel inn i hvert røde nav til omtrent 12 mm stikker ut. Skyv felgene på med den dype siden ut, til akselspissen er i flukt med navet i felgen. Drei begge hjulene for hånd. De skal ikke ta borti de grå vinklene. Ved en brå stopp dupper roboten omtrent 2° ned på de små forhjulene. Det er normalt.",
-    "Наденьте узкую шину на каждый шестиспицевый обод. Вставьте чёрную ось 4L в каждую красную ступицу так, чтобы наружу выступало около 12 мм. Наденьте ободья глубокой стороной наружу, пока конец оси не сравняется со втулкой обода. Прокрутите оба колеса рукой. Они не должны задевать серые уголки. При резкой остановке робот наклоняется примерно на 2° на маленькие передние колёса. Это нормально.",
-    "Drücke einen schmalen Reifen auf jede Felge mit sechs Speichen. Schiebe eine schwarze 4L-Achse in jede rote Nabe, bis etwa 12 mm herausragen. Schiebe die Felgen mit der tiefen Seite nach außen auf, bis die Achsspitze bündig mit der Felgennabe ist. Drehe beide Räder von Hand. Sie dürfen die grauen Winkel nicht berühren. Bei einem harten Stopp nickt der Roboter etwa 2° auf die kleinen Vorderräder. Das ist normal."
+    "Press a narrow tyre onto each six-spoke rim. Push a black 4L axle into each red hub until about 12 mm stick out. Slide the rims on with the deep side out, until the axle tip is flush with the inner hub of the rim. Turn both wheels by hand. They must not touch the grey angles. In a hard stop the robot dips about 2° onto the small front wheels. That is normal. Start and brake gently.",
+    "Trykk et smalt dekk på hver felg med seks eiker. Skyv en svart 4L-aksel inn i hvert røde nav til omtrent 12 mm stikker ut. Skyv felgene på med den dype siden ut, til akselspissen er i flukt med navet i felgen. Drei begge hjulene for hånd. De skal ikke ta borti de grå vinklene. Ved en brå stopp dupper roboten omtrent 2° ned på de små forhjulene. Det er normalt. Start og brems forsiktig.",
+    "Наденьте узкую шину на каждый шестиспицевый обод. Вставьте чёрную ось 4L в каждую красную ступицу так, чтобы наружу выступало около 12 мм. Наденьте ободья глубокой стороной наружу, пока конец оси не сравняется со втулкой обода. Прокрутите оба колеса рукой. Они не должны задевать серые уголки. При резкой остановке робот наклоняется примерно на 2° на маленькие передние колёса. Это нормально. Трогайтесь и тормозите плавно.",
+    "Drücke einen schmalen Reifen auf jede Felge mit sechs Speichen. Schiebe eine schwarze 4L-Achse in jede rote Nabe, bis etwa 12 mm herausragen. Schiebe die Felgen mit der tiefen Seite nach außen auf, bis die Achsspitze bündig mit der Felgennabe ist. Drehe beide Räder von Hand. Sie dürfen die grauen Winkel nicht berühren. Bei einem harten Stopp nickt der Roboter etwa 2° auf die kleinen Vorderräder. Das ist normal. Fahre sanft an und bremse sanft."
    ],
    "parts": "3705-0:2 56898-0:2 56904-71:2",
    "detail": true
   },
   {
    "text": [
-    "Push blue axle pins, round end first, into holes 3 and 7 of the 9L beam farther from the brick. The cross ends point up. Hold the two dark three-hole blocks on them to see the position. Their round holes point away from the brick. Take both blocks off again.",
-    "Trykk blå akselpinner med rundenden først i hull 3 og 7 på 9L-bjelken lengst fra klossen. Kryssendene peker opp. Hold de to mørke trehullsblokkene på dem så du ser plasseringen. De runde hullene peker bort fra klossen. Ta av begge blokkene igjen.",
-    "В дальнюю от блока балку 9L вставьте синие осевые штифты круглыми концами в отверстия 3 и 7. Крестовые концы смотрят вверх. Приложите к ним два тёмных соединителя с тремя отверстиями, чтобы увидеть положение. Круглые отверстия направлены от блока. Снимите оба соединителя.",
-    "Stecke blaue Achsstifte mit dem runden Ende voran in die Löcher 3 und 7 des 9L-Balkens, der weiter vom Stein entfernt ist. Die Kreuzenden zeigen nach oben. Halte die zwei dunklen Dreilochverbinder daran, um die Lage zu sehen. Ihre runden Löcher zeigen vom Stein weg. Nimm beide Verbinder wieder ab."
+    "Push blue axle pins, round end first, into holes 3 and 7 of the 9L beam farther from the brick. The cross ends point up. They will hold the ultrasonic sensor.",
+    "Trykk blå akselpinner med rundenden først i hull 3 og 7 på 9L-bjelken lengst fra klossen. Kryssendene peker opp. De skal holde ultralydsensoren.",
+    "В дальнюю от блока балку 9L вставьте синие осевые штифты круглыми концами в отверстия 3 и 7. Крестовые концы смотрят вверх. На них будет держаться ультразвуковой датчик.",
+    "Stecke blaue Achsstifte mit dem runden Ende voran in die Löcher 3 und 7 des 9L-Balkens, der weiter vom Stein entfernt ist. Die Kreuzenden zeigen nach oben. Sie halten später den Ultraschallsensor."
    ],
-   "parts": "42003-72:2 43093-1:2",
+   "parts": "43093-1:2",
    "detail": true
   },
   {
    "text": [
-    "On the table, join each dark block to a grey 5L beam with two black pins, in holes 1 and 2 of the beam. The beams go on the inner sides of the two blocks. Three holes of each beam stick out.",
-    "Fest på bordet hver mørke blokk til en grå 5L-bjelke med to svarte pinner i hull 1 og 2 på bjelken. Bjelkene skal ligge på innsiden av de to blokkene. Tre hull på hver bjelke stikker ut.",
-    "На столе соедините каждый тёмный соединитель с серой балкой 5L двумя чёрными штифтами в отверстиях 1 и 2 балки. Балки находятся с внутренней стороны соединителей. На каждой балке выступают три отверстия.",
-    "Verbinde auf dem Tisch jeden dunklen Verbinder mit einem grauen 5L-Balken durch zwei schwarze Stifte in Loch 1 und 2 des Balkens. Die Balken liegen auf den Innenseiten der zwei Verbinder. Drei Löcher jedes Balkens ragen vor."
+    "On the table, join each dark three-hole block to a grey 5L beam. Use two black pins in the two round holes of the block and in holes 1 and 2 of the beam. The beams go on the inner sides of the two blocks. Three holes of each beam stick out.",
+    "Fest på bordet hver mørke trehullsblokk til en grå 5L-bjelke. Bruk to svarte pinner i de to runde hullene på blokken og i hull 1 og 2 på bjelken. Bjelkene skal ligge på innsiden av de to blokkene. Tre hull på hver bjelke stikker ut.",
+    "На столе соедините каждый тёмный соединитель с тремя отверстиями с серой балкой 5L. Вставьте два чёрных штифта в два круглых отверстия соединителя и в отверстия 1 и 2 балки. Балки находятся с внутренней стороны соединителей. На каждой балке выступают три отверстия.",
+    "Verbinde auf dem Tisch jeden dunklen Dreilochverbinder mit einem grauen 5L-Balken. Nimm zwei schwarze Stifte in den beiden runden Löchern des Verbinders und in Loch 1 und 2 des Balkens. Die Balken liegen auf den Innenseiten der zwei Verbinder. Drei Löcher jedes Balkens ragen vor."
    ],
-   "parts": "2780-0:4 32316-71:2",
+   "parts": "2780-0:4 32316-71:2 42003-72:2",
    "detail": true
   },
   {
    "text": [
-    "Push the short ends of two blue 3L pins into holes 3 and 5 of the right beam. Slide the ultrasonic sensor onto the long ends and add the left beam. Press both blocks down onto the blue tips from step 14. The sensor looks forward and about 3° down. Left and right are as you face the display. Left motor to B, right motor to C, 25 cm cables. Gyro to port 2, 35 cm. Ultrasonic to port 4, 50 cm. Lead the sensor cables down beside the display and tie them away from the tyres. The plugs below have about 23 mm to the floor. Check that no cable drags.",
-    "Trykk kortendene av to blå 3L-pinner i hull 3 og 5 på høyre bjelke. Tre ultralydsensoren på langendene og sett på venstre bjelke. Trykk begge blokkene ned på de blå spissene fra trinn 14. Sensoren ser forover og omtrent 3° ned. Venstre og høyre er sett mot skjermen. Venstre motor til B, høyre motor til C, kabler på 25 cm. Gyro til port 2, 35 cm. Ultralyd til port 4, 50 cm. Før sensorkablene ned ved siden av skjermen og fest dem unna dekkene. Pluggene under har omtrent 23 mm til gulvet. Sjekk at ingen kabel sleper.",
-    "Вставьте короткие концы двух синих штифтов 3L в отверстия 3 и 5 правой балки. Наденьте ультразвуковой датчик на длинные концы и добавьте левую балку. Наденьте оба соединителя сверху на синие концы из шага 14. Датчик смотрит вперёд и примерно на 3° вниз. Лево и право указаны, если смотреть на экран. Левый мотор к B, правый к C, кабели 25 см. Гироскоп к порту 2, 35 см. Ультразвуковой датчик к порту 4, 50 см. Проведите кабели датчиков вниз рядом с экраном и закрепите их подальше от шин. От штекеров внизу до пола около 23 мм. Проверьте, что кабели не волочатся.",
-    "Stecke die kurzen Enden von zwei blauen 3L-Stiften in die Löcher 3 und 5 des rechten Balkens. Schiebe den Ultraschallsensor auf die langen Enden und setze den linken Balken auf. Drücke beide Verbinder von oben auf die blauen Spitzen aus Schritt 14. Der Sensor schaut nach vorn und etwa 3° nach unten. Links und rechts gelten mit Blick auf das Display. Linker Motor an B, rechter Motor an C, 25-cm-Kabel. Gyrosensor an Anschluss 2, 35 cm. Ultraschallsensor an Anschluss 4, 50 cm. Führe die Sensorkabel neben dem Display nach unten und befestige sie abseits der Reifen. Die Stecker unten haben etwa 23 mm bis zum Boden. Prüfe, dass kein Kabel schleift."
+    "Push the short ends of two blue 3L pins into holes 3 and 5 of the right beam. Slide the ultrasonic sensor onto the long ends and add the left beam. Press both blocks down onto the blue tips from step 14, with the beams pointing away from the brick. The sensor looks forward and about 3° down. It sits about 13 cm above the floor and does not see low walls. Left and right are as you face the display. Left motor to B, right motor to C, 25 cm cables. Gyro to port 2, 35 cm. Ultrasonic to port 4, 50 cm. Lead the sensor cables down beside the display and tie them away from the tyres. The plugs below have about 23 mm to the floor. Check that no cable drags.",
+    "Trykk kortendene av to blå 3L-pinner i hull 3 og 5 på høyre bjelke. Tre ultralydsensoren på langendene og sett på venstre bjelke. Trykk begge blokkene ned på de blå spissene fra trinn 14, med bjelkene bort fra klossen. Sensoren ser forover og omtrent 3° ned. Den sitter omtrent 13 cm over gulvet og ser ikke lave vegger. Venstre og høyre er sett mot skjermen. Venstre motor til B, høyre motor til C, kabler på 25 cm. Gyro til port 2, 35 cm. Ultralyd til port 4, 50 cm. Før sensorkablene ned ved siden av skjermen og fest dem unna dekkene. Pluggene under har omtrent 23 mm til gulvet. Sjekk at ingen kabel sleper.",
+    "Вставьте короткие концы двух синих штифтов 3L в отверстия 3 и 5 правой балки. Наденьте ультразвуковой датчик на длинные концы и добавьте левую балку. Наденьте оба соединителя сверху на синие концы из шага 14, балки направлены от блока. Датчик смотрит вперёд и примерно на 3° вниз. Он находится примерно в 13 см над полом и не видит низкие стены. Лево и право указаны, если смотреть на экран. Левый мотор к B, правый к C, кабели 25 см. Гироскоп к порту 2, 35 см. Ультразвуковой датчик к порту 4, 50 см. Проведите кабели датчиков вниз рядом с экраном и закрепите их подальше от шин. От штекеров внизу до пола около 23 мм. Проверьте, что кабели не волочатся.",
+    "Stecke die kurzen Enden von zwei blauen 3L-Stiften in die Löcher 3 und 5 des rechten Balkens. Schiebe den Ultraschallsensor auf die langen Enden und setze den linken Balken auf. Drücke beide Verbinder von oben auf die blauen Spitzen aus Schritt 14, die Balken zeigen vom Stein weg. Der Sensor schaut nach vorn und etwa 3° nach unten. Er sitzt etwa 13 cm über dem Boden und sieht niedrige Wände nicht. Links und rechts gelten mit Blick auf das Display. Linker Motor an B, rechter Motor an C, 25-cm-Kabel. Gyrosensor an Anschluss 2, 35 cm. Ultraschallsensor an Anschluss 4, 50 cm. Führe die Sensorkabel neben dem Display nach unten und befestige sie abseits der Reifen. Die Stecker unten haben etwa 23 mm bis zum Boden. Prüfe, dass kein Kabel schleift."
    ],
    "parts": "6558-1:2 95652-15:1",
    "detail": true

@@ -50,6 +50,7 @@ toSteps: [Back to steps, Tilbake til trinnene, К шагам, Zurück zu den Sch
 close: [Close, Lukk, Закрыть, Schließen]
 buildTab: [Build, Bygg, Сборка, Bauen]
 ideasTab: [Projects, Prosjekter, Проекты, Projekte]
+useTitle: [Before you start, Før du starter, Перед запуском, Vor dem Start]
 projectSetup: [Set up, Gjør klart, Подготовка, Vorbereitung]
 projectTask: [Your task, Oppgave, Задание, Aufgabe]
 projectCheck: [Check the result, Sjekk resultatet, Проверка, Ergebnis prüfen]
