@@ -336,6 +336,7 @@ module.exports=async book=>{
     const drawn=stepDrawings(id);
     if(drawn){
       // Our order for a model that its author published without steps: a drawing and its parts on every step.
+      const finished=({cyberbot:37}[id]||drawn)-1;
       assert.equal(await steps.locator('option').count(),drawn);
       for(let i=0;i<drawn;i++){
         if(i) await book.locator('#stepNext').click();
@@ -345,10 +346,11 @@ module.exports=async book=>{
           return pics.every(p=>p.naturalWidth>0);
         }));
         // The author's finished robot stands beside our drawing of it. CyberBot goes on with an option.
-        assert.equal(await book.locator('#drawings img[src$="/'+id+'/1.webp"]').count(),Number(i===({cyberbot:37}[id]||drawn)-1));
+        assert.equal(await book.locator('#drawings img[src$="/'+id+'/1.webp"]').count(),Number(i===finished));
       }
       assert.equal(await book.locator('#stepNext').isDisabled(),true);
       assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+      await steps.selectOption(String(finished));
     } else if(!path.length||handset){
       assert.ok((await img.getAttribute('src')).endsWith('/'+id+'.png'));
       assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1440);

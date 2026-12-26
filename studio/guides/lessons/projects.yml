@@ -129,7 +129,7 @@ activities:
     check: ["Complete the bend without losing the line.","Fullfør svingen uten å miste linja.","Пройди поворот, не потеряв линию.","Fahre die Kurve ohne Linienverlust."]
   stripe:
     name: ["Count the stripes","Tell stripene","Посчитай полоски","Streifen zählen"]
-    setup: ["Lay three dark strips across a light lane. Aim the colour sensor down, before strip one.","Legg tre mørke striper på tvers av en lys bane. Start med fargesensoren vendt ned før første stripe.","Разложи три тёмные полосы на светлой дорожке. Направь датчик цвета вниз перед первой.","Klebe drei dunkle Streifen quer auf hellen Boden. Richte den Farbsensor nach unten."]
+    setup: ["Tape three dark strips across a light lane. Aim the colour sensor down, before strip one.","Teip tre mørke striper på tvers av en lys bane. Start med fargesensoren vendt ned før første stripe.","Наклей три тёмные полосы поперёк светлой дорожки. Направь датчик цвета вниз перед первой.","Klebe drei dunkle Streifen quer auf hellen Boden. Richte den Farbsensor nach unten."]
     task: ["Beep on each new dark strip. Wait for light before counting again.","Pip på mørkt. Vent på lyst før du teller igjen.","Пищи на каждой полосе. Жди светлого фона для нового отсчёта.","Piepse bei Dunkel. Zähle erst nach Hell weiter."]
     check: ["You hear exactly three beeps and the robot stops on the third strip.","Tre pip, og roboten stopper på tredje stripe.","Три сигнала, остановка на третьей полосе.","Drei Töne, Halt am dritten Streifen."]
   warehouse:
@@ -159,7 +159,7 @@ activities:
     check: ["Reach the exit without touching a wall.","Kom ut uten å treffe veggene.","Доедь до выхода без касаний.","Erreiche den Ausgang ohne Wandkontakt."]
   park:
     name: ["Park at 15 cm","Parker på 15 cm","Парковка в 15 см","Parken bei 15 cm"]
-    setup: ["Set a box 50 cm in front of the ultrasonic sensor. Start the robot square to the box.","Sett ei eske 50 cm foran ultralydsensoren. Start rett mot den.","Поставь коробку в 50 см перед УЗ-датчиком. Направь робота прямо на неё.","Stelle einen Karton 50 cm vor den Ultraschallsensor."]
+    setup: ["Set a box 50 cm in front of the ultrasonic sensor. Start the robot square to the box.","Sett ei eske 50 cm foran ultralydsensoren. Start rett mot den.","Поставь коробку в 50 см перед УЗ-датчиком. Направь робота прямо на неё.","Stelle einen Karton 50 cm vor den Ultraschallsensor. Richte den Roboter gerade auf den Karton aus."]
     task: ["Drive slowly and stop when the reading reaches 15 cm.","Kjør sakte og stopp ved 15 cm.","Едь медленно и остановись при 15 см.","Fahre langsam und halte beim Messwert 15 cm."]
     check: ["Use a ruler at the sensor. Aim to stop between 12 and 18 cm away.","Mål fra sensoren med linjal. Sikt på 12–18 cm.","Измерь зазор линейкой от датчика до коробки. Цель — 12–18 см.","Miss ab Sensor mit dem Lineal. Ziele auf 12 bis 18 cm Abstand."]
   radar:
@@ -189,9 +189,9 @@ activities:
     check: ["Test each side first. Both arrows must be correct.","Prøv hver side først. Pila skal stemme.","Проверь оба порядка. Стрелка верна.","Teste beide Reihenfolgen. Der Pfeil stimmt."]
   ring:
     name: ["Stay in the ring","Bli i ringen","Не покидай ринг","Bleib im Ring"]
-    setup: ["Tape a contrasting ring on the floor. Start inside with a downward sensor.","Merk en ring på flatt gulv. Start inni med sensoren vendt ned.","Сделай контрастный круг из ленты на полу. Начни внутри, датчик направлен вниз.","Klebe einen kontrastreichen Ring auf den Boden. Starte innen mit Sensor nach unten."]
-    task: ["Drive slowly. On seeing the border, reverse and turn in.","Kjør sakte. Rygg og snu inn igjen når sensoren ser kanten.","Едь медленно. На краю сдавай назад и поворачивай внутрь.","Fahre langsam. Fahre am Rand zurück und drehe nach innen."]
-    check: ["Try three approaches. No wheel leaves the ring.","Prøv tre vinkler. Ingen hjul forlater ringen.","Три подхода. Ни одно колесо не выехало.","Teste drei Anfahrten. Kein Rad verlässt den Ring."]
+    setup: ["Tape a contrasting ring on the floor. Start inside with a downward sensor.","Merk en ring i kontrastfarge på flatt gulv. Start inni med sensoren vendt ned.","Сделай контрастный круг из ленты на полу. Начни внутри, датчик направлен вниз.","Klebe einen kontrastreichen Ring auf den Boden. Starte innen mit Sensor nach unten."]
+    task: ["Drive slowly. On seeing the border, reverse and turn in.","Kjør sakte. Rygg og snu inn igjen når sensoren ser kanten.","Двигайся медленно. На краю сдай назад и поверни внутрь.","Fahre langsam. Fahre am Rand zurück und drehe nach innen."]
+    check: ["Try three approaches. The robot turns back each time and never drives right out of the ring.","Prøv tre vinkler. Roboten snur hver gang og kjører aldri helt ut av ringen.","Сделай три попытки. Робот каждый раз поворачивает назад и ни разу не выезжает из круга целиком.","Teste drei Anfahrten. Der Roboter dreht jedes Mal um und fährt nie ganz aus dem Ring."]
   sort:
     name: ["Colour sorter","Fargesortering","Сортировка по цветам","Farben sortieren"]
     setup: ["Prepare ten pieces in three colours and mark three bins.","Gjør klar ti deler i tre farger og merk tre beholdere.","Приготовь десять деталей трёх цветов и три подписанных отсека.","Lege zehn Teile in drei Farben und drei markierte Fächer bereit."]
