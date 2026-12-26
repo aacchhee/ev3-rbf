@@ -1,0 +1,575 @@
+[
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Place the large motor on its side with the red hub at the rear. Use the central cross bore as the axle line.",
+      "Legg den store motoren på siden med det røde navet bak. Bruk krysshullet i midten som aksellinje.",
+      "Положите большой мотор красной ступицей назад. Ось пройдёт через центральное крестообразное отверстие.",
+      "Lege den großen Motor mit der roten Nabe nach hinten hin. Das mittlere Kreuzloch legt die Achslinie fest."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "eye": [
+      1,
+      0.25,
+      -0.8
+    ],
+    "text": [
+      "Centre a 12L axle through the motor. Measure 4½ modules beyond each face before sliding on two full bushes per side.",
+      "Sentrer en 12L-aksel i motoren. Mål 4½ moduler på hver side før du setter på to hele bøssinger per side.",
+      "Отцентрируйте ось 12L в моторе. Проверьте выступы по 4½ модуля и наденьте с каждой стороны по две полные втулки.",
+      "Zentriere eine 12L-Achse im Motor. Prüfe auf jeder Seite 4½ Module Überstand und schiebe jeweils zwei ganze Buchsen auf."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "detail_eye": [
+      -1,
+      -0.18,
+      0.2
+    ],
+    "first": 2,
+    "last": 6
+  },
+  {
+    "eye": [
+      -1,
+      -0.5,
+      -1
+    ],
+    "text": [
+      "Seat the tyres on the rims. The picture shows their final positions, recesses out. Set the wheels and yellow half bushes aside until the frames are on in step 5.",
+      "Sett dekkene på felgene. Bildet viser sluttplasseringen med fordypningene ut. Legg hjulene og de gule halvbøssingene til side til rammene er montert i trinn 5.",
+      "Наденьте шины на диски. На рисунке показано конечное положение выемками наружу. До установки рамок на шаге 5 отложите колёса и жёлтые полувтулки.",
+      "Ziehe die Reifen auf die Felgen. Das Bild zeigt die spätere Lage mit den Vertiefungen außen. Lege Räder und gelbe Halbbuchsen bis nach dem Rahmenbau in Schritt 5 beiseite."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "detail_eye": [
+      -1,
+      0.22,
+      0.38
+    ],
+    "first": 7,
+    "last": 12
+  },
+  {
+    "eye": [
+      0.6,
+      -1,
+      0.7
+    ],
+    "text": [
+      "Centre two blue 3L pins in the upright tab. Leave its middle hole open. The four ends will carry the deck.",
+      "Sentrer to blå 3L-pinner i festet. Hold midthullet åpent. De fire endene skal bære dekket.",
+      "Отцентрируйте два синих штифта 3L в выступе. Оставьте среднее отверстие свободным. Четыре конца поддержат настил.",
+      "Zentriere zwei blaue 3L-Stifte in der Lasche. Lasse die Mitte frei. Die vier Enden tragen später das Deck."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      0,
+      12,
+      13
+    ],
+    "detail_eye": [
+      -1,
+      -0.18,
+      0.2
+    ],
+    "first": 13,
+    "last": 14
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Press a 5×7 frame onto each pair of ends. Use holes 5 and 7 of the lower edge, counting from the rear. Now slide on both wheels, recesses outward. Retain each wheel with a yellow half bush.",
+      "Trykk en 5×7-ramme på hvert par med ender. Bruk hull 5 og 7 langs nedre kant telt bakfra. Skyv nå på begge hjulene med fordypningene ut. Fest hvert hjul med en gul halvbøssing.",
+      "Наденьте рамки 5×7 на штифты, используя отверстия 5 и 7 нижней стороны, считая сзади. Теперь наденьте оба колеса выемками наружу. Зафиксируйте каждое колесо жёлтой полувтулкой.",
+      "Drücke je einen 5×7-Rahmen auf die Stiftenden. Nutze unten Loch 5 und 7 von hinten. Schiebe jetzt beide Räder mit den Vertiefungen nach außen auf. Sichere jedes Rad mit einer gelben Halbbuchse."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      12,
+      13,
+      14,
+      15
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 15,
+    "last": 16
+  },
+  {
+    "eye": [
+      -1,
+      -0.8,
+      0.4
+    ],
+    "text": [
+      "Insert the four top pins directly above the lower ones, towards the rails. Check a four-module gap between the left and right rail centres.",
+      "Sett de fire øvre pinnene rett over de nedre, mot vangene. Kontroller fire moduler mellom vangene.",
+      "Вставьте четыре штифта прямо над нижними в сторону продольных балок. Расстояние между осями балок четыре модуля.",
+      "Stecke die vier oberen Stifte direkt über den unteren in Richtung der Träger. Prüfe vier Module Abstand zwischen deren Mittellinien."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detail_eye": [
+      1,
+      -0.85,
+      0.25
+    ],
+    "first": 17,
+    "last": 20
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Seat the two white 15L rails on holes 1 and 3 counted from the rear. Their free ends extend towards the front.",
+      "Fest de hvite 15L-vangene i hull 1 og 3 regnet bakfra. De frie endene peker fremover.",
+      "Наденьте белые балки 15L на штифты через отверстия 1 и 3 от заднего края. Свободные концы направьте вперёд.",
+      "Befestige die weißen 15L-Träger an Loch 1 und 3 von hinten. Die freien Enden zeigen nach vorn."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 21,
+    "last": 22
+  },
+  {
+    "eye": [
+      -0.6,
+      -1,
+      0.7
+    ],
+    "text": [
+      "Fit the black pins from inside the white rails at holes 5 and 15. Bring the four grey blocks in one at a time through the centre. Keep the cross bores upright, one hole beyond each pin towards the nearer end.",
+      "Sett de svarte pinnene fra innsiden i hull 5 og 15 i de hvite bjelkene. Før de fire grå klossene inn én om gangen gjennom midten. Hold krysshullene loddrette, ett hull forbi hver pinne mot nærmeste ende.",
+      "Вставьте чёрные штифты изнутри в отверстия 5 и 15 белых балок. По одному заведите четыре серых блока через середину. Крестовые отверстия должны стоять вертикально, на один шаг от каждого штифта к ближайшему концу.",
+      "Stecke die schwarzen Stifte von innen in Loch 5 und 15 der weißen Träger. Setze die vier grauen Blöcke einzeln durch die Mitte ein. Die Kreuzlöcher stehen senkrecht und liegen ein Loch weiter zum näheren Ende als der jeweilige Stift."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 23,
+    "last": 30
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Press the blue cross ends down. Check twelve modules between front and rear pairs. Leave the round ends exposed.",
+      "Trykk de blå kryssendene ned. Mål tolv moduler mellom parene. La de runde endene stå opp.",
+      "Вдавите синие крестовые концы вниз. Между парами двенадцать модулей. Круглые концы смотрят вверх.",
+      "Drücke die blauen Kreuzenden nach unten. Prüfe zwölf Module zwischen den Paaren. Die runden Enden bleiben oben frei."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 31,
+    "last": 34
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Push two black pins out through the white rail on each side. Align the outside grey 9L beams at holes 1 and 3 from the rear as shown. Leave both grey beams loose until step 13.",
+      "Trykk to svarte pinner utover gjennom hver hvite bjelke. Rett inn de grå 9L-bjelkene på utsiden med hull 1 og 3 telt bakfra. La begge ligge løse til trinn 13.",
+      "Вставьте по два чёрных штифта наружу через каждую белую балку. Совместите с ними отверстия 1 и 3 серых балок 9L, считая сзади. До шага 13 не закрепляйте серые балки.",
+      "Drücke je zwei schwarze Stifte nach außen durch die weißen Träger. Richte die grauen 9L-Träger außen mit Loch 1 und 3 vom Heck aus. Lass beide bis Schritt 13 lose."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      20,
+      21,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 35,
+    "last": 40
+  },
+  {
+    "eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "text": [
+      "Prepare the medium motor separately. Point its shaft down and its mounting feet back towards the brick.",
+      "Klargjør mellomstor motor for seg. Vend akselen ned og føttene bakover mot styreenheten.",
+      "Подготовьте средний мотор отдельно. Вал направьте вниз, крепления назад к блоку.",
+      "Bereite den mittleren Motor getrennt vor. Die Welle zeigt nach unten, die Füße zeigen zum Steuerstein."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      40
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 41,
+    "last": 41
+  },
+  {
+    "eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "text": [
+      "Fit a red L to each foot, short arm back. Pin hole 2 from the lower tip near the output.",
+      "Sett en rød L ved hver fot med kortarmen bakover. Fest hull 2 nedenfra i hullet nærmest utgangen.",
+      "Приложите к каждой опоре красный уголок коротким плечом назад. Закрепите второе снизу отверстие у крепления выходного вала.",
+      "Lege je einen roten Winkel mit kurzem Arm nach hinten an die Füße. Befestige das zweite Loch von unten am Loch nahe dem Abtrieb."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "detail_eye": [
+      1,
+      -0.42,
+      -0.66
+    ],
+    "first": 42,
+    "last": 45
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Insert each blue pin long end first through the red upright into the motor foot. Put a black pin in each short arm pointing out. Press each grey 9L beam on from outside. Use holes 1 and 3 for the rail pins, 7 for the black arm pin and 8 for the blue end. Keep the cable clear above.",
+      "Stikk den lange enden av hver blå pinne gjennom den røde stolpen og inn i motorfestet. Sett en svart pinne utover i hver kortarm. Trykk de grå 9L-bjelkene på utenfra. Bruk hull 1 og 3 til vangepinnene, 7 til den svarte pinnen på armen og 8 til den blå enden. Gi kabelen plass over motoren.",
+      "Вставьте каждый синий штифт длинным концом через красную стойку в лапку мотора. В короткие плечи вставьте чёрные штифты наружу. Прижмите серые балки 9L снаружи. Отверстия 1 и 3 наденьте на штифты рамы, 7 — на чёрный штифт плеча, 8 — на синий конец. Оставьте место для кабеля сверху.",
+      "Stecke die blauen Stifte mit dem langen Ende durch die roten Stützen in den Motorfuß. Setze je einen schwarzen Stift nach außen in die kurzen Schenkel. Drücke die grauen 9L-Träger von außen auf. Loch 1 und 3 nehmen die Rahmenstifte auf, Loch 7 den schwarzen Stift am Schenkel und Loch 8 das blaue Ende. Lass oben Platz für das Kabel."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "detail_eye": [
+      -1,
+      -0.42,
+      -0.55
+    ],
+    "first": 46,
+    "last": 49
+  },
+  {
+    "eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "text": [
+      "Line up the three black blocks. The round bores face the wheels and the cross bores stand upright.",
+      "Still de tre svarte blokkene på linje. Vend de runde hullene mot hjulene og krysshullene opp.",
+      "Выровняйте три чёрных блока. Круглые отверстия смотрят к колёсам, крестообразные вверх.",
+      "Richte die drei schwarzen Blöcke aus. Runde Löcher zeigen zu den Rädern, Kreuzlöcher nach oben."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      49,
+      50,
+      51
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 50,
+    "last": 52
+  },
+  {
+    "eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "text": [
+      "Push the round ends of five blue pins down into the two 5L ties. Leave the rear centre hole empty. Lift the ties and seat the upper cross ends in the black blocks.",
+      "Trykk de runde endene av fem blå pinner ned i de to 5L-bjelkene. La midthullet bak stå åpent. Løft bjelkene og trykk kryssendene inn i de svarte klossene.",
+      "Вставьте круглые концы пяти синих штифтов сверху в две балки 5L. Оставьте свободным среднее отверстие задней балки. Поднимите балки и вдавите крестообразные концы в чёрные блоки.",
+      "Drücke die runden Enden der fünf blauen Stifte von oben in die beiden 5L-Querträger. Lass das hintere Mittelloch frei. Hebe die Träger an und drücke die Kreuzenden in die schwarzen Blöcke."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "detail_eye": [
+      0.4,
+      1,
+      -0.5
+    ],
+    "first": 53,
+    "last": 59
+  },
+  {
+    "eye": [
+      0.9,
+      0.22,
+      1
+    ],
+    "text": [
+      "Pass the vertical 7L axle through the empty hole and the central cross. Fit the spacers shown, then insert the top into the output. Centre the crosshead.",
+      "Før den loddrette 7L-akselen gjennom det åpne hullet og krysset. Sett på avstandsstykkene som vist. Før toppen inn i motoren og rett opp hjulholderen.",
+      "Проденьте вертикальную ось 7L через свободное отверстие и крест. Установите проставки по рисунку. Вставьте верхний конец в мотор и выровняйте поперечину.",
+      "Führe die senkrechte 7L-Achse durch das freie Loch und das Kreuz. Setze die gezeigten Abstandhalter auf. Stecke das obere Ende in den Motor und richte den Querträger gerade aus."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      40,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "detail_eye": [
+      1,
+      0.06,
+      0.3
+    ],
+    "first": 60,
+    "last": 64
+  },
+  {
+    "eye": [
+      1,
+      0.55,
+      1
+    ],
+    "text": [
+      "Run the 12L axle through all three round holes. Add a full bush outside each bearing. Check that the axle can rotate.",
+      "Tre 12L-akselen gjennom de tre runde hullene. Sett en hel bøssing utenfor hvert lager. Kontroller fri rotasjon.",
+      "Проведите ось 12L через три круглых отверстия. Добавьте полные втулки у внешних опор. Проверьте свободное вращение.",
+      "Führe die 12L-Achse durch die drei runden Löcher. Schiebe außen je eine ganze Buchse auf. Prüfe den freien Lauf."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      64,
+      65,
+      66
+    ],
+    "detail_eye": [
+      -1,
+      0.64,
+      0.58
+    ],
+    "first": 65,
+    "last": 67
+  },
+  {
+    "eye": [
+      1,
+      -0.72,
+      0.68
+    ],
+    "text": [
+      "Fit both front tyres and rims, recesses out. Use a yellow half bush outside each rim sleeve. Allow slight end play. Both wheels turn together on this axle.",
+      "Sett på begge forhjul med fordypningene ut. Bruk gule halvbøssinger utenfor navene med litt slakk. Hjulene roterer sammen.",
+      "Поставьте передние колёса выемками наружу. Установите снаружи жёлтые полувтулки с небольшим зазором. Оба колеса вращаются вместе.",
+      "Setze die Vorderräder mit den Vertiefungen nach außen auf. Lasse an den äußeren gelben Halbbuchsen etwas Spiel. Beide Räder drehen gemeinsam."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "detail_eye": [
+      -1,
+      -0.17,
+      0.38
+    ],
+    "first": 68,
+    "last": 73
+  },
+  {
+    "eye": [
+      -1,
+      -0.68,
+      0.75
+    ],
+    "text": [
+      "Route the leads above the frame. Lower the EV3 onto all four pins with the display clear. Leave slack at every plug.",
+      "Før kablene over rammen. Senk EV3 ned på alle fire pinnene med fri skjerm. La det være slakk ved pluggene.",
+      "Проведите кабели над рамой. Опустите EV3 на четыре штифта, оставив экран открытым. Не натягивайте кабели у разъёмов.",
+      "Führe die Kabel über den Rahmen. Senke den EV3 auf alle vier Stifte. Halte die Anzeige frei und lasse an jedem Stecker Spiel."
+    ],
+    "source": "Original EV3 workshop variant · Through Shaft · Small Boomer 404 · workshop variant",
+    "focus": [
+      30,
+      31,
+      32,
+      33,
+      73
+    ],
+    "detail_eye": [
+      0.7,
+      1,
+      -0.5
+    ],
+    "first": 74,
+    "last": 74
+  }
+]
