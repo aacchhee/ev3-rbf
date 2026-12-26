@@ -40,6 +40,19 @@ let browser, page, file;
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
   await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
   await page.waitForSelector('#play:enabled');
+  // One row above the program at every size. What does not fit is in the menu.
+  const asOpened = page.viewportSize();
+  for (const width of [1600,1300,1100,900,600,360]) {
+    await page.setViewportSize({width,height:700});
+    await page.waitForTimeout(150);
+    assert.deepEqual(await page.evaluate(() => {
+      const bar = document.querySelector('header');
+      return [bar.scrollWidth <= bar.clientWidth, bar.offsetHeight < 64,
+        document.querySelector('main').getBoundingClientRect().top <= bar.getBoundingClientRect().bottom + 1];
+    }),[true,true,true],`one row at ${width}`);
+    assert.equal(await page.evaluate(() => $('sample').closest('header') !== null),width >= 1300);
+  }
+  await page.setViewportSize(asOpened);
   const done = () => page.waitForFunction(() => !busy);
   const reveal = async id => {
     await page.waitForFunction(() => document.documentElement.classList.contains('narrow') ===

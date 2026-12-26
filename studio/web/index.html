@@ -28,6 +28,15 @@
       <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
     </svg>
     <strong>Brick Studio</strong><span id="runtime" role="status"></span>
+    <div id="files">
+      <button id="new">New</button><button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
+    </div>
+    <div id="view">
+      <div class="mode">
+        <button id="blocks" aria-pressed="true">Blocks</button>
+        <button id="python" aria-pressed="false">Python</button>
+      </div>
+    </div>
     <div id="blockZoom" role="group" aria-label="Workspace zoom">
       <button id="fewer" aria-label="Zoom out blocks">−</button>
       <button id="fit" aria-label="Fit" title="Fit">
@@ -36,6 +45,15 @@
       <button id="more" aria-label="Zoom in blocks">+</button>
     </div>
     <span class="spacer"></span>
+    <select id="sample" aria-label="Try an example">
+      <option value="">Try an example</option>
+      <optgroup label="Ready-made programs">
+      <option value="chime">Play two tones</option>
+      <option value="touch">React to a touch sensor</option>
+      <option value="loops">Drive and turn three times</option>
+      <option value="message">Send a message between scripts</option>
+      </optgroup>
+    </select>
     <div id="robot">
       <button id="simulate" aria-label="Simulate" disabled><b aria-hidden="true">▷</b> <span>Simulate</span></button>
       <button id="connect" aria-label="Connect EV3" title="Connect EV3">
@@ -74,27 +92,6 @@
         <button id="ai">AI settings</button>
       </section>
     </nav>
-  </div>
-  <div id="lesson" role="toolbar" aria-label="Lesson tools">
-    <div id="files">
-      <button id="new">New</button><button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
-    </div>
-    <div id="view">
-      <div class="mode">
-        <button id="blocks" aria-pressed="true">Blocks</button>
-        <button id="python" aria-pressed="false">Python</button>
-      </div>
-    </div>
-    <div class="spacer"></div>
-    <select id="sample" aria-label="Try an example">
-      <option value="">Try an example</option>
-      <optgroup label="Ready-made programs">
-      <option value="chime">Play two tones</option>
-      <option value="touch">React to a touch sensor</option>
-      <option value="loops">Drive and turn three times</option>
-      <option value="message">Send a message between scripts</option>
-      </optgroup>
-    </select>
   </div>
   <div id="tabs" role="group" aria-label="Open programs" hidden></div>
   <div id="warning" role="alert" hidden></div>

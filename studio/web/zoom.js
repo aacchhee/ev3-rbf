@@ -8,7 +8,8 @@ function installZoom(editor) {
   const android = Boolean(window.mobile);
   root.classList.toggle('android-app',android);
   const tools = $('tools'), appZoom = $('scale').parentElement;
-  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample');
+  const bar = document.querySelector('header');
+  const files = $('files'), view = $('view'), sample = $('sample');
   let codeZoom = 1;
   const listeners = new AbortController();
   function menu(open) {
@@ -58,12 +59,25 @@ function installZoom(editor) {
       editor.resize();
     }
   }
-  // One row holds all of it. Words give way to symbols only when they do not fit.
+  // One row holds all of it. A narrow window keeps files, examples and the view in the menu.
+  // A wide one moves them there only when they do not fit, and then shortens words to symbols.
+  const homes = [[sample,'codeGroup',$('robot')],[files,'codeGroup',view],[view,'modeGroup',$('blockZoom')]];
+  function place(inMenu) {
+    for (const [i,[part,group,next]] of [...homes.entries()].reverse()) {
+      if (i < inMenu) { if (part.parentNode === bar) $(group)[part === files ? 'prepend' : 'append'](part); }
+      else if (part.parentNode !== bar) bar.insertBefore(part,next);
+    }
+    $('codeGroup').prepend($('codeGroup').querySelector('h2'));
+  }
   function fitBar(narrow) {
-    const bar = document.querySelector('header');
-    const steps = ['quiet','short','symbols','tight'];
-    root.classList.remove(...steps);
-    for (const step of steps) if (narrow && bar.scrollWidth > bar.clientWidth) root.classList.add(step);
+    const over = () => bar.scrollWidth > bar.clientWidth;
+    root.classList.remove('snug','quiet','short','symbols','tight');
+    place(narrow ? 3 : 0);
+    const steps = narrow ? [] : ['snug','quiet',1,2,3];
+    for (const step of [...steps,'quiet','short','symbols','tight']) {
+      if (!over()) break;
+      if (typeof step === 'number') place(step); else root.classList.add(step);
+    }
   }
   // The battery, a stop button or another language changes how much room the buttons need.
   const fitting = new ResizeObserver(() => fitBar(root.classList.contains('narrow')));
@@ -77,18 +91,9 @@ function installZoom(editor) {
     const tiny = innerWidth/scale < 490;
     // Phones get the same single command row in the browser and in the apps.
     const compact = narrow && (android || tiny);
+    if (!narrow && root.classList.contains('narrow')) menu(false);
     root.classList.toggle('narrow',narrow);
     root.classList.toggle('android-compact',compact);
-    // Large windows keep the lesson tools in a row. Smaller ones group them in the menu.
-    if (narrow && files.parentNode === lesson) {
-      $('codeGroup').append(files,sample);
-      $('modeGroup').append(view);
-    } else if (!narrow && files.parentNode !== lesson) {
-      lesson.prepend(files,view);
-      lesson.append(sample);
-      menu(false);
-    }
-    lesson.hidden = narrow;
     root.classList.add('laid');
     root.classList.toggle('tiny',tiny);
     fitBar(narrow);

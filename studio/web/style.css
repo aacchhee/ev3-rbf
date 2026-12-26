@@ -1,7 +1,7 @@
 * { box-sizing:border-box }
 :root { font:15px "Segoe UI",Roboto,Arial,sans-serif; color:#192846; --ink:#172541; --line:#dbe1ed; --accent:#5142be }
 body { margin:0; height:100vh; height:100dvh; overflow:hidden; display:flex; flex-direction:column }
-header,#lesson,.title,.actions { display:flex; align-items:center; gap:10px }
+header,.title,.actions { display:flex; align-items:center; gap:10px }
 header { color:white; background:var(--ink); padding:12px 20px }
 strong { font-size:21px; letter-spacing:-.7px; font-weight:680 }
 .badge { background:#31415c; color:#d9e3fa; font-weight:700; font-size:11px; letter-spacing:1px; padding:5px 8px; border-radius:6px }
@@ -69,7 +69,7 @@ dialog::backdrop { background:#15223880 }
 /* Zoom also covers the category column, secondary panes and keyboard controls. */
 :root { --size:1 }
 :focus-visible { outline:3px solid #ce7200; outline-offset:-3px }
-header,#dock,#lesson,aside,footer,dialog,.history { zoom:var(--size) }
+header,#dock,aside,footer,dialog,.history { zoom:var(--size) }
 header { flex-shrink:0; overflow:auto; gap:8px; padding:9px 14px }
 header strong { white-space:nowrap }
 header svg { flex-shrink:0 }
@@ -91,16 +91,13 @@ header svg { flex-shrink:0 }
 #canvas .blocklyTrash > image { transform-origin:47px 60px; scale:var(--size) }
 .blocklyMenuItem,.blocklyTooltipDiv,.blocklyDropDownDiv .blocklyMenuItemContent { font-size:calc(15px * var(--size)) !important }
 #screen { max-width:100%; height:auto }
-#lesson { flex-wrap:wrap; flex-shrink:0; max-height:calc(24vh / var(--size)); overflow:auto; padding:7px 12px; gap:7px; border-bottom:1px solid var(--line) }
 .drawer aside { display:none; position:absolute; top:0; right:0; height:100%; z-index:120; box-shadow:-12px 0 40px #22305622 }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
 .narrow header strong,.narrow header>svg,.narrow header .spacer { display:none }
 .narrow header { position:relative; padding:6px 8px; gap:7px }
 .narrow :is(header,#robot)>button { flex:none }
-#lesson[hidden],.narrow #lesson .spacer { display:none }
-.narrow #lesson { padding:5px 8px }
-@media(max-width:899px) { :root:not(.laid) :is(aside,#lesson) { display:none } }
+@media(max-width:899px) { :root:not(.laid) :is(aside,#files,#view,#sample) { display:none } }
 @media(max-width:700px) { :root:not(.laid) header button span:not(#brickGauge) { display:none } }
 #blockZoom { display:flex; gap:3px }
 #fit svg { display:block; margin:auto }
@@ -215,7 +212,7 @@ header button { min-height:var(--bar) }
 /* Each group has its own colour, so a tool is found by place and colour before reading. */
 #tools section { display:flex; flex-wrap:wrap; align-items:center; gap:6px; flex-shrink:0; padding:9px 10px 10px 13px;
   border-radius:10px; border-left:6px solid var(--group); background:var(--tint) }
-#tools section:not(:has(button:not([hidden]))) { display:none }
+#tools section:not(:has(:is(button,select):not([hidden]))) { display:none }
 #tools section h2 { flex:0 0 100%; font-size:13px; font-weight:650; color:var(--group) }
 #tools section :is(button,select) { min-height:44px; padding-inline:11px }
 #codeGroup { --group:#1d5fae; --tint:#e9f2fd }
@@ -241,7 +238,18 @@ header button { min-height:var(--bar) }
 .tiny #blockZoom button { min-width:34px }
 .scale b { padding-left:11px; font-size:15px }
 /* Files come first, as in other apps. */
-#lesson #files { padding-right:11px; margin-right:4px; border-right:1px solid var(--line) }
+header :is(#files,#view,#sample) { flex:none }
+header #files { flex-wrap:nowrap }
+header #files button,header #sample { min-height:var(--bar); color:#e9edf6; background:#22345a; border-color:transparent }
+header #files button:hover,header #sample:hover { background-color:#33486f }
+header #sample :is(option,optgroup) { color:var(--ink); background:white }
+header .mode { padding:0; background:#22345a; border-radius:9px }
+header .mode button { min-height:var(--bar); color:#d9e3fa }
+header .mode button[aria-pressed=true] { color:white; background:#6a57d8 }
+.snug header { gap:6px; padding-inline:8px }
+.snug :is(#files,#robot) { gap:5px }
+.snug header :is(#files button,.mode button,#sample,#menu,#simulate,#compile,#play) { padding-inline:9px }
+.snug #blockZoom button { min-width:32px }
 #canvas .blocklyTrash { cursor:pointer }
 .dragging #canvas .blocklyTrash { opacity:1!important; filter:sepia(1) saturate(9) hue-rotate(-45deg) }
 /* Tabs appear with the second open program. */
@@ -263,7 +271,7 @@ header button { min-height:var(--bar) }
 #compile:hover { background:#ffe6a6 }
 #simulate { color:#e9edf6; background:#223a68; border-color:#5270a8 }
 #simulate:hover { background:#33486f }
-#lesson #sample { field-sizing:content; max-width:13rem }
+header #sample { field-sizing:content; max-width:13rem }
 #simulate.stop { background:#ffcfbf; color:#711e14 }
 .short #play span,.symbols #simulate span,.symbols #compile span { display:none }
 .short #play::after { content:attr(data-short) }
@@ -305,7 +313,7 @@ aside.running .device { box-shadow:inset 0 -5px #c5cedb,0 0 0 3px #23ac8f; backg
 #logHeading { margin-top:14px }
 /* Fingers need more than a mouse pointer does. */
 @media(pointer:coarse) {
-  #lesson :is(button,select),.history button,aside button:not(.keypad button),aside select,aside input,summary { min-height:44px }
+  .history button,aside button:not(.keypad button),aside select,aside input,summary { min-height:44px }
   .history button,#close { min-width:44px }
   summary { display:list-item; line-height:44px }
   details { padding-block:4px }

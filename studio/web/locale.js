@@ -39,7 +39,6 @@ function localize(id) {
   $('play').dataset.short=t('playShort');
   for (const id of ['play','compile']) $(id).setAttribute('aria-label',t(id));
   $('menu').title=$('menu').ariaLabel=t('menu');
-  $('lesson').setAttribute('aria-label',t('tools'));
   $('tools').setAttribute('aria-label',t('menu'));
   showRuntime();
   $('language').value = language;

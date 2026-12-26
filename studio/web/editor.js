@@ -122,7 +122,7 @@ function action(fn) {
     if (busy || !editor) return;
     stopReplay();
     busy = true;
-    const parts = ['tools','lesson','tabs','workbench'].map($);
+    const parts = ['tools','files','view','sample','tabs','workbench'].map($);
     for (const part of parts) part.inert = true;
     try { await fn(); }
     catch (e) { status(e.message,true); }

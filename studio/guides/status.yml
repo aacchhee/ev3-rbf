@@ -21,11 +21,15 @@ steps:
 drawn:
   colour: yellow
   text: ["There is an author's guide. Our own drawings of it still need a second check.", "Det finnes en veiledning fra forfatteren. Tegningene våre av den må kontrolleres en gang til.", "Есть инструкция автора. Наши рисунки к ней ещё нужно проверить второй раз.", "Es gibt eine Anleitung des Autors. Unsere Zeichnungen dazu brauchen noch eine zweite Prüfung."]
-  models: [droidbot-jr, nxt-driving-base, sambot, seesaw, im-possible-too, enterprise, discovery]
+  models: [droidbot-jr, sambot, im-possible-too]
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
   models: []
+mistakes:
+  colour: red
+  text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
+  models: [nxt-driving-base, seesaw, enterprise, discovery]
 photos:
   colour: red
   text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]
