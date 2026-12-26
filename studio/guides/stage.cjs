@@ -22,7 +22,7 @@ module.exports = function stage(dist) {
   }
   for (const url of Object.values(urls)) assert.equal(new URL(url).protocol,'https:');
   // Our own models have no page elsewhere, so they stay out of the index of sources.
-  const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').map(id=>
+  const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').sort().map(id=>
     [id,JSON.parse(get('own/'+id+'/model.json'))]));
   for (const [id,{name,kit,lesson,ports,optional,designer,variantOf}] of Object.entries(own)) {
     // A version of another robot with its own drawings. It shares that robot's card, summary and projects.

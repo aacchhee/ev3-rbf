@@ -10,10 +10,10 @@
  },
  "optional": "",
  "summary": [
-  "Ultrasound spots walls while the gyro helps steer around corners. You need two extra small wheels with tyres (56904 and 56898).",
-  "Ultralyd oppdager vegger mens gyroen hjelper i svingene. Du trenger to små ekstra hjul med dekk (56904 og 56898).",
-  "Ультразвук находит стены, а гироскоп помогает проходить повороты. Нужны ещё два маленьких колеса с шинами (56904 и 56898).",
-  "Ultraschall erkennt Wände und der Gyro hilft beim Abbiegen. Du brauchst zwei kleine Räder mit Reifen zusätzlich (56904 und 56898)."
+  "Ultrasound spots walls while the gyro helps steer around corners.",
+  "Ultralyd oppdager vegger mens gyroen hjelper i svingene.",
+  "Ультразвук находит стены, а гироскоп помогает проходить повороты.",
+  "Ultraschall erkennt Wände und der Gyro hilft beim Abbiegen."
  ],
  "projects": [
   "maze",

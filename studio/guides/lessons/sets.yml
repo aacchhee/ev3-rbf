@@ -73,3 +73,7 @@ twin-trail: two
 upright-rover: two
 volume-meter: core
 wytch3: home
+upright-rover-core: core
+twin-track-sled-core: core
+compact-maze-rover-home: two
+frame-clock-home: two

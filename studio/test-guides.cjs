@@ -40,7 +40,7 @@ async function checkReports(book) {
     }
     assert.equal(await steps.locator('option').count(),model.steps.length,id);
     // A redrawn LEGO robot names its designer and keeps the link to LEGO's guide.
-    assert.equal(await book.locator('.source').isVisible(),!!(model.designer || model.variantOf));
+    assert.equal(await book.locator('.source').isVisible(),!!(model.designer || model.license));
     if (model.designer) assert.ok((await book.locator('#credits').textContent()).startsWith(model.designer+' · LEGO · '));
     else if (model.license) assert.ok((await book.locator('#credits').textContent()).startsWith(model.credit[0]));
     else assert.match(await book.locator('#credits').textContent(),/^Model inspired by Fllcasts .*LDraw\.org/);
@@ -231,7 +231,7 @@ module.exports=async book=>{
   }
   await checkReports(book);
   await checkLines(book);
-  assert.equal(await book.locator('#guideContent .course').count(),203-(inventory.length-published.length));
+  assert.equal(await book.locator('#guideContent .course').count(),202+own.filter(id=>require('./guides/own/'+id+'/model.json').variantOf).length-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
     await book.locator('[data-id="'+id+'"]').click();
     assert.equal(await book.locator('#workshop').isVisible(),false);

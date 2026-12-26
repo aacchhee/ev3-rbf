@@ -8,17 +8,24 @@
  },
  "optional": "",
  "summary": [
-  "A vehicle for trying different routes and surfaces on a miniature trail. Use negative speeds on motors B and C to drive with the black panel first.",
-  "Et kjøretøy for å prøve ulike ruter og underlag på en miniatyrbane. Bruk negativ fart på motorene B og C for å kjøre med det svarte panelet først.",
-  "Машина для испытания маршрутов и покрытий на миниатюрной трассе. Чтобы ехать чёрной панелью вперёд, задайте моторам B и C отрицательную скорость.",
-  "Ein Fahrzeug zum Testen von Wegen und Bodenbelägen auf einer Miniaturstrecke. Gib den Motoren B und C negative Geschwindigkeiten, damit er mit der schwarzen Platte voran fährt."
+  "A vehicle for trying different routes and surfaces on a miniature trail.",
+  "Et kjøretøy for å prøve ulike ruter og underlag på en miniatyrbane.",
+  "Машина для испытания маршрутов и покрытий на миниатюрной трассе.",
+  "Ein Fahrzeug zum Testen von Wegen und Bodenbelägen auf einer Miniaturstrecke."
  ],
  "projects": [
   "slalom",
   "grip",
   "return"
  ],
- "use": [],
+ "use": [
+  [
+   "Use negative speeds on motors B and C to drive with the black panel first.",
+   "Bruk negativ fart på motorene B og C for å kjøre med det svarte panelet først.",
+   "Чтобы ехать чёрной панелью вперёд, задайте моторам B и C отрицательную скорость.",
+   "Gib den Motoren B und C negative Geschwindigkeiten, damit er mit der schwarzen Platte voran fährt."
+  ]
+ ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {

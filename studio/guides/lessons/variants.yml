@@ -54,3 +54,27 @@ simple-sugo:
 simple-sugo-standard:
   name: ["Standard parts", "Vanlige deler", "Обычные детали", "Standardteile"]
   about: ["One core set is enough. The steel ball replaces the roller at the back.", "Ett grunnsett er nok. Stålkulen erstatter rullen bak.", "Хватит одного базового набора. Сзади вместо ролика стоит стальной шарик.", "Ein Basis-Set reicht. Die Stahlkugel ersetzt die Rolle hinten."]
+upright-rover:
+  name: ["Core and expansion sets", "Grunnsett og utvidelsessett", "Базовый и ресурсный наборы", "Basis- und Ergänzungsset"]
+  about: ["The nose has two curved black panels from the expansion set.", "Nesen har to buede svarte paneler fra utvidelsessettet.", "В носу стоят две изогнутые чёрные панели из ресурсного набора.", "Die Nase hat zwei gebogene schwarze Paneele aus dem Ergänzungsset."]
+upright-rover-core:
+  name: ["One core set", "Ett grunnsett", "Один базовый набор", "Ein Basis-Set"]
+  about: ["The nose is built from grey beams, so no expansion set is needed.", "Nesen er bygd av grå bjelker, så du trenger ikke utvidelsessettet.", "Нос собран из серых балок, поэтому ресурсный набор не нужен.", "Die Nase besteht aus grauen Balken, daher brauchst du kein Ergänzungsset."]
+twin-track-sled:
+  name: ["Core and expansion sets", "Grunnsett og utvidelsessett", "Базовый и ресурсный наборы", "Basis- und Ergänzungsset"]
+  about: ["Red rubber pads give the tracks more grip.", "Røde gummiputer gir beltene bedre grep.", "Красные резиновые накладки улучшают сцепление гусениц.", "Rote Gummipolster geben den Ketten mehr Halt."]
+twin-track-sled-core:
+  name: ["One core set", "Ett grunnsett", "Один базовый набор", "Ein Basis-Set"]
+  about: ["The tracks have no rubber pads, so they grip less on a smooth floor.", "Beltene har ingen gummiputer og får mindre grep på glatt gulv.", "На гусеницах нет резиновых накладок, на гладком полу они держат хуже.", "Die Ketten haben keine Gummipolster und greifen auf glattem Boden weniger."]
+compact-maze-rover:
+  name: ["Original", "Original", "Исходная", "Original"]
+  about: ["Needs two narrow wheels that are in no EV3 set.", "Trenger to smale hjul som ikke finnes i noe EV3-sett.", "Нужны два узких колеса, которых нет ни в одном наборе EV3.", "Braucht zwei schmale Räder, die in keinem EV3-Set liegen."]
+compact-maze-rover-home:
+  name: ["Core and Home sets", "Grunnsett og hjemmesett", "Базовый и домашний наборы", "Basis- und Home-Set"]
+  about: ["Black wheels with 43 mm tyres from the Home set replace the narrow wheels.", "Svarte hjul med 43 mm dekk fra hjemmesettet erstatter de smale hjulene.", "Вместо узких колёс стоят чёрные колёса с шинами 43 мм из домашнего набора.", "Schwarze Räder mit 43-mm-Reifen aus dem Home-Set ersetzen die schmalen Räder."]
+frame-clock:
+  name: ["Original", "Original", "Исходная", "Original"]
+  about: ["Also needs four thin links from the expansion set.", "Trenger også fire tynne lenker fra utvidelsessettet.", "Нужны ещё четыре тонкие тяги из ресурсного набора.", "Braucht auch vier dünne Verbinder aus dem Ergänzungsset."]
+frame-clock-home:
+  name: ["Core and Home sets", "Grunnsett og hjemmesett", "Базовый и домашний наборы", "Basis- und Home-Set"]
+  about: ["Needs only a second grey frame besides one core set.", "Trenger bare en ekstra grå ramme i tillegg til ett grunnsett.", "Кроме базового набора нужна только вторая серая рамка.", "Braucht außer einem Basis-Set nur einen zweiten grauen Rahmen."]
