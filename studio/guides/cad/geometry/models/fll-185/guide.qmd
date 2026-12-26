@@ -1,0 +1,1035 @@
+---
+pagetitle: "WRO box collector · 185"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}body{font:17px/1.42 system-ui,sans-serif;color:#172e42;background:#f1f4f5;margin:0}
+main{max-width:1240px;margin:auto;padding:clamp(14px,3vw,38px)}
+header,nav,footer,.views{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}h1{font-size:clamp(1.4rem,3.5vw,2.3rem);margin:0;letter-spacing:-.04em}
+small{font-size:14px}button,select{min-height:46px;border:1px solid #c8d1d6;border-radius:7px;background:white;color:inherit;font:inherit;padding:7px 13px}
+button{cursor:pointer}button:disabled{cursor:default;opacity:.45}button[aria-pressed=true],#next{background:#11576b;color:white}
+nav{margin:1em 0}#jump{flex:1;min-width:130px}progress{display:block;width:100%;height:7px;accent-color:#127769}
+article{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);background:white;margin-top:14px;border-radius:14px;overflow:hidden}
+figure{margin:0;text-align:center;padding:14px;align-self:center}img{width:100%;height:clamp(260px,53vh,650px);object-fit:contain}
+.views{justify-content:center}aside{padding:clamp(16px,2vw,32px);background:#fafbf9;border-left:1px solid #e1e8e6}
+strong{letter-spacing:.04em;color:#975211}p{font-size:1.13rem}ul{list-style:none;padding:0;margin:0}li{display:flex;gap:9px;padding:7px 0;border-top:1px solid #dbe4e6;align-items:baseline}
+li b{white-space:nowrap;color:#11576b}code{font-size:14px}li span{font-size:15px;overflow-wrap:anywhere}
+footer{margin-top:16px;font-size:14px}a{color:#11576b}
+@media (max-aspect-ratio:1/1),(max-width:780px){article{display:block}img{height:41vh}aside{border:0}p{margin:8px 0}main{padding:15px}nav{margin:10px 0}}
+</style>
+<main>
+<header><h1>WRO box collector · 185</h1><select id="locale" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank"><img id="plate" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><strong></strong><p><a id="joints" target="_blank" rel="noopener"></a></p><p id="caption"></p><h3></h3><ul></ul></aside>
+</article>
+<footer><span><a href="https://www.fllcasts.com/materials/185-wro-box-collecting-robot">FLLCasts · fll-185</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md">BOM</a> · <a href="SOURCES.md">Fit</a></span><span>ev3-rbf · <a href="credits.json">LDraw.org · CC BY 2.0 / 4.0</a></span></footer>
+</main>
+<script id="manual" type="application/json">[
+ [
+  [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Überblick"
+  ],
+  [
+   "Front",
+   "Foran",
+   "Спереди",
+   "Vorne"
+  ],
+  [
+   "Back",
+   "Bak",
+   "Сзади",
+   "Hinten"
+  ],
+  [
+   "Underside",
+   "Underside",
+   "Снизу",
+   "Unterseite"
+  ],
+  [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  [
+   "Parts",
+   "Deler",
+   "Детали",
+   "Teile"
+  ],
+  [
+   "Next",
+   "Neste",
+   "Далее",
+   "Weiter"
+  ],
+  [
+   "Previous",
+   "Forrige",
+   "Назад",
+   "Zurück"
+  ],
+  [
+   "Unpowered proposal",
+   "Forslag uten strøm",
+   "Проект без питания",
+   "Entwurf ohne Strom"
+  ],
+  [
+   "Full view",
+   "Helhet",
+   "Общий вид",
+   "Gesamtbild"
+  ]
+ ],
+ [
+  {
+   "text": [
+    "Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test. Keep the large motors and wheels removable from step 3. In 5–6 build the gyro bridge first, then press each loose white mast onto both the black and blue pins. In 7–14 keep the sides apart. Fit the grey hatch pivots, pin the motor cheeks to the posts and braces, and thread the 9L axle through the ramp and bushes before the caster cups block access. Close the rails over the axle ends and pins. Fit the red locks. Point the short blue ends out and seat both motor tabs together on each side. In 20–22 build both sensor units first, then press each 13L rail onto the post and sensor pins together.",
+    "Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet. La de store motorene med hjul være avtakbare fra trinn 3. I 5–6 bygger du gyrobroen først og trykker hver løse hvite mast på de svarte og blå pinnene samtidig. Hold sidene fra hverandre i 7–14. Sett i de grå hengselpinnene i luken, fest motorens sideplater til stolpene og avstiverne og tre 9L-akselen gjennom rampen og bøssingene før kuleholderne sperrer veien. Før skinnene over akselendene og pinnene. Sett i de røde låsepinnene. Rett de korte blå endene utover og trykk på begge motorfestene samtidig på hver side. I 20–22 bygger du begge sensorenhetene først og trykker hver 13L-skinne på stolpe- og sensorpinnene samtidig.",
+    "Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было. Начиная с шага 3 оставьте большие моторы с колёсами съёмными. В шагах 5–6 сначала соберите перемычку с гиродатчиком. Наденьте каждую белую стойку сразу на чёрные и синие штифты. В шагах 7–14 держите боковины раздвинутыми. Установите серые штифты шарнира люка, закрепите накладки мотора на стойках и распорках и проденьте ось 9L через пандус и втулки, пока держатели шаров не закрыли доступ. Наденьте направляющие на ось и штифты. Вставьте красные фиксаторы. Направьте короткие концы синих штифтов наружу и наденьте оба крепления каждого мотора одновременно. В шагах 20–22 сначала соберите оба узла датчиков, затем наденьте каждую балку 13L сразу на штифты стоек и датчиков.",
+    "Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest. Lasse die großen Motoren mit Rädern ab Schritt 3 abnehmbar. Baue in 5–6 zuerst die Gyrobrücke. Drücke jeden losen weißen Mast zugleich auf die schwarzen und blauen Stifte. Halte die Seiten in 7–14 auseinander. Setze die grauen Gelenkstifte der Klappe ein, befestige die Motorwangen an Stützen und Streben und führe die 9L-Achse durch Rampe und Buchsen, bevor die Kugelhalter den Zugang versperren. Schiebe die Schienen über Achsenden und Stifte. Setze die roten Sicherungen ein. Richte die kurzen blauen Enden nach außen und drücke je Motor beide Laschen zugleich auf. Baue in 20–22 beide Sensoreinheiten zuerst. Drücke jede 13L-Schiene zugleich auf die Stifte der Stützen und Sensoren."
+   ],
+   "images": [
+    [
+     "cover.png",
+     0
+    ],
+    [
+     "front.png",
+     1
+    ],
+    [
+     "back.png",
+     2
+    ],
+    [
+     "underside.png",
+     3
+    ]
+   ],
+   "tray": []
+  },
+  {
+   "text": [
+    "Stand the display facing back. Fit two black pins per side, six pitches apart in the middle of each group of three.",
+    "Reis skjermen vendt bakover. Sett to svarte pinner på hver side med seks hulls avstand, midt i hver gruppe på tre.",
+    "Поставьте блок экраном назад. Вставьте с каждой стороны два чёрных штифта с шагом шесть в середины групп из трёх отверстий.",
+    "Stelle die Anzeige nach hinten. Setze beidseits zwei schwarze Stifte im Abstand von sechs Löchern mittig in die Dreiergruppen."
+   ],
+   "images": [
+    [
+     "steps/01.png",
+     10
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95646",
+     "White",
+     "Electric Mindstorms EV3"
+    ],
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Press on the white rails. Lay out two red bars with blue pins through the end holes. Bridge each to the white rail with a 5L beam, leaving the blue ends exposed.",
+    "Fest de hvite skinnene. Sett blå pinner i endene på to røde bjelker. Koble hver til en hvit skinne med en 5L-bjelke. La de blå endene stikke ut.",
+    "Установите белые рейки. Вставьте синие штифты в крайние отверстия красных планок. Соедините каждую с белой рейкой балкой 5L, оставив синие концы открытыми.",
+    "Drücke die weißen Schienen an. Stecke blaue Stifte in die Enden beider roten Balken. Verbinde jeden mit einer weißen Schiene durch einen 5L-Balken. Die blauen Enden bleiben frei."
+   ],
+   "images": [
+    [
+     "steps/02.png",
+     10
+    ],
+    [
+     "steps/02-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ],
+    [
+     2,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32523",
+     "Red",
+     "Technic Beam 3"
+    ],
+    [
+     4,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "32316",
+     "Light Bluish Grey",
+     "Technic Beam 5"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Press each motor tab onto both blue pins. Fit a grey 5L axle halfway into each hub from outside.",
+    "Trykk hvert motorfeste på begge blå pinner. Sett en grå 5L-aksel utenfra til midten av hvert nav.",
+    "Насадите крепления моторов на пары синих штифтов. Снаружи вставьте серые оси 5L до середины ступиц.",
+    "Setze jede Motorlasche auf beide blauen Stifte. Schiebe je eine graue 5L-Achse von außen bis zur Nabenmitte ein."
+   ],
+   "images": [
+    [
+     "steps/03.png",
+     10
+    ],
+    [
+     "steps/03-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "95658",
+     "White",
+     "Electric Mindstorms EV3 Large Motor"
+    ],
+    [
+     2,
+     "32073",
+     "Light Bluish Grey",
+     "Technic Axle 5"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit the tyres to the rims and slide them on, recess out. Keep a small gap next to the motors.",
+    "Sett dekkene på felgene og skyv dem på med fordypningen ut. La det være litt avstand til motorene.",
+    "Наденьте шины на диски и установите их углублением наружу. Оставьте зазор у моторов.",
+    "Setze Reifen und Felgen mit der Vertiefung nach außen auf. Lasse etwas Abstand zu den Motoren."
+   ],
+   "images": [
+    [
+     "steps/04.png",
+     10
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "56908",
+     "Light Bluish Grey",
+     "Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes"
+    ],
+    [
+     2,
+     "41897",
+     "Black",
+     "Tyre 28/ 23 x 43 ZR Street"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Layer 9L and 7L spacers over the black and blue pins. Extend each white mast by five holes above the inner rail. Fit black pins in holes 1 and 3 from the top for the gyro frames.",
+    "Legg 9L og 7L på svarte og blå pinner. La de ytre hvite stolpene stikke fem hull over de indre. Sett svarte pinner i hull 1 og 3 ovenfra til gyrorammene.",
+    "Наденьте балки 9L и 7L на чёрные и синие штифты. Наружные белые стойки поднимите на пять отверстий выше внутренних. В отверстия 1 и 3 сверху вставьте чёрные штифты для рамок гироскопа.",
+    "Setze 9L und 7L auf die schwarzen und blauen Stifte. Lasse die äußeren weißen Pfosten fünf Löcher über die inneren ragen. Setze schwarze Stifte in Loch 1 und 3 von oben für die Gyrorahmen."
+   ],
+   "images": [
+    [
+     "steps/05.png",
+     10
+    ],
+    [
+     "steps/05-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     8,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "40490",
+     "Light Bluish Grey",
+     "Technic Beam 9"
+    ],
+    [
+     4,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ],
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Centre the blue pins in the two outer gyro holes. Slide the frames in from the sides to capture the sensor above the display.",
+    "Sentrer de blå pinnene i de to ytre gyrohullene. Skyv rammene inn fra sidene slik at de holder sensoren over skjermen.",
+    "Установите синие штифты по центру крайних отверстий гироскопа. Сдвиньте рамки с боков, закрепив датчик над экраном.",
+    "Zentriere die blauen Stifte in den äußeren Gyrolöchern. Schiebe die Rahmen seitlich über die Enden und halte den Sensor über der Anzeige fest."
+   ],
+   "images": [
+    [
+     "steps/06.png",
+     10
+    ],
+    [
+     "steps/06-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "99380",
+     "White",
+     "Electric Mindstorms EV3 Gyroscopic Sensor"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     2,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Put the short blue ends into the inner motor feet at holes 1 and 3. Slide two white beams forward on each side using the same holes.",
+    "Sett de korte blå endene i hull 1 og 3 på de indre motorfestene. Monter to hvite bjelker fremover på hver side i samme hull.",
+    "Короткие синие концы вставьте в отверстия 1 и 3 внутренних креплений моторов. Установите вперёд по две белые балки через те же отверстия.",
+    "Stecke die kurzen blauen Enden in Loch 1 und 3 der inneren Motorfüße. Setze beidseits zwei weiße Balken nach vorn über dieselben Löcher."
+   ],
+   "images": [
+    [
+     "steps/07.png",
+     10
+    ],
+    [
+     "steps/07-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     4,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit the two caster cups outside the rails. Leave two holes ahead of the last pin. Snap in both steel balls.",
+    "Fest begge kuleholderne utenpå skinnene. La det stå to hull foran den siste pinnen. Sett inn begge stålkulene.",
+    "Прикрепите опоры снаружи реек. Оставьте спереди два отверстия после последнего штифта. Вставьте оба стальных шара.",
+    "Befestige die Kugelhalter außen an den Schienen. Vor dem letzten Stift bleiben zwei Löcher frei. Setze beide Stahlkugeln ein."
+   ],
+   "images": [
+    [
+     "steps/08.png",
+     10
+    ],
+    [
+     "steps/08-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "92911",
+     "Dark Bluish Grey",
+     "Technic Ball Joint 2.25 Diameter Socket"
+    ],
+    [
+     2,
+     "99948",
+     "Metallic Silver",
+     "Technic Steel Ball 18mm for Ball Castor"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Inside the white rails pin two tall posts and two short front tabs four pitches apart. Leave both pivot holes free. Leave the front holes open.",
+    "Fest to høye stolper og to korte fremre fester fire hull fra hverandre på innsiden. Hold dreiehullene åpne. La hullene foran stå åpne.",
+    "Внутри белых реек поставьте высокие стойки и короткие передние крепления с шагом четыре. Освободите отверстия для осей. Передние отверстия оставьте открытыми.",
+    "Befestige innen zwei hohe Pfosten und zwei kurze vordere Laschen vier Löcher auseinander. Lasse die Drehlöcher frei. Die vorderen Löcher bleiben frei."
+   ],
+   "images": [
+    [
+     "steps/09.png",
+     10
+    ],
+    [
+     "steps/09-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32278",
+     "White",
+     "Technic Beam 15"
+    ],
+    [
+     2,
+     "32523",
+     "Light Bluish Grey",
+     "Technic Beam 3"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Make the hatch separately. Lay three 5L slats from the hinge end across the frame at alternate holes. Hold it slats up and insert the smooth grey pivots from outside.",
+    "Bygg luken separat. Legg tre 5L-spiler fra hengselsiden over rammen i annethvert hull. Hold rammen med spilene opp og sett inn grå dreiepinner utenfra.",
+    "Соберите люк отдельно. Положите три планки 5L от шарнира поперёк рамки через одно отверстие. Держите планками вверх и вставьте серые оси снаружи.",
+    "Baue die Klappe separat. Setze drei 5L-Streben ab dem Scharnier quer in jedes zweite Loch des Rahmens. Halte die Streben oben und stecke die grauen Drehstifte von außen hinein."
+   ],
+   "images": [
+    [
+     "steps/10.png",
+     10
+    ],
+    [
+     "steps/10-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "64179",
+     "Light Bluish Grey",
+     "Technic Beam 7 x 5 with Open Center 5 x 3"
+    ],
+    [
+     6,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     3,
+     "32316",
+     "Light Bluish Grey",
+     "Technic Beam 5"
+    ],
+    [
+     2,
+     "3673",
+     "Light Bluish Grey",
+     "Technic Pin"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Hold the hatch closed. Insert one red retainer from each side with the collars outside. Check that neither red pin occupies a hinge hole.",
+    "Hold luken lukket. Sett inn en rød låsepinne fra hver side med kragen ut. Kontroller at ingen rød pinne står i et hengselhull.",
+    "Удерживая люк закрытым, вставьте с боков красные фиксаторы буртиками наружу. Проверьте, что они не попали в отверстия шарнира.",
+    "Halte die Klappe geschlossen und schiebe die roten Stifte von beiden Seiten mit dem Kragen außen ein. Prüfe, dass kein roter Stift in einem Scharnierloch steckt."
+   ],
+   "images": [
+    [
+     "steps/11.png",
+     10
+    ],
+    [
+     "steps/11-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32054",
+     "Red",
+     "Technic Pin Long with Stop Bush"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Thread a 9L axle through the side rails. Between them alternate two bushes, three ramp beams and two bushes. Use hole 2 from the high end of each beam.",
+    "Tre en 9L-aksel gjennom sideskinnene. Legg to bøssinger, tre rampebjelker og to bøssinger mellom skinnene. Bruk hull 2 fra toppen på hver bjelke.",
+    "Пропустите ось 9L через боковые рейки. Между рейками поставьте две втулки, три балки наклонного лотка и ещё две втулки. Используйте второе отверстие от верхнего конца каждой балки.",
+    "Schiebe eine 9L-Achse durch die Seitenschienen. Fädle dazwischen zwei Buchsen, drei Rampenbalken und zwei Buchsen auf. Nimm jeweils Loch 2 vom oberen Ende."
+   ],
+   "images": [
+    [
+     "steps/12.png",
+     10
+    ],
+    [
+     "steps/12-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "60485",
+     "Light Bluish Grey",
+     "Technic Axle 9"
+    ],
+    [
+     3,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ],
+    [
+     4,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Reinforce both tall posts with 11L beams. At the last two holes of each rail add a pair of 7L posts. Pin a 5L bearing beam forward one hole above the rail.",
+    "Forsterk stolpene med 11L-bjelker. Fest to 7L-stolper i de to siste hullene på hver skinne. La en 5L-lagerbjelke peke frem ett hull over skinnen.",
+    "Усильте высокие стойки балками 11L. В последние два отверстия каждой рейки поставьте стойки 7L. Закрепите опорную балку 5L на одно отверстие выше рейки выступом вперёд.",
+    "Verstärke die hohen Pfosten mit 11L-Balken. Bringe in den letzten beiden Löchern jeder Schiene zwei 7L-Pfosten an. Setze einen 5L-Lagerbalken ein Loch höher nach vorn."
+   ],
+   "images": [
+    [
+     "steps/13.png",
+     10
+    ],
+    [
+     "steps/13-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     12,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32525",
+     "Light Bluish Grey",
+     "Technic Beam 11"
+    ],
+    [
+     4,
+     "32524",
+     "Light Bluish Grey",
+     "Technic Beam 7"
+    ],
+    [
+     2,
+     "32316",
+     "Light Bluish Grey",
+     "Technic Beam 5"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Point the medium motor down. Put two red cheeks over its side holes. Pin each centre to the top of a tall post. Brace the second pair of tabs down to the rails with grey 3L and 13L beams.",
+    "La den mellomstore motoren peke ned. Sett to røde bjelker over sidehullene. Fest midten av hver til en stolpetopp. Støtt det andre festeparet mot skinnene med grå bjelker på 3L og 13L.",
+    "Направьте средний мотор вниз. Закройте боковые отверстия красными планками и соедините их середины с верхом стоек. Соедините вторую пару креплений с рейками серыми балками 3L и 13L.",
+    "Richte den mittleren Motor nach unten. Setze zwei rote Balken auf die seitlichen Löcher und verbinde die Mitte mit den Pfostenspitzen. Stütze das zweite Laschenpaar mit grauen 3L- und 13L-Balken an den Schienen ab."
+   ],
+   "images": [
+    [
+     "steps/14.png",
+     10
+    ],
+    [
+     "steps/14-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "99455",
+     "White",
+     "Electric Mindstorms EV3 Medium Motor"
+    ],
+    [
+     14,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32523",
+     "Red",
+     "Technic Beam 3"
+    ],
+    [
+     2,
+     "32523",
+     "Light Bluish Grey",
+     "Technic Beam 3"
+    ],
+    [
+     2,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Fit the vertical 2L axle and black wheel. Slide the left 12L axle through the upper bearings and grey 5405 wheel. Check its knobs sit between the black ones. Centre the red sleeve and insert the right axle until the two ends meet.",
+    "Monter den loddrette 2L-akselen og det svarte hjulet. Skyv venstre 12L-aksel gjennom øvre lagre og det grå hjulet 5405. Knastene passer mellom de svarte. Sentrer den røde skjøten. Skyv inn høyre aksel til endene møtes.",
+    "Поставьте вертикальную ось 2L и чёрное колесо. Проведите левую ось 12L через верхние опоры и серое колесо 5405. Серые кулачки входят между чёрными. Выровняйте красную муфту по центру и вставьте правую ось до упора в левую.",
+    "Setze die senkrechte 2L-Achse und das schwarze Rad ein. Schiebe die linke 12L-Achse durch die oberen Lager und das graue Rad 5405. Seine Nocken greifen zwischen die schwarzen. Zentriere die rote Hülse. Schiebe die rechte Achse ein, bis sich beide Enden berühren."
+   ],
+   "images": [
+    [
+     "steps/15.png",
+     10
+    ],
+    [
+     "steps/15-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "32062",
+     "Red",
+     "Technic Axle 2 Notched"
+    ],
+    [
+     1,
+     "32072",
+     "Black",
+     "Technic Gear 4 Knob"
+    ],
+    [
+     2,
+     "3708",
+     "Black",
+     "Technic Axle 12"
+    ],
+    [
+     1,
+     "5405",
+     "Light Bluish Grey",
+     "Technic Gear 4 Knob 45°"
+    ],
+    [
+     1,
+     "59443",
+     "Red",
+     "Technic Axle Joiner Inline Smooth"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Feed the lower 12L axle through the two end holes. Centre two rubber-rimmed pulleys between bushes. Extend each end with a red sleeve and a black 4L axle.",
+    "Før nedre 12L-aksel gjennom endehullene. Sentrer to gummihjul mellom bøssingene. Forleng endene med røde skjøter og svarte 4L-aksler.",
+    "Проведите нижнюю ось 12L через крайние отверстия. Установите по центру два шкива с резиновыми шинами между втулками. Нарастите концы красными муфтами и осями 4L.",
+    "Führe die untere 12L-Achse durch die Endlöcher. Setze zwei gummibereifte Riemenscheiben mittig zwischen Buchsen. Verlängere die Enden mit roten Hülsen und schwarzen 4L-Achsen."
+   ],
+   "images": [
+    [
+     "steps/16.png",
+     10
+    ],
+    [
+     "steps/16-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "3708",
+     "Black",
+     "Technic Axle 12"
+    ],
+    [
+     2,
+     "4185b",
+     "Dark Bluish Grey",
+     "Technic Wedge Belt Wheel - Reinforced"
+    ],
+    [
+     2,
+     "2815",
+     "Black",
+     "Technic Wedge Belt Wheel Tyre"
+    ],
+    [
+     2,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ],
+    [
+     2,
+     "59443",
+     "Red",
+     "Technic Axle Joiner Inline Smooth"
+    ],
+    [
+     2,
+     "3705",
+     "Black",
+     "Technic Axle 4"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Seat four sprockets at equal distances from the centre. Add a yellow half bush inside each and a grey bush outside. Match the tooth positions along each slope.",
+    "Sett fire beltehjul like langt fra midten. Monter en gul halvbøssing innenfor hvert hjul og en grå bøssing utenfor. Rett inn tennene langs skråningen.",
+    "Поставьте четыре звёздочки на равных расстояниях от центра. Изнутри установите жёлтые полувтулки, снаружи серые втулки. Совместите зубья вдоль каждого ската.",
+    "Setze vier Kettenräder mit gleichem Abstand zur Mitte ein. Füge innen je eine gelbe Halbbuchse und außen eine graue Buchse hinzu. Richte die Zähne entlang der Schräge aus."
+   ],
+   "images": [
+    [
+     "steps/17.png",
+     10
+    ],
+    [
+     "steps/17-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "4265c",
+     "Yellow",
+     "Moved to 32123"
+    ],
+    [
+     4,
+     "57519",
+     "Black",
+     "Technic Sprocket Wheel 40.4"
+    ],
+    [
+     4,
+     "3713",
+     "Light Bluish Grey",
+     "Technic Bush with Two Flanges"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Join 30 tread links around the left pair. Count ten straight links on each run and five around each end.",
+    "Koble 30 belteledd rundt venstre par. Tell ti rette ledd på hvert strekk og fem rundt hver ende.",
+    "Соедините 30 звеньев вокруг левой пары. На каждой прямой по десять звеньев, на каждом изгибе по пять.",
+    "Verbinde 30 Kettenglieder um das linke Paar. Zähle je zehn gerade Glieder und je fünf an jedem Ende."
+   ],
+   "images": [
+    [
+     "steps/18.png",
+     10
+    ],
+    [
+     "steps/18-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     30,
+     "57518",
+     "Black",
+     "Technic Chain Tread 5 Wide"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Close a second 30-link loop on the right. The two belts transfer the drive down to the rubber roller while the middle stays open.",
+    "Lukk en ny løkke med 30 ledd til høyre. Beltene overfører kraften ned til gummirullen og lar midten stå åpen.",
+    "Замкните вторую цепь из 30 звеньев справа. Обе цепи передают вращение вниз на резиновый валик и оставляют середину открытой.",
+    "Schließe rechts eine zweite Kette mit 30 Gliedern. Beide Ketten übertragen die Bewegung zur Gummiwalze und lassen die Mitte frei."
+   ],
+   "images": [
+    [
+     "steps/19.png",
+     10
+    ],
+    [
+     "steps/19-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     30,
+     "57518",
+     "Black",
+     "Technic Chain Tread 5 Wide"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Extend two grey rails from the tops of the paired posts. Use holes 1 and 2. Keep both rails parallel over the roller.",
+    "Fest to grå skinner øverst på stolpeparene. Bruk hull 1 og 2. Hold skinnene parallelle over rullen.",
+    "От верхних концов парных стоек проведите две серые рейки. Используйте отверстия 1 и 2. Рейки должны быть параллельны над валиком.",
+    "Setze zwei graue Schienen auf die Spitzen der Pfostenpaare. Nutze Loch 1 und 2. Halte die Schienen parallel über der Walze."
+   ],
+   "images": [
+    [
+     "steps/20.png",
+     10
+    ],
+    [
+     "steps/20-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "41239",
+     "Light Bluish Grey",
+     "Technic Beam 13"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Aim the ultrasonic eyes down. Build the two cheeks from the centre out, blue pins first. Pin the outer cheeks to hole 8 of each rail.",
+    "Pek ultralydsensoren ned. Bygg sidefestene fra midten og utover med blå pinner først. Fest dem i hull 8 på skinnene.",
+    "Направьте ультразвуковой датчик вниз. Соберите боковины от центра наружу, начиная с синих штифтов. Закрепите в отверстии 8 каждой рейки.",
+    "Richte den Ultraschallsensor nach unten. Baue die Halter von innen nach außen, zuerst mit blauen Stiften. Befestige sie an Loch 8 jeder Schiene."
+   ],
+   "images": [
+    [
+     "steps/21.png",
+     10
+    ],
+    [
+     "steps/21-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95652",
+     "White",
+     "Electric Mindstorms EV3 Ultrasonic Sensor"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     6,
+     "32523",
+     "Light Bluish Grey",
+     "Technic Beam 3"
+    ],
+    [
+     8,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ]
+   ]
+  },
+  {
+   "text": [
+    "Suspend the colour sensor at the tips with 5L outer cheeks. Sight underneath from the sensor to the roller, ramp and hatch. Leave both red catches in and all power disconnected.",
+    "Heng fargesensoren i endene med 5L-bjelker ytterst. Se under sensoren mot rull, rampe og luke. La begge røde låser sitte og strømmen være frakoblet.",
+    "Подвесьте датчик цвета на концах с наружными балками 5L. Просмотрите путь снизу к валику, лотку и люку. Оставьте оба красных фиксатора на месте. Питание не подключайте.",
+    "Hänge den Farbsensor mit äußeren 5L-Balken an die Enden. Prüfe den Weg darunter bis zur Walze, Rampe und Klappe. Lasse beide roten Stifte eingesetzt und die Stromversorgung getrennt."
+   ],
+   "images": [
+    [
+     "steps/22.png",
+     10
+    ],
+    [
+     "steps/22-detail.png",
+     5
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "95650",
+     "White",
+     "Electric Mindstorms EV3 Colour Sensor"
+    ],
+    [
+     2,
+     "6558",
+     "Blue",
+     "Technic Pin Long with Friction and Slot"
+    ],
+    [
+     4,
+     "32523",
+     "Light Bluish Grey",
+     "Technic Beam 3"
+    ],
+    [
+     8,
+     "2780",
+     "Black",
+     "Technic Pin with Friction and Slots"
+    ],
+    [
+     2,
+     "32316",
+     "Light Bluish Grey",
+     "Technic Beam 5"
+    ]
+   ]
+  }
+ ]
+]</script>
+<script>
+(()=>{
+const q=s=>document.querySelector(s), [labels,stages]=JSON.parse(q('#manual').textContent);
+const lang=q('#locale'),jump=q('#jump'),img=q('#plate'),last=stages.length-1;
+let pos=0,view=0;
+function draw(){
+ const l=lang.selectedIndex,t=i=>labels[i][l],s=stages[pos];
+ document.documentElement.lang=lang.value;
+ const joint=q('#joints');
+ joint.href='JOINTS.html#'+lang.value;
+ joint.textContent=['Before closing','Før du lukker','До закрытия узлов','Vor dem Schließen'][l]+' · 15 / 21 / 22';
+ joint.parentElement.hidden=![0,15,21,22].includes(pos);
+ q('strong').textContent=t(9);
+ q('#caption').textContent=s.text[l];
+ q('#prev').textContent='← '+t(8);q('#prev').disabled=!pos;
+ q('#next').textContent=t(7)+' →';q('#next').disabled=pos===last;
+ jump.replaceChildren(...stages.map((_,i)=>new Option(i?t(4)+' '+i+' / '+last:t(0),i)));
+ jump.selectedIndex=pos;
+ q('progress').max=last;q('progress').value=pos;
+ const v=q('.views');v.replaceChildren();
+ s.images.forEach(([file,k],i)=>{
+   const b=document.createElement('button');b.textContent=t(k);b.setAttribute('aria-pressed',i===view);
+   b.onclick=()=>{view=i;draw()};v.append(b);
+ });
+ const [file,k]=s.images[view];img.alt=jump.selectedOptions[0].text+' · '+t(k);q('#zoom').href=img.src=file;
+ q('h3').textContent=pos?t(6)+' · '+s.tray.reduce((sum,row)=>sum+row[0],0):'';
+ q('ul').replaceChildren(...s.tray.map(([n,p,c,name])=>{
+   const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('span');
+   b.textContent=n+' ×';a.textContent=p+' · '+c+' · '+name;li.append(b,a);return li;
+ }));
+}
+function go(n){if(n>=0&&n<=last){pos=n;view=0;draw()}}
+lang.onchange=draw;jump.onchange=()=>go(jump.selectedIndex);
+q('#prev').onclick=()=>go(pos-1);q('#next').onclick=()=>go(pos+1);
+document.addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;
+ if(e.key==='ArrowLeft')go(pos-1);if(e.key==='ArrowRight')go(pos+1)});
+draw();
+})();
+</script>
+```

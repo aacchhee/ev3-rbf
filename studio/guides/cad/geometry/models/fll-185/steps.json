@@ -1,0 +1,1036 @@
+[
+  {
+    "text": [
+      "Stand the display facing back. Fit two black pins per side, six pitches apart in the middle of each group of three.",
+      "Reis skjermen vendt bakover. Sett to svarte pinner på hver side med seks hulls avstand, midt i hver gruppe på tre.",
+      "Поставьте блок экраном назад. Вставьте с каждой стороны два чёрных штифта с шагом шесть в середины групп из трёх отверстий.",
+      "Stelle die Anzeige nach hinten. Setze beidseits zwei schwarze Stifte im Abstand von sechs Löchern mittig in die Dreiergruppen."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 1,
+    "last": 5
+  },
+  {
+    "text": [
+      "Press on the white rails. Lay out two red bars with blue pins through the end holes. Bridge each to the white rail with a 5L beam, leaving the blue ends exposed.",
+      "Fest de hvite skinnene. Sett blå pinner i endene på to røde bjelker. Koble hver til en hvit skinne med en 5L-bjelke. La de blå endene stikke ut.",
+      "Установите белые рейки. Вставьте синие штифты в крайние отверстия красных планок. Соедините каждую с белой рейкой балкой 5L, оставив синие концы открытыми.",
+      "Drücke die weißen Schienen an. Stecke blaue Stifte in die Enden beider roten Balken. Verbinde jeden mit einer weißen Schiene durch einen 5L-Balken. Die blauen Enden bleiben frei."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "detail_eye": [
+      -1,
+      -0.25,
+      -0.6
+    ],
+    "first": 6,
+    "last": 17
+  },
+  {
+    "text": [
+      "Press each motor tab onto both blue pins. Fit a grey 5L axle halfway into each hub from outside.",
+      "Trykk hvert motorfeste på begge blå pinner. Sett en grå 5L-aksel utenfra til midten av hvert nav.",
+      "Насадите крепления моторов на пары синих штифтов. Снаружи вставьте серые оси 5L до середины ступиц.",
+      "Setze jede Motorlasche auf beide blauen Stifte. Schiebe je eine graue 5L-Achse von außen bis zur Nabenmitte ein."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 18,
+    "last": 21
+  },
+  {
+    "text": [
+      "Fit the tyres to the rims and slide them on, recess out. Keep a small gap next to the motors.",
+      "Sett dekkene på felgene og skyv dem på med fordypningen ut. La det være litt avstand til motorene.",
+      "Наденьте шины на диски и установите их углублением наружу. Оставьте зазор у моторов.",
+      "Setze Reifen und Felgen mit der Vertiefung nach außen auf. Lasse etwas Abstand zu den Motoren."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 22,
+    "last": 25
+  },
+  {
+    "text": [
+      "Layer 9L and 7L spacers over the black and blue pins. Extend each white mast by five holes above the inner rail. Fit black pins in holes 1 and 3 from the top for the gyro frames.",
+      "Legg 9L og 7L på svarte og blå pinner. La de ytre hvite stolpene stikke fem hull over de indre. Sett svarte pinner i hull 1 og 3 ovenfra til gyrorammene.",
+      "Наденьте балки 9L и 7L на чёрные и синие штифты. Наружные белые стойки поднимите на пять отверстий выше внутренних. В отверстия 1 и 3 сверху вставьте чёрные штифты для рамок гироскопа.",
+      "Setze 9L und 7L auf die schwarzen und blauen Stifte. Lasse die äußeren weißen Pfosten fünf Löcher über die inneren ragen. Setze schwarze Stifte in Loch 1 und 3 von oben für die Gyrorahmen."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · proposed instrument brackets",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 26,
+    "last": 43
+  },
+  {
+    "text": [
+      "Centre the blue pins in the two outer gyro holes. Slide the frames in from the sides to capture the sensor above the display.",
+      "Sentrer de blå pinnene i de to ytre gyrohullene. Skyv rammene inn fra sidene slik at de holder sensoren over skjermen.",
+      "Установите синие штифты по центру крайних отверстий гироскопа. Сдвиньте рамки с боков, закрепив датчик над экраном.",
+      "Zentriere die blauen Stifte in den äußeren Gyrolöchern. Schiebe die Rahmen seitlich über die Enden und halte den Sensor über der Anzeige fest."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · proposed instrument brackets",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 44,
+    "last": 48
+  },
+  {
+    "text": [
+      "Put the short blue ends into the inner motor feet at holes 1 and 3. Slide two white beams forward on each side using the same holes.",
+      "Sett de korte blå endene i hull 1 og 3 på de indre motorfestene. Monter to hvite bjelker fremover på hver side i samme hull.",
+      "Короткие синие концы вставьте в отверстия 1 и 3 внутренних креплений моторов. Установите вперёд по две белые балки через те же отверстия.",
+      "Stecke die kurzen blauen Enden in Loch 1 und 3 der inneren Motorfüße. Setze beidseits zwei weiße Balken nach vorn über dieselben Löcher."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 49,
+    "last": 56
+  },
+  {
+    "text": [
+      "Fit the two caster cups outside the rails. Leave two holes ahead of the last pin. Snap in both steel balls.",
+      "Fest begge kuleholderne utenpå skinnene. La det stå to hull foran den siste pinnen. Sett inn begge stålkulene.",
+      "Прикрепите опоры снаружи реек. Оставьте спереди два отверстия после последнего штифта. Вставьте оба стальных шара.",
+      "Befestige die Kugelhalter außen an den Schienen. Vor dem letzten Stift bleiben zwei Löcher frei. Setze beide Stahlkugeln ein."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · independent rear chassis",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 57,
+    "last": 64
+  },
+  {
+    "text": [
+      "Inside the white rails pin two tall posts and two short front tabs four pitches apart. Leave both pivot holes free. Leave the front holes open.",
+      "Fest to høye stolper og to korte fremre fester fire hull fra hverandre på innsiden. Hold dreiehullene åpne. La hullene foran stå åpne.",
+      "Внутри белых реек поставьте высокие стойки и короткие передние крепления с шагом четыре. Освободите отверстия для осей. Передние отверстия оставьте открытыми.",
+      "Befestige innen zwei hohe Pfosten und zwei kurze vordere Laschen vier Löcher auseinander. Lasse die Drehlöcher frei. Die vorderen Löcher bleiben frei."
+    ],
+    "source": "[#196](https://www.fllcasts.com/tutorials/196-wro-junior-high-2015-treasure-hunt-part-1-collection-boxes) · proposed underside hatch",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 65,
+    "last": 72
+  },
+  {
+    "text": [
+      "Make the hatch separately. Lay three 5L slats from the hinge end across the frame at alternate holes. Hold it slats up and insert the smooth grey pivots from outside.",
+      "Bygg luken separat. Legg tre 5L-spiler fra hengselsiden over rammen i annethvert hull. Hold rammen med spilene opp og sett inn grå dreiepinner utenfra.",
+      "Соберите люк отдельно. Положите три планки 5L от шарнира поперёк рамки через одно отверстие. Держите планками вверх и вставьте серые оси снаружи.",
+      "Baue die Klappe separat. Setze drei 5L-Streben ab dem Scharnier quer in jedes zweite Loch des Rahmens. Halte die Streben oben und stecke die grauen Drehstifte von außen hinein."
+    ],
+    "source": "[#196](https://www.fllcasts.com/tutorials/196-wro-junior-high-2015-treasure-hunt-part-1-collection-boxes) · proposed underside hatch",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 73,
+    "last": 84
+  },
+  {
+    "text": [
+      "Hold the hatch closed. Insert one red retainer from each side with the collars outside. Check that neither red pin occupies a hinge hole.",
+      "Hold luken lukket. Sett inn en rød låsepinne fra hver side med kragen ut. Kontroller at ingen rød pinne står i et hengselhull.",
+      "Удерживая люк закрытым, вставьте с боков красные фиксаторы буртиками наружу. Проверьте, что они не попали в отверстия шарнира.",
+      "Halte die Klappe geschlossen und schiebe die roten Stifte von beiden Seiten mit dem Kragen außen ein. Prüfe, dass kein roter Stift in einem Scharnierloch steckt."
+    ],
+    "source": "[#196](https://www.fllcasts.com/tutorials/196-wro-junior-high-2015-treasure-hunt-part-1-collection-boxes) · proposed underside hatch",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 85,
+    "last": 86
+  },
+  {
+    "text": [
+      "Thread a 9L axle through the side rails. Between them alternate two bushes, three ramp beams and two bushes. Use hole 2 from the high end of each beam.",
+      "Tre en 9L-aksel gjennom sideskinnene. Legg to bøssinger, tre rampebjelker og to bøssinger mellom skinnene. Bruk hull 2 fra toppen på hver bjelke.",
+      "Пропустите ось 9L через боковые рейки. Между рейками поставьте две втулки, три балки наклонного лотка и ещё две втулки. Используйте второе отверстие от верхнего конца каждой балки.",
+      "Schiebe eine 9L-Achse durch die Seitenschienen. Fädle dazwischen zwei Buchsen, drei Rampenbalken und zwei Buchsen auf. Nimm jeweils Loch 2 vom oberen Ende."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 87,
+    "last": 94
+  },
+  {
+    "text": [
+      "Reinforce both tall posts with 11L beams. At the last two holes of each rail add a pair of 7L posts. Pin a 5L bearing beam forward one hole above the rail.",
+      "Forsterk stolpene med 11L-bjelker. Fest to 7L-stolper i de to siste hullene på hver skinne. La en 5L-lagerbjelke peke frem ett hull over skinnen.",
+      "Усильте высокие стойки балками 11L. В последние два отверстия каждой рейки поставьте стойки 7L. Закрепите опорную балку 5L на одно отверстие выше рейки выступом вперёд.",
+      "Verstärke die hohen Pfosten mit 11L-Balken. Bringe in den letzten beiden Löchern jeder Schiene zwei 7L-Pfosten an. Setze einen 5L-Lagerbalken ein Loch höher nach vorn."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "detail_eye": [
+      -1,
+      0.3,
+      0.5
+    ],
+    "first": 95,
+    "last": 114
+  },
+  {
+    "text": [
+      "Point the medium motor down. Put two red cheeks over its side holes. Pin each centre to the top of a tall post. Brace the second pair of tabs down to the rails with grey 3L and 13L beams.",
+      "La den mellomstore motoren peke ned. Sett to røde bjelker over sidehullene. Fest midten av hver til en stolpetopp. Støtt det andre festeparet mot skinnene med grå bjelker på 3L og 13L.",
+      "Направьте средний мотор вниз. Закройте боковые отверстия красными планками и соедините их середины с верхом стоек. Соедините вторую пару креплений с рейками серыми балками 3L и 13L.",
+      "Richte den mittleren Motor nach unten. Setze zwei rote Balken auf die seitlichen Löcher und verbinde die Mitte mit den Pfostenspitzen. Stütze das zweite Laschenpaar mit grauen 3L- und 13L-Balken an den Schienen ab."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 115,
+    "last": 135
+  },
+  {
+    "text": [
+      "Fit the vertical 2L axle and black wheel. Slide the left 12L axle through the upper bearings and grey 5405 wheel. Check its knobs sit between the black ones. Centre the red sleeve and insert the right axle until the two ends meet.",
+      "Monter den loddrette 2L-akselen og det svarte hjulet. Skyv venstre 12L-aksel gjennom øvre lagre og det grå hjulet 5405. Knastene passer mellom de svarte. Sentrer den røde skjøten. Skyv inn høyre aksel til endene møtes.",
+      "Поставьте вертикальную ось 2L и чёрное колесо. Проведите левую ось 12L через верхние опоры и серое колесо 5405. Серые кулачки входят между чёрными. Выровняйте красную муфту по центру и вставьте правую ось до упора в левую.",
+      "Setze die senkrechte 2L-Achse und das schwarze Rad ein. Schiebe die linke 12L-Achse durch die oberen Lager und das graue Rad 5405. Seine Nocken greifen zwischen die schwarzen. Zentriere die rote Hülse. Schiebe die rechte Achse ein, bis sich beide Enden berühren."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 136,
+    "last": 141
+  },
+  {
+    "text": [
+      "Feed the lower 12L axle through the two end holes. Centre two rubber-rimmed pulleys between bushes. Extend each end with a red sleeve and a black 4L axle.",
+      "Før nedre 12L-aksel gjennom endehullene. Sentrer to gummihjul mellom bøssingene. Forleng endene med røde skjøter og svarte 4L-aksler.",
+      "Проведите нижнюю ось 12L через крайние отверстия. Установите по центру два шкива с резиновыми шинами между втулками. Нарастите концы красными муфтами и осями 4L.",
+      "Führe die untere 12L-Achse durch die Endlöcher. Setze zwei gummibereifte Riemenscheiben mittig zwischen Buchsen. Verlängere die Enden mit roten Hülsen und schwarzen 4L-Achsen."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 142,
+    "last": 152
+  },
+  {
+    "text": [
+      "Seat four sprockets at equal distances from the centre. Add a yellow half bush inside each and a grey bush outside. Match the tooth positions along each slope.",
+      "Sett fire beltehjul like langt fra midten. Monter en gul halvbøssing innenfor hvert hjul og en grå bøssing utenfor. Rett inn tennene langs skråningen.",
+      "Поставьте четыре звёздочки на равных расстояниях от центра. Изнутри установите жёлтые полувтулки, снаружи серые втулки. Совместите зубья вдоль каждого ската.",
+      "Setze vier Kettenräder mit gleichem Abstand zur Mitte ein. Füge innen je eine gelbe Halbbuchse und außen eine graue Buchse hinzu. Richte die Zähne entlang der Schräge aus."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163
+    ],
+    "detail_eye": [
+      -0.85,
+      -0.5,
+      -1
+    ],
+    "first": 153,
+    "last": 164
+  },
+  {
+    "text": [
+      "Join 30 tread links around the left pair. Count ten straight links on each run and five around each end.",
+      "Koble 30 belteledd rundt venstre par. Tell ti rette ledd på hvert strekk og fem rundt hver ende.",
+      "Соедините 30 звеньев вокруг левой пары. На каждой прямой по десять звеньев, на каждом изгибе по пять.",
+      "Verbinde 30 Kettenglieder um das linke Paar. Zähle je zehn gerade Glieder und je fünf an jedem Ende."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      -1,
+      -0.4,
+      0.5
+    ],
+    "focus": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 165,
+    "last": 194
+  },
+  {
+    "text": [
+      "Close a second 30-link loop on the right. The two belts transfer the drive down to the rubber roller while the middle stays open.",
+      "Lukk en ny løkke med 30 ledd til høyre. Beltene overfører kraften ned til gummirullen og lar midten stå åpen.",
+      "Замкните вторую цепь из 30 звеньев справа. Обе цепи передают вращение вниз на резиновый валик и оставляют середину открытой.",
+      "Schließe rechts eine zweite Kette mit 30 Gliedern. Beide Ketten übertragen die Bewegung zur Gummiwalze und lassen die Mitte frei."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · new twin-chain roller",
+    "eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "focus": [
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 195,
+    "last": 224
+  },
+  {
+    "text": [
+      "Extend two grey rails from the tops of the paired posts. Use holes 1 and 2. Keep both rails parallel over the roller.",
+      "Fest to grå skinner øverst på stolpeparene. Bruk hull 1 og 2. Hold skinnene parallelle over rullen.",
+      "От верхних концов парных стоек проведите две серые рейки. Используйте отверстия 1 и 2. Рейки должны быть параллельны над валиком.",
+      "Setze zwei graue Schienen auf die Spitzen der Pfostenpaare. Nutze Loch 1 und 2. Halte die Schienen parallel über der Walze."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · proposed instrument brackets",
+    "eye": [
+      -0.35,
+      -1,
+      0.35
+    ],
+    "focus": [
+      224,
+      225,
+      226,
+      227,
+      228,
+      229
+    ],
+    "detail_eye": [
+      1,
+      -0.3,
+      0.25
+    ],
+    "first": 225,
+    "last": 230
+  },
+  {
+    "text": [
+      "Aim the ultrasonic eyes down. Build the two cheeks from the centre out, blue pins first. Pin the outer cheeks to hole 8 of each rail.",
+      "Pek ultralydsensoren ned. Bygg sidefestene fra midten og utover med blå pinner først. Fest dem i hull 8 på skinnene.",
+      "Направьте ультразвуковой датчик вниз. Соберите боковины от центра наружу, начиная с синих штифтов. Закрепите в отверстии 8 каждой рейки.",
+      "Richte den Ultraschallsensor nach unten. Baue die Halter von innen nach außen, zuerst mit blauen Stiften. Befestige sie an Loch 8 jeder Schiene."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · proposed instrument brackets",
+    "eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "focus": [
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246
+    ],
+    "detail_eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "first": 231,
+    "last": 247
+  },
+  {
+    "text": [
+      "Suspend the colour sensor at the tips with 5L outer cheeks. Sight underneath from the sensor to the roller, ramp and hatch. Leave both red catches in and all power disconnected.",
+      "Heng fargesensoren i endene med 5L-bjelker ytterst. Se under sensoren mot rull, rampe og luke. La begge røde låser sitte og strømmen være frakoblet.",
+      "Подвесьте датчик цвета на концах с наружными балками 5L. Просмотрите путь снизу к валику, лотку и люку. Оставьте оба красных фиксатора на месте. Питание не подключайте.",
+      "Hänge den Farbsensor mit äußeren 5L-Balken an die Enden. Prüfe den Weg darunter bis zur Walze, Rampe und Klappe. Lasse beide roten Stifte eingesetzt und die Stromversorgung getrennt."
+    ],
+    "source": "[#185](https://www.fllcasts.com/materials/185-wro-box-collecting-robot) · proposed instrument brackets",
+    "eye": [
+      0.85,
+      -0.7,
+      1
+    ],
+    "focus": [
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263
+    ],
+    "detail_eye": [
+      0.84,
+      1,
+      -0.75
+    ],
+    "first": 248,
+    "last": 264
+  }
+]

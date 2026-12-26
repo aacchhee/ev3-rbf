@@ -56,7 +56,7 @@ footer{margin-top:16px;font-size:14px}a{color:#11576b}
 <progress></progress>
 <article>
 <figure><a id="zoom" target="_blank"><img id="plate" alt=""></a><div class="views"></div></figure>
-<aside aria-live="polite"><strong></strong><p id="caption"></p><h3></h3><ul></ul></aside>
+<aside aria-live="polite"><strong></strong>@EXTRA@<p id="caption"></p><h3></h3><ul></ul></aside>
 </article>
 <footer><span><a href="@SOURCE@">FLLCasts · @ID@</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md">BOM</a> · <a href="SOURCES.md">Fit</a></span><span>ev3-rbf · <a href="credits.json">LDraw.org · CC BY 2.0 / 4.0</a></span></footer>
 </main>
@@ -68,7 +68,7 @@ const lang=q('#locale'),jump=q('#jump'),img=q('#plate'),last=stages.length-1;
 let pos=0,view=0;
 function draw(){
  const l=lang.selectedIndex,t=i=>labels[i][l],s=stages[pos];
- document.documentElement.lang=lang.value;
+ document.documentElement.lang=lang.value;@CALLS@
  q('strong').textContent=t(9);
  q('#caption').textContent=s.text[l];
  q('#prev').textContent='← '+t(8);q('#prev').disabled=!pos;
@@ -114,6 +114,14 @@ def compile_page(root):
             labels[pid.strip('`'), int(code[:-1])] = (label, name)
     stages = [dict(text=re.findall(r'\*\*[A-Z]{2}\*\* · (.+)', doc)[:4],
                    images=[[n+'.png', i] for i, n in enumerate(('cover','front','back','underside'))], tray=[])]
+    # Display model-specific dry-fit instructions before the first step.
+    notes = re.findall(r'^\*\*([A-Z]{2})\*\* · (.+)$', read('SOURCES.md'), re.M)
+    if notes:
+        if sorted(code for code, _ in notes) != ['DE', 'EN', 'NB', 'RU']:
+            raise ValueError(f'{root.name}: need one fit note per language')
+        by_code = dict(notes)
+        stages[0]['text'] = [intro + ' ' + by_code[code]
+                             for intro, code in zip(stages[0]['text'], ('EN', 'NB', 'RU', 'DE'))]
     rows = json.loads(read('transforms.json'))
     for i, s in enumerate(json.loads(read('steps.json')),1):
         counts = Counter((p,c) for p,c,*_ in rows[s['first']-1:s['last']])
@@ -123,7 +131,16 @@ def compile_page(root):
             images.append([f'steps/{i:02}-detail.png',5])
         stages.append(dict(text=s['text'],images=images,tray=tray))
     payload = json.dumps([UI,stages],ensure_ascii=False,indent=1).replace('<',r'\u003c')
-    return (PAGE.replace('@TITLE@',json.dumps(title,ensure_ascii=False)).replace('@HEAD@',html.escape(title))
+    # Optional illustrated insert for joints hidden by the end of a step.
+    extra = calls = ''
+    if (root / 'JOINTS.html').is_file():
+        extra = '<p><a id="joints" target="_blank" rel="noopener"></a></p>'
+        calls = '''
+ const joint=q('#joints');
+ joint.href='JOINTS.html#'+lang.value;
+ joint.textContent=['Before closing','Før du lukker','До закрытия узлов','Vor dem Schließen'][l]+' · 15 / 21 / 22';
+ joint.parentElement.hidden=![0,15,21,22].includes(pos);'''
+    return (PAGE.replace('@EXTRA@', extra).replace('@CALLS@', calls).replace('@TITLE@',json.dumps(title,ensure_ascii=False)).replace('@HEAD@',html.escape(title))
             .replace('@SOURCE@',html.escape(source)).replace('@ID@',root.name).replace('@DATA@',payload))
 
 
@@ -146,6 +163,8 @@ if __name__ == '__main__':
             out.mkdir(exist_ok=True,parents=True)
             for name in ('guide.qmd','SOURCES.md','credits.json','parts.md','model.ldr','steps.json','transforms.json'):
                 shutil.copyfile(root / name, out / name)
+            if (root / 'JOINTS.html').is_file():
+                shutil.copyfile(root / 'JOINTS.html', out / 'JOINTS.html')
             for image in root.rglob('*.png'):
                 dest = out / image.relative_to(root)
                 dest.parent.mkdir(exist_ok=True,parents=True)
