@@ -118,7 +118,7 @@ public final class OfflineTest {
             assertEquals("true", eval(app, """
                     (() => {
                         const bar = document.querySelector('header');
-                        const buttons = ['menu','connect','simulate','play'].map(id => document.getElementById(id));
+                        const buttons = ['menu','connect','play'].map(id => document.getElementById(id));
                         const rects = buttons.map(button => button.getBoundingClientRect());
                         return getComputedStyle(bar).flexWrap === 'nowrap' && bar.scrollWidth <= bar.clientWidth &&
                             rects.every(rect => rect.width > 0 && rect.top < rects[0].bottom &&

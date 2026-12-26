@@ -15,13 +15,13 @@ The two editor views share one Python lesson. VS Code uses the
    and wait for the confirmation. Switch off the EV3
    before checking the cables. The wiring table describes the classroom profile.
    Check your own model and its optional attachments.
-3. Return to **Brick Studio** and try **Examples - Two tones**. Choose **Run simulation**.
-   The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
+3. Return to **Brick Studio** and try **Try an example - Play two tones**. Choose **Run simulation** beside
+   the virtual brick, or under **Preview** on a small screen. The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
    The progress bar, light, screen, angles and log follow the simulated timeline.
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
-4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save** writes a
-   UTF-8 `.py` lesson. **Load** opens it on another device. In Preview, **Check .rbf**
+4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save code** writes a
+   UTF-8 `.py` lesson. **Open code** opens it on another device. In Preview, **Check .rbf**
    checks compilation and **Test transfer** verifies a simulated upload in memory.
    Both work offline without a brick.
 
@@ -49,7 +49,7 @@ The two editor views share one Python lesson. VS Code uses the
    If browser setup is still preparing, keep the tab open online. When the
    reload button appears, tap it and then choose **Connect EV3** again.
 3. Select your paired brick and allow access if Chrome asks. Check for the battery
-   percentage. Start with **Examples**, **Two tones**, then **Run on robot**.
+   percentage. Choose **Try an example**, **Play two tones**, then **Run on robot**.
 
 After connecting on either platform, each button performs its action immediately. Only a single stack
 of sound and wait commands is accepted on hardware. **Run on robot** checks the

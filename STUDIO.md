@@ -7,10 +7,10 @@ A student can start with blocks on an Android tablet, convert the lesson to Pyth
 ## First lesson
 
 1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. **Build guides** includes the interactive Enterprise and Discovery lessons. For native apps, use the [Windows or Android build](https://github.com/aacchhee/ev3-rbf/actions/workflows/studio.yml). On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
-2. The first lesson plays two tones. Tap **Run simulation**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check .rbf** should report 84 bytes without using the brick.
+2. The first lesson plays two tones. Tap **Run simulation** beside the virtual brick. On a small screen it is under **Preview**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check .rbf** should report 84 bytes without using the brick.
 3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
-4. Pick **Examples → Touch & tell**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
-5. Use **Save** before switching lessons. **Load** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
+4. Pick **Try an example → React to a touch sensor**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
+5. Use **Save code** before switching lessons. **Open code** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
 
 Save lesson files as UTF-8 and keep them within 40,000 characters. Windows and Android refuse oversized files and invalid UTF-8 before replacing the editor text. If a file is refused, keep the original and use a separate copy to change its encoding or shorten it.
 

@@ -23,46 +23,49 @@
       <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
     </svg>
     <strong>Brick Studio</strong><span id="runtime" role="status" aria-label="Python" title="Python"></span>
-    <span class="spacer"></span>
-    <select id="language" aria-label="Language"></select>
-    <button id="guides">Build guides</button>
     <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
-    <div class="scale" role="group" aria-label="App zoom">
-      <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
-      <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
-      <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
+    <button id="guides">Build guides</button>
+    <div id="view">
+      <select id="language" aria-label="Language"></select>
+      <div class="scale" role="group" aria-label="App zoom">
+        <b aria-hidden="true">Aa</b>
+        <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
+        <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
+        <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
+      </div>
     </div>
-    <button id="connect"><i aria-hidden="true"></i><span id="brickLabel"><span id="brickName">Connect EV3</span><span id="brickPercent"></span></span><span id="brickGauge" aria-hidden="true"></span></button>
-    <div id="robotCommands">
-      <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
-      <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
+    <span class="spacer"></span>
+    <div id="robot">
+      <button id="connect"><i aria-hidden="true"></i><span id="brickLabel"><span id="brickName">Connect EV3</span><span id="brickPercent"></span></span><span id="brickGauge" aria-hidden="true"></span></button>
+      <div id="robotCommands">
+        <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
+        <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
+      </div>
+      <button id="play" class="go" disabled>▶ <span>Run on robot</span></button>
     </div>
-    <button id="simulate" aria-label="Run simulation" disabled><b>▷</b><span> Run simulation</span></button>
-    <button id="play" data-robot class="go" disabled>▶ <span>Run on robot</span></button>
   </header>
   <nav id="tools" aria-label="Lesson tools">
+    <div id="files">
+      <button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
+      <select id="sample" aria-label="Try an example">
+        <option value="">Try an example</option>
+        <optgroup label="Ready-made programs">
+        <option value="chime">Play two tones</option>
+        <option value="touch">React to a touch sensor</option>
+        <option value="loops">Drive and turn three times</option>
+        <option value="message">Send a message between scripts</option>
+        </optgroup>
+        <option value="empty">Empty program</option>
+      </select>
+    </div>
     <div class="mode">
       <button id="blocks" aria-pressed="true">Blocks</button>
       <button id="python" aria-pressed="false">Python</button>
     </div>
     <button id="convert" disabled>Convert to Python →</button>
-    <button id="palette" aria-pressed="true" title="Show or hide block categories">Categories</button>
     <div class="spacer"></div>
-    <select id="sample" aria-label="Example lessons">
-      <option value="">Examples</option>
-      <option value="chime">Two tones</option>
-      <option value="touch">Touch &amp; tell</option>
-      <option value="loops">Turn &amp; repeat</option>
-      <option value="message">Team signals</option>
-      <option value="empty">Start fresh</option>
-    </select>
-    <button id="open" title=".py">Load</button><button id="save" title=".py">Save</button>
+    <button id="palette" aria-pressed="true" title="Show or hide block categories">Categories</button>
     <button id="inspect" aria-expanded="false">Preview</button>
-    <div id="blockZoom" role="group" aria-label="Workspace zoom">
-      <button id="fewer" aria-label="Zoom out blocks">−</button>
-      <button id="fit" title="Fit blocks in view">Fit</button>
-      <button id="more" aria-label="Zoom in blocks">+</button>
-    </div>
   </nav>
   <div id="warning" role="alert" hidden></div>
   <main>
@@ -71,10 +74,17 @@
       <input id="pan" type="range" min="0" value="0" hidden aria-label="Scroll the block drawer sideways">
       <div id="pythonEditor" hidden></div>
       <textarea id="code" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Lesson Python" hidden></textarea>
-      <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button></div>
+      <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button>
+        <div id="blockZoom" role="group" aria-label="Workspace zoom">
+          <button id="fewer" aria-label="Zoom out blocks">−</button>
+          <button id="fit" title="Fit blocks in view">Fit</button>
+          <button id="more" aria-label="Zoom in blocks">+</button>
+        </div>
+      </div>
     </section>
     <aside>
       <div class="title"><h2>Virtual brick</h2><span class="badge">OFFLINE</span><button id="close" aria-label="Close preview">×</button></div>
+      <button id="simulate" aria-label="Run simulation" disabled><b>▷</b><span> Run simulation</span></button>
       <div class="device">
         <canvas id="screen" width="178" height="128" aria-label="Simulated EV3 screen"></canvas>
         <output id="cue" hidden></output>
@@ -107,6 +117,13 @@
         <button id="connectionReload" type="button" hidden>Reload Brick Studio</button>
         <button id="connectionClose">OK</button>
       </div>
+    </form>
+  </dialog>
+  <dialog id="mismatch" aria-labelledby="mismatchTitle" aria-describedby="mismatchText">
+    <form method="dialog">
+      <h2 id="mismatchTitle"></h2>
+      <p id="mismatchText"></p>
+      <div class="actions"><button id="mismatchSkip" value="skip"></button><button id="mismatchStay" value="stay" autofocus></button></div>
     </form>
   </dialog>
   <dialog id="pair">

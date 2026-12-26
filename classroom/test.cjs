@@ -98,7 +98,7 @@ async function checkFirstMobileConnection(browser,root) {
     });
     await page.goto(root);
     const editor = page.frameLocator('#studioFrame');
-    await editor.locator('#simulate:enabled').waitFor();
+    await editor.locator('#play:enabled').waitFor();
     assert.equal(await editor.locator('#tools').isVisible(),false);
     await editor.locator('header #connect').click();
     assert.match(await editor.locator('#reason').innerText(),/preparing this browser/);
@@ -126,7 +126,7 @@ async function checkFirstMobileConnection(browser,root) {
       editor.locator('#connectionReload').click(),
     ]);
     await page.waitForFunction(()=>crossOriginIsolated,null,{timeout:60000});
-    await editor.locator('#simulate:enabled').waitFor();
+    await editor.locator('#play:enabled').waitFor();
     assert.equal(await editor.locator('#code').inputValue(),source);
     const reloadedApp = page.frames().find(frame=>frame.url().includes('editor/index.html'));
     for (const [flag,reason] of [['refuseOpen',/could not open/],['dropBattery',/valid battery reply/]]) {
@@ -134,7 +134,7 @@ async function checkFirstMobileConnection(browser,root) {
       await editor.locator('header #connect').click();
       await editor.locator('#connecting:visible').waitFor();
       assert.match(await editor.locator('#reason').innerText(),reason);
-      assert.equal(await editor.locator('#play').isDisabled(),true);
+      assert.equal(await editor.locator('#upload').isDisabled(),true);
       await editor.locator('#connectionClose').click();
       await reloadedApp.waitForFunction(()=>!busy);
       await reloadedApp.evaluate(key=>{link[key]=false;},flag);
@@ -168,7 +168,7 @@ async function checkFirstMobileConnection(browser,root) {
     await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
     await page.waitForFunction(()=>crossOriginIsolated,null,{timeout:60000});
     const editor=page.frameLocator('#studioFrame');
-    await editor.locator('#simulate:enabled').waitFor();
+    await editor.locator('#play:enabled').waitFor();
     const app=page.frames().find(f=>f.url().includes('editor/index.html'));
     const click=async id=>{
       await editor.locator('#'+id).click();
@@ -177,8 +177,8 @@ async function checkFirstMobileConnection(browser,root) {
     const status=()=>editor.locator('footer').textContent();
     assert.equal(await page.locator('.nav-tabs .nav-link').count(),2);
     assert.equal(await editor.locator('#download').count(),0);
-    assert.equal(await editor.locator('#open').innerText(),'Load');
-    assert.equal(await editor.locator('#save').innerText(),'Save');
+    assert.equal(await editor.locator('#open').innerText(),'Open code');
+    assert.equal(await editor.locator('#save').innerText(),'Save code');
     await click('compile');
     assert.match(await status(),/84 bytes/);
     await click('practice');
@@ -188,7 +188,7 @@ async function checkFirstMobileConnection(browser,root) {
     await editor.locator('#cue').filter({hasText:/523 Hz.*784 Hz/}).waitFor();
     assert.match(await editor.locator('#screen').getAttribute('aria-label'),/523 Hz.*784 Hz/);
     assert.deepEqual(await app.evaluate(()=>link.commands),[]);
-    assert.equal(await editor.locator('[data-robot]:disabled').count(),3);
+    assert.equal(await editor.locator('[data-robot]:disabled').count(),2);
     await app.evaluate(()=>{
       if (!crossOriginIsolated) throw Error('Expected isolated editor');
       window.isolationDescriptor=Object.getOwnPropertyDescriptor(window,'crossOriginIsolated');
@@ -313,7 +313,7 @@ async function checkFirstMobileConnection(browser,root) {
     }
     await book.locator('#back').click();
     await page.locator('.nav-tabs').waitFor();
-    await editor.locator('#simulate').waitFor();
+    await editor.locator('#play').waitFor();
     await page.locator('.nav-link').filter({hasText:'Bauanleitungen'}).click();
     await book.locator('header #more').waitFor();
     await page.setViewportSize({width:768,height:1024});
@@ -418,7 +418,7 @@ async function checkFirstMobileConnection(browser,root) {
     await page.reload();
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
     await page.setViewportSize({width:1250,height:800});
-    await editor.locator('#simulate:enabled').waitFor();
+    await editor.locator('#play:enabled').waitFor();
     await editor.locator('#compile').click();
     await editor.locator('footer').filter({hasText:'84 bytes'}).waitFor();
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();

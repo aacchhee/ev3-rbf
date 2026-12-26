@@ -111,11 +111,24 @@ function createEditor(blocks, groups) {
     workspace.clearUndo();
     workspace.scroll(0,0);
   };
+  // Stacks and values that hang under no event have no Python equivalent.
+  const attached = b => blocks[b.type.slice(3)]?.kind === 'hat';
+  const loose = () => workspace.getTopBlocks(true).filter(b => !attached(b));
+  function markLoose(on) {
+    const now = new Set(on ? loose() : []);
+    for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('loose',now.has(b));
+    return now.size;
+  }
   return {
-    workspace, restore, checkWorkspace,
+    workspace, restore, checkWorkspace, loose, markLoose,
+    showLoose() {
+      const [first] = loose();
+      markLoose(true);
+      if (first) workspace.centerOnBlock(first.id);
+    },
     resize() { B.svgResize(workspace); workspace.resize(); },
     snapshot:() => B.serialization.workspaces.save(workspace),
-    load(program) {
+    load(program, keep=[]) {
       const saved = program.map((b,i) => ({...encode(b), x:innerWidth < 710 ? 15 : 55, y:70+i*40}));
       restore({blocks:{languageVersion:0,blocks:saved}});
       let y = 65;
@@ -123,16 +136,19 @@ function createEditor(blocks, groups) {
         b.moveBy(0, y-b.getRelativeToSurfaceXY().y);
         y += b.getHeightWidth().height+40;
       }
+      for (const state of keep) {
+        const b = B.serialization.blocks.append(state,workspace);
+        const at = b.getRelativeToSurfaceXY();
+        b.moveBy((innerWidth < 710 ? 15 : 55)-at.x, y-at.y);
+        y += b.getHeightWidth().height+40;
+      }
       workspace.scroll(0,0);
       workspace.clearUndo();
     },
-    read() {
+    read(skipLoose=false) {
       checkWorkspace();
-      return workspace.getTopBlocks(true).map(b => {
-        if (blocks[b.type.slice(3)]?.kind !== 'hat')
-          throw Error(t('loose'));
-        return decode(b);
-      });
+      if (!skipLoose && loose().length) throw Error(t('loose'));
+      return workspace.getTopBlocks(true).filter(attached).map(decode);
     }
   };
 }

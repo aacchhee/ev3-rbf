@@ -39,13 +39,16 @@ let browser, page, file;
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
   await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   const done = () => page.waitForFunction(() => !busy);
   const reveal = async id => {
     await page.waitForFunction(() => document.documentElement.classList.contains('narrow') ===
       (innerWidth / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 1000 ||
        innerHeight / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 450));
-    if (!await page.isVisible('#'+id) && await page.isVisible('#menu')) await page.click('#menu');
+    if (await page.isVisible('#'+id)) return;
+    // The simulation lives beside the virtual brick, which is a drawer on small screens.
+    if (await page.evaluate(id => Boolean(document.querySelector('aside #'+id)),id)) return click('inspect');
+    if (await page.isVisible('#menu')) await page.click('#menu');
   };
   const click = async id => { await reveal(id); await page.click('#'+id); await done(); };
   const status = () => page.textContent('footer');
@@ -54,7 +57,11 @@ let browser, page, file;
   await page.waitForFunction(()=>!playing);
   assert.match(await page.getAttribute('#screen','aria-label'),/523 Hz.*784 Hz/);
   assert.match(await page.textContent('#cue'),/523 Hz.*784 Hz/);
-  assert.equal(await page.locator('[data-robot]:disabled').count(),3);
+  assert.equal(await page.locator('[data-robot]:disabled').count(),2);
+  await page.click('#play');
+  assert.ok(await page.isVisible('#pair'));
+  await page.click('#pair [value=cancel]');
+  await done();
   assert.ok(await page.evaluate(()=>document.querySelector('header').scrollWidth<=innerWidth));
   await click('simulate');
   await click('simulate');
@@ -78,7 +85,7 @@ let browser, page, file;
       label:rect('.blocklyToolboxCategoryLabel').height,
       row:rect('.blocklyToolboxCategory').height,
       trash:rect('.blocklyTrash').height,
-      button:rect('#simulate').height,
+      button:rect('#play').height,
       block:rect('.blocklyBlockCanvas .blocklyDraggable').height,
       scale:editor.workspace.scale
     };
@@ -100,7 +107,7 @@ let browser, page, file;
   await page.keyboard.press('Control+Equal');
   await click('larger');
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.equal(await page.textContent('#scale'),'300%');
   await page.setViewportSize({width:820,height:600});
   await page.locator('.blocklyToolboxCategory').filter({hasText:'Movement'}).click();
@@ -144,7 +151,15 @@ let browser, page, file;
   await page.locator('#pythonEditor .squiggly-warning').first().waitFor();
   assert.match(await page.inputValue('#code'),/\n  robot\.wait/);
   await require('./type-python.cjs')(page,'import os');
-  await click('convert');
+  const refused = async id => {
+    await reveal(id);
+    await page.click('#'+id);
+    await page.waitForSelector('#mismatch[open]');
+    assert.equal(await page.isVisible('#mismatchSkip'),false);
+    await page.click('#mismatchStay');
+    await done();
+  };
+  await refused('convert');
   assert.equal(await page.inputValue('#code'),'import os');
   assert.match(await page.textContent('#warning'),/no matching block/);
   await require('./type-python.cjs')(page,initial.replace('523','600'));
@@ -156,7 +171,7 @@ let browser, page, file;
   await click('open');
   assert.equal(await page.inputValue('#code'),file);
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.equal(await page.inputValue('#code'),file);
   await page.setViewportSize({width:900,height:620});
   await reveal('sample');
@@ -219,7 +234,7 @@ let browser, page, file;
   await require('./type-python.cjs')(page,complex);
   await page.waitForSelector('#warning:not([hidden])');
   await language('de');
-  await click('blocks');
+  await refused('blocks');
   assert.match(await page.textContent('#warning'),/nicht als Blöcke/);
   assert.equal(await asPython(),complex);
   assert.deepEqual(await page.evaluate(() => editor.read()),beforeError);
@@ -228,6 +243,34 @@ let browser, page, file;
   await require('./type-python.cjs')(page,initial);
   await click('blocks');
   assert.equal(await page.isVisible('#warning'),false);
+  // Loose blocks have no Python. Switching must ask, mark them, and never drop them.
+  const attached = await page.evaluate(() => {
+    const program = JSON.stringify(editor.read());
+    for (const type of ['ev_wait','lit_number']) {
+      const b = editor.workspace.newBlock(type);
+      b.initSvg(); b.render(); b.moveBy(420,type === 'ev_wait' ? 40 : 160);
+    }
+    return program;
+  });
+  await page.click('#python');
+  assert.match(await page.textContent('#mismatchText'),/: 2\./);
+  await page.click('#mismatchStay');
+  await done();
+  assert.equal(await page.locator('#canvas .loose').count(),2);
+  assert.equal(await page.getAttribute('#blocks','aria-pressed'),'true');
+  await page.click('#python');
+  await page.click('#mismatchSkip');
+  await done();
+  const typed = (await asPython()).replace('523','  611');
+  await require('./type-python.cjs')(page,typed);
+  await click('blocks');
+  assert.equal(await page.evaluate(() => editor.loose().length),2);
+  assert.equal(await page.evaluate(() => JSON.stringify(editor.read(true))),attached.replace('523','611'));
+  await page.evaluate(() => editor.loose().forEach(b => b.dispose()));
+  await click('python');
+  assert.equal(await asPython(),typed);
+  await require('./type-python.cjs')(page,initial);
+  await click('blocks');
   const sweep = () => page.evaluate(async () => {
     const {blocks} = await send('init');
     const start = body => [{op:'start', args:[], body}];

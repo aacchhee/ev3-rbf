@@ -137,19 +137,55 @@ function scheduleCheck() {
 function generate() {
   return send('convert',python ? active() : {...active(),previous:$('code').value});
 }
+// Ask before a switch that cannot show the lesson one to one.
+function mismatch(title,text,stay,skip) {
+  const dialog = $('mismatch');
+  $('mismatchTitle').textContent = t(title);
+  $('mismatchText').textContent = text;
+  $('mismatchStay').textContent = t(stay);
+  $('mismatchSkip').hidden = !skip;
+  if (skip) $('mismatchSkip').textContent = t(skip);
+  dialog.returnValue = 'stay';
+  return new Promise(resolve => {
+    dialog.onclose = () => resolve(dialog.returnValue === 'skip');
+    dialog.showModal();
+  });
+}
+let converted;
 async function convert() {
-  if (python && await checkSource()) return;
-  const result = await generate();
-  // Keep original Python comments and workspace positions when no structural edit was made.
   if (python) {
+    if (await checkSource()) {
+      status(t('pythonTitle'),true);
+      await mismatch('pythonTitle',$('warning').firstChild.textContent,'pythonStay');
+      return;
+    }
+    const source = $('code').value, result = await generate();
+    // Keep block positions when no structural edit was made, and always keep loose blocks.
     let same = false;
-    try { same = JSON.stringify(editor.read()) === JSON.stringify(result.program); } catch {}
-    if (!same) editor.load(result.program);
-  } else {
-    $('code').value = result.source;
+    try { same = JSON.stringify(editor.read(true)) === JSON.stringify(result.program); } catch {}
+    if (!same) editor.load(result.program,
+      editor.loose().map(b => Blockly.serialization.blocks.save(b,{addCoordinates:true})));
+    converted = {source,program:JSON.stringify(result.program)};
+    switchTo(false);
+    status(t('convertedBlocks')+(result.source === source ? '' : ' '+t('pythonOnly')));
+    return;
   }
-  switchTo(!python);
-  status(t(python ? 'converted' : 'convertedBlocks'));
+  editor.checkWorkspace();
+  const count = editor.loose().length;
+  if (count) {
+    const attached = editor.read(true).length > 0;
+    if (!await mismatch('looseTitle',t('looseText',{count}),'looseShow',attached && 'looseSkip')) {
+      editor.showLoose();
+      status(t('loose'),true);
+      return;
+    }
+  }
+  const result = await send('convert',{program:editor.read(true),previous:$('code').value});
+  // An unchanged lesson gets its own text back, spacing included.
+  $('code').value = converted?.program === JSON.stringify(result.program) && converted.source === $('code').value ?
+    converted.source : result.source;
+  switchTo(true);
+  status(t('converted'));
 }
 const inputs = {};
 const sensors = {
@@ -243,6 +279,7 @@ async function start() {
       if (e.isUiEvent) return;
       // Leave current advice in place until the next check finishes.
       if (!python) scheduleCheck();
+      if (document.querySelector('#canvas .loose')) editor.markLoose(true);
       persist();
     });
   }
@@ -389,9 +426,12 @@ async function start() {
     await send(method,lesson);
     status(t(done));
   });
+  // The main action also leads to the connection. Running still needs its own press.
+  const run = $('play').onclick;
+  $('play').onclick = () => connected ? run() : $('connect').click();
   $('runtime').classList.add('ready');
   $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
-  $('convert').disabled = $('simulate').disabled = false;
+  $('convert').disabled = $('simulate').disabled = $('play').disabled = false;
   function welcome() {
     display({angles:{A:0,B:0,C:0,D:0},led:'off',display:{'18,46':['Brick Studio','large'],'18,72':[t('ready'),'normal']},
              seconds:0,events:[],variables:{},lists:{}});

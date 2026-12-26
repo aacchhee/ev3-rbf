@@ -58,18 +58,17 @@ function installZoom(editor) {
     root.classList.toggle('narrow',narrow);
     root.classList.toggle('android-compact',compact);
     if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));
-    if (!narrow && $('robotCommands').parentNode === tools) $('simulate').before($('robotCommands'));
+    if (!narrow && $('robotCommands').parentNode === tools) $('play').before($('robotCommands'));
     const guides = $('guides');
     if (narrow && guides.parentNode !== tools) tools.prepend(guides);
     if (!narrow) {
-      if (guides.parentNode === tools) $('menu').before(guides);
+      if (guides.parentNode === tools) $('view').before(guides);
       menu(false);
     }
     if (compact && language.parentNode !== tools) {
       guides.after(language,appZoom);
     } else if (!compact && language.parentNode === tools) {
-      $('guides').before(language);
-      $('connect').before(appZoom);
+      $('view').append(language,appZoom);
     }
     root.classList.toggle('tiny',tiny);
     if (!$('canvas').hidden) {

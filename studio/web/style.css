@@ -100,20 +100,16 @@ nav button,nav select { padding-inline:10px }
 .drawer #close,.drawer #inspect { display:block }
 .narrow header #runtime,.narrow header strong,.narrow header svg,.narrow header .spacer { display:none }
 .narrow header { padding:5px 8px; justify-content:space-between; flex-wrap:wrap; max-height:50dvh }
-.narrow header>button { flex:none; max-width:100%; white-space:normal }
+.narrow :is(header,#robot)>button { flex:none; max-width:100%; white-space:normal }
 .narrow nav { display:none; padding:8px; max-height:calc(56vh / var(--size)) }
 .narrow.expanded nav { display:flex; flex-wrap:wrap; border-bottom:2px solid #7d769f }
 .narrow.expanded nav .mode { flex-wrap:wrap }
 .narrow #menu { display:block; background:#31415c; border-color:#52627b }
 .narrow nav select { max-width:100% }
-.tiny #simulate span { display:none }
-.tiny #simulate { min-width:40px }
-.tiny #simulate::after { content:' Sim' }
 #menu { display:none }
 #blockZoom { display:flex; gap:3px }
 #blockZoom button { min-width:38px; font-size:17px }
 #blockZoom #fit { font-size:14px }
-nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .narrow nav .spacer { display:none }
 .narrow nav button,.narrow nav select,.narrow header button { padding-inline:8px }
 .narrow .history { top:4px; right:24px }
@@ -125,9 +121,9 @@ nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
 .tiny .history { top:auto; bottom:24px }
 .tiny header { gap:4px }
 .android-compact header { flex-wrap:nowrap; max-height:none }
-.android-compact header>button { white-space:nowrap }
+.android-compact :is(header,#robot)>button { white-space:nowrap }
 .android-compact header #connect { flex:1 0 6rem; min-width:0 }
-.android-compact.tiny header>button { padding-inline:7px }
+.android-compact.tiny :is(header,#robot)>button { padding-inline:7px }
 .android-compact #connect i { flex:none }
 .android-compact #brickLabel { min-width:0; overflow:hidden; text-overflow:ellipsis }
 .android-compact nav .scale { color:white }
@@ -141,14 +137,13 @@ footer { max-height:calc(20vh / var(--size)) }
 #runtime { flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
 #runtime.ready { background:#8be6cf }
 #robotCommands { display:flex; gap:6px }
-#robotCommands button,#play,#simulate,#connect { min-height:46px; font-size:15px; font-weight:650; padding:6px 13px }
-#robotCommands button,#simulate { background:#283a59; color:#e9edf6; border:1px solid #536481 }
+#robotCommands button,#play,#connect { min-height:46px; font-size:15px; font-weight:650; padding:6px 13px }
+#robotCommands button { background:#283a59; color:#e9edf6; border:1px solid #536481 }
 #play { padding-inline:20px; font-size:16px; font-weight:700 }
-#play:disabled { opacity:1; background:#52766f; color:#edf5f5 }
 .tiny #play span { display:none }
 .tiny #play::after { content:' EV3' }
 #robotCommands button:disabled { opacity:1; color:#b7c4dc; background:#243450; border-color:#3e5070 }
-#robotCommands button:enabled:hover,#simulate:hover,#connect:hover { background:#465f88 }
+#robotCommands button:enabled:hover,#connect:hover { background:#465f88 }
 #robotCommands span,#simulate span { margin-left:4px }
 .narrow #robotCommands { flex-wrap:wrap }
 #connecting { width:29rem; max-height:calc(92dvh / var(--size)); color:var(--ink); line-height:1.5; overflow:auto }
@@ -168,9 +163,8 @@ aside.running .device { box-shadow:inset 0 0 0 3px #23ac8f; background:#e2f6f3 }
 }
 @media(max-width:1340px) {
   header strong { display:none }
-  #robotCommands button,#play,#simulate,#connect { padding:5px 9px; font-size:14px }
+  #robotCommands button,#play,#connect { padding:5px 9px; font-size:14px }
 }
-header #guides { background:#31415c; color:white; border-color:#516181 }
 #warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
 #warning details { margin:0; padding:3px 0; border:0 }
 #warning summary { font-size:inherit; color:inherit }
@@ -179,11 +173,42 @@ aside label select { width:auto; max-width:100% }
 aside .actions button { white-space:normal; padding:6px; min-width:95px }
 html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 
-/* Mint marks the one action to take next, violet marks where you are.
-   Without a brick that action is the simulation. With one it is the robot. */
-header:has(#play:disabled) #simulate:not(.stop) { background:#8be6cf; color:#103a33; border-color:#8be6cf; font-weight:700 }
-header:has(#play:disabled) #simulate:not(.stop):enabled:hover { background:#b3ffed }
-#play:disabled { background:#243450; color:#b7c4dc; border:1px solid #3e5070 }
+/* Mint marks the main action, running on the robot. Violet marks where you are.
+   Each group in the bar has its own blue: places to go, how it looks, and the robot. */
+#guides { background:none; color:white; border-color:transparent }
+#guides:hover { background:#24365a }
+#runtime.ready { display:none }
+#view,#robot { display:flex; align-items:center; gap:6px; padding:4px; border-radius:12px }
+#view { background:#22345a }
+#view :is(select,.scale) { background:none; border-color:transparent }
+#view select:hover,#view .scale button:hover { background:#33486f }
+#view option { color:var(--ink); background:white }
+#robot { background:#34518a }
+#robot :is(#connect,#robotCommands button) { background:#223a68; border-color:#5270a8 }
+#robot #robotCommands button:disabled { background:none; border-color:transparent; color:#c3d0ea }
+#robot :is(#connect,#robotCommands button:enabled):hover { background:#1a2d52 }
+.narrow #robot { flex:1; min-width:0; flex-wrap:wrap; justify-content:flex-end }
+.narrow #robot #connect { flex:1 0 6rem }
+.android-compact #robot { flex-wrap:nowrap }
+.android-compact #view { display:none }
+.tiny #robot { gap:4px; padding:3px }
+.narrow #tools #guides { background:#f0f3fa; color:var(--ink); border-color:var(--line) }
+/* Zooming the blocks belongs to the block area. The bar's own zoom resizes the whole app. */
+.history #blockZoom { gap:0; margin-left:6px; background:white; border:1px solid var(--line); border-radius:9px }
+.history #blockZoom button { border:0; background:none; min-height:37px }
+.history #blockZoom #fit { width:auto; padding:0 6px }
+/* Phones pinch to zoom, so they only need the button that shows every block. */
+.tiny .history #blockZoom { margin:0 }
+.tiny .history #blockZoom :is(#fewer,#more) { display:none }
+.scale b { padding-left:11px; font-size:15px }
+/* Files come first, as in other apps. How the workspace looks stays on the right. */
+#files { display:flex; flex-wrap:wrap; gap:4px; padding-right:11px; margin-right:4px; border-right:1px solid var(--line) }
+.narrow #files { border:0; padding:0; margin:0 }
+#mismatch { width:30rem; color:var(--ink); line-height:1.5 }
+#mismatch button { white-space:normal; min-height:44px }
+#mismatch #mismatchStay { background:var(--accent); border-color:var(--accent); color:white }
+#canvas .loose>.blocklyPath { stroke:#c8321f; stroke-width:4px; stroke-dasharray:8 5 }
+#simulate { width:100%; margin-bottom:12px; color:var(--accent); border-color:#dad5fa }
 /* The site has its own title bar. Keep a single brand above the editor. */
 .embedded header>svg,.embedded header strong { display:none }
 .embedded header { border-top:1px solid #31415c }

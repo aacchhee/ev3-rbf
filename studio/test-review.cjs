@@ -29,7 +29,7 @@ module.exports = async function review({page, click, methods}) {
     },{original,kind});
     // Reopen the same saved data through the normal boot path.
     await page.reload();
-    await page.waitForSelector('#simulate:enabled');
+    await page.waitForSelector('#play:enabled');
     const verify = () => page.evaluate(() => {
       const beep = editor.workspace.getTopBlocks()[0].getNextBlock().getNextBlock();
       return {disabled:!beep.isEnabled(),note:beep.getCommentText()};
@@ -52,7 +52,7 @@ module.exports = async function review({page, click, methods}) {
       localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
     },original);
     await page.reload();
-    await page.waitForSelector('#simulate:enabled');
+    await page.waitForSelector('#play:enabled');
   }
 
   await click('python');
@@ -145,6 +145,6 @@ module.exports = async function review({page, click, methods}) {
     localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
   },original);
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.deepEqual(failures,[]);
 };

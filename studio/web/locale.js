@@ -35,6 +35,7 @@ function localize(id) {
   $('convert').textContent = t(python ? 'toBlocks':'toCode');
   ['examples','chime','touchDemo','loops','message','empty'].forEach((key,i) =>
     $('sample').options[i].text = t(key));
+  q('#sample optgroup').label = t('readyMade');
   for (const key of ['port','button','limit']) $(key).parentNode.firstChild.nodeValue = t(key)+' ';
   for (const key of ['language','simulate','tools','pan','code','undo','redo','close','screen',
                      'address','smaller','larger','fewer','more','blockZoom']) {
