@@ -1,0 +1,638 @@
+[
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Invert the brick with A–D facing the nose.",
+      "Snu klossen opp ned med A–D mot snuten.",
+      "Переверните блок портами A–D к морде.",
+      "Drehe den Stein um. A–D zeigen zur Schnauze."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "first": 1,
+    "last": 1
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Use the middle hole in each group of three. Fit two cross rails.",
+      "Bruk midthullet i hver treergruppe. Fest to tverrbjelker.",
+      "Используйте среднее отверстие в каждой тройке. Установите две поперечины.",
+      "Nutze das mittlere Loch jeder Dreiergruppe. Setze zwei Querträger auf."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -0.25,
+      -1,
+      -0.35
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "first": 2,
+    "last": 7
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Aim the four axle holes across the body, inboard of the cross rails.",
+      "Rett de fire akselhullene på tvers, innenfor tverrbjelkene.",
+      "Направьте четыре осевых отверстия поперёк корпуса с внутренней стороны поперечин.",
+      "Die vier Achslöcher liegen quer zum Körper, innen an den Querträgern."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "focus": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "first": 8,
+    "last": 15
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Stand four short red beams outside the blocks. Put the cross ends inward.",
+      "Reis fire korte røde bjelker utenfor festene. Vend kryssendene inn.",
+      "Поставьте четыре красные балки снаружи. Крестовые концы направьте внутрь.",
+      "Stelle vier kurze rote Balken außen an die Verbinder. Die Kreuzenden zeigen nach innen."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -1,
+      -0.4,
+      0.2
+    ],
+    "focus": [
+      7,
+      8,
+      9,
+      10,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22
+    ],
+    "first": 16,
+    "last": 23
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Reverse one motor. Each red hub faces the socket end of the opposite motor.",
+      "Snu den ene motoren. Hvert røde nav ligger ved kontakten på den andre motoren.",
+      "Разверните один мотор. Каждая красная ступица находится у разъёма другого мотора.",
+      "Drehe einen Motor um. Jede rote Nabe liegt neben der Buchse des anderen Motors."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.1,
+      -1,
+      -0.4
+    ],
+    "focus": [
+      23,
+      24
+    ],
+    "first": 24,
+    "last": 25
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Join the red posts with the long white rails. Use the long pins at the motor tabs.",
+      "Forbind de røde stolpene med de lange hvite bjelkene. Bruk lange pinner ved motorfestene.",
+      "Соедините красные стойки белыми балками. Длинные штифты ставьте у моторов.",
+      "Verbinde die roten Stützen mit den langen weißen Balken. Setze die langen Stifte an den Motorlaschen ein."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      1,
+      -0.5,
+      0.3
+    ],
+    "focus": [
+      15,
+      16,
+      17,
+      18,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "first": 26,
+    "last": 33
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Couple the two motor shafts first. Put three short shafts through each remaining set of bearings.",
+      "Koble motorakslene først. Sett tre korte aksler i de andre lagrene på hver side.",
+      "Сначала соедините валы моторов. Поставьте ещё по три короткие оси с каждой стороны.",
+      "Kopple zuerst die Motorwellen. Setze je drei kurze Achsen in die übrigen Lager."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -1,
+      -0.3,
+      -0.25
+    ],
+    "focus": [
+      25,
+      26,
+      23,
+      24,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
+    ],
+    "first": 34,
+    "last": 41
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Set the four large gears per side four pitches apart. Align the offset holes within each pair.",
+      "Sett fire store tannhjul på hver side med fire hulls avstand. Rett inn de forskjøvne hullene parvis.",
+      "Установите по четыре больших шестерни с шагом в четыре модуля. Совместите смещённые отверстия каждой пары.",
+      "Setze je vier große Zahnräder im Abstand von vier Lochrastern auf. Richte die versetzten Löcher paarweise aus."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.95,
+      -0.2,
+      0.2
+    ],
+    "focus": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      45,
+      46,
+      47,
+      48
+    ],
+    "first": 42,
+    "last": 49
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Fill all three gaps per side with eight-tooth idlers. Check tooth phase before fitting the links.",
+      "Sett et åttetanns mellomhjul i hvert av de tre mellomrommene på hver side. Sjekk tannstillingen.",
+      "В три промежутка с каждой стороны вставьте шестерни на восемь зубьев. Проверьте зацепление до установки тяг.",
+      "Setze in jede der drei Lücken je Seite ein Zwischenrad mit acht Zähnen. Prüfe die Zahnstellung vor den Koppeln."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -1,
+      -0.25,
+      0.3
+    ],
+    "focus": [
+      41,
+      42,
+      43,
+      44,
+      49,
+      50,
+      51,
+      55,
+      56,
+      57
+    ],
+    "first": 50,
+    "last": 61
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Place the links outside the gears. Opposite corners have the same offset. Check both pin seats before adding legs.",
+      "Legg forbindelsene utenpå tannhjulene. Motsatte hjørner har samme forskyvning. Sjekk begge tappene før bena monteres.",
+      "Установите тяги снаружи шестерён. На диагонали смещения совпадают. Проверьте оба штифта перед установкой ног.",
+      "Lege die Koppeln außen auf die Zahnräder. Diagonal gegenüber ist der Versatz gleich. Prüfe beide Stifte vor dem Anbau der Beine."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.25
+    ],
+    "focus": [
+      45,
+      46,
+      47,
+      48,
+      63,
+      64,
+      69,
+      70,
+      71,
+      72
+    ],
+    "first": 62,
+    "last": 73
+  },
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Pin each black cross block to the middle of a link with both axle holes vertical.",
+      "Fest de svarte kryssklossene midt på hver forbindelse med begge akselhull loddrett.",
+      "Закрепите чёрные соединители посередине тяг осевыми отверстиями по вертикали.",
+      "Setze jeden schwarzen Kreuzverbinder mittig an eine Koppel. Beide Achslöcher stehen senkrecht."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "focus": [
+      61,
+      62,
+      63,
+      64,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "first": 74,
+    "last": 81
+  },
+  {
+    "eye": [
+      -0.8,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Slide two grey shafts down each leg. Leave one bush above each socket.",
+      "Skyv to grå aksler ned i hvert ben. Sett én bøssing over hvert feste.",
+      "Вставьте сверху по две серые оси в каждую ногу. Над каждым гнездом оставьте втулку.",
+      "Schiebe pro Bein zwei graue Achsen nach unten. Über jedem Lager sitzt eine Buchse."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "focus": [
+      73,
+      74,
+      75,
+      76,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96
+    ],
+    "first": 82,
+    "last": 97
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Align the red sleeves in pairs. Insert the longer black shafts from below.",
+      "Rett inn de røde skjøtene parvis. Før de lange svarte akslene inn nedenfra.",
+      "Выровняйте красные муфты попарно. Снизу вставьте длинные чёрные оси.",
+      "Richte die roten Hülsen paarweise aus. Führe die längeren schwarzen Achsen von unten ein."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -1,
+      0.2,
+      -0.5
+    ],
+    "focus": [
+      81,
+      82,
+      83,
+      84,
+      97,
+      98,
+      99,
+      100,
+      105,
+      106,
+      107,
+      108
+    ],
+    "first": 98,
+    "last": 113
+  },
+  {
+    "eye": [
+      -0.8,
+      0.4,
+      0.35
+    ],
+    "text": [
+      "Slide one bush onto each shaft. Leave 30 LDU (12 mm) below each bush for the rim and its retainer.",
+      "Sett en bøssing på hver aksel. La 12 mm stå igjen under hver bøssing til felg og lås.",
+      "Наденьте втулку на каждую ось. Под каждой втулкой оставьте 12 мм для обода и фиксатора.",
+      "Schiebe auf jede Achse eine Buchse. Lasse darunter 12 mm für Felge und Sicherung frei."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "focus": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "first": 114,
+    "last": 121
+  },
+  {
+    "eye": [
+      0.6,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Set each bare rim flat. Line up two opposite spoke holes with the two shafts. Check the proposed retention separately.",
+      "Legg hver felg flatt uten dekk. Rett to motsatte hull inn etter akslene. Sjekk låsingen separat.",
+      "Положите ободы без шин плашмя. Совместите противоположные отверстия с осями. Отдельно проверьте фиксацию.",
+      "Lege die Felgen ohne Reifen flach. Richte zwei gegenüberliegende Löcher an den Achsen aus. Prüfe die Sicherung gesondert."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.2,
+      1,
+      -0.2
+    ],
+    "focus": [
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      121,
+      122,
+      123,
+      124
+    ],
+    "first": 122,
+    "last": 125
+  },
+  {
+    "eye": [
+      -0.3,
+      1,
+      0.3
+    ],
+    "text": [
+      "Hold each rim against the grey bushes. Slide two yellow half bushes into the recess from below.",
+      "Hold felgen mot de grå bøssingene. Fest to gule halvbøssinger fra undersiden.",
+      "Прижмите каждый обод к серым втулкам. Снизу установите по две жёлтые полувтулки.",
+      "Halte jede Felge an die grauen Buchsen. Setze von unten je zwei gelbe Halbbuchsen ein."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.1,
+      1,
+      -0.25
+    ],
+    "focus": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ],
+    "first": 126,
+    "last": 133
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Place a white neck rail on each side of the high motor rib. Fit blue pins through holes 1 and 3 from the rear end of each rail. Leave the middle cross hole clear and keep both plugs accessible.",
+      "Legg en hvit halsbjelke på hver side av den øvre motorribben. Sett blå pinner i hull 1 og 3 bakfra på begge bjelkene. La krysshullet mellom dem stå åpent. Hold begge kontaktene frie.",
+      "Расположите белые балки шеи по обе стороны верхнего ребра мотора. Вставьте синие штифты в отверстия 1 и 3 от заднего края балок. Оставьте среднее крестовое отверстие пустым, а разъёмы доступными.",
+      "Lege die weißen Halsträger beidseits der oberen Motorrippe an. Stecke blaue Stifte durch Loch 1 und 3 vom hinteren Ende beider Träger. Lass das mittlere Kreuzloch und beide Anschlüsse frei."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      -0.75,
+      -0.6,
+      -0.3
+    ],
+    "focus": [
+      23,
+      24,
+      133,
+      134,
+      135,
+      136
+    ],
+    "first": 134,
+    "last": 137
+  },
+  {
+    "eye": [
+      1,
+      -0.24,
+      -0.15
+    ],
+    "text": [
+      "Turn the two short red arms back along the neck. The uprights flank the head.",
+      "Vend de to røde kortarmene bakover langs halsen. Stolpene står på hver side av hodet.",
+      "Поверните короткие красные плечи назад вдоль шеи. Стойки находятся по бокам головы.",
+      "Drehe beide kurzen roten Arme am Hals nach hinten. Die Stützen liegen seitlich am Kopf."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "focus": [
+      133,
+      134,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "first": 138,
+    "last": 143
+  },
+  {
+    "eye": [
+      0.85,
+      -0.45,
+      -1
+    ],
+    "text": [
+      "Pin the outer red brackets with their tips forward and the blue axle ends inward. Centre the button. Add two bushes on each side of the front hole and one each at the rear. Lock both 8L axles with half bushes.",
+      "Fest de ytre røde vinklene med spissene frem og de blå akselendene inn. Sentrer knappen. Sett to bøssinger på hver side foran og én på hver side bak. Lås begge 8L-akslene med halve bøssinger.",
+      "Закрепите наружные уголки концами вперёд, синие полуоси направьте внутрь. Расположите кнопку по центру. Спереди установите по две втулки с каждой стороны, сзади по одной. Обе оси 8L закрепите полувтулками.",
+      "Befestige die äußeren Winkel mit Spitzen nach vorne und blauen Achsenden nach innen. Zentriere den Taster. Setze vorne je zwei und hinten je eine Buchse pro Seite ein. Sichere beide 8L-Achsen mit Halbbuchsen."
+    ],
+    "source": "Inspiration · FLLCasts 416 · independent design",
+    "detail_eye": [
+      0.65,
+      -0.48,
+      -0.6
+    ],
+    "focus": [
+      137,
+      138,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159
+    ],
+    "first": 144,
+    "last": 160
+  }
+]

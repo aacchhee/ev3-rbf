@@ -1,0 +1,202 @@
+0 Offset-neck desert walker
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/416-camel-built-from-lego-ev3-mindstorms
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Invert the brick with A–D facing the nose.
+1 15 0 100 0 1 0 0 0 -1 0 0 0 -1 95646.dat
+0 STEP
+0 // Use the middle hole in each group of three. Fit two cross rails.
+1 0 -40 10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 10 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 10 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 0 -120 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 0 0 120 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Aim the four axle holes across the body, inboard of the cross rails.
+1 71 -80 -20 -100 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -80 -20 100 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 80 -20 -100 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 80 -20 100 1 0 0 0 0 -1 0 1 0 6536.dat
+1 0 -80 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 -10 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 -10 120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Stand four short red beams outside the blocks. Put the cross ends inward.
+1 4 -100 -40 -100 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 -100 -40 100 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 100 -40 -100 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 100 -40 100 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 -90 -20 -100 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -90 -20 100 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 90 -20 -100 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 90 -20 100 -1 0 0 0 1 0 0 0 -1 43093.dat
+0 STEP
+0 // Reverse one motor. Each red hub faces the socket end of the opposite motor.
+1 15 -60 -60 -120 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 60 -60 120 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Join the red posts with the long white rails. Use the long pins at the motor tabs.
+1 15 -120 -60 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 120 -60 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 -110 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -110 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 110 -60 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 -60 60 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -60 -60 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Couple the two motor shafts first. Put three short shafts through each remaining set of bearings.
+1 71 -100 -60 -120 1 0 0 0 1 0 0 0 1 32073.dat
+1 71 100 -60 120 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 -130 -60 -40 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 -60 40 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 -60 120 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 -120 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 -40 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 40 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // Set the four large gears per side four pitches apart. Align the offset holes within each pair.
+1 72 -140 -60 -120 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 -60 -40 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 -60 40 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 -140 -60 120 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 -60 -120 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 -60 -40 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 -60 40 0 0 1 1 0 0 0 1 0 3648b.dat
+1 72 140 -60 120 0 0 1 1 0 0 0 1 0 3648b.dat
+0 STEP
+0 // Fill all three gaps per side with eight-tooth idlers. Check tooth phase before fitting the links.
+1 4 -130 -60 -80 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 -60 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 -130 -60 80 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 -80 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 0 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 130 -60 80 1 0 0 0 1 0 0 0 1 32062.dat
+1 72 -140 -60 -80 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 -140 -60 0 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 -140 -60 80 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 140 -60 -80 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 140 -60 0 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+1 72 140 -60 80 0 0 1 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 10928.dat
+0 STEP
+0 // Place the links outside the gears. Opposite corners have the same offset. Check both pin seats before adding legs.
+1 71 -160 -50 -70 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 -160 -70 70 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 160 -70 -90 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 160 -50 90 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 -150 -50 -110 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -150 -50 -30 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -150 -70 30 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -150 -70 110 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 -70 -130 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 -70 -50 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 -50 50 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 150 -50 130 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // Pin each black cross block to the middle of a link with both axle holes vertical.
+1 0 -180 -50 -70 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 -180 -70 70 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 180 -70 -90 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 180 -50 90 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 -170 -50 -70 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -170 -70 70 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -70 -90 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 170 -50 90 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide two grey shafts down each leg. Leave one bush above each socket.
+1 71 -180 -20 -90 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 -180 -20 -50 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 -180 -40 50 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 -180 -40 90 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 180 -40 -110 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 180 -40 -70 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 180 -20 70 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 180 -20 110 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 -180 -70 -90 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 -70 -50 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 -90 50 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 -90 90 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 -90 -110 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 -90 -70 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 -70 70 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 -70 110 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Align the red sleeves in pairs. Insert the longer black shafts from below.
+1 4 -180 30 -90 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 -180 30 -50 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 -180 10 50 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 -180 10 90 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 180 10 -110 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 180 10 -70 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 180 30 70 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 4 180 30 110 1 0 0 0 0 1 0 -1 0 6538b.dat
+1 0 -180 110 -90 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 -180 110 -50 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 -180 90 50 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 -180 90 90 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 180 90 -110 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 180 90 -70 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 180 110 70 0 -1 0 1 0 0 0 0 1 3707.dat
+1 0 180 110 110 0 -1 0 1 0 0 0 0 1 3707.dat
+0 STEP
+0 // Slide one bush onto each shaft. Leave 30 LDU (12 mm) below each bush for the rim and its retainer.
+1 71 -180 150 -90 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 150 -50 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 130 50 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -180 130 90 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 130 -110 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 130 -70 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 150 70 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 180 150 110 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Set each bare rim flat. Line up two opposite spoke holes with the two shafts. Check the proposed retention separately.
+1 71 -180 170 -70 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 -180 150 70 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 180 150 -90 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 180 170 90 1 0 0 0 0 1 0 -1 0 56908.dat
+0 STEP
+0 // Hold each rim against the grey bushes. Slide two yellow half bushes into the recess from below.
+1 14 -180 185 -90 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 -180 185 -50 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 -180 165 50 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 -180 165 90 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 180 165 -110 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 180 165 -70 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 180 185 70 1 0 0 0 0 1 0 -1 0 32123a.dat
+1 14 180 185 110 1 0 0 0 0 1 0 -1 0 32123a.dat
+0 STEP
+0 // Place a white neck rail on each side of the high motor rib. Fit blue pins through holes 1 and 3 from the rear end of each rail. Leave the middle cross hole clear and keep both plugs accessible.
+1 15 -80 -120 -180 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 -40 -120 -180 0 1 0 -1 0 0 0 0 1 32278.dat
+1 1 -60 -120 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -60 -120 -40 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Turn the two short red arms back along the neck. The uprights flank the head.
+1 4 -100 -180 -300 0 1 0 0 0 1 1 0 0 32140.dat
+1 4 -20 -180 -300 0 1 0 0 0 1 1 0 0 32140.dat
+1 0 -90 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -120 -280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -120 -300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -120 -280 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pin the outer red brackets with their tips forward and the blue axle ends inward. Centre the button. Add two bushes on each side of the front hole and one each at the rear. Lock both 8L axles with half bushes.
+1 15 -60 -160 -320 1 0 0 0 1 0 0 0 1 95648.dat
+1 4 -120 -220 -300 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 4 0 -220 -300 0 -1 0 0 0 1 -1 0 0 32140.dat
+1 1 -110 -180 -300 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 -10 -180 -300 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 71 -80 -160 -300 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -80 -160 -320 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 -160 -320 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -160 -300 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -160 -320 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -20 -160 -320 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 -60 -160 -320 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 -60 -160 -300 1 0 0 0 1 0 0 0 1 3707.dat
+1 14 -135 -160 -320 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 -135 -160 -300 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 15 -160 -320 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 15 -160 -300 0 0 1 0 1 0 -1 0 0 4265c.dat
