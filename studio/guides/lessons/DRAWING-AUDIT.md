@@ -141,7 +141,7 @@ Push a short dark grey axle from the outside through the last hole of each long 
 
 [Original page 4](enterprise/page-4.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=4) · [Four languages](_enterprise.qmd#L76) · parts 122×232, build 332×416
 
-Slide a black rim onto each rear axle. The deep side of the rim faces the middle of the robot, as in the small picture. These two rims stay without tyres. Push a long red connector onto the end of each axle, then a short red axle into the other end of each connector. The short axles point towards the middle. **Check** — The two rear rims stay bare, with the deep side towards the middle of the robot. Both short red axles point into the gap.
+Slide a black rim onto each rear axle. The deep side of the rim faces the middle of the robot, as in the small picture. These two rims stay without tyres. If a rim hits the black beam in the middle, pull the axle out a little. Hold the rim against the yellow half bush and push the axle back through it. Push a long red connector onto the end of each axle, then a short red axle into the other end of each connector. The short axles point towards the middle. **Check** — The two rear rims stay bare, with the deep side towards the middle of the robot. Both short red axles point into the gap.
 
 2 × [56145](cad/56145.png), 2 × [32062](cad/32062.png), 2 × [32034](cad/32034.png) · [Assembly](cad/enterprise-11.png) · camera `rear` · added `45 46 47 86 87 88`
 
@@ -178,7 +178,7 @@ Push a tyre onto a rim. The deep side of the rim faces out. Slide the wheel onto
 
 [Original page 5](enterprise/page-5.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=5) · [Four languages](_enterprise.qmd#L96) · parts 146×306, build 474×452
 
-Fit the second wheel on the other side in the same way. Leave a small gap so that neither tyre rubs against the robot. **Check** — Both outer half bushes retain their wheels. Check tyre clearance on both sides.
+Fit the second wheel on the other side in the same way. Leave a small gap so that neither tyre rubs against the robot. For your own programs: the wheel diameter is 43.2 mm and the track width about 97 mm. **Check** — Both outer half bushes retain their wheels. Check tyre clearance on both sides.
 
 1 × [44309](cad/44309.png), 1 × [32123a](cad/32123a.png), 1 × [56145](cad/56145.png) · [Assembly](cad/enterprise-15.png) · camera `b` · added `64 65 66`
 
@@ -186,7 +186,7 @@ Fit the second wheel on the other side in the same way. Leave a small gap so tha
 
 [Original page 6](enterprise/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=6) · [Four languages](_enterprise.qmd#L107) · parts 196×186, build 440×502
 
-Turn the robot over. Put two black pins in the outer holes on one long edge of the rectangular frame, as in the first small picture. Pull both black rails a little towards the middle until their blue pins come out of the motors. Slide the frame over the front ends of the rails. Press its two pins into the underside of the EV3 brick. Now push the rails outwards again. Their black pins go into the sides of the frame and their blue pins back into the motors. **Check** — Look underneath. Two black pins join the top bar of the 5 × 7 frame to the underside of the EV3 brick. The black pins of the rails go into the sides of the frame.
+Turn the robot over. Take the new, smaller rectangular frame. Put two black pins in the outer holes on one of its long edges, as in the first small picture. Pull both black rails a little towards the middle until their blue pins come out of the motors. Slide the frame over the front ends of the rails. Press its two pins into the underside of the EV3 brick. Now push the rails outwards again. Their black pins go into the sides of the frame and their blue pins back into the motors. **Check** — Look underneath. Two black pins join the top bar of the 5 × 7 frame to the underside of the EV3 brick. The black pins of the rails go into the sides of the frame.
 
 1 × [64179](cad/64179.png), 2 × [2780](cad/2780.png) · [Assembly](cad/enterprise-16.png) · camera `j` · added `19 22 30`
 
@@ -215,7 +215,7 @@ No new parts · [Assembly](cad/enterprise-18.png) · camera `c` · added `none`
 
 [Original page 7](enterprise/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=7) · [Four languages](_enterprise.qmd#L128) · parts 142×410, detail 176×134, build 518×442
 
-Build the touch sensor and its small L-shaped beam as in the small picture. Pin it to the bent support on the USB side. Use the fifth and sixth holes from the top. The red button faces forward and must spring back freely. **Check** — The touch button faces forward. Do not mistake the cable socket for the button.
+Build the touch sensor and its small L-shaped beam as in the small picture. Pin it to the bent support on the USB side. Use the fifth and sixth holes from the top. The red button faces forward and must spring back freely. Connect the sensor to port 1. **Check** — The touch button faces forward. Do not mistake the cable socket for the button.
 
 1 × [32140](cad/32140.png), 1 × [43093](cad/43093.png), 1 × [95648](cad/95648.png), 3 × [2780](cad/2780.png) · [Assembly](cad/enterprise-19.png) · camera `c` · added `10 14 104 105 106 107`
 
@@ -225,7 +225,7 @@ Build the touch sensor and its small L-shaped beam as in the small picture. Pin 
 
 [Original page 7](enterprise/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=7) · [Four languages](_enterprise.qmd#L133) · parts 180×338, detail 184×172, build 558×446
 
-Build the infrared sensor in the same way. Pin it to the bent support on the other side. Again use the fifth and sixth holes from the top. The dark window faces forward and stays clear. **Check** — The IR receiver sits opposite the touch sensor. Its front window is visible.
+Build the infrared sensor in the same way. Pin it to the bent support on the other side. Again use the fifth and sixth holes from the top. The dark window faces forward and stays clear. Connect the sensor to port 4. **Check** — The IR receiver sits opposite the touch sensor. Its front window is visible.
 
 1 × [32140](cad/32140.png), 1 × [43093](cad/43093.png), 1 × [95654](cad/95654.png), 3 × [2780](cad/2780.png) · [Assembly](cad/enterprise-20.png) · camera `b` · added `31 32 33 34 35 36`
 
@@ -235,7 +235,7 @@ Build the infrared sensor in the same way. Pin it to the bent support on the oth
 
 [Original page 7](enterprise/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=7) · [Four languages](_enterprise.qmd#L138) · parts 142×244, detail 134×148, build 558×442
 
-Pin the first colour sensor to the outside of the small L-shaped beam at the front, on the same side as the touch sensor. Use the two middle holes. The lens points at the floor. The colour sensor and the infrared sensor stick out further than the red button, so a flat wall does not press the button. **Check** — The first downward lens sits below the touch sensor side, as on page 7. The infrared side is still free.
+Pin the first colour sensor to the outside of the small L-shaped beam at the front, on the same side as the touch sensor. Use the two middle holes. The lens points at the floor. The colour sensor and the infrared sensor stick out further than the red button, so a flat wall does not press the button. Connect the colour sensor to port 3. **Check** — The first downward lens sits below the touch sensor side, as on page 7. The infrared side is still free.
 
 1 × [43093](cad/43093.png), 1 × [95650](cad/95650.png), 1 × [2780](cad/2780.png) · [Assembly](cad/enterprise-21.png) · camera `a` · added `117 118 119`
 
@@ -245,7 +245,7 @@ Pin the first colour sensor to the outside of the small L-shaped beam at the fro
 
 [Original page 7](enterprise/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=7) · [Four languages](_enterprise.qmd#L143) · parts 142×306, detail 148×140, build 432×534
 
-The gyro sensor is an extra part. It is not in set 31313. To use one, turn the robot over and build the mount from the small picture. The arrows on the sensor face the EV3 brick. Bring the sensor in behind the front frame. Push its two round blue ends forward into the frame bar that is farthest from the brick. Then set the robot on its wheels again. **Check** — From below, check the gyro orientation between its two red mounts. Both round blue ends enter the lower frame bar from behind. The first colour sensor is on the touch sensor side.
+The gyro sensor is an extra part. It is not in set 31313. To use one, turn the robot over and build the mount from the small picture. The arrows on the sensor face the EV3 brick. Bring the sensor in behind the front frame. Push its two round blue ends forward into the frame bar that is farthest from the brick. Then set the robot on its wheels again. Connect the sensor to port 2. **Check** — From below, check the gyro orientation between its two red mounts. Both round blue ends enter the lower frame bar from behind. The first colour sensor is on the touch sensor side.
 
 1 × [99380](cad/99380.png), 2 × [43093](cad/43093.png), 1 × [6558](cad/6558.png), 2 × [32034](cad/32034.png) · [Assembly](cad/enterprise-22.png) · camera `j` · added `110 111 112 113 114 115`
 
@@ -255,7 +255,7 @@ The gyro sensor is an extra part. It is not in set 31313. To use one, turn the r
 
 [Original page 8](enterprise/page-8.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf#page=8) · [Four languages](_enterprise.qmd#L154) · parts 196×352, detail 204×176, build 404×506
 
-For a powered attachment, fit the pins and the two red connectors to the medium motor as in the small picture. Turn the robot over. Press the two round blue ends into the bar of the front frame that is farthest from the brick. The red part that the motor turns faces the front. Then set the robot on its wheels again. The motor hangs only about 2 mm above the floor, so drive on a flat surface. **Check** — The medium motor sits between the rails. Two round blue ends enter the lower frame bar from below. The red output faces the front.
+For a powered attachment, fit the pins and the two red connectors to the medium motor as in the small picture. Turn the robot over. Press the two round blue ends into the bar of the front frame that is farthest from the brick. The red part that the motor turns faces the front. Then set the robot on its wheels again. The motor hangs only 1 to 2 mm above the floor, so drive on a flat, hard surface. Connect the medium motor to port A. **Check** — The medium motor sits between the rails. Two round blue ends enter the lower frame bar from below. The red output faces the front.
 
 2 × [42003](cad/42003.png), 4 × [43093](cad/43093.png), 1 × [99455](cad/99455.png), 2 × [2780](cad/2780.png) · [Assembly](cad/enterprise-23.png) · camera `m` · added `12 13 15 16 17 18 20 21 109`
 
@@ -295,7 +295,7 @@ Turn the motors over, so that the frame is underneath. Push the long light grey 
 
 [Original page 3](discovery/page-3.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=3) · [Four languages](_discovery.qmd#L30) · parts 234×274, detail 176×336, build 344×270
 
-Fix two black T-shaped beams to the rectangular frame with two black pins and two long blue pins, as in the small pictures. Put two more black pins in the top edge, pointing up. Push the frame sideways onto the two free pins of the white beam. The frame stands upright in front of the motors and the T-shaped beams face forward. **Check** — The front frame stands upright. Check for two black pins projecting from its top edge and for both black T beams at the bottom.
+Take the smaller rectangular frame. Fix two black T-shaped beams to it with two black pins and two long blue pins, as in the small pictures. Put two more black pins in the top edge, pointing up. Push the frame sideways onto the two free pins of the white beam. The frame stands upright in front of the motors and the T-shaped beams face forward. **Check** — The front frame stands upright. Check for two black pins projecting from its top edge and for both black T beams at the bottom.
 
 1 × [64179](cad/64179.png), 2 × [60484](cad/60484.png), 2 × [6558](cad/6558.png), 4 × [2780](cad/2780.png) · [Assembly](cad/discovery-3.png) · camera `c` · added `28 29 30 56 57 58 67 74 130`
 
@@ -332,7 +332,7 @@ Put two blue pins and one black pin into each black three-hole connector, as in 
 
 [Original page 3](discovery/page-3.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=3) · [Four languages](_discovery.qmd#L50) · parts 172×318, detail 192×266, build 346×344
 
-Build the ball caster in the order of the first three small pictures. Take the two black connectors from step 6 off again. Push their blue pins into the top of the grey connectors, as in the fourth small picture. Now push everything onto the rear of the robot together. The black pins go into the motors and the grey pins into the frame. Check that the ball rolls. **Check** — The ball sits between the red arms. Follow the axle through both arms and check that the ball is free. The grey connectors cannot slide on while the black ones are fixed, so the last detail joins them first.
+Press the steel ball firmly into the dark grey socket. Then build the ball caster in the order of the first three small pictures. Take the two black connectors from step 6 off again. Push their blue pins into the top of the grey connectors, as in the fourth small picture. Now push everything onto the rear of the robot together. The black pins go into the motors and the grey pins into the frame. Check that the ball rolls. **Check** — The ball sits between the red arms. Follow the axle through both arms and check that the ball is free. The grey connectors cannot slide on while the black ones are fixed, so the last detail joins them first.
 
 1 × [99948](cad/99948.png), 1 × [92911](cad/92911.png), 2 × [32140](cad/32140r.png), 1 × [4519](cad/4519.png), 2 × [55615](cad/55615.png), 1 × [6558](cad/6558.png) · [Assembly](cad/discovery-7.png) · camera `d` · added `107 108 109 110 111 118 119 155`
 
@@ -458,7 +458,7 @@ Turn the module back, so that the frame is on top. Push the light grey axle that
 
 [Original page 6](discovery/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=6) · [Four languages](_discovery.qmd#L132) · build 434×490
 
-Push the two black pins at the back of the module into the front frame of the robot, above the white crossbeam. At the same time the two light grey axles beside the motor slide into the holes of the black T-shaped beams. The small picture shows the back of the module. **Check** — Two black pins enter the front frame above the crossbeam and both grey axles enter the black T beams. No new parts.
+First plug a cable into the medium motor, because its socket ends up under the EV3 brick. Feed the free end of the cable through the front frame. Push the two black pins at the back of the module into the front frame of the robot, above the white crossbeam. At the same time the two light grey axles beside the motor slide into the holes of the black T-shaped beams. The small picture shows the back of the module. Lead the cable out on the USB side and connect it to port A. It must not touch the tyre. **Check** — Two black pins enter the front frame above the crossbeam and both grey axles enter the black T beams. No new parts.
 
 No new parts · [Assembly](cad/discovery-21.png) · camera `c` · added `none`
 
@@ -466,9 +466,9 @@ No new parts · [Assembly](cad/discovery-21.png) · camera `c` · added `none`
 
 ### discovery 22
 
-[Original page 6](discovery/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=6) · [Four languages](_discovery.qmd#L137) · parts 142×362, detail 146×154, build 434×472
+[Original page 6](discovery/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=6) · [Four languages](_discovery.qmd#L144) · parts 142×362, detail 146×154, build 434×472
 
-Fit the axle, the two grey connectors and the two black pins to the touch sensor, as in the small picture. Lower it into the opening of the frame on top of the motor module. Slide it forward so that the two black pins go into the front bar of the frame. The red button faces forward. **Check** — The touch sensor sits above the module. Its two black pins enter the front frame bar from behind. The red switch is at the front.
+Fit the axle, the two grey connectors and the two black pins to the touch sensor, as in the small picture. Lower it into the opening of the frame on top of the motor module. Slide it forward so that the two black pins go into the front bar of the frame. The red button faces forward. Connect the sensor to port 1. **Check** — The touch sensor sits above the module. Its two black pins enter the front frame bar from behind. The red switch is at the front.
 
 1 × [95648](cad/95648.png), 1 × [4519](cad/4519.png), 2 × [6536](cad/6536.png), 2 × [2780](cad/2780.png) · [Assembly](cad/discovery-22.png) · camera `c` · added `148 149 151 152 153 154`
 
@@ -476,9 +476,9 @@ Fit the axle, the two grey connectors and the two black pins to the touch sensor
 
 ### discovery 23
 
-[Original page 6](discovery/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=6) · [Four languages](_discovery.qmd#L142) · parts 142×306, detail 176×126, build 434×480
+[Original page 6](discovery/page-6.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=6) · [Four languages](_discovery.qmd#L149) · parts 142×306, detail 176×126, build 434×480
 
-Build the gyro sensor and its red three-hole beam as in the small picture. Push the two pins into the speaker side of the brick, near the top and next to the tall rear beam. The arrows on the sensor face up. **Check** — The gyro sits high at the rear. Compare its arrows and the red mounting beam with the original.
+Build the gyro sensor and its red three-hole beam as in the small picture. Push the two pins into the speaker side of the brick, near the top and next to the tall rear beam. The arrows on the sensor face up. Connect the sensor to port 2. **Check** — The gyro sits high at the rear. Compare its arrows and the red mounting beam with the original.
 
 1 × [99380](cad/99380.png), 1 × [32523](cad/32523r.png), 1 × [6558](cad/6558.png), 2 × [2780](cad/2780.png) · [Assembly](cad/discovery-23.png) · camera `c` · added `76 77 78 79 80`
 
@@ -486,9 +486,9 @@ Build the gyro sensor and its red three-hole beam as in the small picture. Push 
 
 ### discovery 24
 
-[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L153) · parts 178×378, detail 184×178, build 432×490
+[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L154) · parts 178×378, detail 184×178, build 432×490
 
-Build the ultrasonic sensor and its red three-hole beam as in the small picture. Push the two long blue pins into the middle of the white crossbeam from the front. Both round openings face forward. **Check** — Two circular transducers look forward below the motor module.
+Build the ultrasonic sensor and its red three-hole beam as in the small picture. Push the two long blue pins into the middle of the white crossbeam from the front. Both round openings face forward. Connect the sensor to port 4. **Check** — Two circular transducers look forward below the motor module.
 
 1 × [32523](cad/32523r.png), 1 × [4519](cad/4519.png), 2 × [6536](cad/6536.png), 2 × [6558](cad/6558.png), 1 × [95652](cad/95652.png) · [Assembly](cad/discovery-24.png) · camera `c` · added `60 61 62 63 64 65 66`
 
@@ -496,9 +496,9 @@ Build the ultrasonic sensor and its red three-hole beam as in the small picture.
 
 ### discovery 25
 
-[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L158) · parts 140×370, detail 144×182, build 434×508
+[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L159) · parts 140×370, detail 144×182, build 434×508
 
-Build the first colour sensor and its holder as in the small picture. Push the two long blue pins into the end of the white crossbeam on the same side as the gyro sensor. Use the end hole and the third hole. The lens points at the floor. **Check** — The first colour sensor hangs from the gyro side of the crossbeam with its lens down.
+Build the first colour sensor and its holder as in the small picture. Push the two long blue pins into the end of the white crossbeam on the same side as the gyro sensor. Use the end hole and the third hole. The lens points at the floor. Connect the sensor to port 3. **Check** — The first colour sensor hangs from the gyro side of the crossbeam with its lens down.
 
 1 × [32523](cad/32523.png), 1 × [95650](cad/95650.png), 2 × [42003](cad/42003d.png), 1 × [4519](cad/4519.png), 2 × [6558](cad/6558.png) · [Assembly](cad/discovery-25.png) · camera `c` · added `141 142 143 144 145 146 147`
 
@@ -506,7 +506,7 @@ Build the first colour sensor and its holder as in the small picture. Push the t
 
 ### discovery 26
 
-[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L163) · parts 142×370, detail 144×182, build 462×508
+[Original page 7](discovery/page-7.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=7) · [Four languages](_discovery.qmd#L164) · parts 142×370, detail 144×182, build 462×508
 
 The version with two colour sensors needs one extra sensor. Build it like the first one and push it into the other end of the white crossbeam. Again use the end hole and the third hole. In Brick Studio, connect this sensor to port 1 and the one on the gyro side to port 3. The touch sensor is then not connected. **Check** — The second downward lens is at the same height on the opposite end. Check the dual sensor wiring.
 
@@ -516,9 +516,9 @@ The version with two colour sensors needs one extra sensor. Build it like the fi
 
 ### discovery 27
 
-[Original page 8](discovery/page-8.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=8) · [Four languages](_discovery.qmd#L174) · detail 538×578, build 482×562
+[Original page 8](discovery/page-8.png) · [PDF](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf#page=8) · [Four languages](_discovery.qmd#L175) · detail 538×578, build 482×562
 
-Compare your robot with both pictures, from above and from below. You need no new parts. Seen from behind, connect the left large motor to port B and the right one to port C. Turn both wheels by hand. They must not touch the white crossbeam or the sensors. Check that the sensors do not touch the floor and that the ball at the rear rolls. **Check** — Compare the front and underside, including the rear ball and clearance under the two lenses. No new parts.
+Compare your robot with both pictures, from above and from below. The pictures show the version with two colour sensors. You need no new parts. Seen from behind, connect the left large motor to port B and the right one to port C. Turn both wheels by hand. They must not touch the white crossbeam or the sensors. If a tyre rubs, pull the sensor or the crossbeam forward a little on its blue pins. Check that the sensors do not touch the floor and that the ball at the rear rolls. For your own programs: the wheel diameter is 56 mm and the track width about 118 mm. **Check** — Compare the front and underside, including the rear ball and clearance under the two lenses. No new parts.
 
 No new parts · [Assembly](cad/discovery-27.png) · camera `a` · added `none`
 

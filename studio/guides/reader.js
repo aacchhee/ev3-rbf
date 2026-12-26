@@ -119,7 +119,9 @@ function partTray(inventory,folder='cad',type='.png') {
   list.className='inventory';
   for (const entry of inventory.split(' ')) {
     const [id,count='1']=entry.split(':');
-    const part=id.startsWith('933c01_')?t('plug'):folder==='cad'?id.split('_')[0].replace(/[gwrd]$/,''):id.split('-')[0];
+    const number=folder==='cad'?id.split('_')[0].replace(/[gwrd]$/,''):id.split('-')[0];
+    // A cable is chosen by its length, not by its part number.
+    const part=id.startsWith('933c01_')?t('plug'):{55804:'20 cm',11145:'25 cm',11146:'35 cm',11147:'50 cm'}[number]||number;
     const item=node('span','');
     item.append(art('illustrations/'+folder+'/'+id+type),node('strong',count+'× '),node('small',part));
     list.append(item);
