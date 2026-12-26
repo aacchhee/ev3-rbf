@@ -1,0 +1,91 @@
+0 Chronos · 978
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/978-chronos-lego-mindstorms-ev3-clock-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Stand both motors on their socket ends. Face the red hubs together. Keep five modules clear between the inner faces.
+1 15 0 0 -80 0 1 0 0 0 -1 -1 0 0 95658.dat
+1 15 0 0 80 0 1 0 0 0 -1 -1 0 0 95658.dat
+0 STEP
+0 // Work on the loose motors. Press the short ends of two blue pins into each inner red disc. Use left and right holes in front, top and bottom at the back. Fit a red 3L spacer on each pair.
+1 1 -20 0 -40 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 20 0 -40 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 0 -20 40 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 1 0 20 40 0 1 0 0 0 -1 -1 0 0 6558.dat
+1 4 0 0 -40 0 0 1 1 0 0 0 1 0 32523.dat
+1 4 0 0 40 1 0 0 0 0 1 0 -1 0 32523.dat
+0 STEP
+0 // Point the 5L hand right on the front spacer. Point the 7L hand up on the rear spacer. Press holes 1 and 3 from the short tail onto both pins. Keep both spacers in place to clear the motor cases.
+1 71 20 0 -20 0 0 1 1 0 0 0 1 0 32316.dat
+1 71 0 -40 20 1 0 0 0 0 1 0 -1 0 32524.dat
+0 STEP
+0 // Put a grey bush on one end of each 6L axle. Insert each axle from outside through its hub, spacer and hand hole 2. Seat the bush against the red disc. The inner axle tips are flush with the hands, one module apart.
+1 0 0 0 -70 0 1 0 0 0 1 1 0 0 3706.dat
+1 0 0 0 70 0 1 0 0 0 1 1 0 0 3706.dat
+1 71 0 0 -120 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 0 120 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // On the table arrange four double bends in a square. From the top left the longer legs run right, down, left and up. Leave three empty positions in each gap.
+1 15 -160 -160 0 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 160 -160 0 -1 0 0 0 0 -1 0 -1 0 32009.dat
+1 15 160 160 0 0 0 1 -1 0 0 0 -1 0 32009.dat
+1 15 -160 160 0 1 0 0 0 0 1 0 -1 0 32009.dat
+0 STEP
+0 // Lay a thin black 5L link over each gap. Match the end crosses. The three round holes in each link stay empty.
+1 0 40 -160 -15 0 0 1 1 0 0 0 1 0 11478.dat
+1 0 -40 160 -15 0 0 1 1 0 0 0 1 0 11478.dat
+1 0 160 40 -15 1 0 0 0 0 1 0 -1 0 11478.dat
+1 0 -160 -40 -15 1 0 0 0 0 1 0 -1 0 11478.dat
+0 STEP
+0 // Insert seven red axles from the front, flush at the back. Save the cross on the centreline directly below the hubs for the long black shaft.
+1 4 0 -160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 80 -160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -80 160 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 160 0 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 160 80 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -160 -80 -10 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 -160 0 -10 0 1 0 0 0 1 1 0 0 32062.dat
+0 STEP
+0 // Thread the 12L shaft through the lower cross. Inside the front fork fit a full bush then a half bush against the black link. Use two full bushes behind the dial. Slide on the motors by the middle fork crosses. Cap both outer ends with yellow half bushes.
+1 0 0 160 0 0 1 0 0 0 1 1 0 0 3708.dat
+1 71 0 160 -40 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 160 20 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 160 40 1 0 0 0 1 0 0 0 1 3713.dat
+1 14 0 160 -115 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 0 160 -25 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 0 160 115 1 0 0 0 1 0 0 0 1 32123a.dat
+0 STEP
+0 // Turn the assembly over. In each row of three holes below a motor use the middle hole. Keep both socket openings clear.
+1 0 -100 210 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 210 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 210 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 210 80 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Span both motors with two upright 5 × 11 frames. Seat the two outer pins of each row through the frame edges, one hole in from each end. Leave the motor casings between the frames.
+1 71 -100 260 0 0 -1 0 1 0 0 0 0 1 64178.dat
+1 71 -20 260 0 0 -1 0 1 0 0 0 0 1 64178.dat
+0 STEP
+0 // Mirror the four upper pin positions underneath. Press on two white feet by holes 1 and 5 from the left. Both feet extend to the right.
+1 0 -100 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 40 320 -80 0 0 1 0 1 0 -1 0 0 32278.dat
+1 15 40 320 80 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Join the feet with two grey 13L rails. Use holes 9 and 14 on the feet and hole 3 from each end of both rails.
+1 0 60 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 160 310 -80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 160 310 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 60 300 0 1 0 0 0 1 0 0 0 1 41239.dat
+1 71 160 300 0 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Fit upright pins at the four rail tips. Check the dial clears the future screen. Leave the space beside the hands empty.
+1 0 60 290 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 160 290 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 290 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 160 290 120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Lower the EV3 with inputs 1–4 forward. Use the outer left and middle right underside holes at each end. Sight along the two hand planes. Leave power off.
+1 15 120 200 0 1 0 0 0 1 0 0 0 1 95646.dat
