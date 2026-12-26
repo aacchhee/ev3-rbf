@@ -5,11 +5,11 @@
 author:
   colour: green
   text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
-  models: [cor3, droidbot-jr, homi3, nxt-driving-base, simple-sugo, sambot, quadcopter, seesaw, porter, im-possible-too]
+  models: [cor3, homi3, simple-sugo, quadcopter, porter]
 redrawn:
   colour: green
   text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
-  models: [enterprise, discovery]
+  models: []
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
@@ -18,6 +18,10 @@ steps:
   colour: yellow
   text: ["The author shared a 3D model. The building steps are ours.", "Forfatteren har delt en 3D-modell. Byggetrinnene er våre.", "Автор опубликовал 3D-модель. Шаги сборки составили мы.", "Der Autor hat ein 3D-Modell veröffentlicht. Die Bauschritte sind von uns."]
   models: [track3r, endeavour, compact-bot, cyberbot, nxtbot, nxt-camp-bot, four-wheel-sumo, triple-torque, flipper-sumo]
+drawn:
+  colour: yellow
+  text: ["There is an author's guide. Our own drawings of it still need a second check.", "Det finnes en veiledning fra forfatteren. Tegningene våre av den må kontrolleres en gang til.", "Есть инструкция автора. Наши рисунки к ней ещё нужно проверить второй раз.", "Es gibt eine Anleitung des Autors. Unsere Zeichnungen dazu brauchen noch eine zweite Prüfung."]
+  models: [droidbot-jr, nxt-driving-base, sambot, seesaw, im-possible-too, enterprise, discovery]
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
