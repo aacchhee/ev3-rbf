@@ -1,0 +1,820 @@
+[
+  {
+    "first": 1,
+    "last": 1,
+    "source": "105",
+    "text": [
+      "Set down the 48 × 48 baseplate. The two long tracks will run away from you."
+    ],
+    "images": [
+      "steps/01.png"
+    ]
+  },
+  {
+    "first": 2,
+    "last": 17,
+    "source": "132-147",
+    "text": [
+      "Set two pairs of dark support strips along the edges. Keep the centre clear."
+    ],
+    "images": [
+      "steps/02.png"
+    ]
+  },
+  {
+    "first": 18,
+    "last": 45,
+    "source": "1-26 106 131",
+    "text": [
+      "Build four loose white rails in two staggered courses. Match the ends to the base but keep the rails off it until step 7."
+    ],
+    "images": [
+      "steps/03.png",
+      "steps/03-detail.png",
+      "steps/03-loose.png"
+    ]
+  },
+  {
+    "first": 46,
+    "last": 83,
+    "source": "27-58 65-68 77-78",
+    "text": [
+      "Press the black pins into the loose rails from the channel side. Match the gaps to the top view."
+    ],
+    "images": [
+      "steps/04.png",
+      "steps/04-detail.png",
+      "steps/04-loose.png"
+    ]
+  },
+  {
+    "first": 84,
+    "last": 99,
+    "source": "59-64 69-76 79-80",
+    "text": [
+      "Fit the long beams and their short splices to the pins. Work on one rail at a time."
+    ],
+    "images": [
+      "steps/05.png",
+      "steps/05-loose.png"
+    ]
+  },
+  {
+    "first": 100,
+    "last": 118,
+    "source": "148-155 159 161-170",
+    "text": [
+      "On each inner rail, insert the long ends of the blue pins from the paper side. The short ends point towards the centre of the base."
+    ],
+    "images": [
+      "steps/06.png",
+      "steps/06-detail.png",
+      "steps/06-loose.png"
+    ]
+  },
+  {
+    "first": 119,
+    "last": 126,
+    "source": "156-158 160 171-174",
+    "text": [
+      "Press the two 9L and two 15L beams onto each inner rail. Seat all four rails on the dark strips, keeping each channel clear."
+    ],
+    "images": [
+      "steps/07.png"
+    ]
+  },
+  {
+    "first": 127,
+    "last": 174,
+    "source": "81-104 107-130",
+    "text": [
+      "Press twelve rack sections onto each of the four rows. Match the tooth spacing at every seam."
+    ],
+    "images": [
+      "steps/08.png"
+    ]
+  },
+  {
+    "first": 175,
+    "last": 186,
+    "source": "259-270",
+    "text": [
+      "Build one loose paper support. Link the blocks with grey axles, fit the thin cheeks and pin the bricks together. Keep the feet off the base until step 16."
+    ],
+    "images": [
+      "steps/09.png",
+      "steps/09-detail.png",
+      "steps/09-loose.png"
+    ]
+  },
+  {
+    "first": 187,
+    "last": 222,
+    "source": "271-282 343-366",
+    "text": [
+      "Make three more supports for the outer corners. Align their upper holes across the bed."
+    ],
+    "images": [
+      "steps/10.png",
+      "steps/10-loose.png"
+    ]
+  },
+  {
+    "first": 223,
+    "last": 258,
+    "source": "283-318",
+    "text": [
+      "Make three inner feet for the first row. Keep each brick pair level."
+    ],
+    "images": [
+      "steps/11.png",
+      "steps/11-loose.png"
+    ]
+  },
+  {
+    "first": 259,
+    "last": 318,
+    "source": "393-404 319-342 367-390",
+    "text": [
+      "Add five more supports. Check that the two inner rows each have four feet."
+    ],
+    "images": [
+      "steps/12.png",
+      "steps/12-loose.png"
+    ]
+  },
+  {
+    "first": 319,
+    "last": 348,
+    "source": "175-188 203-210 251-258",
+    "text": [
+      "Lay out the four sides of the paper frame. Pin a 13L beam between each pair of 11L beams. Fit the four outer feet to the 11L beams and keep the corners loose."
+    ],
+    "images": [
+      "steps/13.png",
+      "steps/13-detail.png",
+      "steps/13-loose.png"
+    ]
+  },
+  {
+    "first": 349,
+    "last": 362,
+    "source": "189-202",
+    "text": [
+      "Use the middle 15L beams to connect the long sides. Insert the black pins before pressing the overlapping beams together. Leave the corner connectors free."
+    ],
+    "images": [
+      "steps/14.png",
+      "steps/14-detail.png",
+      "steps/14-loose.png"
+    ]
+  },
+  {
+    "first": 363,
+    "last": 380,
+    "source": "211-214 216-219 227-236",
+    "text": [
+      "Make two separate centre strips. Fit four black pins to each overlap before closing it. Point the four end connectors towards the short sides of the frame."
+    ],
+    "images": [
+      "steps/15.png",
+      "steps/15-detail.png",
+      "steps/15-loose.png"
+    ]
+  },
+  {
+    "first": 381,
+    "last": 404,
+    "source": "391-392 215 220-226 237-250",
+    "text": [
+      "Fit the eight inner feet to the four 9L crosspieces. Connect these to the centre strips and long sides before closing the ends. Lower the bed onto the base and press at all twelve feet."
+    ],
+    "images": [
+      "steps/16.png",
+      "steps/16-detail.png",
+      "steps/16-loose.png"
+    ]
+  },
+  {
+    "first": 405,
+    "last": 429,
+    "source": "477-486 492-500 515-518 698-699",
+    "text": [
+      "Assemble the first upright around the 11L beam. Trap the grey L beam between the white brackets with a long pin. Mount the two perforated bricks studs down and fit the dark runners."
+    ],
+    "images": [
+      "steps/17.png",
+      "steps/17-detail.png",
+      "steps/17-loose.png"
+    ]
+  },
+  {
+    "first": 430,
+    "last": 438,
+    "source": "506-508 521-522 757-760",
+    "text": [
+      "Pass the 6L axle through the central beam. Fit a bush and a gear on each side. On the longer end, add the two wheels with tyres outside the gear."
+    ],
+    "images": [
+      "steps/18.png",
+      "steps/18-detail.png",
+      "steps/18-loose.png"
+    ]
+  },
+  {
+    "first": 439,
+    "last": 446,
+    "source": "509-514 519-520",
+    "text": [
+      "Pin the 13L beams to the upright and complete both runners with the short tiles."
+    ],
+    "images": [
+      "steps/19.png",
+      "steps/19-loose.png"
+    ]
+  },
+  {
+    "first": 447,
+    "last": 463,
+    "source": "523-539",
+    "text": [
+      "Fit the block and axle pins. Keep the 13L side beams loose until you have placed all four H beams in step 21."
+    ],
+    "images": [
+      "steps/20.png",
+      "steps/20-detail.png",
+      "steps/20-loose.png"
+    ]
+  },
+  {
+    "first": 464,
+    "last": 483,
+    "source": "540-548 622-625 700 429-430 419-420 633-634",
+    "text": [
+      "Prefit the long pin, four H beams and top 9L crosspiece. Slide the dark bricks between the H arms above the white brick and plate pairs. Push the two grey corner blocks into the H beams and fit their outward black pins. Close the sides."
+    ],
+    "images": [
+      "steps/21.png"
+    ]
+  },
+  {
+    "first": 484,
+    "last": 508,
+    "source": "549-558 564-572 587-590 697 701",
+    "text": [
+      "Build the other foot around its 11L beam and grey L beam. Fit the long pins between the white brackets before closing the sides. Face the brick studs down."
+    ],
+    "images": [
+      "steps/22.png",
+      "steps/22-detail.png"
+    ]
+  },
+  {
+    "first": 509,
+    "last": 517,
+    "source": "578-580 593-594 753-756",
+    "text": [
+      "Slide the second 6L axle through its beam. Add a bush and a gear on each side. Fit both wheels with tyres on the longer end, facing the first foot."
+    ],
+    "images": [
+      "steps/23.png",
+      "steps/23-detail.png",
+      "steps/23-loose.png"
+    ]
+  },
+  {
+    "first": 518,
+    "last": 525,
+    "source": "581-586 591-592",
+    "text": [
+      "Pin the 13L beams to the second upright and complete the runners with the short tiles."
+    ],
+    "images": [
+      "steps/24.png",
+      "steps/24-loose.png"
+    ]
+  },
+  {
+    "first": 526,
+    "last": 541,
+    "source": "595-610",
+    "text": [
+      "Position the upper block and axle pins. Keep the side beams loose until the remaining H beams are in place."
+    ],
+    "images": [
+      "steps/25.png",
+      "steps/25-detail.png",
+      "steps/25-loose.png"
+    ]
+  },
+  {
+    "first": 542,
+    "last": 563,
+    "source": "611-621 626-627 702 749 751 415 418 405-406 631-632",
+    "text": [
+      "On the controller side, fit the long pin and the two black pins before closing the H beams around the top 9L beam. Slide in the dark bricks over the white bricks and plates. Press in the grey corner blocks and their outward black pins."
+    ],
+    "images": [
+      "steps/26.png"
+    ]
+  },
+  {
+    "first": 564,
+    "last": 579,
+    "source": "407-414 416-417 447-452",
+    "text": [
+      "Build two loose rails on the bench. Start at the controller end. Leave the end recesses open for the grey corner blocks already on the uprights."
+    ],
+    "images": [
+      "steps/27.png",
+      "steps/27-loose.png"
+    ]
+  },
+  {
+    "first": 580,
+    "last": 603,
+    "source": "421-428 431-446",
+    "text": [
+      "Complete the parallel rails, staggering the brick joints across the centre."
+    ],
+    "images": [
+      "steps/28.png",
+      "steps/28-loose.png"
+    ]
+  },
+  {
+    "first": 604,
+    "last": 627,
+    "source": "453-476",
+    "text": [
+      "Fit twelve short racks in each row. Check both runs for a continuous pitch."
+    ],
+    "images": [
+      "steps/29.png"
+    ]
+  },
+  {
+    "first": 628,
+    "last": 646,
+    "source": "635-653",
+    "text": [
+      "Insert the connecting pins along the bridge before fitting the reinforcing beams."
+    ],
+    "images": [
+      "steps/30.png",
+      "steps/30-detail.png",
+      "steps/30-loose.png"
+    ]
+  },
+  {
+    "first": 647,
+    "last": 666,
+    "source": "654-664 667-670 673-677",
+    "text": [
+      "Pin the inner reinforcement and the short end brace to each rail as shown. Add the central outer beams. Keep both rails off the uprights until step 60. Leave the four outer 15L end beams aside."
+    ],
+    "images": [
+      "steps/31.png",
+      "steps/31-loose.png"
+    ]
+  },
+  {
+    "first": 667,
+    "last": 691,
+    "source": "723-727 487-491 501-505 559-563 573-577",
+    "text": [
+      "Keep both feet off the bed. Slide each pair of wheels with tyres in from the side under a white 13L beam. Keep the wheel centres 4.8 mm below the axle hole, then lift the pair 4.8 mm beside the grey centre beam. Never push the wheels up through the runners. Thread the yellow axles through them. Add the four 20-tooth gears outside the pairs. Use 9L at the controller end and 11L opposite. Join both to the 32L axle with the red sleeves."
+    ],
+    "images": [
+      "steps/32.png",
+      "steps/32-detail.png",
+      "steps/32-9L.png",
+      "steps/32-11L.png",
+      "steps/32-loose.png"
+    ]
+  },
+  {
+    "first": 692,
+    "last": 702,
+    "source": "628-629 678-683 685-687",
+    "text": [
+      "Fit the 36-tooth gear to the 9L shaft. Slide two bushes and the 12-tooth gear onto the 8L axle. Mesh the gears and seat the inner end of the 8L axle. Fit the white L support over both axles last."
+    ],
+    "images": [
+      "steps/33.png",
+      "steps/33-detail.png",
+      "steps/33-drive.png",
+      "steps/33-loose.png"
+    ]
+  },
+  {
+    "first": 703,
+    "last": 712,
+    "source": "688-696 684",
+    "text": [
+      "Connect the lead to B. On the bench, push the long blue pins through the dark 5L brace into motor B. Add the two black pins at its ends. Press the white 11L beam onto all four pins. Fit the braced motor over the exposed 8L axle and onto the upright. Keep the lead clear of the gears."
+    ],
+    "images": [
+      "steps/34.png",
+      "steps/34-detail.png",
+      "steps/34-motor.png",
+      "steps/34-loose.png"
+    ]
+  },
+  {
+    "first": 713,
+    "last": 732,
+    "source": "703-722",
+    "text": [
+      "Mirror steps 33 and 34 at the 11L end. Fit the 36-tooth gear to the 11L axle. Mesh the 12-tooth gear on the second 8L axle with both bushes inside. Fit the outer L support. Connect A and attach both braces and four pins on the bench. Slide the motor onto the 8L axle."
+    ],
+    "images": [
+      "steps/35.png",
+      "steps/35-detail.png",
+      "steps/35-drive.png",
+      "steps/35-motor.png",
+      "steps/35-loose.png"
+    ]
+  },
+  {
+    "first": 733,
+    "last": 736,
+    "source": "761 772 1130-1131",
+    "text": [
+      "Before mounting C and D, plug their leads into the motors only. Leave the EV3 unpowered and all four motor leads unplugged at the EV3. On D only, insert the red 2L axle halfway. Slide the tan 12-tooth bevel gear onto it, teeth away from the motor. Leave a thin gap of about 0.6 mm at the motor face. This inferred repair uses two HSS parts missing from the complete file."
+    ],
+    "images": [
+      "steps/36.png",
+      "steps/36-detail.png",
+      "steps/36-bevel.png",
+      "steps/36-loose.png"
+    ]
+  },
+  {
+    "first": 737,
+    "last": 772,
+    "source": "787-802 804-811 818 876-879 979 851 862-864 849-850",
+    "text": [
+      "Clamp one grey block between the two 15L beams. Fit the middle 3L beam and long pins between the 13L beams. Insert the black pin through the eye of the transverse pin. Join the other grey blocks with a black pin. Close the beams with all three bearing holes aligned. Keep the motors separate."
+    ],
+    "images": [
+      "steps/37.png",
+      "steps/37-detail.png",
+      "steps/37-centre.png",
+      "steps/37-loose.png"
+    ]
+  },
+  {
+    "first": 773,
+    "last": 794,
+    "source": "786 812-817 820-830 902-903 975-976",
+    "text": [
+      "Build the left frame on the bench, looking from the pen side. Fit the pins before closing the pairs of beams. Leave the four inner tips at the top exposed. They will enter the swinging L beam at step 58."
+    ],
+    "images": [
+      "steps/38.png",
+      "steps/38-loose.png"
+    ]
+  },
+  {
+    "first": 795,
+    "last": 816,
+    "source": "831-848 907-908 1014-1015",
+    "text": [
+      "Make the right frame on the bench. Fit both blue pins to the 7L beam before closing the pair. Include the upper L beam on this side. Leave its two rear holes free for the red and black pins at step 58."
+    ],
+    "images": [
+      "steps/39.png",
+      "steps/39-loose.png"
+    ]
+  },
+  {
+    "first": 817,
+    "last": 835,
+    "source": "882-883 888-891 899 911-914 938 980-984 803 1129",
+    "text": [
+      "1. Fit the two T beams to D with the short ends of four blue pins towards the motor. Press holes 5 and 7 of the front 11L crossbeam onto the exposed ends. 2. Trap the two long pins between the short angle and the corner block as shown. Add the axle pin. Press this unit onto the upper L beam of the centre frame from the right. Push the frame straight back so the two corner pins enter D. 3. From the pen side, feed the 11L axle through the first grey block. Add the black 12-tooth gear, pass both remaining blocks, add two bushes and enter the first T. Mesh the tan 20-tooth gear with the bevel on D, add two bushes and enter the last T."
+    ],
+    "images": [
+      "steps/40-cross.png",
+      "steps/40-corner.png",
+      "steps/40-frame.png",
+      "steps/40.png",
+      "steps/40-detail.png",
+      "steps/40-shaft.png",
+      "steps/40-loose.png"
+    ]
+  },
+  {
+    "first": 836,
+    "last": 856,
+    "source": "773-774 892-895 897 916 987-993 996-997 885-886 917-918",
+    "text": [
+      "Build the gearbox separately from D. Steps 41 and 42 show C and its upper L brackets seated for orientation only. Keep C loose above the box and both brackets open until step 43. Point the short blue pin ends towards C. Prefit the two black pins to the rear lower L bracket. Leave both lower brackets off."
+    ],
+    "images": [
+      "steps/41.png",
+      "steps/41-detail.png",
+      "steps/41-loose.png"
+    ]
+  },
+  {
+    "first": 857,
+    "last": 858,
+    "source": "870 880",
+    "text": [
+      "Slide the 24-tooth gear in through the open end of the gearbox. Keep C loose and each upper bracket one stud (8 mm) out from its shown position. From the front, thread the first 16L axle through the bracket, thin beam, gear and opposite pair. Leave about 14 mm projecting at the front, or 22 mm once closed. Fit the wheels at step 48."
+    ],
+    "images": [
+      "steps/42.png",
+      "steps/42-detail.png",
+      "steps/42-loose.png"
+    ]
+  },
+  {
+    "first": 859,
+    "last": 868,
+    "source": "881 977-978 1010-1011 900 956-957 1001 1012",
+    "text": [
+      "1. Drop one bush into the top recess of the gearbox. Position C on the bush, then press both upper brackets in. The blue pins would block C from above if closed first. 2. Slide the worm through a side window. From below, thread the 11L axle through the worm and bush and push it home into C. 3. Below the box, add two bushes, the grey bearing and the 28-tooth gear in that order. Pin both 9L beams to the bearing before closing the lower brackets. Keep this drive separate from D."
+    ],
+    "images": [
+      "steps/43.png",
+      "steps/43-detail.png",
+      "steps/43-stack.png",
+      "steps/43-loose.png"
+    ]
+  },
+  {
+    "first": 869,
+    "last": 882,
+    "source": "775-777 884 887 896 898 919-920 922-926",
+    "text": [
+      "Fit the last two long pins to C. At the opposite end, fit the four long pins to the angles with the white block between them. Leave the brackets open for the two alternating-hole beams and the inner bush."
+    ],
+    "images": [
+      "steps/44.png",
+      "steps/44-loose.png"
+    ]
+  },
+  {
+    "first": 883,
+    "last": 894,
+    "source": "782-785 965-972",
+    "text": [
+      "Join the alternating-hole beams on the bench. Insert the three short axle ends into the opposing bushes. Fit the pair between the brackets, then pin the lower angles to the free ends of the 9L beams from step 43."
+    ],
+    "images": [
+      "steps/45.png",
+      "steps/45-detail.png",
+      "steps/45-loose.png"
+    ]
+  },
+  {
+    "first": 895,
+    "last": 907,
+    "source": "762-766 865-869 962-964",
+    "text": [
+      "Feed the second 16L axle through the supports, trapping the bush between the two beams. Fit two wheels with tyres and a gear at each end, then the rear bush. Let the tip project just 6.2 mm past the front gear. Hold the wheels in place while sliding the axle."
+    ],
+    "images": [
+      "steps/46.png",
+      "steps/46-detail.png",
+      "steps/46-loose.png"
+    ]
+  },
+  {
+    "first": 908,
+    "last": 919,
+    "source": "852-861 998-999",
+    "text": [
+      "Work on the two loose sides. Feed the blue pin through the transverse eye and the smooth pin through the lower hole in the grey block, long ends towards the pens. Fit the 5L beam over both long ends. Put the roller on the smooth tip. Press each pair of blocks into its side from outside. Keep the top bearing hole clear."
+    ],
+    "images": [
+      "steps/47-eyes.png",
+      "steps/47-holes.png",
+      "steps/47.png",
+      "steps/47-detail.png",
+      "steps/47-loose.png"
+    ]
+  },
+  {
+    "first": 920,
+    "last": 938,
+    "source": "767-771 871-875 1002-1009 921",
+    "text": [
+      "1. Fit the wheels with tyres and the gears on C as in step 46. Leave both 16L tips projecting 6.2 mm beyond the front gears. Mount all four guide rollers on their smooth pins. 2. Bring the drive assembly straight in from behind D. Guide both tips into the second holes from the ends of the 13L beam and the upper pins into the front 11L crossbeam. Keep the tips recessed about 2 mm inside the 13L beam until step 58. Press the other 11L crossbeam onto the rear pins."
+    ],
+    "images": [
+      "steps/48-wheels.png",
+      "steps/48-dock.png",
+      "steps/48-depth.png",
+      "steps/48.png",
+      "steps/48-loose.png"
+    ]
+  },
+  {
+    "first": 939,
+    "last": 955,
+    "source": "819 909-910 915 927-937 939-940",
+    "text": [
+      "1. Put the long end of the blue pin through the front corner block of C. Fit the L beam to the short end and add the black pin. Swing the L beam 60° up from horizontal. Push the corner pins straight into C from the front. Keep the L raised. 2. Prepare the two rear corners and press them in from behind. 3. Push the red pin through the 11L rail with the bush inward. Fit the black pin beside it. Pin the rear angle to the rail. Press the rail onto the two right corners from outside. Leave the red and black tips free."
+    ],
+    "images": [
+      "steps/49-hinge.png",
+      "steps/49-corners.png",
+      "steps/49-stopper.png",
+      "steps/49-rail.png",
+      "steps/49.png",
+      "steps/49-loose.png"
+    ]
+  },
+  {
+    "first": 956,
+    "last": 978,
+    "source": "778-781 941-955 958-961",
+    "text": [
+      "Fit each roller and smooth pin to its grey block. Join the blocks with the inner 9L beam. Slide each upper bearing over its 16L axle from behind. Keep the axles recessed at the front. With the blue pins in the short beams, press the outer 11L beams and short beams onto the sides."
+    ],
+    "images": [
+      "steps/50-blocks.png",
+      "steps/50-rear.png",
+      "steps/50.png",
+      "steps/50-detail.png",
+      "steps/50-loose.png"
+    ]
+  },
+  {
+    "first": 979,
+    "last": 987,
+    "source": "973-974 986 901 904-906 1013 1016",
+    "text": [
+      "Fit the two 7L braces and the rear 9L top beam on the central unit. Keep the front top beam off. On each separate side frame press the 7L, 11L and top 15L beams onto their pins from outside. Leave both frames off the centre."
+    ],
+    "images": [
+      "steps/51-wings.png",
+      "steps/51.png",
+      "steps/51-detail.png",
+      "steps/51-loose.png"
+    ]
+  },
+  {
+    "first": 988,
+    "last": 1007,
+    "source": "1031-1042 1046-1047 1050 1044 1051 1053 1056 1060",
+    "text": [
+      "Start with the outer perforated brick. Insert all three 4L axles from its inner face with the stops flush inside. Fit the black pins for the rack before closing the brick pair. Stagger the plates as shown."
+    ],
+    "images": [
+      "steps/52.png",
+      "steps/52-stops.png",
+      "steps/52-loose.png"
+    ]
+  },
+  {
+    "first": 1008,
+    "last": 1026,
+    "source": "1017-1030 1043 1045 1048-1049 1052",
+    "text": [
+      "Add the sloped seats and four pairs of ball ends to the first slide. Turn it to see the back. Insert the pins from the sides, counting holes from the top. From the outer side, fit two black pins in holes 5 and 11. From the rack side, fit a black pin in hole 13 and the long end of the blue pin in hole 15. Press the grey 3L beam onto these last two pins."
+    ],
+    "images": [
+      "steps/53.png",
+      "steps/53-detail.png",
+      "steps/53-loose.png"
+    ]
+  },
+  {
+    "first": 1027,
+    "last": 1036,
+    "source": "1054-1055 1057-1059 1061-1065",
+    "text": [
+      "From the outside, slide the guide beams, bushes and angle connectors onto the three exposed axles. Keep the three vertical holes aligned."
+    ],
+    "images": [
+      "steps/54.png",
+      "steps/54-detail.png",
+      "steps/54-loose.png"
+    ]
+  },
+  {
+    "first": 1037,
+    "last": 1056,
+    "source": "1095-1106 1109-1113 1068 1071 1075",
+    "text": [
+      "Mirror step 52. Before joining the bricks, insert the three 4L stop axles from inside the outer brick. From the same face, insert the short ends of both blue pins in holes 9 and 15 from the top. Slide the inner brick onto the long ends. From the rack side, fit the black pin in hole 3. Face the rack teeth towards the selector."
+    ],
+    "images": [
+      "steps/55.png",
+      "steps/55-stops.png",
+      "steps/55-loose.png"
+    ]
+  },
+  {
+    "first": 1057,
+    "last": 1072,
+    "source": "1081-1094 1107-1108",
+    "text": [
+      "Fit the second set of pen seats and band anchors. Turn the back towards you. Insert the black pin sideways from the rack side into hole 13 from the top. Press the grey 3L beam onto this pin and the lower blue pin from step 55."
+    ],
+    "images": [
+      "steps/56.png",
+      "steps/56-detail.png",
+      "steps/56-loose.png"
+    ]
+  },
+  {
+    "first": 1073,
+    "last": 1084,
+    "source": "1066-1067 1069-1070 1072-1074 1076-1080",
+    "text": [
+      "Slide the second guide, bushes and connectors onto the three axles from outside. Check that the racks face the central gear and all six stops sit flush."
+    ],
+    "images": [
+      "steps/57.png",
+      "steps/57-detail.png",
+      "steps/57-loose.png"
+    ]
+  },
+  {
+    "first": 1085,
+    "last": 1092,
+    "source": "985 1000 1115-1120",
+    "text": [
+      "1. Hold the L beam at C up 60°. Slide both pen holders in from opposite sides and mesh the racks. Swing the L beam down to horizontal. 2. With both shaft tips still recessed, press the side frames straight in. Align the four pins at C with the L beam and the right L beam with the red and black pins. 3. Hold the gears and wheels still. Push each 16L axle from the rear 8 mm towards the pens into its grey bearing. 4. Lift the 11L beam from below in the one-stud gap between the blue pin tips and the rollers. Align both end holes and press 8 mm towards the pens. 5. Press the 9L beam down onto the front corner pins. Fit the grey blocks at the top. Use the blue axle pins to attach the black connectors at the bottom."
+    ],
+    "images": [
+      "steps/58-entry.png",
+      "steps/58-down.png",
+      "steps/58-sides.png",
+      "steps/58-pins.png",
+      "steps/58-tips.png",
+      "steps/58-seated.png",
+      "steps/58-lift.png",
+      "steps/58-align.png",
+      "steps/58-press.png",
+      "steps/58-tie.png",
+      "steps/58.png",
+      "steps/58-detail.png",
+      "steps/58-loose.png"
+    ]
+  },
+  {
+    "first": 1093,
+    "last": 1100,
+    "source": "1121-1128",
+    "text": [
+      "Keep the carriage off the bridge. Push each stopped 8L axle up through the two lower eyes. Bring the red sleeve in from the side just above the tip. Slide it halfway onto the axle. Feed the 10L axle down through the upper eyes into the sleeve. Secure the top with a bush."
+    ],
+    "images": [
+      "steps/59-sleeve.png",
+      "steps/59-upper.png",
+      "steps/59.png",
+      "steps/59-detail.png",
+      "steps/59-loose.png"
+    ]
+  },
+  {
+    "first": 1101,
+    "last": 1116,
+    "source": "630 728-738 665-666 671-672",
+    "text": [
+      "Feed the carriage from the open controller end of both loose rails. Keep the small rollers below the inner beams. With power off, turn the exposed 28-tooth wheel beneath C by hand. Never force the carriage. Park the selector near the seam between rack sections 6 and 7. Lower both rails onto the uprights and fit the four outer 15L beams. Add the 3L beams and controller mounts with the grey axles. Turn the wheel to move the carriage eight studs towards the controller for the final view."
+    ],
+    "images": [
+      "steps/60-approach.png",
+      "steps/60.png",
+      "steps/60-detail.png",
+      "steps/60-joint.png",
+      "steps/60-loose.png"
+    ]
+  },
+  {
+    "first": 1117,
+    "last": 1126,
+    "source": "739-748",
+    "text": [
+      "Finish the upper blocks and fit the four upright pins. Check that the pins share a flat plane."
+    ],
+    "images": [
+      "steps/61.png",
+      "steps/61-detail.png",
+      "steps/61-loose.png"
+    ]
+  },
+  {
+    "first": 1127,
+    "last": 1127,
+    "source": "752",
+    "text": [
+      "1. Mount the EV3. Leave the motors off, pens out and cables clear. Approach from the end towards which the large motor bodies point. Keep the bridge level. Feed both feet along the tracks together. Never lower the bridge over the tracks. 2. Keep the inverted white runners below the smooth beams and the tyres just clear above them, about 0.4 mm. Match the rack teeth on both sides. Engage the gears on the two separate 6L axles first, then the gears on the linked axle. Let the gears and both drives turn together. 3. Stop if anything binds. Set the tyres down only when all eight gears mesh."
+    ],
+    "images": [
+      "steps/62-start.png",
+      "steps/62-shoe.png",
+      "steps/62-first.png",
+      "steps/62-both.png",
+      "steps/62.png"
+    ]
+  }
+]

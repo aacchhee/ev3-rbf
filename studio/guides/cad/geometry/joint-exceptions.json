@@ -382,5 +382,41 @@
     "finding": "solid-plastic",
     "placements": [265, 5],
     "reason": "PDF pp. 2 and 96–107, MPD lines 36 and 885. The 43093 cross axle at 5 enters the hollow 32054 stop bush at 265. The local axle segment maps to the bush range −30 to −10 LDU on X. The checker extends the core of the pin through this coaxial open socket."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [909, 919],
+    "reason": "On the printer pen holder, Studio 999 runs through the transverse eye of 853. The pin-axis envelope of 87082 spans its empty eye. Both eye endpoints lie on the passing pin axis within 0.03 LDU."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [912, 918],
+    "reason": "On the printer pen holder, Studio 998 runs through the transverse eye of 856. The pin-axis envelope of 87082 spans its empty eye. Both eye endpoints lie on the passing pin axis within 0.03 LDU."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [762, 763],
+    "reason": "On the printer pen holder, Studio 877 runs through the transverse eye of 876. The pin-axis envelope of 87082 spans its empty eye. Both eye endpoints lie on the passing pin axis within 0.03 LDU."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [892, 890],
+    "reason": "On the printer pen holder, the short cross axle of Studio 968 inserts into the bush end of 970. The check spans the hollow bush of 32054. The axle is coaxial within 0.03 LDU and occupies only its open Z range 666 to 686."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [893, 889],
+    "reason": "On the printer pen holder, the short cross axle of Studio 967 inserts into the bush end of 971. The check spans the hollow bush of 32054. The axle is coaxial within 0.03 LDU and occupies only its open Z range 666 to 686."
+  },
+  {
+    "model": "hss-dual-colour-plotter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [894, 891],
+    "reason": "On the printer pen holder, the short cross axle of Studio 969 inserts into the bush end of 972. The check spans the hollow bush of 32054. The axle is coaxial within 0.03 LDU and occupies only its open Z range 666 to 686."
   }
 ]
