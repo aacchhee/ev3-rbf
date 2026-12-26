@@ -1,0 +1,120 @@
+---
+pagetitle: "Simple EV3 chassis · Hamish Trolove"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f5f0;color:#142f36;font:17px/1.47 system-ui, sans-serif}
+main{max-width:1250px;margin:auto;padding:clamp(12px,2.8vw,38px)}
+header,nav,.views,footer{display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:3px solid #163d46;padding-bottom:15px}
+h1,h2,p{margin:0 0 .65rem}h1{font-size:clamp(1.4rem,3.2vw,2.25rem);letter-spacing:-.035em}
+h2{line-height:1.2;font-size:1.35rem}
+header p{font-size:.92rem;margin:0}
+a{color:#135e70;text-underline-offset:.2em}
+button,select{font:inherit;line-height:1.25;padding:10px 14px;min-height:48px;border:1px solid #9db0ae;border-radius:8px;background:white;color:inherit;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true],#next{color:white;background:#125865;border-color:#125865}
+nav{margin-top:18px}
+#jump{flex:1;min-width:10rem;max-width:100%}
+progress{width:100%;height:7px;accent-color:#da592f;margin:12px 0}
+article{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(280px,1fr);background:white;border:1px solid #ccd7d1;border-radius:12px;overflow:hidden}
+figure{margin:0;align-self:center;text-align:center;padding:14px}
+img{display:block;width:100%;height:clamp(260px,54vh,680px);object-fit:contain}
+.views{justify-content:center;margin-top:16px}
+aside{background:#fafffb;padding:clamp(16px,2.3vw,34px);border-left:1px solid #dee6df}
+aside strong{display:block;color:#953716;letter-spacing:.04em;margin-bottom:.55rem}
+ul{list-style:none;padding:0;margin:.6rem 0 0}li{padding:.4rem 0;border-top:1px solid #d7e3df}
+code{font:14px ui-monospace,monospace;color:#375861}
+summary{cursor:pointer;font-weight:650;padding:12px 0}
+details{border-block:1px solid #b4c8c3;margin-top:1rem}
+#note{margin:1rem 0 .6rem;color:#304c50}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+td,th{padding:9px 5px;border-bottom:1px solid #dce4dd;text-align:left}
+footer{margin:1rem 0;font-size:.9rem}
+footer span:first-child{flex-basis:100%}
+@media(max-width:850px){article{display:block}aside{border:0;border-top:1px solid #dee6df}img{height:40vh}nav{gap:.45rem}button,select{padding:9px 10px}}
+@media(max-width:520px){#jump{order:-1;flex-basis:100%}nav button{flex:1}td,th{padding:7px 3px;font-size:.82rem}}
+</style>
+<main>
+<header><div><h1 id="title"></h1><p>Hamish Trolove · EV3</p></div>
+<label><span id="lbl"></span> <select id="locale">
+<option value="en">English</option><option value="nb">Norsk bokmål</option>
+<option value="ru">Русский</option><option value="de">Deutsch</option></select></label></header>
+<nav><button id="back"></button><select id="jump"></select><button id="next"></button></nav>
+<progress max="11" value="1"></progress>
+<article>
+<figure><a id="full" href="cover.png"><img id="plate" src="cover.png" alt=""></a>
+<div class="views"></div></figure>
+<aside aria-live="polite"><strong id="ref"></strong><h2 id="topic"></h2><p id="caption"></p><ul id="tray"></ul></aside>
+</article>
+<p id="note"></p>
+<details><summary id="inventory"></summary><table><thead></thead><tbody></tbody></table>
+<p id="cables"></p></details>
+<footer><span id="credit"></span><a id="source" href="https://www.techmonkeybusiness.com/articles/Robotics2b-Mindstorm_EV3_Body_Building.html"></a>
+<a id="licence" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>
+<a id="notes" href="SOURCES.md"></a><a href="model.ldr">LDraw</a><a id="parts" href="credits.json"></a></footer>
+</main>
+<script>
+const steps=[[1,"Build one wheel","Sett sammen ett hjul","Соберите колесо","Ein Rad zusammenbauen","Press the tyre over the rim. Seat both edges evenly. Feed a light grey 5L axle through the centre cross, leaving two studs projecting on the motor side.","Tre dekket på felgen. Begge kantene skal sitte jevnt. Skyv en lysegrå 5L-aksel gjennom krysset i midten. La to knotter stikke ut mot motoren.","Наденьте шину на диск. Равномерно расправьте оба края. Вставьте светло-серую ось 5L в центральное крестообразное отверстие. Со стороны мотора должны выступать два модуля.","Ziehe den Reifen gleichmäßig auf die Felge. Schiebe eine hellgraue 5L-Achse durch das mittlere Kreuzloch. Lass auf der Motorseite zwei Noppenlängen herausragen."],[1,"Fit both drives","Monter begge motorene","Соедините колёса с моторами","Beide Antriebe montieren","Push the axle into the red hub. Repeat for the other side. Lay the two motors parallel with the wheels outside and the cable sockets at the rear.","Skyv akselen inn i det røde navet. Gjenta på motsatt side. Legg motorene parallelt med hjulene ytterst og kabelkontaktene bak.","Вставьте ось в красную ступицу. Соберите второе колесо так же. Положите моторы параллельно, колёсами наружу и разъёмами назад.","Schiebe die Achse in die rote Nabe. Wiederhole den Schritt auf der anderen Seite. Lege beide Motoren parallel hin. Die Räder zeigen nach außen, die Kabelbuchsen nach hinten."],[2,"Prepare the front crosspiece","Klargjør tverrammen foran","Подготовьте переднюю раму","Vorderen Querrahmen vorbereiten","Stand a 5 × 7 frame on a long edge. From inside, push a 3L axle through the centre of each short side. Leave both studs inside. Point two black pins up from the top rail, two holes either side of the centre. Support the loose axles until step 6.","Sett en ramme på 5 × 7 på langsiden. Skyv en 3L-aksel innenfra gjennom midten av hver kortside. Begge knottene skal være på innsiden. Sett to svarte pinner oppå rammen, to hull på hver side av midten. Hold akslene på plass til trinn 6.","Поставьте раму 5 × 7 на длинную сторону. Изнутри проденьте по оси 3L в среднее отверстие каждой короткой стороны. Выступы остаются внутри. Сверху поставьте два чёрных штифта во вторые отверстия справа и слева от центра. Придерживайте оси до шага 6.","Stelle einen 5 × 7-Rahmen auf eine lange Seite. Schiebe je eine 3L-Achse von innen mittig durch die kurzen Seiten. Beide Noppen bleiben innen. Stecke oben zwei schwarze Stifte in die jeweils zweite Bohrung links und rechts der Mitte. Halte die Achsen bis Schritt 6 fest."],[4,"Prepare the skid mounts","Klargjør festene til glideskoen","Подготовьте крепления полоза","Gleiterbefestigung vorbereiten","Lay the other 5 × 7 frame flat, seven studs across. The rear rail faces the cable sockets. Put a black pin down through the end hole at each end of that rail. The detail shows both tips from below.","Legg den andre rammen på 5 × 7 flatt med langsidene på tvers. Bakkanten vender mot kabelkontaktene. Sett en svart pinne ned gjennom det ytterste hullet i hver ende av bakkanten. Detaljbildet viser begge tuppene nedenfra.","Положите вторую раму 5 × 7 плашмя, длинными сторонами поперёк. Задняя сторона обращена к разъёмам моторов. Вставьте по чёрному штифту вниз в крайние отверстия этой стороны. На крупном плане видны оба конца снизу.","Lege den zweiten 5 × 7-Rahmen flach hin, sieben Noppen breit. Die hintere lange Seite zeigt zu den Kabelbuchsen. Stecke an beiden Enden dieser Seite je einen schwarzen Stift nach unten ins äußerste Loch. Das Detail zeigt beide Spitzen von unten."],["4–5","Fit all four red stops","Sett inn alle fire røde pinner","Поставьте четыре красных штифта","Vier rote Stifte einsetzen","From the centre opening, push two red pins out through each short side. Use the first and last horizontal holes. Leave each middle hole empty. Seat all four wide stops against the inside walls.","Skyv to røde pinner ut gjennom hver kortside fra åpningen i midten. Bruk det første og det siste vannrette hullet. La midten være tom. De fire brede stoppene skal ligge mot innsiden av rammen.","Из проёма рамы направьте по два красных штифта наружу через каждую короткую сторону. Используйте первое и последнее горизонтальные отверстия. Средние оставьте свободными. Прижмите все четыре упора к внутренним стенкам.","Schiebe von der Rahmenmitte aus je zwei rote Stifte durch jede kurze Seite nach außen. Nimm das erste und das letzte waagerechte Loch. Lass das mittlere frei. Alle vier breiten Anschläge liegen innen am Rahmen an."],["3, 5","Bring the drives together","Før motorene sammen","Соедините моторы","Antriebe zusammenschieben","Open the detail. Align each 3L axle with the centre cross above a hub. Align the red tips with the two round holes in each inner foot. Slide one motor on, then the other. Leave a one-stud gap at each end of the upright frame. Keep the studs seated inside.","Se på detaljbildet. Rett hver 3L-aksel inn mot krysshullet over navet. De røde tuppene skal inn i de to runde hullene på hver indre motorfot. Skyv på én motor om gangen. La det være én knott mellom den stående rammen og hver motor. Hold knottene på akslene inntil innsiden.","Откройте крупный план. Совместите оси 3L с крестообразными отверстиями над ступицами, а красные концы с круглыми отверстиями внутренних опор моторов. Надвиньте моторы по одному. Между вертикальной рамой и каждым мотором оставьте зазор в один модуль. Прижмите выступы осей к раме изнутри.","Öffne das Detail. Richte die 3L-Achsen auf die Kreuzlöcher über den Naben aus. Die roten Spitzen passen in die runden Löcher der inneren Motorfüße. Schiebe die Motoren einzeln auf. Zwischen dem stehenden Rahmen und jedem Motor bleibt eine Noppenbreite frei. Die Noppen der Achsen liegen innen am Rahmen an."],[6,"Build the skid","Bygg glideskoen","Соберите полоз","Gleiter bauen","Point both curves the same way, with the two round mounting sockets up. Press both blue pins through the adjacent holes near the narrow ends. The short ends enter one fairing. The long ends bridge a one-stud gap and enter the other.","Vend begge buene samme vei med de to runde festehullene opp. Trykk de blå pinnene gjennom nabohullene ved de smale endene. De korte endene går inn i det ene panelet. De lange går over et mellomrom på én knott og inn i det andre.","Разверните обе изогнутые детали в одну сторону, круглыми креплениями вверх. Вставьте оба синих штифта в соседние отверстия у узких концов. Короткие концы входят в одну деталь, длинные проходят через зазор в один модуль и входят во вторую.","Richte beide Rundungen gleich aus. Die beiden runden Aufnahmen zeigen nach oben. Drücke beide blauen Stifte durch die benachbarten Löcher an den schmalen Enden. Die kurzen Enden sitzen in einem Teil. Die langen überbrücken eine Noppenbreite und greifen in das andere Teil."],[7,"Attach the skid","Fest glideskoen","Прикрепите полоз","Gleiter anbringen","Compare the open and fitted views. Press the two sockets onto the black pins from step 4. The fairings sit side by side. Both smooth curves face the table. The skid cannot swivel.","Sammenlign detaljbildene før og etter montering. Trykk de to festene på de svarte pinnene fra trinn 4. Panelene sitter ved siden av hverandre med begge glatte buene ned mot bordet. Glideskoen kan ikke svinge.","Сравните крупные планы до и после установки. Наденьте оба крепления на чёрные штифты из шага 4. Панели стоят рядом. Обе гладкие изогнутые поверхности обращены к столу. Полоз не поворачивается.","Vergleiche die Details vor und nach der Montage. Drücke beide Aufnahmen auf die schwarzen Stifte aus Schritt 4. Die Verkleidungen sitzen nebeneinander. Beide glatten Rundungen zeigen zum Tisch. Der Gleiter ist starr."],["7–8","Prepare the rear support","Klargjør bakre støtte","Подготовьте заднюю опору","Hintere Stütze vorbereiten","Lay the 5 × 11 H frame flat. On one long rail, point two black pins forward through the two outermost holes at each end. Put four more pins upright in the other rail. The outer upright pair is inferred from figure 7.","Legg H-rammen på 5 × 11 flatt. Sett svarte pinner fremover i de to ytterste hullene i hver ende av den ene langsiden. Sett fire til oppover på motsatt langside. Det ytterste paret oppover er tolket ut fra figur 7.","Положите Н-раму 5 × 11 плашмя. С каждого конца одной длинной стороны направьте два чёрных штифта вперёд через два крайних отверстия. На противоположной стороне поставьте четыре штифта вверх. Крайняя вертикальная пара добавлена по нашему прочтению рисунка 7.","Lege den 5 × 11-H-Rahmen flach hin. Stecke an beiden Enden einer langen Seite je zwei schwarze Stifte nach vorn in die beiden äußersten Löcher. Stecke auf der anderen Seite vier weitere Stifte nach oben. Das äußere senkrechte Paar ist aus Abbildung 7 abgeleitet."],[8,"Seat the rear frame","Monter den bakre rammen","Установите заднюю раму","Hinteren Rahmen einsetzen","Open the detail. On each upper motor tab, use the inner and middle holes. Line up the four forward tips and press evenly. All six upward pins must now lie in two rows twelve studs apart.","Se på detaljbildet. Bruk det innerste og det midterste hullet i hvert øvre motorfeste. Rett inn alle fire pinnene som peker fremover og trykk jevnt. De seks pinnene som peker opp, skal stå i to rader med tolv knotters avstand.","Откройте крупный план. На верхнем креплении каждого мотора используйте внутреннее и среднее отверстия. Совместите четыре штифта, направленные вперёд, и нажмите равномерно. Все шесть штифтов, направленных вверх, должны образовать два ряда на расстоянии двенадцати модулей.","Öffne das Detail. Nimm an beiden oberen Motorlaschen jeweils das innere und das mittlere Loch. Richte die vier nach vorn zeigenden Spitzen aus und drücke gleichmäßig. Die sechs nach oben zeigenden Stifte bilden nun zwei Reihen mit zwölf Noppen Abstand."],[9,"Seat the EV3","Sett EV3-klossen på plass","Установите блок EV3","EV3-Stein aufsetzen","Use the standard AA cover. Align the underside holes with all six pins. Lower the EV3 straight down. Route one cable to each motor, clear of the tyres. Choose ports to match your program.","Bruk det vanlige AA-dekselet. Rett hullene på undersiden inn mot alle seks pinnene. Senk EV3-klossen rett ned. Legg én kabel til hver motor utenom dekkene. Velg porter som passer programmet.","Используйте стандартную крышку для батареек AA. Совместите нижние отверстия со всеми шестью штифтами. Опустите блок ровно вниз. Подведите по кабелю к каждому мотору в стороне от шин. Выберите порты согласно программе.","Verwende den Standarddeckel für AA-Batterien. Richte die Löcher an der Unterseite auf alle sechs Stifte aus. Senke den EV3-Stein gerade ab. Führe je ein Kabel mit Abstand zu den Reifen zum Motor. Wähle die Anschlüsse passend zum Programm."]],labels={"en":["Simple EV3 chassis","Step","Loose parts","Overview","Detail","Back","Next","Parts list","Source","Assembly notes","Choose a step","Start with loose parts. Each diagram shows the working area. Open the image to enlarge it.","The frame positions are inferred. In figure 2 we substitute two studded axles for the side pins. They span the gaps and fit the cross holes. The rear skid is fixed.","Needed","In 45544","Left over","Add two motor cables. The original leaves the lengths and ports open. Two 25 cm cables are a suggested choice. No sensors are fitted.","Side","Underside","Part","Language","Reconstruction and illustrations adapted from Hamish Trolove’s instructions.","Design and pictures","Library credits"],"nb":["Enkelt EV3-understell","Trinn","Løse deler","Oversikt","Detalj","Tilbake","Neste","Deleliste","Kilde","Byggenotater","Velg trinn","Begynn med løse deler. Hver tegning viser området du arbeider med. Åpne bildet for å forstørre det.","Plasseringen av rammene er tolket ut fra bildene. Vi erstatter sidepinnene i figur 2 med to aksler med knott. De når over mellomrommene og passer i krysshullene. Glideskoen bak sitter fast.","Behov","I 45544","Til overs","Legg til to motorkabler. Kilden angir verken lengde eller porter. Et forslag er to kabler på 25 cm. Ingen sensorer er montert.","Fra siden","Underside","Del","Språk","Rekonstruksjonen og tegningene er basert på byggeveiledningen til Hamish Trolove.","Modell og bilder","Kreditering av delebiblioteket"],"ru":["Простое шасси EV3","Шаг","Детали","Общий вид","Крупный план","Назад","Далее","Список деталей","Источник","Примечания","Выберите шаг","Начните с отдельных деталей. Рисунки показывают место сборки. Чтобы увеличить изображение, откройте его.","Положение рам выбрано по рисункам. Вместо боковых штифтов на рисунке 2 взяты две оси с выступом. Они перекрывают зазоры и входят в крестообразные отверстия. Задний полоз неподвижен.","Нужно","В 45544","Остаток","Добавьте два кабеля для моторов. Длина и порты в источнике не указаны. Предлагаем два кабеля по 25 см. Датчики не установлены.","Вид сбоку","Вид снизу","Деталь","Язык","Реконструкция и иллюстрации выполнены по инструкции Хэмиша Тролава.","Модель и рисунки","Авторы деталей"],"de":["Einfaches EV3-Fahrgestell","Schritt","Einzelteile","Übersicht","Detail","Zurück","Weiter","Stückliste","Quelle","Montagehinweise","Schritt auswählen","Beginne mit losen Teilen. Die Bilder zeigen jeweils den Arbeitsbereich. Öffne ein Bild zum Vergrößern.","Die Rahmenpositionen sind aus den Bildern abgeleitet. Zwei Achsen mit Noppe ersetzen die seitlichen Stifte aus Abbildung 2. Sie überbrücken die Abstände und passen in die Kreuzlöcher. Der hintere Gleiter ist fest.","Bedarf","In 45544","Übrig","Ergänze zwei Motorkabel. Die Vorlage lässt Längen und Anschlüsse offen. Zwei Kabel mit je 25 cm sind ein Vorschlag. Es sind keine Sensoren eingebaut.","Seite","Unterseite","Teil","Sprache","Rekonstruktion und Zeichnungen nach der Bauanleitung von Hamish Trolove.","Entwurf und Bilder","Teilebibliothek"]},partNames={"2780":["Black pin","Svart pinne","Чёрный штифт","Schwarzer Stift"],"32073":["Light grey 5L axle","Lysegrå 5L-aksel","Светло-серая ось 5L","Hellgraue 5L-Achse"],"6558":["Blue 3L pin","Blå 3L-pinne","Синий штифт 3L","Blauer 3L-Stift"],"32054":["Red stop pin","Rød pinne med stopp","Красный штифт с упором","Roter Stift mit Anschlag"],"41897":["Black tyre 56 × 28","Svart dekk 56 × 28","Чёрная шина 56 × 28","Schwarzer Reifen 56 × 28"],"56908":["Grey six-spoke rim","Grå felg med seks eiker","Серый диск с шестью спицами","Graue Sechsspeichenfelge"],"64178":["Grey H frame 5 × 11","Grå H-ramme 5 × 11","Серая Н-рама 5 × 11","Grauer H-Rahmen 5 × 11"],"64179":["Grey frame 5 × 7","Grå ramme 5 × 7","Серая рама 5 × 7","Grauer Rahmen 5 × 7"],"87080":["Black fairing 1","Svart panel 1","Чёрная панель 1","Schwarze Verkleidung 1"],"87086":["Black fairing 2","Svart panel 2","Чёрная панель 2","Schwarze Verkleidung 2"],"95646":["EV3 brick","EV3-kloss","Блок EV3","EV3-Stein"],"95658":["Large motor","Stor motor","Большой мотор","Großer Motor"],"6587":["Dark beige 3L axle with stud","Mørk beige 3L-aksel med knott","Тёмно-бежевая ось 3L с выступом","Dunkelbeige 3L-Achse mit Noppe"]},kit={"2780":[60,1,"4121715"],"32054":[22,1,"4140806"],"32073":[6,1,"4211639"],"41897":[2,4,"6035364"],"56908":[2,4,"4634091"],"64178":[1,2,"4540797"],"64179":[3,2,"4539880"],"6558":[30,1,"4514553"],"87080":[1,4,"4566251"],"87086":[1,4,"4566249"],"95646":[1,5,"6009996"],"95658":[2,5,"6009430"],"6587":[2,1,"6031821"]},parts=[{"32073":1,"41897":1,"56908":1},{"32073":1,"41897":1,"56908":1,"95658":2},{"2780":2,"64179":1,"6587":2},{"2780":2,"64179":1},{"32054":4},{},{"6558":2,"87080":1,"87086":1},{},{"2780":8,"64178":1},{},{"95646":1}];
+const $=s=>document.querySelector(s);
+let stage=0,pane=0;
+function repaint(){
+  const locale=$('#locale').value;
+  const lang=Object.keys(labels).indexOf(locale),s=steps[stage],l=labels[locale];
+  document.documentElement.lang=locale;
+  document.title=l[0];
+  for(const [id,i] of Object.entries({title:0,lbl:20,back:5,next:6,source:8,notes:9,cables:16,credit:21,parts:23}))
+    $('#'+id).textContent=l[i];
+  $('#inventory').textContent=l[7]+' · 34';
+  $('#licence').textContent=l[22]+' · CC BY-SA 4.0';
+  $('#jump').setAttribute('aria-label',l[10]);
+  $('#jump').replaceChildren(...steps.map((a,i)=>new Option((i+1)+' · '+a[1+lang],i)));
+  $('#jump').value=stage;
+  $('#ref').textContent=l[1]+' '+(stage+1)+' / 11 · '+l[8]+' '+s[0];
+  $('#topic').textContent=s[1+lang];
+  $('#caption').textContent=s[5+lang];
+  $('#note').textContent=stage===0 ? l[11]+' '+l[12] : l[12];
+  $('#back').disabled=stage===0;
+  $('#next').disabled=stage===10;
+  $('progress').value=stage+1;
+  const n=String(stage+1).padStart(2,'0'),views=[['steps/'+n+'.png',l[3]]];
+  if([4,6,8,10,11].includes(stage+1))views.push(['steps/'+n+'-detail.png',l[4]]);
+  if(stage===7)views.push(['steps/08-top.png',l[4]+' 2']);
+  if(stage===10)views.push(['side.png',l[17]],['underside.png',l[18]],['cover.png',l[3]+' 2']);
+  $('.views').replaceChildren(...views.map(([img,t],i)=>{
+    const button=document.createElement('button');
+    button.textContent=t;
+    button.setAttribute('aria-pressed',String(i===pane));
+    button.onclick=()=>{pane=i;repaint()};
+    return button;
+  }));
+  $('#plate').src=$('#full').href=views[pane][0];
+  $('#plate').alt=s[1+lang]+' · '+views[pane][1];
+  $('#tray').replaceChildren(...Object.entries(parts[stage]).map(([id,qty])=>{
+    const item=document.createElement('li');
+    item.innerHTML=qty+' × '+partNames[id][lang]+' <code>'+id+'</code>';
+    return item;
+  }));
+  $('thead').innerHTML='<tr>'+[l[19],l[13],l[14],l[15]].map(t=>'<th>'+t+'</th>').join('')+'</tr>';
+  $('tbody').innerHTML=Object.entries(kit).map(([id,[stock]])=>{
+    const used=parts.reduce((sum,a)=>sum+(a[id]||0),0);
+    return '<tr><td>'+partNames[id][lang]+' <code>'+id+'</code></td><td>'+used+'</td><td>'+stock+'</td><td>'+(stock-used)+'</td></tr>';
+  }).join('');
+}
+function go(n){stage=n;pane=0;repaint()}
+$('#back').onclick=()=>go(stage-1);
+$('#next').onclick=()=>go(stage+1);
+$('#jump').onchange=e=>go(Number(e.target.value));
+$('#locale').onchange=repaint;
+repaint();
+</script>
+```

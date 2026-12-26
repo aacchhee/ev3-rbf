@@ -1,0 +1,56 @@
+0 Simple EV3 chassis
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by Hamish Trolove. Adaptation and new drawings by ev3-rbf contributors.
+0 // https://www.techmonkeybusiness.com/articles/Robotics2b-Mindstorm_EV3_Body_Building.html
+0 // CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+0 // Inferred geometry. See SOURCES.md. Library notices in credits.json.
+0 // Trolove 1 - Build the wheel, then fit the motor
+1 71 -166 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -166 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 -140 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 15 -100 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Trolove 1 - Build the wheel, then fit the motor
+1 71 166 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 166 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 140 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 15 100 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Trolove 2 - Between the motors. Stand a closed frame on its long edge
+1 71 0 -60 -60 0 0 1 1 0 0 0 1 0 64179.dat
+1 28 -80 -60 -60 1 0 0 0 1 0 0 0 1 6587.dat
+1 0 -40 -110 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+1 28 80 -60 -60 -1 0 0 0 1 0 0 0 -1 6587.dat
+1 0 40 -110 -60 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Trolove 4 - Lower closed frame. Use both ends of the rear rail
+1 71 0 0 -160 0 0 -1 0 1 0 1 0 0 64179.dat
+1 0 60 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 10 -200 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Trolove 5 - Four stop pins. Insert from the centre outwards
+1 4 -60 0 -180 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 60 0 -180 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -60 0 -140 -1 0 0 0 1 0 0 0 -1 32054.dat
+1 4 60 0 -140 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // Trolove 6 - Pair the short fairings, both curves pointing down
+1 0 20 40 -220 0 -1 0 1 0 0 0 0 1 87080.dat
+1 0 -20 40 -220 0 1 0 -1 0 0 0 0 1 87086.dat
+1 1 0 40 -180 -1 0 0 0 0 1 0 1 0 6558.dat
+1 1 0 40 -160 -1 0 0 0 0 1 0 1 0 6558.dat
+0 STEP
+0 // Trolove 8 - Rear upper support. Includes the two black pins inferred in figure 7
+1 71 0 -100 -260 0 0 -1 0 1 0 1 0 0 64178.dat
+1 0 -80 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -20 -110 -300 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -60 -110 -300 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 80 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -100 -210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 20 -110 -300 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 60 -110 -300 0 1 0 1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Trolove 9 - Standard EV3 brick with AA battery cover
+1 15 0 -200 -180 -1 0 0 0 1 0 0 0 -1 95646.dat
