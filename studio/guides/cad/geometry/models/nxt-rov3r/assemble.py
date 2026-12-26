@@ -1,6 +1,7 @@
 """Generate NXT Rov3r from loose parts, using the final raised fork for display."""
 from collections import Counter
 from functools import partial
+from math import atan2, degrees
 import json
 from pathlib import Path
 import sys
@@ -82,7 +83,8 @@ for s, offset in ((1, 0), (-1, 11)):
           "У изгиба белой балки поставьте чёрный штифт и синий штифт с осью. Закрепите серый рычаг осью 4L с упором наружу. Вторая сторона зеркальная.",
           "Setze einen schwarzen Stift und einen blauen Achsstift in den weißen Knick. Befestige den grauen Arm mit der 4L-Stoppachse nach außen. Die Gegenseite ist spiegelbildlich.", start)
     part(2780, black, s*90, -24, 52)
-    part(43093, blue, s*90, -8, 64, inward)
+    # Match the inclined cross bore at the end of the white 32271.
+    part(43093, blue, s*90, -8, 64, tilt(inward, -degrees(atan2(4, 3))))
     part(32348, grey, s*100, 8, 136, 'YXZ')
     part(87083, dark, s*130, 8, 136, inward)
 
@@ -319,10 +321,10 @@ for y in (-52, -32):
     part(2780, black, 130, y, 136)
 
 stage(98, [1, -.28, .6],
-      "Facing the fork, fit this switch on your left. Slide the L onto the projecting axle with the button down. Connect to input 3. Check floor contact by hand.",
-      "Sett forfra skal denne bryteren være til venstre. Tre L-bjelken på akselen med knappen ned. Koble til inngang 3. Kontroller kontakten med gulvet for hånd.",
-      "Если смотреть со стороны вилки, установите этот датчик слева. Наденьте уголок на ось кнопкой вниз. Подключите ко входу 3. Вручную проверьте касание пола.",
-      "Setze diesen Taster von vorn gesehen links ein. Schiebe den Winkel mit dem Knopf nach unten auf die Achse. Verbinde ihn mit Eingang 3. Prüfe den Bodenkontakt von Hand.")
+      "Facing the fork, fit this switch on your left. Slide the L onto the projecting axle with the button down. Connect to input 3. The free button needs about 2.4 mm of travel on a level surface. Check by hand.",
+      "Sett forfra skal denne bryteren være til venstre. Tre L-bjelken på akselen med knappen ned. Koble til inngang 3. På flatt underlag må knappen kunne trykkes inn omtrent 2,4 mm. Kontroller for hånd.",
+      "Если смотреть со стороны вилки, установите этот датчик слева. Наденьте уголок на ось кнопкой вниз. Подключите ко входу 3. На ровном полу кнопке нужен ход около 2,4 мм. Проверьте вручную.",
+      "Setze diesen Taster von vorn gesehen links ein. Schiebe den Winkel mit dem Knopf nach unten auf die Achse. Verbinde ihn mit Eingang 3. Auf ebenem Boden braucht der Taster etwa 2,4 mm Hub. Prüfe dies von Hand.")
 part(53793, white, 140, -32, 136, 'XZY')
 
 stage(102, [-.75, -.76, .55],

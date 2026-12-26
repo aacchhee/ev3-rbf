@@ -590,13 +590,13 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 37 / 39
 
-**EN** · Facing the fork, fit this switch on your left. Slide the L onto the projecting axle with the button down. Connect to input 3. Check floor contact by hand.
+**EN** · Facing the fork, fit this switch on your left. Slide the L onto the projecting axle with the button down. Connect to input 3. The free button needs about 2.4 mm of travel on a level surface. Check by hand.
 
-**NB** · Sett forfra skal denne bryteren være til venstre. Tre L-bjelken på akselen med knappen ned. Koble til inngang 3. Kontroller kontakten med gulvet for hånd.
+**NB** · Sett forfra skal denne bryteren være til venstre. Tre L-bjelken på akselen med knappen ned. Koble til inngang 3. På flatt underlag må knappen kunne trykkes inn omtrent 2,4 mm. Kontroller for hånd.
 
-**RU** · Если смотреть со стороны вилки, установите этот датчик слева. Наденьте уголок на ось кнопкой вниз. Подключите ко входу 3. Вручную проверьте касание пола.
+**RU** · Если смотреть со стороны вилки, установите этот датчик слева. Наденьте уголок на ось кнопкой вниз. Подключите ко входу 3. На ровном полу кнопке нужен ход около 2,4 мм. Проверьте вручную.
 
-**DE** · Setze diesen Taster von vorn gesehen links ein. Schiebe den Winkel mit dem Knopf nach unten auf die Achse. Verbinde ihn mit Eingang 3. Prüfe den Bodenkontakt von Hand.
+**DE** · Setze diesen Taster von vorn gesehen links ein. Schiebe den Winkel mit dem Knopf nach unten auf die Achse. Verbinde ihn mit Eingang 3. Auf ebenem Boden braucht der Taster etwa 2,4 mm Hub. Prüfe dies von Hand.
 
 1 × `53793`
 

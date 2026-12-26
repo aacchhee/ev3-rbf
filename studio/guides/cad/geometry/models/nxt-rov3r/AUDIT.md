@@ -23,7 +23,7 @@ The numbers count the cover as page 1. Start with two bare NXT motors. No assemb
 
 Check all twelve blue 43093 pins. The cross ends seat in the dark L-beams and white bent outer beams on [pages 7–12](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf#page=7), in the light grey mounts under the front crossbeam on pages 32 and 90, and in the black rear brackets on page 71. The round ends face the receiving beams.
 
-The 150 placements show the fork raised and the rear swivel straight. Check page 40 for the two fork axles, page 65 for the free rim and page 104 for the front-facing switch. The exact fork and pointer angles, seating depth of the switch mounts, hidden fasteners under the motors and swivel clearances are estimates. In particular, check the downward-facing switch against the floor before relying on its height. The camera views do not establish contact clearance.
+The 150 placements show the fork raised and the rear swivel straight. Check page 40 for the two fork axles, page 65 for the free rim and page 104 for the front-facing switch. The exact fork and pointer angles, seating depth of the switch mounts, hidden fasteners under the motors and swivel clearances are estimates. The downward switch is drawn with its button free. A level plane through the wheel contacts puts the button about 2.4 mm below that plane. The case clears it by about 2.4 mm. The official pressed variant retracts by 4.8 mm. Check the actual switch travel by hand before loading the chassis.
 
 ## Check the reconstruction
 

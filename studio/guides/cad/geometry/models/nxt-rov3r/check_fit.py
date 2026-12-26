@@ -10,6 +10,23 @@ sys.path.insert(0, str(HERE.parents[1]))
 from connections import Library, issues, model, placed
 
 
+def cross_bore(library, shaft, socket):
+    # 32271 has a cross bore at each end. Only the one coaxial with
+    # the current shaft determines the correct quarter-turn orientation.
+    _, _, a = shaft
+    _, part, b = socket
+    for name, placement in library.refs(part):
+        if name != 'axlehol4.dat':
+            continue
+        bore = b @ placement
+        axis = bore[:3, 1] / np.linalg.norm(bore[:3, 1])
+        if np.linalg.norm(np.cross(axis, a[:3, 3] - bore[:3, 3])) < .001:
+            assert abs(axis @ a[:3, 0]) > .99999
+            assert max(abs(a[:3, 1] @ bore[:3, k]) for k in (0, 2)) > .99999
+            return
+    raise AssertionError((shaft, socket))
+
+
 def check(library):
     rows = model(library, HERE / "model.ldr")
     assert (len(rows), rows[-1][0]) == (150, 39)
@@ -66,6 +83,27 @@ def check(library):
     assert np.allclose(sorted(intervals), [
         [-50, -30], [-30, -20], [-20, 0], [0, 20], [20, 30], [30, 50]])
     assert Counter(name for _, name, _ in rows)['43093.dat'] == 12
+
+    for pin_id, arm_id in ((15, 7), (32, 24)):
+        cross_bore(library, rows[pin_id-1], rows[arm_id-1])
+
+    # Estimate a level floor through the two drive tyre contacts (y=54)
+    # and the bare rear wheel (y=58 at z=-380). Compare both official
+    # button states without adding another sensor to the inventory.
+    _, name, touch = rows[145]
+    assert name == '53793.dat'
+    def clearance(shortcut):
+        gaps = {}
+        for item, transform in library.refs(shortcut):
+            points = placed(library.triangles(item).reshape(-1, 3), touch @ transform)
+            gaps[item] = np.min(54 - points[:, 2]*4/380 - points[:, 1])
+        return gaps
+    free = clearance('53793.dat')
+    pressed = clearance('53793c01.dat')
+    assert free['53793c00.dat'] > 5.9 and min(pressed.values()) > 5.9
+    travel = -free['55968.dat'] * .4
+    assert 2.3 < travel < 2.5
+    print(f"Estimated contact needs {travel:.2f} mm of button travel")
 
     # Rotate only the fork about its transverse output shaft. This checks
     # discrete poses, not a swept-solid simulation or a cable clearance test.
