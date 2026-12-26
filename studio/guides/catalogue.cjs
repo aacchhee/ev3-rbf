@@ -14,7 +14,7 @@ function translations(values) {
 
 // Quarto includes the same translated chapters in the native and browser readers.
 // Image paths stay out of the HTML until a student opens a particular drawing.
-module.exports=function catalogue(get,urls,dir,dist) {
+module.exports=function catalogue(get,urls,dir,dist,excluded) {
   const html=[], supplements={}, art=dist+'/illustrations';
   require('./cad/credits.cjs').check('guides/lessons/cad-tracked');
   const assemblies=yaml.parse(get('lessons/assemblies.yml'));
@@ -31,6 +31,7 @@ module.exports=function catalogue(get,urls,dir,dist) {
   for (const file of ['kits','partners','ev3lessons']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
+      if (excluded.has(id.split('/')[0])) continue;
       assert.ok(Object.hasOwn(urls,id) && !supplements[id] && /^[\w-]+(\/[\w-]+)?$/.test(id),id);
       const {pages=0,credit,license,chapters,sourceOnly,finishedPose}=lesson;
       assert.ok(Number.isInteger(pages) && pages>=0 && pages<=2000 && chapters.length,id);

@@ -6,7 +6,15 @@ module.exports = function stage(dist) {
   const get = name=>fs.readFileSync('guides/'+name,'utf8');
   const labels = yaml.parse(get('labels.yml'));
   for (const row of Object.values(labels)) assert.ok(row.length===4 && row.every(v=>typeof v==='string' && v));
-  const items = JSON.parse(get('catalogue.json')), urls = {};
+  const inventory = JSON.parse(get('catalogue.json'));
+  const subscriptions = new Set(inventory.filter(item=>item.kind==='subscription').map(item=>item.id));
+  // Retain paid-source models with a build or an active reconstruction assignment.
+  const included = JSON.parse(get('subscription-guides.json'));
+  const active = new Set(included);
+  assert.equal(active.size,included.length,'Duplicate subscription guide');
+  for (const id of active) assert.ok(subscriptions.has(id),'Unknown subscription guide: '+id);
+  const excluded = new Set([...subscriptions].filter(id=>!active.has(id)));
+  const items = inventory.filter(item=>!excluded.has(item.id)), urls = {};
   for (const item of items) {
     urls[item.id]=item.url;
     for (const [part,url] of Object.entries(item.modules||{})) urls[item.id+'/'+part]=url;
@@ -16,7 +24,7 @@ module.exports = function stage(dist) {
   const python = ['../.venv/Scripts/python.exe','../.venv/bin/python'].find(s=>fs.existsSync(s))
     || (process.platform==='win32' ? 'python' : 'python3');
   const dir = '../build/quarto-guides/';
-  const supplements = require('./catalogue.cjs')(get,urls,dir,dist);
+  const supplements = require('./catalogue.cjs')(get,urls,dir,dist,excluded);
   execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const html = fs.readFileSync(dir+'guides.html','utf8');
   const parts = html.match(/^([\s\S]*?)<\/head>\s*<body>([\s\S]*?)<\/body>\s*<\/html>\s*$/);
@@ -84,11 +92,20 @@ module.exports = function stage(dist) {
       introductions[id]={summary,projects};
     }
   }
-  assert.deepEqual(Object.keys(introductions).sort(),items.map(i=>i.id).sort());
+  assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
   assert.deepEqual([...used].sort(),Object.keys(activities).sort());
   for (const [key,[author,url]] of Object.entries(sources)) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
-    urls['project/'+key]=url;
+  }
+  for (const id of excluded) delete introductions[id];
+  const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
+  for (const key of used) {
+    if (!publishedProjects.has(key)) {
+      delete activities[key];
+      delete sources[key];
+    } else if (Object.hasOwn(sources,key)) {
+      urls['project/'+key]=sources[key][1];
+    }
   }
   const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])

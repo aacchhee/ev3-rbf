@@ -41,7 +41,7 @@ module.exports=async book=>{
     }
   }
   // Exercise every introduction without loading any external lesson or motor code.
-  const coverage=await book.locator('#cards').evaluate(cards=>{
+  const published=await book.locator('#cards').evaluate(cards=>{
     const ids=[...cards.querySelectorAll('button')].map(b=>b.dataset.id);
     const saved=locale;
     for (const id of ids) {
@@ -58,9 +58,12 @@ module.exports=async book=>{
       }
     }
     locale=saved;
-    return ids.length;
+    return ids;
   });
-  assert.equal(coverage,require('./guides/catalogue.json').length);
+  const inventory=require('./guides/catalogue.json');
+  const active=new Set(require('./guides/subscription-guides.json'));
+  const publicIds=inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id);
+  assert.deepEqual(published.sort(),publicIds.sort());
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
     assert.equal(await book.locator('#reader').isVisible(),false);
@@ -131,7 +134,7 @@ module.exports=async book=>{
     }
     await book.locator('#list').click();
   }
-  assert.equal(await book.locator('#guideContent .course').count(),202);
+  assert.equal(await book.locator('#guideContent .course').count(),202-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
     await book.locator('[data-id="'+id+'"]').click();
     assert.equal(await book.locator('#workshop').isVisible(),false);
@@ -307,11 +310,14 @@ module.exports=async book=>{
   }
   await book.setViewportSize(oldSize);
   await book.locator('#find').fill('554');
-  await book.locator('[data-id=fll-554]').click();
+  assert.equal(await book.locator('[data-id=fll-554]').count(),0);
+  assert.equal(await book.locator('#guide-fll-554').count(),0);
+  const sources=JSON.parse(require('node:fs').readFileSync('dist/editor/sources.json','utf8'));
+  assert.equal(Object.hasOwn(sources,'fll-554'),false);
+  await book.locator('#find').fill('Easy Bot');
+  await book.locator('[data-id=fll-263]').click();
   assert.equal(await book.locator('#workshop').isVisible(),true);
-  assert.equal(await book.locator('.chapter:visible .step:visible').count(),1);
-  assert.equal(await book.locator('#drawings img').count(),0);
-  assert.match(await book.locator('#link').getAttribute('href'),/materials\/554-/);
+  assert.match(await book.locator('#link').getAttribute('href'),/materials\/263-/);
   await book.locator('#list').click();
   await book.locator('#find').fill('enterprise');
   await book.locator('[data-id=enterprise]').click();
