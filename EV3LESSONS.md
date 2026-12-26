@@ -54,16 +54,16 @@ place of NXT light/color and EV3 ultrasonic in place of NXT ultrasonic.
 Touch inputs accept EV3 or NXT touch sensors. The inspector marks these
 rows `NXT+EV3`.
 
-Keep the NXT motors in NXT Driving Base, NXT Camp Bot and the Four-Wheel
-Drive Sumo Bot. By calculation, EV3 large motors do not fit their mounts.
-In other designs, adapt the mounts and recheck gearing and direction after
+Keep the NXT motors in Cyberbot, NXTBot, NXT Driving Base, NXT Camp Bot
+and the Four-Wheel Drive Sumo Bot. By calculation, EV3 large motors do
+not fit their mounts. In other designs, adapt the mounts and recheck gearing and direction after
 changing motors.
 
 | Design and instructions | Lesson | EV3 exercise |
 |---|---|---|
-| [Cyberbot](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) · Seshan brothers | `cyberbot` | Touch on 1 overrides the floor sensor on 3. |
+| [Cyberbot](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) · Seshan brothers | `cyberbot` | Touch on 1 overrides the floor sensor on 3, which takes the place of the front motor. |
 | [NXT Rov3r](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) · Ahmad Sahar | `nxt-rov3r` | Either bumper on 1 or 2 ends the approach and requests a short reverse. |
-| [NXTBot](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) · Tim, Team Cassapeia | `nxtbot` | Compare both bumpers. Either one selects a reverse arc. Both together hold still. |
+| [NXTBot](https://ev3lessons.com/RobotDesigns/instructions/NXTBot.lxf) · Tim, Team Cassapeia | `nxtbot` | Touch in front on 1 selects a reverse arc, touch at the back on 2 a forward arc. Both together hold still. |
 | [NXT Driving Base](https://ev3lessons.com/RobotDesigns/instructions/NXTBase.pdf) · Muhannad Al-Khodari | `nxt-driving-base` | Compare half-turn travel with the Enterprise program. |
 | [NXT Camp Bot](https://ev3lessons.com/RobotDesigns/instructions/campbotNXT.lxf) · Sam Last | `nxt-camp-bot` | Enter requests one 60° motor nudge. |
 | [DomaBot](https://ev3lessons.com/en/RobotDesigns.html) · Damien Kee | `domabot` | Touch on 1 requests reverse with an orange indicator. |

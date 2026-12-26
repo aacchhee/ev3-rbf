@@ -344,8 +344,8 @@ module.exports=async book=>{
           await Promise.all(pics.map(p=>p.decode()));
           return pics.every(p=>p.naturalWidth>0);
         }));
-        // The author's finished robot stands beside our last drawing.
-        assert.equal(await book.locator('#drawings img[src$="/'+id+'/1.webp"]').count(),Number(i===drawn-1));
+        // The author's finished robot stands beside our drawing of it. CyberBot goes on with an option.
+        assert.equal(await book.locator('#drawings img[src$="/'+id+'/1.webp"]').count(),Number(i===({cyberbot:37}[id]||drawn)-1));
       }
       assert.equal(await book.locator('#stepNext').isDisabled(),true);
       assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));

@@ -457,11 +457,6 @@ function showCourse() {
       const suffix=models[section][3]?.[index]||'';
       const view=art('illustrations/cad/'+section+suffix+'.png',el('title').textContent);
       view.className='plate';
-      if (section==='cyberbot' && index===steps.length-1) {
-        const part=art('illustrations/cad/cyberbot-color-module.png','NXT');
-        part.className='plate';
-        el('drawings').append(drawing(part,'detail',index+1));
-      }
       if(frame) showFrame(index,frame,step,view,position===route.length-1);
       else el('drawings').append(drawing(view,models[section][3]?'build':'reference',index+1));
       el('seePage').textContent=t('original');

@@ -77,13 +77,15 @@ class NxtRov3r(Robot):
 
 
 class NxtBot(Robot):
-    @command
-    def left_escape(self):
-        self._drive_wheels(0.2, speed=-15, turn=-70)
+    """One touch sensor in front on 1 and one at the back on 2. Drive away from the end that was hit."""
 
     @command
-    def right_escape(self):
+    def back_out(self):
         self._drive_wheels(0.2, speed=-15, turn=70)
+
+    @command
+    def pull_away(self):
+        self._drive_wheels(0.2, speed=15, turn=70)
 
 
 class NxtDrivingBase(TwoWheelVehicle):
@@ -250,10 +252,10 @@ def _builds():
     yield Model(45544, "Compact Bot", CompactBot, "compact-bot", {**large_tool, "2": "gyro"}, "2")
 
     yield Model("NXT+EV3", "Cyberbot", Cyberbot, "cyberbot",
-                {**tool, "1": "touch", "3": "color", "4": "ultrasonic"}, "A4")
+                {**NXT, "A": "motor", "1": "touch", "3": "color", "4": "ultrasonic"}, "A34")
     bumpers = {**BASE, "1": "touch", "2": "touch"}
     yield Model("NXT+EV3", "NXT Rov3r", NxtRov3r, "nxt-rov3r", {**bumpers, "A": "large"}, "A")
-    yield Model("NXT+EV3", "NXTBot", NxtBot, "nxtbot", {**bumpers, "3": "color"}, "3")
+    yield Model("NXT+EV3", "NXTBot", NxtBot, "nxtbot", {**bumpers, **NXT, "3": "color"}, "3")
     yield Model("NXT+EV3", "NXT Driving Base", NxtDrivingBase, "nxt-driving-base", NXT)
     yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", NXT)
     yield Model("NXT+EV3", "DomaBot", DomaBot, "domabot", {**BASE, "1": "touch"})

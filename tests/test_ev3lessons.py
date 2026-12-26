@@ -75,10 +75,10 @@ class Designs(TestCase):
             Quadcopter().motor("A", seconds=0.1)
 
     def test_independent_bumpers_and_sensor_substitution(self):
-        for left, right, count in ((0, 0, 0), (0, 100, 1), (100, 0, 1), (100, 100, 0)):
-            events, _, data = simulate(e.nxtbot(), inputs={1: (1, [left]), 2: (16, [right])})
-            self.assertEqual(len(moves(events)), count)
-            self.assertEqual(data.rows[0][1:], (left // 100, right // 100))
+        for front, rear, speeds in ((0, 0, []), (0, 100, [15]), (100, 0, [-15]), (100, 100, [])):
+            events, _, data = simulate(e.nxtbot(), inputs={1: (1, [front]), 2: (16, [rear])})
+            self.assertEqual([m[1] for m in moves(events)], speeds)  # away from the end that was hit
+            self.assertEqual(data.rows[0][1:], (front // 100, rear // 100))
         events, status, data = simulate(e.cyberbot(), inputs={1: (1, [0]), 3: (2, [40])})
         self.assertFalse(moves(events))
         self.assertEqual(status[2:], [3, Result.NO_COLOR])

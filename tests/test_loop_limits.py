@@ -185,7 +185,8 @@ class LibraryLimits(TestCase):
             nested()
 
     def test_loop_free_images_match_main(self, _):
-        # Digest generated from main 13b481e before changing the compiler.
+        # Digest generated from main 13b481e before changing the compiler. Renewed when the lessons of
+        # DroidBot Jr, I'm Possible Too and NXTBot changed. The other images were compared one by one: no change.
         digest = sha256()
         count = 0
         for name, demo in sorted(DEMOS.items()):
@@ -195,7 +196,7 @@ class LibraryLimits(TestCase):
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             count += 1
         self.assertEqual(count, 73)
-        self.assertEqual(digest.hexdigest(), "1556329113c7af4911d841bf6416647e26c9ea12ba96d4eea41ec7224aea5a20")
+        self.assertEqual(digest.hexdigest(), "bd02f6b70ea6a36a2c7c1b5869197c81e92d47c16689e440c5a6c3e612e1d063")
 
 
 WAIT = """while not robot.pressed(1):

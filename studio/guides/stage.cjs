@@ -57,7 +57,6 @@ module.exports = function stage(dist) {
       fs.copyFileSync(src,dist+'/illustrations/cad/'+id+suffix+'.png');
     }
   }
-  fs.copyFileSync('guides/lessons/cad-nxt/cyberbot-color-module.png',dist+'/illustrations/cad/cyberbot-color-module.png');
   const related=require('./related.json');
   for (const [id,pages] of Object.entries(related))
     for (const [page,nearby] of Object.entries(pages))

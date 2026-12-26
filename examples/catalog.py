@@ -87,7 +87,7 @@ DEMOS = {
     "cyberbot": Demo(el.cyberbot, EV3L, "Compare bumper and floor", {1: (1, (100,)), 3: (29, (60,))}),
     "nxt-rov3r": Demo(el.nxt_rov3r, EV3L, "Clear either bumper",
                       {1: (1, (0, 0, 0)), 2: (1, (0, 0, 100))}),
-    "nxtbot": Demo(el.nxtbot, EV3L, "Choose an escape by touch", {1: (1, (100,)), 2: (16, (0,))}),
+    "nxtbot": Demo(el.nxtbot, EV3L, "Drive away from the end that was hit", {1: (1, (100,)), 2: (16, (0,))}),
     "nxt-driving-base": Demo(el.nxt_driving_base, EV3L, "Motor travel on an NXT chassis with an EV3 brick"),
     "nxt-camp-bot": Demo(el.nxt_camp_bot, EV3L, "Nudge once on Enter", buttons=(2,)),
     "domabot": Demo(el.domabot, EV3L, "Reverse with an indicator", {1: (1, (100,))}),
