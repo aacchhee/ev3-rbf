@@ -38,6 +38,7 @@ function createEditor(blocks, groups) {
         }
       }
     }
+    if (['angle','reset_angle','gyro_rate'].includes(op)) def.tooltip = t('gyroTip');
     definitions.push(def);
     const argsDefault = Object.values(args).map(x => Array.isArray(x) ? x[0] : isName(x) ? x.slice(1) : x);
     const initial = encode({op, args:argsDefault});

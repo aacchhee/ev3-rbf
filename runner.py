@@ -152,6 +152,13 @@ class _InvalidResult(RuntimeError):
     """A recognized, still-running lesson reported inconsistent data."""
 
 
+class Unconfirmed(RuntimeError):
+    """The program ended without its result: someone pressed Back, or the result came too late to read."""
+
+    def __init__(self):
+        super().__init__("completion unconfirmed (Back or missed result)")
+
+
 class _Deadline(TimeoutError):
     """Distinct from a transport timeout, which makes the link unusable."""
 
@@ -169,7 +176,7 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
             if result != ev.OK[0]:
                 raise RuntimeError("EV3 program failed")
             if terminal is None:
-                raise RuntimeError("completion unconfirmed (Back or missed result)")
+                raise Unconfirmed
             step, port, outcome = terminal
             if outcome != Result.DONE:
                 limit = loop_limits.get(step) if loop_limits else None
@@ -276,7 +283,7 @@ def run_threads(brick: ev.FileSystem, image: bytes, ports: tuple[int, ...], step
                     if result != ev.OK[0]:
                         raise RuntimeError("EV3 program failed")
                     if terminal is None:
-                        raise RuntimeError("completion unconfirmed (Back or missed result)")
+                        raise Unconfirmed
                     break
                 if state == ev.RUNNING[0] and magic == MAGIC and code:
                     terminal = Result(code), port, int.from_bytes(bytes(step), "little")

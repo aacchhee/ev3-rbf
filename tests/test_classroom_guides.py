@@ -8,6 +8,7 @@ from unittest.mock import patch
 from urllib.parse import urlsplit
 
 from models import PROFILES
+from runner import Unconfirmed
 from studio.api import CHIME, Lesson, request_json, respond
 from studio import from_python
 from studio.guides.catalogue import HERE, catalogue, snapshot
@@ -95,6 +96,8 @@ class Guides(unittest.TestCase):
         self.assertEqual(send.call_args.args[2], image)
         with self.assertRaisesRegex(ValueError, "onlySound"):
             respond(dict(method="direct", **moving), object())
+        with patch("robot.run_lesson", side_effect=Unconfirmed):
+            self.assertEqual(respond(dict(method="play", **moving), object())["running"], "stopped")
         with patch("robot.run_lesson", side_effect=RuntimeError("step 1: No motor on B")):
             with self.assertRaisesRegex(RuntimeError, r"No motor on B \(Motor B at 75% for 1 s\)"):
                 respond(dict(method="play", **moving), object())

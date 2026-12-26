@@ -22,7 +22,7 @@ function fakeBluetooth() {
         body=[2,start||state.busySlot?16:64];
       } else if (size===8) {
         // A program that isn't ours has no Studio mark in its memory.
-        body=state.busySlot?[2,16,1,0,0,0,0,0,0]:state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
+        body=state.busySlot?[2,16,1,0,0,0,0,0,0]:state.backPressed||state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
       } else throw Error('unexpected direct command');
     } else {
       const code=frame[5];
@@ -248,9 +248,14 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await app.evaluate(()=>link.starts),3);
     assert.equal(await app.evaluate(()=>link.writes),3,'Run updates a stale program');
     assert.deepEqual(dialogs,[]);
-    await app.evaluate(()=>{link.corrupt=true;});
+    // Back on the EV3 ends a program without a result. That is no error.
+    await app.evaluate(()=>{link.backPressed=true;});
     await click('play');
-    assert.equal(await app.evaluate(()=>link.starts),3);
+    assert.match(await status(),/stopped on the EV3, probably with the Back button/);
+    assert.equal(await editor.locator('footer.error').count(),0);
+    await app.evaluate(()=>{link.backPressed=false;link.corrupt=true;});
+    await click('play');
+    assert.equal(await app.evaluate(()=>link.starts),4);
     assert.match(await status(),/read-back mismatch/i);
     assert.match(await editor.locator('#connect').getAttribute('aria-label'),/93%/);
     assert.deepEqual(dialogs,[]);

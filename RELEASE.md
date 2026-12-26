@@ -15,7 +15,7 @@ Build and program LEGO EV3 robots with blocks or Python, in English, Norwegian, 
 - **Android:** download `BrickStudio-Android.apk` and open it. Android asks you to allow installing from this source.
 - **Browser:** use the [website](https://aacchhee.github.io/ev3-rbf/). It also has the build guides.
 
-This is an early test version. It has passed offline checks but has not been tested on a real EV3. Raise the wheels or clear the floor before you run a program with motors. **Back** on the EV3 stops it.
+This is an early test version. The website has run its first programs on a real EV3. Driving a built robot and these apps with an EV3 are not tested yet. Raise the wheels or clear the floor before you run a program with motors. **Back** on the EV3 stops it.
 
 This Android version is signed with a test key. If you have an earlier version, Android may ask you to uninstall it first, so save your programs as files before you do.
 

@@ -591,6 +591,8 @@ ui:
   drawnLine: "linje"
   drawnDot: "prikk"
   onRobot: "Programmet fortsetter på roboten. Tilbake-knappen på klossen stopper det."
+  stoppedOnRobot: "Programmet ble stoppet på EV3-klossen, sannsynligvis med Tilbake-knappen."
+  gyroTip: "Hvis vinkelen endrer seg mens roboten står stille, trekker du ut gyrosensoren og setter den inn igjen. Ikke rør roboten imens."
   loadingPython: "Laster Python …"
   loadingTools: "Laster robotverktøyene …"
   slowLoad: "Laster fortsatt. Første besøk tar lengre tid."

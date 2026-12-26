@@ -591,6 +591,8 @@ ui:
   drawnLine: "Linie"
   drawnDot: "Punkt"
   onRobot: "Das Programm läuft auf dem Roboter weiter. Die Zurück-Taste am Stein stoppt es."
+  stoppedOnRobot: "Das Programm wurde am EV3 gestoppt, wahrscheinlich mit der Zurück-Taste."
+  gyroTip: "Wenn sich der Winkel ändert, obwohl der Roboter stillsteht, ziehe den Gyrosensor ab und stecke ihn wieder ein. Bewege den Roboter dabei nicht."
   loadingPython: "Python wird geladen …"
   loadingTools: "Roboter-Werkzeuge werden geladen …"
   slowLoad: "Lädt noch. Der erste Besuch dauert länger."

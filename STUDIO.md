@@ -2,7 +2,7 @@
 
 A student can start with blocks on an Android tablet, convert the lesson to Python and carry the same file into VS Code. Windows and Android bundle the editor and Python locally. The Python library also works on its own.
 
-**This draft is for offline evaluation.** Use **Simulate** and **Check**. Leave **Connect EV3** and the physical robot buttons alone during offline tests. Neither app has been tested with a real brick.
+**This is an early test version.** The website has run programs on a real EV3 (see [what was tested](#tested-on-a-real-ev3)). Driving a built robot and the Windows and Android apps have not been tested with a real brick yet.
 
 ## First lesson
 
@@ -141,14 +141,14 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 After **Connect EV3** (the brick symbol, which then shows the battery level), the physical buttons act immediately. The first two use
 `../prjs/PyRBF/Lesson.rbf` and can overwrite it. **Run from PC** only plays
 sounds and waits. Clear the path before running motors, and press **Back** on the EV3 to stop.
-Motor lessons sent from Brick Studio have not been tested on a real brick yet. See the
+Motors have been tested loose on a table, not in a built robot. See the
 [connection guide](classroom/README.md#connect-from-windows).
 
 ### How long can a loop run?
 
 **Repeat until**, `while` and **forever** run until their condition or the program ends them, like in Python. If the condition never comes true, the loop goes on until someone presses **Back** on the EV3.
 
-In the published EV3 firmware, **Back** stops the program and the menu program then stops all motors. The lesson cannot block it. This has been read in the firmware source and still has to be seen on a real EV3.
+In the published EV3 firmware, **Back** stops the program and the menu program then stops all motors. The lesson cannot block it. A test on a real EV3 confirmed it, also for a loop without a pause. The page then says that the program was stopped on the EV3.
 
 The simulator adds 20 ms to each round of a loop that watches a sensor or the timer and has no wait of its own. A loop that only calculates takes no time in the simulation and a few milliseconds on the EV3. The simulator stops after 1,000,000 steps and names the step.
 
@@ -171,7 +171,23 @@ Two [brick limits](DESIGN.md) can stop a simple lesson even when a preview succe
 
 A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 2,000 blocks, 24 nested levels, 64 simultaneous stacks, 500 displayed trace events.
 
-Every block has run in the EV3's published firmware source, built for a PC with simulated motors and sensors, and was compared with the simulator. It has not run on a real EV3 yet. Do not retire Classroom on the basis of these offline checks.
+Every block has run in the EV3's published firmware source, built for a PC with simulated motors and sensors, and was compared with the simulator. Do not retire Classroom on the basis of these offline checks.
+
+### Tested on a real EV3
+
+On 26 December 2026 these programs were sent from the website to one EV3 with the core set sensors. The motors were loose, not in a robot.
+
+- **Connect EV3** and **Run on robot**, from blocks and from Python
+- Tones, `print`, a `for` loop and a function of the student's own
+- A `while` loop that waits for the touch sensor
+- Motors B and C, one exact rotation forward and back, and stopping
+- The **Back** button, also in a loop without a pause
+- Gyro angle, colour together with reflected light, distance
+- Three stacks at the same time, with a light, a sound and an image
+
+Still untested: driving on the floor, My Blocks, and both apps.
+
+If the gyro angle changes while the robot stands still, unplug the gyro sensor and plug it in again without moving the robot.
 
 ## Building and reviewing
 

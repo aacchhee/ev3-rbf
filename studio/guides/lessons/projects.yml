@@ -149,7 +149,7 @@ activities:
     check: ["Each junction reliably plays its own sound.","Hvert kryss gir riktig lyd flere ganger på rad.","На каждом узле звучит свой сигнал.","Jeder Knoten löst zuverlässig seinen Ton aus."]
   gyro:
     name: ["Four exact turns","Fire nøyaktige svinger","Четыре точных поворота","Vier genaue Drehungen"]
-    setup: ["Start on level ground, facing a taped arrow. Zero the gyro with the robot still.","Start flatt, vendt mot en tapepil. Nullstill gyroen mens roboten står stille.","Начни на ровном полу вдоль стрелки. Обнули гироскоп в покое.","Starte auf ebenem Boden am Klebepfeil. Nulle den Gyro im Stand."]
+    setup: ["Start on level ground, facing a taped arrow. Zero the gyro with the robot still. If the angle still changes, replug the sensor.","Start flatt, vendt mot en tapepil. Nullstill gyroen mens roboten står stille. Endrer vinkelen seg likevel, kobler du sensoren til på nytt.","Начни на ровном полу вдоль стрелки. Обнули гироскоп в покое. Если угол всё равно меняется, подключи датчик заново.","Starte auf ebenem Boden am Klebepfeil. Nulle den Gyro im Stand. Ändert sich der Winkel trotzdem, stecke den Sensor neu ein."]
     task: ["Use the gyro to turn 90° four times in the same direction.","Bruk gyroen til å svinge 90° fire ganger samme vei.","Поверни на 90° четыре раза в одну сторону по гироскопу.","Drehe mit dem Gyro viermal um 90° in dieselbe Richtung."]
     check: ["Compare the final heading with the arrow. Aim for less than 5° error.","Mål avvik fra pila. Sikt på under 5°.","Сравни с направлением стрелки. Ошибка — менее 5°.","Ziele auf weniger als 5° Abweichung zum Pfeil."]
   maze:

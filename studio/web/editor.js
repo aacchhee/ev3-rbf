@@ -491,7 +491,7 @@ async function start() {
     if (method === 'direct' && !result.tones) throw Error(t('onlySound'));
     status(t(method === 'play' && result.mask ? 'moving' : method+'Hint'));
     const {running} = await send(method,lesson);
-    status(t(running ? 'onRobot' : done));
+    status(t(running === 'stopped' ? 'stoppedOnRobot' : running ? 'onRobot' : done));
   });
   // The main action also leads to the connection. Running still needs its own press.
   const run = $('play').onclick, ready = action(async () => { clear = !await blocked(); });

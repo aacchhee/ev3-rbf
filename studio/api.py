@@ -140,9 +140,12 @@ def respond(request, brick=None):
 
 
 def _run(robot, brick, lang):
-    """Return True if the lesson goes on by itself."""
+    """Return True if the lesson goes on by itself, "stopped" if it ended before its last step."""
+    from runner import Unconfirmed
     try:
         return bool(robot.run_live(brick, allow_motion=True))
+    except Unconfirmed:
+        return "stopped"
     except RuntimeError as error:
         # "step 3: No motor on B" means little without the step it names.
         found = re.match(r"step (\d+): (.*)", str(error), re.S)

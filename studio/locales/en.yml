@@ -615,6 +615,8 @@ ui:
   drawnLine: "line"
   drawnDot: "dot"
   onRobot: "The program keeps running on the robot. The Back button on the brick stops it."
+  stoppedOnRobot: "The program was stopped on the EV3, probably with the Back button."
+  gyroTip: "If the angle changes while the robot stands still, unplug the gyro sensor and plug it in again. Do not move the robot meanwhile."
   loadingPython: "Loading Python…"
   loadingTools: "Loading the robot tools…"
   slowLoad: "Still loading. The first visit takes longer."
