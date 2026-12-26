@@ -11,7 +11,7 @@ async function checkReports(book) {
     assert.equal(await book.locator('#cards button').count(),marks.length);
   }
   await book.locator('#colour').selectOption('');
-  await book.locator('[data-id=enterprise]').click();
+  await book.locator('[data-id=homi3]').click();
   assert.equal(await book.locator('#mark').textContent(),"Follows the author's guide");
   assert.equal(await book.locator('#problem').isVisible(),false);
   await book.locator('#list').click();
