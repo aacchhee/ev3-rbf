@@ -149,11 +149,22 @@ function assembly(step) {
   views.push(drawing(view,'build',n));
   return views;
 }
-// Our own models have a parts tray, sometimes a close-up, and the build.
+// Our own drawings have a parts tray, sometimes close-ups, and the build.
+const closeUps=(path,count)=>Array.from({length:count},(_,i)=>path+'-d'+(i ? i+1 : '')+'.webp');
 function ownAssembly(n) {
   const [parts,detail]=supplements[section].own[n-1], path='illustrations/own/'+section+'/'+n;
   const views=[drawing(partTray(parts,'own/parts','.webp'),'parts',n)];
-  if (detail) views.push(drawing(plateView(path+'-d.webp',t('detail')+' '+n),'detail',n));
+  if (detail===1) views.push(drawing(plateView(closeUps(path,1)[0],t('detail')+' '+n),'detail',n));
+  else if (detail) {
+    const strip=node('span','');
+    strip.className='insets';
+    closeUps(path,detail).forEach((src,i)=>{
+      const pane=node('span','');
+      pane.append(node('strong',String(i+1)),art(src,t('detail')+' '+(i+1)));
+      strip.append(pane);
+    });
+    views.push(drawing(strip,'detail',n));
+  }
   views.push(drawing(plateView(path+'.webp',t('build')+' '+n),'build',n));
   return views;
 }
@@ -312,7 +323,7 @@ el('savePictures').onclick=async()=>{
     if (info.own) {
       const path='illustrations/own/';
       files.push(path+id+'/cover.webp',...new Set(info.own.flatMap(([parts,detail],i)=>[path+id+'/'+(i+1)+'.webp',
-        ...(detail?[path+id+'/'+(i+1)+'-d.webp']:[]),...parts.split(' ').map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
+        ...closeUps(path+id+'/'+(i+1),detail),...parts.split(' ').map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
     }
     for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
     for(const file of files) {
@@ -352,7 +363,7 @@ function showCourse() {
   const info=supplements[section];
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course.querySelector('[data-plate]');
-  const credit=info?.own ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  const credit=info?.designer ? info.designer+' · LEGO · '+t('redrawnGuide') : info?.own ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
   el('licence').hidden=!!info && !info.license && !info.own;
   el('licence').href=info?.own ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
@@ -554,7 +565,7 @@ function drawCards() {
     const ready = hasPictures(item.id);
     const course = sheets.has(item.id);
     const chipLabel = supplements[item.id]?.sourceOnly ? 'sourceOnly' :
-      ready ? (course || sequences[item.id] || item.own ? 'guided' : 'pages') : item.kind;
+      ready ? (course || sequences[item.id] || supplements[item.id]?.own ? 'guided' : 'pages') : item.kind;
     const chip = node('span',t(chipLabel));
     chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');

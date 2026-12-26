@@ -26,10 +26,10 @@
    "Ein mittlerer Motor treibt die Hinterräder über ein offenes Differenzial an. In der Kurve kann sich das äußere Rad schneller drehen. Ein großer Motor schwenkt die Vorderachse. Fährt das Auto rückwärts, nimm im Programm negative Leistung."
   ],
   [
-   "There are no steering stops. Start with the front wheels straight. Limit the program to 12° to each side. The motor must hold the angle.",
-   "Styringen har ingen stoppere. Start med forhjulene rett frem. Begrens programmet til 12° til hver side. Motoren må holde vinkelen.",
-   "У руля нет упоров. Начинайте с прямым положением передних колёс. Ограничьте поворот в программе до 12° в каждую сторону. Мотор должен удерживать угол.",
-   "Die Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern. Begrenze das Programm auf 12° je Seite. Der Motor muss den Winkel halten."
+   "The front wheels run behind the steering axle. This helps the car drive straight. There are no steering stops. Start with the front wheels straight. Limit the program to 12° to each side. The motor must hold the angle.",
+   "Forhjulene går bak styreakselen. Det hjelper bilen å kjøre rett frem. Styringen har ingen stoppere. Start med forhjulene rett frem. Begrens programmet til 12° til hver side. Motoren må holde vinkelen.",
+   "Передние колёса идут позади рулевой оси. Это помогает машине ехать прямо. У руля нет упоров. Начинайте с прямым положением передних колёс. Ограничьте поворот в программе до 12° в каждую сторону. Мотор должен удерживать угол.",
+   "Die Vorderräder laufen hinter der Lenkachse. Das hilft dem Auto, geradeaus zu fahren. Die Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern. Begrenze das Programm auf 12° je Seite. Der Motor muss den Winkel halten."
   ],
   [
    "The EV3 sits high. By calculation the car tips over sideways at about 24°. Drive slowly in curves and stay on a flat floor.",
@@ -111,7 +111,7 @@
   },
   {
    "text": [
-    "Stand two grey 11L beams on each side. Press their lowest holes onto the blue pins. Press the top holes onto the black pins of the upper frame. Half of each blue pin still sticks out.",
+    "Stand two grey 11L beams on each side. Press their lowest holes onto the blue pins. Press the top holes onto the black pins of the upper frame. One hole length of each blue pin still sticks out.",
     "Sett to grå 11L-bjelker på hver side. Trykk de nederste hullene på de blå pinnene. Trykk de øverste hullene på de svarte pinnene i den øvre rammen. De blå pinnene stikker fortsatt ut én hullengde.",
     "Поставьте с каждой стороны две серые балки 11L. Наденьте их нижними отверстиями на синие штифты. Верхними отверстиями наденьте на чёрные штифты верхней рамки. Синие штифты всё ещё выступают на один модуль.",
     "Stelle auf jede Seite zwei graue 11L-Balken. Drücke die untersten Löcher auf die blauen Stifte. Drücke die obersten Löcher auf die schwarzen Stifte des oberen Rahmens. Die blauen Stifte stehen noch eine Lochlänge vor."
@@ -171,20 +171,20 @@
   },
   {
    "text": [
-    "Count the grey 9L beams from the rear. Lay a grey 5L beam across holes 7 and another across holes 9. Fix the front one with two black pins. Push two long blue pins, long end first, from above through the rear one. One hole length sticks out on top. The middle holes stay empty.",
-    "Tell bakfra på de grå 9L-bjelkene. Legg en grå 5L-bjelke på tvers over hull 7 og en til over hull 9. Fest den fremre med to svarte pinner. Trykk to lange blå pinner, lang ende først, ovenfra gjennom den bakre. Én hullengde stikker opp. Hullene i midten står tomme.",
-    "Считайте на серых балках 9L сзади. Положите серую балку 5L поперёк на отверстия 7 и ещё одну на отверстия 9. Переднюю закрепите двумя чёрными штифтами. Через заднюю вставьте сверху два длинных синих штифта длинным концом вниз. Сверху выступает один модуль. Средние отверстия остаются пустыми.",
-    "Zähle an den grauen 9L-Balken von hinten. Lege einen grauen 5L-Balken quer über die Löcher 7 und einen über die Löcher 9. Befestige den vorderen mit zwei schwarzen Stiften. Stecke durch den hinteren von oben zwei lange blaue Stifte mit dem langen Ende voran. Oben steht eine Lochlänge vor. Die mittleren Löcher bleiben leer."
+    "Count the grey 9L beams from the rear. Stand two black pins in holes 9 and press a grey 5L beam onto them with its end holes. Lay another grey 5L beam across holes 7. From above, push a long blue pin, long end first, through each of its end holes. One hole length sticks out on top. The middle holes stay empty.",
+    "Tell bakfra på de grå 9L-bjelkene. Sett to svarte pinner opp i hull 9, og trykk en grå 5L-bjelke på dem med endehullene. Legg en grå 5L-bjelke til på tvers over hull 7. Trykk en lang blå pinne ovenfra, lang ende først, gjennom hvert av endehullene på den. Én hullengde stikker opp. Hullene i midten står tomme.",
+    "Считайте на серых балках 9L сзади. Вставьте вверх два чёрных штифта в отверстия 9 и наденьте на них серую балку 5L крайними отверстиями. Вторую серую балку 5L положите поперёк на отверстия 7. Через каждое её крайнее отверстие вставьте сверху длинный синий штифт длинным концом вниз. Сверху выступает один модуль. Средние отверстия остаются пустыми.",
+    "Zähle an den grauen 9L-Balken von hinten. Stecke zwei schwarze Stifte nach oben in die Löcher 9 und drücke einen grauen 5L-Balken mit den Endlöchern darauf. Lege einen zweiten grauen 5L-Balken quer über die Löcher 7. Stecke von oben durch jedes seiner Endlöcher einen langen blauen Stift mit dem langen Ende voran. Oben steht eine Lochlänge vor. Die mittleren Löcher bleiben leer."
    ],
-   "parts": "32316-71:2 2780-0:2 6558-1:2",
+   "parts": "2780-0:2 32316-71:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Hold the large steering motor under the two 5L beams. The red hub is in front and its axis stands upright. The cable socket points to the rear. Put a grey bush flush on top of two 8L axles. Push each axle down through a 5L beam, two bushes, the upper motor tab, one bush and the lower tab. Use the first and the last tab hole. Lock each lower end with a grey bush.",
-    "Hold den store styremotoren under de to 5L-bjelkene. Det røde navet er foran, og navaksen står loddrett. Kabelkontakten peker bakover. Sett en grå bøssing helt øverst på to 8L-aksler. Skyv hver aksel ned gjennom en 5L-bjelke, to bøssinger, den øvre motorfliken, én bøssing og den nedre fliken. Bruk det første og det siste hullet i flikene. Lås hver nedre ende med en grå bøssing.",
-    "Держите большой рулевой мотор под двумя балками 5L. Красная ступица впереди, её ось стоит вертикально. Гнездо кабеля смотрит назад. Наденьте серую втулку на самый верх двух осей 8L. Проведите каждую ось вниз через балку 5L, две втулки, верхний выступ мотора, одну втулку и нижний выступ. Используйте первое и последнее отверстие выступов. Закрепите каждый нижний конец серой втулкой.",
-    "Halte den großen Lenkmotor unter die beiden 5L-Balken. Die rote Nabe ist vorn, ihre Achse steht senkrecht. Die Kabelbuchse zeigt nach hinten. Setze auf zwei 8L-Achsen oben bündig eine graue Buchse. Schiebe jede Achse nach unten durch einen 5L-Balken, zwei Buchsen, die obere Motorlasche, eine Buchse und die untere Lasche. Nimm das erste und das letzte Loch der Laschen. Sichere jedes untere Ende mit einer grauen Buchse."
+    "Hold the large steering motor under the two 5L beams. The red hub is in front and its axis stands upright. The cable socket points to the rear. The wide part of the motor is on the left, seen from behind. Put a grey bush flush on top of two 8L axles. Push each axle down through a 5L beam, two bushes, the upper motor tab, one bush and the lower tab. Use the first and the last tab hole. Lock each lower end with a grey bush.",
+    "Hold den store styremotoren under de to 5L-bjelkene. Det røde navet er foran, og navaksen står loddrett. Kabelkontakten peker bakover. Den brede delen av motoren er til venstre, sett bakfra. Sett en grå bøssing helt øverst på to 8L-aksler. Skyv hver aksel ned gjennom en 5L-bjelke, to bøssinger, den øvre motorfliken, én bøssing og den nedre fliken. Bruk det første og det siste hullet i flikene. Lås hver nedre ende med en grå bøssing.",
+    "Держите большой рулевой мотор под двумя балками 5L. Красная ступица впереди, её ось стоит вертикально. Гнездо кабеля смотрит назад. Широкая часть мотора слева, если смотреть сзади. Наденьте серую втулку на самый верх двух осей 8L. Проведите каждую ось вниз через балку 5L, две втулки, верхний выступ мотора, одну втулку и нижний выступ. Используйте первое и последнее отверстие выступов. Закрепите каждый нижний конец серой втулкой.",
+    "Halte den großen Lenkmotor unter die beiden 5L-Balken. Die rote Nabe ist vorn, ihre Achse steht senkrecht. Die Kabelbuchse zeigt nach hinten. Der breite Teil des Motors liegt links, von hinten gesehen. Setze auf zwei 8L-Achsen oben bündig eine graue Buchse. Schiebe jede Achse nach unten durch einen 5L-Balken, zwei Buchsen, die obere Motorlasche, eine Buchse und die untere Lasche. Nimm das erste und das letzte Loch der Laschen. Sichere jedes untere Ende mit einer grauen Buchse."
    ],
    "parts": "95658-15:1 3707-0:2 3713-71:10",
    "detail": true
@@ -211,30 +211,30 @@
   },
   {
    "text": [
-    "Push the round ends of five blue axle pins into two grey 5L beams: three pins in the front beam, two in the end holes of the rear beam. The middle hole of the rear beam stays empty. Press the cross ends into the blocks from below.",
-    "Trykk de runde endene av fem blå akselpinner i to grå 5L-bjelker: tre pinner i den fremre bjelken og to i endehullene på den bakre. Hullet i midten av den bakre bjelken står tomt. Trykk kryssendene inn i klossene nedenfra.",
-    "Вставьте круглые концы пяти синих осевых штифтов в две серые балки 5L: три штифта в переднюю балку, два в крайние отверстия задней. Среднее отверстие задней балки остаётся пустым. Вдавите крестовые концы в блоки снизу.",
-    "Stecke die runden Enden von fünf blauen Achsstiften in zwei graue 5L-Balken: drei Stifte in den vorderen Balken, zwei in die Endlöcher des hinteren. Das mittlere Loch des hinteren Balkens bleibt leer. Drücke die Kreuzenden von unten in die Blöcke."
+    "Push the round ends of five blue axle pins into two grey 5L beams: three pins in the rear beam, two in the end holes of the front beam. The middle hole of the front beam stays empty. Press the cross ends into the blocks from below.",
+    "Trykk de runde endene av fem blå akselpinner i to grå 5L-bjelker: tre pinner i den bakre bjelken og to i endehullene på den fremre. Hullet i midten av den fremre bjelken står tomt. Trykk kryssendene inn i klossene nedenfra.",
+    "Вставьте круглые концы пяти синих осевых штифтов в две серые балки 5L: три штифта в заднюю балку, два в крайние отверстия передней. Среднее отверстие передней балки остаётся пустым. Вдавите крестовые концы в блоки снизу.",
+    "Stecke die runden Enden von fünf blauen Achsstiften in zwei graue 5L-Balken: drei Stifte in den hinteren Balken, zwei in die Endlöcher des vorderen. Das mittlere Loch des vorderen Balkens bleibt leer. Drücke die Kreuzenden von unten in die Blöcke."
    ],
    "parts": "43093-1:5 32316-71:2",
    "detail": true
   },
   {
    "text": [
-    "Put a grey bush flush on the lower end of a 12L axle. Push the axle up through the empty hole in the rear 5L beam and through the middle block. Add five grey bushes. Push the axle through the red hub until one hole length shows on top. Lock it there with a grey bush. Turn the hub by hand until the carrier stands straight.",
-    "Sett en grå bøssing helt nederst på en 12L-aksel. Skyv akselen opp gjennom det tomme hullet i den bakre 5L-bjelken og gjennom den midterste klossen. Sett på fem grå bøssinger. Skyv akselen gjennom det røde navet til én hullengde stikker opp. Lås den der med en grå bøssing. Drei navet for hånd til holderen står rett.",
-    "Наденьте серую втулку на самый низ оси 12L. Проведите ось вверх через пустое отверстие задней балки 5L и через средний блок. Наденьте пять серых втулок. Проведите ось через красную ступицу, чтобы сверху выступал один модуль. Закрепите её там серой втулкой. Поверните ступицу рукой, чтобы держатель стоял прямо.",
-    "Stecke eine graue Buchse bündig auf das untere Ende einer 12L-Achse. Schiebe die Achse von unten durch das leere Loch im hinteren 5L-Balken und durch den mittleren Block. Setze fünf graue Buchsen auf. Schiebe die Achse durch die rote Nabe, bis oben eine Lochlänge übersteht. Sichere sie dort mit einer grauen Buchse. Drehe die Nabe von Hand, bis der Träger gerade steht."
+    "Put a grey bush flush on the lower end of a 12L axle. Push the axle up through the empty hole in the front 5L beam and through the middle block. Add five grey bushes. Push the axle through the red hub until one hole length shows on top. Lock it there with a grey bush. Turn the hub by hand until the carrier stands straight. The 5L beam with three pins is at the rear.",
+    "Sett en grå bøssing helt nederst på en 12L-aksel. Skyv akselen opp gjennom det tomme hullet i den fremre 5L-bjelken og gjennom den midterste klossen. Sett på fem grå bøssinger. Skyv akselen gjennom det røde navet til én hullengde stikker opp. Lås den der med en grå bøssing. Drei navet for hånd til holderen står rett. 5L-bjelken med tre pinner er bak.",
+    "Наденьте серую втулку на самый низ оси 12L. Проведите ось вверх через пустое отверстие передней балки 5L и через средний блок. Наденьте пять серых втулок. Проведите ось через красную ступицу, чтобы сверху выступал один модуль. Закрепите её там серой втулкой. Поверните ступицу рукой, чтобы держатель стоял прямо. Балка 5L с тремя штифтами находится сзади.",
+    "Stecke eine graue Buchse bündig auf das untere Ende einer 12L-Achse. Schiebe die Achse von unten durch das leere Loch im vorderen 5L-Balken und durch den mittleren Block. Setze fünf graue Buchsen auf. Schiebe die Achse durch die rote Nabe, bis oben eine Lochlänge übersteht. Sichere sie dort mit einer grauen Buchse. Drehe die Nabe von Hand, bis der Träger gerade steht. Der 5L-Balken mit drei Stiften liegt hinten."
    ],
    "parts": "3708-0:1 3713-71:7",
    "detail": true
   },
   {
    "text": [
-    "Slide a 12L axle through the round holes of all three blocks. Put a grey bush on each side, close to the outer blocks. The axle must turn easily.",
-    "Skyv en 12L-aksel gjennom de runde hullene i alle tre klossene. Sett en grå bøssing på hver side, nær de ytre klossene. Akselen skal gå lett rundt.",
-    "Проведите ось 12L через круглые отверстия всех трёх блоков. Наденьте с каждой стороны серую втулку рядом с крайним блоком. Ось должна легко вращаться.",
-    "Schiebe eine 12L-Achse durch die runden Löcher aller drei Blöcke. Setze auf jeder Seite eine graue Buchse nahe an den äußeren Block. Die Achse muss sich leicht drehen."
+    "Slide a 12L axle through the round holes of all three blocks. It sits behind the upright axle. Put a grey bush on each side, close to the outer blocks. The axle must turn easily.",
+    "Skyv en 12L-aksel gjennom de runde hullene i alle tre klossene. Den sitter bak den loddrette akselen. Sett en grå bøssing på hver side, nær de ytre klossene. Akselen skal gå lett rundt.",
+    "Проведите ось 12L через круглые отверстия всех трёх блоков. Она находится позади вертикальной оси. Наденьте с каждой стороны серую втулку рядом с крайним блоком. Ось должна легко вращаться.",
+    "Schiebe eine 12L-Achse durch die runden Löcher aller drei Blöcke. Sie liegt hinter der senkrechten Achse. Setze auf jeder Seite eine graue Buchse nahe an den äußeren Block. Die Achse muss sich leicht drehen."
    ],
    "parts": "3708-0:1 3713-71:2",
    "detail": true
@@ -251,10 +251,10 @@
   },
   {
    "text": [
-    "Lower the EV3 onto the four black pins, ports A–D to the front. Plug in the cables. Port A goes to the large steering motor, port B to the medium drive motor. Keep the cables above the front wheels and away from the gears. Turn the front wheels 12° to each side by hand. Nothing may touch. Lift the car by the white beams. For a new battery, pull the EV3 straight up.",
-    "Senk EV3-klossen ned på de fire svarte pinnene med port A–D fremover. Koble til kablene. Port A går til den store styremotoren og port B til den mellomstore drivmotoren. Hold kablene over forhjulene og unna tannhjulene. Drei forhjulene 12° til hver side for hånd. Ingenting skal ta borti. Løft bilen i de hvite bjelkene. Dra EV3-klossen rett opp når du skal bytte batteri.",
-    "Опустите блок EV3 на четыре чёрных штифта портами A–D вперёд. Подключите кабели. Порт A идёт к большому рулевому мотору, порт B к среднему приводному. Держите кабели выше передних колёс и подальше от шестерён. Поверните передние колёса рукой на 12° в каждую сторону. Ничего не должно задевать. Поднимайте машину за белые балки. Для замены батареи снимите блок EV3 прямо вверх.",
-    "Senke den EV3-Stein mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte. Stecke die Kabel ein. Anschluss A geht zum großen Lenkmotor, Anschluss B zum mittleren Antriebsmotor. Halte die Kabel über den Vorderrädern und weg von den Zahnrädern. Drehe die Vorderräder von Hand 12° zu jeder Seite. Nichts darf anstoßen. Hebe das Auto an den weißen Balken an. Zum Batteriewechsel ziehst du den EV3-Stein gerade nach oben ab."
+    "Hold the grey 9L beams from below and press the EV3 onto the four black pins, ports A–D to the front. Plug in the cables. Port A goes to the large steering motor, port B to the medium drive motor. Keep the cables above the front wheels and away from the gears. Turn the front wheels 12° to each side by hand. Nothing may touch. Lift the car by the white beams. For a new battery, pull the EV3 straight up.",
+    "Hold de grå 9L-bjelkene nedenfra, og trykk EV3-klossen ned på de fire svarte pinnene med port A–D fremover. Koble til kablene. Port A går til den store styremotoren og port B til den mellomstore drivmotoren. Hold kablene over forhjulene og unna tannhjulene. Drei forhjulene 12° til hver side for hånd. Ingenting skal ta borti. Løft bilen i de hvite bjelkene. Dra EV3-klossen rett opp når du skal bytte batteri.",
+    "Придерживайте серые балки 9L снизу и наденьте блок EV3 на четыре чёрных штифта портами A–D вперёд. Подключите кабели. Порт A идёт к большому рулевому мотору, порт B к среднему приводному. Держите кабели выше передних колёс и подальше от шестерён. Поверните передние колёса рукой на 12° в каждую сторону. Ничего не должно задевать. Поднимайте машину за белые балки. Для замены батареи снимите блок EV3 прямо вверх.",
+    "Halte die grauen 9L-Balken von unten fest und drücke den EV3-Stein mit den Anschlüssen A–D nach vorn auf die vier schwarzen Stifte. Stecke die Kabel ein. Anschluss A geht zum großen Lenkmotor, Anschluss B zum mittleren Antriebsmotor. Halte die Kabel über den Vorderrädern und weg von den Zahnrädern. Drehe die Vorderräder von Hand 12° zu jeder Seite. Nichts darf anstoßen. Hebe das Auto an den weißen Balken an. Zum Batteriewechsel ziehst du den EV3-Stein gerade nach oben ab."
    ],
    "parts": "95646-15:1",
    "detail": true

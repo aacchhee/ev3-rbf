@@ -24,7 +24,12 @@ module.exports = function stage(dist) {
   // Our own models have no page elsewhere, so they stay out of the index of sources.
   const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').map(id=>
     [id,JSON.parse(get('own/'+id+'/model.json'))]));
-  for (const [id,{name,kit,lesson,ports,optional}] of Object.entries(own)) {
+  for (const [id,{name,kit,lesson,ports,optional,designer}] of Object.entries(own)) {
+    // Our drawings of a robot from the catalogue. Its designer, ports and link stay as they are there.
+    if (designer) {
+      assert.ok(items.some(item=>item.id===id),id);
+      continue;
+    }
     assert.ok(/^[a-z][a-z-]+$/.test(id) && !Object.hasOwn(urls,id),id);
     items.push({id,group:'Brick Studio',author:'Brick Studio',kind:'ownModel',own:true,
       profiles:[{id,name,kit,lesson,ports,optional}]});
@@ -41,7 +46,7 @@ module.exports = function stage(dist) {
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
   const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own)).sort());
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own).filter(id=>!own[id].designer)).sort());
   const pieces=require('./cad/step-parts.json'), details={};
   for (const id of Object.keys(pieces)) {
     for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
@@ -112,7 +117,8 @@ module.exports = function stage(dist) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
   }
   for (const id of excluded) delete introductions[id];
-  for (const [id,{summary,projects,use}] of Object.entries(own)) {
+  for (const [id,{summary,projects,use,designer}] of Object.entries(own)) {
+    if (designer) continue;
     assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
     introductions[id]={summary,projects,use};
   }

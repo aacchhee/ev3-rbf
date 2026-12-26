@@ -420,28 +420,6 @@ spik3r:
         - page: 71
           text: ["Build the two front pincers. Mount the infrared eyes between them and build the separate beacon holder last.", "Bygg begge klørne foran. Fest IR-øynene mellom dem og bygg den løse holderen til IR-senderen til slutt.", "Соберите передние клешни. Между ними поставьте ИК-датчик. В конце соберите отдельную подставку для маяка.", "Baue beide Scheren vorn. Setze die Infrarotaugen dazwischen und baue zuletzt den separaten Halter für die Fernsteuerung."]
 
-rac3r:
-  credit: ["Laurens Valk · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Laurens Valk · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Laurens Valk · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Laurens Valk · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
-  chapters:
-    - title: ["Front steering", "Styring foran", "Рулевой механизм", "Vorderradlenkung"]
-      steps:
-        - page: 2
-          text: ["Use the parts picture to match axle lengths. Set aside the four tyres and find the medium motor.", "Finn riktige aksellengder på delebildet. Legg de fire dekkene til side og finn den mellomstore motoren.", "Сверьте длины осей со списком деталей. Отложите четыре шины и найдите средний мотор.", "Vergleiche die Achslängen mit der Teileübersicht. Lege die vier Reifen beiseite und suche den mittleren Motor."]
-        - page: 3
-          text: ["Fit the two long black beams to the steering motor. Build the red and black linkage across the front.", "Fest de to lange svarte bjelkene til styremotoren. Bygg den røde og svarte styrestangen på tvers foran.", "Прикрепите две длинные чёрные балки к рулевому мотору. Спереди соберите красно-чёрную поперечную тягу.", "Stecke die beiden langen schwarzen Balken an den Lenkmotor. Baue die rot-schwarze Lenkstange quer vor den Motor."]
-        - page: 9
-          text: ["Fit a large motor on each side. Join the motors with the rectangular frame and leave the rear hubs clear.", "Fest en stor motor på hver side. Koble dem sammen med den rektangulære rammen og hold navene bak frie.", "Установите по большому мотору с обеих сторон. Соедините их прямоугольной рамой, оставив задние ступицы открытыми.", "Setze an jede Seite einen großen Motor. Verbinde beide mit dem rechteckigen Rahmen und lass die hinteren Naben frei."]
-        - page: 12
-          text: ["Assemble the front axle with two wheels. Attach it under the steering links with the wheels parallel.", "Bygg forakslingen med to hjul. Fest den under styrestagene med hjulene parallelle.", "Соберите переднюю ось с двумя колёсами. Закрепите её под рулевыми тягами, поставив колёса параллельно.", "Baue die Vorderachse mit zwei Rädern. Befestige sie mit parallelen Rädern unter den Lenkstangen."]
-    - title: ["Truck cab", "Førerhus", "Кабина", "Fahrerhaus"]
-      steps:
-        - page: 14
-          text: ["Make one side panel for each side and fit the rear wheels. Build the white bumper across the front.", "Lag ett sidepanel til hver side og monter bakhjulene. Bygg den hvite støtfangeren foran.", "Соберите боковые панели и установите задние колёса. Спереди поставьте белый бампер.", "Baue beide Seitenteile und bringe die Hinterräder an. Setze die weiße Stoßstange vorn an."]
-        - page: 20
-          text: ["Point the infrared eyes forward. Fit the cab panels around the sensor and the roof support above it.", "Rett IR-øynene frem. Monter førerhusplatene rundt sensoren og takstøtten over den.", "Направьте ИК-датчик вперёд. Установите вокруг него панели кабины, а сверху — опору крыши.", "Richte die Infrarotaugen nach vorn. Montiere die Fahrerhausteile um den Sensor und die Dachstütze darüber."]
-        - page: 28
-          text: ["Stand the EV3 on its side behind the cab. Follow the final photographs to route the cables between the motors.", "Sett EV3-klossen på høykant bak førerhuset. Følg de siste bildene for å legge kablene mellom motorene.", "Поставьте EV3 на ребро за кабиной. По последним фотографиям проложите кабели между моторами.", "Stelle den EV3 hochkant hinter das Fahrerhaus. Verlege die Kabel wie auf den letzten Fotos zwischen den Motoren."]
-
 robodoz3r:
   credit: ["Mark Crosbie · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Mark Crosbie · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Mark Crosbie · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Mark Crosbie · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:

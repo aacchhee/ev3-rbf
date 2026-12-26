@@ -589,6 +589,7 @@ robots:
   - models: ["rac3r"]
     summary: ["Front steering and rear drive let this racer corner like a car.","Forhjulsstyring og bakhjulsdrift lar racerbilen svinge som en bil.","Гонщик с задним приводом поворачивает передними колёсами.","Der Rennwagen lenkt vorne und wird hinten angetrieben."]
     projects: ["centre","slalom","circle","speed"]
+    needs: ["You need one EV3 Home set, 31313.", "Du trenger ett EV3-hjemmesett, 31313.", "Нужен один домашний набор EV3, 31313.", "Du brauchst ein EV3-Home-Set, 31313."]
   - models: ["robodoz3r"]
     summary: ["A bulldozer on tracks can raise its blade to clear a path.","En bulldoser på belter kan løfte skjæret for å rydde vei.","Гусеничный бульдозер поднимает отвал и расчищает путь.","Eine Planierraupe kann ihr Schild heben und einen Weg freiräumen."]
     projects: ["push","lift","grip"]

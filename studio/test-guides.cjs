@@ -27,17 +27,20 @@ async function checkReports(book) {
     await book.locator('[data-id="'+id+'"]').click();
     const model=require('./guides/own/'+id+'/model.json'), steps=book.locator('#stepNumber');
     assert.equal(await steps.locator('option').count(),model.steps.length,id);
-    assert.equal(await book.locator('.source').isVisible(),false);
-    assert.match(await book.locator('#credits').textContent(),/^Model inspired by Fllcasts .*LDraw\.org/);
+    // A redrawn LEGO robot names its designer and keeps the link to LEGO's guide.
+    assert.equal(await book.locator('.source').isVisible(),!!model.designer);
+    if (model.designer) assert.ok((await book.locator('#credits').textContent()).startsWith(model.designer+' · LEGO · '));
+    else assert.match(await book.locator('#credits').textContent(),/^Model inspired by Fllcasts .*LDraw\.org/);
     assert.match(await book.locator('#licence').getAttribute('href'),/^https:\/\/library\.ldraw\.org\//);
     for (let i=0;i<model.steps.length;i++) {
       await steps.selectOption(String(i));
       assert.equal(await book.locator('.step:visible span:visible').textContent(),model.steps[i].text[0]);
       assert.equal(await book.locator('.drawing').count(),model.steps[i].detail?3:2);
+      if (model.steps[i].detail>1) assert.equal(await book.locator('#drawings .insets img').count(),model.steps[i].detail);
       assert.equal(await book.locator('.inventory strong').count(),model.steps[i].parts.split(' ').length);
       await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
     }
-    assert.deepEqual(await book.locator('#use p').allTextContents(),model.use.map(text=>text[0]),id);
+    assert.deepEqual(await book.locator('#use p').allTextContents(),(model.use||[]).map(text=>text[0]),id);
     if (id==='curve-gauge') {
       await steps.selectOption('6');
       await book.locator('#problem').click();
@@ -126,7 +129,7 @@ module.exports=async book=>{
   });
   const inventory=require('./guides/catalogue.json');
   const active=new Set(require('./guides/subscription-guides.json'));
-  const publicIds=inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own);
+  const publicIds=[...new Set(inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own))];
   assert.deepEqual(published.sort(),publicIds.sort());
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();

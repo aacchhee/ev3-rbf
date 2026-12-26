@@ -307,7 +307,7 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 #drawings .inventory img{width:4.6rem;height:3.6rem}
 #drawings .insets img{height:clamp(8rem,calc(var(--screen) * .2),13rem)}
 .stepBar{margin-top:.6rem}
-#needs{margin-top:.6rem;padding:.6rem .8rem;border-radius:.65rem;background:#fdf3d0;color:#3b3312}
+#needs{margin:.6rem 0;padding:.6rem .8rem;border-radius:.65rem;background:#fdf3d0;color:#3b3312}
 #needs h2{margin:0;font-size:1rem}
 #needs p{margin:.2rem 0 0;max-width:70ch}
 

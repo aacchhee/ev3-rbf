@@ -108,23 +108,24 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       html.push('</div>');
     }
   }
-  // Our own models carry one drawing and one parts tray for every step.
-  for (const [id,{credit,steps}] of Object.entries(own)) {
+  // Our own drawings: one picture, a parts tray and any close-ups for every step.
+  const closeUps=(n,count=0)=>Array.from({length:Number(count)},(_,i)=>n+'-d'+(i ? i+1 : '')+'.webp');
+  for (const [id,{credit,designer,steps}] of Object.entries(own)) {
     const input='guides/own/'+id, output=art+'/own/'+id;
     let bytes=0;
-    const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...(detail?[(i+1)+'-d.webp']:[])])];
+    const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...closeUps(i+1,detail)])];
     assert.deepEqual(fs.readdirSync(input).sort(),['model.json',...files].sort(),id);
     fs.mkdirSync(output,{recursive:true});
     for (const file of files) {
       bytes+=fs.statSync(input+'/'+file).size;
       fs.copyFileSync(input+'/'+file,output+'/'+file);
     }
-    supplements[id]={pages:0,bytes,credit:Array(4).fill(credit),own:steps.map(({parts,detail})=>{
+    supplements[id]={pages:0,bytes,credit:Array(4).fill(credit),designer,own:steps.map(({parts,detail})=>{
       for (const part of parts.split(' ')) {
         assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
         assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
       }
-      return [parts,Number(!!detail)];
+      return [parts,Number(detail||0)];
     })};
     html.push('<div id="guide-'+id+'" class="course" hidden><div class="chapter"><h2>'+translations(['Build','Bygg','Сборка','Bauen'])+'</h2>',
       ...steps.map(({text},i)=>'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');

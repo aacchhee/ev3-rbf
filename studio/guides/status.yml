@@ -46,6 +46,10 @@ picture:
   colour: red
   text: ["Our 3D picture is not fully checked. Build from LEGO's own guide.", "3D-bildet vårt er ikke ferdig kontrollert. Bygg etter LEGOs egen veiledning.", "Наш 3D-рисунок проверен не полностью. Собирайте по инструкции LEGO.", "Unser 3D-Bild ist noch nicht ganz geprüft. Baue nach der Anleitung von LEGO."]
   models: [robot-arm]
+lego:
+  colour: red
+  text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
+  models: [rac3r]
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
