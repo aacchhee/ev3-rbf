@@ -209,13 +209,13 @@ Inspiration · FLLCasts 373 · independent design
 
 ## 11 / 13
 
-**EN** · Slide an 8L axle across both neck beams and sockets with a bush between the beams. Centre the axle.
+**EN** · Lay out the two neck beams, the 8L axle and the centre bush. Keep them separate until the sensor goes in at step 13.
 
-**NB** · Før en 8L-aksel gjennom begge halsbjelkene og festene med en bøssing mellom bjelkene. Sentrer akselen.
+**NB** · Legg frem begge nakkebjelkene, 8L-akselen og midtforingen. Hold dem adskilt til sensoren settes inn i trinn 13.
 
-**RU** · Проденьте ось 8L через крепления и обе балки шеи, оставив втулку между балками. Выровняйте концы оси.
+**RU** · Подготовьте обе балки шеи, ось 8L и центральную втулку. До установки датчика на шаге 13 держите детали отдельно.
 
-**DE** · Schiebe eine 8L-Achse mittig durch beide Halsbalken und Halter. Eine Buchse liegt zwischen den Balken.
+**DE** · Lege die beiden Halsstreben, die 8L-Achse und die mittlere Buchse bereit. Lass sie bis zum Einbau des Sensors in Schritt 13 getrennt.
 
 - **2 ×** Technic Beam 9 · Light Bluish Grey · `40490`
 - **1 ×** Technic Axle 8 · Black · `3707`
@@ -229,13 +229,13 @@ Inspiration · FLLCasts 373 · independent design
 
 ## 12 / 13
 
-**EN** · Key both red angles onto the axle with tips high and back. Pin the two holes above each socket through the grey 3L spacers into the neck. Lock the axle ends with half bushes.
+**EN** · Prepare two loose lower brackets. Put two blue pins in each red angle, long ends inward. Add the grey 3L spacers. Save the half bushes. Keep the neck open.
 
-**NB** · Sett begge røde vinkler på akselen med tuppene opp og bak. Fest de to hullene over hvert feste gjennom de grå 3L-stykkene til halsen. Lås akselen med halve bøssinger.
+**NB** · Lag to løse nedre fester. Sett to blå pinner i hver rød vinkel med lange ender innover. Tre på de grå 3L-mellomstykkene. Spar halvforingene. Hold halsen åpen.
 
-**RU** · Наденьте красные уголки на ось концами вверх и назад. Соедините два отверстия над каждой опорой с шеей через серые балки 3L. Закрепите ось полувтулками.
+**RU** · Подготовьте два нижних крепления. Вставьте в каждый красный уголок по два синих штифта длинными концами внутрь. Наденьте серые проставки 3L. Отложите полувтулки. Пока не замыкайте шею.
 
-**DE** · Stecke die roten Winkel mit den Spitzen oben nach hinten auf die Achse. Verbinde die zwei Löcher über jeder Halterung durch die grauen 3L-Balken mit dem Hals. Sichere die Achse mit Halbbuchsen.
+**DE** · Bereite zwei lose untere Halter vor. Setze je zwei blaue Stifte mit langen Enden nach innen in die roten Winkel. Stecke die grauen 3L-Abstandhalter auf. Lege die Halbbuchsen beiseite. Lass den Hals offen.
 
 - **2 ×** Technic Beam 3 · Light Bluish Grey · `32523`
 - **2 ×** Technic Beam 2 x 4 Liftarm Bent 90 · Red · `32140`
@@ -250,13 +250,13 @@ Inspiration · FLLCasts 373 · independent design
 
 ## 13 / 13
 
-**EN** · Pin the rear sensor hole between the neck beams. Pin both red angles to holes 2 and 3 from the top with the short arms forward. Place one bush on each side of the sensor cross. Thread a 6L axle through the tips, bushes and cross. Clip on two half bushes.
+**EN** · Centre the blue pin in the rear sensor hole. Press the neck beams onto it. Slip the base between the sockets. Feed the 8L axle through with the bush between the beams. Fit the lower brackets and half bushes. Pin the upper angles at holes 2 and 3 from the top, tips forward. Fit the 6L axle with a bush beside each eye cross face. Cap both ends.
 
-**NB** · Fest bakre sensorhull mellom halsbjelkene. Fest de røde vinklene i hull 2 og 3 ovenfra med de korte armene frem. Legg en bøssing på hver side av sensorkrysset. Før en 6L-aksel gjennom tupper, bøssinger og kryss. Lås med halve bøssinger.
+**NB** · Sentrer den blå pinnen i bakre sensorhull. Press nakkebjelkene på. Sett foten mellom festene. Tre 8L-akselen gjennom med foringen mellom bjelkene. Fest nedre vinkler og halvforinger. Fest øvre vinkler i hull 2 og 3 ovenfra med spissene frem. Tre 6L-akselen gjennom med en foring på hver side av sensorens krysshull. Lås begge ender.
 
-**RU** · Соедините заднее отверстие датчика с верхушками балок. Прикрепите красные уголки к отверстиям 2 и 3 сверху короткими плечами вперёд. Поставьте втулки с обеих сторон креста датчика. Проведите ось 6L через концы уголков, втулки и крест. Закрепите полувтулками.
+**RU** · Установите синий штифт по центру заднего отверстия датчика. Наденьте балки шеи. Вставьте основание между блоками. Проденьте ось 8L со втулкой между балками. Установите нижние крепления и полувтулки. Закрепите верхние уголки в отверстиях 2 и 3 сверху концами вперёд. Вставьте ось 6L со втулками по бокам крестового отверстия датчика. Закрепите концы.
 
-**DE** · Fixiere das hintere Sensorloch zwischen den Halsbalken. Befestige die roten Winkel in Loch 2 und 3 von oben mit kurzen Armen nach vorne. Setze je eine Buchse neben das Sensorkreuz. Führe eine 6L-Achse durch Spitzen, Buchsen und Kreuz. Sichere sie mit zwei Halbbuchsen.
+**DE** · Zentriere den blauen Stift im hinteren Sensorloch. Drücke die Halsstreben darauf. Schiebe die Basis zwischen die Blöcke. Führe die 8L-Achse mit der Buchse zwischen den Streben ein. Setze die unteren Halter und Halbbuchsen auf. Befestige die oberen Winkel in Loch 2 und 3 von oben mit den Spitzen nach vorn. Schiebe die 6L-Achse mit je einer Buchse neben dem Sensorkreuz ein. Sichere beide Enden.
 
 - **1 ×** Electric Mindstorms EV3 Ultrasonic Sensor · White · `95652`
 - **1 ×** Technic Pin Long with Friction and Slot · Blue · `6558`

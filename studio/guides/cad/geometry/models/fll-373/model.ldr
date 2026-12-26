@@ -70,13 +70,13 @@
 1 0 -40 -120 90 0 1 0 0 0 1 1 0 0 2780.dat
 1 0 40 -120 90 0 1 0 0 0 1 1 0 0 2780.dat
 0 STEP
-0 // Slide an 8L axle across both neck beams and sockets with a bush between the beams. Centre the axle.
+0 // Lay out the two neck beams, the 8L axle and the centre bush. Keep them separate until the sensor goes in at step 13.
 1 71 -20 -220 100 0 1 0 0 0 1 1 0 0 40490.dat
 1 71 20 -220 100 0 1 0 0 0 1 1 0 0 40490.dat
 1 0 0 -140 100 1 0 0 0 1 0 0 0 1 3707.dat
 1 71 0 -140 100 0 0 1 1 0 0 0 1 0 3713.dat
 0 STEP
-0 // Key both red angles onto the axle with tips high and back. Pin the two holes above each socket through the grey 3L spacers into the neck. Lock the axle ends with half bushes.
+0 // Prepare two loose lower brackets. Put two blue pins in each red angle, long ends inward. Add the grey 3L spacers. Save the half bushes. Keep the neck open.
 1 71 -40 -180 100 0 1 0 0 0 1 1 0 0 32523.dat
 1 71 40 -180 100 0 1 0 0 0 1 1 0 0 32523.dat
 1 4 -60 -140 100 0 -1 0 0 0 -1 1 0 0 32140.dat
@@ -88,7 +88,7 @@
 1 14 -75 -140 100 0 0 1 0 1 0 -1 0 0 4265c.dat
 1 14 75 -140 100 0 0 1 0 1 0 -1 0 0 4265c.dat
 0 STEP
-0 // Pin the rear sensor hole between the neck beams. Pin both red angles to holes 2 and 3 from the top with the short arms forward. Place one bush on each side of the sensor cross. Thread a 6L axle through the tips, bushes and cross. Clip on two half bushes.
+0 // Centre the blue pin in the rear sensor hole. Press the neck beams onto it. Slip the base between the sockets. Feed the 8L axle through with the bush between the beams. Fit the lower brackets and half bushes. Pin the upper angles at holes 2 and 3 from the top, tips forward. Fit the 6L axle with a bush beside each eye cross face. Cap both ends.
 1 15 0 -300 80 1 0 0 0 1 0 0 0 1 95652.dat
 1 1 0 -300 100 1 0 0 0 1 0 0 0 1 6558.dat
 1 4 -40 -240 100 0 1 0 0 0 -1 -1 0 0 32140.dat
