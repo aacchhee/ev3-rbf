@@ -1,0 +1,236 @@
+0 Pivot Carrier
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Independent build inspired by Laurens Valk - https://robotsquare.com/books/ev3discovery/
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
+0 // Stand both 11×5 frames upright. Pin them to holes 1 and 4 on each 15L side beam. Lay the 5×7 frame flat behind them and pin it at holes 7 and 11.
+1 71 -80 -100 0 0 1 0 0 0 1 1 0 0 64178.dat
+1 71 -20 -100 0 0 1 0 0 0 1 1 0 0 64178.dat
+1 71 80 0 0 0 0 -1 0 1 0 1 0 0 64179.dat
+1 0 -80 0 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -20 0 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 40 0 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 120 0 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 60 0 -60 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -80 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -20 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 40 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 120 0 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 60 0 60 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Put two black pins in holes 6 and 8 of each side beam. Press the Large motors on from outside with the red hubs at the front. Mark the left lead B and the right lead C.
+1 0 20 0 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 60 0 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 15 -120 0 -100 0 0 -1 0 1 0 1 0 0 95658.dat
+1 0 20 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 60 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 15 -120 0 100 0 0 -1 0 1 0 1 0 0 95658.dat
+0 STEP
+0 // On each motor, sandwich a 3L beam between the outer mounting tab and a 13L beam. Push long blue pins through holes 8 and 10. Hole 1 must line up with the red hub.
+1 0 40 0 -140 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 0 0 -160 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 20 0 -140 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 60 0 -140 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 40 0 140 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 0 0 160 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 20 0 140 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 60 0 140 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Build the left track separately. Put blue axle pins in holes 3 and 5 of a 13L beam with the cross ends facing left. Press the red blocks on so both round holes sit above the beam.
+1 0 0 0 -240 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -80 0 -250 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 -80 -20 -260 0 0 -1 0 -1 0 -1 0 0 42003.dat
+1 1 -40 0 -250 0 0 1 0 1 0 -1 0 0 43093.dat
+1 4 -40 -20 -260 0 0 -1 0 -1 0 -1 0 0 42003.dat
+0 STEP
+0 // Point the long black arm inward. Slip its short leg between the red blocks. Pass two long pins through holes 2 and 3 from the short tip. Leave the end cross hole empty.
+1 0 -60 -80 -260 0 1 0 1 0 0 0 0 -1 32009.dat
+1 1 -60 -20 -260 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -60 -40 -260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit the 8L stop axle at the front and the 6L at the rear. Cap the rear outside with a half-bush. From the outer beam inward, fit a full bush, half-bush, rim and half-bush. Face the rim recesses outward and fit the belt.
+1 72 -120 0 -170 0 0 1 0 1 0 -1 0 0 55013.dat
+1 14 -120 0 -205 -1 0 0 0 1 0 0 0 -1 32123b.dat
+1 4 -120 0 -220 -1 0 0 0 1 0 0 0 -1 3713.dat
+1 0 -120 0 -200 -1 0 0 0 1 0 0 0 -1 56145.dat
+1 14 -120 0 -175 -1 0 0 0 1 0 0 0 -1 32123b.dat
+1 0 120 0 -200 0 0 1 0 1 0 -1 0 0 3706.dat
+1 14 120 0 -255 -1 0 0 0 1 0 0 0 -1 32123b.dat
+1 14 120 0 -205 -1 0 0 0 1 0 0 0 -1 32123b.dat
+1 4 120 0 -220 -1 0 0 0 1 0 0 0 -1 3713.dat
+1 0 120 0 -200 -1 0 0 0 1 0 0 0 -1 56145.dat
+1 14 120 0 -175 -1 0 0 0 1 0 0 0 -1 32123b.dat
+1 256 0 0 -200 1 0 0 0 1 0 0 0 1 53992-f1.dat
+0 STEP
+0 // Line up the left shafts with the inner beam. Hold a full bush in the 1L gap between the beam and hub B before sliding the front axle through both into the hub. Fit a half-bush inside at the rear. Check the belt runs straight.
+1 4 -120 0 -140 -1 0 0 0 1 0 0 0 -1 3713.dat
+1 14 120 0 -145 -1 0 0 0 1 0 0 0 -1 32123b.dat
+0 STEP
+0 // Use the two outer holes on top of motor B. Fit the blue pins and grey elbows with their round holes above. Push one long pin through both elbows and the black arm between them.
+1 1 -80 -60 -110 0 0 1 0 1 0 -1 0 0 43093.dat
+1 71 -80 -60 -120 0 0 -1 0 -1 0 -1 0 0 6536.dat
+1 1 -40 -60 -110 0 0 1 0 1 0 -1 0 0 43093.dat
+1 71 -40 -60 -120 0 0 -1 0 -1 0 -1 0 0 6536.dat
+1 1 -60 -80 -120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Start the right track on a separate 13L beam. Count holes 3 and 5 from the front again. This time the blue cross ends point right. Press on the red blocks with the round holes above.
+1 0 0 0 240 0 0 1 1 0 0 0 1 0 41239.dat
+1 1 -80 0 250 0 0 -1 0 1 0 1 0 0 43093.dat
+1 4 -80 -20 260 0 0 1 0 -1 0 1 0 0 42003.dat
+1 1 -40 0 250 0 0 -1 0 1 0 1 0 0 43093.dat
+1 4 -40 -20 260 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 // Point the long black arm toward the centre. Fit the short leg between the red blocks. Pin through holes 2 and 3 from the short tip. Check that both bridges point toward the motors.
+1 0 -60 -80 260 0 -1 0 1 0 0 0 0 1 32009.dat
+1 1 -60 -20 260 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -60 -40 260 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit the 8L stop axle at the front and the 6L at the rear. Cap the rear outside with a half-bush. From the outer beam inward, fit a full bush, half-bush, rim and half-bush. Face the rim recesses outward and fit the belt.
+1 72 -120 0 170 0 0 -1 0 1 0 1 0 0 55013.dat
+1 14 -120 0 205 1 0 0 0 1 0 0 0 1 32123b.dat
+1 4 -120 0 220 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -120 0 200 1 0 0 0 1 0 0 0 1 56145.dat
+1 14 -120 0 175 1 0 0 0 1 0 0 0 1 32123b.dat
+1 0 120 0 200 0 0 -1 0 1 0 1 0 0 3706.dat
+1 14 120 0 255 1 0 0 0 1 0 0 0 1 32123b.dat
+1 14 120 0 205 1 0 0 0 1 0 0 0 1 32123b.dat
+1 4 120 0 220 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 120 0 200 1 0 0 0 1 0 0 0 1 56145.dat
+1 14 120 0 175 1 0 0 0 1 0 0 0 1 32123b.dat
+1 256 0 0 200 1 0 0 0 1 0 0 0 1 53992-f1.dat
+0 STEP
+0 // Line up the right shafts with the inner beam. Hold a full bush in the 1L gap between the beam and hub C before sliding the front axle through both into the hub. Fit a half-bush inside at the rear. Check the belt runs straight.
+1 4 -120 0 140 1 0 0 0 1 0 0 0 1 3713.dat
+1 14 120 0 145 1 0 0 0 1 0 0 0 1 32123b.dat
+0 STEP
+0 // Use the two outer holes on top of motor C. Fit the blue pins and grey elbows with their round holes above. Push one long pin through both elbows and the black arm between them.
+1 1 -80 -60 110 0 0 -1 0 1 0 1 0 0 43093.dat
+1 71 -80 -60 120 0 0 1 0 -1 0 1 0 0 6536.dat
+1 1 -40 -60 110 0 0 -1 0 1 0 1 0 0 43093.dat
+1 71 -40 -60 120 0 0 1 0 -1 0 1 0 0 6536.dat
+1 1 -60 -80 120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Brace both uprights with one red 3×5 on each side. Put the elbow on the front upright halfway up. Point its short leg down. Use three pins per side and check both towers are square.
+1 4 0 -100 -60 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 -80 -60 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -80 -100 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -20 -100 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 4 0 -100 60 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 -80 -60 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -80 -100 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -20 -100 50 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // At the back, put one red bracket outside each 15L beam. Long legs stand up, short legs face forward. Pin through the last two holes of each beam.
+1 4 200 -80 -80 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 180 0 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 200 0 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 4 200 -80 80 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 180 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 200 0 70 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Face the EV3 screen rearward. Pin each grey bracket to the brick with its short arm down. Join it to the red post with two pins. Plug the left motor into B and the right motor into C.
+1 15 300 -160 0 0 -1 0 0 0 -1 1 0 0 95646.dat
+1 71 280 -80 -100 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 260 -80 -90 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 280 -80 -90 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 200 -40 -90 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 200 -80 -90 0 0 1 0 1 0 -1 0 0 2780.dat
+1 71 280 -80 100 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 260 -80 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 280 -80 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 200 -40 90 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 200 -80 90 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Centre A on hole 4 of the left 11L. Pin A at 3 and 5, the beam at 7 and 10. Connect A. From outside, push the long blue end into the right rear upright, second hole from the top. Mount the right beam two holes higher than the left at 7 and 10, grey bracket down.
+1 15 -140 -140 -50 1 0 0 0 1 0 0 0 1 99535c01.dat
+1 4 -140 -140 -50 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 0 0 1 99543.dat
+1 0 -160 -140 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -120 -140 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -100 -140 -60 0 0 1 1 0 0 0 1 0 32525.dat
+1 0 -80 -140 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -20 -140 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -100 -180 60 0 0 1 1 0 0 0 1 0 32525.dat
+1 0 -80 -180 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 -120 -180 80 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 -120 -180 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -200 -180 70 0 0 -1 0 1 0 1 0 0 2780.dat
+1 1 -20 -180 40 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Align the 9L outer beam with the front of the left 11L. Pin through the 3L spacer at holes 6 and 8. At hole 4 slide a 5L axle through a bush, outer beam, reinforced 8T gear and inner beam into A.
+1 71 -80 -140 -80 0 0 1 1 0 0 0 1 0 32523.dat
+1 0 -120 -140 -100 0 0 1 1 0 0 0 1 0 40490.dat
+1 1 -100 -140 -80 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -60 -140 -80 0 0 -1 0 1 0 1 0 0 6558.dat
+1 71 -140 -140 -80 0 -0.382683432 -0.923879533 0 0.923879533 -0.382683432 1 0 0 32073.dat
+1 72 -140 -140 -80 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 0 0 1 10928.dat
+1 4 -140 -140 -120 0.923879533 -0.382683432 0 0.382683432 0.923879533 0 0 0 1 3713.dat
+0 STEP
+0 // Put two black pins in the left bracket and one in the upper fixing hole on the right. Tips face outwards. Lower each bracket down the centre and slide it outwards, left first. Fit the right one over the blue tip. Lower the IR sensor facing forward. Slide both 4L axles through and add half bushes at all four ends. Connect input 4.
+1 15 -80 -220 0 0 0 1 0 1 0 -1 0 0 95654.dat
+1 71 -100 -220 -20 0 0 1 1 0 0 0 1 0 32526.dat
+1 0 -20 -200 -30 0 0 1 0 1 0 -1 0 0 2780.dat
+1 71 -100 -220 20 0 0 1 1 0 0 0 1 0 32526.dat
+1 0 -20 -200 30 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -100 -220 0 0 0 -1 0 1 0 1 0 0 3705.dat
+1 14 -100 -220 35 1 0 0 0 1 0 0 0 1 32123b.dat
+1 14 -100 -220 -35 1 0 0 0 1 0 0 0 1 32123b.dat
+1 0 -60 -220 0 0 0 -1 0 1 0 1 0 0 3705.dat
+1 14 -60 -220 35 1 0 0 0 1 0 0 0 1 32123b.dat
+1 14 -60 -220 -35 1 0 0 0 1 0 0 0 1 32123b.dat
+1 0 -20 -180 -30 0 0 1 0 1 0 -1 0 0 2780.dat
+0 STEP
+0 // Build the fork separately. Stand the long red arms upright with short tips forward. Pin the rear two holes of each 13L tine to the two round holes beside the red tip. Both tines go outside.
+1 4 -200 20 -40 -1 0 0 0 0 1 0 1 0 32009.dat
+1 0 -360 20 -60 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -240 20 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -260 20 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 4 -200 20 40 -1 0 0 0 0 1 0 1 0 32009.dat
+1 0 -360 20 60 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 -240 20 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -260 20 50 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Thread the 9L axle from left to right through a bush, tine, red cross hole, three bushes, second red cross hole, tine and bush. Check the tines are parallel.
+1 71 -280 20 0 0 0 -1 0 1 0 1 0 0 60485.dat
+1 4 -280 20 -80 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -280 20 -20 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -280 20 0 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -280 20 20 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -280 20 80 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Turn the second Medium motor upside down, hub left. Pin the grey bracket above and below the hub, then to holes 6 and 8 of the left tine. Connect D. Leave a loop at the lift pivot, clear of the gears and tracks.
+1 15 -340 -40 -30 -1 0 0 0 -1 0 0 0 1 99535c01.dat
+1 4 -340 -40 -30 -1 0 0 0 -1 0 0 0 1 99543.dat
+1 71 -340 -60 -40 -1 0 0 0 0 1 0 1 0 32526.dat
+1 0 -340 -60 -30 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -340 -20 -30 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -340 20 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -380 20 -50 0 0 1 0 1 0 -1 0 0 2780.dat
+0 STEP
+0 // Pin the red jaw outside the black crank with its tip down. Align the crank’s cross hole with D. Slide the 4L axle through a bush, crank and grey bracket into the hub.
+1 0 -340 -40 -60 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 4 -380 -40 -80 0 0 -1 1 0 0 0 -1 0 32526.dat
+1 0 -380 -40 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -400 -40 -70 0 0 1 0 1 0 -1 0 0 2780.dat
+1 0 -340 -40 -50 0 0 -1 0 1 0 1 0 0 3705.dat
+1 4 -340 -40 -80 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Insert two 10L axles through the top two holes at the jaw tip. Slide three flexible pads over both axles, their centres 3L apart. Centre one above each tine and one between them. Fit bushes on all four ends.
+1 0 -460 -40 -10 0 0 -1 0 1 0 1 0 0 3737.dat
+1 4 -460 -40 -100 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -460 -40 80 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -460 -20 -10 0 0 -1 0 1 0 1 0 0 3737.dat
+1 4 -460 -20 -100 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -460 -20 80 1 0 0 0 1 0 0 0 1 3713.dat
+1 0 -460 -40 -60 0 -1 0 1 0 0 0 0 1 45590.dat
+1 0 -460 -40 0 0 -1 0 1 0 0 0 0 1 45590.dat
+1 0 -460 -40 60 0 1 0 1 0 0 0 0 -1 45590.dat
+0 STEP
+0 // Slide the 40T gear between the left beams. Hold the fork level. Feed the 12L axle from the left. Fit three bushes between the arms, one inside the right bearing and one at each end. Turn the 8T by hand to mesh the teeth. Keep both beams fitted.
+1 0 -200 -140 -10 0 0 -1 0 1 0 1 0 0 3708.dat
+1 71 -200 -140 -80 1 0 0 0 1 0 0 0 1 3649.dat
+1 4 -200 -140 -120 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -200 -140 -20 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -200 -140 0 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -200 -140 20 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -200 -140 60 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -200 -140 100 1 0 0 0 1 0 0 0 1 3713.dat

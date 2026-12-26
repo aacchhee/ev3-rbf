@@ -1,5 +1,16 @@
 # External EV3 model references
 
+## Discovery Book inspirations
+
+The [book overview](https://robotsquare.com/books/ev3discovery/) and [companion project index](https://robotsquare.com/books/ev3discovery/downloads/) describe Laurens Valk’s projects. The following original builds use independent geometry, instructions and renders. Each guide records its design decisions, extra pieces and checks in its source notes.
+
+- [Interleaved Walker](lava-r3x/SOURCES.md) takes inspiration from LAVA R3X.
+- [Pivot Carrier](snatch3r/SOURCES.md) takes inspiration from SNATCH3R.
+- [Twin Dial Console](sk3tchbot/SOURCES.md) takes inspiration from SK3TCHBOT.
+- [Split Drive Racer](formula-ev3/SOURCES.md) takes inspiration from Formula EV3.
+
+## Education and Home references
+
 These sources cover the ten LEGO Education and Home robots in the [catalogue](../../../catalogue.json). Start from the LEGO instructions linked in the catalogue when building a new assembly. Compare the result with these independent fan models, keeping the exact mission and optional modules in view.
 
 The BrickSafe listings and author notes identify assembled models. All 17 BrickSafe file URLs below responded to HTTP HEAD with status 200, binary content type and the indicated byte count on 2026-12-25. This checks availability only. The LXF archives were not downloaded or inspected for this survey. No redistribution permission was identified on those listings. Keep their files and images external pending an explicit licence check.

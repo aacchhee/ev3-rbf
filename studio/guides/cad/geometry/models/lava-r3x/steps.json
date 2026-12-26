@@ -1,0 +1,734 @@
+[
+  {
+    "text": [
+      "Set motors six pitches apart. Seat eight short blue tips.",
+      "Sett motorene seks hullavstander fra hverandre. Sett inn åtte korte blå ender.",
+      "Разнесите моторы на шесть шагов. Вставьте короткие концы восьми синих пинов.",
+      "Motoren im Abstand von sechs Lochabständen aufstellen. Acht kurze blaue Enden einstecken."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      0.09,
+      -1,
+      0.33
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 1,
+    "last": 12
+  },
+  {
+    "text": [
+      "Press both 13L rails onto holes 3, 5, 9 and 11.",
+      "Trykk begge 13L-bjelkene på ved hull 3, 5, 9 og 11.",
+      "Установите две балки 13L через отверстия 3, 5, 9 и 11.",
+      "Beide 13L-Träger an Loch 3, 5, 9 und 11 aufdrücken."
+    ],
+    "eye": [
+      -0.52,
+      -0.48,
+      -1
+    ],
+    "detail_eye": [
+      0.18,
+      -1,
+      0.32
+    ],
+    "focus": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 13,
+    "last": 14
+  },
+  {
+    "text": [
+      "Fit the blocks inside with 2L axles. Round holes face up.",
+      "Fest klossene på innsiden med 2L-aksler. Runde hull vender opp.",
+      "Закрепите блоки изнутри осями 2L. Круглые отверстия смотрят вверх.",
+      "Blöcke innen mit 2L-Achsen befestigen. Runde Löcher nach oben."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      -0.15,
+      0.4,
+      1
+    ],
+    "focus": [
+      0,
+      6,
+      14,
+      15,
+      16,
+      17
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 15,
+    "last": 18
+  },
+  {
+    "text": [
+      "Pin holes 1 and 2 of each 9L rail.",
+      "Fest hver 9L-bjelke i hull 1 og 2.",
+      "Закрепите балки 9L через отверстия 1 и 2.",
+      "Jeden 9L-Träger an Loch 1 und 2 befestigen."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      0.7,
+      0.34,
+      1
+    ],
+    "focus": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 19,
+    "last": 24
+  },
+  {
+    "text": [
+      "Cover holes 7–9. Leave one pitch of each blue pin proud.",
+      "Dekk hull 7–9. La hver blå pinne stikke ett hakk ut.",
+      "Перекройте отверстия 7–9. Оставьте снаружи по одному модулю синего пина.",
+      "Löcher 7–9 überbrücken. Blaue Stifte ein Modul überstehen lassen."
+    ],
+    "eye": [
+      0.6,
+      0.65,
+      1
+    ],
+    "detail_eye": [
+      -1,
+      0.3,
+      0.56
+    ],
+    "focus": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 25,
+    "last": 30
+  },
+  {
+    "text": [
+      "Seat the EV3 upside down, display facing forward. Fit two axle pins. Read the port labels and route B left, D right and A up the centre, clear of the legs.",
+      "Sett EV3 opp ned med skjermen frem. Sett inn to akselpinner. Les portmerkene og før B til venstre, D til høyre og A opp i midten, klar av beina.",
+      "Закрепите перевёрнутый блок EV3 экраном вперёд двумя пинами с полуосью. Сверьтесь с метками портов. Проведите B влево, D вправо и A вверх по центру, в стороне от ног.",
+      "Setze den EV3 kopfüber mit Display nach vorn ein. Stecke zwei Achsstifte ein. Beachte die Portbeschriftung. Führe B nach links, D nach rechts und A mittig nach oben, außerhalb der Beinbahnen."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      -0.4,
+      0.45,
+      -1
+    ],
+    "focus": [
+      20,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 31,
+    "last": 33
+  },
+  {
+    "text": [
+      "Use 3L shafts on the bent braces. Leave one pitch clear. Stand the frame upright.",
+      "Sett 3L-aksler i vinkelbjelkene. La én modul stå ut. Reis rammen.",
+      "Установите оси 3L в угловые балки. Оставьте по модулю снаружи. Поднимите раму.",
+      "3L-Achsen in die Winkelträger stecken. Ein Modul frei lassen. Rahmen aufrichten."
+    ],
+    "eye": [
+      -1,
+      -0.24,
+      0.48
+    ],
+    "detail_eye": [
+      1,
+      -0.25,
+      -0.44
+    ],
+    "focus": [
+      6,
+      11,
+      30,
+      32,
+      36,
+      37,
+      38
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 34,
+    "last": 39
+  },
+  {
+    "text": [
+      "Fit separate 5L shafts and red bushes.",
+      "Sett inn egne 5L-aksler med røde bøssinger.",
+      "Установите отдельные оси 5L с красными втулками.",
+      "Getrennte 5L-Achsen mit roten Buchsen einsetzen."
+    ],
+    "eye": [
+      0.42,
+      0.24,
+      -1
+    ],
+    "detail_eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "focus": [
+      0,
+      1,
+      6,
+      7,
+      39,
+      40,
+      41,
+      42
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 40,
+    "last": 43
+  },
+  {
+    "text": [
+      "Aim the right crank forward and the left crank back. Mount each 3L follower by its middle hole. Use the tip facing the same way as its drive crank.",
+      "Høyre sveiv frem, venstre bak. Heng 3L-følgerne i midten. Velg enden som peker samme vei som sveiven.",
+      "Правый кривошип направьте вперёд, левый назад. Установите рычаги 3L на среднее отверстие. Используйте конец, направленный как кривошип.",
+      "Rechte Kurbel nach vorn, linke nach hinten. 3L-Mitnehmer mittig lagern. Das Ende in Kurbelrichtung verwenden."
+    ],
+    "eye": [
+      1,
+      -0.34,
+      0.54
+    ],
+    "detail_eye": [
+      -0.52,
+      -0.48,
+      -1
+    ],
+    "focus": [
+      34,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 44,
+    "last": 51
+  },
+  {
+    "text": [
+      "Seat the short tips of tan pins in both followers. Slide the rear upper and front lower corners of the 5×7 frame onto their long tips.",
+      "Sett de korte endene av beige pinner i følgerne. Skyv øvre bakre og nedre fremre hjørne av 5×7-rammen på de lange endene.",
+      "Короткие концы бежевых пинов вставьте в рычаги. На длинные наденьте верхний задний и нижний передний углы рамы 5×7.",
+      "Kurze Enden der hellbraunen Stifte in die Mitnehmer setzen. Den 5×7-Rahmen mit der oberen hinteren und unteren vorderen Ecke auf die langen Enden schieben."
+    ],
+    "eye": [
+      -1,
+      -0.24,
+      0.48
+    ],
+    "detail_eye": [
+      -1,
+      -0.27,
+      0.62
+    ],
+    "focus": [
+      47,
+      48,
+      49,
+      50,
+      54,
+      55,
+      56
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 52,
+    "last": 57
+  },
+  {
+    "text": [
+      "Put the short end of the third tan pin into the drive crank. Fit the rear 13L upright at hole 3 from the top. Hold its front mate level.",
+      "Sett kortenden av den tredje beige pinnen i drivsveiven. Fest bakre 13L-stolpe i hull 3 ovenfra. Hold den fremre i samme høyde.",
+      "Вставьте короткий конец третьего бежевого пина в ведущий кривошип. Установите заднюю стойку 13L на отверстие 3 сверху. Удерживайте переднюю на той же высоте.",
+      "Stecke das kurze Ende des dritten beigen Stifts in die Antriebskurbel. Setze die hintere 13L-Strebe mit Loch 3 von oben auf. Halte die vordere auf gleicher Höhe."
+    ],
+    "eye": [
+      1,
+      -0.34,
+      0.54
+    ],
+    "detail_eye": [
+      1,
+      0.15,
+      -0.52
+    ],
+    "focus": [
+      43,
+      44,
+      45,
+      46,
+      51,
+      52,
+      53,
+      57,
+      58,
+      59
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 58,
+    "last": 63
+  },
+  {
+    "text": [
+      "Fit two outer 15L struts per side. Seat the tan ends. Pin the two free frame corners and holes 2 and 8 of each inner upright.",
+      "Sett to ytre 15L-stag på hver side. Fest beige ender, de to ledige rammehjørnene og hull 2 og 8 i hvert indre stag.",
+      "Закрепите по две наружные стойки 15L на бежевых пинах. Соедините два свободных угла рамы и отверстия 2 и 8 каждой внутренней стойки.",
+      "Je zwei äußere 15L-Streben auf die hellbraunen Stifte setzen. Beide freien Rahmenecken und Loch 2 und 8 jeder inneren Strebe verbinden."
+    ],
+    "eye": [
+      -1,
+      -0.24,
+      0.48
+    ],
+    "detail_eye": [
+      -1,
+      -0.24,
+      0.38
+    ],
+    "focus": [
+      54,
+      60,
+      61,
+      62,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 64,
+    "last": 79
+  },
+  {
+    "text": [
+      "Pin one 15L side beam to both uprights. Count from the rear. Left uses 7 and 13, right 1 and 7.",
+      "Fest én 15L-sidebjelke til begge stag. Tell bakfra. Venstre 7 og 13, høyre 1 og 7.",
+      "Соедините обе стойки боковой балкой 15L. Считайте сзади. Слева 7 и 13, справа 1 и 7.",
+      "Je einen 15L-Seitenträger an beide Streben setzen. Von hinten zählen. Links 7 und 13, rechts 1 und 7."
+    ],
+    "eye": [
+      0.63,
+      0.45,
+      -1
+    ],
+    "detail_eye": [
+      -1,
+      0.23,
+      0.49
+    ],
+    "focus": [
+      57,
+      58,
+      60,
+      61,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 80,
+    "last": 85
+  },
+  {
+    "text": [
+      "Start one 8L axle at each hole 2 and 14. Slide six 6536 blocks onto each shaft on the inside. Round bores below, facing forward. Leave 1L outside for each lock.",
+      "Sett 8L-aksler i hull 2 og 14. Skyv seks 6536-klosser inn på hver aksel fra innsiden. Runde hull nederst og vendt frem. La 1L stå ut til hver lås.",
+      "Вставьте оси 8L в отверстия 2 и 14. Изнутри наденьте по шесть блоков 6536. Круглые отверстия снизу, направлены вперёд. Оставьте снаружи по 1L для фиксаторов.",
+      "8L-Achsen in Loch 2 und 14 stecken. Innen je sechs Blöcke 6536 aufschieben. Runde Bohrungen unten nach vorn ausrichten. Lass außen je 1L für die Sicherung frei."
+    ],
+    "eye": [
+      0.18,
+      1,
+      0.32
+    ],
+    "detail_eye": [
+      0.67,
+      0.65,
+      1
+    ],
+    "focus": [
+      81,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 86,
+    "last": 113
+  },
+  {
+    "text": [
+      "Lock each outer shaft with a 60483. Pin left tabs in 1 and 15, right tabs in 3 and 15.",
+      "Lås hver aksel med 60483. Fest venstre låser i 1 og 15 og høyre i 3 og 15.",
+      "На наружные концы осей наденьте 60483. Закрепите слева в отверстиях 1 и 15, справа в 3 и 15.",
+      "Außen je eine 60483 aufstecken. Laschen links in 1 und 15 sichern, rechts in 3 und 15."
+    ],
+    "eye": [
+      -0.78,
+      0.69,
+      -1
+    ],
+    "detail_eye": [
+      1,
+      -0.34,
+      0.54
+    ],
+    "focus": [
+      84,
+      105,
+      112,
+      117,
+      118,
+      119,
+      120
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 114,
+    "last": 121
+  },
+  {
+    "text": [
+      "Seat six pins per 15L sole. Left soles go in front of the blocks, right soles behind them. From rear to front check L, R, L, R. Use holes 3–8 from the end nearest the leg.",
+      "Seks pinner per 15L-såle. Sett venstre såler foran klossene og høyre bak. Rekkefølge bakfra V, H, V, H. Bruk hull 3–8 fra enden nærmest beinet.",
+      "По шесть пинов на подошву 15L. Слева подошвы перед блоками, справа позади. Порядок сзади вперёд Л, П, Л, П. Считайте отверстия 3–8 от конца со стороны ноги.",
+      "Je sechs Stifte pro 15L-Sohle. Linke Sohlen vor die Blöcke setzen, rechte dahinter. Von hinten L, R, L, R prüfen. Nutze Löcher 3–8 vom Ende am Bein aus."
+    ],
+    "eye": [
+      0.11,
+      1,
+      0.16
+    ],
+    "detail_eye": [
+      0.5,
+      0.73,
+      -1
+    ],
+    "focus": [
+      81,
+      84,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 122,
+    "last": 149
+  },
+  {
+    "text": [
+      "Seat the two additional 13L rails on the exposed pins.",
+      "Sett to ekstra 13L-bjelker på de frie pinnene.",
+      "Установите ещё две балки 13L на выступающие пины.",
+      "Zwei weitere 13L-Träger auf die freien Stifte setzen."
+    ],
+    "eye": [
+      0.18,
+      -1,
+      0.32
+    ],
+    "detail_eye": [
+      -0.52,
+      -0.48,
+      -1
+    ],
+    "focus": [
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      149,
+      150
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 150,
+    "last": 151
+  },
+  {
+    "text": [
+      "Preseat four pins in the upper rails. Assemble four blocks and the two 7L side beams off the body. Use holes 4 and 10 on each 13L and 2 and 6 on each 7L. Point the blue cross ends out.",
+      "Sett fire pinner i toppbjelkene. Monter fire klosser og to 7L-bjelker separat. Bruk hull 4 og 10 på hver 13L og 2 og 6 på hver 7L. Vend de blå kryssendene utover.",
+      "Вставьте четыре пина в верхние балки. Отдельно соберите четыре блока и две балки 7L. На балках 13L используйте отверстия 4 и 10, на балках 7L — 2 и 6. Синие крестовые концы направьте наружу.",
+      "Vier Stifte in die oberen Träger stecken. Vier Blöcke und zwei 7L-Träger separat vorbereiten. Nutze Löcher 4 und 10 an den 13L- und 2 und 6 an den 7L-Balken. Blaue Kreuzenden zeigen nach außen."
+    ],
+    "eye": [
+      -0.52,
+      -0.48,
+      -1
+    ],
+    "detail_eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "focus": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 152,
+    "last": 165
+  },
+  {
+    "text": [
+      "Pin the side beams around the Medium motor. Lower the whole unit onto the four pins with output forward. Use holes 3 and 5 on each 7L beam.",
+      "Fest bjelkene rundt den mellomstore motoren. Senk enheten på de fire pinnene med akselen frem. Bruk hull 3 og 5 i hver 7L-bjelke.",
+      "Закрепите боковые балки вокруг среднего мотора. Опустите узел на четыре пина валом вперёд. Используйте отверстия 3 и 5 на каждой балке 7L.",
+      "Seitenträger um den mittleren Motor schließen. Einheit mit dem Abtrieb nach vorn auf alle vier Stifte senken. Nutze Löcher 3 und 5 an jedem 7L-Balken."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      -0.52,
+      0.95,
+      1
+    ],
+    "focus": [
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 166,
+    "last": 171
+  },
+  {
+    "text": [
+      "Fit the 2L shaft, keyed red block and shoulder beam. Use holes 9 and 10 counting from the left as seen from behind.",
+      "Monter 2L-akselen, den røde kryssklossen og skulderbjelken. Bruk hull 9 og 10 fra venstre sett bakfra.",
+      "Установите ось 2L, красный блок с крестовым отверстием и плечевую балку. Используйте отверстия 9 и 10 слева при взгляде сзади.",
+      "2L-Achse, roten Kreuzblock und Schulterträger montieren. Nimm von hinten gesehen Löcher 9 und 10 von links."
+    ],
+    "eye": [
+      0.54,
+      -0.48,
+      1
+    ],
+    "detail_eye": [
+      0.88,
+      -0.47,
+      1
+    ],
+    "focus": [
+      165,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 172,
+    "last": 176
+  },
+  {
+    "text": [
+      "Extend the shoulders. Hang both arms on grey pivot pins. Keep the inward swing within 10° so the hands clear the legs.",
+      "Forleng skuldrene. Heng armene på grå dreiepinner. Begrens svingen innover til 10° så hendene går klar av beina.",
+      "Удлините плечи. Подвесьте руки на серых шарнирных пинах. Ограничьте отклонение внутрь до 10°, чтобы руки не задевали ноги.",
+      "Schultern verlängern. Arme an grauen Drehstiften aufhängen. Begrenze die Bewegung nach innen auf 10°, damit die Hände die Beine nicht streifen."
+    ],
+    "eye": [
+      0.21,
+      -0.14,
+      1
+    ],
+    "detail_eye": [
+      -0.13,
+      -0.74,
+      -1
+    ],
+    "focus": [
+      173,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 177,
+    "last": 190,
+    "finish": [
+      "Left B, right D, shoulders A. Set the crank offset mechanically to 180°. Advance both lower shafts in the same direction as viewed from one side. Transfer at 0°, 180°, 360° with zero speed. First the right foot carries the body, then the left. Use level ground. Actual grip and balance have not been tested.",
+      "Venstre B, høyre D, skuldre A. Forskyv sveivene mekanisk 180°. Drei begge nedre aksler samme vei sett fra samme side. Stans ved 0°, 180° og 360° ved vektoverføring. Først bærer høyre fot, så venstre. Bruk flatt underlag. Grep og balanse er ikke testet fysisk.",
+      "Левый мотор B, правый D, плечи A. Разведите кривошипы на 180°. Вращайте обе нижние оси в одну сторону, если смотреть с одной стороны. При переносе веса на 0°, 180° и 360° скорость нулевая. Сначала опора на правую ногу, затем на левую. Нужна ровная поверхность. Сцепление и баланс физически не проверялись.",
+      "Links B, rechts D, Schultern A. Kurbeln mechanisch um 180° versetzen. Beide unteren Achsen von derselben Seite aus gleichsinnig drehen. Bei 0°, 180° und 360° zur Lastübergabe anhalten. Erst trägt der rechte Fuß, dann der linke. Ebene Fläche verwenden. Haftung und Gleichgewicht sind praktisch ungeprüft."
+    ]
+  }
+]

@@ -1,0 +1,107 @@
+0 Twin Dial Console
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Independent build inspired by Laurens Valk - https://robotsquare.com/books/ev3discovery/
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
+0 // Face the keypad towards you. Insert a black pin in each of the two lowest holes on each side. Keep the four pin ends pointing out.
+1 15 0 0 0 -1 0 0 0 1 0 0 0 -1 95646.dat
+1 0 -90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide both 5 × 11 frames onto the black pins. The long edges run along the brick. Keep the frames level.
+1 71 -140 40 0 1 0 0 0 1 0 0 0 1 64178.dat
+1 71 140 40 0 1 0 0 0 1 0 0 0 1 64178.dat
+0 STEP
+0 // From below, insert three blue pins per frame, short ends first. Put two on the crossbar far from the keypad, one at each end. On the near crossbar use only the hole beside the EV3.
+1 1 -100 60 -60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 100 60 -60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -100 60 60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 100 60 60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -180 60 -60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 180 60 -60 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Fit red 11L beams underneath at the far end, using holes 1 and 5. Near the keypad use hole 1 of each black 7L beam. Count outwards from the brick.
+1 4 -200 60 -60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 4 200 60 -60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 0 -160 60 60 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 160 60 60 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 // Count 8 holes out from the EV3 along each red beam. Insert a blue pin from above, short end down. Leave 16 mm standing up for the two 3L beams in step 8.
+1 1 -240 40 -60 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 240 40 -60 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // From below, fit black pins at hole 10 of each red beam and hole 7 of each black beam.
+1 0 -280 70 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 280 70 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -220 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 220 70 60 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Press the matching beams underneath the first layer. Align red with red and black with black. Set the console on a flat table and check that all four feet sit evenly.
+1 4 -200 80 -60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 4 200 80 -60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 0 -160 80 60 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 160 80 60 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 // Stack two black 3L beams on each upright blue pin through their middle holes. Run them parallel to the brick.
+1 0 -240 40 -60 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 240 40 -60 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -240 20 -60 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 240 20 -60 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Push the long ends of four blue pins down through both layers at the ends of the stacks. Leave one hole spacing above.
+1 1 -240 20 -80 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 240 20 -80 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -240 20 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 240 20 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // On each outer rail push a blue pin long end down into the black foot. Add a black pin two holes farther from you. Leave one empty hole between them.
+1 1 -180 40 60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 180 40 60 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -180 30 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 180 30 20 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Fit two short blue tips into the upper row on each side by the keypad. Skip one hole. Slide a black 3L beam over each pair, leaving the tips exposed.
+1 1 -100 0 40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 0 40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -100 0 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 100 0 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -100 0 60 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 100 0 60 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Face both sensors towards you. Mount Touch on your right and Colour on your left. Connect the 25 cm leads now. Follow the printed numbers, Touch to 1 and Colour to 3.
+1 15 -120 0 60 -1 0 0 0 1 0 0 0 -1 95648.dat
+1 15 120 0 60 -1 0 0 0 1 0 0 0 -1 95650.dat
+0 STEP
+0 // At the far end of the EV3’s left side, insert two black pins in the upper row. Fit holes 1 and 3 of the black 13L beam so its long end extends away from you.
+1 0 90 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 100 0 -160 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // On your left, attach the IR sensor inside the free end of the 13L beam at holes 11 and 13. Point the lens away from you. Connect the 50 cm cable to input 4.
+1 0 90 0 -240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 -280 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 80 0 -260 1 0 0 0 1 0 0 0 1 95654.dat
+0 STEP
+0 // Set each Large motor on four free pins, red hub up and socket towards you. Connect the right motor to B and the left to C. Route the 35 cm leads outside the wheels.
+1 15 -180 0 -120 0 1 0 1 0 0 0 0 -1 95658.dat
+1 15 180 0 -120 0 -1 0 -1 0 0 0 0 -1 95658.dat
+0 STEP
+0 // Insert each 7L axle into the centre of a red hub. Leave 36 mm above the red face.
+1 71 -180 -50 -120 0 1 0 -1 0 0 0 0 1 44294.dat
+1 71 180 -50 -120 0 1 0 -1 0 0 0 0 1 44294.dat
+0 STEP
+0 // Fit the tyres. Slide the wheels on with the raised cross holes facing up. Leave about 1 mm between each tyre and the motor.
+1 0 -180 -60 -120 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 -180 -60 -120 1 0 0 0 0 1 0 -1 0 44309.dat
+1 0 180 -60 -120 1 0 0 0 0 1 0 -1 0 56145.dat
+1 0 180 -60 -120 1 0 0 0 0 1 0 -1 0 44309.dat
+0 STEP
+0 // Slide a red bush down each axle until it touches the raised hub. Leave 8 mm of axle above the bush for the pointer.
+1 4 -180 -90 -120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 4 180 -90 -120 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Fit the white pointer on your right above B and the red one on your left above C. Point both away from you and turn each wheel by hand.
+1 15 -180 -110 -120 1 0 0 0 1 0 0 0 1 41669.dat
+1 4 180 -110 -120 1 0 0 0 1 0 0 0 1 41669.dat

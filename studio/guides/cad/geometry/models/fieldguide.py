@@ -9,6 +9,7 @@ import subprocess
 import sys
 from zipfile import ZipFile
 
+from book_parts import DISCOVERY, labels, physical
 from render import stages
 
 HERE = Path(__file__).resolve().parent
@@ -97,7 +98,7 @@ def library(folder, ids, prefix):
 
 
 def count(rows):
-    return Counter((p, c) for p, c, *_ in rows)
+    return Counter((p, c) for p, c, *_ in physical(rows))
 
 
 def captions(values):
@@ -107,7 +108,7 @@ def captions(values):
 
 
 def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -.12, 1),
-          back=(-.05, -.12, -1), underside=(.15, 1, .25)):
+          back=(-.05, -.12, -1), underside=(.15, 1, .25), intro=None, finish=None):
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("library", type=Path, help="Scratch directory containing ldraw-library.zip")
     cli.add_argument("--output", type=Path, help="Write a fresh build here")
@@ -119,6 +120,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     (folder / "steps").mkdir(exist_ok=True, parents=True)
     prefix = root.name + "-"
     ids = {str(row[0]).lower().removesuffix(".dat") for step in steps for row in step["parts"]}
+    ids.update(p for step in steps for p, _ in count(step["parts"]))
     names, colors = library(folder, ids, prefix)
     ldr = [f"0 {title}", "0 Name: model.ldr", "0 Author: ev3-rbf contributors",
            f"0 // Independent build inspired by {by} - {source_url}", "0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json."]
@@ -141,7 +143,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     rows, jobs, data = [], [], []
     lines = [f"# {title}", "", f"Inspired by {by} · [Inspiration]({source_url}) · [Sources and fit checks](SOURCES.md) · "
              "[Parts](parts.md) · [LDraw](model.ldr)", "", "![Complete assembly](cover.png)", "",
-             "[Front](front.png) · [Back](back.png) · [Underside](underside.png)", "", *captions([f"{purpose} {note}" for purpose, note in zip(DESIGNS[root.name], INTRO, strict=True)])]
+             "[Front](front.png) · [Back](back.png) · [Underside](underside.png)", "", *captions([f"{purpose} {note}" for purpose, note in zip(intro or DESIGNS[root.name], INTRO, strict=True)])]
 
     def plate(filename, eye, indices, start, size):
         if len(eye) != 3 or not math.isfinite(math.hypot(*eye)) or not (eye[0] or eye[2]):
@@ -162,7 +164,8 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
         plate(filename, step["eye"], range(len(rows)), old, 960)
         lines += [f"## {n} / {len(steps)}", "", *captions(step["text"])]
         for (pid, color), qty in count(new).items():
-            lines.append(f"- **{qty} ×** {names[pid]} · {colors[color]} · \x60{pid}\x60")
+            desc = " / ".join(labels(pid, color)) if intro else f"{names[pid]} · {colors[color]}"
+            lines.append(f"- **{qty} ×** {desc} · \x60{pid}\x60")
         lines += ["", f"![{title} · {n}]({filename})", ""]
         if step.get("focus"):
             detail = f"steps/{n:02}-detail.png"
@@ -171,12 +174,25 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
         lines += [step["source"], ""]
     for view, eye in views.items():
         plate(view + ".png", eye, range(len(rows)), 0, 1160)
+    if finish:
+        data[-1]["finish"] = finish
+        lines += ["### Final checks · Sluttkontroll · Проверка · Abschlussprüfung", "", *captions(finish)]
     dump(folder / "steps.json", data)
     dump(folder / "transforms.json", rows)
-    bom = [f"# {title} · {len(rows)} placements", "",
+    bom = [f"# {title} · {sum(count(rows).values())} {'parts' if intro else 'placements'}", "",
            "One row per part and colour. Count each complete motor, sensor or EV3 unit once. "
            "See [source notes](SOURCES.md) for cables, groups and accessories.", "",
            "| Count | Part | Colour | LDraw | Steps |", "|---:|---|---|---|---|"]
+    if intro:
+        cables = DISCOVERY[root.name][3]
+        bom[2:2] = [f"Add {cables} EV3 leads and six AA cells separately. "
+                    "A motor case and its drive hub are one unit. Keep them together.", ""]
+        lines[8:8] = captions((
+            f"{cables} EV3 leads and six AA cells, counted separately.",
+            f"{cables} EV3-kabler og seks AA-batterier kommer i tillegg.",
+            f"Отдельно нужны кабели EV3 ({cables} шт.) и шесть батареек AA.",
+            f"Zusätzlich brauchst du {cables} EV3-Kabel und sechs AA-Batterien.",
+        ))
     for (p, c), qty in sorted(count(rows).items()):
         uses = ", ".join(f"{i} × {k}" for i, (_, grp) in enumerate(groups, 1) if (k := count(grp)[p, c]))
         bom.append(f"| {qty} | {names[p]} | {colors[c]} ({c}) | \x60{p}\x60 | {uses} |")

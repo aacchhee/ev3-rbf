@@ -1,4 +1,4 @@
-"""Export one independent design inspired by FLLCasts as a stand-alone Quarto field guide."""
+"""Export an independent design as a stand-alone Quarto field guide."""
 import argparse
 from collections import Counter
 from html import escape
@@ -9,17 +9,22 @@ import shutil
 import subprocess
 import tempfile
 
+from book_parts import DISCOVERY, labels as part_labels, physical
 from check_fieldguide import check
 
 ROOT = Path(__file__).resolve().parent
 LANG = ("en", "nb", "ru", "de")
-GUIDES = ("fll-263", "fll-265", "fll-282", "fll-337", "fll-414", "fll-1044")
+GUIDES = ("fll-263", "fll-265", "fll-282", "fll-337", "fll-414", "fll-1044") + tuple(DISCOVERY)
+
+
+def inspiration(key):
+    return "Laurens Valk · The EV3 Discovery Book" if key in DISCOVERY else "FLLCasts"
 
 # One set of pictures for all four languages. Fragment links and the language
 # switch work from a file URL, with no scripts or remote resources.
 STYLE = """
 body{margin:auto;max-width:72rem;background:#f3f6fa;color:#152843;font:17px/1.45 system-ui}
-main{padding:1rem}a{color:#074998}header,footer{padding:.75rem 0}
+main{padding:1rem;overflow-wrap:anywhere}a{color:#074998}header,footer{padding:.75rem 0}
 h1{font-size:1.4rem;margin:0 0 .5rem}h2{margin:.5rem 0;font-size:1.2rem}
 label,nav a,.moves a{padding:.55rem .85rem;background:white;display:inline-block;
 border:1px solid #9eb3cb;border-radius:.5rem;font-weight:600;color:#154780;text-decoration:none}
@@ -57,7 +62,7 @@ def page(folder, work):
 
     def parts(rows):
         items = []
-        for (part, color), qty in Counter((p, c) for p, c, *_ in rows).items():
+        for (part, color), qty in Counter(physical(rows)).items():
             items.append(f'<li><b>{qty} ×</b> {descriptions[part, color]} · <code>{part}</code></li>')
         return "<ul>" + "".join(items) + "</ul>"
 
@@ -67,14 +72,17 @@ def page(folder, work):
     steps = json.loads(read("steps.json"))
     rows = json.loads(read("transforms.json"))
     descriptions = {}
+    discovery = folder.name in DISCOVERY
+    author = inspiration(folder.name)
     for line in read("parts.md").splitlines():
         if re.match(r"^\| \d+ ", line):
             _, _, name, tone, part, *_ = (x.strip() for x in line.split("|"))
             color = int(tone.rsplit("(", 1)[1].rstrip(")"))
-            descriptions[part.strip(chr(96)), color] = escape(f"{name} · {tone}")
-    intro = [re.search(rf"\*\*{lang.upper()}\*\* · (.+)", doc)[1] for lang in LANG]
+            pid = part.strip(chr(96))
+            descriptions[pid, color] = local(part_labels(pid, color)) if discovery else escape(f"{name} · {tone}")
+    intro = [re.findall(rf"\*\*{lang.upper()}\*\* · (.+)", doc.split("\n## ")[0])[-1] for lang in LANG]
     body = [f"<style>{STYLE}</style><main><header><h1>{escape(title)}</h1>"
-            f'<a href="{escape(source)}">Inspired by FLLCasts ↗</a> · ev3-rbf</header>']
+            f'<a href="{escape(source)}">Inspired by {author} ↗</a> · ev3-rbf</header>']
     for lang in LANG:
         default = " checked" if lang == "en" else ""
         body.append(f'<input type="radio" name="lang" id="{lang}"{default}>'
@@ -83,8 +91,10 @@ def page(folder, work):
     ids = ["start", *(f"step-{i}" for i in range(1, len(steps)+1)), "views"]
     heading = local(("Step", "Trinn", "Шаг", "Schritt"))
     inventory = local(("Parts", "Deler", "Детали", "Teile"))
-    cables = 3 if folder.name == "fll-414" else 2
+    cables = DISCOVERY[folder.name][3] if discovery else (3 if folder.name == "fll-414" else 2)
     cable_note = local(("Flexible leads", "Kabler", "Кабели", "Kabel"))
+    if discovery:
+        cable_note = "6 × AA · " + cable_note
     for index, key in enumerate(ids):
         body.append(f'<article id="{key}"><div class="moves">')
         if index:
@@ -98,9 +108,11 @@ def page(folder, work):
             body.append(f'<a href="#{target}"{mark}>{name}</a>')
         body.append('</nav>')
         if not index:
-            body.append(f'<p>{local(intro)}</p><p>{cable_note} · {cables}</p><div class="panels"><div><h2>{inventory} · {len(rows)}</h2>'
+            body.append(f'<p>{local(intro)}</p><p>{cable_note} · {cables}</p><div class="panels"><div><h2>{inventory} · {sum(Counter(physical(rows)).values())}</h2>'
                         + parts(rows) + '</div>' + picture("cover.png", ("Model","Modell","Модель","Modell")) + '</div>')
         elif key == "views":
+            if discovery:
+                body.append(f'<p class="finish">{local(steps[-1]["finish"])}</p>')
             body.append('<div class="panels">')
             for file, labels in [("front", ("Front","Foran","Спереди","Vorne")),
                                  ("back", ("Back","Bak","Сзади","Hinten")),
@@ -117,7 +129,7 @@ def page(folder, work):
                 body.append(picture(f"steps/{index:02}-detail.png", ("Detail","Detalj","Деталь","Detail")))
             body.append('</div></div>')
         body.append("</article>")
-    body.append('<footer>Inspired by FLLCasts. Independent design, steps and drawings '
+    body.append(f'<footer>Inspired by {author}. Independent design, steps and drawings '
                 'by ev3-rbf contributors using <a href="https://library.ldraw.org/">LDraw</a>. '
                 '<details><summary>Credits · CC BY 2.0 / 4.0</summary><pre>'
                 + escape(read("credits.json")) + '</pre></details></footer></main>')
@@ -132,7 +144,7 @@ def export(key, output):
         source = work / f"{key}.qmd"
         html = page(ROOT / key, work)
         header = f"""---
-pagetitle: "{key} · Inspired by FLLCasts"
+pagetitle: "{key} · Inspired by {inspiration(key)}"
 format:
   html:
     minimal: true

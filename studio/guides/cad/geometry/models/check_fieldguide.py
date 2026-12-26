@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 
+from book_parts import DISCOVERY, labels, physical
 from render import stages
 
 HERE = Path(__file__).resolve().parent
@@ -47,7 +48,29 @@ def check(key, library):
     parts = (root / "parts.md").read_text("utf8")
     listed = {(p, int(c)): int(q) for q, c, p in
               re.findall(r"^\| (\d+) \| [^|]+ \| [^|]+ \((\d+)\) \| \x60([^\x60]+)\x60", parts, re.M)}
-    require(Counter((p, c) for p, c, *_ in rows) == listed, "BOM mismatch")
+    require(Counter(physical(rows)) == listed, "BOM mismatch")
+    if key in DISCOVERY:
+        stages_n, refs, pieces, cables = DISCOVERY[key]
+        require(len(steps) == stages_n and len(rows) == refs, "incomplete guide")
+        require(sum(listed.values()) == pieces and f"{cables} EV3" in parts, "physical inventory")
+        require("Laurens Valk" in doc and "robotsquare.com/" in doc, "attribution")
+        for lang, text in zip(("EN", "NB", "RU", "DE"), steps[-1]["finish"], strict=True):
+            require(text and f"**{lang}** · {text}" in doc, ("finish", lang))
+        for part, color in listed:
+            require(all(labels(part, color)), (part, color))
+        for n, (info, (_, group)) in enumerate(zip(steps, groups, strict=True), 1):
+            focus = info["focus"]
+            require(len(focus) == len(set(focus)) and min(focus) >= 0 and
+                    info["first"] <= max(focus) + 1 <= info["last"], ("detail outside step", n))
+            require(len(set(info["text"])) == 4, ("missing translation", n))
+            for kind in ("eye", "detail_eye"):
+                vec = info[kind]
+                require(len(vec) == 3 and math.isfinite(math.hypot(*vec)) and
+                        (vec[0] or vec[2]), (kind, vec))
+            section = doc.split(f"\n## {n} / {len(steps)}\n")[1].split("\n## ")[0]
+            for (part, color), qty in Counter(physical(group)).items():
+                desc = " / ".join(labels(part, color))
+                require(f"- **{qty} ×** {desc} · \x60{part}\x60" in section, (n, part, color))
     for md in root.glob("*.md"):
         for link in re.findall(r"\]\(([^)]+)\)", md.read_text("utf8")):
             if not link.startswith(("http:", "https:", "#")):

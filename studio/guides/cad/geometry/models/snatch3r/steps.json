@@ -1,0 +1,828 @@
+[
+  {
+    "text": [
+      "Stand both 11×5 frames upright. Pin them to holes 1 and 4 on each 15L side beam. Lay the 5×7 frame flat behind them and pin it at holes 7 and 11.",
+      "Sett begge 11×5-rammene på høykant. Fest dem i hull 1 og 4 på hver 15L-sidebjelke. Legg 5×7-rammen flatt bak dem og fest den i hull 7 og 11.",
+      "Поставьте обе рамы 11×5 вертикально. Закрепите их в отверстиях 1 и 4 каждой боковой балки 15L. Раму 5×7 положите плашмя сзади и закрепите в отверстиях 7 и 11.",
+      "Stelle beide 11×5-Rahmen aufrecht. Befestige sie an Loch 1 und 4 der beiden 15L-Seitenträger. Lege den 5×7-Rahmen dahinter flach hin und befestige ihn an Loch 7 und 11."
+    ],
+    "eye": [
+      -0.72,
+      -0.67,
+      1
+    ],
+    "detail_eye": [
+      -0.22,
+      0.55,
+      1
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 1,
+    "last": 13
+  },
+  {
+    "text": [
+      "Put two black pins in holes 6 and 8 of each side beam. Press the Large motors on from outside with the red hubs at the front. Mark the left lead B and the right lead C.",
+      "Sett svarte pinner i hull 6 og 8 på hver sidebjelke. Trykk de store motorene på fra utsiden med røde nav foran. Merk venstre kabel B og høyre C.",
+      "Вставьте чёрные пины в отверстия 6 и 8 каждой боковой балки. Прижмите большие моторы снаружи красными ступицами вперёд. Пометьте левый кабель B, правый C.",
+      "Stecke schwarze Stifte in Loch 6 und 8 jedes Seitenträgers. Drücke die großen Motoren von außen auf. Die roten Naben zeigen nach vorn. Markiere das linke Kabel mit B, das rechte mit C."
+    ],
+    "eye": [
+      0.56,
+      -0.43,
+      -1
+    ],
+    "detail_eye": [
+      0.41,
+      0.86,
+      -0.55
+    ],
+    "focus": [
+      7,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 14,
+    "last": 19
+  },
+  {
+    "text": [
+      "On each motor, sandwich a 3L beam between the outer mounting tab and a 13L beam. Push long blue pins through holes 8 and 10. Hole 1 must line up with the red hub.",
+      "Legg en 3L-bjelke mellom motorens ytre feste og en 13L-bjelke på hver side. Sett lange blå pinner i hull 8 og 10. Hull 1 skal stå rett foran det røde navet.",
+      "С каждой стороны поместите балку 3L между наружным креплением мотора и балкой 13L. Вставьте длинные синие пины в отверстия 8 и 10. Отверстие 1 должно совпасть с красной ступицей.",
+      "Lege beidseitig einen 3L-Träger zwischen die äußere Motorlasche und einen 13L-Träger. Schiebe lange blaue Stifte durch Loch 8 und 10. Loch 1 muss mit der roten Nabe fluchten."
+    ],
+    "eye": [
+      0.36,
+      -0.58,
+      1
+    ],
+    "detail_eye": [
+      0.21,
+      0.96,
+      0.42
+    ],
+    "focus": [
+      15,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 20,
+    "last": 27
+  },
+  {
+    "text": [
+      "Build the left track separately. Put blue axle pins in holes 3 and 5 of a 13L beam with the cross ends facing left. Press the red blocks on so both round holes sit above the beam.",
+      "Bygg venstre belte separat. Sett blå akselpinner i hull 3 og 5 på en 13L-bjelke med kryssendene mot venstre. Trykk på de røde blokkene med de runde hullene over bjelken.",
+      "Соберите левую гусеницу отдельно. Вставьте синие пины в отверстия 3 и 5 балки 13L крестовыми концами влево. Наденьте красные блоки круглыми отверстиями вверх над балкой.",
+      "Baue die linke Kette separat. Stecke blaue Achsstifte in Loch 3 und 5 eines 13L-Trägers. Die Kreuzenden zeigen nach links. Drücke die roten Blöcke mit den runden Löchern oberhalb des Trägers auf."
+    ],
+    "eye": [
+      -0.56,
+      -0.62,
+      -1
+    ],
+    "detail_eye": [
+      0.4,
+      -0.32,
+      -1
+    ],
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 28,
+    "last": 32
+  },
+  {
+    "text": [
+      "Point the long black arm inward. Slip its short leg between the red blocks. Pass two long pins through holes 2 and 3 from the short tip. Leave the end cross hole empty.",
+      "La den lange svarte armen peke innover. Sett den korte armen mellom de røde blokkene. Før lange pinner gjennom hull 2 og 3 fra den korte enden. La krysshullet stå tomt.",
+      "Направьте длинное плечо чёрной балки внутрь. Вставьте короткое плечо между красными блоками. Проденьте длинные пины через отверстия 2 и 3 от короткого конца. Оставьте крайнее крестовое отверстие свободным.",
+      "Richte den langen schwarzen Arm nach innen. Schiebe den kurzen Arm zwischen die roten Blöcke. Setze lange Stifte in Loch 2 und 3 vom kurzen Ende aus. Das Kreuzloch am Ende bleibt frei."
+    ],
+    "eye": [
+      -0.86,
+      -0.74,
+      -1
+    ],
+    "detail_eye": [
+      -0.66,
+      -0.26,
+      -1
+    ],
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 33,
+    "last": 35
+  },
+  {
+    "text": [
+      "Fit the 8L stop axle at the front and the 6L at the rear. Cap the rear outside with a half-bush. From the outer beam inward, fit a full bush, half-bush, rim and half-bush. Face the rim recesses outward and fit the belt.",
+      "Sett 8L-akselen med stopp foran og 6L-akselen bak. Sett en halv bøssing ytterst bak. Fra ytterbjelken og innover kommer en hel bøssing, en halv, felgen og en halv bøssing. Vend fordypningene utover og legg på beltet.",
+      "Спереди вставьте ось 8L с упором, сзади ось 6L. Снаружи на заднюю ось наденьте полувтулку. От внешней балки внутрь ставьте втулку, полувтулку, обод и полувтулку. Углубления ободов направьте наружу. Наденьте гусеницу.",
+      "Setze vorn die 8L-Achse mit Anschlag und hinten die 6L-Achse ein. Sichere die hintere außen mit einer Halbbuchse. Vom Außenträger nach innen folgen Buchse, Halbbuchse, Felge und Halbbuchse. Richte die Vertiefungen nach außen und lege die Kette auf."
+    ],
+    "eye": [
+      -0.65,
+      -0.72,
+      -1
+    ],
+    "detail_eye": [
+      0.33,
+      -1,
+      -0.4
+    ],
+    "focus": [
+      27,
+      32,
+      35,
+      36,
+      37,
+      39,
+      40,
+      41,
+      42,
+      43,
+      45
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 36,
+    "last": 47
+  },
+  {
+    "text": [
+      "Line up the left shafts with the inner beam. Hold a full bush in the 1L gap between the beam and hub B before sliding the front axle through both into the hub. Fit a half-bush inside at the rear. Check the belt runs straight.",
+      "Rett inn akslene på venstre side mot innerbjelken. Hold en hel bøssing i 1L-gapet mellom bjelken og nav B. Før forakselen gjennom begge og inn i navet. Sett en halv bøssing på innsiden bak. Sjekk at beltet går rett.",
+      "Совместите оси левой гусеницы с внутренней балкой. Удерживайте втулку в зазоре 1L между балкой и ступицей B. Проведите переднюю ось через балку и втулку в ступицу. Сзади изнутри поставьте полувтулку. Проверьте ровный ход гусеницы.",
+      "Richte die linken Achsen am Innenträger aus. Halte eine Buchse im 1L-Spalt zwischen Träger und Nabe B. Schiebe die Vorderachse durch beide in die Nabe. Setze hinten innen eine Halbbuchse auf. Prüfe den geraden Kettenlauf."
+    ],
+    "eye": [
+      0.61,
+      0.59,
+      -1
+    ],
+    "detail_eye": [
+      0.39,
+      1,
+      -0.27
+    ],
+    "focus": [
+      15,
+      20,
+      35,
+      38,
+      39,
+      40,
+      44,
+      45,
+      47,
+      48
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 48,
+    "last": 49
+  },
+  {
+    "text": [
+      "Use the two outer holes on top of motor B. Fit the blue pins and grey elbows with their round holes above. Push one long pin through both elbows and the black arm between them.",
+      "Bruk de to ytterste hullene på toppen av motor B. Fest de blå pinnene og grå vinkelkoblingene med rundhullene øverst. Før en lang pinne gjennom begge koblingene og den svarte armen mellom dem.",
+      "Вставьте синие пины в два крайних верхних отверстия мотора B. Поставьте серые уголки круглыми отверстиями сверху. Проденьте длинный пин через оба уголка и чёрное плечо между ними.",
+      "Nimm die beiden äußeren Löcher oben an Motor B. Setze die blauen Stifte und grauen Winkel mit den Rundlöchern oben ein. Schiebe einen langen Stift durch beide Winkel und den schwarzen Arm dazwischen."
+    ],
+    "eye": [
+      -0.79,
+      -0.71,
+      -1
+    ],
+    "detail_eye": [
+      0.48,
+      -0.81,
+      -0.45
+    ],
+    "focus": [
+      15,
+      29,
+      31,
+      32,
+      33,
+      34,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 50,
+    "last": 54
+  },
+  {
+    "text": [
+      "Start the right track on a separate 13L beam. Count holes 3 and 5 from the front again. This time the blue cross ends point right. Press on the red blocks with the round holes above.",
+      "Bruk en løs 13L-bjelke til høyre belte. Tell hull 3 og 5 forfra igjen. Denne gangen peker de blå kryssendene mot høyre. Fest de røde blokkene med rundhullene øverst.",
+      "Для правой гусеницы возьмите ещё одну балку 13L. Снова отсчитайте отверстия 3 и 5 спереди. Теперь крестовые концы синих пинов смотрят вправо. Установите красные блоки круглыми отверстиями сверху.",
+      "Beginne die rechte Kette mit einem separaten 13L-Träger. Zähle wieder Loch 3 und 5 von vorn. Diesmal zeigen die blauen Kreuzenden nach rechts. Drücke die roten Blöcke mit den Rundlöchern oben auf."
+    ],
+    "eye": [
+      -0.64,
+      -0.53,
+      1
+    ],
+    "detail_eye": [
+      -0.34,
+      -0.27,
+      1
+    ],
+    "focus": [
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 55,
+    "last": 59
+  },
+  {
+    "text": [
+      "Point the long black arm toward the centre. Fit the short leg between the red blocks. Pin through holes 2 and 3 from the short tip. Check that both bridges point toward the motors.",
+      "Vend den lange svarte armen inn mot midten. Plasser den korte armen mellom de røde blokkene. Fest i hull 2 og 3 fra den korte enden. Sjekk at begge broene peker mot motorene.",
+      "Направьте длинное плечо чёрной балки к центру. Вставьте короткое плечо между красными блоками. Закрепите в отверстиях 2 и 3 от короткого конца. Обе перемычки должны смотреть к моторам.",
+      "Richte den langen schwarzen Arm zur Mitte. Schiebe den kurzen Arm zwischen die roten Blöcke. Befestige ihn in Loch 2 und 3 vom kurzen Ende aus. Beide Brücken zeigen zu den Motoren."
+    ],
+    "eye": [
+      -0.62,
+      -0.67,
+      1
+    ],
+    "detail_eye": [
+      0.74,
+      -0.32,
+      1
+    ],
+    "focus": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 60,
+    "last": 62
+  },
+  {
+    "text": [
+      "Fit the 8L stop axle at the front and the 6L at the rear. Cap the rear outside with a half-bush. From the outer beam inward, fit a full bush, half-bush, rim and half-bush. Face the rim recesses outward and fit the belt.",
+      "Sett 8L-akselen med stopp foran og 6L-akselen bak. Sett en halv bøssing ytterst bak. Fra ytterbjelken og innover kommer en hel bøssing, en halv, felgen og en halv bøssing. Vend fordypningene utover og legg på beltet.",
+      "Спереди вставьте ось 8L с упором, сзади ось 6L. Снаружи на заднюю ось наденьте полувтулку. От внешней балки внутрь ставьте втулку, полувтулку, обод и полувтулку. Углубления ободов направьте наружу. Наденьте гусеницу.",
+      "Setze vorn die 8L-Achse mit Anschlag und hinten die 6L-Achse ein. Sichere die hintere außen mit einer Halbbuchse. Vom Außenträger nach innen folgen Buchse, Halbbuchse, Felge und Halbbuchse. Richte die Vertiefungen nach außen und lege die Kette auf."
+    ],
+    "eye": [
+      -0.56,
+      -0.61,
+      1
+    ],
+    "detail_eye": [
+      0.33,
+      -1,
+      0.4
+    ],
+    "focus": [
+      54,
+      59,
+      62,
+      63,
+      64,
+      66,
+      67,
+      68,
+      69,
+      70,
+      72
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 63,
+    "last": 74
+  },
+  {
+    "text": [
+      "Line up the right shafts with the inner beam. Hold a full bush in the 1L gap between the beam and hub C before sliding the front axle through both into the hub. Fit a half-bush inside at the rear. Check the belt runs straight.",
+      "Rett inn akslene på høyre side mot innerbjelken. Hold en hel bøssing i 1L-gapet mellom bjelken og nav C. Før forakselen gjennom begge og inn i navet. Sett en halv bøssing på innsiden bak. Sjekk at beltet går rett.",
+      "Совместите оси правой гусеницы с внутренней балкой. Удерживайте втулку в зазоре 1L между балкой и ступицей C. Проведите переднюю ось через балку и втулку в ступицу. Сзади изнутри поставьте полувтулку. Проверьте ровный ход гусеницы.",
+      "Richte die rechten Achsen am Innenträger aus. Halte eine Buchse im 1L-Spalt zwischen Träger und Nabe C. Schiebe die Vorderachse durch beide in die Nabe. Setze hinten innen eine Halbbuchse auf. Prüfe den geraden Kettenlauf."
+    ],
+    "eye": [
+      0.66,
+      0.63,
+      1
+    ],
+    "detail_eye": [
+      -0.26,
+      1,
+      0.32
+    ],
+    "focus": [
+      18,
+      24,
+      62,
+      65,
+      66,
+      67,
+      71,
+      72,
+      74,
+      75
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 75,
+    "last": 76
+  },
+  {
+    "text": [
+      "Use the two outer holes on top of motor C. Fit the blue pins and grey elbows with their round holes above. Push one long pin through both elbows and the black arm between them.",
+      "Bruk de to ytterste hullene på toppen av motor C. Fest de blå pinnene og grå vinkelkoblingene med rundhullene øverst. Før en lang pinne gjennom begge koblingene og den svarte armen mellom dem.",
+      "Вставьте синие пины в два крайних верхних отверстия мотора C. Поставьте серые уголки круглыми отверстиями сверху. Проденьте длинный пин через оба уголка и чёрное плечо между ними.",
+      "Nimm die beiden äußeren Löcher oben an Motor C. Setze die blauen Stifte und grauen Winkel mit den Rundlöchern oben ein. Schiebe einen langen Stift durch beide Winkel und den schwarzen Arm dazwischen."
+    ],
+    "eye": [
+      -0.87,
+      -0.73,
+      1
+    ],
+    "detail_eye": [
+      0.49,
+      -0.82,
+      0.48
+    ],
+    "focus": [
+      18,
+      56,
+      58,
+      59,
+      60,
+      61,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 77,
+    "last": 81
+  },
+  {
+    "text": [
+      "Brace both uprights with one red 3×5 on each side. Put the elbow on the front upright halfway up. Point its short leg down. Use three pins per side and check both towers are square.",
+      "Fest én rød 3×5 på hver side av rammene. Plasser vinkelen midt på fremre ramme med kort arm ned. Bruk tre pinner per side og sjekk at rammene står rett.",
+      "Свяжите рамы красными уголками 3×5 с обеих сторон. Изгиб поставьте посередине передней рамы, коротким плечом вниз. Закрепите тремя пинами с каждой стороны. Выровняйте рамы.",
+      "Versteife die Rahmen beidseitig mit je einem roten 3×5-Winkel. Setze die Ecke auf halber Höhe an den vorderen Rahmen. Kurzer Arm nach unten. Nutze je drei Stifte und richte beide Rahmen rechtwinklig aus."
+    ],
+    "eye": [
+      -0.93,
+      -0.59,
+      1
+    ],
+    "detail_eye": [
+      -0.36,
+      -0.2,
+      -1
+    ],
+    "focus": [
+      0,
+      1,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 82,
+    "last": 89
+  },
+  {
+    "text": [
+      "At the back, put one red bracket outside each 15L beam. Long legs stand up, short legs face forward. Pin through the last two holes of each beam.",
+      "Sett en rød vinkel på utsiden av hver 15L-bjelke bak. Vend de lange armene opp og de korte fremover. Fest i de to bakerste hullene på hver bjelke.",
+      "Сзади поставьте по красному уголку снаружи каждой балки 15L. Длинные плечи направьте вверх, короткие вперёд. Закрепите в двух последних отверстиях каждой балки.",
+      "Setze hinten je einen roten Winkel außen an die 15L-Träger. Lange Schenkel nach oben, kurze nach vorn. Befestige jeden Winkel an den letzten beiden Löchern des Trägers."
+    ],
+    "eye": [
+      0.79,
+      -0.67,
+      1
+    ],
+    "detail_eye": [
+      0.55,
+      -0.42,
+      -1
+    ],
+    "focus": [
+      7,
+      12,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 90,
+    "last": 95
+  },
+  {
+    "text": [
+      "Face the EV3 screen rearward. Pin each grey bracket to the brick with its short arm down. Join it to the red post with two pins. Plug the left motor into B and the right motor into C.",
+      "Vend EV3-skjermen bakover. Fest de grå vinklene på klossen med kort arm ned. Bruk to pinner til hver røde støtte. Koble venstre motor til B og høyre til C.",
+      "Разверните экран EV3 назад. Установите серые уголки на блок короткими плечами вниз. Соедините каждый с красной опорой двумя пинами. Левый мотор подключите к B, правый к C.",
+      "Das EV3-Display zeigt nach hinten. Befestige die grauen Winkel am Stein mit kurzem Arm nach unten. Verbinde jeden Winkel mit zwei Stiften mit der roten Stütze. Linken Motor an B, rechten an C anschließen."
+    ],
+    "eye": [
+      0.91,
+      -0.54,
+      -1
+    ],
+    "detail_eye": [
+      0.24,
+      -0.24,
+      1
+    ],
+    "focus": [
+      89,
+      92,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 96,
+    "last": 106
+  },
+  {
+    "text": [
+      "Centre A on hole 4 of the left 11L. Pin A at 3 and 5, the beam at 7 and 10. Connect A. From outside, push the long blue end into the right rear upright, second hole from the top. Mount the right beam two holes higher than the left at 7 and 10, grey bracket down.",
+      "Sentrer A i hull 4 på venstre 11L. Fest A i 3 og 5 og bjelken i 7 og 10. Koble til A. Trykk den lange blå enden utenfra inn i andre hull ovenfra i høyre bakre stolpe. Fest høyre bjelke to hull høyere enn venstre i 7 og 10, grå vinkel ned.",
+      "Совместите A с отверстием 4 левой балки 11L. Закрепите A в 3 и 5, балку в 7 и 10. Подключите A. Вставьте длинный конец синего пина снаружи во второе отверстие сверху правой задней стойки. Правую балку закрепите в 7 и 10 на два шага выше левой серым уголком вниз.",
+      "Zentriere A an Loch 4 des linken 11L-Trägers. Befestige A an 3 und 5, den Träger an 7 und 10. Schließe A an. Stecke das lange blaue Ende von außen ins zweite Loch von oben der rechten hinteren Stütze. Setze rechts den Träger zwei Löcher höher an 7 und 10, grauer Winkel nach unten."
+    ],
+    "eye": [
+      -0.73,
+      -0.68,
+      1
+    ],
+    "detail_eye": [
+      -0.54,
+      -0.42,
+      -1
+    ],
+    "focus": [
+      0,
+      1,
+      106,
+      107,
+      108,
+      109,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 107,
+    "last": 119
+  },
+  {
+    "text": [
+      "Align the 9L outer beam with the front of the left 11L. Pin through the 3L spacer at holes 6 and 8. At hole 4 slide a 5L axle through a bush, outer beam, reinforced 8T gear and inner beam into A.",
+      "Legg 9L-bjelken på utsiden av venstre 11L med frontene i flukt. Fest gjennom 3L-mellomstykket i hull 6 og 8. I hull 4 føres en 5L-aksel gjennom bøssing, ytterbjelke, forsterket 8-tannshjul og innerbjelke inn i A.",
+      "Выровняйте передние концы наружной балки 9L и левой 11L. Закрепите через проставку 3L в отверстиях 6 и 8. В отверстии 4 проведите ось 5L через втулку, наружную балку, усиленную шестерню на 8 зубьев и внутреннюю балку в A.",
+      "Richte den äußeren 9L-Träger vorn am linken 11L-Träger aus. Befestige das 3L-Zwischenstück an Loch 6 und 8. Führe bei Loch 4 eine 5L-Achse durch Buchse, Außenträger, verstärktes 8-Zahn-Rad und Innenträger in A."
+    ],
+    "eye": [
+      -0.77,
+      -0.55,
+      -1
+    ],
+    "detail_eye": [
+      -0.67,
+      -0.95,
+      -0.33
+    ],
+    "focus": [
+      106,
+      107,
+      110,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 120,
+    "last": 126
+  },
+  {
+    "text": [
+      "Put two black pins in the left bracket and one in the upper fixing hole on the right. Tips face outwards. Lower each bracket down the centre and slide it outwards, left first. Fit the right one over the blue tip. Lower the IR sensor facing forward. Slide both 4L axles through and add half bushes at all four ends. Connect input 4.",
+      "Sett to svarte pinner i venstre vinkel og én i øvre festehull på høyre. Spissene peker ut. Senk én vinkel om gangen i midten og skyv den utover, venstre først. Tre høyre inn på den blå enden. Senk IR-sensoren med linsen frem. Skyv begge 4L-akslene gjennom og sett halvbøssinger på alle fire endene. Koble til inngang 4.",
+      "Вставьте два чёрных пина в левый уголок и один в верхнее крепёжное отверстие правого, концами наружу. Опускайте уголки по центру и сдвигайте наружу, сначала левый. Правый наденьте на синий пин. Опустите ИК-датчик линзой вперёд. Вставьте две оси 4L и закрепите все четыре конца полувтулками. Подключите ко входу 4.",
+      "Stecke zwei schwarze Stifte in den linken Winkel und einen ins obere Befestigungsloch rechts. Spitzen nach außen. Senke die Winkel einzeln mittig ab und schiebe sie nach außen, zuerst links. Schiebe den rechten auf die blaue Spitze. Setze den IR-Sensor nach vorn blickend ein. Schiebe beide 4L-Achsen durch und sichere alle vier Enden mit halben Buchsen. Verbinde ihn mit Eingang 4."
+    ],
+    "eye": [
+      -0.82,
+      -0.63,
+      1
+    ],
+    "detail_eye": [
+      -0.39,
+      -0.85,
+      0.53
+    ],
+    "focus": [
+      1,
+      113,
+      118,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 127,
+    "last": 138
+  },
+  {
+    "text": [
+      "Build the fork separately. Stand the long red arms upright with short tips forward. Pin the rear two holes of each 13L tine to the two round holes beside the red tip. Both tines go outside.",
+      "Bygg gaffelen separat. Sett de lange røde armene loddrett med kortendene fremover. Fest de to bakerste hullene på hver 13L-tind i de to runde hullene ved den røde spissen. Begge tindene skal sitte ytterst.",
+      "Соберите вилку отдельно. Длинные красные плечи поставьте вертикально, короткие направьте вперёд. Два задних отверстия каждой балки 13L закрепите в круглых отверстиях у красного конца. Обе балки ставьте снаружи.",
+      "Baue die Gabel separat. Lange rote Arme nach oben, kurze Enden nach vorn. Befestige die letzten beiden Löcher jeder 13L-Zinke an den Rundlöchern neben der roten Spitze. Beide Zinken sitzen außen."
+    ],
+    "eye": [
+      -0.78,
+      -0.64,
+      1
+    ],
+    "detail_eye": [
+      0.67,
+      -0.45,
+      -1
+    ],
+    "focus": [
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 139,
+    "last": 146
+  },
+  {
+    "text": [
+      "Thread the 9L axle from left to right through a bush, tine, red cross hole, three bushes, second red cross hole, tine and bush. Check the tines are parallel.",
+      "Før 9L-akselen fra venstre gjennom en bøssing, en gaffeltind, et rødt krysshull, tre bøssinger, det andre røde krysshullet, den andre tinden og en bøssing. Sjekk at tindene er parallelle.",
+      "Проденьте ось 9L слева направо. Порядок слева — втулка, зубец вилки, красное крестовое отверстие, три втулки, второе красное крестовое отверстие, зубец и втулка. Проверьте параллельность зубьев.",
+      "Führe die 9L-Achse von links durch Buchse, Zinke, rotes Kreuzloch, drei Buchsen, zweites rotes Kreuzloch, Zinke und Buchse. Prüfe, ob die Zinken parallel sind."
+    ],
+    "eye": [
+      -0.62,
+      -0.72,
+      -1
+    ],
+    "detail_eye": [
+      -0.56,
+      -0.93,
+      0.22
+    ],
+    "focus": [
+      138,
+      139,
+      142,
+      143,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 147,
+    "last": 152
+  },
+  {
+    "text": [
+      "Turn the second Medium motor upside down, hub left. Pin the grey bracket above and below the hub, then to holes 6 and 8 of the left tine. Connect D. Leave a loop at the lift pivot, clear of the gears and tracks.",
+      "Snu den andre mellomstore motoren opp ned med navet mot venstre. Fest den grå vinkelen over og under navet og i hull 6 og 8 på venstre gaffeltind. Koble til D. La kabelen ha en løkke ved løfteaksen, unna tannhjul og belter.",
+      "Переверните второй средний мотор ступицей влево. Закрепите серый уголок над и под ступицей, затем в отверстиях 6 и 8 левого зубца вилки. Подключите D. Оставьте петлю кабеля у оси подъёма вдали от шестерён и гусениц.",
+      "Drehe den zweiten mittleren Motor um, Nabe nach links. Befestige den grauen Winkel über und unter der Nabe und an Loch 6 und 8 der linken Zinke. Schließe D an. Lass am Hubdrehpunkt eine Kabelschlaufe frei von Zahnrädern und Ketten."
+    ],
+    "eye": [
+      -0.79,
+      -0.72,
+      -1
+    ],
+    "detail_eye": [
+      -0.59,
+      -0.43,
+      -1
+    ],
+    "focus": [
+      139,
+      143,
+      152,
+      153,
+      155,
+      156,
+      157,
+      158
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 153,
+    "last": 159
+  },
+  {
+    "text": [
+      "Pin the red jaw outside the black crank with its tip down. Align the crank’s cross hole with D. Slide the 4L axle through a bush, crank and grey bracket into the hub.",
+      "Fest den røde griperen utenpå den svarte sveiven med spissen ned. Rett inn krysshullet mot D. Før 4L-akselen gjennom en bøssing, sveiven og den grå vinkelen inn i navet.",
+      "Закрепите красную губку снаружи чёрного рычага концом вниз. Совместите крестовое отверстие рычага с D. Проденьте ось 4L через втулку, рычаг и серый уголок в ступицу.",
+      "Befestige die rote Backe außen an der schwarzen Kurbel mit der Spitze nach unten. Richte das Kreuzloch auf D aus. Schiebe die 4L-Achse durch Buchse, Kurbel und grauen Winkel in die Nabe."
+    ],
+    "eye": [
+      -0.65,
+      -0.74,
+      -1
+    ],
+    "detail_eye": [
+      0.21,
+      -0.24,
+      -1
+    ],
+    "focus": [
+      139,
+      152,
+      153,
+      154,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 160,
+    "last": 165
+  },
+  {
+    "text": [
+      "Insert two 10L axles through the top two holes at the jaw tip. Slide three flexible pads over both axles, their centres 3L apart. Centre one above each tine and one between them. Fit bushes on all four ends.",
+      "Sett to 10L-aksler i de to øverste hullene ytterst på griperen. Skyv tre fleksible puter over begge akslene med 3L mellom sentrene. Sett én over hver gaffeltind og én i midten. Fest bøssinger i alle fire ender.",
+      "Вставьте две оси 10L в два верхних отверстия на конце губки. Наденьте на обе оси три эластичные накладки с шагом 3L. Поставьте по одной над зубьями вилки и одну посередине. Закрепите четыре конца втулками.",
+      "Stecke zwei 10L-Achsen durch die oberen beiden Löcher an der Greifspitze. Schiebe drei flexible Auflagen im Abstand von 3L auf beide Achsen. Je eine über den Zinken, eine mittig. Sichere alle vier Enden mit Buchsen."
+    ],
+    "eye": [
+      -0.99,
+      -0.67,
+      -1
+    ],
+    "detail_eye": [
+      -1,
+      -0.43,
+      -0.46
+    ],
+    "focus": [
+      139,
+      143,
+      159,
+      160,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 166,
+    "last": 174
+  },
+  {
+    "text": [
+      "Slide the 40T gear between the left beams. Hold the fork level. Feed the 12L axle from the left. Fit three bushes between the arms, one inside the right bearing and one at each end. Turn the 8T by hand to mesh the teeth. Keep both beams fitted.",
+      "Skyv 40-tannshjulet mellom venstre bjelker. Hold gaffelen vannrett. Før 12L-akselen inn fra venstre. Sett tre bøssinger mellom armene, én innenfor høyre lager og én i hver ende. Drei 8-tannshjulet for hånd til tennene griper inn. Behold begge bjelkene.",
+      "Вставьте шестерню 40T между левыми балками. Держите вилку горизонтально. Вводите ось 12L слева. Три втулки между плечами, одна изнутри у правой опоры и по одной на концах. Вручную поверните 8T до зацепления. Обе балки оставьте на месте.",
+      "Schiebe das 40-Zahn-Rad zwischen die linken Träger. Halte die Gabel waagerecht. Führe die 12L-Achse von links ein. Drei Buchsen zwischen die Arme, eine innen am rechten Lager und je eine außen. Drehe das 8-Zahn-Rad von Hand in Eingriff. Beide Träger bleiben montiert."
+    ],
+    "eye": [
+      -0.77,
+      -0.58,
+      -1
+    ],
+    "detail_eye": [
+      0.033,
+      -0.047,
+      -1
+    ],
+    "focus": [
+      122,
+      123,
+      124,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181
+    ],
+    "source": "[Assembly notes](SOURCES.md)",
+    "first": 175,
+    "last": 182,
+    "finish": [
+      "Support the empty fork and check that both tracks turn freely. Set the level fork as zero. Turn A slowly up to 100° to lift the fork 20°. Stop if it binds. Lower the fork before opening the jaw with D. The fork may drop when power is off.",
+      "Støtt den tomme gaffelen og sjekk at begge beltene går fritt. Bruk vannrett gaffel som nullpunkt. Drei A langsomt opptil 100° for å løfte gaffelen 20°. Stopp ved motstand. Senk gaffelen før du åpner griperen med D. Gaffelen kan falle uten strøm.",
+      "Поддерживая пустую вилку, проверьте ход гусениц. Примите горизонтальное положение за ноль. Медленно поверните A до 100° для подъёма вилки на 20°. При заедании остановитесь. Опустите вилку перед раскрытием захвата мотором D. Без питания вилка может упасть.",
+      "Stütze die leere Gabel und prüfe den freien Lauf der Ketten. Waagerecht ist Null. Drehe A langsam um bis zu 100° für 20° Hub. Stoppe bei Widerstand. Senke die Gabel, bevor du den Greifer mit D öffnest. Ohne Strom kann die Gabel absinken."
+    ]
+  }
+]

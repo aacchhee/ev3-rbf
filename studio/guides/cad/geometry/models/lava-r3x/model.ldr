@@ -1,0 +1,236 @@
+0 Interleaved Walker
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Independent build inspired by Laurens Valk - https://robotsquare.com/books/ev3discovery/
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
+0 // Set motors six pitches apart. Seat eight short blue tips.
+1 15 -60 0 0 1 0 0 0 0 1 0 -1 0 99550c01.dat
+1 4 -60 0 0 1 0 0 0 0 1 0 -1 0 99617c01.dat
+1 1 -40 -220 100 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 -40 -220 20 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 -80 -220 100 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 -80 -220 20 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 15 60 0 0 1 0 0 0 0 1 0 -1 0 99550c01.dat
+1 4 60 0 0 1 0 0 0 0 1 0 -1 0 99617c01.dat
+1 1 40 -220 100 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 40 -220 20 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 80 -220 100 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 80 -220 20 0 0 1 -1 0 0 0 -1 0 6558.dat
+0 STEP
+0 // Press both 13L rails onto holes 3, 5, 9 and 11.
+1 0 0 -220 100 0 0 1 0 1 0 -1 0 0 41239.dat
+1 0 0 -220 20 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // Fit the blocks inside with 2L axles. Round holes face up.
+1 4 -40 -40 60 -1 0 0 0 1 0 0 0 -1 42003.dat
+1 4 -50 -60 60 1 0 0 0 0 1 0 -1 0 32062.dat
+1 4 40 -40 60 -1 0 0 0 1 0 0 0 -1 42003.dat
+1 4 50 -60 60 1 0 0 0 0 1 0 -1 0 32062.dat
+0 STEP
+0 // Pin holes 1 and 2 of each 9L rail.
+1 0 -40 -40 70 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 -40 -20 70 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 -40 40 80 1 0 0 0 0 1 0 -1 0 40490.dat
+1 0 40 -40 70 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 40 -20 70 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 40 40 80 1 0 0 0 0 1 0 -1 0 40490.dat
+0 STEP
+0 // Cover holes 7–9. Leave one pitch of each blue pin proud.
+1 0 -40 80 90 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 -40 100 100 1 0 0 0 0 1 0 -1 0 32523.dat
+1 1 -40 120 100 0 -1 0 0 0 1 -1 0 0 6558.dat
+1 0 40 80 90 0 -1 0 0 0 1 -1 0 0 2780.dat
+1 0 40 100 100 1 0 0 0 0 1 0 -1 0 32523.dat
+1 1 40 120 100 0 -1 0 0 0 1 -1 0 0 6558.dat
+0 STEP
+0 // Seat the EV3 upside down, display facing forward. Fit two axle pins. Read the port labels and route B left, D right and A up the centre, clear of the legs.
+1 15 0 0 200 1 0 0 0 0 1 0 -1 0 95646.dat
+1 1 -90 -80 160 -1 0 0 0 0 -1 0 -1 0 43093.dat
+1 1 90 -80 160 1 0 0 0 0 1 0 -1 0 43093.dat
+0 STEP
+0 // Use 3L shafts on the bent braces. Leave one pitch clear. Stand the frame upright.
+1 0 -90 -140 0 1 0 0 0 0 1 0 -1 0 2780.dat
+1 71 -100 -160 0 1 0 0 0 0 1 0 -1 0 4519.dat
+1 0 -100 -80 0 0 -1 0 -1 0 0 0 0 -1 32009.dat
+1 0 90 -140 0 1 0 0 0 0 1 0 -1 0 2780.dat
+1 71 100 -160 0 1 0 0 0 0 1 0 -1 0 4519.dat
+1 0 100 -80 0 0 -1 0 -1 0 0 0 0 -1 32009.dat
+0 STEP
+0 // Fit separate 5L shafts and red bushes.
+1 71 -80 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 -100 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 80 0 0 1 0 0 0 1 0 0 0 1 32073.dat
+1 4 100 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Aim the right crank forward and the left crank back. Mount each 3L follower by its middle hole. Use the tip facing the same way as its drive crank.
+1 0 -120 0 0 0 1 0 1 0 0 0 0 -1 60483.dat
+1 0 -120 -160 0 0 1 0 1 0 0 0 0 -1 32523.dat
+1 71 -110 -80 120 1 0 0 0 1 0 0 0 1 3673.dat
+1 0 -120 -80 120 0 1 0 1 0 0 0 0 -1 32523.dat
+1 0 120 0 0 0 1 0 -1 0 0 0 0 1 60483.dat
+1 0 120 -160 0 0 1 0 -1 0 0 0 0 1 32523.dat
+1 71 110 -80 120 1 0 0 0 1 0 0 0 1 3673.dat
+1 0 120 -80 120 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Seat the short tips of tan pins in both followers. Slide the rear upper and front lower corners of the 5×7 frame onto their long tips.
+1 71 -140 -120 40 0 1 0 -1 0 0 0 0 1 64179.dat
+1 19 -140 -160 -20 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 19 -140 -80 100 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 71 140 -120 80 0 1 0 -1 0 0 0 0 1 64179.dat
+1 19 140 -160 20 1 0 0 0 1 0 0 0 1 32556.dat
+1 19 140 -80 140 1 0 0 0 1 0 0 0 1 32556.dat
+0 STEP
+0 // Put the short end of the third tan pin into the drive crank. Fit the rear 13L upright at hole 3 from the top. Hold its front mate level.
+1 0 -140 80 -20 0 1 0 0 0 1 1 0 0 41239.dat
+1 0 -140 80 100 0 1 0 0 0 1 1 0 0 41239.dat
+1 19 -140 0 -20 -1 0 0 0 1 0 0 0 -1 32556.dat
+1 0 140 80 20 0 1 0 0 0 1 1 0 0 41239.dat
+1 0 140 80 140 0 1 0 0 0 1 1 0 0 41239.dat
+1 19 140 0 20 1 0 0 0 1 0 0 0 1 32556.dat
+0 STEP
+0 // Fit two outer 15L struts per side. Seat the tan ends. Pin the two free frame corners and holes 2 and 8 of each inner upright.
+1 0 -160 -20 -20 0 1 0 0 0 1 1 0 0 32278.dat
+1 0 -150 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -20 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 100 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -160 -20 100 0 1 0 0 0 1 1 0 0 32278.dat
+1 0 -150 -160 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 -20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 100 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 160 -20 20 0 1 0 0 0 1 1 0 0 32278.dat
+1 0 150 -80 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -20 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 100 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 160 -20 140 0 1 0 0 0 1 1 0 0 32278.dat
+1 0 150 -160 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 -20 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 100 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pin one 15L side beam to both uprights. Count from the rear. Left uses 7 and 13, right 1 and 7.
+1 0 -150 200 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -150 200 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -160 200 0 0 1 0 -1 0 0 0 0 1 32278.dat
+1 0 150 200 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 150 200 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 160 200 160 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Start one 8L axle at each hole 2 and 14. Slide six 6536 blocks onto each shaft on the inside. Round bores below, facing forward. Leave 1L outside for each lock.
+1 71 -40 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -60 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -80 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -100 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -120 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -140 200 -120 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -110 200 -120 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 -40 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -60 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -80 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -100 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -120 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 -140 200 120 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 -110 200 120 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 40 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 60 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 80 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 100 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 120 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 140 200 40 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 110 200 40 1 0 0 0 1 0 0 0 1 3707.dat
+1 71 40 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 60 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 80 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 100 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 120 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 71 140 200 280 1 0 0 0 1 0 0 0 1 6536.dat
+1 0 110 200 280 1 0 0 0 1 0 0 0 1 3707.dat
+0 STEP
+0 // Lock each outer shaft with a 60483. Pin left tabs in 1 and 15, right tabs in 3 and 15.
+1 0 -180 200 -120 0 1 0 1 0 0 0 0 -1 60483.dat
+1 0 -170 200 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -180 200 120 0 1 0 -1 0 0 0 0 1 60483.dat
+1 0 -170 200 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 180 200 40 0 1 0 -1 0 0 0 0 1 60483.dat
+1 0 170 200 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 180 200 280 0 1 0 -1 0 0 0 0 1 60483.dat
+1 0 170 200 300 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Seat six pins per 15L sole. Left soles go in front of the blocks, right soles behind them. From rear to front check L, R, L, R. Use holes 3–8 from the end nearest the leg.
+1 0 -40 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -60 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 220 -110 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 220 -100 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 -40 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -60 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -80 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -120 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -140 220 130 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -40 220 140 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 40 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 220 30 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 220 20 0 0 1 1 0 0 0 1 0 32278.dat
+1 0 40 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 60 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 120 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 140 220 270 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 40 220 260 0 0 1 1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Seat the two additional 13L rails on the exposed pins.
+1 0 0 -240 100 0 0 1 0 1 0 -1 0 0 41239.dat
+1 0 0 -240 20 0 0 1 0 1 0 -1 0 0 41239.dat
+0 STEP
+0 // Preseat four pins in the upper rails. Assemble four blocks and the two 7L side beams off the body. Use holes 4 and 10 on each 13L and 2 and 6 on each 7L. Point the blue cross ends out.
+1 0 -60 -250 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -60 -260 0 1 0 0 0 0 -1 0 1 0 6536.dat
+1 1 -50 -260 0 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -60 -250 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -60 -260 80 1 0 0 0 0 -1 0 1 0 6536.dat
+1 1 -50 -260 80 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -40 -260 40 0 1 0 -1 0 0 0 0 1 32524.dat
+1 0 60 -250 20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 60 -260 0 1 0 0 0 0 -1 0 1 0 6536.dat
+1 1 50 -260 0 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 60 -250 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 60 -260 80 1 0 0 0 0 -1 0 1 0 6536.dat
+1 1 50 -260 80 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 40 -260 40 0 1 0 -1 0 0 0 0 1 32524.dat
+0 STEP
+0 // Pin the side beams around the Medium motor. Lower the whole unit onto the four pins with output forward. Use holes 3 and 5 on each 7L beam.
+1 15 0 -300 90 -1 0 0 0 1 0 0 0 -1 99535c01.dat
+1 4 0 -300 90 -1 0 0 0 1 0 0 0 -1 99543.dat
+1 0 -30 -260 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -260 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -260 20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -260 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit the 2L shaft, keyed red block and shoulder beam. Use holes 9 and 10 counting from the left as seen from behind.
+1 4 0 -300 90 0 1 0 0 0 1 1 0 0 32062.dat
+1 4 20 -300 100 0 1 0 0 0 1 1 0 0 42003.dat
+1 0 0 -320 100 0 0 1 0 1 0 -1 0 0 32278.dat
+1 0 20 -310 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -310 100 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Extend the shoulders. Hang both arms on grey pivot pins. Keep the inward swing within 10° so the hands clear the legs.
+1 0 -160 -340 100 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -100 -330 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -140 -330 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -220 -330 100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 -220 -320 100 0 -1 0 1 0 0 0 0 1 6536.dat
+1 71 -240 -320 110 0 1 0 0 0 1 1 0 0 3673.dat
+1 0 160 -340 100 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 100 -330 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 140 -330 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 220 -330 100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 220 -320 100 0 1 0 1 0 0 0 0 -1 6536.dat
+1 71 240 -320 110 0 1 0 0 0 1 1 0 0 3673.dat
+1 0 -240 -200 120 -1 0 0 0 0 1 0 1 0 41239.dat
+1 0 240 -200 120 -1 0 0 0 0 1 0 1 0 41239.dat

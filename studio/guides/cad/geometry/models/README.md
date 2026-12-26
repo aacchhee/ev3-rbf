@@ -1,6 +1,36 @@
 # Robot model library
 
-Open the originals before the redraws. This branch holds **33 catalogue robots and a separate controller** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
+Open the originals before the redraws. This branch holds **37 robot designs and a separate controller** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
+
+## Independent builds inspired by the EV3 Discovery Book
+
+Start with any one manual. Each has a complete inventory, steps in English, Norwegian Bokmål, Russian and German, and a close-up at every step. In each drawing the newest pieces keep their colours. Pale parts are already in place. A detail may hide an outer piece to show what goes underneath.
+
+| Manual | Steps | Parts | Extra EV3 leads | Assembly check | Editable model |
+|---|---:|---:|---:|---|---|
+| [Interleaved Walker](lava-r3x/BUILD.md) | 21 | [187](lava-r3x/parts.md) | 3 | [Crank phase and interleaved soles](lava-r3x/SOURCES.md) | [LDraw](lava-r3x/model.ldr) |
+| [Pivot Carrier](snatch3r/BUILD.md) | 25 | [180](snatch3r/parts.md) | 5 | [Sensor mounting and 8T/40T mesh](snatch3r/SOURCES.md) | [LDraw](snatch3r/model.ldr) |
+| [Twin Dial Console](sk3tchbot/BUILD.md) | 19 | [65](sk3tchbot/parts.md) | 5 | [Dial orientation and ports](sk3tchbot/SOURCES.md) | [LDraw](sk3tchbot/model.ldr) |
+| [Split Drive Racer](formula-ev3/BUILD.md) | 17 | [102](formula-ev3/parts.md) | 3 | [Steering and wheel retention](formula-ev3/SOURCES.md) | [LDraw](formula-ev3/model.ldr) |
+
+Allow six AA cells for each model and check the extra Technic parts before you start. A complete motor counts once, even where the CAD shows the hub separately to set the crank or gear angle. The drawings omit the cables. Route them as described in each manual.
+
+The four mechanisms, construction steps and illustrations are independent designs inspired by [Laurens Valk’s projects](https://robotsquare.com/books/ev3discovery/). These static models have been checked digitally. Physical operation, including balance and grip on the walker, remains untested. The manuals do not include motor programs.
+
+### Open a manual offline
+
+Run the following commands in this folder with Python 3.11+ and Quarto. Choose a destination outside the checkout. You can also pass just one folder name. Each HTML file includes its pictures and a language switch for the inventory, steps and final checks.
+
+```sh
+python -B check_fieldguide.py lava-r3x snatch3r sk3tchbot formula-ev3
+python -B fieldbook.py OUTPUT lava-r3x snatch3r sk3tchbot formula-ev3
+```
+
+To reproduce the drawings, edit the model’s `assemble.py` and run it with the directory containing the [pinned LDraw archive](../../prepare.py). Use Node 22.15 or newer. To compare all files without modifying the checkout, run the following with the same directory in place of `SCRATCH`.
+
+```sh
+python -B check_fieldguide.py --replay SCRATCH lava-r3x snatch3r sk3tchbot formula-ev3
+```
 
 ## Independent builds inspired by FLLCasts
 

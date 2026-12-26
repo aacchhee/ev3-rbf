@@ -31,7 +31,7 @@ def stages(path):
                     text.append(line[5:])
                 continue
             fields = line.split()
-            if len(fields) != 15 or fields[0] != "1" or not re.fullmatch(r"[a-z0-9_]+\.dat", fields[-1]):
+            if len(fields) != 15 or fields[0] != "1" or not re.fullmatch(r"[a-z0-9_]+(?:-[a-z0-9_]+)*\.dat", fields[-1]):
                 raise ValueError((path, line))
             pid = fields[-1][:-4]
             values = list(map(float, fields[2:-1]))

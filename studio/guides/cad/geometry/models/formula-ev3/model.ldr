@@ -1,0 +1,140 @@
+0 Split Drive Racer
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Independent build inspired by Laurens Valk - https://robotsquare.com/books/ev3discovery/
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
+0 // Align the red hubs at the rear, 48 mm centre to centre. Insert four blue pins short ends first into the corner holes of each motor mount. The long ends face the nose.
+1 15 -60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 1 -40 -100 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -40 -20 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -80 -100 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 -80 -20 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 15 60 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 1 40 -100 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 40 -20 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 80 -100 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+1 1 80 -20 -220 0 0 1 0 1 0 -1 0 0 6558.dat
+0 STEP
+0 // Press the two 13L crossbeams over the pins at holes 3, 5, 9 and 11. Leave 8 mm of each blue pin showing for the next layer.
+1 0 0 -100 -220 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 0 -20 -220 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Use one red 2L axle to attach a red block inside each motor lug. The two round holes face up and extend towards the rear wheels.
+1 4 -40 -60 -40 -1 0 0 0 0 1 0 1 0 42003.dat
+1 4 -50 -60 -60 1 0 0 0 1 0 0 0 1 32062.dat
+1 4 40 -60 -40 -1 0 0 0 0 1 0 1 0 42003.dat
+1 4 50 -60 -60 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // Stand two black pins in each red block. Fit holes 1 and 2 of the black 9L beams over them. Both long ends point towards you.
+1 0 -40 -70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -80 40 1 0 0 0 1 0 0 0 1 40490.dat
+1 0 40 -70 -40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -70 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -80 40 1 0 0 0 1 0 0 0 1 40490.dat
+0 STEP
+0 // Place a 3L spacer over holes 7–9 of each 9L beam. Use a black pin in hole 7 and a blue pin long end down in hole 9. Leave 8 mm above.
+1 0 -40 -90 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -100 100 1 0 0 0 1 0 0 0 1 32523.dat
+1 1 -40 -100 120 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 40 -90 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -100 100 1 0 0 0 1 0 0 0 1 32523.dat
+1 1 40 -100 120 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Lower the EV3 onto both blue tips with screen up and ports A–D towards you. Fit two blue axle pins in the lower side holes near the nose. Cross ends point out.
+1 15 0 -200 0 1 0 0 0 1 0 0 0 1 95646.dat
+1 1 -90 -160 -80 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 90 -160 -80 1 0 0 0 1 0 0 0 1 43093.dat
+0 STEP
+0 // In each lower motor row, put a red 2L axle in the middle and a black pin next to it towards the rear hub. Fit each brace with its long arm up on the blue tip. Connect left to B and right to C.
+1 0 -90 0 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -90 0 -160 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 -100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 0 90 0 -140 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 90 0 -160 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Press the other two 13L beams onto the eight exposed blue ends. Match both layers hole for hole. Keep the motor plugs clear.
+1 0 0 -100 -240 0 0 1 1 0 0 0 1 0 41239.dat
+1 0 0 -20 -240 0 0 1 1 0 0 0 1 0 41239.dat
+0 STEP
+0 // Fit each rear 7L shaft and tyre. Slide the wheel on with the deep recess outside. Push a red bush into the recess against the hub. Leave 8 mm of shaft outside.
+1 71 -100 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 0 -130 0 0 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -130 0 0 0 0 -1 0 1 0 1 0 0 44309.dat
+1 4 -140 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 100 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 0 130 0 0 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 130 0 0 0 0 1 0 1 0 -1 0 0 44309.dat
+1 4 140 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Put blue pins through holes 4 and 10 of both crossbeams, short ends forward. Test-fit the four grey blocks with cross holes sideways between the beams. Pull the blocks off again, leaving the pins in place.
+1 1 -60 -100 -240 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -60 -20 -240 0 1 0 0 0 1 1 0 0 6558.dat
+1 71 -60 -80 -260 -1 0 0 0 -1 0 0 0 1 6536.dat
+1 71 -60 -40 -260 1 0 0 0 1 0 0 0 1 6536.dat
+1 1 60 -100 -240 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 60 -20 -240 0 1 0 0 0 1 1 0 0 6558.dat
+1 71 60 -80 -260 -1 0 0 0 -1 0 0 0 1 6536.dat
+1 71 60 -40 -260 1 0 0 0 1 0 0 0 1 6536.dat
+0 STEP
+0 // Build each nose side separately. Place black 9L above red 11L, rear ends flush. Fit a blue axle pin in the rear hole of each beam. Push the grey blocks onto the outward cross ends as shown.
+1 1 -50 -80 -260 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -50 -40 -260 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 0 -40 -80 -340 0 1 0 -1 0 0 0 0 1 40490.dat
+1 4 -40 -40 -360 0 1 0 -1 0 0 0 0 1 32525.dat
+1 1 50 -80 -260 1 0 0 0 1 0 0 0 1 43093.dat
+1 1 50 -40 -260 1 0 0 0 1 0 0 0 1 43093.dat
+1 0 40 -80 -340 0 1 0 -1 0 0 0 0 1 40490.dat
+1 4 40 -40 -360 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Count four holes from the rear of each nose beam. Pin a 3L upright outside each pair using its end holes. Leave the middle hole empty.
+1 0 -60 -60 -320 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 -50 -80 -320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -40 -320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 60 -60 -320 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 50 -80 -320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -40 -320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Aim the hub down. Fit three black pins per side at black hole 7 and red holes 8 and 10 from the rear. Press the four blocks onto the tips from step 10. Plug into A and keep the lead clear of the pivot.
+1 15 0 -30 -420 1 0 0 0 0 -1 0 1 0 99455.dat
+1 0 -30 -40 -440 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -40 -400 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -80 -380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 -440 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 -400 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -80 -380 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Insert the red 2L axle halfway into A. Put the block’s round holes to the driver’s left. Centre the 11L beams on the shaft. Pin both beams through holes 7 and 8 counting from the driver’s right.
+1 4 0 -30 -420 0 -1 0 1 0 0 0 0 1 32062.dat
+1 4 20 -20 -420 0 1 0 1 0 0 0 0 -1 42003.dat
+1 4 0 -20 -440 0 0 1 1 0 0 0 1 0 32525.dat
+1 4 0 -20 -400 0 0 1 1 0 0 0 1 0 32525.dat
+1 1 20 -20 -420 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 40 -20 -420 0 1 0 0 0 1 1 0 0 6558.dat
+0 STEP
+0 // Place a grey block between the red beams at each end. Slide a 4L axle through all three layers. Leave 8 mm projecting at the front. The lower round holes face sideways.
+1 71 -100 -20 -420 0 0 -1 0 1 0 1 0 0 6536.dat
+1 0 -100 -20 -430 0 1 0 0 0 1 1 0 0 3705.dat
+1 71 100 -20 -420 0 0 -1 0 1 0 1 0 0 6536.dat
+1 0 100 -20 -430 0 1 0 0 0 1 1 0 0 3705.dat
+0 STEP
+0 // On the front face, slide each tab’s cross hole over the projecting shaft. Pin its inner round hole to the beam. Check that neither block can tilt.
+1 0 -80 -20 -450 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 -100 -20 -460 0 0 1 1 0 0 0 1 0 60483.dat
+1 0 80 -20 -450 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 100 -20 -460 0 0 -1 -1 0 0 0 1 0 60483.dat
+0 STEP
+0 // Fit the tyres. Put a bush at the inner end of each 6L axle. Slide it out through the round hole. Add a bush, then the wheel with its recess out. Seat a third bush against the hub. Leave 8 mm of axle outside.
+1 0 -130 0 -420 1 0 0 0 1 0 0 0 1 3706.dat
+1 4 -80 0 -420 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -120 0 -420 0 0 -1 0 1 0 1 0 0 3713.dat
+1 4 -160 0 -420 0 0 -1 0 1 0 1 0 0 3713.dat
+1 0 -150 0 -420 0 0 -1 0 1 0 1 0 0 56145.dat
+1 0 -150 0 -420 0 0 -1 0 1 0 1 0 0 44309.dat
+1 0 130 0 -420 1 0 0 0 1 0 0 0 1 3706.dat
+1 4 80 0 -420 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 120 0 -420 0 0 1 0 1 0 -1 0 0 3713.dat
+1 4 160 0 -420 0 0 1 0 1 0 -1 0 0 3713.dat
+1 0 150 0 -420 0 0 1 0 1 0 -1 0 0 56145.dat
+1 0 150 0 -420 0 0 1 0 1 0 -1 0 0 44309.dat
