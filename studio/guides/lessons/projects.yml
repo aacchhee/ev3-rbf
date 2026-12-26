@@ -317,6 +317,11 @@ activities:
     setup: ["Keep the motor off. Mark the starting angle in a diagram.","Hold motoren av. Merk startvinkelen på en skisse.","Не включай мотор. Отметь начальный угол на схеме.","Lass den Motor aus. Markiere den Startwinkel."]
     task: ["From the drawings, sketch the moving end at 0°, 90°, 180° and 270°.","Bruk tegningene. Tegn enden ved 0°, 90°, 180° og 270°.","Зарисуй конец рычага при 0°, 90°, 180° и 270° по чертежам.","Skizziere aus der Anleitung das bewegliche Ende bei 0°, 90°, 180° und 270°."]
     check: ["Compare its positions. Which angle gives the greatest reach?","Finn vinkelen med lengst rekkevidde.","Найди угол наибольшего вылета.","Finde den Winkel mit der größten Reichweite."]
+  swing:
+    name: ["How far can a leg swing?","Hvor langt kan et bein svinge?","Как далеко качается нога?","Wie weit kann ein Bein schwingen?"]
+    setup: ["Keep the motors off. Turn one rider’s leg slowly by hand.","Hold motorene av. Vri det ene beinet sakte for hånd.","Не включай моторы. Медленно поверни рукой ногу одной фигурки.","Lass die Motoren aus. Drehe ein Bein langsam von Hand."]
+    task: ["Sketch the leg at its highest and its lowest stop.","Tegn beinet der det stopper øverst og nederst.","Зарисуй ногу в самом верхнем и самом нижнем положении.","Zeichne das Bein am oberen und am unteren Anschlag."]
+    check: ["Measure the angle between the two sketches. Use it to choose a safe motor move.","Mål vinkelen mellom tegningene. Bruk den til å velge en trygg motorbevegelse.","Измерь угол между рисунками. По нему выбери безопасное движение мотора.","Miss den Winkel zwischen den Zeichnungen. Wähle damit eine sichere Motorbewegung."]
   cycle:
     name: ["How many in 30 seconds?","Hvor mange på 30 sekunder?","Сколько за 30 секунд?","Wie viele in 30 Sekunden?"]
     setup: ["Choose a visible sign that a cycle is complete.","Velg et tydelig tegn på en full runde.","Выбери признак конца цикла.","Wähle ein erkennbares Ende für einen Durchlauf."]
@@ -562,7 +567,7 @@ robots:
     projects: ["ir","spin","dance"]
   - models: ["seesaw"]
     summary: ["Two motorised riders take turns rocking a seesaw.","To motoriserte figurer veksler på å vippe en dumphuske.","Две фигурки с моторами по очереди раскачивают качели.","Zwei motorisierte Figuren bewegen abwechselnd eine Wippe."]
-    projects: ["cycle","phase","story"]
+    projects: ["cycle","swing","story"]
   - models: ["porter"]
     summary: ["A leg crank moves this walking porter while a second motor steers.","En sveiv driver beina til bæreren mens en annen motor styrer.","Кривошип двигает ноги носильщика, а второй мотор задаёт направление.","Eine Kurbel bewegt die Beine des Trägers. Ein zweiter Motor lenkt."]
     projects: ["stride","ir","slalom"]

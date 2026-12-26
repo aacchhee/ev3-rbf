@@ -162,6 +162,11 @@ class Wytch3(Robot):
 
 
 class Seesaw(Mechanism):
+    """The legs reach about 10° to 65° below level, by calculation. Raise both by hand before a run.
+
+    Positive power is meant to push a leg down, as in the author's own program.
+    """
+
     @command
     def rock_once(self):
         rock(self, "B", 20)
@@ -264,7 +269,7 @@ def _builds():
 
     yield Model(45544, "Quadcopter", Quadcopter, "quadcopter", {p: "large" for p in "ABCD"})
     yield Model(31313, "Wytch3", Wytch3, "wytch3", {**tool, "4": "infrared"}, "A")
-    yield Model(45544, "Seesaw", Seesaw, "seesaw", BASE)
+    yield Model("45544 + 45560", "Seesaw", Seesaw, "seesaw", BASE)
     yield Model(31313, "Porter Robot", Porter, "porter", {"A": "medium", "D": "large", "4": "infrared"})
     yield Model(31313, "I'm Possible Too", ImPossibleToo, "im-possible-too", {"A": "medium"})
     yield Model(31313, "Roost3r", Roost3r, "roost3r", {"B": "large", "4": "infrared"})
