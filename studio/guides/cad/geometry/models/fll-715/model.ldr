@@ -1,0 +1,198 @@
+0 Three-axis grabber
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/715-antares-a-simple-lego-mindstorms-ev3-scorpion-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Set the EV3 screen up, inputs forward. Put a pair of black pins in the upper two holes of each side column.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95646.dat
+1 0 -90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 20 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit four blocks with the cross holes below the pins. Point the red 2L axles forward. Centre grey 3L axles in the rear blocks.
+1 71 -100 20 -80 0 0 1 0 -1 0 1 0 0 42003.dat
+1 71 -100 20 80 0 0 1 0 -1 0 1 0 0 42003.dat
+1 71 100 20 -80 0 0 1 0 -1 0 1 0 0 42003.dat
+1 71 100 20 80 0 0 1 0 -1 0 1 0 0 42003.dat
+1 4 -100 40 -90 0 -1 0 0 0 -1 1 0 0 32062.dat
+1 4 100 40 -90 0 -1 0 0 0 -1 1 0 0 32062.dat
+1 71 -100 40 80 0 -1 0 0 0 -1 1 0 0 4519.dat
+1 71 100 40 80 0 -1 0 0 0 -1 1 0 0 4519.dat
+0 STEP
+0 // Slide the long ends of the bent legs onto the axles. Fit one at each front corner and two around each rear block. All six short ends point down.
+1 15 -260 40 -100 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 -260 40 60 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 -260 40 100 0 0 -1 1 0 0 0 -1 0 32009.dat
+1 15 260 40 -100 0 0 1 1 0 0 0 1 0 32009.dat
+1 15 260 40 60 0 0 1 1 0 0 0 1 0 32009.dat
+1 15 260 40 100 0 0 1 1 0 0 0 1 0 32009.dat
+0 STEP
+0 // Pin a 9L extension behind each front leg and between each rear pair. Align its top two holes with the two round leg holes. Check all four tips on a level surface.
+1 71 -260 160 -80 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 -260 160 80 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 260 160 -80 -1 0 0 0 0 1 0 1 0 40490.dat
+1 71 260 160 80 -1 0 0 0 0 1 0 1 0 40490.dat
+1 0 -260 80 -90 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 0 -260 100 -90 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 0 260 80 -90 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 0 260 100 -90 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 1 -260 80 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+1 1 -260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+1 1 260 80 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+1 1 260 100 80 0 -1 0 0 0 -1 1 0 0 6558.dat
+0 STEP
+0 // Under the front edge, set two L beams end to end. Both short arms point back. Fit one blue pin through the left bracket into the EV3. Put two blue pins in the opposite short arm, long ends down.
+1 71 -20 100 -120 0 0 1 0 -1 0 1 0 0 32526.dat
+1 71 -40 100 -120 0 0 -1 0 1 0 1 0 0 32526.dat
+1 0 -40 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -60 100 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 120 -120 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 120 -80 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Fit a 3L spacer on the two long ends. Press the upper fork tab of the large motor onto the same pins. The hub axis must be vertical.
+1 71 60 120 -100 1 0 0 0 1 0 0 0 1 32523.dat
+1 15 60 160 -260 0 1 0 1 0 0 0 0 -1 95658.dat
+0 STEP
+0 // Put two pins in each hub face, one ahead of the centre and one behind. Keep the cross clear.
+1 0 60 130 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 130 -280 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 190 -240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 190 -280 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Fit matching white L jaws above and below the hub. Point their tips inwards. Hang an 11L rail on the other long pin under the EV3.
+1 15 60 120 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 15 60 200 -240 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 71 -60 120 -220 1 0 0 0 1 0 0 0 1 32525.dat
+0 STEP
+0 // On each 6L axle stack the top jaw, rail, two bushes and bottom jaw. Lock both ends. The fixed jaws sit one pitch above the matching moving jaws.
+1 0 -60 140 -240 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 -60 140 -280 0 -1 0 1 0 0 0 0 1 3706.dat
+1 15 -60 100 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
+1 15 -60 180 -240 1 0 0 0 -1 0 0 0 -1 32526.dat
+1 71 -60 140 -240 0 1 0 0 0 1 1 0 0 3713.dat
+1 71 -60 140 -280 0 1 0 0 0 1 1 0 0 3713.dat
+1 71 -60 160 -240 0 1 0 0 0 1 1 0 0 3713.dat
+1 71 -60 160 -280 0 1 0 0 0 1 1 0 0 3713.dat
+1 14 -60 85 -240 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 -60 85 -280 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 -60 195 -240 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 -60 195 -280 0 1 0 0 0 1 1 0 0 4265c.dat
+0 STEP
+0 // At each tip pass a 6L axle through both jaws and three red bushes between them. Lock the ends. These two vertical posts overlap in height.
+1 0 -20 140 -320 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 20 160 -320 0 -1 0 1 0 0 0 0 1 3706.dat
+1 4 -20 120 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 -20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 -20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 20 140 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 20 160 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 4 20 180 -320 0 1 0 0 0 1 1 0 0 3713.dat
+1 14 -20 85 -320 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 -20 195 -320 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 20 105 -320 0 1 0 0 0 1 1 0 0 4265c.dat
+1 14 20 215 -320 0 1 0 0 0 1 1 0 0 4265c.dat
+0 STEP
+0 // On the other short arm, fit two blocks underneath. Blue cross ends point down. Put the black pins in the round ends facing outwards.
+1 71 -120 120 -120 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -120 120 -80 0 0 1 1 0 0 0 1 0 6536.dat
+1 1 -120 110 -120 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -120 110 -80 0 -1 0 1 0 0 0 0 1 43093.dat
+1 0 -130 120 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -130 120 -60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide the medium motor onto the pins. Turn its connector towards the rear. Push a red axle into the forward drive cross.
+1 15 -160 160 -130 -1 0 0 0 -1 0 0 0 1 99455.dat
+1 4 -160 160 -130 0 -1 0 0 0 -1 1 0 0 32062.dat
+0 STEP
+0 // Push the long end of the black jaw onto the red axle. The bend rises at the outside. Keep the front leg behind its plane.
+1 0 -320 160 -140 0 0 -1 -1 0 0 0 1 0 32009.dat
+0 STEP
+0 // Bridge from the cradle to the white 11L stop with a short beam. The stop sits above the black jaw. Sight along their front edges.
+1 71 -100 80 -140 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -100 90 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 90 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 -180 100 -140 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Tie the long rail to the cradle with two short beams at right angles. The black beam runs front to back. Do not drive the finger into the stop. The model shows contact by 10 degrees.
+1 0 -80 120 -140 1 0 0 0 1 0 0 0 1 32523.dat
+1 71 -60 100 -160 0 0 1 0 1 0 -1 0 0 32523.dat
+1 0 -80 110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 110 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -80 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // On the rear side holes, stand white L beams with the short arms pointing forward. Both posts stand four pitches above the pins.
+1 15 -100 -80 60 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 15 100 -80 60 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -90 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Pin a grey L inside each white post. Long arms point forward above the screen. Keep both top corner holes open.
+1 71 -80 -80 -20 0 -1 0 1 0 0 0 0 1 32526.dat
+1 71 80 -80 -20 0 -1 0 1 0 0 0 0 1 32526.dat
+1 0 -90 -60 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -40 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -40 60 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Slide the other large motor between the brackets. Its hub points back. On each 12L axle, place one black 2L sleeve on each side of the fork. Lock the back one with half bushes and the front one with full bushes.
+1 15 0 -80 200 1 0 0 0 1 0 0 0 1 95658.dat
+1 0 0 -80 20 1 0 0 0 1 0 0 0 1 3708.dat
+1 0 0 -80 60 1 0 0 0 1 0 0 0 1 3708.dat
+1 0 -50 -80 20 0 0 1 0 1 0 -1 0 0 6538a.dat
+1 0 -50 -80 60 0 0 1 0 1 0 -1 0 0 6538a.dat
+1 0 50 -80 20 0 0 1 0 1 0 -1 0 0 6538a.dat
+1 0 50 -80 60 0 0 1 0 1 0 -1 0 0 6538a.dat
+1 14 -115 -80 60 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 115 -80 60 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 71 -100 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 -80 20 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit two black pins to each hub face, above and below the centre cross. This pivot runs across the body.
+1 0 -30 -60 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -60 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Stand both long links on the hub pins. Fit red tips inside the links, pointing forward and then down. Keep them clear of the motor casing.
+1 71 -40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
+1 71 40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
+1 4 -20 -260 200 0 1 0 1 0 0 0 0 -1 32526.dat
+1 4 20 -260 200 0 1 0 1 0 0 0 0 -1 32526.dat
+1 0 -30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit a short black spacer between the red tips and join all three layers with two blue pins.
+1 0 0 -260 160 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 0 -260 140 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 -260 180 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Pin the two 9L rails inside the grey brackets. Seven holes project towards the jaws. Keep the motor socket accessible.
+1 15 -60 -80 -80 0 1 0 -1 0 0 0 0 1 40490.dat
+1 15 60 -80 -80 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -80 -20 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -80 0 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Centre the ultrasonic head with two bushes on either side of the cross hole. Pass two 8L axles through the rails and rib. Fit four half bushes outside. Leave the jaws and tail unloaded.
+1 15 0 -80 -140 1 0 0 0 1 0 0 0 1 95652.dat
+1 0 0 -80 -160 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 0 -80 -140 1 0 0 0 1 0 0 0 1 3707.dat
+1 14 -75 -80 -160 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 -75 -80 -140 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 75 -80 -160 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 75 -80 -140 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 71 -20 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 20 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 -80 -140 0 0 1 0 1 0 -1 0 0 3713.dat
