@@ -7,12 +7,21 @@ from guide import Guide, V, X, Y, Z, B, G, D, W, R, U, H, T, sides
 # The 55615 corner centre is another half stud above those rims.
 pitch = 1.5
 radius = pitch/(2*sin(pi/10))
-shift = V(17/20,2-radius-14/20-.5,-2)
+# Ten teeth give a 36 degree pitch. A keyed 45 degree drive
+# advances the nearest hinge by 9 degrees from top dead centre.
+entry = pi/20
+advance = radius*sin(entry)
+height = radius*cos(entry)
+shift = V(17/20-advance,2-height-14/20-.5,-2)
 
 
 class Sorter(Guide):
     def part(self, pid, colour, at, x=X, y=Y):
-        if self.n >= 17 and pid != 57518:
+        if 2 <= self.n <= 4:
+            # Stand the console five pitches behind the rear bridge.
+            # The lower tray tabs then clear both diagonal supports.
+            at = V(*at) - 4*Z
+        elif self.n >= 17 and pid != 57518:
             at = V(*at) + shift
         super().part(pid, colour, at, x, y)
 
@@ -45,49 +54,54 @@ face(64179,G,(0,2,-5),X,Z)
 
 step("8-12", "Fit the battery. Insert the grey and long blue side pins. Plug 35 cm into 1 and 25 cm into 3. Tilt the EV3 forward between two upright 11-hole beams. The tilt is estimated. Check both pins enter the same side holes on the EV3.|Sett inn batteriet. Fest grå og lang blå sidepinne. Koble 35 cm til 1 og 25 cm til 3. Vipp EV3 frem mellom to stående bjelker med 11 hull. Helningen er anslått. Kontroller at pinnene går inn i tilsvarende hull på hver side av EV3.|Установите аккумулятор, серый и длинный синий штифты. Подключите кабели 35 см к 1 и 25 см к 3. Наклоните EV3 вперёд между двумя стойками на 11 отверстий. Наклон приблизительный. Проверьте, что штифты попали в одинаковые отверстия по бокам EV3.|Setze Akku, grauen und langen blauen Stift ein. Schließe 35 cm an 1 und 25 cm an 3 an. Neige den EV3 zwischen zwei senkrechten Elferbalken nach vorn. Die Neigung ist geschätzt. Prüfe, dass die Stifte beidseits in gleich hoch liegende Löcher des EV3 greifen.",console,right)
 slope = .6*Y+.8*Z
-part("95646c01",W,(0,-3.2,-10.6),-X,.8*Y-.6*Z)
+part("95646c01",W,V(0,-5,-13)+2*slope,-X,.8*Y-.6*Z)
 rod(3673,G,(-4.5,-5,-13),X)
 rod(6558,U,(5,-5,-13),X)
 for s in sides:
     beam(11,(s*5,0,-13),Y,X)
 
-step("13-16", "Brace both sides with bent beams, black spacers and 3L axles. Pin the colour sensor to the right upright with its lens up. Connect port 3.|Avstiv sidene med vinkelbjelker, svarte avstandsstykker og 3L-akslinger. Fest fargesensoren på høyre stolpe med linsen opp. Koble til port 3.|Укрепите боковины изогнутыми балками, чёрными проставками и осями 3L. Закрепите датчик цвета на правой стойке линзой вверх. Подключите порт 3.|Verstrebe beide Seiten mit Winkelbalken, schwarzen Abstandhaltern und 3L-Achsen. Stecke den Farbsensor rechts mit der Linse nach oben auf. Verbinde ihn mit Port 3.",console,right)
+step("13-16", "Brace both sides with bent beams, black spacers and 3L axles. Pin the colour sensor to the right upright. In this build the body sits behind the post with the lens up. Plug it into 3. Hold each sample above the lens before loading.|Avstiv sidene med vinkelbjelker, svarte avstandsstykker og 3L-akslinger. Fest fargesensoren på høyre stolpe. Her sitter huset bak stolpen med linsen opp. Koble til port 3. Hold hver prøve over linsen før du legger den i rennen.|Укрепите боковины изогнутыми балками, чёрными проставками и осями 3L. Закрепите датчик цвета на правой стойке. В нашей версии корпус находится за стойкой, линза сверху. Подключите порт 3. Поднесите образец к линзе перед загрузкой.|Verstrebe beide Seiten mit Winkelbalken, schwarzen Abstandhaltern und 3L-Achsen. Stecke den Farbsensor rechts auf. Bei uns sitzt das Gehäuse hinter der Stütze mit der Linse nach oben. Verbinde ihn mit Port 3. Halte jede Probe vor dem Einlegen über die Linse.",console,right)
 for s in sides:
     face(32271,G,(s*5,-2.6,-9.8),slope,-X)
     beam(3,(s*4,2,-5),Y,X,B)
     rod(6558,U,(s*4,1,-5),-s*X)
     axle(3,(s*4,3,-5),X)
     for k,pid,c in ((0,43093,U),(1,3673,G)):
-        rod(pid,c,(s*4.5,-2.6+.6*k,-9.8+.8*k),s*X)
+        part(pid,c,(s*4.5,-2.6+.6*k,-9.8+.8*k),s*X,slope)
 rod(3673,G,(5.5,-3,-13),X)
-part(95650,G,(6,-4,-13),X,-Z)
+part(95650,G,(6,-4,-13),-X,Z)
 
 chapter("Drive end|Drivside|Привод|Antriebsseite")
 def rail(s,t):
     """Handed halves. The 13L rails and guide blocks share the same drilling pattern."""
-    beam(13,(11*s,0,3*t))
+    beam(13,(11*s,0,2*t))
     for n in (5,7):
-        rod(2780,B,(s*n,0,3.5*t))
+        rod(2780,B,(s*n,0,2.5*t))
     for n in (10,12):
-        rod(3749,T,(s*n,0,3.5*t),t*Z)
-    part(32184,B,(s*11,0,t*4),Z,X)
+        rod(3749,T,(s*n,0,2.5*t),t*Z)
+    part(32184,B,(s*11,0,t*3),Z,X)
 
 
 def foot(s,t):
-    face(32526,W,(s*17,4,t*4),-Y,-s*Z)
-    rod(6558,U,(s*17,0,t*4),t*Z)
-    rod(2780,B,(s*17,4,t*4.5))
+    face(32526,W,(s*17,4,t*3),-Y,-s*Z)
+    rod(6558,U,(s*17,0,t*3),t*Z)
+    rod(2780,B,(s*17,4,t*3.5))
+
+
+# The drive roller takes the 45 degree phase offset of the knob pair.
+drive_key = 2**-.5*(X+Y)
 
 
 def rollers(s):
     for x in (15,6):
+        key = drive_key
         if x==15:
-            rod(55013,D,(s*x,0,-.5),Z)
+            part(55013,D,(s*x,0,-.4),Z,key)
         else:
-            axle(7,(s*x,0,0))
-        face("3648b",D,(s*x,0,2))
-        face(57519,B,(s*x,0,0))
-        face(4019,G,(s*x,0,-2))
+            part(44294,G,(s*x,0,0),Z,key)
+        face("3648b",D,(s*x,0,1),Z,key)
+        face(57519,B,(s*x,0,0),Z,key)
+        face(4019,G,(s*x,0,-1),Z,key)
 
 
 def tie(s):
@@ -99,60 +113,65 @@ def tie(s):
 drive = step("17-19", "Set pins in holes 1 and 3 of a 13-hole rail, counting from the middle of the conveyor. Add the black cross block on two tan axle pins and fit the white end leg.|Sett pinner i hull 1 og 3 på en bjelke med 13 hull, regnet fra midten av båndet. Fest den svarte krysskoblingen med to beige akselpinner og sett på det hvite endebeinet.|От центра конвейера отсчитайте отверстия 1 и 3 балки на 13 отверстий и вставьте штифты. Прикрепите чёрный блок двумя бежевыми полуосями и установите белую ножку.|Stecke vom Bandzentrum aus Stifte in Loch 1 und 3 des Dreizehnerbalkens. Befestige den schwarzen Querverbinder mit zwei beigen Achsstiften und das weiße Endbein.",5,right)
 rail(-1,1)
 foot(-1,1)
-step("20-23", "Use the 8L stop axle at the outer roller and 7L inside. Fit the 24-tooth gear, sprocket and 16-tooth gear in that order on each axle.|Bruk 8L-akslingen med stopp ytterst og 7L innerst. Tre på tannhjul med 24 tenner, beltehjul og tannhjul med 16 tenner i denne rekkefølgen.|Снаружи поставьте ось 8L с упором, внутри ось 7L. На каждую наденьте шестерню на 24 зуба, ведущее колесо и шестерню на 16 зубьев.|Verwende außen die 8L-Achse mit Anschlag, innen die 7L-Achse. Schiebe jeweils das 24er-Zahnrad, das Kettenrad und das 16er-Zahnrad auf.",drive,back)
+step("20-23", "Use the 8L stop axle at the outer roller and 7L inside. Keep the sprocket teeth in step. Fit the 24-tooth gear, sprocket and 16-tooth gear in that order on each axle.|Bruk 8L-akslingen med stopp ytterst og 7L innerst. Rett inn tennene på beltehjulene. Tre på tannhjul med 24 tenner, beltehjul og tannhjul med 16 tenner i denne rekkefølgen.|Снаружи поставьте ось 8L с упором, внутри ось 7L. Совместите зубцы ведущих колёс. На каждую наденьте шестерню на 24 зуба, ведущее колесо и шестерню на 16 зубьев.|Verwende außen die 8L-Achse mit Anschlag, innen die 7L-Achse. Richte die Zähne der Kettenräder gleich aus. Schiebe jeweils das 24er-Zahnrad, das Kettenrad und das 16er-Zahnrad auf.",drive,back)
 rollers(-1)
 step("24-27", "Close the rollers with a second rail and its cross block. Pin a seven-hole tie underneath and add the rear L-shaped leg.|Lukk rullene med den andre skinnen og krysskoblingen. Fest en tverrbjelke med sju hull under og sett på det bakre L-beinet.|Закройте ролики второй рейкой с блоком. Закрепите снизу поперечину на семь отверстий и добавьте заднюю Г-образную ножку.|Schließe die Rollen mit der zweiten Schiene und ihrem Querverbinder ein. Stecke einen Siebenerbalken darunter und montiere das hintere L-Bein.",drive,back)
 rail(-1,-1)
 tie(-1)
 foot(-1,-1)
-step("28-31", "Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve. Gear phase is estimated. Check that each knob sits between two knobs of the other wheel.|Fest en lang hvit stolpe til bakbeinet. Stable to krysskoblinger på 4L-akslingene med stopp. Før 9L-akslingen gjennom dem. La knasthjulet gripe inn i hjulet på 5L-akslingen med rød hylse. Tannstillingen er anslått. Sjekk at hver knast ligger mellom to knaster på det andre hjulet.|Прикрепите длинную белую стойку к задней ножке. Наденьте два блока на оси 4L с упором. Вставьте ось 9L поперёк. Сцепите её кулачковое колесо с колесом оси 5L с красной муфтой. Положение зубьев приблизительное. Убедитесь, что выступ каждого колеса входит между двумя выступами другого.|Stecke die lange weiße Stütze an das hintere Bein. Staple zwei Querverbinder auf die 4L-Achsen mit Anschlag. Führe die 9L-Achse quer hindurch. Verzahne ihr Nockenrad mit dem Rad der 5L-Achse mit roter Hülse. Die Zahnstellung ist geschätzt. Prüfe, dass jeder Zapfen zwischen zwei Zapfen des anderen Rads sitzt.",drive,back)
-face(32009,W,(-17,-3,-5),-Y,-Z)
+step("28-31", "Pin a long white upright to the rear leg. Stack two cross blocks on the 4L stop axles. Feed the 9L shaft across them. Mesh its knob wheel with the one on the 5L axle and red sleeve. Turn the 5L axle and outer roller together by 45°. Check that each knob sits between two knobs of the other wheel.|Fest en lang hvit stolpe til bakbeinet. Stable to krysskoblinger på 4L-akslingene med stopp. Før 9L-akslingen gjennom dem. La knasthjulet gripe inn i hjulet på 5L-akslingen med rød hylse. Drei 5L-akslingen og den ytre rullen sammen 45°. Sjekk at hver knast ligger mellom to knaster på det andre hjulet.|Прикрепите длинную белую стойку к задней ножке. Наденьте два блока на оси 4L с упором. Вставьте ось 9L поперёк. Сцепите её кулачковое колесо с колесом оси 5L с красной муфтой. Поверните ось 5L и крайний ролик вместе на 45°. Убедитесь, что выступ каждого колеса входит между двумя выступами другого.|Stecke die lange weiße Stütze an das hintere Bein. Staple zwei Querverbinder auf die 4L-Achsen mit Anschlag. Führe die 9L-Achse quer hindurch. Verzahne ihr Nockenrad mit dem Rad der 5L-Achse mit roter Hülse. Drehe die 5L-Achse mit der äußeren Rolle um 45°. Prüfe, dass jeder Zapfen zwischen zwei Zapfen des anderen Rads sitzt.",drive,back)
+face(32009,W,(-17,-3,-4),-Y,-Z)
 for y in (-1,1):
-    rod(87083,D,(-17,y,-6.5),Z)
-for z in (-6,-7):
+    rod(87083,D,(-17,y,-5.5),Z)
+for z in (-5,-6):
     part(32184,B,(-17,0,z),Z,Y)
-rod(2780,B,(-19,-3,-4.5))
-axle(9,(-20,0,-7),X)
-face(32072,B,(-16,0,-7),X,Y)
-axle(5,(-15,0,-7))
-face(59443,R,(-15,0,-4.5))
+rod(2780,B,(-19,-3,-3.5))
+# Keep the whole input axle stack in phase. The drive motor turns about X.
+input_up = Y
+part(60485,G,(-20,0,-6),X,input_up)
+face(32072,B,(-16,0,-6),X,input_up)
+part(32073,G,(-15,0,-7),Z,drive_key)
+face(59443,R,(-15,0,-4.5),Z,drive_key)
 for z in (-5.75,-6.25):
-    face("32123a",H,(-15,0,z))
-face(32072,B,(-15,0,-7))
+    face("32123a",H,(-15,0,z),Z,drive_key)
+face(32072,B,(-15,0,-7),Z,drive_key)
 step("32-35", "Lock the rear T-beam with two red pins and a bush. Add the four-pin block and white elbow. Join the two bent black beams to carry the motor.|Lås den bakre T-bjelken med to røde pinner og en bøssing. Sett på blokken med fire pinner og den hvite vinkelen. Koble de to svarte vinkelbjelkene til motorfestet.|Зафиксируйте заднюю Т-балку двумя красными штифтами и втулкой. Добавьте блок с четырьмя штифтами и белый угольник. Соедините две чёрные изогнутые балки опоры мотора.|Sichere den hinteren T-Balken mit zwei roten Stiften und einer Buchse. Setze Vierstiftblock und weißen Winkel ein. Verbinde die beiden schwarzen Winkelbalken zur Motorstütze.",drive,back)
 for y in (-1,1):
-    rod(32054,R,(-17,y,-9),-Z)
+    rod(32054,R,(-17,y,-8),-Z)
 face(60484,B,(-15,0,-8),-X,Z)
-face(6590,G,(-15,0,-9))
+face(6590,G,(-15,0,-9),Z,drive_key)
 part(48989,G,(-17,0,-9),Z,Y)
-face(32348,W,(-17,2,-8),-Y,Z)
+face(32348,W,(-16,2,-9),-Y,-X)
 for x in (-18,-19):
-    face(6629,B,(x,0,-6),-Z,X)
-rod(43093,U,(-18.5,0,-6),X)
-rod(2780,B,(-18.5,0,-8),X)
-rod(6558,U,(-18,0,-10),-X)
-step("36-37", "Slide the red hub onto the long shaft, then fit the two large grey gears side by side at the exposed end. The support angle is approximate. Check the shaft enters the hub without bending the frame.|Skyv det røde navet på den lange akslingen. Sett de to store grå tannhjulene ved siden av hverandre på enden. Støttevinkelen er anslått. Sjekk at akslingen går inn i navet uten at rammen bøyer seg.|Наденьте красную ступицу на длинную ось. На свободный конец рядом друг с другом установите две большие серые шестерни. Угол опоры приблизительный. Ось должна входить в ступицу без изгиба рамы.|Schiebe die rote Nabe auf die lange Achse. Setze die beiden großen grauen Zahnräder nebeneinander auf das freie Ende. Der Stützwinkel ist geschätzt. Prüfe, dass die Achse in die Nabe passt, ohne den Rahmen zu verbiegen.",drive,back)
-part(95658,G,(-21,0,-7),X,-Y)
+    face(6629,B,(x,0,-5),-Z,X)
+rod(43093,U,(-18.5,0,-5),X)
+rod(2780,B,(-18.5,0,-7),X)
+rod(6558,U,(-18,0,-9),-X)
+step("36-37", "Slide the red hub onto the long shaft, then fit the two large black gears side by side at the exposed end. The support angle is approximate. Check the shaft enters the hub without bending the frame.|Skyv det røde navet på den lange akslingen. Sett de to store svarte tannhjulene ved siden av hverandre på enden. Støttevinkelen er anslått. Sjekk at akslingen går inn i navet uten at rammen bøyer seg.|Наденьте красную ступицу на длинную ось. На свободный конец рядом друг с другом установите две большие чёрные шестерни. Угол опоры приблизительный. Ось должна входить в ступицу без изгиба рамы.|Schiebe die rote Nabe auf die lange Achse. Setze die beiden großen schwarzen Zahnräder nebeneinander auf das freie Ende. Der Stützwinkel ist geschätzt. Prüfe, dass die Achse in die Nabe passt, ohne den Rahmen zu verbiegen.",drive,back)
+part(95658,W,(-21,0,-6),X,-Y)
 for x in (-23,-24):
-    face(32498,D,(x,0,-7),X,Y)
+    face(32498,B,(x,0,-6),X,input_up)
 step("38-40", "Slide the touch sensor onto the 10L cross axle with its button toward the belt. Add the front white upright, tooth and grey L-brace. Leave the cable socket accessible. The pivot angle is estimated. Check that the button can move without rubbing the rail.|Skyv trykksensoren på 10L-akslingen med knappen mot båndet. Sett på fremre hvite stolpe, tann og grå L-støtte. Hold kontakten fri. Vinkelen er anslått. Sjekk at knappen går fritt uten å gnisse mot skinnen.|Наденьте датчик касания на ось 10L кнопкой к ленте. Добавьте переднюю белую стойку, зуб и серый угольник. Оставьте гнездо кабеля открытым. Угол поворота приблизительный. Проверьте, что кнопка свободно ходит и не задевает рейку.|Schiebe den Berührungssensor mit der Taste zum Band auf die 10L-Achse. Ergänze weiße Frontstütze, Zahn und grauen Winkel. Halte die Buchse frei. Der Drehwinkel ist geschätzt. Prüfe, dass der Taster frei beweglich ist und nicht an der Schiene reibt.",drive)
 axle(10,(-21,-3,.5),Z)
-part(95648,G,(-20,-3,-4),Z,Y)
-face(32009,W,(-17,-3,5),-Y,-Z)
+part(95648,G,(-20,-3,-3),Z,Y)
+face(32009,W,(-17,-3,4),-Y,-Z)
 face(41669,W,(-21,-3,5),-X,Z)
-face(32526,G,(-21,1,6),X,Z)
+face(32526,G,(-21,1,5),X,Z)
 for y in (1,3):
-    rod(6558,U,(-17,y,5),-Z)
+    rod(6558,U,(-17,y,4),-Z)
 for x in (-20,-21):
-    rod(2780,B,(x,1,5.5))
+    rod(2780,B,(x,1,4.5))
 
 chapter("Conveyor frame|Transportbåndets ramme|Рама конвейера|Förderrahmen")
-step("41", "Overlap the white 15-hole and grey nine-hole rails. Put long blue pins in the second hole from each end of the short rail. Fit this bridge at the rear.|Legg den hvite 15-hullsbjelken og den grå ni-hullsbjelken over hverandre. Sett lange blå pinner i det andre hullet fra hver ende av den korte bjelken. Monter bak.|Совместите белую балку на 15 отверстий и серую на девять. Вставьте длинные синие штифты во второе отверстие с каждого конца короткой балки. Закрепите перемычку сзади.|Lege den weißen Fünfzehner und den grauen Neuner übereinander. Stecke lange blaue Stifte ins zweite Loch von beiden Enden des kurzen Balkens. Montiere die Brücke hinten.",drive,back)
+step("41", "Overlap the white 15-hole and grey nine-hole rails. Put short black pins in the second hole from each end of the short rail. Fit this bridge at the rear.|Legg den hvite 15-hullsbjelken og den grå ni-hullsbjelken over hverandre. Sett korte svarte pinner i det andre hullet fra hver ende av den korte bjelken. Monter bak.|Совместите белую балку на 15 отверстий и серую на девять. Вставьте короткие чёрные штифты во второе отверстие с каждого конца короткой балки. Закрепите перемычку сзади.|Lege den weißen Fünfzehner und den grauen Neuner übereinander. Stecke kurze schwarze Stifte ins zweite Loch von beiden Enden des kurzen Balkens. Montiere die Brücke hinten.",drive,back)
 def bridge(t):
-    beam(15,(0,0,4*t),X,Z,W)
-    beam(9,(0,0,3*t))
+    beam(15,(0,0,3*t),X,Z,W)
+    beam(9,(0,0,2*t))
     for s in sides:
-        rod(6558,U,(s*3,0,t*4),t*Z)
+        if t < 0:
+            rod(2780,B,(s*3,0,-2.5),-Z)
+        else:
+            rod(6558,U,(s*3,0,3),Z)
 bridge(-1)
 
 idler = step("42-47", "Build the free end separately. Pin the first rail, cross block and white leg together. Insert both roller stacks with the 24-tooth gears toward the front.|Bygg den frie enden separat. Fest første skinne, krysskobling og hvitt bein sammen. Sett inn begge rullene med 24-tannshjulene frem.|Отдельно соберите свободный конец. Соедините первую рейку, блок и белую ножку. Установите оба ролика шестернями на 24 зуба вперёд.|Baue das freie Ende separat. Verbinde erste Schiene, Querverbinder und weißes Bein. Setze beide Rollen mit den 24er-Zahnrädern nach vorn ein.",12,right)
@@ -162,30 +181,32 @@ rollers(1)
 step("48-52", "Close with the rear rail and leg. Add the red axle sleeve, lower tie and two tall white beams. Pass the 10L axle across the tips and cap it with the tooth.|Lukk med bakre skinne og bein. Monter rød hylse, nedre tverrbjelke og to høye hvite bjelker. Tre en 10L-aksling gjennom tuppene og sett på tannen.|Добавьте заднюю рейку и ножку, красную муфту, нижнюю поперечину и две белые стойки. Проденьте ось 10L через концы и поставьте зуб.|Schließe mit hinterer Schiene und Bein. Ergänze rote Hülse, untere Strebe und beide weißen Stützen. Schiebe die 10L-Achse durch die Spitzen und setze den Zahn auf.",idler,(.75,-.6,-1))
 rail(1,-1)
 foot(1,-1)
-face(59443,R,(15,0,-4.5))
+face(59443,R,(15,0,-4.5),Z,drive_key)
 tie(1)
 for t in sides:
-    face(32009,W,(17,-3,t*5),-Y,Z)
-axle(10,(21,-3,-.5))
+    face(32009,W,(17,-3,t*4),-Y,Z)
+axle(10,(21,-3,.5))
 face(41669,W,(21,-3,5),X,Z)
 
-step("53-56", "Join the two ends at the rear bridge. Make two spacers from 3L axles and red stop pins. Add the front bridge and press the rear blue pins into the console frame.|Føy endene sammen ved bakre bro. Lag to avstandsstykker av 3L-akslinger og røde stoppinner. Sett på fremre bro og trykk bakre blå pinner inn i konsollrammen.|Соедините концы задней перемычкой. Соберите две распорки из осей 3L и красных штифтов. Поставьте переднюю перемычку, задними синими штифтами соедините раму с пультом.|Verbinde beide Enden an der hinteren Brücke. Baue zwei Abstandhalter aus 3L-Achsen und roten Stiften. Ergänze die vordere Brücke und drücke die hinteren blauen Stifte in den Konsolenrahmen.",console,right)
+step("53-56", "Join the two ends at the rear bridge. Make two spacers from 3L axles and red stop pins. Fit the front bridge with long blue pins. Our console stands separately. Leave five hole pitches between the rear bridge and console to clear the moving tray.|Føy endene sammen ved bakre bro. Lag to avstandsstykker av 3L-akslinger og røde stoppinner. Fest fremre bro med lange blå pinner. Konsollen vår står for seg selv. La det være fem hullavstander mellom bakre bro og konsollen slik at vognen går fri.|Соедините концы задней перемычкой. Соберите две распорки из осей 3L и красных штифтов. Закрепите переднюю перемычку длинными синими штифтами. Пульт нашей модели стоит отдельно. Оставьте между пультом и задней перемычкой пять шагов отверстий для движения каретки.|Verbinde beide Enden an der hinteren Brücke. Baue zwei Abstandhalter aus 3L-Achsen und roten Stiften. Montiere die vordere Brücke mit langen blauen Stiften. Unser Bedienpult steht separat. Lasse zwischen hinterer Brücke und Pult fünf Lochabstände für den Schlitten frei.",console,right)
 for x in (-2,2):
     axle(3,(x,0,0))
     for t in sides:
-        rod(32054,R,(x,0,3*t),t*Z)
+        rod(32054,R,(x,0,2*t),t*Z)
 bridge(1)
-step("57-61", "Fit two nine-hole feet to the front frame with dark grey blocks. Press onto the blue pins. Swing the feet back and tie them with the two 8L axles and thin beams. Connect touch to 1 and the large motor to D with 50 cm. The lower ties are inferred. Check both feet lie flat and neither cable crosses a sprocket.|Fest to nihullsføtter på frontrammen med mørkegrå blokker. Trykk rammen på de blå pinnene. Sving føttene bakover og lås med to 8L-akslinger og tynne bjelker. Koble trykksensoren til 1 og den store motoren til D med 50 cm. Festene under er anslått. Sjekk at begge føtter ligger flatt og at ledningene går klar av kjedehjulene.|Установите две опоры на девять отверстий с тёмно-серыми блоками на переднюю рамку. Прижмите к синим штифтам. Разверните опоры назад и свяжите двумя осями 8L с тонкими балками. Подключите датчик касания к 1, большой мотор к D кабелем 50 см. Положение нижних стяжек приблизительное. Обе опоры должны стоять ровно, а кабели проходить вдали от звёздочек.|Befestige zwei Neunerfüße mit dunkelgrauen Blöcken am vorderen Rahmen. Drücke ihn auf die blauen Stifte. Schwenke die Füße zurück und sichere sie mit zwei 8L-Achsen und dünnen Balken. Verbinde den Tastsensor mit 1 und den großen Motor mit D über 50 cm. Die unteren Streben sind geschätzt. Prüfe, dass beide Füße flach stehen und die Kabel von den Kettenrädern fern bleiben.",console,under)
-face(64179,G,(0,2,5),X,Z)
+step("57-61", "Pin the dark grey blocks to the two 9-hole feet. Press the front frame onto the blue pins. In this version both 8L axles pass under the belt. Count from the back of each foot and use holes 2 and 5. Fit one thin black 4-hole beam over the ends on each side. Check both feet lie flat. Connect touch to 1 and the large motor to D (50 cm). Keep wires clear.|Fest de mørkegrå blokkene på de to føttene med 9 hull. Trykk frontrammen på de blå pinnene. Her ligger begge 8L-akslingene under båndet. Tell bakfra på hver fot og bruk hull 2 og 5. Tre én tynn svart bjelke med 4 hull over endene på hver side. Begge føttene må ligge flatt. Koble trykksensoren til 1 og den store motoren til D (50 cm). Hold ledningene unna båndet.|Закрепите тёмно-серые блоки на двух опорах с 9 отверстиями. Наденьте переднюю рамку на синие штифты. В этой версии обе оси 8L проходят под лентой. Отсчитайте от заднего края каждой опоры отверстия 2 и 5. Вставьте оси и наденьте на их концы с каждой стороны по тонкой чёрной балке с 4 отверстиями. Обе опоры должны лежать ровно. Подключите датчик касания к 1, большой мотор к D (50 см). Отведите провода от ленты.|Stecke die dunkelgrauen Blöcke an die beiden Füße mit 9 Löchern. Drücke den vorderen Rahmen auf die blauen Stifte. Hier liegen beide 8L-Achsen unter dem Band. Zähle an jedem Fuß von hinten und nutze die Löcher 2 und 5. Stecke auf jeder Seite einen dünnen schwarzen Viererbalken auf die Enden. Beide Füße müssen flach aufliegen. Verbinde den Tastsensor mit 1 und den großen Motor mit D (50 cm). Halte die Kabel frei.",console,under)
+face(64179,G,(0,2,4),X,Z)
 for s in sides:
     beam(9,(3*s,5,0),Z,X)
-    part(42003,D,(2*s,5,4),Y,-Z)
-    rod(43093,U,(2*s,4.5,5),Y)
-    for z in (4,3):
+    part(42003,D,(2*s,5,3),Y,-Z)
+    rod(43093,U,(2*s,4.5,4),Y)
+    for z in (3,2):
         rod(2780,B,(s*2.5,5,z),X)
-    face(32449,B,(3.75*s,3.5,0),Y,X)
-for y in (2,5):
-    axle(8,(0,y,0),X)
+    # The flat straps bridge foot holes 2 and 5 from the rear.
+    # Keep both shafts at foot height, below the return run.
+    face(32449,B,(3.75*s,5,-1.5),Z,X)
+for z in (-3,0):
+    axle(8,(0,5,z),X)
 
 
 chapter("Feed gate|Materport|Заслонка|Zuführklappe")
@@ -213,13 +234,13 @@ axle(2,ramp(-1,1,-1.5),normal)
 for h in (-1.25,-.75):
     face("32123a",H,ramp(-1,1,h),normal,X)
 
-step("65-68", "Pin a bent grey beam on either side of the motor. Slide the black coupling between the two corner connectors. Lock the outer joints with the two tan studded axles.|Fest en grå vinkelbjelke på hver side av motoren. Skyv den svarte koblingen mellom hjørneblokkene. Lås leddene med de to beige akslingene med knott.|Установите серые изогнутые балки по бокам мотора. Поместите чёрный соединитель между угловыми блоками. Зафиксируйте шарниры двумя бежевыми осями с выступом.|Befestige je einen grauen Winkelbalken seitlich am Motor. Schiebe den schwarzen Verbinder zwischen die Eckstücke. Sichere die äußeren Gelenke mit den beiden beigen Achsen mit Noppe.",gate,right)
+step("65-68", "Pin a bent grey beam on either side of the motor. Slide the black coupling between the two corner connectors. Lock the outer joints with the two dark tan studded axles.|Fest en grå vinkelbjelke på hver side av motoren. Skyv den svarte koblingen mellom hjørneblokkene. Lås leddene med de to mørk beige akslingene med knott.|Установите серые изогнутые балки по бокам мотора. Поместите чёрный соединитель между угловыми блоками. Зафиксируйте шарниры двумя тёмно-бежевыми осями с выступом.|Befestige je einen grauen Winkelbalken seitlich am Motor. Schiebe den schwarzen Verbinder zwischen die Eckstücke. Sichere die äußeren Gelenke mit den beiden dunkelbeigen Achsen mit Noppe.",gate,right)
 for s in sides:
     face(32271,G,ramp(2*s,6,-3),-rise,-X)
     rod(3673,G,ramp(1.5*s,4,-3),X)
     rod(6558,U,ramp(2*s,0,-3),s*X)
     part(55615,G,ramp(3*s,-1.2,-4.6),X,Z)
-    rod(6587,T,ramp(2*s,-1.2,-4.6),s*X)
+    rod(6587,28,ramp(2*s,-1.2,-4.6),s*X)
 face(32034,B,ramp(0,-1.2,-4.6),X,Y)
 
 step("69-74", "Join two nine-hole arms with a 5L axle and red pins. On the 9L cross axle trap the grey sleeve between yellow and grey bushes. Pivot both arms onto the motor and add the two thin black links. The crank position is inferred. Check that the two black links stay parallel and clear of the bushes.|Koble to nihulls armer med 5L-aksling og røde pinner. Lås den grå hylsen mellom gule og grå bøssinger på 9L-akslingen. Heng armene på motoren og sett på de tynne svarte leddene. Sveivstillingen er anslått. Sjekk at de to svarte leddene står parallelt og går klar av bøssingene.|Соедините рычаги на девять отверстий осью 5L и красными штифтами. На оси 9L зажмите серую муфту жёлтыми и серыми втулками. Закрепите рычаги на моторе и добавьте тонкие чёрные тяги. Положение кривошипа приблизительное. Проверьте параллельность чёрных тяг и зазор между тягами и втулками.|Verbinde zwei Neunerarme mit einer 5L-Achse und roten Stiften. Halte die graue Hülse auf der 9L-Achse mit gelben und grauen Buchsen fest. Stecke die Arme an den Motor und ergänze die dünnen schwarzen Laschen. Die Kurbelstellung ist geschätzt. Prüfe, dass die beiden schwarzen Laschen parallel stehen und Abstand zu den Buchsen haben.",gate,back)
@@ -256,8 +277,8 @@ step("75-78", "Snap seven links together across the gate. Fit the two end stops 
 # The seven starter links belong to the upper run, just as in LEGO's
 # final loop. The 57518 hinges are 30 LDU apart. Each roller takes a
 # five-link half turn at a ten-tooth pitch radius.
-nodes = [V((j-10)*pitch,-radius,0) for j in range(20)]
-nodes += [V(15+radius*sin(j*pi/5),-radius*cos(j*pi/5),0) for j in range(5)]
+nodes = [V((j-10)*pitch-advance,-height,0) for j in range(20)]
+nodes += [V(15+radius*sin(j*pi/5-entry),-radius*cos(j*pi/5-entry),0) for j in range(5)]
 nodes += [-p for p in nodes]
 
 
@@ -311,7 +332,7 @@ for s in sides:
     beam(5,ramp(s,2),rise,X)
     beam(7,ramp(s,12),rise,X)
 for q,n in ((6,5),(1,7),(15,3)):
-    axle(n,ramp(0,q),X)
+    part({3:4519,5:32073,7:44294}[n],G,ramp(0,q),X,normal)
 for q in (1,15):
     face(60483,B,ramp(0,q),rise if q==1 else -rise,X)
 
@@ -336,8 +357,8 @@ step("101-102", "Join the two red cheeks with four 3L cross axles and the bush. 
 for s in sides:
     face(32140,R,ramp(s,-2,-3),normal,X)
 for q,h in ((-2,-3),(-2,-2),(-2,0),(-1,0)):
-    axle(3,ramp(0,q,h),X)
-face(6590,G,ramp(0,-2,-3),X,Y)
+    part(4519,G,ramp(0,q,h),X,normal)
+face(6590,G,ramp(0,-2,-3),X,normal)
 part(32184,B,ramp(0,-2,-1),X,normal)
 part(63869,G,ramp(0,-1,0),X,-normal)
 rod(6558,U,ramp(0,-2,-1),-rise)
@@ -354,14 +375,16 @@ for s in sides:
     for q in (11,12):
         rod(2780 if s<0 else 6558,B if s<0 else U,ramp((1.5 if s<0 else 2)*s,q,0),X)
 
-step("106-110", "Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre. The panel spacing is estimated. Check a sample can slide between the guides without catching.|Fest korte paneler 2 og 1 ved utløpet med grå dreieblokker. Sett bredt panel 18 til venstre og 17 til høyre. Hold rennen åpen i midten. Panelavstanden er anslått. Sjekk at en prøve kan gli mellom føringene uten å sette seg fast.|Закрепите у выхода короткие панели 2 и 1 серыми поворотными блоками. Установите широкую панель 18 слева, 17 справа. Оставьте середину лотка открытой. Расстояние между панелями приблизительное. Проверьте, что образец свободно скользит между направляющими.|Befestige die kurzen Verkleidungen 2 und 1 mit grauen Drehblöcken am Auslass. Setze die breiten Schalen 18 links und 17 rechts ein. Lasse die Mitte der Rutsche offen. Der Schalenabstand ist geschätzt. Prüfe, dass eine Probe zwischen den Führungen hindurchgleitet, ohne hängen zu bleiben.",gate,right)
+step("106-110", "Pin short fairings 2 and 1 at the outlet with the grey swivel blocks. In this version turn both short guards up, clear of the lower pins. Fit wide panels 18 on the left and 17 on the right. Leave the chute open down the centre. The panel spacing is estimated. Check a sample can slide between the guides without catching.|Fest korte paneler 2 og 1 ved utløpet med grå dreieblokker. Her vender de korte panelene opp, klar av de nedre pinnene. Sett bredt panel 18 til venstre og 17 til høyre. Hold rennen åpen i midten. Panelavstanden er anslått. Sjekk at en prøve kan gli mellom føringene uten å sette seg fast.|Закрепите у выхода короткие панели 2 и 1 серыми поворотными блоками. В нашей версии обе короткие панели направлены вверх, чтобы не задеть нижние штифты. Установите широкую панель 18 слева, 17 справа. Оставьте середину лотка открытой. Расстояние между панелями приблизительное. Проверьте, что образец свободно скользит между направляющими.|Befestige die kurzen Verkleidungen 2 und 1 mit grauen Drehblöcken am Auslass. Bei uns zeigen die kurzen Schalen nach oben und lassen die unteren Stifte frei. Setze die breiten Schalen 18 links und 17 rechts ein. Lasse die Mitte der Rutsche offen. Der Schalenabstand ist geschätzt. Prüfe, dass eine Probe zwischen den Führungen hindurchgleitet, ohne hängen zu bleiben.",gate,right)
 for s in sides:
     part(87082,G,ramp(3*s,0,1),normal,rise)
     rod(6558,U,ramp(3*s,1,1),rise)
     part(6536,G,ramp(3*s,1,0),X,normal)
-    part(87086 if s<0 else 87080,B,ramp(s*4,-1,2),-X,-rise)
+    part(87086 if s<0 else 87080,B,ramp(s*4,1,2),-X,rise)
     part(64682 if s<0 else 64392,B,ramp(s*4,2,-2),-X,-normal)
 
-step("111-114", "Join the remaining 43 links. Thread them under the gate and around the four sprockets, then close the loop. Mount the gate above the driven end and connect the medium motor to A with 35 cm. Belt tension is unverified. Check engagement at both ends and clearance below the outlet. Keep leads outside the moving loop.|Føy sammen de siste 43 leddene. Tre dem under porten og rundt de fire beltehjulene og lukk løkken. Monter porten over drivenden og koble den mellomstore motoren til A med 35 cm. Båndstrammingen er ukjent. Sjekk inngrepet i begge ender og klaringen under utløpet. Hold ledningene unna båndet.|Соедините оставшиеся 43 звена. Проведите ленту под заслонкой вокруг четырёх колёс и замкните её. Установите заслонку над приводом. Подключите средний мотор к A кабелем 35 см. Натяжение ленты не проверялось. Проверьте зацепление с обоих концов и зазор под выходом лотка. Отведите кабели от ленты.|Verbinde die übrigen 43 Glieder. Führe sie unter der Klappe um die vier Kettenräder und schließe das Band. Setze die Klappe auf die Antriebsseite und verbinde den mittleren Motor über 35 cm mit A. Die Kettenspannung ist ungeprüft. Prüfe den Eingriff an beiden Enden und den Abstand unter dem Auslass. Halte die Kabel von der laufenden Kette fern.",1,right)
+step("111-114", "Fit the last 43 links around the four sprockets under the gate. Close the belt without force. Mount the gate above the drive and connect the medium motor to A (35 cm). Keep leads clear. Normal travel spans 13 link pitches (156 mm). Leave one full link flat beyond each mount. For a separate home check, switch off. From the switch end of normal travel, slide slowly by hand towards the red button. Stop at the first click or after 6 mm more, whichever comes first. Keep at least half a link flat before the turn. Slide back into range. If there was no click, check alignment.|Legg de siste 43 leddene rundt de fire beltehjulene under porten. Lukk båndet uten å bruke makt. Monter porten over drivverket og koble den mellomstore motoren til A (35 cm). Hold ledningene unna. Vanlig vandring er 13 ledd (156 mm). La ett helt ledd ligge flatt utenfor hvert feste. Slå av for å sjekke nullpunktet separat. Start ved enden av arbeidsområdet nærmest bryteren. Skyv sakte for hånd mot den røde knappen. Stopp ved første klikk eller etter 6 mm ekstra, det som kommer først. La minst et halvt ledd ligge flatt før svingen. Skyv tilbake. Sjekk innrettingen hvis det ikke klikket.|Оберните последние 43 звена вокруг четырёх звёздочек под заслонкой. Замкните ленту без усилия. Поставьте заслонку над приводом и подключите средний мотор к A (35 см). Отведите провода. Рабочий ход равен 13 звеньям (156 мм). За каждым креплением оставляйте одно целое звено на прямом участке. Для отдельной проверки нулевого положения выключите питание. От ближнего к датчику конца рабочего хода медленно сдвигайте каретку рукой к красной кнопке. Остановитесь при первом щелчке или через 6 мм, если щелчка нет. До поворота должно остаться не менее половины звена. Верните каретку в рабочую зону. Если щелчка нет, проверьте положение датчика.|Lege die letzten 43 Glieder um die vier Kettenräder unter der Klappe. Schließe das Band ohne Kraft. Setze die Klappe über den Antrieb und verbinde den mittleren Motor mit A (35 cm). Halte die Kabel frei. Der Arbeitsweg beträgt 13 Glieder (156 mm). Hinter jeder Halterung bleibt ein ganzes Glied flach. Schalte für die separate Prüfung der Nullstellung den Strom aus. Schiebe den Schlitten vom schalternahen Ende des Arbeitswegs langsam von Hand zur roten Taste. Stoppe beim ersten Klick oder nach höchstens 6 mm zusätzlich. Mindestens ein halbes Glied muss vor der Kurve flach bleiben. Schiebe den Schlitten zurück. Prüfe bei fehlendem Klick die Ausrichtung.",1,right)
 links([0,*range(8,50)])
 book.save()
+from manual import write
+write(book)

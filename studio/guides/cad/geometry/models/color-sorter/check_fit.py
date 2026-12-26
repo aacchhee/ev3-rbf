@@ -1,10 +1,13 @@
 """Read the exported Color Sorter and check the link train, gate and chute."""
-from math import dist, pi, sin
+from functools import lru_cache
+from math import cos, dist, pi, sin
 from pathlib import Path
 import sys
+from zipfile import ZipFile
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent))
+sys.path[:0] = [str(HERE.parent), str(HERE.parents[2])]
+import prepare
 from render import stages
 
 
@@ -51,6 +54,9 @@ def belt():
     first = current = chain.pop(0)
     pitch_radius = 15/sin(pi/10)
     sprockets = rows(57519)
+    angle = pi/20
+    for sprocket in sprockets:
+        near(sprocket[3][1::3], (-2**-.5,2**-.5,0), "sprocket phase")
     match([point(r) for r in sprockets], [(x, 0, 0) for x in (-300, -120, 120, 300)], "rollers")
     count = [0]*4
     straight = [0, 0]
@@ -62,7 +68,7 @@ def belt():
             if abs(dist(a, point(r))-pitch_radius) < .002:
                 count[i] += 1
         if abs(a[1]-b[1]) < .002:
-            near((abs(a[1]), a[2]), (pitch_radius, 0), "straight run")
+            near((abs(a[1]), a[2]), (pitch_radius*cos(angle), 0), "straight run")
             straight[a[1] > 0] += 1
         if not chain:
             near(b, point(first), "closing link")
@@ -81,6 +87,9 @@ def belt():
         match(seats, [point(link, x, -14, -17) for x in (-20, 20)], "tread attachment")
         anchors.append(point(link))
     near((dist(*anchors),), (120,), "four pitches between gate mounts")
+    first = rows(57518,20)[0]
+    near(point(first), (270 + pitch_radius*sin(angle), -pitch_radius*cos(angle), 0),
+         "first straight link after drive wheel")
     print(f"50 links, two 20-pitch straight runs, 5 per turn, pitch radius {pitch_radius:.3f} LDU")
 
 
@@ -148,7 +157,138 @@ def slide():
     print(f"Both guides and retainer aligned, nominal sample width allowance {channel-sample:.2f} LDU")
 
 
+def frame():
+    brick, sensor = one("95646c01"), one(95650)
+    match([point(one(3673, 3)), point(one(6558, 3), -10)],
+          [point(brick, x, 0, 40) for x in (-90, 90)], "EV3 rail pivots")
+    match([point(r) for r in rows(43093, 4)],
+          [point(brick, x, 0, -40) for x in (-90, 90)], "EV3 diagonal axle pins")
+    match([point(r) for r in rows(3673, 4)[:2]],
+          [point(brick, x, 0, -60) for x in (-90, 90)], "EV3 diagonal pins")
+    # A colour sample is presented by hand before it enters the chute.
+    near(point(sensor, 0, 0, -20), point(one(6558, 3), 20), "sensor upper hole")
+    near(point(sensor, 0, 0, 20), point(rows(3673, 4)[-1], 10), "sensor lower hole")
+    near(point(sensor, 0, 0, -1), tuple(x+d for x,d in zip(point(sensor),(0,-1,0))),
+         "lens faces up")
+    ties = rows(32524, 7, 14)
+    supports = rows(32184, 5, 7, 13, 14)
+    match([point(r, 0, -20, z) for r in ties for z in (-60,60)],
+          [point(r) for r in supports], "tie end to black cross block")
+    shaft_ends = [point(r, -90) for r in rows(3737)]
+    match(shaft_ends, [point(r) for r in rows(41669)], "10L axle ends")
+    motor = one(95658)
+    match([point(r) for r in rows(2780, 11)],
+          [point(motor, x, -20, -210) for x in (-20,0)], "motor rear pins")
+    a, b = rows(32072)
+    near(point(a)[1:], point(motor)[1:], "drive gear axis")
+    near(point(b)[0:2], point(rows(57519)[0])[0:2], "roller gear axis")
+    near(point(a, 0, 0, 20), point(b, 0, 0, 20), "1L knob gear offsets")
+    near(point(a, 0, 20), point(one(60485, 8), -80, 20), "keyed input gear")
+    near(a[3][1::3], (0,1,0), "native motor key")
+    near(b[3][1::3], (-2**-.5,2**-.5,0), "45-degree roller key")
+    for item in (one(32073,8), one(59443,8), one(55013,6), rows(57519,6)[0]):
+        flat = item[3][1::3]
+        if min(dist(flat,b[3][1::3]),dist(flat,[-x for x in b[3][1::3]])) > .002:
+            raise ValueError(("roller key",item[0],flat))
+    block, elbow = one(48989, 9), one(32348, 9)
+    match([point(block, 0, y, -20) for y in (-20,20)],
+          [point(elbow, 0, 0, z) for z in (20,60)], "white brace pegs")
+    print("Console pivot, upright lens, transverse ties, drive gears and motor brace agree")
+
+
+def contact_meshes():
+    """Expand only the pinned LDraw surfaces used for belt and switch clearance."""
+    with ZipFile(prepare.source("ldraw-library.zip")) as arc:
+        files = {n.lower(): n for n in arc.namelist()}
+
+        @lru_cache(None)
+        def vertices(name):
+            path = next(files[d+name] for d in ("ldraw/parts/", "ldraw/p/") if d+name in files)
+            out = set()
+            for line in arc.read(path).decode("utf8", "replace").splitlines():
+                a = line.split()
+                if not a:
+                    continue
+                if a[0] in ("3", "4"):
+                    out.update(tuple(map(float, a[j:j+3])) for j in range(2, len(a), 3))
+                if a[0] == "1":
+                    child = a[-1].lower().replace(chr(92), "/")
+                    row = (child, None, list(map(float, a[2:5])), list(map(float, a[5:14])))
+                    out.update(point(row, *v) for v in vertices(child))
+            return out
+
+        return {pid: vertices(pid+".dat") for pid in
+                ("32449", "3707", "57518", "95648", "48989", "32140")}
+
+
+def surface(row, meshes):
+    return (point(row, *v) for v in meshes[row[0]])
+
+
+def foot_ties(meshes):
+    shafts, feet, straps = rows(3707, 16), rows(40490, 16), rows(32449, 16)
+    for r in feet + straps:
+        near(r[3][1::3], (-1, 0, 0), "foot or strap hole axis")
+    match([point(s, x) for s in shafts for x in (-60, 60)],
+          [point(f, 0, 0, z) for f in feet for z in (-60, 0)], "foot holes 2 and 5 from rear")
+    match([point(s, x) for s in shafts for x in (-75, 75)],
+          [point(r, 0, 0, z) for r in straps for z in (-30, 30)], "both strap ends")
+    # +Y is down in LDraw. The entire lower straight run must pass above both ties.
+    lower = [r for r in rows(57518) if point(r)[1] > 0
+             and abs(point(r)[1]-point(r, 0, 0, -30)[1]) < .002]
+    bottom = max(v[1] for r in lower for v in surface(r, meshes))
+    gap = min(v[1] for r in straps+shafts for v in surface(r, meshes)) - bottom
+    if len(lower) != 20 or gap < 29:
+        raise ValueError(("return belt and feet", len(lower), gap))
+    print(f"Both 8L ties seated in feet and straps, return clearance {gap:.4f} LDU")
+
+
+def travel(meshes):
+    # Keep a full link before the first mounting link and after the last.
+    # The other corner is four links away. Check the whole straight section.
+    corners = rows(55615, 18)
+    first, last = sorted(point(r)[0] for r in corners)
+    straight = sorted(point(r)[0] for r in rows(57518)
+                      if abs(point(r)[1] - point(r,0,0,-30)[1]) < .002 and point(r)[1] < 0)
+    lo, hi = straight[1] - 17 - first, straight[-2] - 17 - last
+    if len(straight) != 20 or abs(hi-lo-390) > .002 or not lo <= 0 <= hi:
+        raise ValueError(("tray travel", lo, hi, len(straight)))
+    for offset in range(14):
+        dx = lo + offset * 30
+        near((first+dx+17,last+dx+17), (straight[1+offset],straight[5+offset]),
+             "travel link pair")
+    print(f"Fourteen indexed tray positions over {hi-lo:.1f} LDU with one link at each end")
+
+    # The red button is unloaded in the CAD file. A separate hand check
+    # may use half the last flat link. Stop at the first click in practice.
+    from manual import home_pose
+
+    sensor = one(95648)
+    nose = list(surface(sensor, meshes))
+    x, cy, cz = point(sensor, 0, -40, -80)
+    near((min(v[0] for v in nose),), (x,), "unloaded switch face")
+    stops = [max(rows(pid, 20), key=lambda r: point(r)[0]) for pid in (48989, 32140)]
+    edges = [max(px for px, py, pz in surface(r, meshes) if dist((py, pz), (cy, cz)) <= 7.5)
+             for r in stops]
+    contact = x - max(edges)
+    cap = hi + 15
+    flat = straight[-1] - (last + 17 + cap)
+    near(edges, [x-contact]*2, "both stops at button")
+    if not hi < contact < cap or flat < 15-.002:
+        raise ValueError(("manual switch approach", hi, contact, cap, flat))
+    if any(px < max(edges)+cap and (abs(py-cy) > 10 or abs(pz-cz) > 10) for px, py, pz in nose):
+        raise ValueError("Stop reaches beyond button into switch body")
+    picture = home_pose([r for _, group in groups for r in group])
+    near((point(picture[-1])[0]-point(stops[-1])[0],), (contact,), "guide first contact")
+    print(f"Switch gap {contact-hi:.4f} LDU, first touch {contact:+.4f}, "
+          f"manual limit {cap:+.1f}, flat link remaining {flat:.1f} LDU")
+
+
 if __name__ == "__main__":
+    meshes = contact_meshes()
+    frame()
+    foot_ties(meshes)
+    travel(meshes)
     belt()
     gate()
     slide()

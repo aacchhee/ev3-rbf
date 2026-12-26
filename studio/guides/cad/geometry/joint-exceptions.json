@@ -160,5 +160,77 @@
     "finding": "overlap",
     "placements": [108, 109],
     "reason": "Puppy p. 45, step 41, middle and last 45590. The meshes meet at X = -10 LDU on the same two axles. The nominal bores continue beyond those faces."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [36, 38],
+    "reason": "Color Sorter pp. 5–6, steps 3–4. The blue axle half of 43093 is coaxial with the open cross end of 32054 at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [41, 43],
+    "reason": "Color Sorter pp. 5–6, steps 3–4. The blue axle half of 43093 is coaxial with the open cross end of 32054 at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [106, 94],
+    "reason": "Color Sorter pp. 28, 32, steps 26 and 30. The end of the 87083 shaft seats in the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [107, 95],
+    "reason": "Color Sorter pp. 28, 32, steps 26 and 30. The end of the 87083 shaft seats in the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [168, 167],
+    "reason": "Color Sorter p. 54, step 52. One end of the 3L axle occupies the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [169, 167],
+    "reason": "Color Sorter p. 54, step 52. One end of the 3L axle occupies the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [171, 170],
+    "reason": "Color Sorter p. 54, step 52. One end of the 3L axle occupies the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [172, 170],
+    "reason": "Color Sorter p. 54, step 52. One end of the 3L axle occupies the 32054 stop bush at local X = -20 LDU. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [219, 230],
+    "reason": "Color Sorter pp. 69–74, 5L cross shaft. The rocker axle occupies the open cross socket at local X = -20 LDU of this 32054. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [226, 230],
+    "reason": "Color Sorter pp. 69–74, 5L cross shaft. The rocker axle occupies the open cross socket at local X = -20 LDU of this 32054. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [335, 336],
+    "reason": "Color Sorter pp. 106–109, steps 104–107. This blue 6558 pin occupies the open transverse hole in the 87082 swivel. The axial test spans this opening."
+  },
+  {
+    "model": "color-sorter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [340, 341],
+    "reason": "Color Sorter pp. 106–109, steps 104–107. This blue 6558 pin occupies the open transverse hole in the 87082 swivel. The axial test spans this opening."
   }
 ]

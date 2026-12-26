@@ -200,7 +200,7 @@ def main():
         if len({(p, *pos, *matrix) for p, _, pos, matrix in scene}) != len(scene):
             raise ValueError((key, "duplicate placement"))
         ns, seats, hits = check_samples(scene)
-        if seats != {"gyro-boy": 8, "color-sorter": 6}.get(key, 0):
+        if seats != {"gyro-boy": 8, "color-sorter": 10}.get(key, 0):
             raise ValueError((key, "check stop bush seating", seats))
         if hits:
             failures[key] = hits
