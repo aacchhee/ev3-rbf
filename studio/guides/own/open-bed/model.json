@@ -18,6 +18,20 @@
   "dock",
   "slalom"
  ],
+ "use": [
+  [
+   "One large motor drives one rear wheel. The other rear wheel rolls freely. A medium motor turns the front wheels.",
+   "Én stor motor driver ett bakhjul. Det andre bakhjulet ruller fritt. En mellomstor motor svinger forhjulene.",
+   "Большой мотор вращает одно заднее колесо. Другое заднее колесо крутится свободно. Средний мотор поворачивает передние колёса.",
+   "Ein großer Motor treibt ein Hinterrad an. Das andere Hinterrad rollt frei. Ein mittlerer Motor lenkt die Vorderräder."
+  ],
+  [
+   "There are no steering stops. Start with the front wheels straight. Limit the program to 15° to each side. The motor must hold the angle.",
+   "Styringen har ingen stoppere. Start med forhjulene rett frem. Begrens programmet til 15° til hver side. Motoren må holde vinkelen.",
+   "У руля нет упоров. Начинайте с прямым положением передних колёс. Ограничьте поворот в программе до 15° в каждую сторону. Мотор должен удерживать угол.",
+   "Die Lenkung hat keine Anschläge. Starte mit geraden Vorderrädern. Begrenze das Programm auf 15° je Seite. Der Motor muss den Winkel halten."
+  ]
+ ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -31,10 +45,10 @@
   },
   {
    "text": [
-    "Fit white rails on the blue ends through holes 11 and 13 from the tail. Add black pins to holes 2 and 8, pointing out.",
-    "Fest hvite bjelker på de blå endene i hull 11 og 13 bakfra. Sett svarte pinner i hull 2 og 8 med endene ut.",
-    "Установите белые балки отверстиями 11 и 13 от кормы на синие концы. Вставьте наружу чёрные штифты в отверстия 2 и 8.",
-    "Setze die weißen Träger mit Loch 11 und 13 vom Heck auf die blauen Enden. Stecke schwarze Stifte nach außen in Loch 2 und 8."
+    "The end with the red hub is the tail. Count all holes from there. Press a white 15L rail onto the blue ends on each side with holes 11 and 13. Add black pins to holes 2 and 8, pointing out.",
+    "Enden med det røde navet er bakenden. Tell alle hull derfra. Trykk en hvit 15L-bjelke på de blå endene på hver side med hull 11 og 13. Sett svarte pinner i hull 2 og 8 med endene ut.",
+    "Конец с красной ступицей — это зад машины. Все отверстия считайте от него. Наденьте с каждой стороны белую балку 15L отверстиями 11 и 13 на синие концы. Вставьте наружу чёрные штифты в отверстия 2 и 8.",
+    "Das Ende mit der roten Nabe ist das Heck. Zähle alle Löcher von dort. Drücke auf jeder Seite einen weißen 15L-Träger mit Loch 11 und 13 auf die blauen Enden. Stecke schwarze Stifte nach außen in Loch 2 und 8."
    ],
    "parts": "32278-15:2 2780-0:4",
    "detail": true
@@ -51,32 +65,32 @@
   },
   {
    "text": [
-    "Right side, seen from the tail: from outside, push a 9L axle through the centre holes of both rails. Slip a yellow half bush onto its inner tip. Then push the axle to the middle of the red hub. Do the same on the left side with a 7L axle, but this one must not reach the hub. On both sides 4.5L stick out of the outer rail. Push both half bushes against the inner rails.",
-    "Høyre side, sett bakfra: Skyv en 9L-aksel utenfra gjennom midthullene i begge bjelkene. Sett en gul halvbøssing på den indre enden. Skyv så akselen til midten av det røde navet. Gjør det samme på venstre side med en 7L-aksel, men den skal ikke nå navet. På begge sider stikker 4,5L ut av den ytre bjelken. Skyv begge halvbøssingene inn mot de indre bjelkene.",
-    "Правая сторона, если смотреть сзади: вставьте снаружи ось 9L в средние отверстия обеих балок. На её внутренний конец наденьте жёлтую полувтулку. Затем введите ось до середины красной ступицы. Слева сделайте то же с осью 7L, но она не должна доставать до ступицы. С обеих сторон из внешней балки торчит 4,5L. Прижмите обе полувтулки к внутренним балкам.",
-    "Rechte Seite, von hinten gesehen: Schiebe eine 9L-Achse von außen durch die Mittellöcher beider Träger. Stecke eine gelbe Halbbuchse auf ihre innere Spitze. Schiebe die Achse dann bis zur Mitte der roten Nabe. Mache das Gleiche auf der linken Seite mit einer 7L-Achse, aber sie darf die Nabe nicht erreichen. Auf beiden Seiten ragen 4,5L aus dem äußeren Träger. Schiebe beide Halbbuchsen an die inneren Träger."
+    "Right side, seen from the tail: from outside, push a 10L axle through the centre holes of both rails. Slip a yellow half bush onto its inner tip. Then push the axle to the middle of the red hub. Do the same on the left side with an 8L axle, but this one must not reach the hub. On both sides 5.5L stick out of the outer rail. Push both half bushes against the inner rails.",
+    "Høyre side, sett bakfra: Skyv en 10L-aksel utenfra gjennom midthullene i begge bjelkene. Sett en gul halvbøssing på den indre enden. Skyv så akselen til midten av det røde navet. Gjør det samme på venstre side med en 8L-aksel, men den skal ikke nå navet. På begge sider stikker 5,5L ut av den ytre bjelken. Skyv begge halvbøssingene inn mot de indre bjelkene.",
+    "Правая сторона, если смотреть сзади: вставьте снаружи ось 10L в средние отверстия обеих балок. На её внутренний конец наденьте жёлтую полувтулку. Затем введите ось до середины красной ступицы. Слева сделайте то же с осью 8L, но она не должна доставать до ступицы. С обеих сторон из внешней балки торчит 5,5L. Прижмите обе полувтулки к внутренним балкам.",
+    "Rechte Seite, von hinten gesehen: Schiebe eine 10L-Achse von außen durch die Mittellöcher beider Träger. Stecke eine gelbe Halbbuchse auf ihre innere Spitze. Schiebe die Achse dann bis zur Mitte der roten Nabe. Mache das Gleiche auf der linken Seite mit einer 8L-Achse, aber sie darf die Nabe nicht erreichen. Auf beiden Seiten ragen 5,5L aus dem äußeren Träger. Schiebe beide Halbbuchsen an die inneren Träger."
    ],
-   "parts": "60485-71:1 44294-71:1 32123b-14:2",
+   "parts": "3737-0:1 3707-0:1 32123b-14:2",
    "detail": true
   },
   {
    "text": [
-    "On each outer end slide on a yellow half bush and two grey bushes, up to the outer rail. 2L stay free for the wheel. Turn the 7L axle by hand. It must spin without turning the motor.",
-    "Skyv en gul halvbøssing og to grå bøssinger på hver ytterende, inn til den ytre bjelken. 2L skal være fri til hjulet. Drei 7L-akselen for hånd. Den skal gå rundt uten å dra med seg motoren.",
-    "На каждый наружный конец наденьте жёлтую полувтулку и две серые втулки до внешней балки. Для колеса остаётся 2L. Поверните ось 7L рукой. Она должна вращаться отдельно от мотора.",
-    "Schiebe auf jedes äußere Ende eine gelbe Halbbuchse und zwei graue Buchsen bis an den äußeren Träger. 2L bleiben für das Rad frei. Drehe die 7L-Achse von Hand. Sie muss sich drehen, ohne den Motor mitzunehmen."
+    "On each outer end slide on a yellow half bush and two grey bushes, up to the outer rail. 3L stay free for the wheel and its stop. Turn the 8L axle by hand. It must spin without turning the motor.",
+    "Skyv en gul halvbøssing og to grå bøssinger på hver ytterende, inn til den ytre bjelken. 3L skal være fri til hjulet og stopperen. Drei 8L-akselen for hånd. Den skal gå rundt uten å dra med seg motoren.",
+    "На каждый наружный конец наденьте жёлтую полувтулку и две серые втулки до внешней балки. Для колеса и упора остаётся 3L. Поверните ось 8L рукой. Она должна вращаться отдельно от мотора.",
+    "Schiebe auf jedes äußere Ende eine gelbe Halbbuchse und zwei graue Buchsen bis an den äußeren Träger. 3L bleiben für das Rad und seinen Anschlag frei. Drehe die 8L-Achse von Hand. Sie muss sich drehen, ohne den Motor mitzunehmen."
    ],
    "parts": "32123b-14:2 3713-71:4",
    "detail": true
   },
   {
    "text": [
-    "Prepare four loose 7L posts. Put a black pin in each end, both facing inward. The drawing shows where the posts will go. Set them aside until step 8.",
-    "Gjør klar fire løse 7L-stolper. Sett en svart pinne i hver ende, begge vendt innover. Bildet viser hvor stolpene skal stå. Legg dem til side til trinn 8.",
-    "Подготовьте четыре отдельные стойки 7L. Вставьте по чёрному штифту в оба конца, направив их внутрь. На рисунке показано будущее положение стоек. Отложите их до шага 8.",
-    "Bereite vier lose 7L-Stützen vor. Stecke in jedes Ende einen schwarzen Stift. Beide zeigen nach innen. Das Bild zeigt die spätere Lage. Lege die Stützen bis Schritt 8 beiseite."
+    "Prepare the supports of the bed. Put a black pin into each end hole of two loose 7L posts, both facing inward. Put black pins into the four corner holes of two loose frames, all facing inward. The drawing shows where they will go. Set them aside until step 8.",
+    "Gjør klar støttene til planet. Sett en svart pinne i hvert endehull på to løse 7L-stolper, begge vendt innover. Sett svarte pinner i de fire hjørnehullene på to løse rammer, alle vendt innover. Bildet viser hvor de skal stå. Legg dem til side til trinn 8.",
+    "Подготовьте опоры кузова. Возьмите две стойки 7L и вставьте в крайние отверстия по чёрному штифту, концами внутрь. Возьмите две рамы и вставьте чёрные штифты в четыре угловых отверстия, тоже концами внутрь. На рисунке показано их будущее место. Отложите их до шага 8.",
+    "Bereite die Stützen der Ladefläche vor. Stecke in jedes Endloch von zwei losen 7L-Stützen einen schwarzen Stift, beide nach innen. Stecke schwarze Stifte in die vier Ecklöcher von zwei losen Rahmen, alle nach innen. Das Bild zeigt die spätere Lage. Lege die Teile bis Schritt 8 beiseite."
    ],
-   "parts": "2780-0:8 32524-71:4",
+   "parts": "32524-71:2 64179-71:2 2780-0:12",
    "detail": true
   },
   {
@@ -91,10 +105,10 @@
   },
   {
    "text": [
-    "Attach a 13L rail to each bed edge at holes 3, 5, 9 and 11. Hold the bed level above the base. From outside, press both pins of each post into matching holes 4 or 12 of the upper and lower rails, counting from the tail.",
-    "Fest en 13L-bjelke på hver side av planet i hull 3, 5, 9 og 11. Hold planet vannrett over understellet. Tell bakfra og trykk begge pinnene på hver stolpe inn utenfra i hull 4 eller 12 i øvre og nedre bjelke.",
-    "Закрепите балки 13L по краям кузова через отверстия 3, 5, 9 и 11. Держите кузов ровно над рамой. Снаружи нажмите на каждую стойку, совместив оба штифта с отверстиями 4 или 12 верхней и нижней балок. Считайте от заднего края.",
-    "Befestige an jeder Ladekante einen 13L-Träger über Loch 3, 5, 9 und 11. Halte die Ladefläche waagerecht über dem Rahmen. Drücke die Stützen von außen an. Beide Stifte greifen oben und unten in Loch 4 oder 12, vom Heck gezählt."
+    "Attach a 13L rail to each bed edge at holes 3, 5, 9 and 11. Hold the bed level above the base. Count from the tail and press the supports on from outside: each 7L post into hole 4 of the upper and the lower rail, each upright frame into holes 8 and 12 of both rails. Push the bed forward and back by hand. It must stay firm. The bushes on the axles must not rub on the frames.",
+    "Fest en 13L-bjelke på hver side av planet i hull 3, 5, 9 og 11. Hold planet vannrett over understellet. Tell bakfra og trykk støttene på utenfra: hver 7L-stolpe i hull 4 i øvre og nedre bjelke, hver stående ramme i hull 8 og 12 i begge bjelkene. Skyv planet frem og tilbake for hånd. Det skal stå støtt. Bøssingene på akslene må ikke skrape mot rammene.",
+    "Закрепите балки 13L по краям кузова через отверстия 3, 5, 9 и 11. Держите кузов ровно над шасси. Считайте сзади и наденьте опоры снаружи: каждую стойку 7L — в отверстие 4 верхней и нижней балок, каждую вертикальную раму — в отверстия 8 и 12 обеих балок. Покачайте кузов рукой вперёд и назад. Он должен стоять прочно. Втулки на осях не должны тереться о рамы.",
+    "Befestige an jeder Ladekante einen 13L-Träger über Loch 3, 5, 9 und 11. Halte die Ladefläche waagerecht über dem Fahrgestell. Zähle vom Heck und drücke die Stützen von außen an: jede 7L-Stütze in Loch 4 des oberen und unteren Trägers, jeden stehenden Rahmen in Loch 8 und 12 beider Träger. Drücke die Ladefläche von Hand vor und zurück. Sie muss fest stehen. Die Buchsen auf den Achsen dürfen nicht an den Rahmen schleifen."
    ],
    "parts": "41239-71:2",
    "detail": true
@@ -151,12 +165,12 @@
   },
   {
    "text": [
-    "Bridge each blue pair with a black cross block. Its round hole faces the wheel. Below the rear bar, align the 2L cross hole with the centre and pin the next hole.",
-    "Forbind hvert blått par med en svart krysskloss. Rundhullet peker mot hjulet. Under bakre bjelke plasserer du krysshullet i 2L-bjelken midt på. Fest nabohullet med en pinne.",
-    "Соедините синие пары чёрными блоками. Круглое отверстие смотрит к колесу. Под задней балкой совместите крестовое отверстие рычага 2L с центром и закрепите соседнее штифтом.",
-    "Verbinde die blauen Paare mit schwarzen Kreuzblöcken. Die runden Löcher zeigen zu den Rädern. Richte unter dem hinteren Balken das Kreuzloch des 2L-Hebels mittig aus. Verstifte das Nachbarloch."
+    "Bridge each blue pair with a black cross block. Its round hole faces the wheel. Hold the cross hole of the black 2L lever under the middle hole of the rear bar. The lever points right, seen from the tail. Push a black pin through its round hole up into the bar. Left of the middle push black pins up into the first and the third hole of the rear bar and into the second hole of the front bar. Press a black T beam onto these three pins from below. It ties both bars together, so the front wheels follow the motor.",
+    "Forbind hvert blått par med en svart krysskloss. Rundhullet peker mot hjulet. Hold krysshullet i den svarte 2L-armen under midthullet i den bakre bjelken. Armen peker mot høyre, sett bakfra. Skyv en svart pinne gjennom rundhullet i armen og opp i bjelken. Til venstre for midten skyver du svarte pinner opp i det første og det tredje hullet i den bakre bjelken og i det andre hullet i den fremre. Trykk en svart T-bjelke på disse tre pinnene nedenfra. Den holder bjelkene sammen, så forhjulene følger motoren.",
+    "Соедините синие пары чёрными блоками. Круглое отверстие смотрит к колесу. Держите чёрный рычаг 2L крестовым отверстием под средним отверстием задней балки. Рычаг направлен вправо, если смотреть сзади. Через его круглое отверстие вставьте снизу в балку чёрный штифт. Слева от середины вставьте снизу чёрные штифты в первое и третье отверстия задней балки и во второе отверстие передней. Наденьте снизу на эти три штифта чёрную Т-образную балку. Она связывает обе балки, и передние колёса поворачиваются вместе с мотором.",
+    "Verbinde die blauen Paare mit schwarzen Kreuzblöcken. Die runden Löcher zeigen zu den Rädern. Halte das Kreuzloch des schwarzen 2L-Hebels unter das Mittelloch des hinteren Balkens. Der Hebel zeigt nach rechts, von hinten gesehen. Stecke einen schwarzen Stift durch sein rundes Loch von unten in den Balken. Stecke links von der Mitte schwarze Stifte von unten in das erste und dritte Loch des hinteren Balkens und in das zweite Loch des vorderen. Drücke einen schwarzen T-Balken von unten auf diese drei Stifte. Er verbindet beide Balken, damit die Vorderräder dem Motor folgen."
    ],
-   "parts": "32184-0:2 60483-0:1 2780-0:1",
+   "parts": "32184-0:2 60483-0:1 2780-0:4 60484-0:1",
    "detail": true
   },
   {
@@ -201,12 +215,12 @@
   },
   {
    "text": [
-    "Pull the tyres onto the rims. Slide each wheel on, deep side out, until it touches the bushes. Push a yellow half bush onto each front axle end, in the deep side of the wheel. Set the front wheels straight ahead. Only one rear wheel turns the motor, so the truck may pull to one side. Correct that with the steering. Carry the truck by the lower rails. The front bars hang only on the steering axle.",
-    "Sett dekkene på felgene. Skyv hvert hjul på med den dype siden ut, til det ligger mot bøssingene. Skyv en gul halvbøssing på hver ende av forakslene, inne i den dype siden av hjulet. Still forhjulene rett frem. Bare ett bakhjul drives av motoren, så bilen kan dra til én side. Rett det opp med styringen. Bær bilen i de nedre bjelkene. Bjelkene foran henger bare i styreakselen.",
-    "Наденьте шины на диски. Наденьте каждое колесо глубокой стороной наружу до втулок. На концы передних осей, в углубление колёс, наденьте жёлтые полувтулки. Поставьте передние колёса прямо. Мотор вращает только одно заднее колесо, поэтому грузовик может тянуть в сторону. Исправляйте это рулём. Переносите грузовик за нижние балки. Передние балки держатся только на рулевой оси.",
-    "Ziehe die Reifen auf die Felgen. Schiebe jedes Rad mit der tiefen Seite nach außen auf, bis es an den Buchsen liegt. Stecke auf jedes Ende der Vorderachsen eine gelbe Halbbuchse, in die tiefe Seite des Rads. Stelle die Vorderräder gerade. Der Motor treibt nur ein Hinterrad an, deshalb kann der Lkw zu einer Seite ziehen. Gleiche das mit der Lenkung aus. Trage den Lkw an den unteren Trägern. Die vorderen Balken hängen nur an der Lenkachse."
+    "Pull the tyres onto the rims. Slide each wheel on, deep side out, until it touches the bushes. Lock each wheel in its deep side: a grey bush goes on each rear axle, a yellow half bush on each front axle. Turn the front bars by hand until the wheels point straight ahead. The motor turns only one rear wheel, so the truck may pull to one side. Correct that with the steering. Carry the truck by the lower rails. The front bars hang only on the steering axle. Lift the truck once and check that they stay on.",
+    "Sett dekkene på felgene. Skyv hvert hjul på med den dype siden ut, til det ligger mot bøssingene. Lås hvert hjul i den dype siden: en grå bøssing på hver bakaksel, en gul halvbøssing på hver foraksel. Drei bjelkene foran for hånd til hjulene peker rett frem. Motoren driver bare ett bakhjul, så bilen kan dra til én side. Rett det opp med styringen. Bær bilen i de nedre bjelkene. Bjelkene foran henger bare i styreakselen. Løft bilen én gang og sjekk at de sitter.",
+    "Наденьте шины на диски. Наденьте каждое колесо глубокой стороной наружу до втулок. Закрепите каждое колесо в его углублении: на задние оси наденьте серые втулки, на передние — жёлтые полувтулки. Поверните передние балки рукой, чтобы колёса смотрели прямо. Мотор вращает только одно заднее колесо, поэтому грузовик может тянуть в сторону. Исправляйте это рулём. Переносите грузовик за нижние балки. Передние балки держатся только на рулевой оси. Один раз поднимите грузовик и проверьте, что они не сползают.",
+    "Ziehe die Reifen auf die Felgen. Schiebe jedes Rad mit der tiefen Seite nach außen auf, bis es an den Buchsen liegt. Sichere jedes Rad in seiner tiefen Seite: eine graue Buchse auf jede Hinterachse, eine gelbe Halbbuchse auf jede Vorderachse. Drehe die vorderen Balken von Hand, bis die Räder geradeaus zeigen. Der Motor treibt nur ein Hinterrad an, deshalb kann der Lkw zu einer Seite ziehen. Gleiche das mit der Lenkung aus. Trage den Lkw an den unteren Trägern. Die vorderen Balken hängen nur an der Lenkachse. Hebe den Lkw einmal an und prüfe, ob sie halten."
    ],
-   "parts": "56908-71:4 41897-0:4 32123b-14:2",
+   "parts": "56908-71:4 41897-0:4 3713-71:2 32123b-14:2",
    "detail": true
   }
  ]

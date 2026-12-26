@@ -17,164 +17,189 @@
   "knock",
   "sleep"
  ],
+ "use": [
+  [
+   "A door with three windows. You move it by hand. When it closes, it presses a touch sensor on port 1. The program can tell if the door is open or closed. There is no motor.",
+   "En dør med tre vinduer. Du beveger den for hånd. Når den lukkes, trykker den på en trykksensor på port 1. Programmet kan se om døren er åpen eller lukket. Det er ingen motor.",
+   "Дверь с тремя окнами. Вы двигаете её рукой. Закрываясь, она нажимает датчик касания в порту 1. Программа может узнать, открыта дверь или закрыта. Мотора нет.",
+   "Eine Tür mit drei Fenstern. Du bewegst sie von Hand. Beim Schließen drückt sie einen Berührungssensor an Anschluss 1. Das Programm erkennt, ob die Tür offen oder zu ist. Es gibt keinen Motor."
+  ],
+  [
+   "Seen from the front, the hinge is on the left and the EV3 on the right. The drawings show the door 35° open.",
+   "Sett forfra er hengselen til venstre og EV3-klossen til høyre. Tegningene viser døren 35° åpen.",
+   "Если смотреть спереди, петля слева, а блок EV3 справа. На рисунках дверь открыта на 35°.",
+   "Von vorn gesehen ist das Scharnier links und der EV3 rechts. Die Zeichnungen zeigen die Tür 35° offen."
+  ]
+ ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
    "text": [
-    "Lay two grey frames flat, short ends touching. The right frame carries the hinge.",
-    "Legg to grå rammer flatt med kortsidene sammen. Høyre ramme bærer hengslet.",
-    "Положите две серые рамки встык короткими сторонами. Петля будет справа.",
-    "Lege zwei graue Rahmen mit den kurzen Seiten aneinander. Der rechte trägt das Scharnier."
+    "You need sets 45544 and 45560 and one 35 cm cable. The rechargeable battery and the cover for six AA cells both fit. Lay two grey 5 × 7 frames flat on the table, short sides together. This is the bottom of the door frame. The long side nearest you is the front.",
+    "Du trenger settene 45544 og 45560 og én kabel på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Legg to grå 5 × 7-rammer flatt på bordet med kortsidene mot hverandre. Dette er bunnen av dørkarmen. Langsiden nærmest deg er forsiden.",
+    "Нужны наборы 45544 и 45560 и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Положите на стол две серые рамки 5 × 7 короткими сторонами друг к другу. Это низ дверной коробки. Ближняя к вам длинная сторона — передняя.",
+    "Du brauchst die Sets 45544 und 45560 und ein Kabel mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Lege zwei graue 5 × 7-Rahmen flach auf den Tisch, die kurzen Seiten aneinander. Das ist die Unterseite des Türrahmens. Die lange Seite vor dir ist vorn."
    ],
    "parts": "64179-71:2"
   },
   {
    "text": [
-    "Put black pins beside the seam at the rear. Bridge them with the 13L beam, leaving one extra hole at the left.",
-    "Sett svarte pinner bak ved skjøten. Fest en 13L-bjelke med ett ekstra hull til venstre.",
-    "Установите чёрные штифты сзади по сторонам стыка. Соедините балкой 13L с запасным отверстием слева.",
-    "Setze hinten neben der Fuge schwarze Stifte ein. Der 13L-Träger steht links um ein Loch über."
+    "Turn the frames so that you see the back. Push a black pin into each frame, in the hole nearest the joint. Press a grey 13L beam onto both pins. Count its holes from the left: use holes 6 and 9. The left end is level with the frames.",
+    "Snu rammene så du ser baksiden. Skyv en svart pinne inn i hver ramme, i hullet nærmest skjøten. Trykk en grå 13L-bjelke på begge pinnene. Tell hullene fra venstre: Bruk hull 6 og 9. Venstre ende er jevn med rammene.",
+    "Поверните рамки задней стороной к себе. В каждую рамку вставьте чёрный штифт в отверстие, ближайшее к стыку. Наденьте на оба штифта серую балку 13L. Считайте отверстия слева: используйте 6 и 9. Левый конец вровень с рамками.",
+    "Drehe die Rahmen so, dass du die Rückseite siehst. Stecke in jeden Rahmen einen schwarzen Stift, in das Loch neben der Fuge. Drücke einen grauen 13L-Balken auf beide Stifte. Zähle die Löcher von links: Nimm Loch 6 und 9. Das linke Ende ist bündig mit den Rahmen."
    ],
    "parts": "2780-0:2 41239-71:1",
    "detail": true
   },
   {
    "text": [
-    "Push four pins up from below. Centre the two long feet across the sill.",
-    "Trykk inn fire pinner nedenfra. Sentrer begge føttene på tvers av terskelen.",
-    "Вставьте снизу четыре штифта. Установите поперечные опоры по центру порога.",
-    "Stecke vier Stifte von unten ein. Zentriere die beiden Querfüße unter der Schwelle."
+    "Stay at the back. Push four long blue pins, long end first, through holes 2, 4, 11 and 13 of the beam into the frames. 1L sticks out. Press a white L beam onto each pair. The short arms point to the middle and the long arms point up.",
+    "Bli på baksiden. Skyv fire lange blå pinner, den lange enden først, gjennom hull 2, 4, 11 og 13 i bjelken og inn i rammene. 1L stikker ut. Trykk en hvit L-bjelke på hvert par. De korte armene peker mot midten og de lange armene opp.",
+    "Оставайтесь сзади. Вставьте четыре длинных синих штифта длинным концом вперёд через отверстия 2, 4, 11 и 13 балки в рамки. Снаружи остаётся 1L. На каждую пару наденьте белую угловую балку. Короткие плечи смотрят к середине, длинные — вверх.",
+    "Bleib auf der Rückseite. Schiebe vier lange blaue Stifte mit dem langen Ende voran durch Loch 2, 4, 11 und 13 des Balkens in die Rahmen. 1L steht heraus. Drücke auf jedes Paar einen weißen Winkelbalken. Die kurzen Arme zeigen zur Mitte, die langen nach oben."
    ],
-   "parts": "2780-0:4 41239-71:2",
+   "parts": "6558-1:4 32526-15:2",
    "detail": true
   },
   {
    "text": [
-    "Lay out two white posts. Overlap each end with a grey 7L strip, one hole beyond the white end.",
-    "Legg ut to hvite stolper. Legg en grå 7L-bjelke over hver ende med ett hull utenfor.",
-    "Положите две белые стойки. Накройте концы серыми балками 7L с выступом на одно отверстие.",
-    "Lege zwei weiße Pfosten aus. An jedem Ende steht ein grauer 7L-Träger um ein Loch über."
+    "Go to the front. On both L beams, count up from the corner hole. Push a black pin into the second and the fourth hole above it. Press a white 15L beam onto each pair from the front. It stands on the grey beam.",
+    "Gå til forsiden. Tell oppover fra hjørnehullet på begge L-bjelkene. Skyv en svart pinne inn i det andre og det fjerde hullet over det. Trykk en hvit 15L-bjelke på hvert par forfra. Den står på den grå bjelken.",
+    "Перейдите к передней стороне. На обеих угловых балках считайте вверх от углового отверстия. Вставьте чёрный штифт во второе и в четвёртое отверстие над ним. Спереди наденьте на каждую пару белую балку 15L. Она стоит на серой балке.",
+    "Gehe zur Vorderseite. Zähle an beiden Winkelbalken vom Eckloch nach oben. Stecke je einen schwarzen Stift in das zweite und das vierte Loch darüber. Drücke von vorn auf jedes Paar einen weißen 15L-Balken. Er steht auf dem grauen Balken."
    ],
-   "parts": "32278-15:2 32524-71:4"
-  },
-  {
-   "text": [
-    "Lock each overlap twice. Pass the long blue pins through the bottom extensions and rail into the frames.",
-    "Lås hvert overlapp med to pinner. Før lange blå pinner gjennom nedre ender og skinnen inn i rammene.",
-    "Скрепите каждое перекрытие двумя штифтами. Проведите синие штифты через нижние концы и балку в рамки.",
-    "Sichere jede Überlappung zweimal. Schiebe lange blaue Stifte durch die unteren Enden und den Steg in die Rahmen."
-   ],
-   "parts": "2780-0:8 6558-1:2",
+   "parts": "2780-0:4 32278-15:2",
    "detail": true
   },
   {
    "text": [
-    "Stand the EV3 with its screen facing you. Put two pins low on each side, one hole apart.",
-    "Reis EV3 med skjermen mot deg. Sett to pinner nederst på hver side i nabohull.",
-    "Поставьте EV3 экраном к себе. Вставьте по два штифта в соседние нижние отверстия с боков.",
-    "Stelle den EV3 mit dem Display zu dir. Setze unten beidseits zwei Stifte in benachbarte Löcher."
+    "Look from the front and tip the frame back. At the left end, push two black pins from below into the corner holes of the grey frame. Press a grey 13L beam onto them with holes 5 and 9. It is the first foot.",
+    "Se forfra og vipp karmen bakover. I venstre ende skyver du to svarte pinner nedenfra inn i hjørnehullene i den grå rammen. Trykk en grå 13L-bjelke på dem med hull 5 og 9. Den er den første foten.",
+    "Смотрите спереди и наклоните коробку назад. На левом конце вставьте снизу два чёрных штифта в угловые отверстия серой рамки. Наденьте на них серую балку 13L отверстиями 5 и 9. Это первая опора.",
+    "Schau von vorn und kippe den Rahmen nach hinten. Stecke am linken Ende von unten zwei schwarze Stifte in die Ecklöcher des grauen Rahmens. Drücke einen grauen 13L-Balken mit Loch 5 und 9 darauf. Das ist der erste Fuß."
    ],
-   "parts": "95646c01-15:1 2780-0:4",
+   "parts": "2780-0:2 41239-71:1",
    "detail": true
   },
   {
    "text": [
-    "Fit both bent legs with their toes towards you. Align the feet with the sill supports.",
-    "Fest begge vinkelbeina med tærne mot deg. Rett inn føttene etter støttene under terskelen.",
-    "Наденьте изогнутые ножки носками к себе. Выровняйте их с опорами порога.",
-    "Setze die Winkelbeine mit den Spitzen zu dir auf. Richte sie an den Schwellenfüßen aus."
+    "Build this part on the table. Push black pins into holes 3 and 5 of a grey 13L beam. Press the long arm of a red L beam onto them. The cross hole at its end must sit over hole 6. The short arm points up.",
+    "Bygg denne delen på bordet. Skyv svarte pinner inn i hull 3 og 5 i en grå 13L-bjelke. Trykk den lange armen på en rød L-bjelke på dem. Krysshullet i enden skal sitte over hull 6. Den korte armen peker opp.",
+    "Соберите этот узел на столе. Вставьте чёрные штифты в отверстия 3 и 5 серой балки 13L. Наденьте на них длинное плечо красной угловой балки. Крестовое отверстие на её конце должно быть напротив отверстия 6. Короткое плечо смотрит вверх.",
+    "Baue dieses Teil auf dem Tisch. Stecke schwarze Stifte in Loch 3 und 5 eines grauen 13L-Balkens. Drücke den langen Arm eines roten Winkelbalkens darauf. Das Kreuzloch am Ende muss über Loch 6 sitzen. Der kurze Arm zeigt nach oben."
    ],
-   "parts": "32009-15:2",
+   "parts": "41239-71:1 2780-0:2 32140-4:1",
    "detail": true
   },
   {
    "text": [
-    "Fit the cross blocks to the leg on blue axle pins. At the rear, join the inner leg to the left post with two short black bars. Use blue pins through three layers.",
-    "Fest kryssblokkene på blå akselpinner. Fest det innerste beinet til venstre stolpe bak med to svarte bjelker. Bruk blå pinner gjennom tre lag.",
-    "Установите соединители на синие полуоси. Сзади соедините внутреннюю ножку с левой стойкой двумя чёрными балками. Синие штифты проходят три слоя.",
-    "Stecke die Kreuzverbinder auf blaue Achsstifte. Verbinde hinten das innere Bein und den linken Pfosten mit zwei kurzen schwarzen Trägern. Blau geht durch drei Lagen."
+    "From behind, push a black pin into hole 7 of both white posts, counted from below. Press the grey beam onto them with holes 2 and 13, the red beam behind. Push a grey 5L axle from behind through the cross hole. At the front, slide on two grey blocks, round holes up, and a grey bush.",
+    "Skyv en svart pinne bakfra inn i hull 7 i begge de hvite stolpene, telt nedenfra. Trykk den grå bjelken på dem med hull 2 og 13, med den røde bjelken bak. Skyv en grå 5L-aksel bakfra gjennom krysshullet. Foran skyver du på to grå klosser med de runde hullene opp og en grå bøssing.",
+    "Сзади вставьте чёрный штифт в отверстие 7 обеих белых стоек, считая снизу. Наденьте на них серую балку отверстиями 2 и 13, красная балка сзади. Сзади вставьте серую ось 5L в крестовое отверстие. Спереди наденьте два серых блока круглыми отверстиями вверх и серую втулку.",
+    "Stecke von hinten je einen schwarzen Stift in Loch 7 beider weißen Pfosten, von unten gezählt. Drücke den grauen Balken mit Loch 2 und 13 darauf, der rote Balken ist hinten. Schiebe von hinten eine graue 5L-Achse durch das Kreuzloch. Schiebe vorn zwei graue Blöcke mit den runden Löchern nach oben und eine graue Buchse auf."
    ],
-   "parts": "43093-1:2 6536-71:2 2780-0:2 6558-1:2 32523-0:2",
+   "parts": "2780-0:2 32073-71:1 6536-71:2 3713-71:1",
    "detail": true
   },
   {
    "text": [
-    "Pin the sensor arm to the left post. Pass a 5L shaft through the far end, with one bush behind.",
-    "Fest sensorarmen til venstre stolpe. Før en 5L-aksel gjennom den frie enden med en bøssing bak.",
-    "Закрепите кронштейн на левой стойке. На свободном конце пропустите ось 5L со втулкой сзади.",
-    "Stecke den Sensorarm links an. Führe eine 5L-Achse durch das freie Ende und sichere sie hinten mit einer Buchse."
-   ],
-   "parts": "2780-0:2 32526-71:1 32073-71:1 3713-71:1",
-   "detail": true
-  },
-  {
-   "text": [
-    "Slide two cross blocks on with round holes up. Add the front bush.",
-    "Skyv på to kryssblokker med runde hull øverst. Sett på den fremre bøssingen.",
-    "Наденьте два соединителя круглыми отверстиями вверх. Добавьте переднюю втулку.",
-    "Schiebe zwei Kreuzverbinder mit den runden Löchern nach oben auf. Setze vorne die Buchse ein."
-   ],
-   "parts": "6536-71:2 3713-71:1",
-   "detail": true
-  },
-  {
-   "text": [
-    "Seat the blue axle end in the sensor cross and black pin in the front hole. Face the red button towards the leaf.",
-    "Sett den blå akselenden i krysset og svart pinne i fremste hull. Vend den røde knappen mot dørbladet.",
-    "Синий конец оси вставьте в крест датчика, чёрный штифт в переднее отверстие. Кнопку направьте к створке.",
-    "Setze das blaue Achsende ins Sensorkreuz und den schwarzen Stift ins vordere Loch. Der rote Taster zeigt zum Türblatt."
+    "Look from the front. Push a blue axle pin, round end first, into the rear block from the left. Push a black pin into the front block. Press the touch sensor onto both. The red button points to the front. Plug the 35 cm cable into the back of the sensor.",
+    "Se forfra. Skyv en blå akselpinne, den runde enden først, inn i den bakre klossen fra venstre. Skyv en svart pinne inn i den fremre klossen. Trykk trykksensoren på begge. Den røde knappen peker fremover. Sett kabelen på 35 cm bak i sensoren.",
+    "Смотрите спереди. Слева вставьте в задний блок синий осевой штифт круглым концом вперёд. В передний блок вставьте чёрный штифт. Наденьте на оба датчик касания. Красная кнопка смотрит вперёд. Вставьте кабель 35 см в датчик сзади.",
+    "Schau von vorn. Stecke von links einen blauen Achsstift mit dem runden Ende voran in den hinteren Block. Stecke einen schwarzen Stift in den vorderen Block. Drücke den Berührungssensor auf beide. Der rote Taster zeigt nach vorn. Stecke das 35-cm-Kabel hinten in den Sensor."
    ],
    "parts": "43093-1:1 2780-0:1 95648-15:1",
    "detail": true
   },
   {
    "text": [
-    "Build the leaf separately. Stack three open frames with their long sides horizontal.",
-    "Bygg dørbladet separat. Legg tre åpne rammer over hverandre med langsidene vannrett.",
-    "Отдельно соберите створку. Расположите три открытые рамки длинными сторонами горизонтально.",
-    "Baue das Türblatt separat. Lege drei offene Rahmen mit den langen Seiten waagerecht übereinander."
+    "Look from the front. At the right end, push black pins into the first and the third side hole of the frame. Press a grey 5 × 7 frame upright onto them with the two inner holes of its long side. Underneath are three holes in a row. Push black pins into the two outer ones and press on a grey 13L foot with holes 5 and 9.",
+    "Se forfra. I høyre ende skyver du svarte pinner inn i det første og det tredje sidehullet i rammen. Trykk en grå 5 × 7-ramme på høykant på dem med de to indre hullene i langsiden. På undersiden er det tre hull på rad. Skyv svarte pinner inn i de to ytterste, og trykk på en grå 13L-fot med hull 5 og 9.",
+    "Смотрите спереди. На правом конце вставьте чёрные штифты в первое и третье боковые отверстия рамки. Наденьте на них вертикально серую рамку 5 × 7 двумя внутренними отверстиями длинной стороны. Снизу у неё три отверстия в ряд. В два крайних вставьте чёрные штифты и наденьте серую балку-опору 13L отверстиями 5 и 9.",
+    "Schau von vorn. Stecke am rechten Ende schwarze Stifte in das erste und das dritte seitliche Loch des Rahmens. Drücke einen grauen 5 × 7-Rahmen hochkant mit den zwei inneren Löchern der langen Seite darauf. Unten sind drei Löcher in einer Reihe. Stecke schwarze Stifte in die zwei äußeren und drücke einen grauen 13L-Fuß mit Loch 5 und 9 an."
    ],
-   "parts": "64179-71:3",
+   "parts": "2780-0:4 64179-71:1 41239-71:1",
    "detail": true
   },
   {
    "text": [
-    "Pin two white stiles across the frame corners. Leave the left corner above the middle opening for the handle.",
-    "Fest to hvite stolper over hjørnene. La venstre hjørne over midtåpningen stå ledig til håndtaket.",
-    "Соедините углы двумя белыми стойками. Оставьте левый угол над средним проёмом для ручки.",
-    "Verbinde die Ecken mit zwei weißen Leisten. Lass die linke Ecke über dem mittleren Fenster für den Griff frei."
+    "Put the battery into the EV3 first. Push black pins into the two top corner holes of the upright frame. Press the EV3 onto them from the right, screen up. Ports 1–4 point to the front. Hold the EV3 until the next step.",
+    "Sett batteriet i EV3-klossen først. Skyv svarte pinner inn i de to øverste hjørnehullene i den stående rammen. Trykk EV3-klossen på dem fra høyre med skjermen opp. Portene 1–4 peker fremover. Hold klossen til neste trinn.",
+    "Сначала вставьте батарею в блок EV3. Вставьте чёрные штифты в два верхних угловых отверстия стоящей рамки. Справа наденьте на них блок EV3 экраном вверх. Порты 1–4 смотрят вперёд. Держите блок до следующего шага.",
+    "Setze zuerst die Batterien oder den Akku in den EV3 ein. Stecke schwarze Stifte in die zwei oberen Ecklöcher des stehenden Rahmens. Drücke den EV3 von rechts darauf, das Display oben. Die Anschlüsse 1–4 zeigen nach vorn. Halte den EV3 bis zum nächsten Schritt."
    ],
-   "parts": "2780-0:11 32278-15:2",
+   "parts": "2780-0:2 95646c01-15:1",
    "detail": true
   },
   {
    "text": [
-    "Fit the handle shaft. A yellow half bush behind the leaf meets the button. Fit a full and half bush in front.",
-    "Sett i håndtaksakselen. En gul halv bøssing bak møter knappen. Sett en hel og en halv bøssing foran.",
-    "Вставьте ось ручки. Сзади жёлтая полувтулка касается кнопки. Спереди поставьте втулку и полувтулку.",
-    "Setze die Griffachse ein. Hinten trifft eine gelbe Halbbuchse auf den Taster. Vorne sitzen eine ganze und eine halbe Buchse."
+    "Build the same frame and foot for the right side of the EV3. The side of the EV3 has two rows of three holes. Push a black pin into the middle hole of each row and press the frame on with its top corner holes. Lead the cable from the sensor around the back of the white post, over the edge of the EV3 and into port 1. Keep it away from the door.",
+    "Bygg samme ramme og fot til høyre side av EV3-klossen. På siden av klossen er det to rader med tre hull. Skyv en svart pinne inn i midthullet i hver rad, og trykk på rammen med de øverste hjørnehullene. Før kabelen fra sensoren bak den hvite stolpen, over kanten av klossen og inn i port 1. Hold den unna døren.",
+    "Соберите такую же рамку с опорой для правой стороны блока EV3. Сбоку у блока два ряда по три отверстия. Вставьте чёрный штифт в среднее отверстие каждого ряда и наденьте рамку верхними угловыми отверстиями. Проведите кабель от датчика позади белой стойки, через край блока, в порт 1. Он не должен мешать двери.",
+    "Baue den gleichen Rahmen mit Fuß für die rechte Seite des EV3. Der EV3 hat an der Seite zwei Reihen mit drei Löchern. Stecke je einen schwarzen Stift in das mittlere Loch und drücke den Rahmen mit den oberen Ecklöchern an. Führe das Kabel vom Sensor hinter dem weißen Pfosten und über die Kante des EV3 in Anschluss 1. Halte es von der Tür fern."
    ],
-   "parts": "3705-0:1 32123-14:2 3713-71:1",
+   "parts": "2780-0:4 64179-71:1 41239-71:1",
    "detail": true
   },
   {
    "text": [
-    "Seat the lower smooth hinge pin in the second vertical bore from the right. Match the top pin on the same axis.",
-    "Sett den glatte nedre hengselpinnen i andre loddrette hull fra høyre. Sett den øvre på samme akse.",
-    "Вставьте нижний гладкий штифт во второе вертикальное отверстие справа. Верхний установите на той же оси.",
-    "Setze den unteren glatten Stift ins zweite senkrechte Loch von rechts. Richte den oberen auf derselben Achse aus."
+    "Build the door on the table. Lay three grey 5 × 7 frames in a row, long sides together. Push black pins into the corner holes from the front. Leave one hole empty on the right: the upper one of the middle frame. The drawing shows the finished place.",
+    "Bygg døren på bordet. Legg tre grå 5 × 7-rammer på rad med langsidene mot hverandre. Skyv svarte pinner inn i hjørnehullene forfra. La ett hull være tomt på høyre side: det øverste i den midterste rammen. Tegningen viser den ferdige plassen.",
+    "Соберите дверь на столе. Положите три серые рамки 5 × 7 в ряд длинными сторонами друг к другу. Спереди вставьте чёрные штифты в угловые отверстия. Справа оставьте пустым одно отверстие: верхнее у средней рамки. На рисунке показано готовое место.",
+    "Baue die Tür auf dem Tisch. Lege drei graue 5 × 7-Rahmen in eine Reihe, die langen Seiten aneinander. Stecke von vorn schwarze Stifte in die Ecklöcher. Lass rechts ein Loch frei: das obere des mittleren Rahmens. Die Zeichnung zeigt den fertigen Platz."
+   ],
+   "parts": "64179-71:3 2780-0:11",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a white 15L beam onto the pins on each side. The three windows stay open.",
+    "Trykk en hvit 15L-bjelke på pinnene på hver side. De tre vinduene er åpne.",
+    "Наденьте с каждой стороны на штифты белую балку 15L. Три окна остаются открытыми.",
+    "Drücke auf jeder Seite einen weißen 15L-Balken auf die Stifte. Die drei Fenster bleiben offen."
+   ],
+   "parts": "32278-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push a grey 5L axle through the empty hole. At the back, slide on a yellow half bush, tight against the frame and level with the axle end. It will press the button. At the front, push on two grey bushes. They are the handle.",
+    "Skyv en grå 5L-aksel gjennom det tomme hullet. Bak skyver du på en gul halvbøssing, tett mot rammen og jevn med akselenden. Den skal trykke på knappen. Foran skyver du på to grå bøssinger. De er håndtaket.",
+    "Вставьте серую ось 5L в пустое отверстие. Сзади наденьте жёлтую полувтулку вплотную к рамке и вровень с концом оси. Она будет нажимать кнопку. Спереди наденьте две серые втулки. Это ручка.",
+    "Schiebe eine graue 5L-Achse durch das leere Loch. Schiebe hinten eine gelbe Halbbuchse auf, dicht am Rahmen und bündig mit dem Achsende. Sie drückt später den Taster. Schiebe vorn zwei graue Buchsen auf. Sie sind der Griff."
+   ],
+   "parts": "32073-71:1 32123a-14:1 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Look from the front. Push a smooth grey pin upright into the left grey frame at the bottom: front row, second hole from the left that points up. Push another into the top of the door, into the first hole from the left. Lower the door onto the bottom pin, also with its first hole. It must turn freely.",
+    "Se forfra. Skyv en glatt grå pinne loddrett inn i den venstre grå rammen nederst: fremste rad, det andre hullet fra venstre som peker opp. Skyv en til ned i toppen av døren, i det første hullet fra venstre. Senk døren ned på den nederste pinnen, også med det første hullet. Den skal gå lett rundt.",
+    "Смотрите спереди. Вставьте гладкий серый штифт вертикально в нижнюю левую серую рамку: передний ряд, второе слева отверстие, которое смотрит вверх. Второй штифт вставьте сверху в дверь, в первое отверстие слева. Опустите дверь на нижний штифт, тоже первым отверстием. Она должна свободно поворачиваться.",
+    "Schau von vorn. Stecke einen glatten grauen Stift senkrecht in den linken grauen Rahmen unten: vordere Reihe, das zweite Loch von links, das nach oben zeigt. Stecke einen weiteren oben in die Tür, in das erste Loch von links. Senke die Tür auf den unteren Stift, ebenfalls mit dem ersten Loch. Sie muss sich leicht drehen."
    ],
    "parts": "3673-71:2",
    "detail": true
   },
   {
    "text": [
-    "Assemble the header like the sill with a 5L stop underneath, lower it over the hinge and fit both rear pins. The handle provides manual drive. Inspect gaps only, with power off.",
-    "Bygg overstykket som terskelen med en 5L-stopper under, senk det over hengslet og sett i bakpinnene. Håndtaket driver døren manuelt. Kontroller bare klaringen uten strøm.",
-    "Соберите верх как порог с упором 5L снизу, опустите на петлю и закрепите сзади. Привод ручной, за рукоятку. Без питания проверьте только зазоры.",
-    "Baue den Sturz wie die Schwelle mit 5L-Anschlag darunter, senke ihn über das Scharnier und stecke hinten beide Stifte ein. Der Griff dient als Handantrieb. Prüfe nur die Abstände, stromlos."
+    "Build the top on the table like the bottom: two grey frames, black pins and a 13L beam. Push four long blue pins from behind through holes 2, 4, 11 and 13. Lower the top onto the upper smooth pin and the two white posts.",
+    "Bygg toppen på bordet på samme måte som bunnen: to grå rammer, svarte pinner og en 13L-bjelke. Skyv fire lange blå pinner bakfra gjennom hull 2, 4, 11 og 13. Senk toppen ned på den øverste glatte pinnen og de to hvite stolpene.",
+    "Соберите верх на столе так же, как низ: две серые рамки, чёрные штифты и балка 13L. Сзади вставьте четыре длинных синих штифта через отверстия 2, 4, 11 и 13. Опустите верх на верхний гладкий штифт и две белые стойки.",
+    "Baue das Oberteil auf dem Tisch wie das Unterteil: zwei graue Rahmen, schwarze Stifte und ein 13L-Balken. Schiebe von hinten vier lange blaue Stifte durch Loch 2, 4, 11 und 13. Senke das Oberteil auf den oberen glatten Stift und die zwei weißen Pfosten."
    ],
-   "parts": "64179-71:2 2780-0:3 41239-71:1 32316-71:1 6558-1:2",
+   "parts": "64179-71:2 2780-0:2 41239-71:1 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "From behind, push black pins into holes 12 and 14 of both posts, counted from below. Press the last two white L beams onto the black and blue pins. Now the frame is stiff. Close the door by hand until the button clicks. The sensor is also the stop. Do not slam the door.",
+    "Skyv svarte pinner bakfra inn i hull 12 og 14 i begge stolpene, telt nedenfra. Trykk de to siste hvite L-bjelkene på de svarte og blå pinnene. Nå er karmen stiv. Lukk døren for hånd til knappen klikker. Sensoren er også dørstopperen. Ikke smell døren igjen.",
+    "Сзади вставьте чёрные штифты в отверстия 12 и 14 обеих стоек, считая снизу. Наденьте последние две белые угловые балки на чёрные и синие штифты. Теперь коробка жёсткая. Закройте дверь рукой до щелчка кнопки. Датчик служит и упором. Не хлопайте дверью.",
+    "Stecke von hinten schwarze Stifte in Loch 12 und 14 beider Pfosten, von unten gezählt. Drücke die letzten zwei weißen Winkelbalken auf die schwarzen und blauen Stifte. Jetzt ist der Rahmen steif. Schließe die Tür von Hand, bis der Taster klickt. Der Sensor ist auch der Anschlag. Schlage die Tür nicht zu."
+   ],
+   "parts": "2780-0:4 32526-15:2",
    "detail": true
   }
  ]

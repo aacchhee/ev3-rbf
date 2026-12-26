@@ -8,16 +8,17 @@
  },
  "optional": "",
  "summary": [
-  "A small robot that drives on bare rims through gears. Extra parts beyond the two sets: 2× 10928, 2× 3648, 2× 49130.",
-  "En liten robot som kjører på felger uten dekk, drevet gjennom tannhjul. Deler i tillegg til de to settene: 2× 10928, 2× 3648, 2× 49130.",
-  "Маленький робот едет на ободах без шин, колёса вращаются через шестерни. Детали сверх двух наборов: 2× 10928, 2× 3648, 2× 49130.",
-  "Ein kleiner Roboter, der über Zahnräder auf Felgen ohne Reifen fährt. Teile zusätzlich zu den beiden Sets: 2× 10928, 2× 3648, 2× 49130."
+  "A small robot that drives on bare rims through gears.",
+  "En liten robot som kjører på felger uten dekk, drevet gjennom tannhjul.",
+  "Маленький робот едет на ободах без шин, колёса вращаются через шестерни.",
+  "Ein kleiner Roboter, der über Zahnräder auf Felgen ohne Reifen fährt."
  ],
  "projects": [
   "speed",
   "sprint",
   "tyres"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {

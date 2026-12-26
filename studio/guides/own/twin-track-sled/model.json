@@ -8,16 +8,17 @@
  },
  "optional": "",
  "summary": [
-  "A vehicle for trying different routes and surfaces on a miniature trail.",
-  "Et kjøretøy for å prøve ulike ruter og underlag på en miniatyrbane.",
-  "Машина для испытания маршрутов и покрытий на миниатюрной трассе.",
-  "Ein Fahrzeug zum Testen von Wegen und Bodenbelägen auf einer Miniaturstrecke."
+  "A vehicle for trying different routes and surfaces on a miniature trail. Use negative speeds on motors B and C to drive with the black panel first.",
+  "Et kjøretøy for å prøve ulike ruter og underlag på en miniatyrbane. Bruk negativ fart på motorene B og C for å kjøre med det svarte panelet først.",
+  "Машина для испытания маршрутов и покрытий на миниатюрной трассе. Чтобы ехать чёрной панелью вперёд, задайте моторам B и C отрицательную скорость.",
+  "Ein Fahrzeug zum Testen von Wegen und Bodenbelägen auf einer Miniaturstrecke. Gib den Motoren B und C negative Geschwindigkeiten, damit er mit der schwarzen Platte voran fährt."
  ],
  "projects": [
   "slalom",
   "grip",
   "return"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -62,10 +63,10 @@
   },
   {
    "text": [
-    "The picture shows the EV3 from behind. Stand the EV3 on its long edge with the screen facing back. Ports 1–4 are on the left and ports A–D on the right. Under the standing EV3, press the two upward pins of each grey four-pin block into the outer holes of one three-hole row. Leave the downward pins free.",
-    "Bildet viser EV3 bakfra. Sett EV3 på langsiden med skjermen bakover. Port 1–4 er til venstre og port A–D til høyre. Under den stående EV3 trykker du de to øvre tappene på hver grå blokk med fire tapper inn i ytterhullene i en trehullsrad. La de nedre tappene være frie.",
-    "На рисунке EV3 показан сзади. Поставьте EV3 на длинное ребро экраном назад. Порты 1–4 слева, порты A–D справа. Снизу стоящего EV3 вставьте два верхних штырька каждого серого четырёхштырькового соединителя в крайние отверстия ряда из трёх. Нижние штырьки оставьте свободными.",
-    "Das Bild zeigt den EV3 von hinten. Stelle den EV3 auf die lange Kante, Display nach hinten. Die Anschlüsse 1–4 sind links, A–D rechts. Drücke unter dem stehenden EV3 die zwei oberen Zapfen jedes grauen Vierzapfenblocks in die Außenlöcher einer Dreierreihe. Lass die unteren Zapfen frei."
+    "The picture shows the EV3 from behind. Stand the EV3 on its long edge with the screen facing back. Ports 1–4 are on the left and ports A–D on the right. On the side that faces down, find the two rows of three holes that run from the screen side to the battery side. Press the two upward pins of a grey four-pin block into the outer holes of each of these rows. Leave the downward pins free.",
+    "Bildet viser EV3 bakfra. Sett EV3 på langsiden med skjermen bakover. Port 1–4 er til venstre og port A–D til høyre. På siden som vender ned, finner du de to radene med tre hull som går fra skjermsiden til batterisiden. Trykk de to øvre tappene på en grå blokk med fire tapper i ytterhullene i hver av disse radene. La de nedre tappene være frie.",
+    "На рисунке EV3 показан сзади. Поставьте EV3 на длинное ребро экраном назад. Порты 1–4 слева, порты A–D справа. На стороне, обращённой вниз, найдите два ряда по три отверстия, которые идут от стороны экрана к стороне батареи. В крайние отверстия каждого из этих рядов вставьте два верхних штырька серого четырёхштырькового соединителя. Нижние штырьки оставьте свободными.",
+    "Das Bild zeigt den EV3 von hinten. Stelle den EV3 auf die lange Kante, Display nach hinten. Die Anschlüsse 1–4 sind links, A–D rechts. Suche auf der Seite, die nach unten zeigt, die zwei Dreierreihen, die von der Displayseite zur Akkuseite laufen. Drücke in die Außenlöcher jeder dieser Reihen die zwei oberen Zapfen eines grauen Vierzapfenblocks. Lass die unteren Zapfen frei."
    ],
    "parts": "48989-71:2 95646-15:1",
    "detail": true
@@ -212,10 +213,10 @@
   },
   {
    "text": [
-    "Close the right track with 13 more links and six pads, as on the left. Hold the robot up by its motors and turn each sprocket slowly by hand. Both tracks must run freely, and no cable may touch them. Before each run, pull lightly on the EV3 to check that it sits firmly. When you drive, let the robot stop before it changes direction. Otherwise it can tip.",
-    "Lukk høyre belte med 13 ledd og seks puter til, som på venstre side. Hold roboten oppe etter motorene, og drei hvert beltehjul sakte for hånd. Begge beltene skal gå fritt, og ingen kabel må være borti dem. Dra lett i EV3 før hver kjøring for å sjekke at den sitter godt. La roboten stoppe før den skifter retning. Ellers kan den tippe.",
-    "Замкните правую гусеницу ещё 13 звеньями с шестью накладками, как слева. Держите робота за моторы и медленно прокрутите каждую звёздочку рукой. Обе гусеницы должны двигаться свободно, кабели не должны их касаться. Перед каждым запуском слегка потяните за EV3 и проверьте, что он сидит прочно. Перед сменой направления робот должен остановиться. Иначе он может опрокинуться.",
-    "Schließe die rechte Kette mit 13 weiteren Gliedern und sechs Polstern wie links. Halte den Roboter an den Motoren hoch und drehe jedes Kettenrad langsam von Hand. Beide Ketten müssen frei laufen, und kein Kabel darf sie berühren. Ziehe vor jeder Fahrt leicht am EV3 und prüfe, ob er fest sitzt. Lass den Roboter anhalten, bevor er die Richtung wechselt. Sonst kann er kippen."
+    "Close the right track with 13 more links and six pads, as on the left. Hold the robot up by its motors and turn each sprocket slowly by hand. Both tracks must run freely, and no cable may touch them. Look at the gap between the upper track and the grey frames. It is less than 1 mm. Before each run, pull lightly on the EV3 to check that it sits firmly. When you drive, let the robot stop before it changes direction. Otherwise it can tip. A positive speed drives towards the rear. Use a negative speed on B and C to drive with the black panel first.",
+    "Lukk høyre belte med 13 ledd og seks puter til, som på venstre side. Hold roboten oppe etter motorene, og drei hvert beltehjul sakte for hånd. Begge beltene skal gå fritt, og ingen kabel må være borti dem. Se på avstanden mellom det øvre beltet og de grå rammene. Den er under 1 mm. Dra lett i EV3 før hver kjøring for å sjekke at den sitter godt. La roboten stoppe før den skifter retning. Ellers kan den tippe. Positiv fart kjører bakover. Bruk negativ fart på B og C for å kjøre med det svarte panelet først.",
+    "Замкните правую гусеницу ещё 13 звеньями с шестью накладками, как слева. Держите робота за моторы и медленно прокрутите каждую звёздочку рукой. Обе гусеницы должны двигаться свободно, кабели не должны их касаться. Проверьте зазор между верхней частью гусеницы и серыми рамками. Он меньше 1 мм. Перед каждым запуском слегка потяните за EV3 и проверьте, что он сидит прочно. Перед сменой направления робот должен остановиться. Иначе он может опрокинуться. При положительной скорости сани едут назад. Чтобы ехать чёрной панелью вперёд, задайте для B и C отрицательную скорость.",
+    "Schließe die rechte Kette mit 13 weiteren Gliedern und sechs Polstern wie links. Halte den Roboter an den Motoren hoch und drehe jedes Kettenrad langsam von Hand. Beide Ketten müssen frei laufen, und kein Kabel darf sie berühren. Schau auf den Spalt zwischen der oberen Kette und den grauen Rahmen. Er ist kleiner als 1 mm. Ziehe vor jeder Fahrt leicht am EV3 und prüfe, ob er fest sitzt. Lass den Roboter anhalten, bevor er die Richtung wechselt. Sonst kann er kippen. Eine positive Geschwindigkeit fährt nach hinten. Nimm für B und C eine negative Geschwindigkeit, um mit der schwarzen Verkleidung voran zu fahren."
    ],
    "parts": "14149-4:6 57518-0:13",
    "detail": true

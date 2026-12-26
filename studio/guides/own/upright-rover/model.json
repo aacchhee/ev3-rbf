@@ -15,6 +15,7 @@
   "patrol",
   "radar"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -178,10 +179,10 @@
   },
   {
    "text": [
-    "Hold the nose in front of the two grey 11L beams. At each end of the nose press two black pins into the panels from outside, one above the other. Press one more black pin into the front hole of each 11L beam from outside.",
-    "Hold nesen foran de to grå 11L-bjelkene. I hver ende av nesen trykker du to svarte pinner i panelene utenfra, den ene over den andre. Trykk en svart pinne til i det fremste hullet i hver 11L-bjelke utenfra.",
-    "Держите нос перед двумя серыми балками 11L. С каждого конца носа вставьте снаружи в панели два чёрных штифта, один над другим. Ещё по одному чёрному штифту вставьте снаружи в переднее отверстие каждой балки 11L.",
-    "Halte die Nase vor die beiden grauen 11L-Balken. Drücke an jedem Ende der Nase von außen zwei schwarze Stifte in die Verkleidungen, einen über dem anderen. Drücke von außen noch einen schwarzen Stift in das vorderste Loch jedes 11L-Balkens."
+    "Hold the nose in front of the two grey 11L beams. Each end of the nose has four holes, one above the other. Press two black pins from outside into the two middle holes. Press one more black pin into the front hole of each 11L beam from outside.",
+    "Hold nesen foran de to grå 11L-bjelkene. Hver ende av nesen har fire hull over hverandre. Trykk to svarte pinner utenfra i de to midterste hullene. Trykk en svart pinne til i det fremste hullet i hver 11L-bjelke utenfra.",
+    "Держите нос перед двумя серыми балками 11L. На каждом конце носа есть четыре отверстия, одно над другим. Вставьте снаружи два чёрных штифта в два средних отверстия. Ещё по одному чёрному штифту вставьте снаружи в переднее отверстие каждой балки 11L.",
+    "Halte die Nase vor die beiden grauen 11L-Balken. Jedes Ende der Nase hat vier Löcher übereinander. Drücke von außen zwei schwarze Stifte in die beiden mittleren Löcher. Drücke von außen noch einen schwarzen Stift in das vorderste Loch jedes 11L-Balkens."
    ],
    "parts": "2780-0:6",
    "detail": true

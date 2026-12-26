@@ -21,6 +21,7 @@
   "tap",
   "park"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -64,10 +65,10 @@
   },
   {
    "text": [
-    "Hold the white 15L beam against the upper rear holes of both motors, on your side. Push black pins from your side through holes 1, 2, 14 and 15. Check that a plug still fits into both motor sockets.",
-    "Hold den hvite 15L-bjelken mot de øvre bakre hullene på begge motorene, på din side. Trykk svarte pinner fra din side gjennom hull 1, 2, 14 og 15. Sjekk at det fortsatt er plass til en plugg i begge motorkontaktene.",
-    "Приложите белую балку 15L к верхним задним отверстиям обоих моторов, со своей стороны. С этой же стороны вставьте чёрные штифты в отверстия 1, 2, 14 и 15. Проверьте, что штекеры по-прежнему входят в разъёмы моторов.",
-    "Halte den weißen 15L-Balken an die oberen hinteren Löcher beider Motoren, auf deiner Seite. Stecke von deiner Seite schwarze Stifte durch die Löcher 1, 2, 14 und 15. Prüfe, dass weiterhin ein Stecker in beide Motorbuchsen passt."
+    "Push black pins into holes 1, 2, 14 and 15 of the white 15L beam, from the side that will face the motors. Press the beam from your side onto the upper rear holes of both motors. Check that a plug still fits into both motor sockets.",
+    "Trykk svarte pinner i hull 1, 2, 14 og 15 på den hvite 15L-bjelken, fra siden som skal vende mot motorene. Trykk bjelken fra din side på de øvre bakre hullene på begge motorene. Sjekk at det fortsatt er plass til en plugg i begge motorkontaktene.",
+    "Вставьте чёрные штифты в отверстия 1, 2, 14 и 15 белой балки 15L с той стороны, которая будет обращена к моторам. Со своей стороны наденьте балку на верхние задние отверстия обоих моторов. Проверьте, что штекеры по-прежнему входят в разъёмы моторов.",
+    "Stecke schwarze Stifte in die Löcher 1, 2, 14 und 15 des weißen 15L-Balkens, von der Seite, die zu den Motoren zeigt. Drücke den Balken von deiner Seite auf die oberen hinteren Löcher beider Motoren. Prüfe, dass weiterhin ein Stecker in beide Motorbuchsen passt."
    ],
    "parts": "2780-0:4 32278-15:1",
    "detail": true
@@ -94,30 +95,40 @@
   },
   {
    "text": [
-    "Push a blue 3L pin, long end first, up through each white bend into the outer hole under the EV3. One stud stays free below. On the table, build two blocks. Push a black pin into the middle hole of a dark three-hole block. Press the round hole of a grey cross block onto it, so that both cross holes lie above each other. Push a blue axle pin into each cross hole. The round ends point to the middle of the robot. Keep both blocks off the robot until step 11.",
-    "Trykk en blå 3L-pinne med langenden først opp gjennom hver hvite vinkel og inn i det ytterste hullet under EV3. Én knott skal være fri nedenfor. Bygg to blokker på bordet. Trykk en svart pinne i det midterste hullet på en mørk trehullsblokk. Trykk det runde hullet på en grå kryssblokk på pinnen, slik at krysshullene ligger over hverandre. Trykk en blå akselpinne i hvert krysshull. Rundendene peker mot midten av roboten. Vent med å feste blokkene til trinn 11.",
-    "Снизу проведите синий штифт 3L длинным концом через каждую белую балку в наружное отверстие под EV3. Внизу остаётся свободным один модуль. На столе соберите два узла. В среднее отверстие тёмного соединителя с тремя отверстиями вставьте чёрный штифт. Наденьте на него серый крестовой соединитель круглым отверстием так, чтобы крестовые отверстия оказались друг над другом. В каждое крестовое отверстие вставьте синий осевой штифт. Круглые концы направлены к середине робота. До шага 11 не ставьте узлы на робота.",
-    "Stecke von unten einen blauen 3L-Stift mit dem langen Ende voran durch jeden weißen Winkel in das äußere Loch unter dem EV3. Unten bleibt eine Noppe frei. Baue auf dem Tisch zwei Blöcke. Stecke einen schwarzen Stift in das mittlere Loch eines dunklen Dreilochverbinders. Drücke einen grauen Kreuzverbinder mit dem runden Loch so darauf, dass beide Kreuzlöcher übereinander liegen. Stecke in jedes Kreuzloch einen blauen Achsstift. Die runden Enden zeigen zur Robotermitte. Setze beide Blöcke erst in Schritt 11 an."
+    "Push a blue 3L pin, long end first, up through each white bend into the outer hole under the EV3. One stud stays free below.",
+    "Trykk en blå 3L-pinne med langenden først opp gjennom hver hvite vinkel og inn i det ytterste hullet under EV3. Én knott skal være fri nedenfor.",
+    "Снизу проведите синий штифт 3L длинным концом через каждую белую балку в наружное отверстие под EV3. Внизу остаётся свободным один модуль.",
+    "Stecke von unten einen blauen 3L-Stift mit dem langen Ende voran durch jeden weißen Winkel in das äußere Loch unter dem EV3. Unten bleibt eine Noppe frei."
    ],
-   "parts": "2780-0:2 42003-72:2 43093-1:4 6536-71:2 6558-1:2",
+   "parts": "6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Build two mirror-image sides on the table. Pin a grey 7L beam to the inner side of the long leg of each white 3×5 angle. Use black pins in holes 1 and 3, counted from the bend. Press the two lower holes of each short leg onto the two round blue ends of one block from step 8. Keep the two sides apart.",
-    "Bygg to speilvendte sider på bordet. Fest en grå 7L-bjelke til innsiden av langarmen på hver hvite 3×5-vinkel. Bruk svarte pinner i hull 1 og 3, telt fra knekken. Trykk de to nederste hullene i hver kortarm på de to runde blå endene på en blokk fra trinn 8. Hold sidene fra hverandre.",
-    "На столе соберите две зеркальные боковины. К внутренней стороне длинного плеча каждого белого уголка 3×5 прикрепите серую балку 7L. Чёрные штифты вставьте в отверстия 1 и 3, считая от сгиба. Наденьте два нижних отверстия каждого короткого плеча на два круглых синих конца узла из шага 8. Пока держите боковины отдельно.",
-    "Baue auf dem Tisch zwei spiegelbildliche Seiten. Verstifte einen grauen 7L-Balken mit der Innenseite des langen Schenkels jedes weißen 3×5-Winkels. Nimm schwarze Stifte in Loch 1 und 3, vom Knick aus gezählt. Drücke die zwei unteren Löcher jedes kurzen Schenkels auf die zwei runden blauen Enden eines Blocks aus Schritt 8. Halte beide Seiten getrennt."
+    "Build two mirror-image blocks on the table. Push a black pin into the middle hole of a dark three-hole block. Press the round hole of a grey cross block onto it, so that both cross holes lie above each other. Push a blue axle pin into each cross hole. The round ends point to the other block. The blocks go onto the robot in step 12.",
+    "Bygg to speilvendte blokker på bordet. Trykk en svart pinne i det midterste hullet på en mørk trehullsblokk. Trykk det runde hullet på en grå kryssblokk på pinnen, slik at krysshullene ligger over hverandre. Trykk en blå akselpinne i hvert krysshull. Rundendene peker mot den andre blokken. Blokkene skal på roboten i trinn 12.",
+    "На столе соберите два зеркальных узла. В среднее отверстие тёмного соединителя с тремя отверстиями вставьте чёрный штифт. Наденьте на него серый крестовой соединитель круглым отверстием так, чтобы крестовые отверстия оказались друг над другом. В каждое крестовое отверстие вставьте синий осевой штифт. Круглые концы направлены к другому узлу. Узлы ставятся на робота в шаге 12.",
+    "Baue auf dem Tisch zwei spiegelbildliche Blöcke. Stecke einen schwarzen Stift in das mittlere Loch eines dunklen Dreilochverbinders. Drücke einen grauen Kreuzverbinder mit dem runden Loch so darauf, dass beide Kreuzlöcher übereinander liegen. Stecke in jedes Kreuzloch einen blauen Achsstift. Die runden Enden zeigen zum anderen Block. Die Blöcke kommen in Schritt 12 an den Roboter."
+   ],
+   "parts": "2780-0:2 42003-72:2 43093-1:4 6536-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build two mirror-image sides on the table. Pin a grey 7L beam to the inner side of the long leg of each white 3×5 angle. Use black pins in holes 1 and 3, counted from the bend. Press the two lower holes of each short leg onto the two round blue ends of one block from step 9. The grey beams face each other. Keep the two sides apart.",
+    "Bygg to speilvendte sider på bordet. Fest en grå 7L-bjelke til innsiden av langarmen på hver hvite 3×5-vinkel. Bruk svarte pinner i hull 1 og 3, telt fra knekken. Trykk de to nederste hullene i hver kortarm på de to runde blå endene på en blokk fra trinn 9. De grå bjelkene vender mot hverandre. Hold sidene fra hverandre.",
+    "На столе соберите две зеркальные боковины. К внутренней стороне длинного плеча каждого белого уголка 3×5 прикрепите серую балку 7L. Чёрные штифты вставьте в отверстия 1 и 3, считая от сгиба. Наденьте два нижних отверстия каждого короткого плеча на два круглых синих конца узла из шага 9. Серые балки обращены друг к другу. Пока держите боковины отдельно.",
+    "Baue auf dem Tisch zwei spiegelbildliche Seiten. Verstifte einen grauen 7L-Balken mit der Innenseite des langen Schenkels jedes weißen 3×5-Winkels. Nimm schwarze Stifte in Loch 1 und 3, vom Knick aus gezählt. Drücke die zwei unteren Löcher jedes kurzen Schenkels auf die zwei runden blauen Enden eines Blocks aus Schritt 9. Die grauen Balken zeigen zueinander. Halte beide Seiten getrennt."
    ],
    "parts": "2780-0:4 32524-71:2 32526-15:2",
    "detail": true
   },
   {
    "text": [
-    "Take the right side. Push the short ends of two blue 3L pins into holes 2 and 4 of its 7L beam, counted from the bend. Slide the ball socket onto the long ends, opening down. Press the steel ball in from below. Leave the left side off for now.",
-    "Ta høyre side. Trykk kortendene av to blå 3L-pinner i hull 2 og 4 på 7L-bjelken, telt fra knekken. Tre kuleholderen på langendene med åpningen ned. Trykk stålkulen inn nedenfra. Vent med venstre side.",
-    "Возьмите правую боковину. Вставьте короткие концы двух синих штифтов 3L в отверстия 2 и 4 её балки 7L, считая от сгиба. Наденьте гнездо шара на длинные концы отверстием вниз. Вдавите стальной шар снизу. Левую боковину пока не ставьте.",
-    "Nimm die rechte Seite. Stecke die kurzen Enden von zwei blauen 3L-Stiften in Loch 2 und 4 ihres 7L-Balkens, vom Knick aus gezählt. Schiebe die Kugelpfanne mit der Öffnung nach unten auf die langen Enden. Drücke die Stahlkugel von unten ein. Lass die linke Seite noch weg."
+    "Take the right side, seen from the back of the robot. Push the short ends of two blue 3L pins into holes 2 and 4 of its 7L beam, counted from the bend. Slide the ball socket onto the long ends, opening down. Press the steel ball in from below. The picture already shows the left side. Leave it off for now.",
+    "Ta høyre side, sett bakfra på roboten. Trykk kortendene av to blå 3L-pinner i hull 2 og 4 på 7L-bjelken, telt fra knekken. Tre kuleholderen på langendene med åpningen ned. Trykk stålkulen inn nedenfra. Bildet viser også venstre side. Vent med å sette den på.",
+    "Возьмите правую боковину, если смотреть на робота сзади. Вставьте короткие концы двух синих штифтов 3L в отверстия 2 и 4 её балки 7L, считая от сгиба. Наденьте гнездо шара на длинные концы отверстием вниз. Вдавите стальной шар снизу. На рисунке уже показана и левая боковина. Пока не ставьте её.",
+    "Nimm die rechte Seite, von hinten auf den Roboter gesehen. Stecke die kurzen Enden von zwei blauen 3L-Stiften in Loch 2 und 4 ihres 7L-Balkens, vom Knick aus gezählt. Schiebe die Kugelpfanne mit der Öffnung nach unten auf die langen Enden. Drücke die Stahlkugel von unten ein. Das Bild zeigt schon die linke Seite. Lass sie noch weg."
    ],
    "parts": "6558-1:2 92911-72:1 99948-494:1",
    "detail": true
@@ -134,10 +145,10 @@
   },
   {
    "text": [
-    "Build the bumper. Push the red 2L axle into the red button. Press the cross hole of the dark three-hole block onto it, round holes above the axle. Push a grey 5L axle through each round hole and press a red joiner onto each end. Press the bumper by hand. The button must spring back each time.",
-    "Bygg støtfangeren. Trykk den røde 2L-akselen inn i den røde knappen. Trykk krysshullet på den mørke trehullsblokken på akselen, med de runde hullene over. Skyv en grå 5L-aksel gjennom hvert runde hull og trykk en rød akselskjøt på hver ende. Trykk på støtfangeren for hånd. Knappen skal sprette tilbake hver gang.",
-    "Соберите бампер. Вставьте красную ось 2L в красную кнопку. Наденьте на неё тёмный соединитель крестовым отверстием, круглые отверстия над осью. Проведите через каждое круглое отверстие серую ось 5L и наденьте на каждый конец красную муфту. Нажмите на бампер рукой. Кнопка должна каждый раз возвращаться.",
-    "Baue den Stoßfänger. Stecke die rote 2L-Achse in den roten Knopf. Drücke den dunklen Dreilochverbinder mit dem Kreuzloch darauf, runde Löcher über der Achse. Schiebe durch jedes runde Loch eine graue 5L-Achse und drücke auf jedes Ende einen roten Achsverbinder. Drücke den Stoßfänger von Hand. Der Knopf muss jedes Mal zurückfedern."
+    "Build the bumper. Push the red 2L axle into the red button. Press the cross hole of the dark three-hole block onto it, round holes above the axle. Push a grey 5L axle through each round hole and press a red joiner onto each end. Press the bumper by hand. The button must spring back each time. Press its left and its right end too.",
+    "Bygg støtfangeren. Trykk den røde 2L-akselen inn i den røde knappen. Trykk krysshullet på den mørke trehullsblokken på akselen, med de runde hullene over. Skyv en grå 5L-aksel gjennom hvert runde hull og trykk en rød akselskjøt på hver ende. Trykk på støtfangeren for hånd. Knappen skal sprette tilbake hver gang. Trykk også på venstre og høyre ende.",
+    "Соберите бампер. Вставьте красную ось 2L в красную кнопку. Наденьте на неё тёмный соединитель крестовым отверстием, круглые отверстия над осью. Проведите через каждое круглое отверстие серую ось 5L и наденьте на каждый конец красную муфту. Нажмите на бампер рукой. Кнопка должна каждый раз возвращаться. Нажмите также на его левый и правый концы.",
+    "Baue den Stoßfänger. Stecke die rote 2L-Achse in den roten Knopf. Drücke den dunklen Dreilochverbinder mit dem Kreuzloch darauf, runde Löcher über der Achse. Schiebe durch jedes runde Loch eine graue 5L-Achse und drücke auf jedes Ende einen roten Achsverbinder. Drücke den Stoßfänger von Hand. Der Knopf muss jedes Mal zurückfedern. Drücke auch auf das linke und das rechte Ende."
    ],
    "parts": "32062-4:1 32073-71:2 42003-72:1 59443-4:4",
    "detail": true
@@ -164,22 +175,22 @@
   },
   {
    "text": [
-    "Start the colour sensor holder on the table. Look at the robot from the front. Take the grey 3×5 angle for the left side, short leg on top. Push the short ends of two blue 3L pins into the two outer holes of the short leg. Slide the grey four-pin block onto the long ends, two pegs up. Keep the second angle for step 16. The long legs will hang down at the front.",
-    "Begynn på fargesensorholderen på bordet. Se på roboten forfra. Ta den grå 3×5-vinkelen til venstre side, med kortarmen øverst. Trykk kortendene av to blå 3L-pinner i de to ytterste hullene i kortarmen. Tre den grå blokken med fire tapper på langendene, med to tapper opp. Spar den andre vinkelen til trinn 16. Langarmene skal henge ned foran.",
-    "Начните держатель датчика цвета на столе. Смотрите на робота спереди. Возьмите серый уголок 3×5 для левой стороны, коротким плечом вверху. Вставьте короткие концы двух синих штифтов 3L в два крайних отверстия короткого плеча. Наденьте серый соединитель с четырьмя штырьками на длинные концы, два штырька вверх. Второй уголок оставьте до шага 16. Длинные плечи будут свисать спереди.",
-    "Beginne den Farbsensorhalter auf dem Tisch. Schau von vorn auf den Roboter. Nimm den grauen 3×5-Winkel für die linke Seite, kurzer Schenkel oben. Stecke die kurzen Enden von zwei blauen 3L-Stiften in die zwei äußeren Löcher des kurzen Schenkels. Schiebe den grauen Vierzapfenblock auf die langen Enden, zwei Zapfen nach oben. Hebe den zweiten Winkel für Schritt 16 auf. Die langen Schenkel hängen später vorn nach unten."
+    "Start the colour sensor holder on the table. Look at the robot from the front. Take the grey 3×5 angle for the left side, short leg on top. Push the short ends of two blue 3L pins into the two outer holes of the short leg. Slide the grey four-pin block onto the long ends, two pegs up. The long leg will hang down at the front.",
+    "Begynn på fargesensorholderen på bordet. Se på roboten forfra. Ta den grå 3×5-vinkelen til venstre side, med kortarmen øverst. Trykk kortendene av to blå 3L-pinner i de to ytterste hullene i kortarmen. Tre den grå blokken med fire tapper på langendene, med to tapper opp. Langarmen skal henge ned foran.",
+    "Начните держатель датчика цвета на столе. Смотрите на робота спереди. Возьмите серый уголок 3×5 для левой стороны, коротким плечом вверху. Вставьте короткие концы двух синих штифтов 3L в два крайних отверстия короткого плеча. Наденьте серый соединитель с четырьмя штырьками на длинные концы, два штырька вверх. Длинное плечо будет свисать спереди.",
+    "Beginne den Farbsensorhalter auf dem Tisch. Schau von vorn auf den Roboter. Nimm den grauen 3×5-Winkel für die linke Seite, kurzer Schenkel oben. Stecke die kurzen Enden von zwei blauen 3L-Stiften in die zwei äußeren Löcher des kurzen Schenkels. Schiebe den grauen Vierzapfenblock auf die langen Enden, zwei Zapfen nach oben. Der lange Schenkel hängt später vorn nach unten."
    ],
-   "parts": "32526-71:2 48989-71:1 6558-1:2",
+   "parts": "32526-71:1 48989-71:1 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "First plug in the motors with 25 cm cables. Seen from the back, the left motor goes to port B and the right motor to port C. The holder covers these ports. Push two more short blue ends into the middle and bottom holes of the long leg. Slide on the colour sensor, lens down, body to the front. Press the second angle onto all four long ends. Press the two upper pegs from below into the middle holes of the two crossbars. Plug a 35 cm cable from the colour sensor into port 3. Lead it back beside the display, away from the lens.",
-    "Koble først til motorene med kabler på 25 cm. Sett bakfra går venstre motor til port B og høyre motor til port C. Holderen dekker disse portene. Trykk to korte blå ender til i det midterste og det nederste hullet i langarmen. Tre på fargesensoren med linsen ned og huset fremover. Trykk den andre vinkelen på alle fire langendene. Trykk de to øvre tappene nedenfra inn i midthullene på de to tverrbjelkene. Koble en kabel på 35 cm fra fargesensoren til port 3. Før den bakover ved siden av skjermen, unna linsen.",
-    "Сначала подключите моторы кабелями 25 см. Если смотреть сзади, левый мотор идёт к порту B, правый к порту C. Держатель закроет эти порты. Вставьте ещё два коротких синих конца в среднее и нижнее отверстия длинного плеча. Наденьте датчик цвета линзой вниз, корпусом вперёд. Наденьте второй уголок на все четыре длинных конца. Вставьте два верхних штырька снизу в средние отверстия обеих поперечных балок. Соедините датчик цвета с портом 3 кабелем 35 см. Проведите его назад рядом с экраном, подальше от линзы.",
-    "Schließe zuerst die Motoren mit 25-cm-Kabeln an. Von hinten gesehen kommt der linke Motor an Anschluss B und der rechte an Anschluss C. Der Halter verdeckt diese Anschlüsse. Stecke zwei weitere kurze blaue Enden in das mittlere und das unterste Loch des langen Schenkels. Schiebe den Farbsensor auf, Linse nach unten, Gehäuse nach vorn. Drücke den zweiten Winkel auf alle vier langen Enden. Drücke die zwei oberen Zapfen von unten in die mittleren Löcher der beiden Querbalken. Verbinde den Farbsensor mit einem 35-cm-Kabel mit Anschluss 3. Führe es neben dem Display nach hinten, weg von der Linse."
+    "First plug in the motors with 25 cm cables. Seen from the back, the left motor goes to port B and the right motor to port C. The holder covers these ports. Push two more short blue ends into the middle and bottom holes of the long leg. Slide on the colour sensor, lens down, body to the front. Press the second grey 3×5 angle onto all four long ends. Press the two upper pegs from below into the middle holes of the two crossbars. Plug a 35 cm cable from the colour sensor into port 3. Lead it back beside the display, away from the lens.",
+    "Koble først til motorene med kabler på 25 cm. Sett bakfra går venstre motor til port B og høyre motor til port C. Holderen dekker disse portene. Trykk to korte blå ender til i det midterste og det nederste hullet i langarmen. Tre på fargesensoren med linsen ned og huset fremover. Trykk den andre grå 3×5-vinkelen på alle fire langendene. Trykk de to øvre tappene nedenfra inn i midthullene på de to tverrbjelkene. Koble en kabel på 35 cm fra fargesensoren til port 3. Før den bakover ved siden av skjermen, unna linsen.",
+    "Сначала подключите моторы кабелями 25 см. Если смотреть сзади, левый мотор идёт к порту B, правый к порту C. Держатель закроет эти порты. Вставьте ещё два коротких синих конца в среднее и нижнее отверстия длинного плеча. Наденьте датчик цвета линзой вниз, корпусом вперёд. Наденьте второй серый уголок 3×5 на все четыре длинных конца. Вставьте два верхних штырька снизу в средние отверстия обеих поперечных балок. Соедините датчик цвета с портом 3 кабелем 35 см. Проведите его назад рядом с экраном, подальше от линзы.",
+    "Schließe zuerst die Motoren mit 25-cm-Kabeln an. Von hinten gesehen kommt der linke Motor an Anschluss B und der rechte an Anschluss C. Der Halter verdeckt diese Anschlüsse. Stecke zwei weitere kurze blaue Enden in das mittlere und das unterste Loch des langen Schenkels. Schiebe den Farbsensor auf, Linse nach unten, Gehäuse nach vorn. Drücke den zweiten grauen 3×5-Winkel auf alle vier langen Enden. Drücke die zwei oberen Zapfen von unten in die mittleren Löcher der beiden Querbalken. Verbinde den Farbsensor mit einem 35-cm-Kabel mit Anschluss 3. Führe es neben dem Display nach hinten, weg von der Linse."
    ],
-   "parts": "6558-1:2 95650-15:1",
+   "parts": "32526-71:1 6558-1:2 95650-15:1",
    "detail": true
   },
   {
@@ -204,10 +215,10 @@
   },
   {
    "text": [
-    "Press a 56 mm tyre onto each six-spoke rim. Push a black 6L axle through each red hub from outside until it is flush on the inside. Push the wheels on, deep side out. Turn both wheels and the steel ball by hand. The colour sensor must sit about 9 to 10 mm above the floor. Check that no cable touches a tyre or the floor.",
-    "Trykk et dekk på 56 mm på hver felg med seks eiker. Skyv en svart 6L-aksel gjennom hvert røde nav fra utsiden til den er i flukt på innsiden. Trykk på hjulene med den dype siden ut. Drei begge hjulene og stålkulen for hånd. Fargesensoren skal være omtrent 9 til 10 mm over gulvet. Sjekk at ingen kabel er borti et dekk eller gulvet.",
-    "Наденьте шину 56 мм на каждый шестиспицевый обод. Снаружи проведите чёрную ось 6L через каждую красную ступицу, чтобы изнутри она была заподлицо. Наденьте колёса глубокой стороной наружу. Прокрутите рукой оба колеса и стальной шар. Датчик цвета должен быть примерно в 9–10 мм над полом. Проверьте, что кабели не касаются шин и пола.",
-    "Drücke einen 56-mm-Reifen auf jede Felge mit sechs Speichen. Schiebe von außen eine schwarze 6L-Achse durch jede rote Nabe, bis sie innen bündig ist. Drücke die Räder auf, tiefe Seite nach außen. Drehe beide Räder und die Stahlkugel von Hand. Der Farbsensor muss etwa 9 bis 10 mm über dem Boden sitzen. Prüfe, dass kein Kabel einen Reifen oder den Boden berührt."
+    "Press a 56 mm tyre onto each six-spoke rim. Push a black 6L axle through each red hub from outside until it is flush on the inside. Push the wheels on, deep side out. Turn both wheels and the steel ball by hand. The colour sensor must sit about 9 to 10 mm above the floor. Check that no cable touches a tyre or the floor. Lift the robot by the motors, not by the bumper.",
+    "Trykk et dekk på 56 mm på hver felg med seks eiker. Skyv en svart 6L-aksel gjennom hvert røde nav fra utsiden til den er i flukt på innsiden. Trykk på hjulene med den dype siden ut. Drei begge hjulene og stålkulen for hånd. Fargesensoren skal være omtrent 9 til 10 mm over gulvet. Sjekk at ingen kabel er borti et dekk eller gulvet. Løft roboten etter motorene, ikke etter støtfangeren.",
+    "Наденьте шину 56 мм на каждый шестиспицевый обод. Снаружи проведите чёрную ось 6L через каждую красную ступицу, чтобы изнутри она была заподлицо. Наденьте колёса глубокой стороной наружу. Прокрутите рукой оба колеса и стальной шар. Датчик цвета должен быть примерно в 9–10 мм над полом. Проверьте, что кабели не касаются шин и пола. Поднимайте робота за моторы, а не за бампер.",
+    "Drücke einen 56-mm-Reifen auf jede Felge mit sechs Speichen. Schiebe von außen eine schwarze 6L-Achse durch jede rote Nabe, bis sie innen bündig ist. Drücke die Räder auf, tiefe Seite nach außen. Drehe beide Räder und die Stahlkugel von Hand. Der Farbsensor muss etwa 9 bis 10 mm über dem Boden sitzen. Prüfe, dass kein Kabel einen Reifen oder den Boden berührt. Hebe den Roboter an den Motoren an, nicht am Stoßfänger."
    ],
    "parts": "3706-0:2 41897-0:2 56908-71:2",
    "detail": true

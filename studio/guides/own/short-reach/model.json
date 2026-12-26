@@ -12,128 +12,151 @@
  ],
  "projects": [
   "lift",
-  "phase",
+  "cycle",
   "shadow"
+ ],
+ "use": [
+  [
+   "A large motor lifts a cup made of beams. Four arms move side by side, so the cup stays upright.",
+   "En stor motor løfter en kopp av bjelker. Fire armer beveger seg side om side, så koppen holder seg loddrett.",
+   "Большой мотор поднимает чашку из балок. Четыре рычага движутся параллельно, поэтому чашка остаётся вертикальной.",
+   "Ein großer Motor hebt einen Becher aus Balken. Vier Arme bewegen sich parallel, deshalb bleibt der Becher aufrecht."
+  ],
+  [
+   "Start with the cup on the table. It can rise by about 50° until the upper and lower arms touch. Limit the program to 45°. Lift only light things, at most 50 g. Never lift glass or hot drinks.",
+   "Start med koppen på bordet. Den kan løftes cirka 50° før de øvre og nedre armene berører hverandre. Begrens programmet til 45°. Løft bare lette ting, høyst 50 g. Løft aldri glass eller varm drikke.",
+   "Начинайте, когда чашка стоит на столе. Её можно поднять примерно на 50°, потом верхние и нижние рычаги коснутся друг друга. Ограничьте подъём в программе до 45°. Поднимайте только лёгкие предметы, не больше 50 г. Никогда не поднимайте стекло и горячие напитки.",
+   "Starte mit dem Becher auf dem Tisch. Er kann um etwa 50° steigen, dann berühren sich die oberen und unteren Arme. Begrenze das Programm auf 45°. Hebe nur leichte Dinge, höchstens 50 g. Hebe nie Glas oder heiße Getränke."
+  ]
  ],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
    "text": [
-    "Set the large motor upside down with its red hub at the front. Leave the brick aside.",
-    "Legg den store motoren opp ned med det røde navet foran. Vent med klossen.",
-    "Переверните большой мотор красной ступицей вперёд. Блок пока отложите.",
-    "Lege den großen Motor umgedreht mit der roten Nabe nach vorn hin. Lass den Stein beiseite."
+    "You need only set 45544 and one 25 cm lead. The rechargeable battery and the cover for six AA cells both fit. Front means the side the arms will point to. Lay the large motor down with the red hub high and at the front. The thick end lies on the table at the rear.",
+    "Du trenger bare settet 45544 og én kabel på 25 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Foran er den siden armene skal peke mot. Legg den store motoren med det røde navet høyt og foran. Den tykke enden ligger på bordet bak.",
+    "Нужен только набор 45544 и один кабель 25 см. Подходят и аккумулятор, и крышка для шести батареек AA. Спереди — сторона, куда будут смотреть рычаги. Положите большой мотор так, чтобы красная ступица была сверху и спереди. Толстый конец лежит на столе сзади.",
+    "Du brauchst nur das Set 45544 und ein Kabel mit 25 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Vorn ist die Seite, zu der die Arme zeigen werden. Lege den großen Motor so hin, dass die rote Nabe oben und vorn ist. Das dicke Ende liegt hinten auf dem Tisch."
    ],
    "parts": "95658-15:1"
   },
   {
    "text": [
-    "Put two black pins in the inner rear flange. Fit holes 2 and 4 of a grey 5L beam.",
-    "Sett to svarte pinner i den indre flensen bak. Bruk hull 2 og 4 i en grå 5L-bjelke.",
-    "Вставьте два чёрных штифта во внутренний задний фланец. Наденьте серую балку 5L отверстиями 2 и 4.",
-    "Stecke zwei schwarze Stifte in den hinteren Innenflansch. Setze einen grauen 5L-Träger mit Loch 2 und 4 darauf."
+    "The EV3 will sit on the side you see here. Push a black pin into the front and the rear hole of the three upper holes behind the hub. The middle hole is a cross, leave it free. Press a grey 5L beam on with holes 2 and 4.",
+    "EV3-klossen skal sitte på siden du ser her. Skyv en svart pinne inn i det fremre og det bakre av de tre øvre hullene bak navet. Det midterste er et krysshull, la det stå åpent. Trykk på en grå 5L-bjelke med hull 2 og 4.",
+    "Блок EV3 будет стоять с той стороны, которую вы видите. За ступицей сверху три отверстия. Вставьте чёрные штифты в переднее и заднее. Среднее — крестовое, оставьте его свободным. Наденьте серую балку 5L отверстиями 2 и 4.",
+    "Der EV3 kommt auf die Seite, die du hier siehst. Stecke je einen schwarzen Stift in das vordere und das hintere der drei oberen Löcher hinter der Nabe. Das mittlere ist ein Kreuzloch und bleibt frei. Drücke einen grauen 5L-Balken mit Loch 2 und 4 auf."
    ],
    "parts": "2780-0:2 32316-71:1",
    "detail": true
   },
   {
    "text": [
-    "Join the second 5L beam at holes 1, 3 and 5. Leave two pins facing the brick in the gaps.",
-    "Fest den andre 5L-bjelken i hull 1, 3 og 5. La to pinner peke mot klossen i mellomrommene.",
-    "Закрепите вторую балку 5L через отверстия 1, 3 и 5. В соседних отверстиях оставьте два штифта для блока.",
-    "Verbinde den zweiten 5L-Träger an Loch 1, 3 und 5. Stecke zwei Stifte für den Stein in die Lücken."
+    "Push black pins into holes 1, 3 and 5 and press a second grey 5L beam on. Push two more pins into holes 2 and 4 of this beam. Half of each pin sticks out for the EV3.",
+    "Skyv svarte pinner inn i hull 1, 3 og 5, og trykk på en grå 5L-bjelke til. Skyv to pinner til inn i hull 2 og 4 i denne bjelken. Halve pinnen stikker ut til EV3-klossen.",
+    "Вставьте чёрные штифты в отверстия 1, 3 и 5 и наденьте вторую серую балку 5L. В её отверстия 2 и 4 вставьте ещё два штифта. Половина каждого торчит наружу для блока EV3.",
+    "Stecke schwarze Stifte in Loch 1, 3 und 5 und drücke einen zweiten grauen 5L-Balken auf. Stecke zwei weitere Stifte in Loch 2 und 4 dieses Balkens. Je eine Hälfte steht für den EV3 heraus."
    ],
    "parts": "2780-0:5 32316-71:1",
    "detail": true
   },
   {
    "text": [
-    "Put a black pin on either side of the cross on each red disc. Leave the centre free.",
-    "Sett en svart pinne på hver side av krysset på begge røde skiver. La midten være åpen.",
-    "Вставьте чёрные штифты с двух сторон от креста на каждом красном диске. Центр оставьте свободным.",
-    "Setze auf jeder roten Scheibe je einen schwarzen Stift vor und hinter das Kreuz. Die Mitte bleibt frei."
+    "The red hub has a cross in the middle and four round holes around it on each side. Turn the hub until two round holes are level with the cross. Push a black pin into the hole in front of the cross and the hole behind it, on both sides.",
+    "Det røde navet har et kryss i midten og fire runde hull rundt det på hver side. Drei navet til to runde hull er i høyde med krysset. Skyv en svart pinne i hullet foran krysset og i hullet bak det, på begge sider.",
+    "В середине красной ступицы крест, вокруг него с каждой стороны четыре круглых отверстия. Поверните ступицу так, чтобы два круглых отверстия были на одной высоте с крестом. С обеих сторон вставьте чёрный штифт в отверстие перед крестом и в отверстие за ним.",
+    "Die rote Nabe hat in der Mitte ein Kreuz und auf jeder Seite vier runde Löcher darum. Drehe die Nabe, bis zwei runde Löcher auf Höhe des Kreuzes liegen. Stecke auf beiden Seiten je einen schwarzen Stift in das Loch vor und das Loch hinter dem Kreuz."
    ],
    "parts": "2780-0:4",
    "detail": true
   },
   {
    "text": [
-    "Fit two grey 13L arms over both pin pairs. Count holes 1 and 3 from the motor end.",
-    "Trykk to grå 13L-armer på pinneparene. Tell hull 1 og 3 fra motorenden.",
-    "Поставьте серые рычаги 13L на обе пары штифтов. Считайте отверстия 1 и 3 от мотора.",
-    "Drücke zwei graue 13L-Arme auf die Stiftpaare. Zähle Loch 1 und 3 vom Motorende."
+    "Press a grey 13L beam onto the two pins on the EV3 side of the hub. Count from the rear end: use holes 1 and 3. This is the first upper arm. It points to the front. The outer side stays free until the last step.",
+    "Trykk en grå 13L-bjelke på de to pinnene på EV3-siden av navet. Tell fra bakenden: Bruk hull 1 og 3. Dette er den første øvre armen. Den peker fremover. Yttersiden står åpen til siste trinn.",
+    "Наденьте серую балку 13L на два штифта ступицы со стороны EV3. Считайте от заднего конца: используйте отверстия 1 и 3. Это первый верхний рычаг. Он смотрит вперёд. Наружная сторона остаётся свободной до последнего шага.",
+    "Drücke einen grauen 13L-Balken auf die zwei Stifte an der EV3-Seite der Nabe. Zähle vom hinteren Ende: Nimm Loch 1 und 3. Das ist der erste obere Arm. Er zeigt nach vorn. Die Außenseite bleibt bis zum letzten Schritt frei."
    ],
-   "parts": "41239-71:2",
+   "parts": "41239-71:1",
    "detail": true
   },
   {
    "text": [
-    "Centre a 7L axle in the front hole of the lower row. Slide one bush against each side of the lug.",
-    "Sentrer en 7L-aksel i fremste hull i nedre rad. Skyv en bøssing inntil hver side av festet.",
-    "Вставьте ось 7L по центру переднего отверстия нижнего ряда. С обеих сторон прижмите втулки к выступу.",
-    "Zentriere eine 7L-Achse im vorderen Loch der unteren Reihe. Schiebe beidseits eine Buchse bis an den Steg."
+    "Below the hub the motor has a narrow rib with three holes. Push the grey 7L axle halfway through the front hole. Slide a grey bush onto each side, close to the rib.",
+    "Under navet har motoren en smal ribbe med tre hull. Skyv den grå 7L-akselen halvveis gjennom det fremre hullet. Skyv en grå bøssing på fra hver side, helt inn mot ribben.",
+    "Под ступицей у мотора есть узкое ребро с тремя отверстиями. Вставьте серую ось 7L до середины в переднее отверстие. Наденьте с каждой стороны серую втулку вплотную к ребру.",
+    "Unter der Nabe hat der Motor einen schmalen Steg mit drei Löchern. Schiebe die graue 7L-Achse zur Hälfte durch das vordere Loch. Schiebe auf jede Seite eine graue Buchse, dicht an den Steg."
    ],
    "parts": "44294-71:1 3713-71:2",
    "detail": true
   },
   {
    "text": [
-    "Slide hole 2 of each lower arm onto the shaft. Add outer bushes without squeezing the arms.",
-    "Tre hull 2 i hver nedre arm på akselen. Sett på ytre bøssinger uten å klemme armene.",
-    "Наденьте нижние рычаги вторым отверстием на ось. Поставьте наружные втулки без зажима.",
-    "Schiebe Loch 2 der unteren Arme auf die Achse. Sichere außen mit Buchsen, ohne die Arme zu klemmen."
+    "Slide a grey 13L beam onto the EV3 side of the axle, with hole 2 from the rear end. This is the first lower arm. Push a grey bush onto the axle end. The arm must turn easily.",
+    "Skyv en grå 13L-bjelke på EV3-siden av akselen med hull 2 fra bakenden. Dette er den første nedre armen. Skyv en grå bøssing på akselenden. Armen skal gå lett rundt.",
+    "Наденьте на ось со стороны EV3 серую балку 13L вторым отверстием от заднего конца. Это первый нижний рычаг. На конец оси наденьте серую втулку. Рычаг должен легко поворачиваться.",
+    "Schiebe auf der EV3-Seite einen grauen 13L-Balken mit Loch 2 vom hinteren Ende auf die Achse. Das ist der erste untere Arm. Schiebe auf das Achsende eine graue Buchse. Der Arm muss sich leicht drehen."
    ],
-   "parts": "41239-71:2 3713-71:2",
+   "parts": "41239-71:1 3713-71:1",
    "detail": true
   },
   {
    "text": [
-    "Press the EV3 onto the two exposed pins with numbered ports towards the arms. Keep the cable loose and disconnected.",
-    "Trykk EV3 på de to frie pinnene med tallportene mot armene. La kabelen ligge frakoblet.",
-    "Прижмите EV3 к двум штифтам, направив пронумерованные порты к рычагам. Кабель не подключайте.",
-    "Drücke den EV3 auf die zwei freien Stifte. Die nummerierten Buchsen zeigen zu den Armen. Lass das Kabel abgezogen."
+    "Put the battery into the EV3. Stand the EV3 beside the motor. Ports 1–4 point to the front like the arms. Press the EV3 side onto the two free pins. They go into the two outer holes of the row of three near ports A–D.",
+    "Sett batteriet i EV3-klossen. Sett klossen ved siden av motoren. Porter 1–4 peker fremover, som armene. Trykk siden av klossen på de to ledige pinnene. De går i de to ytterste hullene i raden på tre nær portene A–D.",
+    "Вставьте батарею в блок EV3. Поставьте блок рядом с мотором. Порты 1–4 смотрят вперёд, как и рычаги. Наденьте блок боком на два свободных штифта. Они входят в два крайних отверстия ряда из трёх возле портов A–D.",
+    "Setze die Batterien oder den Akku in den EV3 ein. Stelle den EV3 neben den Motor. Die Anschlüsse 1–4 zeigen nach vorn wie die Arme. Drücke den EV3 mit der Seite auf die zwei freien Stifte. Sie kommen in die zwei äußeren Löcher der Dreierreihe nahe den Anschlüssen A–D."
    ],
    "parts": "95646c01-15:1",
    "detail": true
   },
   {
    "text": [
-    "Build the carrier separately. Space two 7L beams four pitches apart. Centre long blue pins at holes 1, 5 and 6 from the cup end.",
-    "Bygg holderen separat. Legg to 7L-bjelker med fire hullavstanders mellomrom. Sentrer lange blå pinner i hull 1, 5 og 6 fra koppen.",
-    "Соберите держатель отдельно. Разнесите балки 7L на четыре шага. Установите синие штифты по центру отверстий 1, 5 и 6 от чашки.",
-    "Baue den Halter separat. Lege zwei 7L-Träger im Abstand von vier Lochmitten aus. Zentriere lange blaue Stifte in Loch 1, 5 und 6 vom Becherende."
+    "Turn everything over. Push a black pin into the outermost hole at each of the four corners of the EV3. Press a white 15L beam across the front pair with holes 1 and 7. Its long end reaches under the arms. Press a grey 7L beam across the rear pair with its end holes. These feet hold the EV3 level with the motor. Turn everything back.",
+    "Snu alt opp ned. Skyv en svart pinne inn i det ytterste hullet i hvert av de fire hjørnene på klossen. Trykk en hvit 15L-bjelke på tvers over de to fremre pinnene med hull 1 og 7. Den lange enden går inn under armene. Trykk en grå 7L-bjelke på tvers over de to bakre med endehullene. Disse føttene holder klossen i høyde med motoren. Snu alt tilbake.",
+    "Переверните всё. Вставьте чёрный штифт в крайнее отверстие у каждого из четырёх углов блока. Наденьте поперёк на переднюю пару белую балку 15L отверстиями 1 и 7. Её длинный конец заходит под рычаги. На заднюю пару наденьте крайними отверстиями серую балку 7L. Эти опоры держат блок вровень с мотором. Переверните всё обратно.",
+    "Drehe alles um. Stecke in das äußerste Loch an jeder der vier Ecken des EV3 einen schwarzen Stift. Drücke einen weißen 15L-Balken mit Loch 1 und 7 quer auf das vordere Paar. Sein langes Ende reicht unter die Arme. Drücke einen grauen 7L-Balken mit den Endlöchern quer auf das hintere Paar. Diese Füße halten den EV3 auf gleicher Höhe mit dem Motor. Drehe alles zurück."
+   ],
+   "parts": "2780-0:4 32278-15:1 32524-71:1"
+  },
+  {
+   "text": [
+    "Build the cup on the table. The pictures show its final place. Take two grey 7L beams and count from the front. Push a long blue pin into holes 1, 5 and 6 of each beam until its collar stops. Now every pin sticks out 1L on both sides.",
+    "Bygg koppen på bordet. Bildene viser hvor den skal til slutt. Ta to grå 7L-bjelker og tell forfra. Skyv en lang blå pinne inn i hull 1, 5 og 6 i hver bjelke til kragen stopper. Nå stikker hver pinne ut 1L på begge sider.",
+    "Соберите чашку на столе. На рисунках показано её конечное место. Возьмите две серые балки 7L и считайте спереди. В отверстия 1, 5 и 6 каждой балки вставьте длинные синие штифты до упора буртика. Теперь каждый штифт торчит на 1L с обеих сторон.",
+    "Baue den Becher auf dem Tisch. Die Bilder zeigen seinen Platz am Ende. Nimm zwei graue 7L-Balken und zähle von vorn. Stecke in Loch 1, 5 und 6 jedes Balkens einen langen blauen Stift, bis der Kragen anliegt. Jetzt steht jeder Stift auf beiden Seiten 1L heraus."
    ],
    "parts": "32524-71:2 6558-1:6",
    "detail": true
   },
   {
    "text": [
-    "Slide a 5 × 7 frame on each side at holes 1 and 5. These two upright frames represent the decorative cup.",
-    "Sett en 5 × 7-ramme på hver side i hull 1 og 5. De stående rammene utgjør pyntekoppen.",
-    "Установите рамки 5 × 7 по бокам на штифты в отверстиях 1 и 5. Вертикальные рамки изображают декоративную чашку.",
-    "Stecke beidseits einen 5 × 7-Rahmen auf Loch 1 und 5. Die stehenden Rahmen bilden den Schaubecher."
+    "Stand the two beams four holes apart, one above the other. Press a grey 5 × 7 frame onto each side. The long sides of the frames stand upright. The lower beam goes to the lowest holes, the upper beam to the second holes from the top. The pins at hole 6 stay free.",
+    "Hold de to bjelkene over hverandre med fire hulls avstand. Trykk en grå 5 × 7-ramme på hver side. Langsidene på rammene står loddrett. Den nedre bjelken går til de nederste hullene, den øvre til det andre hullet ovenfra. Pinnene i hull 6 blir stående ledige.",
+    "Расположите две балки одну над другой на расстоянии четырёх отверстий. Наденьте с каждой стороны серую рамку 5 × 7. Длинные стороны рамок стоят вертикально. Нижняя балка идёт к самым нижним отверстиям, верхняя — ко вторым сверху. Штифты в отверстии 6 остаются свободными.",
+    "Halte die zwei Balken mit vier Löchern Abstand übereinander. Drücke auf jede Seite einen grauen 5 × 7-Rahmen. Die langen Seiten der Rahmen stehen aufrecht. Der untere Balken kommt an die untersten Löcher, der obere an die zweiten von oben. Die Stifte in Loch 6 bleiben frei."
    ],
    "parts": "64179-71:2",
    "detail": true
   },
   {
    "text": [
-    "Press two L beams onto the remaining tips. Point their short legs back along the lower arms.",
-    "Trykk to L-bjelker på de siste tappene. Vend de korte armene bakover langs de nedre bjelkene.",
-    "Наденьте два уголка на свободные концы. Направьте короткие плечи назад вдоль нижних рычагов.",
-    "Drücke zwei Winkel auf die übrigen Enden. Die kurzen Schenkel weisen an den unteren Armen nach hinten."
+    "Press a grey L beam onto the two free pins on each side. The long arm stands upright: its top hole and its corner hole go onto the pins. The short arm is at the bottom and points to the rear. Push a smooth light grey pin from outside into the second hole from the top and one into the end hole of the short arm, on both sides. Half of each pin sticks out.",
+    "Trykk en grå L-bjelke på de to ledige pinnene på hver side. Langarmen står loddrett: Det øverste hullet og hjørnehullet går på pinnene. Kortarmen er nederst og peker bakover. Skyv en glatt lysegrå pinne utenfra inn i det andre hullet ovenfra og en i endehullet på kortarmen, på begge sider. Halve pinnen stikker ut.",
+    "Наденьте с каждой стороны серую угловую балку на два свободных штифта. Длинное плечо стоит вертикально: на штифты идут его верхнее отверстие и отверстие в углу. Короткое плечо внизу и смотрит назад. С обеих сторон снаружи вставьте гладкий светло-серый штифт во второе отверстие сверху и ещё один в крайнее отверстие короткого плеча. Половина каждого штифта торчит наружу.",
+    "Drücke auf jede Seite einen grauen Winkelbalken auf die zwei freien Stifte. Der lange Arm steht aufrecht: Sein oberstes Loch und das Eckloch kommen auf die Stifte. Der kurze Arm ist unten und zeigt nach hinten. Stecke auf beiden Seiten von außen je einen glatten hellgrauen Stift in das zweite Loch von oben und in das Endloch des kurzen Arms. Je eine Hälfte steht heraus."
    ],
-   "parts": "32526-71:2",
+   "parts": "32526-71:2 3673-71:4",
    "detail": true
   },
   {
    "text": [
-    "Nest the carrier between the arms. Fit four smooth pins from outside at the tips. Check the cup stays vertical in the drawing. No power, real cup or liquid.",
-    "Sett holderen mellom armene. Trykk inn fire glatte pinner utenfra ytterst. Sjekk at koppen står loddrett på tegningen. Ingen strøm, ekte kopp eller væske.",
-    "Вложите держатель между рычагами. Снаружи вставьте четыре гладких штифта в концы. Проверьте вертикаль чашки по рисунку. Без питания, настоящей чашки и жидкости.",
-    "Setze den Halter zwischen die Arme. Stecke vier glatte Stifte von außen durch die Spitzen. Prüfe den senkrechten Becher in der Zeichnung. Kein Strom, echter Becher oder Flüssigkeit."
+    "Press the two smooth pins on the EV3 side of the cup into the front holes of the two arms. Press a grey 13L beam onto the outer side of the hub with holes 1 and 3, and onto the upper smooth pin with its front hole. Slide the last grey 13L beam onto the axle with hole 2 and onto the lower smooth pin. Push a grey bush onto the axle end. Plug the 25 cm lead into the rear of the motor and into port A. Move the arms up and down by hand. The cup must stay upright and nothing may rub. Then lower the cup onto the table. This is the start position. A positive speed on port A lifts it. Lift by 45° at most.",
+    "Trykk de to glatte pinnene på EV3-siden av koppen inn i de fremste hullene i de to armene. Trykk en grå 13L-bjelke på yttersiden av navet med hull 1 og 3 og på den øvre glatte pinnen med det fremste hullet. Skyv den siste grå 13L-bjelken på akselen med hull 2 og på den nedre glatte pinnen. Skyv en grå bøssing på akselenden. Sett kabelen på 25 cm bak i motoren og i port A. Beveg armene opp og ned for hånd. Koppen skal holde seg loddrett, og ingenting skal skrape. Senk så koppen til bordet. Dette er startstillingen. Positiv fart på port A løfter den. Løft høyst 45°.",
+    "Вставьте два гладких штифта чашки со стороны EV3 в передние отверстия двух рычагов. Серую балку 13L наденьте отверстиями 1 и 3 на наружную сторону ступицы, а передним отверстием — на верхний гладкий штифт. Последнюю серую балку 13L наденьте отверстием 2 на ось и передним отверстием на нижний гладкий штифт. На конец оси наденьте серую втулку. Кабель 25 см вставьте сзади в мотор и в порт A. Подвигайте рычаги рукой вверх и вниз. Чашка должна оставаться вертикальной, ничто не должно тереться. Затем опустите чашку на стол. Это начальное положение. Положительная скорость на порту A поднимает её. Поднимайте не больше чем на 45°.",
+    "Drücke die zwei glatten Stifte an der EV3-Seite des Bechers in die vordersten Löcher der zwei Arme. Drücke einen grauen 13L-Balken mit Loch 1 und 3 auf die Außenseite der Nabe und mit dem vordersten Loch auf den oberen glatten Stift. Schiebe den letzten grauen 13L-Balken mit Loch 2 auf die Achse und mit dem vordersten Loch auf den unteren glatten Stift. Schiebe auf das Achsende eine graue Buchse. Stecke das 25-cm-Kabel hinten in den Motor und in Anschluss A. Bewege die Arme von Hand auf und ab. Der Becher muss senkrecht bleiben und nichts darf schleifen. Senke ihn dann auf den Tisch. Das ist die Startstellung. Eine positive Geschwindigkeit an Anschluss A hebt ihn. Hebe höchstens 45°."
    ],
-   "parts": "3673-71:4",
+   "parts": "41239-71:2 3713-71:1",
    "detail": true
   }
  ]

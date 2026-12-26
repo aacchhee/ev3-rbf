@@ -18,6 +18,7 @@
   "dock",
   "return"
  ],
+ "use": [],
  "credit": "Model inspired by Fllcasts",
  "steps": [
   {
@@ -51,30 +52,30 @@
   },
   {
    "text": [
-    "Press a white bent beam onto the two blue ends on each side, using holes 2 and 4 of the long leg from the top. The short leg is at the bottom and points back.",
-    "Trykk en hvit bøyd bjelke på de to blå endene på hver side. Bruk hull 2 og 4 i den lange armen ovenfra. Den korte armen er nederst og peker bakover.",
-    "С каждого бока наденьте белую изогнутую балку на два синих конца отверстиями 2 и 4 длинного плеча, считая сверху. Короткое плечо находится внизу и смотрит назад.",
-    "Drücke auf jeder Seite einen weißen gebogenen Balken auf die beiden blauen Enden. Nimm die Löcher 2 und 4 des langen Schenkels von oben. Der kurze Schenkel liegt unten und zeigt nach hinten."
-   ],
-   "parts": "32009-15:2",
-   "detail": true
-  },
-  {
-   "text": [
-    "Put the two large motors side by side with the red hubs at the front. Work on the outer side of each upper motor tab. Press the cross end of a blue axle pin into the middle hole. Press a black pin into the hole nearest the motor socket.",
-    "Legg de to store motorene ved siden av hverandre med de røde navene foran. Arbeid på yttersiden av hver øvre motorflik. Trykk kryssenden av en blå akselpinne i midthullet. Trykk en svart pinne i hullet nærmest motorkontakten.",
-    "Положите два больших мотора рядом, красными ступицами вперёд. Работайте с наружной стороны верхнего ушка каждого мотора. В среднее отверстие вставьте синий осевой штифт крестовым концом. В отверстие, ближайшее к разъёму мотора, вставьте чёрный штифт.",
-    "Lege die beiden großen Motoren nebeneinander, die roten Naben liegen vorn. Arbeite an der Außenseite jeder oberen Motorlasche. Drücke das Kreuzende eines blauen Achsstifts in das mittlere Loch. Drücke einen schwarzen Stift in das Loch, das der Motorbuchse am nächsten ist."
+    "Build two motor units on the table. Lay the two large motors side by side with the red hubs at the front. Work on the outer side of each upper motor tab. Press the cross end of a blue axle pin into the middle hole. Press a black pin into the hole nearest the motor socket.",
+    "Bygg to motorenheter på bordet. Legg de to store motorene ved siden av hverandre med de røde navene foran. Arbeid på yttersiden av hver øvre motorflik. Trykk kryssenden av en blå akselpinne i midthullet. Trykk en svart pinne i hullet nærmest motorkontakten.",
+    "Соберите на столе два моторных узла. Положите два больших мотора рядом, красными ступицами вперёд. Работайте с наружной стороны верхнего ушка каждого мотора. В среднее отверстие вставьте синий осевой штифт крестовым концом. В отверстие, ближайшее к разъёму мотора, вставьте чёрный штифт.",
+    "Baue zwei Motoreinheiten auf dem Tisch. Lege die beiden großen Motoren nebeneinander, die roten Naben liegen vorn. Arbeite an der Außenseite jeder oberen Motorlasche. Drücke das Kreuzende eines blauen Achsstifts in das mittlere Loch. Drücke einen schwarzen Stift in das Loch, das der Motorbuchse am nächsten ist."
    ],
    "parts": "2780-0:2 43093-1:2 95658-15:2",
    "detail": true
   },
   {
    "text": [
-    "Bring the motors up from below between the white beams. Slide them outwards. The blue pin goes into the first hole after the bend of the short leg, the black pin into the next hole. The last hole stays empty. From behind, press the short ends of two long blue pins into the inner and the middle hole of the upper row on each motor back.",
-    "Før motorene opp nedenfra mellom de hvite bjelkene. Skyv dem utover. Den blå pinnen går i det første hullet etter knekken på den korte armen, den svarte pinnen i det neste. Det siste hullet er tomt. Bakfra trykker du kortendene av to lange blå pinner i det indre og det midterste hullet i den øvre raden bak på hver motor.",
-    "Поднимите моторы снизу между белыми балками. Сдвиньте их наружу. Синий штифт входит в первое отверстие короткого плеча после сгиба, чёрный в следующее. Последнее отверстие остаётся пустым. Сзади вставьте короткие концы двух длинных синих штифтов во внутреннее и среднее отверстия верхнего ряда на каждом моторе.",
-    "Führe die Motoren von unten zwischen die weißen Balken. Schiebe sie nach außen. Der blaue Stift kommt in das erste Loch nach dem Knick des kurzen Schenkels, der schwarze Stift in das nächste. Das letzte Loch bleibt leer. Drücke von hinten die kurzen Enden zweier langer blauer Stifte in das innere und das mittlere Loch der oberen Reihe an jeder Motorrückseite."
+    "Press the short leg of a white bent beam from outside onto the two pins of each motor. The blue pin goes into the first hole after the bend, the black pin into the next hole. The last hole stays empty. The long leg stands up near the red hub.",
+    "Trykk den korte armen på en hvit bøyd bjelke utenfra på de to pinnene på hver motor. Den blå pinnen går i det første hullet etter knekken, den svarte pinnen i det neste. Det siste hullet er tomt. Den lange armen står opp nær det røde navet.",
+    "На два штифта каждого мотора снаружи наденьте короткое плечо белой изогнутой балки. Синий штифт входит в первое отверстие после сгиба, чёрный в следующее. Последнее отверстие остаётся пустым. Длинное плечо стоит вертикально рядом с красной ступицей.",
+    "Drücke den kurzen Schenkel eines weißen gebogenen Balkens von außen auf die beiden Stifte jedes Motors. Der blaue Stift kommt in das erste Loch nach dem Knick, der schwarze Stift in das nächste. Das letzte Loch bleibt leer. Der lange Schenkel steht nahe der roten Nabe nach oben."
+   ],
+   "parts": "32009-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press the motor units onto the robot from the left and from the right. The white beams stay on the outside. Holes 2 and 4 of the long leg, counted from the top, go onto the two blue ends. Hold the robot on the other side while you press. A battery pack leaves less than 1 mm beside each motor. The motors must not press on it. Then, from behind, press the short ends of two long blue pins into the inner and the middle hole of the upper row on each motor back.",
+    "Trykk motorenhetene på roboten fra venstre og fra høyre. De hvite bjelkene er ytterst. Hull 2 og 4 i den lange armen, telt ovenfra, går på de to blå endene. Hold imot på den andre siden mens du trykker. Ved siden av en batteripakke er det mindre enn 1 mm til hver motor. Motorene skal ikke trykke på den. Bakfra trykker du så kortendene av to lange blå pinner i det indre og det midterste hullet i den øvre raden bak på hver motor.",
+    "Наденьте моторные узлы на робота слева и справа. Белые балки остаются снаружи. Отверстия 2 и 4 длинного плеча, считая сверху, садятся на два синих конца. Нажимая, придерживайте робота с другой стороны. Между аккумулятором и каждым мотором остаётся меньше 1 мм. Моторы не должны на него давить. Затем сзади вставьте короткие концы двух длинных синих штифтов во внутреннее и среднее отверстия верхнего ряда на каждом моторе.",
+    "Drücke die Motoreinheiten von links und von rechts auf den Roboter. Die weißen Balken liegen außen. Die Löcher 2 und 4 des langen Schenkels, von oben gezählt, kommen auf die beiden blauen Enden. Halte beim Drücken auf der anderen Seite dagegen. Neben einem Akku bleibt zu jedem Motor weniger als 1 mm frei. Die Motoren dürfen nicht auf ihn drücken. Drücke dann von hinten die kurzen Enden zweier langer blauer Stifte in das innere und das mittlere Loch der oberen Reihe an jeder Motorrückseite."
    ],
    "parts": "6558-1:4",
    "detail": true
@@ -181,10 +182,10 @@
   },
   {
    "text": [
-    "Rear support. Press the ball holder onto the two black pins with its opening down. Press the steel ball in from below until it clicks. Look from behind. Connect the left motor to port B and the right motor to port C with the 25 cm cables. Both wheels and the ball must touch the floor. The fingers hang about 9 mm above it.",
-    "Støtte bak. Trykk kuleholderen på de to svarte pinnene med åpningen ned. Trykk stålkulen inn nedenfra til den klikker på plass. Se bakfra. Koble venstre motor til port B og høyre motor til port C med kablene på 25 cm. Begge hjulene og kulen skal berøre gulvet. Fingrene henger omtrent 9 mm over det.",
-    "Задняя опора. Наденьте держатель шара на два чёрных штифта отверстием вниз. Вставьте снизу стальной шар до щелчка. Посмотрите сзади. Кабелями 25 см подключите левый мотор к порту B, правый к порту C. Оба колеса и шар должны касаться пола. Пальцы висят примерно в 9 мм над ним.",
-    "Hintere Stütze. Drücke den Kugelhalter mit der Öffnung nach unten auf die beiden schwarzen Stifte. Drücke die Stahlkugel von unten ein, bis sie einrastet. Schau von hinten. Verbinde mit den 25-cm-Kabeln den linken Motor mit Anschluss B und den rechten Motor mit Anschluss C. Beide Räder und die Kugel müssen den Boden berühren. Die Finger hängen etwa 9 mm darüber."
+    "Rear support. Press the ball holder onto the two black pins with its opening down. Press the steel ball in from below until it clicks. Look from behind. Connect the left motor to port B and the right motor to port C with the 25 cm cables. Both wheels and the ball must touch the floor. The fingers hang about 9 mm above it. Try a light, low object first. A tall, narrow one may tip over instead.",
+    "Støtte bak. Trykk kuleholderen på de to svarte pinnene med åpningen ned. Trykk stålkulen inn nedenfra til den klikker på plass. Se bakfra. Koble venstre motor til port B og høyre motor til port C med kablene på 25 cm. Begge hjulene og kulen skal berøre gulvet. Fingrene henger omtrent 9 mm over det. Prøv først med en lett og lav gjenstand. En høy og smal kan velte i stedet.",
+    "Задняя опора. Наденьте держатель шара на два чёрных штифта отверстием вниз. Вставьте снизу стальной шар до щелчка. Посмотрите сзади. Кабелями 25 см подключите левый мотор к порту B, правый к порту C. Оба колеса и шар должны касаться пола. Пальцы висят примерно в 9 мм над ним. Сначала попробуйте лёгкий низкий предмет. Высокий и узкий может опрокинуться.",
+    "Hintere Stütze. Drücke den Kugelhalter mit der Öffnung nach unten auf die beiden schwarzen Stifte. Drücke die Stahlkugel von unten ein, bis sie einrastet. Schau von hinten. Verbinde mit den 25-cm-Kabeln den linken Motor mit Anschluss B und den rechten Motor mit Anschluss C. Beide Räder und die Kugel müssen den Boden berühren. Die Finger hängen etwa 9 mm darüber. Probiere zuerst einen leichten, niedrigen Gegenstand. Ein hoher, schmaler kann stattdessen umkippen."
    ],
    "parts": "92911-72:1 99948-494:1",
    "detail": true
