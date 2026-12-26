@@ -78,7 +78,7 @@ DEMOS = {
                            stripe()),
     "droidbot-2": Demo(el.droidbot_2, EV3L, "Compare the two stripe edges", stripe()),
     "cor3": Demo(el.cor3, EV3L, "Move, dip the tool and reverse", buttons=(2,)),
-    "droidbot-jr": Demo(el.droidbot_jr, EV3L, "Stop for a nearby object", ir((70, 50, 25))),
+    "droidbot-jr": Demo(el.droidbot_jr, EV3L, "Reverse and stop for a nearby object", ir((70, 50, 25))),
     "homi3": Demo(el.homi3, EV3L, "Follow an edge using port 1", {1: (29, (45, 30, 10, 50, 80))}),
     "endeavour": Demo(el.endeavour, EV3L, "Stop on range or bumper",
                       {1: (16, (0, 0, 100)), 4: (30, (500, 400, 300))}),

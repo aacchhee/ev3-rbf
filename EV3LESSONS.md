@@ -34,7 +34,7 @@ Extra parts and substitutions matter, even for builds with a named kit.
 |---|---|---|
 | [DroidBot 2.0](https://ev3lessons.com/RobotDesigns/instructions/droidbot2instructions.pdf) · Seshan brothers | `droidbot-2` | 45544 plus a second EV3 color sensor. Follow a stripe with 1 left and 3 right. |
 | [COR3](https://ev3lessons.com/RobotDesigns/instructions/COR3.pdf) · Michael Buss Andersen | `cor3` | 45544. Enter moves the geared base briefly, dips medium A and returns. |
-| [DroidBot Jr](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) · Seshan brothers | `droidbot-jr` | 31313. Fit the IR module on 4 even though the PDF omits it. Stop at relative proximity 25. |
+| [DroidBot Jr](https://ev3lessons.com/RobotDesigns/instructions/DroidJR.pdf) · Seshan brothers | `droidbot-jr` | 31313. The IR sensor on 4 looks backwards. Build it with our three extra steps, because the PDF omits it. Reverse in short moves and stop at relative proximity 25. |
 | [HOMI3](https://ev3lessons.com/RobotDesigns/instructions/HOMI.pdf) · Markus Böge | `homi3` | 31313. Single color sensor on **1**. Compare five readings against a target of 45%. |
 | [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) · Seshan brothers | `enterprise` | 31313. Half-turn out and back. Add `-range` for IR or `-dual` for two color sensors. |
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) · Seshan brothers | `endeavour` | 45544. Touch on 1, 200 mm or closer, or no echo on 4 ends the approach. |
