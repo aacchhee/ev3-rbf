@@ -1,0 +1,211 @@
+---
+title: "Six-legged rocker"
+format:
+  html:
+    theme: none
+    toc: false
+    minimal: true
+---
+
+```{=html}
+<style>
+body>header,#title-block-header,h1.title{display:none}body{margin:0;color:#173243;font:17px/1.45 system-ui;background:#f2f6f6}
+#manual{max-width:1180px;margin:auto;padding:0 3vw 18px}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.65rem 0;flex-wrap:wrap}
+header b{font-size:clamp(19px,3.5vw,31px);letter-spacing:-.04em}
+nav{position:sticky;top:0;background:#f2f6f6;z-index:1;border-top:1px solid #cad9dd}
+button,select{background:white;border:1px solid #99adb5;border-radius:9px;font:inherit;min-height:46px;padding:6px 13px;color:inherit}
+button{background:#08545d;color:white;font-size:21px;cursor:pointer;min-width:65px}button:disabled{opacity:.4}
+article{border:1px solid #d7e2e5;background:white;border-radius:16px;padding:16px}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+aside{min-width:0}strong{color:#075865}h3,p,ul{margin:8px 0}ul{list-style:none;padding:0;font-size:14px}
+li{border-top:1px solid #e0e7e8;padding:6px 0}li b{color:#066567}code{font-size:14px}
+img{cursor:zoom-in;display:block;width:100%;object-fit:contain;max-height:68vh}
+figure{margin:0}figcaption{font-size:13px;text-align:center}
+.portraits{display:flex;gap:.7em}.portraits figure{width:32%}
+.close img{max-height:26vh}footer{display:block;font-size:14px;color:#43606a}a{color:#075965}
+dialog{width:94vw;border:0;border-radius:14px}dialog button{position:absolute;top:8px;right:8px}dialog img{max-height:84vh;cursor:zoom-out}
+dialog::backdrop{background:#102b39bf}#manual span[lang]{display:none}
+#manual[data-l=en] span[lang=en],#manual[data-l=nb] span[lang=nb],#manual[data-l=ru] span[lang=ru],#manual[data-l=de] span[lang=de]{display:inline}
+@media(max-aspect-ratio:1/1),(max-width:720px){.grid{grid-template-columns:1fr;gap:12px}img{max-height:42vh}.close{float:right;max-width:46%;margin-left:.8rem}ul{clear:both}}
+</style>
+<main id="manual" data-l="en">
+<header><b>Six-legged rocker</b><select aria-label="Language"><option value="en">English</option><option value="nb">Bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev" aria-label="Previous">←</button><select id="jump" aria-label="Step"></select><button id="next" aria-label="Next">→</button></nav>
+<article id="s0"><div class="grid"><div><img src="cover.png" alt="Six-legged rocker" tabindex="0" role="button"></div><aside><strong><span lang="en">CAD study · no physical test</span><span lang="nb">CAD-modell · ikke fysisk testet</span><span lang="ru">Модель САПР · без физических испытаний</span><span lang="de">CAD-Modell · kein Praxistest</span></strong><p><span lang="en">Earlier parts are pale. Open any drawing to enlarge it.</span><span lang="nb">Tidligere deler er lyse. Trykk på en tegning for å forstørre den.</span><span lang="ru">Ранее установленные детали бледнее. Нажмите на рисунок для увеличения.</span><span lang="de">Bereits montierte Teile sind blass. Tippe zum Vergrößern auf ein Bild.</span></p><div class="portraits">
+<figure><img src="front.png" alt="front" tabindex="0" role="button"><figcaption><span lang="en">Front</span><span lang="nb">Foran</span><span lang="ru">Спереди</span><span lang="de">Vorne</span></figcaption></figure>
+<figure><img src="back.png" alt="back" tabindex="0" role="button"><figcaption><span lang="en">Back</span><span lang="nb">Bak</span><span lang="ru">Сзади</span><span lang="de">Hinten</span></figcaption></figure>
+<figure><img src="underside.png" alt="underside" tabindex="0" role="button"><figcaption><span lang="en">Underneath</span><span lang="nb">Underside</span><span lang="ru">Снизу</span><span lang="de">Unterseite</span></figcaption></figure>
+</div></aside></div></article>
+<article id="s1" hidden><div class="grid"><div><img src="steps/01.png" alt="1" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 1 / 20</strong><p><span lang="en">Start the six-legged rocker. Lay the two 15L rails six holes apart. Place three pins under each rail, at holes 1, 9 and 15 from the output end.</span><span lang="nb">Start med rammen til de seks beina. Legg de to 15L-bjelkene med seks hulls avstand. Sett pinner under hver bjelke i hull 1, 9 og 15 fra motorportene.</span><span lang="ru">Начните со схемы для шести ног. Разнесите балки 15L на шесть шагов. Вставьте штифты снизу в отверстия 1, 9 и 15 от края с портами моторов.</span><span lang="de">Beginne mit dem Rahmen für sechs Beine. Lege die 15L-Träger sechs Lochabstände auseinander. Setze von unten Stifte in Loch 1, 9 und 15 ab der Motorseite.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>32278</code> · White · Technic Beam 15</li>
+<li><b>6 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+</ul></aside></div></article>
+<article id="s2" hidden><div class="grid"><div><img src="steps/02.png" alt="2" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 2 / 20</strong><p><span lang="en">Fit three 11L ties. Pin through the third hole from each end. The middle tie sits one hole behind the centre.</span><span lang="nb">Fest tre 11L-tverrbjelker i tredje hull fra hver ende. Den midterste ligger ett hull bak midten.</span><span lang="ru">Поставьте три поперечины 11L на третьи отверстия от краёв. Средняя балка смещена на один шаг назад.</span><span lang="de">Stecke die drei 11L-Querträger auf die jeweils dritten Löcher von außen. Der mittlere Träger sitzt ein Loch hinter der Mitte.</span></p>
+<figure class="close"><img src="steps/02-detail.png" alt="2 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>3 ×</b> <code>32525</code> · Light Bluish Grey · Technic Beam 11</li>
+</ul></aside></div></article>
+<article id="s3" hidden><div class="grid"><div><img src="steps/03.png" alt="3" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 3 / 20</strong><p><span lang="en">Use holes 2 and 4 from each end of all three crossbars. Insert blue pins with the axle ends down. Fit the blocks with their eyes pointing out under holes 1 and 3.</span><span lang="nb">Bruk hull 2 og 4 fra hver ende av alle tre tverrbjelkene. Sett blå pinner med akselendene ned. Fest klossene med hullene utover under hull 1 og 3.</span><span lang="ru">Вставьте синие штифты полуосями вниз в отверстия 2 и 4 от обоих краёв каждой из трёх перекладин. Наденьте блоки, развернув проушины наружу под отверстиями 1 и 3.</span><span lang="de">Nutze an allen drei Querträgern Loch 2 und 4 von jedem Ende. Setze die blauen Stifte mit den Achsenden nach unten ein. Richte die Ösen der Verbinder nach außen unter Loch 1 und 3.</span></p>
+<figure class="close"><img src="steps/03-detail.png" alt="3 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>12 ×</b> <code>43093</code> · Blue · Technic Axle Pin with Friction</li>
+<li><b>12 ×</b> <code>6536</code> · Light Bluish Grey · Technic Cross Block 1 x 2 (Axle/Pin)</li>
+</ul></aside></div></article>
+<article id="s4" hidden><div class="grid"><div><img src="steps/04.png" alt="4" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 4 / 20</strong><p><span lang="en">Fit six L hangers with short arms pointing in. Place them inside the end pairs and on the input side of the middle pair. Lock the inner tip with a black pin and the elbow with a tan pin. Leave one tan module for the moving link.</span><span lang="nb">Monter seks L-vinkler med korte armer inn. Sett dem innenfor endeparene og mot inngangene i midten. Fest innertuppen med en svart pinne og hjørnet med en beige. La ett hakk stå ut til staget.</span><span lang="ru">Прикрепите шесть уголков короткими плечами внутрь. На концах ставьте их изнутри, в центре со стороны входных портов. Закрепите короткий конец чёрным штифтом, угол бежевым. Оставьте один шаг под тягу.</span><span lang="de">Montiere sechs Winkel mit den kurzen Schenkeln oben nach innen. An den Enden liegen sie innen, in der Mitte auf der Eingangsseite. Sichere die innere Spitze mit Schwarz und die Ecke mit Beige. Lass ein Modul für die Schwinge frei.</span></p>
+<figure class="close"><img src="steps/04-detail.png" alt="4 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>32526</code> · Light Bluish Grey · Technic Beam 3 x 5 Bent 90</li>
+<li><b>6 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+<li><b>6 ×</b> <code>32556a</code> · Tan · Technic Pin Long without Friction with Single Slot</li>
+</ul></aside></div></article>
+<article id="s5" hidden><div class="grid"><div><img src="steps/05.png" alt="5" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 5 / 20</strong><p><span lang="en">Fit blue axle pins in holes 4 and 6 of both rails. Keep the four blocks loose. Point their round eyes one hole back. Push black pins into the eyes from inside.</span><span lang="nb">Sett blå akselpinner i hull 4 og 6 på begge bjelkene. Hold de fire festene løse. Vend de runde hullene ett hakk bak og sett inn svarte pinner fra innsiden.</span><span lang="ru">Вставьте синие полуоси со штифтами в отверстия 4 и 6 обеих балок. Четыре блока пока не крепите. Направьте проушины на шаг назад. Вставьте чёрные штифты изнутри.</span><span lang="de">Setze blaue Achsstifte in Loch 4 und 6 beider Träger. Lass die vier Verbinder lose. Richte die Ösen ein Loch nach hinten und stecke die schwarzen Stifte von innen ein.</span></p>
+<figure class="close"><img src="steps/05-detail.png" alt="5 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>43093</code> · Blue · Technic Axle Pin with Friction</li>
+<li><b>4 ×</b> <code>6536</code> · Light Bluish Grey · Technic Cross Block 1 x 2 (Axle/Pin)</li>
+<li><b>4 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+</ul></aside></div></article>
+<article id="s6" hidden><div class="grid"><div><img src="steps/06.png" alt="6" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 6 / 20</strong><p><span lang="en">With the output towards A–D, pin both 5L hangers to the motor in black. Push the blue axle ends into the lower crosses from both sides. Seat the round ends in hole 2 from below on both 9L hangers. Add the loose blocks at the tops, then press the unit up onto all four axle ends.</span><span lang="nb">Rett motoren mot A–D. Fest begge 5L-oppheng med svarte pinner. Før de blå akselendene inn i de nedre krysshullene fra hver side. Fest de runde endene i hull 2 nedenfra på 9L-opphengene. Sett de løse festene øverst. Press enheten opp på de fire akselendene.</span><span lang="ru">Направьте выход мотора к A–D. Закрепите подвески 5L чёрными штифтами. Вставьте синие полуоси в нижние кресты с обеих сторон. На круглые концы наденьте подвески 9L через отверстия 2 снизу. Закрепите блоки сверху на подвесках и наденьте весь узел снизу на четыре полуоси.</span><span lang="de">Richte den Motor auf A–D. Befestige die 5L-Hänger mit schwarzen Stiften. Drücke die blauen Achsenden von beiden Seiten in die unteren Kreuze. Die runden Enden kommen in Loch 2 von unten der 9L-Hänger. Setze die losen Verbinder oben an die Hänger und drücke die Einheit von unten auf alle vier Achsenden.</span></p>
+<figure class="close"><img src="steps/06-detail.png" alt="6 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>1 ×</b> <code>99455</code> · White · Electric Mindstorms EV3 Medium Motor</li>
+<li><b>2 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+<li><b>2 ×</b> <code>43093</code> · Blue · Technic Axle Pin with Friction</li>
+<li><b>2 ×</b> <code>32316</code> · Light Bluish Grey · Technic Beam 5</li>
+<li><b>2 ×</b> <code>40490</code> · Light Bluish Grey · Technic Beam 9</li>
+</ul></aside></div></article>
+<article id="s7" hidden><div class="grid"><div><img src="steps/07.png" alt="7" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 7 / 20</strong><p><span lang="en">Slide a 3L axle into the output. Seat a 40-tooth gear on the end with a half-module gap to the motor. Centre a tooth opposite a gap on either side.</span><span lang="nb">Sett en 3L-aksel i motoren. Monter et 40-tannshjul ytterst med en halv modul til motoren. La tennene møte mellomrommene på begge sider.</span><span lang="ru">Вставьте ось 3L в мотор. Поставьте шестерню на 40 зубьев на конце, оставив зазор в полмодуля. Совместите зубцы с впадинами с обеих сторон.</span><span lang="de">Stecke eine 3L-Achse in den Ausgang. Lasse zwischen dem Motor und dem 40-Zahn-Rad ein halbes Modul frei. Auf beiden Seiten trifft Zahn auf Lücke.</span></p>
+<figure class="close"><img src="steps/07-detail.png" alt="7 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>1 ×</b> <code>4519</code> · Light Bluish Grey · Technic Axle 3</li>
+<li><b>1 ×</b> <code>3649</code> · Light Bluish Grey · Technic Gear 40 Tooth</li>
+</ul></aside></div></article>
+<article id="s8" hidden><div class="grid"><div><img src="steps/08.png" alt="8" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 8 / 20</strong><p><span lang="en">Insert each 9L axle from the inputs. Add two bushes before the middle hanger and a 24T gear just after it. Then add the coupler. Feed a 6L axle from A–D through the front hanger and a 40T gear into the coupler.</span><span lang="nb">Tre inn hver 9L-aksel fra inngangene. Sett to bøssinger før midtre oppheng og et 24-tannshjul rett etter. Sett på skjøten. Tre en 6L-aksel fra A–D gjennom fremre oppheng og et 40-tannshjul inn i skjøten.</span><span lang="ru">Вставьте оси 9L от входов. Перед средней опорой наденьте две втулки, сразу за ней шестерню на 24 зуба. Затем поставьте муфту. Со стороны A–D введите в муфту ось 6L через переднюю опору и шестерню на 40 зубьев.</span><span lang="de">Führe die 9L-Achsen von den Eingängen her ein. Vor die mittlere Stütze kommen zwei Buchsen, direkt dahinter ein 24er-Rad. Stecke dann die Kupplung auf. Schiebe von A–D eine 6L-Achse durch die vordere Stütze und ein 40er-Rad in die Kupplung.</span></p>
+<figure class="close"><img src="steps/08-detail.png" alt="8 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>60485</code> · Light Bluish Grey · Technic Axle 9</li>
+<li><b>4 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+<li><b>2 ×</b> <code>3648b</code> · Dark Bluish Grey · Technic Gear 24 Tooth with Single Axle Hole</li>
+<li><b>2 ×</b> <code>59443</code> · Light Bluish Grey · Technic Axle Joiner Inline Smooth</li>
+<li><b>2 ×</b> <code>3706</code> · Black · Technic Axle 6</li>
+<li><b>2 ×</b> <code>3649</code> · Light Bluish Grey · Technic Gear 40 Tooth</li>
+</ul></aside></div></article>
+<article id="s9" hidden><div class="grid"><div><img src="steps/09.png" alt="9" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 9 / 20</strong><p><span lang="en">Fit the four remaining 24-tooth wheels. From the motor-port end, choose the upper hole nearest the centre on the end pairs. Use the lower outside hole on the middle pair.</span><span lang="nb">Monter de fire siste 24-tannshjulene. Sett fra motorportene velger du øvre hull mot midten på endeparene. I midten velger du nedre hull ut mot siden.</span><span lang="ru">Наденьте четыре оставшиеся шестерни с 24 зубьями. Смотрите со стороны моторных портов. На крайних парах выберите верхнее внутреннее отверстие, на средней нижнее наружное.</span><span lang="de">Setze die vier übrigen 24-Zahn-Räder auf. Vom Motoranschluss aus wähle bei den Endpaaren das obere innere Loch und beim mittleren Paar das untere äußere Loch.</span></p>
+<figure class="close"><img src="steps/09-detail.png" alt="9 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>3648b</code> · Dark Bluish Grey · Technic Gear 24 Tooth with Single Axle Hole</li>
+</ul></aside></div></article>
+<article id="s10" hidden><div class="grid"><div><img src="steps/10.png" alt="10" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 10 / 20</strong><p><span lang="en">Insert a smooth grey pin in each selected hole. Compare both ends before fitting the white rods. This sets a proposed static pose only.</span><span lang="nb">Sett en glatt grå pinne i hvert valgt hull. Sammenlign endene før du monterer de hvite stagene. Dette er kun en foreslått stilling.</span><span lang="ru">Вставьте гладкие серые штифты в выбранные отверстия. Перед установкой белых тяг сравните оба конца. Показана только предполагаемая поза.</span><span lang="de">Setze je einen glatten grauen Stift ins gewählte Loch. Vergleiche beide Enden vor dem Einbau der weißen Streben. Die Stellung ist ein Vorschlag.</span></p>
+<figure class="close"><img src="steps/10-detail.png" alt="10 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>3673</code> · Light Bluish Grey · Technic Pin</li>
+</ul></aside></div></article>
+<article id="s11" hidden><div class="grid"><div><img src="steps/11.png" alt="11" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 11 / 20</strong><p><span lang="en">Fit the grey 13L links on the upper pivots. From the same end check that each pair opens outwards and upwards.</span><span lang="nb">Sett de grå 13L-stagene på de øvre dreiepinnene. Se fra samme ende og sjekk at hvert par går oppover og utover.</span><span lang="ru">Поставьте серые тяги 13L на верхние шарниры. Глядя с того же торца, проверьте, что каждая пара расходится вверх и наружу.</span><span lang="de">Setze die grauen 13L-Streben auf die oberen Drehpunkte. Prüfe vom selben Ende, dass jedes Paar nach oben auseinanderläuft.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>41239</code> · Dark Bluish Grey · Technic Beam 13</li>
+</ul></aside></div></article>
+<article id="s12" hidden><div class="grid"><div><img src="steps/12.png" alt="12" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 12 / 20</strong><p><span lang="en">Place the first hole of each white 13L rod on its grey pin. Leave hole 13 open. Hole 12 takes the knee pivot.</span><span lang="nb">Sett første hull i hvert hvite 13L-stag på den grå pinnen. La hull 13 stå åpent. Kneleddet går i hull 12.</span><span lang="ru">Наденьте белые тяги 13L первыми отверстиями на серые штифты. Оставьте отверстие 13 свободным. В отверстие 12 войдёт шарнир колена.</span><span lang="de">Setze Loch 1 jeder weißen 13L-Strebe auf den grauen Stift. Loch 13 bleibt frei. Loch 12 nimmt den Kniezapfen auf.</span></p>
+<figure class="close"><img src="steps/12-detail.png" alt="12 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>41239</code> · White · Technic Beam 13</li>
+</ul></aside></div></article>
+<article id="s13" hidden><div class="grid"><div><img src="steps/13.png" alt="13" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 13 / 20</strong><p><span lang="en">Centre a tan pivot in every grey tip and in hole 12 of every white rod. Keep five intervals between these two pivots.</span><span lang="nb">Sentrer beige dreiepinner i de grå tuppene og i hull 12 på de hvite stagene. La det være fem hullavstander mellom pinnene.</span><span lang="ru">Установите бежевые штифты по центру серых концов и в отверстиях 12 белых тяг. Расстояние между шарнирами равно пяти шагам.</span><span lang="de">Setze die beigen Drehstifte mittig in die grauen Enden und in Loch 12 der weißen Streben. Der Abstand beträgt fünf Lochschritte.</span></p>
+<figure class="close"><img src="steps/13-detail.png" alt="13 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>12 ×</b> <code>32556a</code> · Tan · Technic Pin Long without Friction with Single Slot</li>
+</ul></aside></div></article>
+<article id="s14" hidden><div class="grid"><div><img src="steps/14.png" alt="14" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 14 / 20</strong><p><span lang="en">Trap each pair of pivots between two white 15L beams. Count from the top and use holes 1 and 6. Make six separate forks.</span><span lang="nb">Legg hvert pinnepar mellom to hvite 15L-bjelker. Bruk hull 1 og 6 ovenfra. Lag seks separate gafler.</span><span lang="ru">Зажмите каждую пару шарниров между двумя белыми балками 15L. Считайте сверху, используйте отверстия 1 и 6. Всего шесть вилок.</span><span lang="de">Fasse je zwei Drehstifte zwischen zwei weißen 15L-Trägern. Nutze Loch 1 und 6 von oben. Baue sechs einzelne Gabeln.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>12 ×</b> <code>32278</code> · White · Technic Beam 15</li>
+</ul></aside></div></article>
+<article id="s15" hidden><div class="grid"><div><img src="steps/15.png" alt="15" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 15 / 20</strong><p><span lang="en">Lock the elbow with a 5L brace on the outer face. Use hole 5 on the grey beam and the white fork, counting their common top pivot as hole 1. Add a 3L shaft at the grey beam and a stopped 4L shaft at the fork. Space each with a bush.</span><span lang="nb">Lås vinkelen med en 5L-bjelke på utsiden. Bruk hull 5 på den grå bjelken og den hvite gaffelen. Tell det felles øvre leddet som hull 1. Sett en 3L-aksel ved det grå staget og en 4L-aksel med stopp i gaffelen. Bruk en hylse på hver.</span><span lang="ru">Закрепите угол наружной распоркой 5L. Используйте пятые отверстия серой балки и белой вилки, считая общий верхний шарнир первым отверстием. Вставьте ось 3L со стороны серой тяги и ось 4L с упором в вилку. Поставьте по втулке на обе оси.</span><span lang="de">Sichere die Ecke außen mit einer 5L-Strebe. Nutze Loch 5 am grauen Träger und an der weißen Gabel. Zähle das gemeinsame obere Gelenk als Loch 1. Setze eine 3L-Achse am grauen Träger und eine 4L-Achse mit Anschlag an der Gabel ein. Setze auf beide eine Buchse.</span></p>
+<figure class="close"><img src="steps/15-detail.png" alt="15 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>32316</code> · Light Bluish Grey · Technic Beam 5</li>
+<li><b>6 ×</b> <code>4519</code> · Light Bluish Grey · Technic Axle 3</li>
+<li><b>12 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+<li><b>6 ×</b> <code>87083</code> · Dark Bluish Grey · Technic Axle 4 with Stop</li>
+</ul></aside></div></article>
+<article id="s16" hidden><div class="grid"><div><img src="steps/16.png" alt="16" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 16 / 20</strong><p><span lang="en">Slide one grey 11L beam between the white cheeks from below. Match its first hole to hole 9. Insert long blue pins through white holes 13 and 15.</span><span lang="nb">Skyv en grå 11L-bjelke inn nedenfra mellom de hvite sidene. Første hull skal møte hull 9. Sett lange blå pinner i de hvite hullene 13 og 15.</span><span lang="ru">Снизу вставьте серую балку 11L между белыми. Её первое отверстие должно совпасть с девятым. Проведите длинные синие штифты через отверстия 13 и 15 белых балок.</span><span lang="de">Schiebe einen grauen 11L-Träger von unten zwischen die weißen Wangen. Sein erstes Loch trifft Loch 9. Drücke lange blaue Stifte durch die weißen Löcher 13 und 15.</span></p>
+<figure class="close"><img src="steps/16-detail.png" alt="16 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>32525</code> · Light Bluish Grey · Technic Beam 11</li>
+<li><b>12 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+</ul></aside></div></article>
+<article id="s17" hidden><div class="grid"><div><img src="steps/17.png" alt="17" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 17 / 20</strong><p><span lang="en">Fit the three feet on the right as seen from A–D. Both short arms face in. Pin the elbows and the holes above the crosses. Keep a bush between each pair of crosses on a 3L axle.</span><span lang="nb">Fest tre føtter til høyre sett fra A–D. Begge korte armer vender inn. Fest vinklene og hullene over kryssene. Sett en hylse mellom hvert krysspar på en 3L-aksel.</span><span lang="ru">Поставьте три правые стопы, глядя от A–D. Короткие плечи направьте внутрь. Закрепите углы и отверстия над крестами. Вставьте между крестами втулку на оси 3L.</span><span lang="de">Montiere von A–D aus gesehen die drei rechten Füße. Die kurzen Arme zeigen nach innen. Verstifte die Ecken und die Löcher über den Kreuzen. Setze eine Buchse auf jeder 3L-Achse zwischen die Kreuze.</span></p>
+<figure class="close"><img src="steps/17-detail.png" alt="17 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>6 ×</b> <code>32140</code> · Red · Technic Beam 2 x 4 Liftarm Bent 90</li>
+<li><b>6 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+<li><b>3 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+<li><b>3 ×</b> <code>4519</code> · Light Bluish Grey · Technic Axle 3</li>
+</ul></aside></div></article>
+<article id="s18" hidden><div class="grid"><div><img src="steps/18.png" alt="18" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 18 / 20</strong><p><span lang="en">Stay at A–D and mirror the three feet on the left. The grey angle goes on the near outside face. Compare all six toes without turning the body.</span><span lang="nb">Bli ved A–D og speil de tre føttene på venstre side. Sett den grå vinkelen ytterst på den nærmeste foten. Sammenlign alle seks tærne uten å snu kroppen.</span><span lang="ru">Оставайтесь со стороны A–D. Зеркально соберите три левые стопы. Поставьте серый уголок снаружи на ближнюю стопу. Сравните все шесть носков, не поворачивая корпус.</span><span lang="de">Bleibe bei A–D und spiegle die drei Füße links. Der graue Winkel liegt außen am nahen Fuß. Vergleiche alle sechs Spitzen, ohne den Rumpf zu drehen.</span></p>
+<figure class="close"><img src="steps/18-detail.png" alt="18 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>5 ×</b> <code>32140</code> · Red · Technic Beam 2 x 4 Liftarm Bent 90</li>
+<li><b>1 ×</b> <code>32140</code> · Light Bluish Grey · Technic Beam 2 x 4 Liftarm Bent 90</li>
+<li><b>6 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+<li><b>3 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+<li><b>3 ×</b> <code>4519</code> · Light Bluish Grey · Technic Axle 3</li>
+</ul></aside></div></article>
+<article id="s19" hidden><div class="grid"><div><img src="steps/19.png" alt="19" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 19 / 20</strong><p><span lang="en">Pin the second holes from both ends of each rail. Bring the motor lead up on the input side. Keep it clear of the moving rods.</span><span lang="nb">Sett pinner i nest ytterste hull i hver ende. Før motorkabelen opp på inngangssiden, unna stagene.</span><span lang="ru">Вставьте штифты во вторые отверстия с каждого конца. Выведите кабель мотора вверх со стороны входов, вдали от тяг.</span><span lang="de">Stecke Stifte in die zweiten Löcher von beiden Enden. Führe das Motorkabel an den Eingängen nach oben, weg von den Streben.</span></p>
+<figure class="close"><img src="steps/19-detail.png" alt="19 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+</ul></aside></div></article>
+<article id="s20" hidden><div class="grid"><div><img src="steps/20.png" alt="20" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 20 / 20</strong><p><span lang="en">Lower the EV3 onto the pins. Route the lead to A. This original rocker has no claws. Check the crank path and foot contact before applying a load. Walking is untested.</span><span lang="nb">Senk EV3-klossen ned på pinnene. Før kabelen til A. Denne varianten har ingen klør. Sjekk sveivbanen og fotfestet før belastning. Gangen er uprøvd.</span><span lang="ru">Поставьте EV3 на штифты. Подведите кабель к A. В этой версии нет клешней. До нагрузки проверьте ход кривошипов и контакт стоп. Ходьба не испытана.</span><span lang="de">Senke den EV3 auf die Stifte. Führe das Kabel zu A. Diese Variante hat keine Scheren. Prüfe Kurbelweg und Bodenkontakt vor jeder Belastung. Das Gehen ist ungetestet.</span></p>
+<figure class="close"><img src="steps/20-detail.png" alt="20 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>1 ×</b> <code>95646</code> · White · Electric Mindstorms EV3</li>
+</ul></aside></div></article>
+<footer><a href="kit.md"><span lang="en">Kit check</span><span lang="nb">Deler i settene</span><span lang="ru">Сверка с наборами</span><span lang="de">Teilevergleich</span></a> · <a href="model.ldr">LDraw</a> · <a href="SOURCES.md"><span lang="en">Source and credits</span><span lang="nb">Kilde og kreditering</span><span lang="ru">Источник и авторы</span><span lang="de">Quelle und Urheber</span></a> · <a href="https://www.fllcasts.com/materials/746-sebastian-a-crab-robot-built-with-lego-mindstorms-ev3">FLLCasts 746</a><br>Design &amp; drawings © ev3-rbf contributors · <a href="credits.json">LDraw.org authors</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://creativecommons.org/licenses/by/4.0/">4.0</a></footer>
+<dialog><button aria-label="Close">×</button><img alt=""></dialog></main>
+<script>
+(()=>{
+ const root=document.getElementById('manual'), get=s=>root.querySelector(s), pages=[...root.querySelectorAll('article')];
+ const language=get('header select'), jump=get('#jump'), modal=get('dialog');
+ const names={en:['Overview','Step'],nb:['Oversikt','Trinn'],ru:['Обзор','Шаг'],de:['Übersicht','Schritt']};
+ function show(n){
+   n=Math.max(0,Math.min(pages.length-1,n||0));
+   pages.forEach((a,i)=>a.hidden=n!==i);
+   jump.selectedIndex=n; get('#prev').disabled=!n; get('#next').disabled=n===pages.length-1;
+   history.replaceState(null,'','#s'+n); window.scrollTo(0,0);
+ }
+ function setLanguage(){
+   const lang=language.value, labels=names[lang], n=Number(location.hash.slice(2));
+   root.dataset.l=lang; document.documentElement.lang=lang;
+   jump.replaceChildren(...pages.map((a,i)=>new Option(i?labels[1]+' '+i+' / '+(pages.length-1):labels[0],i)));
+   show(n);
+ }
+ language.onchange=setLanguage; jump.onchange=()=>show(jump.selectedIndex);
+ get('#prev').onclick=()=>show(jump.selectedIndex-1);get('#next').onclick=()=>show(jump.selectedIndex+1);
+ root.querySelectorAll('article img').forEach(img=>{
+   img.onclick=()=>{get('dialog img').src=img.src;modal.showModal()};
+   img.onkeydown=e=>{if(e.key==='Enter')img.click()};
+ });
+ modal.onclick=()=>modal.close();setLanguage();
+})();
+</script>
+```

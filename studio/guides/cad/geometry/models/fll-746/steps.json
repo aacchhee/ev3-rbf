@@ -1,0 +1,754 @@
+[
+  {
+    "eye": [
+      0.4,
+      -0.9,
+      1
+    ],
+    "text": [
+      "Start the six-legged rocker. Lay the two 15L rails six holes apart. Place three pins under each rail, at holes 1, 9 and 15 from the output end.",
+      "Start med rammen til de seks beina. Legg de to 15L-bjelkene med seks hulls avstand. Sett pinner under hver bjelke i hull 1, 9 og 15 fra motorportene.",
+      "Начните со схемы для шести ног. Разнесите балки 15L на шесть шагов. Вставьте штифты снизу в отверстия 1, 9 и 15 от края с портами моторов.",
+      "Beginne mit dem Rahmen für sechs Beine. Lege die 15L-Träger sechs Lochabstände auseinander. Setze von unten Stifte in Loch 1, 9 und 15 ab der Motorseite."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "first": 1,
+    "last": 8
+  },
+  {
+    "eye": [
+      0.45,
+      0.67,
+      1
+    ],
+    "text": [
+      "Fit three 11L ties. Pin through the third hole from each end. The middle tie sits one hole behind the centre.",
+      "Fest tre 11L-tverrbjelker i tredje hull fra hver ende. Den midterste ligger ett hull bak midten.",
+      "Поставьте три поперечины 11L на третьи отверстия от краёв. Средняя балка смещена на один шаг назад.",
+      "Stecke die drei 11L-Querträger auf die jeweils dritten Löcher von außen. Der mittlere Träger sitzt ein Loch hinter der Mitte."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "detail_eye": [
+      0.45,
+      0.67,
+      1
+    ],
+    "first": 9,
+    "last": 11
+  },
+  {
+    "eye": [
+      -0.62,
+      0.75,
+      1
+    ],
+    "text": [
+      "Use holes 2 and 4 from each end of all three crossbars. Insert blue pins with the axle ends down. Fit the blocks with their eyes pointing out under holes 1 and 3.",
+      "Bruk hull 2 og 4 fra hver ende av alle tre tverrbjelkene. Sett blå pinner med akselendene ned. Fest klossene med hullene utover under hull 1 og 3.",
+      "Вставьте синие штифты полуосями вниз в отверстия 2 и 4 от обоих краёв каждой из трёх перекладин. Наденьте блоки, развернув проушины наружу под отверстиями 1 и 3.",
+      "Nutze an allen drei Querträgern Loch 2 und 4 von jedem Ende. Setze die blauen Stifte mit den Achsenden nach unten ein. Richte die Ösen der Verbinder nach außen unter Loch 1 und 3."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "detail_eye": [
+      0.2,
+      0.4,
+      -1
+    ],
+    "first": 12,
+    "last": 35
+  },
+  {
+    "eye": [
+      0.45,
+      0.67,
+      1
+    ],
+    "text": [
+      "Fit six L hangers with short arms pointing in. Place them inside the end pairs and on the input side of the middle pair. Lock the inner tip with a black pin and the elbow with a tan pin. Leave one tan module for the moving link.",
+      "Monter seks L-vinkler med korte armer inn. Sett dem innenfor endeparene og mot inngangene i midten. Fest innertuppen med en svart pinne og hjørnet med en beige. La ett hakk stå ut til staget.",
+      "Прикрепите шесть уголков короткими плечами внутрь. На концах ставьте их изнутри, в центре со стороны входных портов. Закрепите короткий конец чёрным штифтом, угол бежевым. Оставьте один шаг под тягу.",
+      "Montiere sechs Winkel mit den kurzen Schenkeln oben nach innen. An den Enden liegen sie innen, in der Mitte auf der Eingangsseite. Sichere die innere Spitze mit Schwarz und die Ecke mit Beige. Lass ein Modul für die Schwinge frei."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "detail_eye": [
+      -1,
+      0.35,
+      0.55
+    ],
+    "first": 36,
+    "last": 53
+  },
+  {
+    "eye": [
+      0.65,
+      0.45,
+      0.95
+    ],
+    "text": [
+      "Fit blue axle pins in holes 4 and 6 of both rails. Keep the four blocks loose. Point their round eyes one hole back. Push black pins into the eyes from inside.",
+      "Sett blå akselpinner i hull 4 og 6 på begge bjelkene. Hold de fire festene løse. Vend de runde hullene ett hakk bak og sett inn svarte pinner fra innsiden.",
+      "Вставьте синие полуоси со штифтами в отверстия 4 и 6 обеих балок. Четыре блока пока не крепите. Направьте проушины на шаг назад. Вставьте чёрные штифты изнутри.",
+      "Setze blaue Achsstifte in Loch 4 und 6 beider Träger. Lass die vier Verbinder lose. Richte die Ösen ein Loch nach hinten und stecke die schwarzen Stifte von innen ein."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      0,
+      1,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ],
+    "detail_eye": [
+      -0.5,
+      0.4,
+      1
+    ],
+    "first": 54,
+    "last": 65
+  },
+  {
+    "eye": [
+      -0.65,
+      0.45,
+      1
+    ],
+    "text": [
+      "With the output towards A–D, pin both 5L hangers to the motor in black. Push the blue axle ends into the lower crosses from both sides. Seat the round ends in hole 2 from below on both 9L hangers. Add the loose blocks at the tops, then press the unit up onto all four axle ends.",
+      "Rett motoren mot A–D. Fest begge 5L-oppheng med svarte pinner. Før de blå akselendene inn i de nedre krysshullene fra hver side. Fest de runde endene i hull 2 nedenfra på 9L-opphengene. Sett de løse festene øverst. Press enheten opp på de fire akselendene.",
+      "Направьте выход мотора к A–D. Закрепите подвески 5L чёрными штифтами. Вставьте синие полуоси в нижние кресты с обеих сторон. На круглые концы наденьте подвески 9L через отверстия 2 снизу. Закрепите блоки сверху на подвесках и наденьте весь узел снизу на четыре полуоси.",
+      "Richte den Motor auf A–D. Befestige die 5L-Hänger mit schwarzen Stiften. Drücke die blauen Achsenden von beiden Seiten in die unteren Kreuze. Die runden Enden kommen in Loch 2 von unten der 9L-Hänger. Setze die losen Verbinder oben an die Hänger und drücke die Einheit von unten auf alle vier Achsenden."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73
+    ],
+    "detail_eye": [
+      0.8,
+      0.4,
+      -0.55
+    ],
+    "first": 66,
+    "last": 74
+  },
+  {
+    "eye": [
+      0.22,
+      0.35,
+      1
+    ],
+    "text": [
+      "Slide a 3L axle into the output. Seat a 40-tooth gear on the end with a half-module gap to the motor. Centre a tooth opposite a gap on either side.",
+      "Sett en 3L-aksel i motoren. Monter et 40-tannshjul ytterst med en halv modul til motoren. La tennene møte mellomrommene på begge sider.",
+      "Вставьте ось 3L в мотор. Поставьте шестерню на 40 зубьев на конце, оставив зазор в полмодуля. Совместите зубцы с впадинами с обеих сторон.",
+      "Stecke eine 3L-Achse in den Ausgang. Lasse zwischen dem Motor und dem 40-Zahn-Rad ein halbes Modul frei. Auf beiden Seiten trifft Zahn auf Lücke."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      65,
+      74,
+      75
+    ],
+    "detail_eye": [
+      0.82,
+      0.28,
+      1
+    ],
+    "first": 75,
+    "last": 76
+  },
+  {
+    "eye": [
+      1,
+      0.37,
+      0.5
+    ],
+    "text": [
+      "Insert each 9L axle from the inputs. Add two bushes before the middle hanger and a 24T gear just after it. Then add the coupler. Feed a 6L axle from A–D through the front hanger and a 40T gear into the coupler.",
+      "Tre inn hver 9L-aksel fra inngangene. Sett to bøssinger før midtre oppheng og et 24-tannshjul rett etter. Sett på skjøten. Tre en 6L-aksel fra A–D gjennom fremre oppheng og et 40-tannshjul inn i skjøten.",
+      "Вставьте оси 9L от входов. Перед средней опорой наденьте две втулки, сразу за ней шестерню на 24 зуба. Затем поставьте муфту. Со стороны A–D введите в муфту ось 6L через переднюю опору и шестерню на 40 зубьев.",
+      "Führe die 9L-Achsen von den Eingängen her ein. Vor die mittlere Stütze kommen zwei Buchsen, direkt dahinter ein 24er-Rad. Stecke dann die Kupplung auf. Schiebe von A–D eine 6L-Achse durch die vordere Stütze und ein 40er-Rad in die Kupplung."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89
+    ],
+    "detail_eye": [
+      -0.8,
+      0.48,
+      -0.85
+    ],
+    "first": 77,
+    "last": 90
+  },
+  {
+    "eye": [
+      0.05,
+      -0.12,
+      1
+    ],
+    "text": [
+      "Fit the four remaining 24-tooth wheels. From the motor-port end, choose the upper hole nearest the centre on the end pairs. Use the lower outside hole on the middle pair.",
+      "Monter de fire siste 24-tannshjulene. Sett fra motorportene velger du øvre hull mot midten på endeparene. I midten velger du nedre hull ut mot siden.",
+      "Наденьте четыре оставшиеся шестерни с 24 зубьями. Смотрите со стороны моторных портов. На крайних парах выберите верхнее внутреннее отверстие, на средней нижнее наружное.",
+      "Setze die vier übrigen 24-Zahn-Räder auf. Vom Motoranschluss aus wähle bei den Endpaaren das obere innere Loch und beim mittleren Paar das untere äußere Loch."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      90,
+      91,
+      92,
+      93
+    ],
+    "detail_eye": [
+      0.45,
+      0.4,
+      -1
+    ],
+    "first": 91,
+    "last": 94
+  },
+  {
+    "eye": [
+      0.82,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Insert a smooth grey pin in each selected hole. Compare both ends before fitting the white rods. This sets a proposed static pose only.",
+      "Sett en glatt grå pinne i hvert valgt hull. Sammenlign endene før du monterer de hvite stagene. Dette er kun en foreslått stilling.",
+      "Вставьте гладкие серые штифты в выбранные отверстия. Перед установкой белых тяг сравните оба конца. Показана только предполагаемая поза.",
+      "Setze je einen glatten grauen Stift ins gewählte Loch. Vergleiche beide Enden vor dem Einbau der weißen Streben. Die Stellung ist ein Vorschlag."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      90,
+      91,
+      92,
+      93,
+      82,
+      83,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "detail_eye": [
+      -0.24,
+      0.35,
+      1
+    ],
+    "first": 95,
+    "last": 100
+  },
+  {
+    "eye": [
+      0.05,
+      -0.12,
+      1
+    ],
+    "text": [
+      "Fit the grey 13L links on the upper pivots. From the same end check that each pair opens outwards and upwards.",
+      "Sett de grå 13L-stagene på de øvre dreiepinnene. Se fra samme ende og sjekk at hvert par går oppover og utover.",
+      "Поставьте серые тяги 13L на верхние шарниры. Глядя с того же торца, проверьте, что каждая пара расходится вверх и наружу.",
+      "Setze die grauen 13L-Streben auf die oberen Drehpunkte. Prüfe vom selben Ende, dass jedes Paar nach oben auseinanderläuft."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "first": 101,
+    "last": 106
+  },
+  {
+    "eye": [
+      -0.65,
+      -0.25,
+      1
+    ],
+    "text": [
+      "Place the first hole of each white 13L rod on its grey pin. Leave hole 13 open. Hole 12 takes the knee pivot.",
+      "Sett første hull i hvert hvite 13L-stag på den grå pinnen. La hull 13 stå åpent. Kneleddet går i hull 12.",
+      "Наденьте белые тяги 13L первыми отверстиями на серые штифты. Оставьте отверстие 13 свободным. В отверстие 12 войдёт шарнир колена.",
+      "Setze Loch 1 jeder weißen 13L-Strebe auf den grauen Stift. Loch 13 bleibt frei. Loch 12 nimmt den Kniezapfen auf."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111
+    ],
+    "detail_eye": [
+      -0.65,
+      -0.25,
+      1
+    ],
+    "first": 107,
+    "last": 112
+  },
+  {
+    "eye": [
+      1,
+      -0.33,
+      -0.62
+    ],
+    "text": [
+      "Centre a tan pivot in every grey tip and in hole 12 of every white rod. Keep five intervals between these two pivots.",
+      "Sentrer beige dreiepinner i de grå tuppene og i hull 12 på de hvite stagene. La det være fem hullavstander mellom pinnene.",
+      "Установите бежевые штифты по центру серых концов и в отверстиях 12 белых тяг. Расстояние между шарнирами равно пяти шагам.",
+      "Setze die beigen Drehstifte mittig in die grauen Enden und in Loch 12 der weißen Streben. Der Abstand beträgt fünf Lochschritte."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123
+    ],
+    "detail_eye": [
+      0.15,
+      -0.4,
+      1
+    ],
+    "first": 113,
+    "last": 124
+  },
+  {
+    "eye": [
+      0.82,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Trap each pair of pivots between two white 15L beams. Count from the top and use holes 1 and 6. Make six separate forks.",
+      "Legg hvert pinnepar mellom to hvite 15L-bjelker. Bruk hull 1 og 6 ovenfra. Lag seks separate gafler.",
+      "Зажмите каждую пару шарниров между двумя белыми балками 15L. Считайте сверху, используйте отверстия 1 и 6. Всего шесть вилок.",
+      "Fasse je zwei Drehstifte zwischen zwei weißen 15L-Trägern. Nutze Loch 1 und 6 von oben. Baue sechs einzelne Gabeln."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "first": 125,
+    "last": 136
+  },
+  {
+    "eye": [
+      -0.63,
+      -0.45,
+      1
+    ],
+    "text": [
+      "Lock the elbow with a 5L brace on the outer face. Use hole 5 on the grey beam and the white fork, counting their common top pivot as hole 1. Add a 3L shaft at the grey beam and a stopped 4L shaft at the fork. Space each with a bush.",
+      "Lås vinkelen med en 5L-bjelke på utsiden. Bruk hull 5 på den grå bjelken og den hvite gaffelen. Tell det felles øvre leddet som hull 1. Sett en 3L-aksel ved det grå staget og en 4L-aksel med stopp i gaffelen. Bruk en hylse på hver.",
+      "Закрепите угол наружной распоркой 5L. Используйте пятые отверстия серой балки и белой вилки, считая общий верхний шарнир первым отверстием. Вставьте ось 3L со стороны серой тяги и ось 4L с упором в вилку. Поставьте по втулке на обе оси.",
+      "Sichere die Ecke außen mit einer 5L-Strebe. Nutze Loch 5 am grauen Träger und an der weißen Gabel. Zähle das gemeinsame obere Gelenk als Loch 1. Setze eine 3L-Achse am grauen Träger und eine 4L-Achse mit Anschlag an der Gabel ein. Setze auf beide eine Buchse."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "detail_eye": [
+      0.5,
+      0.6,
+      -0.72
+    ],
+    "first": 137,
+    "last": 166
+  },
+  {
+    "eye": [
+      -0.83,
+      0.25,
+      1
+    ],
+    "text": [
+      "Slide one grey 11L beam between the white cheeks from below. Match its first hole to hole 9. Insert long blue pins through white holes 13 and 15.",
+      "Skyv en grå 11L-bjelke inn nedenfra mellom de hvite sidene. Første hull skal møte hull 9. Sett lange blå pinner i de hvite hullene 13 og 15.",
+      "Снизу вставьте серую балку 11L между белыми. Её первое отверстие должно совпасть с девятым. Проведите длинные синие штифты через отверстия 13 и 15 белых балок.",
+      "Schiebe einen grauen 11L-Träger von unten zwischen die weißen Wangen. Sein erstes Loch trifft Loch 9. Drücke lange blaue Stifte durch die weißen Löcher 13 und 15."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "detail_eye": [
+      0.65,
+      0.15,
+      -1
+    ],
+    "first": 167,
+    "last": 184
+  },
+  {
+    "eye": [
+      0.5,
+      0.2,
+      1
+    ],
+    "text": [
+      "Fit the three feet on the right as seen from A–D. Both short arms face in. Pin the elbows and the holes above the crosses. Keep a bush between each pair of crosses on a 3L axle.",
+      "Fest tre føtter til høyre sett fra A–D. Begge korte armer vender inn. Fest vinklene og hullene over kryssene. Sett en hylse mellom hvert krysspar på en 3L-aksel.",
+      "Поставьте три правые стопы, глядя от A–D. Короткие плечи направьте внутрь. Закрепите углы и отверстия над крестами. Вставьте между крестами втулку на оси 3L.",
+      "Montiere von A–D aus gesehen die drei rechten Füße. Die kurzen Arme zeigen nach innen. Verstifte die Ecken und die Löcher über den Kreuzen. Setze eine Buchse auf jeder 3L-Achse zwischen die Kreuze."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      166,
+      167,
+      168,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201
+    ],
+    "detail_eye": [
+      -0.75,
+      0.4,
+      1
+    ],
+    "first": 185,
+    "last": 202
+  },
+  {
+    "eye": [
+      -0.5,
+      0.2,
+      1
+    ],
+    "text": [
+      "Stay at A–D and mirror the three feet on the left. The grey angle goes on the near outside face. Compare all six toes without turning the body.",
+      "Bli ved A–D og speil de tre føttene på venstre side. Sett den grå vinkelen ytterst på den nærmeste foten. Sammenlign alle seks tærne uten å snu kroppen.",
+      "Оставайтесь со стороны A–D. Зеркально соберите три левые стопы. Поставьте серый уголок снаружи на ближнюю стопу. Сравните все шесть носков, не поворачивая корпус.",
+      "Bleibe bei A–D und spiegle die drei Füße links. Der graue Winkel liegt außen am nahen Fuß. Vergleiche alle sechs Spitzen, ohne den Rumpf zu drehen."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      169,
+      170,
+      171,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219
+    ],
+    "detail_eye": [
+      0.75,
+      0.4,
+      1
+    ],
+    "first": 203,
+    "last": 220
+  },
+  {
+    "eye": [
+      0.55,
+      -0.85,
+      1
+    ],
+    "text": [
+      "Pin the second holes from both ends of each rail. Bring the motor lead up on the input side. Keep it clear of the moving rods.",
+      "Sett pinner i nest ytterste hull i hver ende. Før motorkabelen opp på inngangssiden, unna stagene.",
+      "Вставьте штифты во вторые отверстия с каждого конца. Выведите кабель мотора вверх со стороны входов, вдали от тяг.",
+      "Stecke Stifte in die zweiten Löcher von beiden Enden. Führe das Motorkabel an den Eingängen nach oben, weg von den Streben."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      0,
+      1,
+      220,
+      221,
+      222,
+      223
+    ],
+    "detail_eye": [
+      0.55,
+      -0.85,
+      1
+    ],
+    "first": 221,
+    "last": 224
+  },
+  {
+    "eye": [
+      0.82,
+      -0.48,
+      1
+    ],
+    "text": [
+      "Lower the EV3 onto the pins. Route the lead to A. This original rocker has no claws. Check the crank path and foot contact before applying a load. Walking is untested.",
+      "Senk EV3-klossen ned på pinnene. Før kabelen til A. Denne varianten har ingen klør. Sjekk sveivbanen og fotfestet før belastning. Gangen er uprøvd.",
+      "Поставьте EV3 на штифты. Подведите кабель к A. В этой версии нет клешней. До нагрузки проверьте ход кривошипов и контакт стоп. Ходьба не испытана.",
+      "Senke den EV3 auf die Stifte. Führe das Kabel zu A. Diese Variante hat keine Scheren. Prüfe Kurbelweg und Bodenkontakt vor jeder Belastung. Das Gehen ist ungetestet."
+    ],
+    "source": "Six-legged rocker · original design inspired by FLLCasts 746",
+    "focus": [
+      220,
+      221,
+      222,
+      223,
+      224
+    ],
+    "detail_eye": [
+      -0.4,
+      1,
+      0.45
+    ],
+    "first": 225,
+    "last": 225
+  }
+]
