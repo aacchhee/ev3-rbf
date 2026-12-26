@@ -1,4 +1,4 @@
-"""Lower the finite, stock-VM subset to the existing checked EV3 recorder."""
+"""Compile Studio blocks. Simple lessons use the checked recorder, the rest native.py."""
 
 import ast
 import re
@@ -10,9 +10,7 @@ from robot import Robot
 from .language import render, validate
 from .loops import until_limits
 from .machine import SOUNDS, COLORS
-
-# opUI_Button IDs differ from Classroom's numeric button reporter.
-EV3_KEYS = {"up": 1, "center": 2, "down": 3, "right": 4, "left": 5}
+from .native import EV3_KEYS, NativeLesson
 
 
 class NeedsHost(ValueError):
@@ -25,7 +23,16 @@ def located(lines, block):
 
 
 def build(program):
+    """Return a compiled lesson. A refusal carries the statement it is about."""
     validate(program)
+    try:
+        return record(program)
+    except (ValueError, TypeError):
+        return NativeLesson(program)
+
+
+def record(program):
+    """One stack of whole-number steps, in the format that existing lessons use."""
     if len(program) != 1 or program[0]["op"] != "start":
         raise NeedsHost("Concurrent events and My Blocks need the classroom runtime")
     wheels, speed, volume = "BC", 50, 100

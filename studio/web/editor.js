@@ -73,6 +73,7 @@ function persist() {
 function showPanel(open) {
   if (!open) stopReplay();
   panel.classList.toggle('shown',open);
+  if (open) fields();
   $('inspect').setAttribute('aria-expanded',String(open));
 }
 function switchTo(py) {
@@ -198,9 +199,18 @@ const sensors = {
   ambient:['Ambient %',0,100], color:['Color',['None','Black','Blue','Green','Yellow','Red','White','Brown']],
   distance:['Distance (mm)',0,2550], angle:['Gyro (°)',-32768,32767], gyro_rate:['Rate (°/s)',-440,440]
 };
+// Shown only when the lesson uses them.
+const rareSensors = {
+  proximity:['proximity',0,100], remote:['remote',0,11], beacon_heading:['beacon',-25,25], beacon_distance:['beacon',-1,100],
+  rgb_red:['rgb',0,1023], rgb_green:['rgb',0,1023], rgb_blue:['rgb',0,1023]
+};
+function uses(op) {
+  try { return (python ? $('code').value : JSON.stringify(editor.read(true))).includes(op); } catch { return false; }
+}
 function fields() {
   $('sensorFields').replaceChildren();
-  for (const [key,[title,lo,hi]] of Object.entries(sensors)) {
+  const rare = Object.entries(rareSensors).filter(([,[op]]) => uses(op));
+  for (const [key,[title,lo,hi]] of [...Object.entries(sensors),...rare]) {
     const label = document.createElement('label'), k = key+$('port').value;
     const input = document.createElement(Array.isArray(lo) ? 'select' : 'input');
     if (Array.isArray(lo)) lo.forEach((txt,i) => input.add(new Option(choice(txt.toLowerCase()),i)));
@@ -241,6 +251,16 @@ function drawScreen(display) {
   for (const [key,value] of Object.entries(display)) {
     if (key === 'image') continue;
     const [x,y] = key.split(',').map(Number), [text,font] = value;
+    if (font === 'line') {
+      const [,,toX,toY] = key.split(',').map(Number);
+      ctx.beginPath();
+      ctx.moveTo(x+.5,y+.5);
+      ctx.lineTo(toX+.5,toY+.5);
+      ctx.lineCap = 'square';
+      ctx.strokeStyle = ctx.fillStyle;
+      ctx.stroke();
+      continue;
+    }
     ctx.font = ({small:'8px',normal:'10px',large:'17px',bold:'bold 12px'})[font]+' monospace';
     ctx.fillText(text,x,y);
   }
@@ -448,8 +468,8 @@ async function start() {
     const result = await send('compile',lesson);
     if (method === 'direct' && !result.tones) throw Error(t('onlySound'));
     status(t(method === 'play' && result.mask ? 'moving' : method+'Hint'));
-    await send(method,lesson);
-    status(t(done));
+    const {running} = await send(method,lesson);
+    status(t(running ? 'onRobot' : done));
   });
   // The main action also leads to the connection. Running still needs its own press.
   const run = $('play').onclick, ready = action(async () => { clear = !await blocked(); });

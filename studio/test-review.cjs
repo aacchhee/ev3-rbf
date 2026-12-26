@@ -122,13 +122,13 @@ module.exports = async function review({page, click, methods}) {
     await page.setViewportSize({width,height});
     // Building stays quiet. Only an explicit check may speak, and the next edit clears it.
     await page.evaluate(async () => {
-      editor.load((await send('convert',{source:'robot.led("red")\nwhile True:\n    robot.wait(1)'})).program);
+      editor.load((await send('convert',{source:'robot.led("red")\nwhile True:\n    robot.wait(4000)'})).program);
     });
     await page.waitForTimeout(1000);
     if (await page.isVisible('#warning')) failures.push(width+' spoke while building');
     await page.evaluate(() => $('compile').onclick());
     await page.waitForSelector('#warning:visible');
-    assert.match(await page.textContent('#warning'),/up to 100/);
+    assert.match(await page.textContent('#warning'),/0 to 3600/);
     assert.equal(await page.locator('#canvas .problem').count(),1);
     await checkFit(width+' with a message');
     await page.evaluate(async () => editor.load((await send('init')).program));

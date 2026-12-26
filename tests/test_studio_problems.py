@@ -47,9 +47,13 @@ MISTAKES = [
     ("x = 1\nif 1 < x < 3:\n    robot.wait(1)", (2, "Between")), ("x, y = 1, 2", (1, "OneName")),
     ("return 3", (1, "Return")), ("while robot.pressed(1):\n    break", (2, "Break")),
     ("for _ in range(1, 4):\n    robot.wait(1)", (1, "For")),
-    ("robot.beep(100, .2)", (1, "Tone")), ("robot.wait(60)", (1, "Seconds")), ("robot.wait(x)", (1, "Fixed")),
-    ("if x > 3:\n    robot.wait(1)", (1, "Unset")), ("x = 1.5\nrobot.wait(1)", (1, "Whole")),
-    ("for _ in range(0):\n    robot.wait(1)", (1, "Count")), ("while True:\n    robot.wait(1)", (1, "RobotOnly")),
+    ("robot.beep(100, .2)", (1, "Tone")), ("robot.wait(4000)", (1, "Range")), ("robot.wait(x)", (1, "Unset")),
+    ("if x > 3:\n    robot.wait(1)", (1, "Unset")), ("robot.beep(440.5, 1)", (1, "Whole")),
+    ("for _ in range(1.5):\n    robot.wait(1)", (1, "Whole")), ("x = 5 / 0", (1, "NoAnswer")),
+    ("x = 1\nx = 'a'\nrobot.wait(1)", (2, "Mixed")), ("x = 'a'\nif x > 'b':\n    robot.wait(1)", (2, "TextCompare")),
+    ("x = 'a' + 1", (1, "NotNumber")), ("x = robot.random(5, 1)", (1, "Order")),
+    ("def go():\n    robot.call('go')\nwith robot.start():\n    robot.call('go')", (2, "SelfCall")),
+    ("robot.call('jump')", (1, "NoBlock")),
     ("if robot.pressed(5):\n    robot.wait(1)", (1, "Port")),
     ("robot.move_speed(0)\nrobot.move('forward', 1, 'seconds')", (2, "Speed")),
 ]
@@ -73,16 +77,16 @@ class ProblemTest(unittest.TestCase):
             self.assertEqual(codes - texts, set(), language)
 
     def test_independent_problems_are_listed_together(self):
-        source = "x = 1\nprint(x)\nrobot.wait(20)\nrobot.wait(1)\nrobot.beep(100, 1)\nrobot.led('grene')"
+        source = "x = 1\nprint(x)\nrobot.wait(4000)\nrobot.wait(1)\nrobot.beep(100, 1)\nrobot.led('grene')"
         self.assertEqual([p["line"] for p in find({"source": source})], [2, 3, 5, 6])
         # Nothing after the first syntax error can be read reliably.
         self.assertEqual(len(find({"source": "if x\n    y\nif z\n    w"})), 1)
 
     def test_a_block_problem_leads_to_the_block(self):
         program = from_python("robot.led('red')\nif robot.pressed(1):\n    robot.wait(1)\n"
-                              "else:\n    robot.wait(1)\n    robot.wait(30)")
+                              "else:\n    robot.wait(1)\n    robot.wait(4000)")
         problem, = find({"program": list(program)})
-        self.assertEqual((problem["code"], problem["path"]), ("Seconds", [0, "body", 1, "otherwise", 1]))
+        self.assertEqual((problem["code"], problem["path"]), ("Range", [0, "body", 1, "otherwise", 1]))
 
     def test_every_block_compiles_or_has_an_explanation(self):
         for op, spec in BLOCKS.items():

@@ -14,7 +14,7 @@ _INPUTS = {name for name, spec in BLOCKS.items()
            and name != "timer"} | {"degrees", "speed"}
 _START_MOTOR = {"motor_start", "motor_start_at", "motor_power"}
 _START_PAIR = {"start_steer", "start_tank", "start_drive"}
-_TIMED = {"motor", "motor_at", "move", "steer", "drive", "tank"}
+_TIMED = {"motor", "motor_at", "motor_to", "move", "steer", "drive", "tank"}
 _LOOPS = {"until", "repeat", "forever"}
 
 

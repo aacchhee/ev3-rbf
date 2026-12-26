@@ -13,7 +13,7 @@ from robot import Robot
 from studio import Lesson, from_python
 from studio.api import CHIME, request_json
 from studio.catalog import BLOCKS, GROUPS
-from studio.compiler import NeedsHost
+from studio.compiler import NeedsHost, record
 from studio.language import node
 from studio.typegen import hints
 
@@ -119,10 +119,10 @@ class Lessons(unittest.TestCase):
             obj = project(f"if {test}:\n    robot.sound('click')")
             self.assertIn(check, obj.robot().steps()[0])
 
-    def test_compiler_refuses_to_silently_skip_host_blocks(self):
+    def test_the_recorder_never_silently_skips_a_block(self):
         for op in ("when_touch", "forever", "wait_color", "items", "call", "start_tank"):
             with self.assertRaises(NeedsHost):
-                Lesson(demo(op)).compile()
+                record(demo(op))
 
     def test_wheels_motor_feedback_and_cleanup(self):
         out = project("""

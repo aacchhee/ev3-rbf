@@ -80,6 +80,6 @@ function eventLabel(what,data) {
       what === 'stop' && i === 1 || ['write','draw'].includes(what) && i === 3;
     return label ? choice(v) : v;
   });
-  const key = ({draw:'write',image_for:'image'})[what] || what;
+  const key = ({draw:'write',image_for:'image',line:'drawnLine',pixel:'drawnDot'})[what] || what;
   return t(key)+'  '+translated.join('  ');
 }

@@ -24,7 +24,7 @@ Studio writes a shared Python format in UTF-8 with LF line endings. Supported co
 
 Use Python `#` comments for notes. Studio hides Blockly's **Add Comment** and **Disable Block** menu items. If an older workspace has a block note or a disabled block, Studio keeps the workspace and warns before simulation, compilation, playback, saving or conversion. Copy any notes and check the grey blocks before removing them to continue.
 
-Try writing `import math`. After a short pause, a **Problems** bar appears under the code with a count. Open it to see each line, what is wrong and what to try. Select a problem to jump to its line. A syntax error is listed alone, because Python cannot read past it. Amber entries work in the simulation but not yet on the robot. In blocks, nothing appears while you build. **Run on robot**, **Send** and **Check program** look for problems first, outline the block and explain it in one sentence. `studio/problems.py` maps mistakes to codes, and `studio/locales` holds their explanations in all four languages. Conversion leaves your last valid workspace intact. 
+Try writing `import math`. After a short pause, a **Problems** bar appears under the code with a count. Open it to see each line, what is wrong and what to try. Select a problem to jump to its line. A syntax error is listed alone, because Python cannot read past it. Amber entries keep the program off the robot. In blocks, nothing appears while you build. **Run on robot**, **Send** and **Check program** look for problems first, outline the block and explain it in one sentence. `studio/problems.py` maps mistakes to codes, and `studio/locales` holds their explanations in all four languages. Conversion leaves your last valid workspace intact. 
 
 **Ask AI** beside a problem explains that one mistake. It uses the AI feedback of [CTM Assessment](https://github.com/Erasmus-CTM/ctm-assessment), with the service, model and key you enter in **AI settings** (the gear beside the globe on the website, in **Menu** in the apps). The key stays in your browser or app. Only a press on **Ask AI** or **Fetch models** contacts the service. **Copy prompt** mode contacts nobody. In blocks, the request contains the words on the blocks and no Python, and the answer points to blocks. Each build takes the newest CTM bundle. Set `CTM_BUNDLE` to a downloaded `ctm-assessment.zip` to build without a network.
 
@@ -88,17 +88,17 @@ A lesson that reads only once at startup will see the initial value. Use a wait 
 
 ## Block coverage and boundaries
 
-The reference is the 2020 [EV3 Classroom Coding Blocks Visual Overview](https://uploads-ssl.webflow.com/5d45ab770ae4a12ae3df8293/5fb986e6e5e1d8c99373670d_EV3%20Classroom%20Coding%20Blocks%20Visual%20Overview.pdf). The [catalogue](studio/catalog.py) is the definitive list of 108 operations, including convenience blocks. Studio uses its own labels, image symbols and tone presets. It does not include LEGO's media library or import Classroom project archives.
+The reference is the 2020 [EV3 Classroom Coding Blocks Visual Overview](https://uploads-ssl.webflow.com/5d45ab770ae4a12ae3df8293/5fb986e6e5e1d8c99373670d_EV3%20Classroom%20Coding%20Blocks%20Visual%20Overview.pdf). The [catalogue](studio/catalog.py) is the definitive list of 116 operations, including convenience blocks. Studio uses its own labels, image symbols and tone presets. It does not include LEGO's media library or import Classroom project archives.
 
 | Palette | Blocks | Offline behavior |
 | --- | ---: | --- |
-| Motors | 11 | Timed or measured movement, ports, direction, speed, power, stop settings, encoder reset and readings |
+| Motors | 12 | Timed or measured movement, turning to an angle, ports, direction, speed, power, stop settings, encoder reset and readings |
 | Movement | 11 | Wheel selection, steering and tank moves, start, stop, speed and braking |
-| Display | 6 | Temporary and persistent images, line or coordinate text, clear and status light |
+| Display | 8 | Temporary and persistent images, line or coordinate text, lines, dots, clear and status light |
 | Sound | 7 | Four local effect presets, timed and continuous tones, note number, stop and volume |
 | Events | 11 | Start, sensor and timer edges, conditions, receiving, sending and waiting for messages |
 | Control | 9 | Wait, repeats, forever, until, branches and stopping stacks |
-| Sensors | 23 | Color, reflection and calibration, ambient, touch, distance, gyro, buttons and timer |
+| Sensors | 28 | Color, raw color, reflection and calibration, ambient, infrared nearness, remote and beacon, touch, distance, gyro, buttons and timer |
 | Operators | 16 | Arithmetic, comparisons, logic, random, strings, rounding and maths |
 | Variables | 11 | Variables and one-based list operations |
 | My Blocks | 3 | Define, call and combine arguments |
@@ -112,8 +112,8 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 | Target | What it does |
 | --- | --- |
 | **Run simulation** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
-| **Check program** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
-| **Run on robot** | Checks any program that **Check program** accepts, motors included. Uploads if missing or different, verifies the copy, starts it once and reports the step if the brick stops it. |
+| **Check program** | Builds the EV3 file. Every block in the palette compiles. Simple lessons use the existing EV3 compiler. Lessons with several stacks, events, decimals, text, lists, drawing or motors that keep running use [native.py](studio/native.py). |
+| **Run on robot** | Checks any program that **Check program** accepts, motors included. Uploads if missing or different, verifies the copy, starts it once and reports the step if the brick stops it. A lesson from Studio that is still running is replaced. Any other running program is left alone. A lesson with events or **forever** keeps running after Studio stops watching. |
 | **Send to robot** | Checks or replaces the same file without starting it. |
 | **Run from PC** | Sends finite tones directly over Bluetooth. On Android this is **Run from tablet**. No file transfer. |
 
@@ -144,9 +144,24 @@ Try waiting for Touch 1 in a loop with a 0.1 second wait. A press at 15 seconds 
 
 The same Studio rule applies when you write the loop as `while not robot.pressed(1):` in the Python view. The separate [Python library](README.md) keeps its 100-round default for existing lessons. A lesson can still command at most 100 drives in total. A **Repeat** block with a fixed count has its own existing bounds.
 
-Two other [brick limits](DESIGN.md) can stop a lesson even when a preview succeeds. Measured drives have a 10 s deadline, and runtime integer expressions must stay between −32,767 and 32,767.
+Two other [brick limits](DESIGN.md) can stop a simple lesson even when a preview succeeds. Measured drives have a 10 s deadline, and runtime integer expressions must stay between −32,767 and 32,767.
 
-Events, open-ended motion, full display, lists, text, custom blocks, unbounded loops and other host-only behavior require the simulator in this draft. A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 400 blocks, 24 nested levels, 64 simultaneous stacks, 20,000 scheduled operations, 1,000 list entries and 500 displayed trace events. Do not retire Classroom on the basis of these offline checks.
+### How larger lessons run on the EV3
+
+[native.py](studio/native.py) gives each stack its own EV3 thread. One more thread checks event conditions about 100 times a second, and another stops everything when a step fails and shows why. The simulator follows the same rules:
+
+- An event starts its stack when the condition becomes true. It is ignored while that stack is still running. A repeated message starts its receivers again from the top.
+- A lesson with events runs until **stop exit program** or the **Back** button. Other lessons end when all stacks have finished. Motors brake, then release after 0.8 s.
+- Numbers are 32-bit decimals up to 1,000,000,000, shown with six digits. Dividing by zero or leaving that range stops the lesson with **Arithmetic error**.
+- A variable or list holds either numbers or text. Text is cut at 250 characters. The screen font only has English letters, so ø becomes o and Russian is spelled with Latin letters.
+- Lists hold up to 1,000 items. My Blocks may call each other but not themselves.
+- The EV3 cannot play below 250 Hz or above 10,000 Hz. The six images are drawn with lines and circles.
+- **Hold** brakes like **brake**, because the standard firmware has no command that keeps correcting the position.
+- Tones and timed moves can overlap. A new command for a motor replaces the one before, also from another stack.
+
+A simulation that reaches its time limit may still have active events. It always stops virtual outputs. Additional bounds are 400 blocks, 24 nested levels, 64 simultaneous stacks, 20,000 scheduled operations and 500 displayed trace events.
+
+Every block has run in the EV3's published firmware source, built for a PC with simulated motors and sensors, and was compared with the simulator. It has not run on a real EV3 yet. Do not retire Classroom on the basis of these offline checks.
 
 ## Building and reviewing
 

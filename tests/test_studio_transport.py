@@ -78,11 +78,12 @@ class StudioLink(unittest.TestCase):
                           for hz, ms in [(523, 150), (784, 250)]])
 
     def test_active_user_slot_prevents_transmission(self):
-        for method in ("upload", "play", "direct"):
-            link = MemoryChannel(RUNNING)
+        for method, replies in (("upload", [RUNNING]), ("play", [RUNNING, RUNNING + bytes(7)]),
+                                ("direct", [RUNNING])):
+            link = MemoryChannel(*replies)
             result = json.loads(request_json(json.dumps(dict(method=method, program=CHIME)), link))
             self.assertIn("error", result)
-            self.assertEqual(len(link.commands), 1)
+            self.assertEqual(len(link.commands), len(replies))
             self.assertEqual(link.file, b"")
 
     def test_corrupt_copy_never_started(self):
@@ -106,8 +107,8 @@ class StudioLink(unittest.TestCase):
         link = MemoryChannel()
         for source, methods in (("robot.move('forward', 1, 'seconds')", ("direct",)),
                                 ("for _ in range(2):\n    robot.beep(500, .1)", ("direct",)),
-                                ("robot.motor_start('B', 'clockwise')", ("play", "direct", "upload")),
-                                ("while True:\n    robot.beep(500, .1)", ("play", "direct", "upload"))):
+                                ("robot.beep(100, .1)", ("play", "direct", "upload")),
+                                ("while True:\n    robot.beep(500, .1)", ("direct",))):
             for method in methods:
                 result = json.loads(request_json(json.dumps(dict(method=method, source=source)), link))
                 self.assertIn("error", result)

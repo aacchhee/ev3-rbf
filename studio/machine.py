@@ -8,6 +8,7 @@ from outcomes import MOTION_LIMIT, loop_message
 
 from .language import parameters, validate
 from .loops import until_limits
+from .wording import TEXT_LIMIT, ascii_text, number_text
 
 BUTTONS = ("none", "left", "center", "right", "up", "down")
 COLORS = ("none", "black", "blue", "green", "yellow", "red", "white", "brown")
@@ -39,6 +40,18 @@ def integer(value, lo, hi):
     if x != int(x):
         raise ValueError("Use a whole number")
     return int(x)
+
+
+def text(value):
+    """Spell a value like the EV3 screen."""
+    if isinstance(value, str):
+        return ascii_text(value)[:TEXT_LIMIT]
+    return number_text(value)
+
+
+def spelled(items):
+    """A list as text, written like in Python."""
+    return ("[" + ", ".join(f"'{text(x)}'" if isinstance(x, str) else text(x) for x in items) + "]")[:TEXT_LIMIT]
 
 
 def travel_time(amount, unit, fastest):
@@ -114,9 +127,12 @@ class Simulator:
         elif op in ("image", "image_for"):
             self.screen = {"image": args[0]}
             self.clear_at = self.now + number(args[1], 0) if op == "image_for" else None
+        elif op in ("line", "pixel"):
+            x1, y1, x2, y2 = args if op == "line" else args * 2
+            self.screen[f"{x1},{y1},{x2},{y2}"] = ["", "line"]
         else:
-            text, x, y, font = args
-            self.screen[f"{x},{y}"] = [str(text), font]
+            value, x, y, font = args
+            self.screen[f"{x},{y}"] = [text(value), font]
         self.log(op, *args)
 
     def advance(self, seconds):
@@ -156,6 +172,7 @@ class Machine:
         self.wheels, self.move_speed, self.volume = "BC", 50, 100
         self.timer = device.now
         self.tasks, self.edge, self.origins = {}, {}, {}
+        self.active = {}    # stack -> its latest task
         self.seq, self.current = 0, 0
         self.operations = 0
         self.functions = {s["args"][0]: s for s in program if s["op"] == "define"}
@@ -173,15 +190,19 @@ class Machine:
         if op in BINARY:
             if op in ("plus", "minus", "multiply", "divide", "mod"):
                 return number(BINARY[op](*map(number, a)))
+            if any(isinstance(x, str) for x in a):
+                if op != "equal":
+                    raise ValueError("Compare a number with a number")
+                return all(isinstance(x, str) for x in a) and text(a[0]) == text(a[1])
             return BINARY[op](*a)
         if op == "not":
             return not a[0]
         if op == "random":
             return self.rng.randint(*(integer(x, -1000000, 1000000) for x in a))
         if op == "join":
-            return (str(a[0]) + str(a[1]))[:1024]
+            return (text(a[0]) + text(a[1]))[:TEXT_LIMIT]
         if op == "length":
-            return len(str(a[0]))
+            return len(text(a[0]))
         if op == "round":
             return math.floor(number(a[0]) + .5)
         if op == "math":
@@ -197,7 +218,7 @@ class Machine:
             items = self.lists.get(a[-1], [])
             if op == "item":
                 return items[integer(a[0], 1, len(items)) - 1]
-            return len(items) if op == "size" else list(items)
+            return len(items) if op == "size" else spelled(items)
         if op == "timer":
             return round(self.device.now - self.timer, 6)
         if op in ("degrees", "speed"):
@@ -205,7 +226,13 @@ class Machine:
         if op in ("button", "button_is"):
             button = integer(self.device.read("button"), 0, 5)
             return button if op == "button" else (BUTTONS[button] == a[0]) == (a[1] == "pressed")
+        if op == "rgb":
+            return self.device.read(f"rgb_{a[0]}", integer(a[1], 1, 4))
         p = integer(a[0], 1, 4)
+        if op == "remote":
+            channel = integer(a[1], 1, 4)
+            # Channel one keeps the short name.
+            return self.device.read("remote", p) if channel == 1 else self.device.read(f"remote_{channel}_", p)
         kind = {"pressed": "touch", "light_is": "reflection", "ambient_is": "ambient",
                 "distance_is": "distance", "color_is": "color", "angle_is": "angle"}.get(op, op)
         val = self.device.read(kind, p)
@@ -217,7 +244,7 @@ class Machine:
             lo, hi = self.levels.get(p, (0, 100))
             if lo >= hi:
                 raise ValueError("Set the reflection minimum below the maximum")
-            val = max(0, min(100, round((val - lo) * 100 / (hi - lo))))
+            val = max(0, min(100, math.floor((val - lo) * 100 / (hi - lo) + .5)))
         if kind == "distance":
             val /= {"cm": 10, "mm": 1, "inches": 25.4}[a[-1]]
         if kind == "angle":
@@ -269,6 +296,13 @@ class Machine:
         if op == "stop_moving":
             d.stop(self.wheels)
             return 0
+        if op == "motor_to":
+            speed = number(a[2], 1, 100)
+            left = number(a[1], -1000000, 1000000) - (d.read("degrees", a[0]) - self.zeros.get(a[0], 0))
+            if not left:
+                return 0
+            d.motor(a[0], [math.copysign(speed, left)], abs(left) / (speed * 10))
+            return abs(left) / (speed * 10)
         travel = None
         if op.startswith("motor"):
             ports = a[0]
@@ -293,6 +327,15 @@ class Machine:
                 vs = speeds(turn, speed)
                 if op in ("move", "drive", "steer"):
                     travel = a[1:3]
+        if op.startswith("motor") and travel and travel[1] != "seconds":
+            # Each motor turns the whole angle. A slower one just needs longer.
+            groups = {}
+            for p, v in zip(ports, vs):
+                groups.setdefault(v, []).append(p)
+            times = {v: travel_time(*travel, abs(v)) for v in groups}
+            for v, group in groups.items():
+                d.motor("".join(group), [v] * len(group), times[v])
+            return max(times.values())
         duration = travel_time(*travel, max(map(abs, vs))) if travel else None
         d.motor(ports, vs, duration, op == "motor_power")
         return duration or 0
@@ -346,11 +389,14 @@ class Machine:
                 hz, duration = SOUNDS[a[0]]
             else:
                 hz = (round(440 * 2 ** ((integer(a[0], 0, 127) - 69) / 12)) if op == "note"
-                      else integer(a[0], 20, 20000))
+                      else integer(a[0], 250, 10000))
                 duration = number(a[1], .001, 60) if len(a) == 2 else None
             d.sound(hz, duration, self.volume)
             return 0 if op.startswith("start") else duration
-        elif op in ("write", "draw", "clear", "led", "image", "image_for"):
+        elif op in ("write", "draw", "clear", "led", "image", "image_for", "line", "pixel"):
+            if op in ("line", "pixel"):
+                for i, value in enumerate(a):
+                    integer(value, 0, 127 if i % 2 else 177)
             if op == "write":
                 a = [a[0], 0, (integer(a[1], 1, 12) - 1) * 10, "normal"]
             if op == "draw":
@@ -362,10 +408,14 @@ class Machine:
             raise ValueError(f"Unknown action {op}")
         return 0
 
+    def busy(self, stack):
+        return self.active.get(id(stack)) in self.tasks
+
     def spawn(self, stack):
         if len(self.tasks) >= 64:
             raise ValueError("Too many active stacks")
         self.seq += 1
+        self.active[id(stack)] = self.seq
         self.tasks[self.seq] = (self.execute(stack["body"], {}, 0), self.device.now)
         return self.seq
 
@@ -412,8 +462,14 @@ class Machine:
                     raise ValueError(f"{a[0]} expects {len(args)} inputs")
                 yield from self.execute(fn["body"], dict(zip(args, vals)), depth + 1)
             elif op in ("broadcast", "broadcast_wait"):
-                children = [self.spawn(s) for s in self.program
-                            if s["op"] == "receive" and self.value(s["args"][0], {}) == a[0]]
+                # A receiver starts again, even when it still works on an earlier message.
+                heard = [s for s in self.program
+                         if s["op"] == "receive" and self.value(s["args"][0], {}) == a[0]]
+                for s in heard:
+                    self.tasks.pop(self.active.get(id(s)), None)
+                children = [self.spawn(s) for s in heard]
+                if self.current not in self.tasks:
+                    return
                 while op == "broadcast_wait" and any(t in self.tasks for t in children):
                     yield .02
             elif op == "stop":
@@ -445,7 +501,7 @@ class Machine:
                 self.current = 0
                 for s in hats:
                     hit = bool(self.condition(s, {}))
-                    if hit and not self.edge.get(id(s), False):
+                    if hit and not self.edge.get(id(s), False) and not self.busy(s):
                         self.spawn(s)
                     self.edge[id(s)] = hit
                 if not self.tasks and not hats:

@@ -34,27 +34,27 @@ SYNTAX = [(re.compile(pattern), code) for pattern, code in (
     (r"expected ':'", "Colon"),
 )]
 ROBOT = [(re.compile(pattern), code) for pattern, code in (
-    (r"Dynamic settings", "Setting"),
-    (r"Measured tank moves", "Tank"),
-    (r"(?P<op>\w+) needs the classroom runtime", "RobotOnly"),
     (r"Too many inputs for (?P<name>\w+)|(?P<name2>\w+) needs \w+$|Check the (?P<name3>\w+) inputs|"
      r"Check the inputs for (?P<name4>\w+)|Use one duration, speed and turn|"
-     r"Use seconds, degrees or rotations", "Inputs"),
+     r"Use seconds, degrees or rotations|(?P<name5>\w+) expects \d+ inputs|simple inputs|several inputs", "Inputs"),
     (r"(?P<name>\w+) needs a \w+ from \[(?P<options>.*)\]", "Option"),
     (r"Choose a Python name instead of (?P<name>.+)", "Name"),
     (r"use a frequency of 250 to 10000 Hz|Use a MIDI note", "Tone"),
-    (r"use 0\.001 to 10 seconds per action", "Seconds"),
     (r"add at least one action", "Empty"),
-    (r"use robot\.pressed\(1\) or a comparison", "Condition"),
     (r"assign (?P<name>\w+) before using it", "Unset"),
-    (r"use integer (?:arithmetic|values)|must be an integer from 0 to 100", "Whole"),
-    (r"repeat count must be|with a fixed count", "Count"),
-    (r"use a literal number|Use literal tones|Use a fixed (?:distance|steering)|whole millimeters", "Fixed"),
-    (r"choose a sensor port|choose sensor port|touch input from 1 to 4", "Port"),
-    (r"speed must be|nonzero (?:integer )?speed|speeds from|turn must be", "Speed"),
-    (r"travel must round|inner (?:speed|travel)", "Travel"),
-    (r"limit of|loops exceed|exceed \d+|at most 400 blocks|more than 32767|too large", "Long"),
-    (r"Set one distinct wheel pair|two different motor ports|different left and right", "Wheels"),
+    (r"Define (?P<name>\w+) first", "NoBlock"),
+    (r"(?P<name>\w+) cannot call itself", "SelfCall"),
+    (r"Keep numbers and text apart in (?P<name>\w+)", "Mixed"),
+    (r"Use a number here|Compare a number", "NotNumber"),
+    (r"Text can only be compared", "TextCompare"),
+    (r"has no answer", "NoAnswer"),
+    (r"Put the smaller number first", "Order"),
+    (r"Use a whole number|must be an integer", "Whole"),
+    (r"choose a sensor port", "Port"),
+    (r"speed must be|nonzero speed|turn must be", "Speed"),
+    (r"Choose a number from (?P<low>\S+) to (?P<high>\S+)", "Range"),
+    (r"at most 400 blocks|too large", "Long"),
+    (r"different left and right", "Wheels"),
 )]
 
 
@@ -213,7 +213,7 @@ def describe(message, block=None, statement=None):
         name = params["name"]
         if name.lower() in CONSTANTS:
             return "KeywordCase", {"name": name, "right": CONSTANTS[name.lower()]}
-    if code in ("Fixed", "Whole", "Step") and block is not None:
+    if code in ("NotNumber", "Whole", "Step") and block is not None:
         for value in block["args"]:
             if number_text(value):
                 return "NumberText", {"name": value.strip()}
@@ -281,11 +281,7 @@ def peel(program, check, stage, statements, gone):
 
 def robot_problems(program, statements, gone):
     """Everything that keeps a valid program off the EV3."""
-    start = next((s for s in program if s["op"] == "start"), None)
-    found = [entry(("Stacks", {}), "Concurrent events and My Blocks need the classroom runtime",
-                   block=s, stage="robot") for s in program if s is not start]
-    if start is not None:
-        found += peel([start], build, "robot", statements, gone)
+    found = peel(program, build, "robot", statements, gone) if program else []
     # Taking out the only wrong step also leaves nothing to run.
     return [p for p in found if p["code"] != "Empty" or len(found) == 1]
 

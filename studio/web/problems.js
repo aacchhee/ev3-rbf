@@ -1,12 +1,5 @@
 // Problems in the open lesson. Python lists them under the code.
 // Blocks stay silent until the student runs, sends or checks the program.
-const ALTERNATIVES = {
-  altLoop:['forever'],
-  altWait:['wait_until','wait_color','wait_touch','wait_distance','wait_angle','wait_button'],
-  altMotor:['motor_start','motor_start_at','motor_power','start_steer','start_tank','start_drive'],
-  altShow:['image','image_for','write','draw'],
-  altSound:['start_sound','start_beep','stop_sounds']
-};
 function installProblems() {
   let list = [], open = false, chosen = -1, message = null, help = new Map();
   const make = (tag,className,text='') => Object.assign(document.createElement(tag),{className,textContent:text});
@@ -22,8 +15,7 @@ function installProblems() {
     if (advice) return [advice,''];
     const values = {...params,step:params.op && step(params.op)};
     if (!python && values.name === problem.op) values.name = step(problem.op);
-    const other = code === 'RobotOnly' && Object.keys(ALTERNATIVES).find(k => ALTERNATIVES[k].includes(params.op));
-    return [t('p'+code,values),t(other || 'p'+code+'Try',values)];
+    return [t('p'+code,values),t('p'+code+'Try',values)];
   }
 
   function choose(index) {

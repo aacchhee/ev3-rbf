@@ -209,7 +209,8 @@ class SameLesson(unittest.TestCase):
             with self.assertRaises(PermissionError):
                 robot.run_live(fs, allow_motion=value)
             self.assertFalse(fs.mock_calls)
-        for replies in [(RUNNING,), (IDLE, RUNNING + bytes(3)), (IDLE, IDLE + b"\1\0\0")]:
+        # A running program that is not one of our lessons is only looked at.
+        for replies in [(RUNNING, RUNNING + bytes(7)), (IDLE, RUNNING + bytes(3)), (IDLE, IDLE + b"\1\0\0")]:
             fs = fake_brick(*replies)
             with self.assertRaisesRegex(RuntimeError, "active|busy"):
                 robot.run_live(fs, allow_motion=True)

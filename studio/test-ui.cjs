@@ -340,7 +340,7 @@ let browser, page, file;
     await language(id);
     count += await sweep();
   }
-  assert.equal(count,432);
+  assert.equal(count,464);
   assert.deepEqual(errors,[]);
   console.log(count+' blocks round-tripped. Desktop, tablet and phone passed offline.');
 })().catch(async error => {

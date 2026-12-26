@@ -62,6 +62,10 @@ def _send(brick, p: Program, reply_bytes: int) -> bytes:
     return reply
 
 
+class _Active(RuntimeError):
+    """A program is running in the user slot."""
+
+
 class _MotorsNotIdle(RuntimeError):
     """The slot stopped, but at least one motor still reports activity."""
 
@@ -79,7 +83,7 @@ def wait_idle(brick, ports: tuple[int, ...], *, after_cancel: bool = False) -> N
     while True:
         reply = _send(brick, p, 2 + len(ports) if ports else 1)
         if reply[:1] != ev.STOPPED:
-            raise RuntimeError("user program already active")
+            raise _Active("user program already active")
         if not any(reply[1:]):
             return
         if (reply[1] and not after_cancel) or time.monotonic() >= deadline:
@@ -110,14 +114,14 @@ def start_once(brick, path: str, size: int, *,
         raise RuntimeError("launch unconfirmed. Check the brick before running again")
 
 
-def _status(brick) -> tuple[int, ...]:
+def _status(brick, size: int = GLOBAL_BYTES) -> tuple[int, ...]:
     p = Program()
     p.emit(ev.opProgram_Info, ev.GET_STATUS, ev.USER_SLOT, ev.GVX(0))
     p.emit(ev.opProgram_Info, ev.GET_PRGRESULT, ev.USER_SLOT, ev.GVX(1))
     # MEMORY_READ leaves its destination untouched when the slot has stopped.
     p.emit(ev.opMove32_32, 0, ev.GVX(4))
-    p.emit(ev.opMemory_Read, ev.USER_SLOT, 0, 0, GLOBAL_BYTES, ev.GVX(4))
-    reply = _send(brick, p, 4 + GLOBAL_BYTES)
+    p.emit(ev.opMemory_Read, ev.USER_SLOT, 0, 0, size, ev.GVX(4))
+    reply = _send(brick, p, 4 + size)
     return (*reply[:2], *reply[4:])
 
 
@@ -191,7 +195,7 @@ def _monitor(brick, ports: tuple[int, ...], steps: int, deadline: float,
 def run_lesson(brick: ev.FileSystem, image: bytes, ports: tuple[int, ...],
                steps: int, budget_ms: int, *, loop_limits=None) -> None:
     _check_timeout(brick)
-    wait_idle(brick, ())
+    make_room(brick)
     path = transfer(brick, "Lesson", image)
     run_verified(brick, path, len(image), ports, steps, budget_ms, loop_limits=loop_limits)
 
@@ -218,3 +222,76 @@ def run_verified(brick: ev.FileSystem, path: str, size: int, ports: tuple[int, .
             except (Exception, KeyboardInterrupt) as error:
                 raise RuntimeError(f"{reason}. Stop unconfirmed. Check the brick") from error
             raise error_type(f"{reason}. User slot now idle") from None
+
+
+STEP_BYTES = 2          # after the four protocol bytes: the step as DATA16
+WATCH_SECONDS = 60
+ENDLESS_SECONDS = 3
+
+
+def make_room(brick) -> None:
+    """Replace a lesson of ours that still runs. Leave any other program alone."""
+    try:
+        wait_idle(brick, ())
+    except _Active:
+        if not stop_lesson(brick):
+            raise
+
+
+def stop_lesson(brick) -> bool:
+    """Stop one of our lessons if it is running, with its motors and sound."""
+    _check_timeout(brick)
+    state, _, magic, *_ = _status(brick)
+    if state != ev.RUNNING[0] or magic != MAGIC:
+        return False
+    p = Program()
+    p.emit(ev.opProgram_Stop, ev.USER_SLOT)
+    p.emit(ev.opOutput_Stop, 0, 15, 0)
+    p.emit(ev.opSound, ev.BREAK)
+    _send(brick, p, 0)
+    wait_idle(brick, (1, 2, 4, 8), after_cancel=True)
+    return True
+
+
+def run_threads(brick: ev.FileSystem, image: bytes, ports: tuple[int, ...], steps: int, *,
+                endless: bool = False, loop_limits=None) -> bool:
+    """Start a lesson with several threads and watch its first part.
+
+    The lesson supervises itself, so watching can end while it runs. Return True then.
+    """
+    _check_timeout(brick)
+    make_room(brick)
+    path = transfer(brick, "Lesson", image)
+    wait_idle(brick, ports)
+    with _interrupts(brick) as cancelled:
+        try:
+            start_once(brick, path, len(image), cancelled=cancelled)
+            deadline = time.monotonic() + (ENDLESS_SECONDS if endless else WATCH_SECONDS)
+            terminal = None
+            while True:
+                if cancelled():
+                    raise KeyboardInterrupt
+                state, result, magic, _, port, code, *step = _status(brick, GLOBAL_BYTES + STEP_BYTES)
+                if state == ev.STOPPED[0]:
+                    if result != ev.OK[0]:
+                        raise RuntimeError("EV3 program failed")
+                    if terminal is None:
+                        raise RuntimeError("completion unconfirmed (Back or missed result)")
+                    break
+                if state == ev.RUNNING[0] and magic == MAGIC and code:
+                    terminal = Result(code), port, int.from_bytes(bytes(step), "little")
+                elif time.monotonic() >= deadline:
+                    return True
+                time.sleep(0.05)
+        except KeyboardInterrupt:
+            stop_lesson(brick)
+            raise RuntimeError("cancelled. User slot now idle") from None
+    outcome, port, step = terminal
+    if outcome != Result.DONE:
+        if not (1 <= step <= steps and outcome.valid_port(port)):
+            raise RuntimeError("invalid lesson result")
+        limit = loop_limits.get(step) if loop_limits else None
+        raise RuntimeError(f"step {step}: {outcome.message(port, limit=limit)}")
+    if ports:
+        wait_idle(brick, ports)
+    return False
