@@ -1,0 +1,482 @@
+[
+  {
+    "text": [
+      "Centre a 7L axle through the red hub. Leave 2L on each side. The cable socket points towards the nose.",
+      "Sentrer en 7L-aksel i det røde navet. La 2L stikke ut på hver side. Kabelkontakten peker fremover.",
+      "Выставьте ось 7L по центру красной ступицы. С обеих сторон должно выступать по 2L. Гнездо кабеля направлено вперёд.",
+      "Schiebe eine 7L-Achse mittig durch die rote Nabe. Auf jeder Seite bleiben 2L frei. Die Kabelbuchse zeigt nach vorn."
+    ],
+    "eye": [
+      -0.89,
+      -0.54,
+      -1
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · motor",
+    "first": 1,
+    "last": 2
+  },
+  {
+    "text": [
+      "Fit the 20-tooth gear on the near end and a grey bush opposite it. Leave the last module clear for each bearing.",
+      "Sett tannhjulet med 20 tenner på nærmeste ende og en grå bøssing på den andre. La 1L stå igjen til hvert lager.",
+      "На ближний конец наденьте шестерню с 20 зубьями, на дальний — серую втулку. Оставьте по 1L для опор.",
+      "Stecke das Rad mit 20 Zähnen auf das nahe Ende und gegenüber eine graue Buchse. Lasse für jedes Lager 1L frei."
+    ],
+    "eye": [
+      1,
+      -0.33,
+      -0.67
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · driver",
+    "focus": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "detail_eye": [
+      -1,
+      -0.33,
+      -0.67
+    ],
+    "first": 3,
+    "last": 4
+  },
+  {
+    "text": [
+      "On a separate 12L axle, place the 12-tooth gear and bush opposite the first pair. Set the shafts two holes apart. Mesh a tooth with a gap.",
+      "Sett tannhjulet med 12 tenner og bøssingen på en egen 12L-aksel, rett overfor det første paret. Hold to hullavstander mellom akslene. Legg en tann i et mellomrom.",
+      "На отдельной оси 12L установите шестерню с 12 зубьями и втулку напротив первой пары. Между осями два шага. Совместите зуб с впадиной.",
+      "Setze das Rad mit 12 Zähnen und die Buchse auf eine eigene 12L-Achse, gegenüber dem ersten Paar. Halte zwei Lochabstände ein. Lege einen Zahn in eine Lücke."
+    ],
+    "eye": [
+      0.64,
+      -1,
+      -0.36
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · rear shaft",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "detail_eye": [
+      1,
+      -0.1,
+      -0.28
+    ],
+    "first": 5,
+    "last": 7
+  },
+  {
+    "text": [
+      "Turn the motor over. Put the short blue ends into the two outer holes on each foot. Slide a black 3L beam onto each pair.",
+      "Snu motoren. Sett de korte blå endene i de to ytterste hullene på hver fot. Tre en svart 3L-bjelke på hvert par.",
+      "Переверните мотор. Вставьте короткие синие концы в крайние отверстия каждой лапки. На каждую пару наденьте чёрную балку 3L.",
+      "Drehe den Motor um. Stecke die kurzen blauen Enden in die äußeren Löcher jedes Fußes. Schiebe je einen schwarzen 3L-Balken auf die Stifte."
+    ],
+    "eye": [
+      0.9,
+      0.67,
+      0.59
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · motor tabs",
+    "focus": [
+      0,
+      1,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "detail_eye": [
+      -0.95,
+      0.8,
+      0.31
+    ],
+    "first": 8,
+    "last": 13
+  },
+  {
+    "text": [
+      "Count from the rear of each white 15L rail. Guide the long axle through hole 2, the motor axle through 4 and the blue ends through 11 and 13.",
+      "Tell bakfra på hver hvite 15L-bjelke. Før den lange akselen gjennom hull 2, motorakselen gjennom 4 og de blå endene gjennom 11 og 13.",
+      "Считайте сзади на каждой белой балке 15L. Длинная ось проходит через отверстие 2, ось мотора через 4, синие концы через 11 и 13.",
+      "Zähle an den weißen 15L-Trägern von hinten. Führe die lange Achse durch Loch 2, die Motorachse durch 4 und die blauen Enden durch 11 und 13."
+    ],
+    "eye": [
+      1,
+      0.42,
+      -0.59
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · bearings",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "detail_eye": [
+      -1,
+      0.42,
+      -0.65
+    ],
+    "first": 14,
+    "last": 15
+  },
+  {
+    "text": [
+      "Join holes 2 and 3 of an outer 5L beam to the last two white holes. Use holes 4 and 5 to attach a second 5L beam inside. Keep the motor socket accessible.",
+      "Fest hull 2 og 3 i en ytre 5L-bjelke til de to siste hvite hullene. Bruk hull 4 og 5 til en ny 5L-bjelke innenfor. La motorkontakten være tilgjengelig.",
+      "Соедините отверстия 2 и 3 наружной балки 5L с двумя последними белыми отверстиями. К отверстиям 4 и 5 присоедините вторую балку 5L изнутри. Оставьте доступ к разъёму мотора.",
+      "Verbinde Loch 2 und 3 eines äußeren 5L-Balkens mit den letzten beiden weißen Löchern. Setze innen an Loch 4 und 5 einen weiteren 5L-Balken. Halte die Motorbuchse frei."
+    ],
+    "eye": [
+      0.86,
+      0.43,
+      0.31
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · cable gap",
+    "focus": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "detail_eye": [
+      -0.86,
+      0.43,
+      0.31
+    ],
+    "first": 16,
+    "last": 27
+  },
+  {
+    "text": [
+      "Join holes 2 and 3 of each new white 15L rail to the last two holes of the inner grey beam. Keep the new rails outside.",
+      "Fest hull 2 og 3 i hver ny hvit 15L-bjelke i de to siste hullene på den indre grå bjelken. De nye bjelkene skal stå ytterst.",
+      "Соедините отверстия 2 и 3 каждой новой белой балки 15L с двумя последними отверстиями внутренней серой балки. Новые балки снаружи.",
+      "Verbinde Loch 2 und 3 der neuen weißen 15L-Träger mit den letzten beiden Löchern der inneren grauen Balken. Die neuen Träger liegen außen."
+    ],
+    "eye": [
+      0.9,
+      0.67,
+      0.59
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · extensions",
+    "focus": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "detail_eye": [
+      -0.9,
+      0.67,
+      0.59
+    ],
+    "first": 28,
+    "last": 33
+  },
+  {
+    "text": [
+      "Lay the 5 × 7 frame across the gap. Pin through holes 8 and 10 from the rear of each extension. Check that both rails stay parallel.",
+      "Legg 5 × 7-rammen på tvers. Fest den i hull 8 og 10 bakfra i begge forlengelsene. Sjekk at bjelkene er parallelle.",
+      "Уложите раму 5 × 7 поперёк. Закрепите её через отверстия 8 и 10 сзади на обоих удлинителях. Проверьте параллельность балок.",
+      "Lege den Rahmen 5 × 7 quer in die Lücke. Befestige ihn in Loch 8 und 10 beider Verlängerungen, von hinten gezählt. Beide Träger sollen parallel bleiben."
+    ],
+    "eye": [
+      0.75,
+      -0.62,
+      1
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · cross brace",
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37
+    ],
+    "detail_eye": [
+      -0.75,
+      -1,
+      0.45
+    ],
+    "first": 34,
+    "last": 38
+  },
+  {
+    "text": [
+      "Prepare the EV3 separately, screen up and motor ports towards the large wheels. Insert black pins in the top and bottom of each vertical row.",
+      "Klargjør EV3-klossen for seg, med skjermen opp og motorportene mot de store hjulene. Sett svarte pinner øverst og nederst i hver loddrette rad.",
+      "Подготовьте блок EV3 отдельно. Экран сверху, порты моторов обращены к большим колёсам. Вставьте чёрные штифты сверху и снизу в каждом вертикальном ряду.",
+      "Bereite den EV3 separat vor. Das Display zeigt nach oben, die Motoranschlüsse zu den großen Rädern. Stecke schwarze Stifte oben und unten in jede senkrechte Reihe."
+    ],
+    "eye": [
+      1,
+      -0.25,
+      0.32
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · controller pins",
+    "focus": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "detail_eye": [
+      -1,
+      -0.23,
+      -0.4
+    ],
+    "first": 39,
+    "last": 47
+  },
+  {
+    "text": [
+      "Press holes 1 and 3 of four 7L uprights over the pins. Join the two rear feet to hole 6 of the extensions. Keep front feet free.",
+      "Trykk hull 1 og 3 på fire stående 7L-bjelker inn på pinnene. Fest de to bakre føttene i hull 6 på forlengelsene. La fremre føtter stå åpne.",
+      "Наденьте четыре стойки 7L на штифты отверстиями 1 и 3. Задние стойки закрепите в отверстиях 6 удлинителей. Передние пока не фиксируйте.",
+      "Drücke Loch 1 und 3 der vier 7L-Stützen auf die Stifte. Verbinde die hinteren Füße mit Loch 6 der Verlängerungen. Die vorderen Füße bleiben frei."
+    ],
+    "eye": [
+      -1,
+      -0.32,
+      0.27
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · uprights",
+    "focus": [
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "detail_eye": [
+      1,
+      -0.25,
+      0.32
+    ],
+    "first": 48,
+    "last": 53
+  },
+  {
+    "text": [
+      "Place one white angle outside each tip, short arm pointing down. Push two long blue pins outwards through the last foot and the angle.",
+      "Sett en hvit vinkel ytterst på hver spiss med kortarmen ned. Skyv to lange blå pinner utover gjennom den siste foten og vinkelen.",
+      "Установите снаружи по белому уголку коротким плечом вниз. Изнутри вставьте два длинных синих штифта через стойку и уголок.",
+      "Lege außen an jede Spitze einen weißen Winkel, kurzer Schenkel nach unten. Schiebe zwei lange blaue Stifte durch den vorderen Fuß und den Winkel nach außen."
+    ],
+    "eye": [
+      0.9,
+      0.67,
+      0.59
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · front arms",
+    "focus": [
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "detail_eye": [
+      -0.9,
+      0.67,
+      0.59
+    ],
+    "first": 54,
+    "last": 59
+  },
+  {
+    "text": [
+      "Lock each blue pair with holes 2 and 3 of a red beam. Insert the round tan ends into the lowest holes. The cross ends face out.",
+      "Lås hvert blått pinnepar med hull 2 og 3 i en rød bjelke. Sett de runde beige endene i de nederste hullene med kryssene ut.",
+      "Зафиксируйте каждую пару отверстиями 2 и 3 красной балки. Вставьте круглые бежевые концы в нижние отверстия крестовиной наружу.",
+      "Sichere jedes blaue Paar mit Loch 2 und 3 eines roten Balkens. Setze die runden beigen Enden in die untersten Löcher. Die Kreuzenden zeigen nach außen."
+    ],
+    "eye": [
+      0.9,
+      0.16,
+      1
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · front journals",
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62
+    ],
+    "detail_eye": [
+      -0.9,
+      0.16,
+      1
+    ],
+    "first": 60,
+    "last": 63
+  },
+  {
+    "text": [
+      "Fit the narrow pulleys without tyres. Keep them on the tan ends with yellow half bushes. Each pulley must turn independently.",
+      "Sett på de smale trinsene uten dekk. Lås dem på de beige endene med gule halvbøssinger. Hver trinse skal kunne rulle fritt.",
+      "Наденьте узкие шкивы без шин. Закрепите их жёлтыми полувтулками. Каждый шкив должен вращаться независимо.",
+      "Setze die schmalen Rollen ohne Reifen auf. Sichere sie mit gelben Halbbuchsen. Jede Rolle soll sich unabhängig drehen."
+    ],
+    "eye": [
+      0.75,
+      -0.62,
+      1
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · front rollers",
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "detail_eye": [
+      -0.75,
+      -0.62,
+      1
+    ],
+    "first": 64,
+    "last": 67
+  },
+  {
+    "text": [
+      "Fit the wide tyres to the two rims. Slide the rims onto the rear axle, deep side out. Leave a gap at each rail. Route the lead above the gears.",
+      "Legg brede dekk på begge felgene. Skyv felgene på bakakselen med fordypningen ut. La det være litt klaring ved hver bjelke. Før kabelen over tannhjulene.",
+      "Установите широкие шины. Наденьте диски на заднюю ось выемкой наружу. Оставьте зазор у балок. Проведите кабель над шестернями.",
+      "Ziehe die breiten Reifen auf die Felgen. Schiebe die Felgen mit der Vertiefung nach außen auf die Hinterachse. Lasse Spiel neben den Trägern. Führe das Kabel über den Zahnrädern."
+    ],
+    "eye": [
+      -0.89,
+      -0.54,
+      -1
+    ],
+    "source": "[FLLCasts · 406](https://www.fllcasts.com/materials/406-drag-car-lego-mindstorms-ev3-car) · independent variant · drive wheels",
+    "focus": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      13,
+      14,
+      67,
+      68,
+      69,
+      70
+    ],
+    "detail_eye": [
+      0.95,
+      -0.48,
+      -0.56
+    ],
+    "first": 68,
+    "last": 71
+  }
+]
