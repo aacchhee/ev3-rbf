@@ -1,0 +1,146 @@
+0 Mantis with geared pincers
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/680-mantissa-a-lego-mindstorms-ev3-mantis-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Point both motor sockets back. Fit two black pins to the inside of each raised rib, leaving the middle hole empty.
+1 15 -80 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 80 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 0 -70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit one 11L rail to the inner face of each motor. Use holes 1 and 3 from the back. The long ends extend forward.
+1 71 -60 -60 -20 0 1 0 -1 0 0 0 0 1 32525.dat
+1 71 60 -60 -20 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // From the front put short pins in rail holes 2 and 7 and one long pin in hole 5. Fit three blocks inside each rail. Point their crosses up and one hole forward.
+1 0 -50 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -60 -100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -60 0 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -60 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -40 -60 -120 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -40 -60 -60 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -40 -60 -20 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 40 -60 -120 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 40 -60 -60 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 40 -60 -20 0 0 1 1 0 0 0 1 0 6536.dat
+0 STEP
+0 // Push blue axle ends down into the blocks. Span the rails with three 9L ties through holes 3 and 7.
+1 1 -40 -70 -120 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -40 -70 -60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -40 -70 -20 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 40 -70 -120 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 40 -70 -60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 40 -70 -20 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 0 -80 -120 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 0 -80 -60 0 0 1 0 1 0 -1 0 0 40490.dat
+1 71 0 -80 -20 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Use the outer holes below each socket for long blue pins. Fit the rear 11L tie and two L-shaped skids. Short arms face in. Leave the plugs accessible.
+1 1 -100 -20 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 -60 -20 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 60 -20 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 1 100 -20 220 0 1 0 0 0 1 1 0 0 6558.dat
+1 71 0 -20 220 0 0 1 1 0 0 0 1 0 32525.dat
+1 15 -100 60 240 1 0 0 0 0 -1 0 1 0 32526.dat
+1 15 100 60 240 -1 0 0 0 0 -1 0 -1 0 32526.dat
+0 STEP
+0 // Hang 3L uprights on the exposed pins. Put a grey block inside each top hole, crosses up. Pin two more above the rear sockets, crosses facing in towards the centre.
+1 72 -80 -80 -40 0 1 0 0 0 1 1 0 0 32523.dat
+1 72 80 -80 -40 0 1 0 0 0 1 1 0 0 32523.dat
+1 0 -70 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -100 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 -100 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 60 -100 -20 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 0 -80 -100 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 0 80 -100 210 0 1 0 0 0 1 1 0 0 2780.dat
+1 71 -60 -100 220 0 -1 0 1 0 0 0 0 1 6536.dat
+1 71 60 -100 220 0 1 0 1 0 0 0 0 -1 6536.dat
+0 STEP
+0 // Set the blue axle ends down. Fit two 7L bridges across the four supports. Put black pins one hole in from each end for the EV3.
+1 1 -60 -110 -20 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -60 -110 220 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 60 -110 -20 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 60 -110 220 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 0 -120 -20 0 0 1 0 1 0 -1 0 0 32524.dat
+1 71 0 -120 220 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -40 -130 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -130 220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -130 -20 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -130 220 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Facing the front crossbar with the rear motor sockets away from you, put the 6L axle on your left and the 5L axle on your right. Use holes 4 and 6 in the front tie. Mesh the 16-tooth gears above it. Bush the short axle on top.
+1 0 -20 -90 -120 0 -1 0 1 0 0 0 0 1 3706.dat
+1 71 20 -80 -120 0 -0.98078528 -0.195090322 1 0 0 0 -0.195090322 0.98078528 32073.dat
+1 72 -20 -100 -120 1 0 0 0 0 1 0 -1 0 94925.dat
+1 72 20 -100 -120 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 94925.dat
+1 71 20 -120 -120 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+0 STEP
+0 // Point both bent ends out. Lock the roots under the tie with bushes. Pin white 11L extensions below the fifth and sixth holes from each axle. One arm opens slightly to set the gear phase.
+1 15 -20 -60 -120 -1 0 0 0 1 0 0 0 -1 32271.dat
+1 15 20 -60 -120 0.98078528 0 0.195090322 0 -1 0 0.195090322 0 -0.98078528 32271.dat
+1 71 -20 -40 -120 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 20 -40 -120 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+1 0 -20 -50 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 -50 -220 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 35.607225761 -50 -198.462822432 0 -0.98078528 -0.195090322 1 0 0 0 -0.195090322 0.98078528 2780.dat
+1 0 39.509032202 -50 -218.07852804 0 -0.98078528 -0.195090322 1 0 0 0 -0.195090322 0.98078528 2780.dat
+1 15 -20 -40 -300 1 0 0 0 1 0 0 0 1 32525.dat
+1 15 55.116257963 -40 -296.541350473 0.98078528 0 -0.195090322 0 1 0 0.195090322 0 0.98078528 32525.dat
+0 STEP
+0 // Place two 5L feelers through holes 1 and 3 from each tip. Put a bush on each face of the beam. Leave two modules below each lower bush.
+1 71 -20 -20 -400 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 -20 -20 -360 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 74.625290165 -20 -394.619878513 0 -0.98078528 -0.195090322 1 0 0 0 -0.195090322 0.98078528 32073.dat
+1 71 66.821677284 -20 -355.388467297 0 -0.98078528 -0.195090322 1 0 0 0 -0.195090322 0.98078528 32073.dat
+1 0 -20 -60 -400 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 -20 -20 -400 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 -20 -60 -360 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 -20 -20 -360 1 0 0 0 0 1 0 -1 0 3713.dat
+1 0 74.625290165 -60 -394.619878513 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+1 0 74.625290165 -20 -394.619878513 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+1 0 66.821677284 -60 -355.388467297 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+1 0 66.821677284 -20 -355.388467297 0.98078528 0.195090322 0 0 0 1 0.195090322 -0.98078528 0 3713.dat
+0 STEP
+0 // Off the chassis, make two mounting blocks. Fit a blue axle end in each cross from below. Aim the round holes forward. Both black pins point towards the 5L side.
+1 1 -80 -90 -60 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 0 -90 -60 0 1 0 -1 0 0 0 0 1 43093.dat
+1 71 -80 -100 -60 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 0 -100 -60 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 0 -70 -100 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 10 -100 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Plug in the motor. Fit the 15L rails onto its side pins at holes 4 and 6 from below. Fit the loose blocks to the bottom holes. Lower the whole mast onto the 6L shaft and holes 1 and 5 of the second tie, counting from the 6L side.
+1 15 -20 -130 -120 1 0 0 0 0 -1 0 1 0 99455.dat
+1 0 -50 -160 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -200 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 10 -160 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 10 -200 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -60 -240 -80 0 1 0 0 0 1 1 0 0 32278.dat
+1 15 20 -240 -80 0 1 0 0 0 1 1 0 0 32278.dat
+0 STEP
+0 // Pin both short red tips to the front hole of the sensor with one blue pin. Slide this unit down between the rails. Fit the 6L axle through hole 2 from each mast top and secure both ends with half bushes. Lock both red legs with black pins through hole 4 from the top.
+1 15 -20 -360 -80 1 0 0 0 1 0 0 0 1 95652.dat
+1 4 -40 -300 -80 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 4 0 -300 -80 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 1 -20 -360 -100 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -20 -360 -80 1 0 0 0 1 0 0 0 1 3706.dat
+1 0 -50 -320 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 10 -320 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 14 -75 -360 -80 0 0 1 0 1 0 -1 0 0 4265c.dat
+1 14 35 -360 -80 0 0 1 0 1 0 -1 0 0 4265c.dat
+0 STEP
+0 // Slide in two 7L wheel shafts. Fit the tyres and rims with four modules of each axle outboard of its hub. Compare tyre height with both rear skids.
+1 71 -120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -150 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -150 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 150 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 150 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Lower the EV3 with the motor ports to the rear. Route both drive leads to B and C, the pincers to A and the sensor to 4. Keep leads outside the gears. Motion and grip remain untested.
+1 15 0 -220 100 1 0 0 0 1 0 0 0 1 95646.dat

@@ -1,0 +1,448 @@
+[
+  {
+    "eye": [
+      0.42,
+      -0.35,
+      -1
+    ],
+    "text": [
+      "Point both motor sockets back. Fit two black pins to the inside of each raised rib, leaving the middle hole empty.",
+      "Vend begge motorkontaktene bakover. Sett to svarte pinner på innsiden av hver ribbe. La midthullet stå åpent.",
+      "Поверните разъёмы моторов назад. Установите два чёрных штифта изнутри каждого ребра. Среднее отверстие оставьте свободным.",
+      "Richte die Motorbuchsen nach hinten. Setze innen an jeden Steg zwei schwarze Stifte. Lasse das mittlere Loch frei."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "first": 1,
+    "last": 6
+  },
+  {
+    "eye": [
+      -0.66,
+      -0.55,
+      -1
+    ],
+    "text": [
+      "Fit one 11L rail to the inner face of each motor. Use holes 1 and 3 from the back. The long ends extend forward.",
+      "Fest en 11L-bjelke på innsiden av hver motor. Bruk hull 1 og 3 bakfra. De lange endene peker frem.",
+      "Установите по балке 11L с внутренней стороны каждого мотора через отверстия 1 и 3 сзади. Длинные концы смотрят вперёд.",
+      "Stecke innen an jeden Motor einen 11L-Träger mit Loch 1 und 3 von hinten. Die langen Enden zeigen nach vorn."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "detail_eye": [
+      0.34,
+      0.45,
+      1
+    ],
+    "first": 7,
+    "last": 8
+  },
+  {
+    "eye": [
+      0.45,
+      1,
+      -0.37
+    ],
+    "text": [
+      "From the front put short pins in rail holes 2 and 7 and one long pin in hole 5. Fit three blocks inside each rail. Point their crosses up and one hole forward.",
+      "Fra fronten setter du korte pinner i hull 2 og 7 og en lang i hull 5. Fest tre klosser på innsiden av hver bjelke. Kryssene vender opp og ett hull frem.",
+      "Спереди поставьте короткие штифты в отверстия 2 и 7, длинный в отверстие 5. Наденьте по три блока изнутри. Кресты направьте вверх на шаг впереди штифтов.",
+      "Setze von vorn kurze Stifte in Loch 2 und 7 und einen langen in Loch 5. Befestige innen je drei Verbinder mit den Kreuzen oben, ein Loch weiter vorn."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "detail_eye": [
+      0.3,
+      -0.8,
+      -1
+    ],
+    "first": 9,
+    "last": 20
+  },
+  {
+    "eye": [
+      1,
+      -0.38,
+      -0.64
+    ],
+    "text": [
+      "Push blue axle ends down into the blocks. Span the rails with three 9L ties through holes 3 and 7.",
+      "Skyv de blå akselendene ned i klossene. Legg tre 9L-tverrbjelker over rammen i hull 3 og 7.",
+      "Вставьте синие концы осей вниз в блоки. Поставьте три поперечины 9L на отверстия 3 и 7.",
+      "Drücke die blauen Achsenden nach unten in die Verbinder. Setze drei 9L-Querträger mit Loch 3 und 7 auf."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28
+    ],
+    "detail_eye": [
+      -0.46,
+      0.7,
+      -1
+    ],
+    "first": 21,
+    "last": 29
+  },
+  {
+    "eye": [
+      -0.76,
+      -0.4,
+      1
+    ],
+    "text": [
+      "Use the outer holes below each socket for long blue pins. Fit the rear 11L tie and two L-shaped skids. Short arms face in. Leave the plugs accessible.",
+      "Sett lange blå pinner i ytterhullene under hver kontakt. Fest en 11L-bjelke og to L-formede meier bak. Vend de korte armene inn. Hold kontaktene frie.",
+      "Вставьте длинные синие штифты в крайние отверстия под каждым разъёмом. Установите балку 11L и два полоза короткими плечами внутрь. Не закройте разъёмы.",
+      "Setze lange blaue Stifte außen unter jede Buchse. Montiere den 11L-Heckträger und zwei L-Kufen mit den kurzen Armen nach innen. Halte die Buchsen frei."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      0,
+      1,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "detail_eye": [
+      -0.45,
+      0.56,
+      1
+    ],
+    "first": 30,
+    "last": 36
+  },
+  {
+    "eye": [
+      1,
+      -0.38,
+      -0.64
+    ],
+    "text": [
+      "Hang 3L uprights on the exposed pins. Put a grey block inside each top hole, crosses up. Pin two more above the rear sockets, crosses facing in towards the centre.",
+      "Fest loddrette 3L-bjelker på pinnene som stikker ut. Sett klosser ved øvre hull med kryssene opp. Fest to over kontaktene bak med kryssene mot midten.",
+      "Наденьте стойки 3L на выступающие штифты. В верхних отверстиях изнутри закрепите блоки крестами вверх. Ещё два поставьте над задними портами, кресты ближе к середине.",
+      "Setze senkrechte 3L-Träger auf die freien Stifte. Befestige die oberen Verbinder innen mit den Kreuzen nach oben. Setze zwei weitere über die Heckbuchsen mit den Kreuzen zur Mitte."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      12,
+      13,
+      0,
+      1,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "detail_eye": [
+      -0.7,
+      -0.8,
+      1
+    ],
+    "first": 37,
+    "last": 46
+  },
+  {
+    "eye": [
+      0.56,
+      -1,
+      1
+    ],
+    "text": [
+      "Set the blue axle ends down. Fit two 7L bridges across the four supports. Put black pins one hole in from each end for the EV3.",
+      "Sett blå akselender ned. Monter to 7L-broer mellom de fire festene. Sett svarte pinner til EV3 i nest ytterste hull.",
+      "Вставьте синие осевые концы вниз. Установите две перемычки 7L на четыре опоры. Для EV3 поставьте чёрные штифты во вторые отверстия от краёв.",
+      "Setze die blauen Achsenden nach unten. Lege zwei 7L-Brücken auf die vier Stützen. Setze die schwarzen Stifte für den EV3 in die zweiten Löcher von außen."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "first": 47,
+    "last": 56
+  },
+  {
+    "eye": [
+      0.63,
+      -0.55,
+      -1
+    ],
+    "text": [
+      "Facing the front crossbar with the rear motor sockets away from you, put the 6L axle on your left and the 5L axle on your right. Use holes 4 and 6 in the front tie. Mesh the 16-tooth gears above it. Bush the short axle on top.",
+      "Stå ved fremre tverrbjelke med motorkontaktene vendt fra deg. Sett 6L-akselen til venstre og 5L-akselen til høyre i hull 4 og 6 på fremste bjelke. La 16-tannshjulene gripe i hverandre over bjelken. Sett en hylse øverst på den korte akselen.",
+      "Встаньте у передней перекладины, разъёмы моторов от вас. Установите ось 6L слева, ось 5L справа в отверстия 4 и 6 передней поперечины. Введите в зацепление шестерни на 16 зубьев сверху. Закрепите короткую ось втулкой.",
+      "Blicke von vorne auf den ersten Querträger. Die Motorbuchsen zeigen von dir weg. Setze links die 6L-Achse und rechts die 5L-Achse in Loch 4 und 6 des vorderen Querträgers. Verzahne oben die 16-Zahn-Räder. Sichere die kurze Achse oben mit einer Buchse."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      26,
+      56,
+      57,
+      58,
+      59,
+      60
+    ],
+    "detail_eye": [
+      -0.4,
+      0.55,
+      -1
+    ],
+    "first": 57,
+    "last": 61
+  },
+  {
+    "eye": [
+      0.45,
+      1,
+      -0.37
+    ],
+    "text": [
+      "Point both bent ends out. Lock the roots under the tie with bushes. Pin white 11L extensions below the fifth and sixth holes from each axle. One arm opens slightly to set the gear phase.",
+      "Vend begge knekkene ut. Lås armene under bjelken med hylser. Fest hvite 11L-forlengelser under hull 5 og 6 fra hver aksel. Den ene armen peker litt utover for å passe tannhjulene.",
+      "Разверните изгибы наружу. Зафиксируйте основания втулками снизу. Установите белые удлинители 11L под пятым и шестым отверстиями от каждой оси. Одна рука немного отведена для зацепления шестерён.",
+      "Richte beide Knicke nach außen. Sichere die Ansätze unter dem Querträger mit Buchsen. Setze weiße 11L-Verlängerungen unter Loch 5 und 6 ab jeder Achse. Ein Arm öffnet sich für die Zahnstellung etwas weiter."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      56,
+      57,
+      58,
+      59,
+      60,
+      26,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "detail_eye": [
+      0.3,
+      0.94,
+      -1
+    ],
+    "first": 62,
+    "last": 71
+  },
+  {
+    "eye": [
+      0.42,
+      -0.35,
+      -1
+    ],
+    "text": [
+      "Place two 5L feelers through holes 1 and 3 from each tip. Put a bush on each face of the beam. Leave two modules below each lower bush.",
+      "Sett to 5L-følere i hull 1 og 3 fra hver tupp. Sett en hylse på hver side av bjelken. La to moduler stå ut under hver nedre hylse.",
+      "Вставьте по два щупа 5L в отверстия 1 и 3 от кончиков. Установите втулки с обеих сторон балки. Оставьте два шага под каждой нижней втулкой.",
+      "Setze je zwei 5L-Fühler in Loch 1 und 3 ab der Spitze. Sichere sie mit Buchsen beiderseits des Trägers. Lasse unter der unteren Buchse zwei Module frei."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "first": 72,
+    "last": 83
+  },
+  {
+    "eye": [
+      -0.85,
+      -0.47,
+      -1
+    ],
+    "text": [
+      "Off the chassis, make two mounting blocks. Fit a blue axle end in each cross from below. Aim the round holes forward. Both black pins point towards the 5L side.",
+      "Lag to fester løst. Sett en blå akselende i hvert krysshull nedenfra. Vend de runde hullene frem. Begge svarte pinner peker mot 5L-siden.",
+      "Отдельно соберите две опоры. Вставьте синие полуоси снизу в крестовые отверстия. Круглые отверстия направьте вперёд. Оба чёрных штифта направьте к оси 5L.",
+      "Baue zwei lose Halter. Stecke die blauen Achsenden von unten in die Kreuze. Die runden Löcher zeigen nach vorne. Beide schwarzen Stifte zeigen zur 5L-Seite."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88
+    ],
+    "detail_eye": [
+      0.54,
+      -0.38,
+      1
+    ],
+    "first": 84,
+    "last": 89
+  },
+  {
+    "eye": [
+      1,
+      -0.38,
+      -0.64
+    ],
+    "text": [
+      "Plug in the motor. Fit the 15L rails onto its side pins at holes 4 and 6 from below. Fit the loose blocks to the bottom holes. Lower the whole mast onto the 6L shaft and holes 1 and 5 of the second tie, counting from the 6L side.",
+      "Koble til motoren. Fest 15L-stolpene til motorpinnene i hull 4 og 6 nedenfra. Sett de løse festene i nederste hull. Senk masten på 6L-akselen og i hull 1 og 5 på andre bjelke fra 6L-siden.",
+      "Подключите мотор. Наденьте стойки 15L на его штифты через отверстия 4 и 6 снизу. Закрепите опоры в нижних отверстиях. Опустите мачту на ось 6L и вставьте штифты во вторую балку в отверстия 1 и 5 со стороны оси 6L.",
+      "Stecke das Motorkabel ein. Setze die 15L-Stützen mit Loch 4 und 6 von unten auf die Motorstifte. Befestige die losen Halter im untersten Loch. Senke den Mast auf die 6L-Achse und in Loch 1 und 5 des zweiten Trägers von der 6L-Seite aus."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      56,
+      57,
+      58,
+      59,
+      60,
+      27,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95
+    ],
+    "detail_eye": [
+      -0.6,
+      -0.28,
+      -1
+    ],
+    "first": 90,
+    "last": 96
+  },
+  {
+    "eye": [
+      0.42,
+      -0.35,
+      -1
+    ],
+    "text": [
+      "Pin both short red tips to the front hole of the sensor with one blue pin. Slide this unit down between the rails. Fit the 6L axle through hole 2 from each mast top and secure both ends with half bushes. Lock both red legs with black pins through hole 4 from the top.",
+      "Fest begge korte røde ender i det fremre sensorhullet med én blå pinne. Senk enheten mellom stolpene. Før 6L-akselen gjennom hull 2 ovenfra på begge sider og lås hver ende med en halv bøssing. Fest de røde bena med svarte pinner i hull 4 ovenfra.",
+      "Одним синим штифтом соедините короткие красные концы с передним отверстием датчика. Опустите узел между стойками. Вставьте ось 6L во вторые отверстия сверху и закрепите полувтулками с обеих сторон. Зафиксируйте красные рычаги чёрными штифтами в четвёртых отверстиях сверху.",
+      "Verbinde die kurzen roten Enden am vorderen Sensorloch mit einem blauen Stift. Schiebe die Einheit zwischen die Stützen. Stecke die 6L-Achse durch Loch 2 von oben und sichere sie an beiden Enden mit Halbbuchsen. Fixiere die roten Schenkel mit schwarzen Stiften in Loch 4 von oben."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104
+    ],
+    "detail_eye": [
+      -0.7,
+      0.4,
+      -1
+    ],
+    "first": 97,
+    "last": 105
+  },
+  {
+    "eye": [
+      0.93,
+      0.25,
+      -1
+    ],
+    "text": [
+      "Slide in two 7L wheel shafts. Fit the tyres and rims with four modules of each axle outboard of its hub. Compare tyre height with both rear skids.",
+      "Sett inn to 7L-hjulaksler. Monter dekk og felger med fire moduler av akselen utenfor navet. Sammenlign dekkhøyden med begge meiene bak.",
+      "Установите две оси 7L. Оставьте по четыре шага снаружи ступиц и наденьте обода с шинами. Сравните высоту шин и задних полозьев.",
+      "Schiebe zwei 7L-Radachsen ein. Montiere Reifen und Felgen mit je vier Modulen Achse außerhalb der Nabe. Vergleiche die Reifenhöhe mit beiden Heckkufen."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "first": 106,
+    "last": 111
+  },
+  {
+    "eye": [
+      -0.76,
+      -0.4,
+      1
+    ],
+    "text": [
+      "Lower the EV3 with the motor ports to the rear. Route both drive leads to B and C, the pincers to A and the sensor to 4. Keep leads outside the gears. Motion and grip remain untested.",
+      "Senk EV3 med motorportene bak. Før drivkablene til B og C, klørne til A og sensoren til 4. Hold kablene unna tannhjulene. Bevegelse og grep er uprøvd.",
+      "Опустите EV3 моторными портами назад. Подведите приводы к B и C, клешни к A, датчик ко входу 4. Уберите провода от шестерён. Движение и захват не испытаны.",
+      "Setze den EV3 mit den Motorbuchsen hinten auf. Führe die Antriebe zu B und C, die Greifer zu A und den Sensor zu 4. Halte Kabel von den Zahnrädern fern. Bewegung und Griff sind ungetestet."
+    ],
+    "source": "Original design by ev3-rbf contributors · inspired by FLLCasts 680",
+    "focus": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      111
+    ],
+    "detail_eye": [
+      -0.6,
+      0.8,
+      0.35
+    ],
+    "first": 112,
+    "last": 112
+  }
+]
