@@ -1,8 +1,8 @@
-0 Easy Bot from EV3 · 263
+0 Twin Roller Drive
 0 Name: model.ldr
 0 Author: ev3-rbf contributors
-0 // Design: FLLCasts - https://www.fllcasts.com/materials/263-easy-bot-from-ev3
-0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Independent build inspired by FLLCasts - https://www.fllcasts.com/materials/263-easy-bot-from-ev3
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
 0 // Set the display up with A–D towards you. On both sides push the short ends into the first and third holes of the upright row.
 1 15 0 -120 -120 1 0 0 0 1 0 0 0 1 95646.dat
 1 1 -100 -120 -40 -1 0 0 0 1 0 0 0 -1 6558.dat

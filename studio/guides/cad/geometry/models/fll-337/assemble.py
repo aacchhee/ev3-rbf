@@ -89,4 +89,4 @@ for step in steps:
                        *(d*a+c*b for a,b in zip(m[3:6],m[6:]))))
                      for p,col,x,y,z,m in step["parts"]]
 
-build(__file__, "EV3 Easy Bot v2 · 337", "FLLCasts", source, steps, cover=(.48,-.69,1))
+build(__file__, "Low Deck Drive", "FLLCasts", source, steps, cover=(.48,-.69,1))

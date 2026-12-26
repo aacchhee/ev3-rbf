@@ -22,6 +22,44 @@ INTRO = (
     "Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.",
     "Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.",
 )
+DESIGNS = {
+    "fll-1044": (
+        "Build the carriage and rail fixture separately. Let the carriage rise as the teeth roll.",
+        "Bygg vogn og skinner hver for seg. La vognen heve seg når tennene ruller.",
+        "Соберите тележку и рельсы отдельно. Дайте тележке приподниматься при перекатывании зубьев.",
+        "Baue Wagen und Schienen getrennt. Lass den Wagen beim Abrollen der Zähne etwas ansteigen.",
+    ),
+    "fll-263": (
+        "Separate roller axles keep both ends visible.",
+        "Separate rulleaksler lar deg se begge endene.",
+        "Раздельные оси роликов оставляют оба конца на виду.",
+        "Getrennte Rollenachsen lassen beide Enden sichtbar.",
+    ),
+    "fll-265": (
+        "Build the caster off the chassis. Check both pin depths before fitting it.",
+        "Bygg kulestøtten separat. Sjekk begge stiftdybdene før montering.",
+        "Соберите опору отдельно. До установки проверьте глубину обеих пар штифтов.",
+        "Baue den Kugelhalter separat. Prüfe vor dem Einbau beide Einstecktiefen.",
+    ),
+    "fll-282": (
+        "Two cross rails carry the rear assembly. Keep the socket accessible from below.",
+        "To tverrbjelker bærer bakparten. Hold kulefestet tilgjengelig nedenfra.",
+        "Заднюю опору несут две поперечины. Оставьте доступ к гнезду снизу.",
+        "Zwei Querträger tragen das Heck. Halte die Kugelaufnahme von unten zugänglich.",
+    ),
+    "fll-337": (
+        "The small wheels set the ride height. Check the extra pair before starting.",
+        "De små hjulene bestemmer høyden. Sjekk det ekstra hjulparet før du begynner.",
+        "Высота зависит от малых колёс. Сначала проверьте дополнительную пару.",
+        "Die kleinen Räder bestimmen die Höhe. Prüfe zuerst das zusätzliche Radpaar.",
+    ),
+    "fll-414": (
+        "The skids set the tilt. Check lens clearance with both skids down.",
+        "Meiene bestemmer helningen. Sjekk klaringen under linsen med begge meiene nede.",
+        "Наклон задают полозья. Проверьте просвет под линзой при опоре на оба полоза.",
+        "Die Kufen bestimmen die Neigung. Prüfe den Abstand der Linse, wenn beide Kufen aufliegen.",
+    ),
+}
 LICENCES = {"2.0": "https://creativecommons.org/licenses/by/2.0/",
             "4.0": "https://creativecommons.org/licenses/by/4.0/"}
 
@@ -83,7 +121,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     ids = {str(row[0]).lower().removesuffix(".dat") for step in steps for row in step["parts"]}
     names, colors = library(folder, ids, prefix)
     ldr = [f"0 {title}", "0 Name: model.ldr", "0 Author: ev3-rbf contributors",
-           f"0 // Design: {by} - {source_url}", "0 // Static reconstruction. See SOURCES.md and credits.json."]
+           f"0 // Independent build inspired by {by} - {source_url}", "0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json."]
     for n, step in enumerate(steps, 1):
         if n > 1:
             ldr.append("0 STEP")
@@ -101,9 +139,9 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     views = dict(cover=cover, front=front, back=back, underside=underside)
     dump(folder / "cameras.json", views)
     rows, jobs, data = [], [], []
-    lines = [f"# {title}", "", f"{by} · [Original]({source_url}) · [Sources and fit checks](SOURCES.md) · "
+    lines = [f"# {title}", "", f"Inspired by {by} · [Inspiration]({source_url}) · [Sources and fit checks](SOURCES.md) · "
              "[Parts](parts.md) · [LDraw](model.ldr)", "", "![Complete assembly](cover.png)", "",
-             "[Front](front.png) · [Back](back.png) · [Underside](underside.png)", "", *captions(INTRO)]
+             "[Front](front.png) · [Back](back.png) · [Underside](underside.png)", "", *captions([f"{purpose} {note}" for purpose, note in zip(DESIGNS[root.name], INTRO, strict=True)])]
 
     def plate(filename, eye, indices, start, size):
         if len(eye) != 3 or not math.isfinite(math.hypot(*eye)) or not (eye[0] or eye[2]):
@@ -143,7 +181,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
         uses = ", ".join(f"{i} × {k}" for i, (_, grp) in enumerate(groups, 1) if (k := count(grp)[p, c]))
         bom.append(f"| {qty} | {names[p]} | {colors[c]} ({c}) | \x60{p}\x60 | {uses} |")
     save(folder / "parts.md", "\n".join(bom))
-    lines += ["## Credits", "", f"Original design by {by}. Independent static reconstruction and new drawings by "
+    lines += ["## Credits", "", f"Inspired by {by}. Independent design, assembly sequence and drawings by "
               "ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with "
               "assembly highlights. [Part authors and notices](credits.json) · "
               "[CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · "
@@ -152,7 +190,7 @@ def build(script, title, by, source_url, steps, cover=(1, -.6, 1), front=(.05, -
     print(f"{root.name}: {len(groups)} steps, {len(rows)} references, {len(jobs)} plates", flush=True)
     if opts.data_only:
         return
-    metadata = dict(Source=source_url, Copyright=f"Design: {by}. Reconstruction: ev3-rbf contributors.",
+    metadata = dict(Source=source_url, Copyright=f"Inspired by {by}. Design and drawings: ev3-rbf contributors.",
                     License="LDraw parts: CC BY 2.0 / CC BY 4.0 as specified in credits.json",
                     Description="Independent static drawing with parts from LDraw.org. See SOURCES.md.")
     subprocess.run(["node", str(HERE / "fieldplates.cjs"), str(prepare.BUILD / (prefix + "cad.json")), str(folder)],

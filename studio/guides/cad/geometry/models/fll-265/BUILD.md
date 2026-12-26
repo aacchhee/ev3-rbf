@@ -1,18 +1,18 @@
-# Five Minute Bot
+# Wide Track Caster
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/265-five-minute-bot) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · Build the caster off the chassis. Check both pin depths before fitting it. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · Bygg kulestøtten separat. Sjekk begge stiftdybdene før montering. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Соберите опору отдельно. До установки проверьте глубину обеих пар штифтов. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Baue den Kugelhalter separat. Prüfe vor dem Einbau beide Einstecktiefen. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 13
 
@@ -26,7 +26,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **1 ×** Electric Mindstorms EV3 with Rechargeable Battery · White · `95646c01`
 
-![Five Minute Bot · 1](steps/01.png)
+![Wide Track Caster · 1](steps/01.png)
 
 #265 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -43,7 +43,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 - **4 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Five Minute Bot · 2](steps/02.png)
+![Wide Track Caster · 2](steps/02.png)
 
 ![Detail · 2](steps/02-detail.png)
 
@@ -61,7 +61,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double · White · `32009`
 
-![Five Minute Bot · 3](steps/03.png)
+![Wide Track Caster · 3](steps/03.png)
 
 #265 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -77,7 +77,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 
-![Five Minute Bot · 4](steps/04.png)
+![Wide Track Caster · 4](steps/04.png)
 
 #265 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -93,7 +93,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Beam 3 x 5 Bent 90 · Light Bluish Grey · `32526`
 
-![Five Minute Bot · 5](steps/05.png)
+![Wide Track Caster · 5](steps/05.png)
 
 ![Detail · 5](steps/05-detail.png)
 
@@ -112,7 +112,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Five Minute Bot · 6](steps/06.png)
+![Wide Track Caster · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -132,7 +132,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Pin Long with Pin Hole Type 1 · Light Bluish Grey · `87082`
 
-![Five Minute Bot · 7](steps/07.png)
+![Wide Track Caster · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -150,7 +150,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Beam 9 · Light Bluish Grey · `40490`
 
-![Five Minute Bot · 8](steps/08.png)
+![Wide Track Caster · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -169,7 +169,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **1 ×** Technic Steel Ball 18mm for Ball Castor · Electric Contact Alloy · `99948`
 
-![Five Minute Bot · 9](steps/09.png)
+![Wide Track Caster · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -187,7 +187,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
-![Five Minute Bot · 10](steps/10.png)
+![Wide Track Caster · 10](steps/10.png)
 
 ![Detail · 10](steps/10-detail.png)
 
@@ -205,7 +205,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Axle 4 · Black · `3705`
 
-![Five Minute Bot · 11](steps/11.png)
+![Wide Track Caster · 11](steps/11.png)
 
 ![Detail · 11](steps/11-detail.png)
 
@@ -223,7 +223,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 
 - **2 ×** Technic Axle 5 · Light Bluish Grey · `32073`
 
-![Five Minute Bot · 12](steps/12.png)
+![Wide Track Caster · 12](steps/12.png)
 
 #265 · cover, front hubs. Shaft length inferred.
 
@@ -240,10 +240,10 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/265-five-minute-bot) �
 - **2 ×** Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes · Light Bluish Grey · `56908`
 - **2 ×** Tyre 28/ 23 x 43 ZR Street · Black · `41897`
 
-![Five Minute Bot · 13](steps/13.png)
+![Wide Track Caster · 13](steps/13.png)
 
 #265 · cover, wheel pair and B/C. See the source notes for the separate caster option.
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

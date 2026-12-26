@@ -126,6 +126,6 @@ for step in a[15:19]:
 
 assert ends[0] - ends[1] == 840
 assert sum(len(step["parts"]) for step in a) == 133
-build(__file__, "Five-minute robot + rails!", "FLLCasts",
+build(__file__, "Parallel Rail Shuttle", "FLLCasts",
       "https://www.fllcasts.com/materials/1044-five-minute-robot-rails",
       a, cover=[-.58, -.58, 1], front=[.07, -.47, 1], back=[-.06, -.43, -1], underside=[.3, 1, .09])

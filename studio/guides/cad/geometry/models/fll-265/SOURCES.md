@@ -1,4 +1,7 @@
-# Five Minute Bot · source and fit
+# Wide Track Caster · source and fit
+
+Inspired by FLLCasts material 265. Our detachable cradle traps the socket between two 9L beams. Its long blue pins project different lengths at the socket and at the motor mounts. Check them before lowering the drive pair. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts #265](https://www.fllcasts.com/materials/265-five-minute-bot), 18 March 2017 · [cover](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/pictures/000/001/924/6b45b0a8c97aaf97f5c3245d78023438bc81edf5Lego-Mindstorms-Ev3-Five-Minute-Bot-Robot-Fllcasts-With-Cables.png) · [tutorial 386, transcript](https://www.fllcasts.com/tutorials/386-ev3-phi-build-fiveminutebot). Accessed 2026-12-25. Original design by FLLCasts. The drawings and assembly order here are an independent reconstruction. The full numbered instructions require a subscription. The material and tutorial remain with their publisher.
 

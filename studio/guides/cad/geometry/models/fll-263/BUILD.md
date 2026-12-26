@@ -1,18 +1,18 @@
-# Easy Bot from EV3 · 263
+# Twin Roller Drive
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · Separate roller axles keep both ends visible. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · Separate rulleaksler lar deg se begge endene. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Раздельные оси роликов оставляют оба конца на виду. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Getrennte Rollenachsen lassen beide Enden sichtbar. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 11
 
@@ -27,7 +27,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **1 ×** Electric Mindstorms EV3 · White · `95646`
 - **4 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Easy Bot from EV3 · 263 · 1](steps/01.png)
+![Twin Roller Drive · 1](steps/01.png)
 
 [#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order
 
@@ -44,7 +44,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Easy Bot from EV3 · 263 · 2](steps/02.png)
+![Twin Roller Drive · 2](steps/02.png)
 
 ![Detail · 2](steps/02-detail.png)
 
@@ -63,7 +63,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double · White · `32009`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Easy Bot from EV3 · 263 · 3](steps/03.png)
+![Twin Roller Drive · 3](steps/03.png)
 
 ![Detail · 3](steps/03-detail.png)
 
@@ -82,7 +82,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Beam 3 x 5 Bent 90 · Light Bluish Grey · `32526`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Easy Bot from EV3 · 263 · 4](steps/04.png)
+![Twin Roller Drive · 4](steps/04.png)
 
 ![Detail · 4](steps/04-detail.png)
 
@@ -100,7 +100,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
-![Easy Bot from EV3 · 263 · 5](steps/05.png)
+![Twin Roller Drive · 5](steps/05.png)
 
 [#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · side brackets, inferred order
 
@@ -117,7 +117,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Beam 3 x 5 Bent 90 · White · `32526`
 
-![Easy Bot from EV3 · 263 · 6](steps/06.png)
+![Twin Roller Drive · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -137,7 +137,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Beam 3 x 5 Bent 90 · White · `32526`
 
-![Easy Bot from EV3 · 263 · 7](steps/07.png)
+![Twin Roller Drive · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -157,7 +157,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Pin Long with Stop Bush · Red · `32054`
 
-![Easy Bot from EV3 · 263 · 8](steps/08.png)
+![Twin Roller Drive · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -176,7 +176,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Technic Axle Pin · Tan · `3749`
 - **2 ×** Technic Wedge Belt Wheel - Reinforced · Dark Bluish Grey · `4185b`
 
-![Easy Bot from EV3 · 263 · 9](steps/09.png)
+![Twin Roller Drive · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -194,7 +194,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 
 - **2 ×** Technic Axle 5 · Light Bluish Grey · `32073`
 
-![Easy Bot from EV3 · 263 · 10](steps/10.png)
+![Twin Roller Drive · 10](steps/10.png)
 
 ![Detail · 10](steps/10-detail.png)
 
@@ -213,10 +213,10 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/263-easy-bot-from-ev3)
 - **2 ×** Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes · Light Bluish Grey · `56908`
 - **2 ×** Tyre 28/ 23 x 43 ZR Street · Black · `41897`
 
-![Easy Bot from EV3 · 263 · 11](steps/11.png)
+![Twin Roller Drive · 11](steps/11.png)
 
 [#263 preview](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · visible wheel pair
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

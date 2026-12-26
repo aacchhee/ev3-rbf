@@ -1,4 +1,7 @@
-# Easy Bot from EV3 · material 263
+# Twin Roller Drive · source and fit
+
+Inspired by FLLCasts material 263. A pair of bare rear rollers runs on separate low-friction axle pins. Our opposed side brackets let you check each axle end before fitting the drive wheels. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts](https://www.fllcasts.com/materials/263-easy-bot-from-ev3) · 15 January 2017 · [original view](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/pictures/000/002/003/be21dc8dcdd3d58cdadc2ec25411e1b15b9956b3Lego-Mindstorms-Ev3-Easy-Bot-Robot-Fllcasts-With-Cables.png) · [tutorial 323](https://www.fllcasts.com/tutorials/323-ev3-phi-following-pdf-instructions-and-building-your-robot) · consulted 25 December 2026. FLLCasts introduces this as an early classroom build. The public transcript refers to 33 PDF steps. The preview does not expose their numbering. The [manual](BUILD.md) maps the new stages to visible assemblies, without assigning unverified original step numbers.
 

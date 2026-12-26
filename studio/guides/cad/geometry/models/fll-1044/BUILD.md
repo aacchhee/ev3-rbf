@@ -1,18 +1,18 @@
-# Five-minute robot + rails!
+# Parallel Rail Shuttle
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot-rails) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/1044-five-minute-robot-rails) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · Build the carriage and rail fixture separately. Let the carriage rise as the teeth roll. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · Bygg vogn og skinner hver for seg. La vognen heve seg når tennene ruller. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Соберите тележку и рельсы отдельно. Дайте тележке приподниматься при перекатывании зубьев. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Baue Wagen und Schienen getrennt. Lass den Wagen beim Abrollen der Zähne etwas ansteigen. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 20
 
@@ -26,7 +26,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **1 ×** Electric Mindstorms EV3 with Rechargeable Battery · White · `95646c01`
 
-![Five-minute robot + rails! · 1](steps/01.png)
+![Parallel Rail Shuttle · 1](steps/01.png)
 
 #1044 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -43,7 +43,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **4 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Five-minute robot + rails! · 2](steps/02.png)
+![Parallel Rail Shuttle · 2](steps/02.png)
 
 ![Detail · 2](steps/02-detail.png)
 
@@ -61,7 +61,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **2 ×** Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double · White · `32009`
 
-![Five-minute robot + rails! · 3](steps/03.png)
+![Parallel Rail Shuttle · 3](steps/03.png)
 
 #1044 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -77,7 +77,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **2 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 
-![Five-minute robot + rails! · 4](steps/04.png)
+![Parallel Rail Shuttle · 4](steps/04.png)
 
 #1044 · cover, screen end and side brackets. Inner joints inferred.
 
@@ -93,7 +93,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **2 ×** Technic Beam 3 x 5 Bent 90 · Light Bluish Grey · `32526`
 
-![Five-minute robot + rails! · 5](steps/05.png)
+![Parallel Rail Shuttle · 5](steps/05.png)
 
 ![Detail · 5](steps/05-detail.png)
 
@@ -112,7 +112,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Five-minute robot + rails! · 6](steps/06.png)
+![Parallel Rail Shuttle · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -130,7 +130,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
-![Five-minute robot + rails! · 7](steps/07.png)
+![Parallel Rail Shuttle · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -149,7 +149,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **2 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 - **4 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Five-minute robot + rails! · 8](steps/08.png)
+![Parallel Rail Shuttle · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -168,7 +168,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **2 ×** Technic Axle Pin with Friction · Blue · `43093`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Five-minute robot + rails! · 9](steps/09.png)
+![Parallel Rail Shuttle · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -187,7 +187,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **2 ×** Technic Beam 7 · Light Bluish Grey · `32524`
 - **2 ×** Technic Pin Long with Stop Bush · Red · `32054`
 
-![Five-minute robot + rails! · 10](steps/10.png)
+![Parallel Rail Shuttle · 10](steps/10.png)
 
 ![Detail · 10](steps/10-detail.png)
 
@@ -206,7 +206,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **2 ×** Technic Axle 9 · Light Bluish Grey · `60485`
 - **8 ×** Technic Bush with Two Flanges · Light Bluish Grey · `3713`
 
-![Five-minute robot + rails! · 11](steps/11.png)
+![Parallel Rail Shuttle · 11](steps/11.png)
 
 ![Detail · 11](steps/11-detail.png)
 
@@ -224,7 +224,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **2 ×** Technic Axle 5 · Light Bluish Grey · `32073`
 
-![Five-minute robot + rails! · 12](steps/12.png)
+![Parallel Rail Shuttle · 12](steps/12.png)
 
 #1044 · cover, red lower ends and rear sprockets. Support holes and retainers inferred.
 
@@ -240,7 +240,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **4 ×** Technic Sprocket Wheel 40.4 · Black · `57519`
 
-![Five-minute robot + rails! · 13](steps/13.png)
+![Parallel Rail Shuttle · 13](steps/13.png)
 
 ![Detail · 13](steps/13-detail.png)
 
@@ -258,7 +258,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **4 ×** Technic Bush 1/2 Smooth with Axle Hole Semi-Reduced · Yellow · `32123b`
 
-![Five-minute robot + rails! · 14](steps/14.png)
+![Parallel Rail Shuttle · 14](steps/14.png)
 
 ![Detail · 14](steps/14-detail.png)
 
@@ -276,7 +276,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **4 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 
-![Five-minute robot + rails! · 15](steps/15.png)
+![Parallel Rail Shuttle · 15](steps/15.png)
 
 ![Detail · 15](steps/15-detail.png)
 
@@ -295,7 +295,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 - **8 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Beam 13 · Light Bluish Grey · `41239`
 
-![Five-minute robot + rails! · 16](steps/16.png)
+![Parallel Rail Shuttle · 16](steps/16.png)
 
 ![Detail · 16](steps/16-detail.png)
 
@@ -313,7 +313,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **8 ×** Technic Axle Pin · Tan · `3749`
 
-![Five-minute robot + rails! · 17](steps/17.png)
+![Parallel Rail Shuttle · 17](steps/17.png)
 
 ![Detail · 17](steps/17-detail.png)
 
@@ -331,7 +331,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **6 ×** Technic Chain Tread 5 Wide · Black · `57518`
 
-![Five-minute robot + rails! · 18](steps/18.png)
+![Parallel Rail Shuttle · 18](steps/18.png)
 
 ![Detail · 18](steps/18-detail.png)
 
@@ -349,7 +349,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **24 ×** Technic Chain Tread 5 Wide · Black · `57518`
 
-![Five-minute robot + rails! · 19](steps/19.png)
+![Parallel Rail Shuttle · 19](steps/19.png)
 
 ![Detail · 19](steps/19-detail.png)
 
@@ -367,7 +367,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 - **28 ×** Technic Chain Tread 5 Wide · Black · `57518`
 
-![Five-minute robot + rails! · 20](steps/20.png)
+![Parallel Rail Shuttle · 20](steps/20.png)
 
 ![Detail · 20](steps/20-detail.png)
 
@@ -375,4 +375,4 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/1044-five-minute-robot
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

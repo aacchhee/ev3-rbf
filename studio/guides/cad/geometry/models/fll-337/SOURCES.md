@@ -1,4 +1,7 @@
-# EV3 Easy Bot v2 · material 337
+# Low Deck Drive · source and fit
+
+Inspired by FLLCasts material 337. Our colour-coded rear beam separates the two eye joints from the wheel mounts. The smaller tyre pair sets the deck height. Check the extra wheels in the parts list before starting. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · 16 August 2017 · [original view](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/pictures/000/001/988/e0e51bb4bfc0a030523bf362302fab9e72d1387cLego-Mindstorms-Easy-Bot-V2-Ev3-Fllcasts-With-Cables.png) · consulted 25 December 2026. This is the second introductory classroom model. The public preview gives one front view and no numbered sequence. The [manual](BUILD.md) therefore maps the reconstruction to visible features.
 

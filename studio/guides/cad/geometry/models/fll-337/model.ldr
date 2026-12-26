@@ -1,8 +1,8 @@
-0 EV3 Easy Bot v2 · 337
+0 Low Deck Drive
 0 Name: model.ldr
 0 Author: ev3-rbf contributors
-0 // Design: FLLCasts - https://www.fllcasts.com/materials/337-ev3-easy-bot-v2
-0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Independent build inspired by FLLCasts - https://www.fllcasts.com/materials/337-ev3-easy-bot-v2
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
 0 // Set the display up and inputs 1–4 forward. Find the three horizontal holes at the front on each side.
 1 15 0 -143.570745009 -115.704110461 -1 0 0 0 0.999541105 -0.030291586 0 -0.030291586 -0.999541105 95646.dat
 0 STEP

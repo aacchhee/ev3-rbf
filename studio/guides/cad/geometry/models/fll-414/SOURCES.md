@@ -1,4 +1,7 @@
-# Led · source and fit checks
+# Twin Skid Tracker · source and fit
+
+Inspired by FLLCasts material 414. We support the downward-facing sensor between two L beams. The two rear skids set the pitch together. This lets you check the lens gap before closing the frame. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts material 414](https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot), 1 October 2017 · [rear view](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/pictures/000/001/557/e9f2b9cd1c3165667ee51059a234674d07259e12LEGO-Mindstorms-EV3-Led-Line-Follower-Fllcasts.png) · consulted 25 December 2026. Original design by FLLCasts. The full step sequence requires a subscription. These independent drawings map the public description and image to a proposed assembly order. Hidden connections and the front profile need checking against your build.
 

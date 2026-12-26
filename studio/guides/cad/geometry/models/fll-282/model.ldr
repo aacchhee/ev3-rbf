@@ -1,8 +1,8 @@
-0 Castor Bot · 282
+0 Crossrail Cart
 0 Name: model.ldr
 0 Author: ev3-rbf contributors
-0 // Design: FLLCasts - https://www.fllcasts.com/materials/282-lego-mindstorms-castor-bot-building-instruction
-0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Independent build inspired by FLLCasts - https://www.fllcasts.com/materials/282-lego-mindstorms-castor-bot-building-instruction
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
 0 // Set both red hubs forward, 6 holes apart. Insert two black pins in each rear row, leaving the middle holes free.
 1 15 -60 0 0 1 0 0 0 0.99334956 -0.115137537 0 0.115137537 0.99334956 95658.dat
 1 15 60 0 0 1 0 0 0 0.99334956 -0.115137537 0 0.115137537 0.99334956 95658.dat

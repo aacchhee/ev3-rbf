@@ -1,4 +1,4 @@
-# EV3 Easy Bot v2 · 337 · 36 placements
+# Low Deck Drive · 36 placements
 
 One row per part and colour. Count each complete motor, sensor or EV3 unit once. See [source notes](SOURCES.md) for cables, groups and accessories.
 

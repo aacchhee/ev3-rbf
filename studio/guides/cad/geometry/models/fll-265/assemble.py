@@ -66,5 +66,5 @@ def on_floor(p):
 assert abs(c*40 + s*140 + 22.5 - 70) < 1e-8
 for stage in a:
     stage["parts"] = list(map(on_floor, stage["parts"]))
-build(__file__, "Five Minute Bot", "FLLCasts", "https://www.fllcasts.com/materials/265-five-minute-bot",
+build(__file__, "Wide Track Caster", "FLLCasts", "https://www.fllcasts.com/materials/265-five-minute-bot",
       a, cover=[-.68, -.42, 1])

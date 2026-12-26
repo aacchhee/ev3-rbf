@@ -1,4 +1,4 @@
-# Led · 414 · 52 placements
+# Twin Skid Tracker · 52 placements
 
 One row per part and colour. Count each complete motor, sensor or EV3 unit once. See [source notes](SOURCES.md) for cables, groups and accessories.
 

@@ -115,5 +115,5 @@ add([.9, -.62, 1], [p(95646, 15, 0, -180, -40)],
     "Проверьте, что провод датчика свободен. Опустите блок портами A–D к бамперу. Используйте среднее отверстие каждой нижней группы. Отведите три провода от шин.",
     "Prüfe das Sensorkabel auf freien Verlauf. Senke den Stein mit A–D zum Stoßfänger ab. Triff jeweils das mittlere Loch der unteren Gruppen. Halte alle drei Kabel von den Reifen fern.", [23, 24, 25, 26, 27, 28], [-.6, 1, -.8])
 
-build(__file__, "Led · 414", "FLLCasts", source, steps, cover=[.83, -.61, 1],
+build(__file__, "Twin Skid Tracker", "FLLCasts", source, steps, cover=[.83, -.61, 1],
       front=[.15, .12, -1], back=[-.18, -.24, 1], underside=[.18, 1, .38])

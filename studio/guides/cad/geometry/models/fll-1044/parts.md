@@ -1,4 +1,4 @@
-# Five-minute robot + rails! · 133 placements
+# Parallel Rail Shuttle · 133 placements
 
 One row per part and colour. Count each complete motor, sensor or EV3 unit once. See [source notes](SOURCES.md) for cables, groups and accessories.
 

@@ -94,4 +94,4 @@ for s in sides:
     put(41897,0,10.4*s,0,0,face(s))
 stage(front,drive,"Seat the rims in the tyres, deep side out. Slide them on leaving a small gap at the motor. Check four contacts and loop B/C leads above the wheels.|Sett felgene i dekkene med dyp side ut. Skyv dem på med litt klaring til motoren. Sjekk fire kontaktpunkter og før B/C-kablene over hjulene.|Вставьте диски в шины выемкой наружу. Наденьте с зазором у мотора. Проверьте четыре опоры и проложите кабели B/C над колёсами.|Setze die Felgen mit tiefer Seite außen in die Reifen. Lasse am Motor etwas Spiel. Prüfe vier Auflagepunkte und führe die B/C-Kabel über den Rädern.")
 
-build(__file__, "Easy Bot from EV3 · 263", "FLLCasts", source, steps, cover=(-.93,-.79,1))
+build(__file__, "Twin Roller Drive", "FLLCasts", source, steps, cover=(-.93,-.79,1))

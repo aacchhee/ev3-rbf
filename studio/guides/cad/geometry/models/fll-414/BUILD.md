@@ -1,18 +1,18 @@
-# Led · 414
+# Twin Skid Tracker
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · The skids set the tilt. Check lens clearance with both skids down. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · Meiene bestemmer helningen. Sjekk klaringen under linsen med begge meiene nede. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Наклон задают полозья. Проверьте просвет под линзой при опоре на оба полоза. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Die Kufen bestimmen die Neigung. Prüfe den Abstand der Linse, wenn beide Kufen aufliegen. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 15
 
@@ -27,7 +27,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/414-led-simple-lego-mi
 - **1 ×** Electric Mindstorms EV3 Colour Sensor · White · `95650`
 - **2 ×** Technic Beam 3 x 5 Bent 90 · White · `32526`
 
-![Led · 414 · 1](steps/01.png)
+![Twin Skid Tracker · 1](steps/01.png)
 
 Led · sensor description · proposed sequence
 
@@ -44,7 +44,7 @@ Led · sensor description · proposed sequence
 - **1 ×** Technic Axle 3 · Light Bluish Grey · `4519`
 - **1 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Led · 414 · 2](steps/02.png)
+![Twin Skid Tracker · 2](steps/02.png)
 
 ![Detail · 2](steps/02-detail.png)
 
@@ -62,7 +62,7 @@ Led · sensor description · proposed sequence
 
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Led · 414 · 3](steps/03.png)
+![Twin Skid Tracker · 3](steps/03.png)
 
 ![Detail · 3](steps/03-detail.png)
 
@@ -80,7 +80,7 @@ Led · public rear view · proposed sequence
 
 - **2 ×** Technic Beam 13 · Light Bluish Grey · `41239`
 
-![Led · 414 · 4](steps/04.png)
+![Twin Skid Tracker · 4](steps/04.png)
 
 Led · public rear view · proposed sequence
 
@@ -97,7 +97,7 @@ Led · public rear view · proposed sequence
 - **4 ×** Technic Pin Long with Pin Hole Type 1 · Light Bluish Grey · `87082`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Led · 414 · 5](steps/05.png)
+![Twin Skid Tracker · 5](steps/05.png)
 
 ![Detail · 5](steps/05-detail.png)
 
@@ -117,7 +117,7 @@ Led · public rear view · proposed sequence
 - **2 ×** Technic Axle Pin with Friction · Blue · `43093`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Led · 414 · 6](steps/06.png)
+![Twin Skid Tracker · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -136,7 +136,7 @@ Led · public rear view · proposed sequence
 - **2 ×** Technic Beam 7 · Light Bluish Grey · `32524`
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Led · 414 · 7](steps/07.png)
+![Twin Skid Tracker · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -154,7 +154,7 @@ Led · public rear view · proposed sequence
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
-![Led · 414 · 8](steps/08.png)
+![Twin Skid Tracker · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -172,7 +172,7 @@ Led · public rear view · proposed sequence
 
 - **2 ×** Technic Beam 3 x 5 Bent 90 · Light Bluish Grey · `32526`
 
-![Led · 414 · 9](steps/09.png)
+![Twin Skid Tracker · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -191,7 +191,7 @@ Led · public rear view · proposed sequence
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **2 ×** Technic Pin Long with Stop Bush · Red · `32054`
 
-![Led · 414 · 10](steps/10.png)
+![Twin Skid Tracker · 10](steps/10.png)
 
 ![Detail · 10](steps/10-detail.png)
 
@@ -210,7 +210,7 @@ Led · public rear view · proposed sequence
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **1 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 
-![Led · 414 · 11](steps/11.png)
+![Twin Skid Tracker · 11](steps/11.png)
 
 ![Detail · 11](steps/11-detail.png)
 
@@ -229,7 +229,7 @@ Led · public rear view · proposed sequence
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **1 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 
-![Led · 414 · 12](steps/12.png)
+![Twin Skid Tracker · 12](steps/12.png)
 
 ![Detail · 12](steps/12-detail.png)
 
@@ -247,7 +247,7 @@ Led · public rear view · proposed sequence
 
 - **2 ×** Technic Axle 7 · Light Bluish Grey · `44294`
 
-![Led · 414 · 13](steps/13.png)
+![Twin Skid Tracker · 13](steps/13.png)
 
 ![Detail · 13](steps/13-detail.png)
 
@@ -266,7 +266,7 @@ Led · public rear view · proposed sequence
 - **2 ×** Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes · Light Bluish Grey · `56908`
 - **2 ×** Tyre 28/ 23 x 43 ZR Street · Black · `41897`
 
-![Led · 414 · 14](steps/14.png)
+![Twin Skid Tracker · 14](steps/14.png)
 
 Led · public rear view · proposed sequence
 
@@ -282,7 +282,7 @@ Led · public rear view · proposed sequence
 
 - **1 ×** Electric Mindstorms EV3 · White · `95646`
 
-![Led · 414 · 15](steps/15.png)
+![Twin Skid Tracker · 15](steps/15.png)
 
 ![Detail · 15](steps/15-detail.png)
 
@@ -290,4 +290,4 @@ Led · public rear view · proposed sequence
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

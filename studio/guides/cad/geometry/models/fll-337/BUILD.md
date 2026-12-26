@@ -1,18 +1,18 @@
-# EV3 Easy Bot v2 · 337
+# Low Deck Drive
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · The small wheels set the ride height. Check the extra pair before starting. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · De små hjulene bestemmer høyden. Sjekk det ekstra hjulparet før du begynner. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Высота зависит от малых колёс. Сначала проверьте дополнительную пару. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Die kleinen Räder bestimmen die Höhe. Prüfe zuerst das zusätzliche Radpaar. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 10
 
@@ -26,7 +26,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 
 - **1 ×** Electric Mindstorms EV3 · White · `95646`
 
-![EV3 Easy Bot v2 · 337 · 1](steps/01.png)
+![Low Deck Drive · 1](steps/01.png)
 
 [#337 preview](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · white side brackets, inferred order
 
@@ -43,7 +43,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **2 ×** Technic Beam 3 x 5 Bent 90 · White · `32526`
 - **4 ×** Technic Pin Long with Stop Bush · Red · `32054`
 
-![EV3 Easy Bot v2 · 337 · 2](steps/02.png)
+![Low Deck Drive · 2](steps/02.png)
 
 ![Detail · 2](steps/02-detail.png)
 
@@ -62,7 +62,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **2 ×** Technic Cross Block 1 x 3 (Pin/Pin/Pin) with 4 Pins · Light Bluish Grey · `48989`
 - **2 ×** Technic Pin Connector Perpendicular 3 x 3 Bent 90 with 4 Pins, Slots Across Beam · Light Bluish Grey · `49130`
 
-![EV3 Easy Bot v2 · 337 · 3](steps/03.png)
+![Low Deck Drive · 3](steps/03.png)
 
 ![Detail · 3](steps/03-detail.png)
 
@@ -80,7 +80,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![EV3 Easy Bot v2 · 337 · 4](steps/04.png)
+![Low Deck Drive · 4](steps/04.png)
 
 ![Detail · 4](steps/04-detail.png)
 
@@ -98,7 +98,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 
-![EV3 Easy Bot v2 · 337 · 5](steps/05.png)
+![Low Deck Drive · 5](steps/05.png)
 
 [#337 preview](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · white side brackets, inferred order
 
@@ -116,7 +116,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **2 ×** Technic Beam 3 · Red · `32523`
 - **2 ×** Technic Beam 3 · Black · `32523`
 
-![EV3 Easy Bot v2 · 337 · 6](steps/06.png)
+![Low Deck Drive · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -136,7 +136,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 - **1 ×** Technic Beam 3 · Blue · `32523`
 
-![EV3 Easy Bot v2 · 337 · 7](steps/07.png)
+![Low Deck Drive · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -155,7 +155,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **1 ×** Technic Ball Joint 2.25 Diameter Socket · Dark Bluish Grey · `92911`
 - **1 ×** Technic Steel Ball 18mm for Ball Castor · Electric Contact Alloy · `99948`
 
-![EV3 Easy Bot v2 · 337 · 8](steps/08.png)
+![Low Deck Drive · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -173,7 +173,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 
 - **2 ×** Technic Axle 7 · Light Bluish Grey · `44294`
 
-![EV3 Easy Bot v2 · 337 · 9](steps/09.png)
+![Low Deck Drive · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -192,10 +192,10 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) �
 - **2 ×** Wheel Rim 20 x 30 with 6 Dual Spokes and External Ribs · Light Bluish Grey · `56145`
 - **2 ×** Tyre 22/ 30 x 30 ZR · Black · `44309`
 
-![EV3 Easy Bot v2 · 337 · 10](steps/10.png)
+![Low Deck Drive · 10](steps/10.png)
 
 [#337 preview](https://www.fllcasts.com/materials/337-ev3-easy-bot-v2) · narrow tyres, inferred size
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

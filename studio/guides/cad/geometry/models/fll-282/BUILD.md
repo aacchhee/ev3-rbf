@@ -1,18 +1,18 @@
-# Castor Bot · 282
+# Crossrail Cart
 
-FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-castor-bot-building-instruction) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
+Inspired by FLLCasts · [Inspiration](https://www.fllcasts.com/materials/282-lego-mindstorms-castor-bot-building-instruction) · [Sources and fit checks](SOURCES.md) · [Parts](parts.md) · [LDraw](model.ldr)
 
 ![Complete assembly](cover.png)
 
 [Front](front.png) · [Back](back.png) · [Underside](underside.png)
 
-**EN** · Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
+**EN** · Two cross rails carry the rear assembly. Keep the socket accessible from below. Start with loose parts. Pale pieces are already in place. Detail views show selected pieces only. Check the proposed joints before closing the frame. No physical test.
 
-**NB** · Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
+**NB** · To tverrbjelker bærer bakparten. Hold kulefestet tilgjengelig nedenfra. Begynn med løse deler. Lyse deler er allerede montert. Detaljbilder viser utvalgte deler. Kontroller de foreslåtte festene før du lukker rammen. Ikke fysisk testet.
 
-**RU** · Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
+**RU** · Заднюю опору несут две поперечины. Оставьте доступ к гнезду снизу. Начните с отдельных деталей. Уже установленные детали показаны бледнее. На крупных планах видны только выбранные детали. Проверьте предложенные крепления, прежде чем закрывать раму. Физических испытаний не было.
 
-**DE** · Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
+**DE** · Zwei Querträger tragen das Heck. Halte die Kugelaufnahme von unten zugänglich. Beginne mit losen Teilen. Bereits eingebaute Teile sind blass. Detailbilder zeigen nur ausgewählte Teile. Prüfe die vorgeschlagenen Verbindungen vor dem Schließen des Rahmens. Kein Praxistest.
 
 ## 1 / 11
 
@@ -27,7 +27,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Electric Mindstorms EV3 Large Motor · White · `95658`
 - **8 ×** Technic Pin with Friction and Slots · Black · `2780`
 
-![Castor Bot · 282 · 1](steps/01.png)
+![Crossrail Cart · 1](steps/01.png)
 
 #282 · Motor pair. Proposed rear mounting holes.
 
@@ -43,7 +43,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 
 - **2 ×** Technic Beam 13 · Light Bluish Grey · `41239`
 
-![Castor Bot · 282 · 2](steps/02.png)
+![Crossrail Cart · 2](steps/02.png)
 
 #429 · Two 13L beams. The 15L demonstration pair is a separate option.
 
@@ -60,7 +60,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **1 ×** Technic Ball Joint 2.25 Diameter Socket · Dark Bluish Grey · `92911`
 
-![Castor Bot · 282 · 3](steps/03.png)
+![Crossrail Cart · 3](steps/03.png)
 
 ![Detail · 3](steps/03-detail.png)
 
@@ -78,7 +78,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 
 - **1 ×** Technic Steel Ball 18mm for Ball Castor · Electric Contact Alloy · `99948`
 
-![Castor Bot · 282 · 4](steps/04.png)
+![Crossrail Cart · 4](steps/04.png)
 
 ![Detail · 4](steps/04-detail.png)
 
@@ -97,7 +97,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Technic Cross Block 1 x 3 (Axle/Pin/Pin) · Dark Bluish Grey · `42003`
 - **2 ×** Technic Axle 2 Notched · Red · `32062`
 
-![Castor Bot · 282 · 5](steps/05.png)
+![Crossrail Cart · 5](steps/05.png)
 
 ![Detail · 5](steps/05-detail.png)
 
@@ -116,7 +116,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
 - **2 ×** Technic Beam 9 · Light Bluish Grey · `40490`
 
-![Castor Bot · 282 · 6](steps/06.png)
+![Crossrail Cart · 6](steps/06.png)
 
 ![Detail · 6](steps/06-detail.png)
 
@@ -136,7 +136,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Technic Beam 3 · Black · `32523`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
 
-![Castor Bot · 282 · 7](steps/07.png)
+![Crossrail Cart · 7](steps/07.png)
 
 ![Detail · 7](steps/07-detail.png)
 
@@ -155,7 +155,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **1 ×** Electric Mindstorms EV3 · White · `95646`
 - **2 ×** Technic Axle Pin with Friction · Blue · `43093`
 
-![Castor Bot · 282 · 8](steps/08.png)
+![Crossrail Cart · 8](steps/08.png)
 
 ![Detail · 8](steps/08-detail.png)
 
@@ -175,7 +175,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Technic Axle 2 Notched · Red · `32062`
 - **2 ×** Technic Beam 3 x 3.8 x 7 Liftarm Bent 45 Double · White · `32009`
 
-![Castor Bot · 282 · 9](steps/09.png)
+![Crossrail Cart · 9](steps/09.png)
 
 ![Detail · 9](steps/09-detail.png)
 
@@ -194,7 +194,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **4 ×** Technic Pin Long with Stop Bush · Red · `32054`
 - **2 ×** Technic Axle 7 · Light Bluish Grey · `44294`
 
-![Castor Bot · 282 · 10](steps/10.png)
+![Crossrail Cart · 10](steps/10.png)
 
 ![Detail · 10](steps/10-detail.png)
 
@@ -213,7 +213,7 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 - **2 ×** Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes · Light Bluish Grey · `56908`
 - **2 ×** Tyre 28/ 23 x 43 ZR Street · Black · `41897`
 
-![Castor Bot · 282 · 11](steps/11.png)
+![Crossrail Cart · 11](steps/11.png)
 
 ![Detail · 11](steps/11-detail.png)
 
@@ -221,4 +221,4 @@ FLLCasts · [Original](https://www.fllcasts.com/materials/282-lego-mindstorms-ca
 
 ## Credits
 
-Original design by FLLCasts. Independent static reconstruction and new drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Inspired by FLLCasts. Independent design, assembly sequence and drawings by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/) geometry rendered in colour with assembly highlights. [Part authors and notices](credits.json) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

@@ -125,5 +125,5 @@ step([-.95, -.45, .85],
       "Ziehe die Reifen zuerst auf die grauen Felgen. Schiebe die Räder mit der Vertiefung nach außen auf die Achsen. Prüfe 15 Lochabstände zwischen Reifenmitten und alle drei Bodenkontakte."],
      "#282 · Wheel pair and rear contact.", [45, 46], [.95, .15, 1])
 
-build(__file__, "Castor Bot · 282", "FLLCasts", source, steps,
+build(__file__, "Crossrail Cart", "FLLCasts", source, steps,
       cover=[.95, -.56, 1], front=[.05, -.16, 1], back=[-.15, .1, -1], underside=[.15, 1, -.45])

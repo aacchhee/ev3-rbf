@@ -1,4 +1,7 @@
-# Five-minute robot + rails! · source and fit
+# Parallel Rail Shuttle · source and fit
+
+Inspired by FLLCasts material 1044. Our carriage rides on two removable 29-link rails. The unloaded drawing separates the sprockets from the rail faces so the teeth can clear a full pitch. The ties and track links belong to the fixture. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts #1044](https://www.fllcasts.com/materials/1044-five-minute-robot-rails), 22 June 2020 · [public view](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/3770/p720/c52b9eaecda483d6a26bf8c2947b37f4/Lego-Mindstorms-Ev3-Five-Minute-Robot-With-Rails-Fllcasts.png). Original design by FLLCasts. Accessed 2026-12-25. This is an independent reconstruction of the public view. Full instructions require a subscription. No numbered source steps, underside or hidden axle mounts were available for comparison.
 

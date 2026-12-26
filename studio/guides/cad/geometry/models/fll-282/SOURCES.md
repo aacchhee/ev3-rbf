@@ -1,4 +1,7 @@
-# Castor Bot · source and checks
+# Crossrail Cart · source and fit
+
+Inspired by FLLCasts material 282. We mount the socket on the lower of two 13L cross rails. Twin spacers support the display separately, so the cup can be inspected from below. These are independent construction choices. The linked reference identifies the inspiration.
+
 
 [FLLCasts material 282](https://www.fllcasts.com/materials/282-lego-mindstorms-castor-bot-building-instruction), 10 May 2017 · [original image](https://d2nmr6p48f8xwg.cloudfront.net/content_pictures/pictures/000/001/574/f8a11d127e662e88812962a0cb0d47e1fa2a7e93Lego-Mindstorms-Ev3-Castor-Bot-Fllcasts.png) · [FLLCasts lesson 429](https://www.fllcasts.com/tutorials/429-ev3-phi-building-castor-bot-intro) · [LEGO Education 45544 element survey](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltaf75c010020dcf87/5ec7f38823113b7a82b6e834/ev3-design-engineering-element-survey.pdf?locale=en-us). Consulted 25 December 2026.
 

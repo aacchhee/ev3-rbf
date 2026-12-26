@@ -1,4 +1,4 @@
-# Castor Bot · 282 · 51 placements
+# Crossrail Cart · 51 placements
 
 One row per part and colour. Count each complete motor, sensor or EV3 unit once. See [source notes](SOURCES.md) for cables, groups and accessories.
 

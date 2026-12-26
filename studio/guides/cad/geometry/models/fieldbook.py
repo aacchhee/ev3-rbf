@@ -1,4 +1,4 @@
-"""Export one verified FLLCasts reconstruction as a stand-alone Quarto field guide."""
+"""Export one independent design inspired by FLLCasts as a stand-alone Quarto field guide."""
 import argparse
 from collections import Counter
 from html import escape
@@ -63,7 +63,7 @@ def page(folder, work):
 
     doc = read("BUILD.md")
     title = doc.splitlines()[0].removeprefix("# ")
-    source = re.search(r"\[Original\]\((https://[^)]+)\)", doc)[1]
+    source = re.search(r"\[Inspiration\]\((https://[^)]+)\)", doc)[1]
     steps = json.loads(read("steps.json"))
     rows = json.loads(read("transforms.json"))
     descriptions = {}
@@ -74,7 +74,7 @@ def page(folder, work):
             descriptions[part.strip(chr(96)), color] = escape(f"{name} · {tone}")
     intro = [re.search(rf"\*\*{lang.upper()}\*\* · (.+)", doc)[1] for lang in LANG]
     body = [f"<style>{STYLE}</style><main><header><h1>{escape(title)}</h1>"
-            f'<a href="{escape(source)}">FLLCasts ↗</a> · ev3-rbf</header>']
+            f'<a href="{escape(source)}">Inspired by FLLCasts ↗</a> · ev3-rbf</header>']
     for lang in LANG:
         default = " checked" if lang == "en" else ""
         body.append(f'<input type="radio" name="lang" id="{lang}"{default}>'
@@ -83,6 +83,8 @@ def page(folder, work):
     ids = ["start", *(f"step-{i}" for i in range(1, len(steps)+1)), "views"]
     heading = local(("Step", "Trinn", "Шаг", "Schritt"))
     inventory = local(("Parts", "Deler", "Детали", "Teile"))
+    cables = 3 if folder.name == "fll-414" else 2
+    cable_note = local(("Flexible leads", "Kabler", "Кабели", "Kabel"))
     for index, key in enumerate(ids):
         body.append(f'<article id="{key}"><div class="moves">')
         if index:
@@ -96,7 +98,7 @@ def page(folder, work):
             body.append(f'<a href="#{target}"{mark}>{name}</a>')
         body.append('</nav>')
         if not index:
-            body.append(f'<p>{local(intro)}</p><div class="panels"><div><h2>{inventory} · {len(rows)}</h2>'
+            body.append(f'<p>{local(intro)}</p><p>{cable_note} · {cables}</p><div class="panels"><div><h2>{inventory} · {len(rows)}</h2>'
                         + parts(rows) + '</div>' + picture("cover.png", ("Model","Modell","Модель","Modell")) + '</div>')
         elif key == "views":
             body.append('<div class="panels">')
@@ -115,7 +117,7 @@ def page(folder, work):
                 body.append(picture(f"steps/{index:02}-detail.png", ("Detail","Detalj","Деталь","Detail")))
             body.append('</div></div>')
         body.append("</article>")
-    body.append('<footer>Original design by FLLCasts. Independent reconstruction and highlighted drawings '
+    body.append('<footer>Inspired by FLLCasts. Independent design, steps and drawings '
                 'by ev3-rbf contributors using <a href="https://library.ldraw.org/">LDraw</a>. '
                 '<details><summary>Credits · CC BY 2.0 / 4.0</summary><pre>'
                 + escape(read("credits.json")) + '</pre></details></footer></main>')
@@ -130,7 +132,7 @@ def export(key, output):
         source = work / f"{key}.qmd"
         html = page(ROOT / key, work)
         header = f"""---
-pagetitle: "{key} · FLLCasts"
+pagetitle: "{key} · Inspired by FLLCasts"
 format:
   html:
     minimal: true

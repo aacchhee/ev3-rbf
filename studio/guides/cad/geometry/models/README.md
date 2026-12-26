@@ -2,7 +2,7 @@
 
 Open the originals before the redraws. This branch holds **33 catalogue robots and a separate controller** for review and editing. Open any `model.ldr` with an LDraw viewer and the official [parts library](https://library.ldraw.org/). Each file contains all placements for one robot. No other robot file is needed.
 
-## FLLCasts builds
+## Independent builds inspired by FLLCasts
 
 For a tablet, run `python -B fieldbook.py OUTPUT fll-282` here with Quarto installed.
 Open `OUTPUT/fll-282.html` offline. Pick EN, NB, RU or DE and start at Parts.
@@ -11,16 +11,16 @@ The [exporter](fieldbook.py) accepts any of the six folder names below, separate
 or together. It checks each manual and embeds its drawings, parts and credits.
 Use a destination outside this checkout.
 
-Each manual starts with loose parts. Use the detail views before covering the pins. The source notes identify the public photos and explain which hidden connections are proposed. The numbered sequences are independent reconstructions. Check the fit, wiring and clearance before use. These static models have not been physically tested.
+Each manual starts with loose parts. Use the detail views before covering the pins. The source notes identify the public photos and explain which hidden connections are proposed. These are our own static designs and assembly sequences. Each source link identifies the inspiration. The part licences cover the LDraw assets. They do not grant rights to FLLCasts materials. See the [FLLCasts terms](https://www.fllcasts.com/terms_of_use). Check the fit, wiring and clearance before use. These static models have not been physically tested.
 
 | Manual | Stages | Rigid placements | Views and fit checks | Editable model |
 |---|---:|---:|---|---|
-| [Easy Bot](fll-263/BUILD.md) | 11 | 45 | [Rear rollers](fll-263/SOURCES.md) | [263](fll-263/model.ldr) |
-| [Five Minute Bot](fll-265/BUILD.md) | 13 | 37 | [Caster height](fll-265/SOURCES.md) | [265](fll-265/model.ldr) |
-| [Castor Bot](fll-282/BUILD.md) | 11 | 51 | [Ball retention](fll-282/SOURCES.md) | [282](fll-282/model.ldr) |
-| [Easy Bot v2](fll-337/BUILD.md) | 10 | 36 | [Extra wheel pair](fll-337/SOURCES.md) | [337](fll-337/model.ldr) |
-| [Led](fll-414/BUILD.md) | 15 | 52 | [Sensor height](fll-414/SOURCES.md) | [414](fll-414/model.ldr) |
-| [Five-minute robot + rails](fll-1044/BUILD.md) | 20 | 133 | [Two removable rails](fll-1044/SOURCES.md) | [1044](fll-1044/model.ldr) |
+| [Twin Roller Drive](fll-263/BUILD.md) | 11 | 45 | [Rear rollers](fll-263/SOURCES.md) | [263](fll-263/model.ldr) |
+| [Wide Track Caster](fll-265/BUILD.md) | 13 | 37 | [Caster height](fll-265/SOURCES.md) | [265](fll-265/model.ldr) |
+| [Crossrail Cart](fll-282/BUILD.md) | 11 | 51 | [Ball retention](fll-282/SOURCES.md) | [282](fll-282/model.ldr) |
+| [Low Deck Drive](fll-337/BUILD.md) | 10 | 36 | [Extra wheel pair](fll-337/SOURCES.md) | [337](fll-337/model.ldr) |
+| [Twin Skid Tracker](fll-414/BUILD.md) | 15 | 52 | [Sensor height](fll-414/SOURCES.md) | [414](fll-414/model.ldr) |
+| [Parallel Rail Shuttle](fll-1044/BUILD.md) | 20 | 133 | [Two removable rails](fll-1044/SOURCES.md) | [1044](fll-1044/model.ldr) |
 
 The totals include one complete EV3 per build. Count the loose cables separately. The last model includes a 53-piece carriage and an 80-piece rail assembly. [Shared motor mounts](five_minute.py) expand into the individual manuals at generation time.
 

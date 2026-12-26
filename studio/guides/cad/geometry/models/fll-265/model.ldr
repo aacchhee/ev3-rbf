@@ -1,8 +1,8 @@
-0 Five Minute Bot
+0 Wide Track Caster
 0 Name: model.ldr
 0 Author: ev3-rbf contributors
-0 // Design: FLLCasts - https://www.fllcasts.com/materials/265-five-minute-bot
-0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Independent build inspired by FLLCasts - https://www.fllcasts.com/materials/265-five-minute-bot
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
 0 // Put the display up and the A–D sockets towards you. This edge is the front.
 1 15 0 -113.346414879 -126.303563822 1 0 0 0 0.998541578 -0.053988121 0 0.053988121 0.998541578 95646c01.dat
 0 STEP

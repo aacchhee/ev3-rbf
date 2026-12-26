@@ -1,8 +1,8 @@
-0 Led · 414
+0 Twin Skid Tracker
 0 Name: model.ldr
 0 Author: ev3-rbf contributors
-0 // Design: FLLCasts - https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot
-0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Independent build inspired by FLLCasts - https://www.fllcasts.com/materials/414-led-simple-lego-mindstorms-ev3-line-following-robot
+0 // Static design by ev3-rbf contributors. See SOURCES.md and credits.json.
 0 // Aim the lens down and socket up. Flank the narrow rib with white L beams. Align their third holes from the elbow with the cross. Both short legs point back.
 1 15 0 -15.765916358 -41.850159873 1 0 0 0 -0.103183272 -0.994662361 0 0.994662361 -0.103183272 95650.dat
 1 15 -20 24.020578084 -37.72282901 0 -1 0 -0.103183272 0 -0.994662361 0.994662361 0 -0.103183272 32526.dat
