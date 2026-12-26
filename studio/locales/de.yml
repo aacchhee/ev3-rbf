@@ -521,3 +521,7 @@ ui:
   pWheelsTry: "Wähle zwei verschiedene Anschlüsse und setze diesen Schritt an den Anfang."
   pStep: "So kann der Roboter diesen Schritt nicht ausführen."
   pStepTry: "Probiere andere Werte oder einen anderen Schritt."
+  askAI: "KI fragen"
+  aiSettings: "KI-Einstellungen"
+  aiFailed: "Die KI-Hilfe konnte nicht geladen werden. Lade Brick Studio neu und versuche es noch einmal."
+  aiPrivacy: "„KI fragen“ sendet dein Programm und das Problem an den hier gewählten Dienst. Gib nie einen Schlüssel ein, der dir nicht gehört."

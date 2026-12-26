@@ -29,7 +29,7 @@ function localize(id) {
     '#connectionTitle':'connect','#stepsToConnect':'portHelp','#connectionReload':'reloadPage',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
     '#checks h2':'checks','#compileHelp':'compileHelp','#pair h2':'pair','#pair p':'addressHint',
-    '#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
+    '#ai':'aiSettings','#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
   })) {
     q(selector).textContent = t(key);
   }

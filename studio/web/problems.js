@@ -8,7 +8,7 @@ const ALTERNATIVES = {
   altSound:['start_sound','start_beep','stop_sounds']
 };
 function installProblems() {
-  let list = [], open = false, chosen = -1, message = null;
+  let list = [], open = false, chosen = -1, message = null, help = new Map();
   const make = (tag,className,text='') => Object.assign(document.createElement(tag),{className,textContent:text});
 
   // The words on the block, without its menus and sockets.
@@ -57,12 +57,18 @@ function installProblems() {
       go.onclick = () => choose(i);
       row.append(go);
       rows.append(row);
+      const ask = help.get(JSON.stringify(problem));
+      if (ask) { row.append(ask.button); rows.append(ask.output); }
     });
     el.append(rows);
   }
   function show(problems) {
     if (JSON.stringify(problems) !== JSON.stringify(list)) chosen = -1;
     list = problems;
+    // An answer stays as long as its problem does.
+    const now = new Map(list.filter(p => p.code).map(p => [JSON.stringify(p),p])), before = help;
+    help = new Map([...now].map(([key,p]) => [key,before.get(key) || AI.helper(p)]));
+    for (const [key,ask] of before) if (!now.has(key)) ask.dispose();
     window.PythonEditor?.annotate(list.map(p => ({line:p.line,text:words(p).join(' '),soft:p.stage !== 'python'})));
     // Leave focus and scrolling alone while the student types.
     const focus = $('problems').contains(document.activeElement);
@@ -74,7 +80,8 @@ function installProblems() {
   }
 
   function tell(next) {
-    message = next;
+    message?.ask?.dispose();
+    message = next && {...next};
     const el = $('warning');
     el.hidden = !message;
     el.replaceChildren();
@@ -85,11 +92,21 @@ function installProblems() {
     text.append(make('b','',what),' '+todo);
     close.title = close.ariaLabel = t('dismiss');
     close.onclick = () => tell(null);
-    el.append(text,close);
+    el.append(text);
+    if (message.code) {
+      message.ask = AI.helper(message);
+      el.append(message.ask.button);
+    }
+    el.append(close);
+    if (message.ask) el.append(message.ask.output);
   }
   return {
-    show, words,
-    clear() { if (message) tell(null); },
+    show, words, label:op => label(op) || op,
+    // The next change answers the message. An AI answer stays, so its advice can be followed.
+    clear() {
+      if (message?.ask?.output.childElementCount) editor.markProblem(null);
+      else if (message) tell(null);
+    },
     // Is anything in the way of this lesson? Say so where the student works.
     report(problems) {
       if (!problems.length) { tell(null); return false; }
@@ -106,6 +123,11 @@ function installProblems() {
       tell({text:t('loose')});
       return true;
     },
-    render() { render(); if (message) tell(message); }
+    render() {
+      for (const ask of help.values()) ask.dispose();
+      help = new Map();
+      show(list);
+      if (message) tell(message);
+    }
   };
 }

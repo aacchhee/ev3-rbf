@@ -90,7 +90,6 @@ public final class StudioActivity extends Activity {
         settings.setDomStorageEnabled(true);
         settings.setAllowContentAccess(false);
         settings.setAllowFileAccess(false);
-        settings.setBlockNetworkLoads(true);
         view.setWebChromeClient(new WebChromeClient() {
             @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> callback,
                                                        FileChooserParams params) {
@@ -108,6 +107,12 @@ public final class StudioActivity extends Activity {
         });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
+                // The bridge below serves only the packaged page. Links, such as where to
+                // get an AI key, open in the browser.
+                if (r.hasGesture() && "https".equals(r.getUrl().getScheme())) {
+                    try { startActivity(new Intent(Intent.ACTION_VIEW, r.getUrl())); }
+                    catch (RuntimeException ignored) {}
+                }
                 return true;
             }
         });

@@ -2,7 +2,7 @@
 const entry = new URL(location.href);
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
-  if (tabs) tabs.after(siteLanguage);
+  if (tabs) tabs.after(siteLanguage,siteAI);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
@@ -27,12 +27,19 @@ siteLanguage.onchange=()=>{
   for (const frame of [editorFrame,guideFrame])
     frame.contentWindow.postMessage({studioLanguage:current},location.origin);
 };
+// The settings belong to the editor, where the questions are asked.
+const siteAI=document.getElementById('siteAI');
+siteAI.onclick=()=>{
+  document.querySelector('.nav-tabs .nav-link').click();
+  editorFrame.contentWindow.postMessage({studioAI:true},location.origin);
+};
 let current='en';
 function setLanguage(id) {
   if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
   siteLanguage.value=current=document.documentElement.lang=id;
   siteLanguage.title={en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id];
   siteLanguage.setAttribute('aria-label',siteLanguage.title);
+  siteAI.title=siteAI.ariaLabel={en:'AI settings',nb:'KI-innstillinger',ru:'Настройки ИИ',de:'KI-Einstellungen'}[id];
   const [guides,about,...links]=labels[id];
   document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
   document.querySelector('#credits summary').setAttribute('aria-label',about);

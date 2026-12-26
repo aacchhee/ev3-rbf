@@ -521,3 +521,7 @@ ui:
   pWheelsTry: "Choose two different ports and put this step first."
   pStep: "The robot can't do this step as it is."
   pStepTry: "Try other values, or another step."
+  askAI: "Ask AI"
+  aiSettings: "AI settings"
+  aiFailed: "AI help could not load. Reload Brick Studio and try again."
+  aiPrivacy: "Ask AI sends your program and the problem to the service you choose here. Never enter a key that is not yours."

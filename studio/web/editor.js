@@ -326,6 +326,7 @@ async function start() {
   $('language').onchange = changeLanguage;
   window.addEventListener('message',event=>{
     if (window===parent || event.source!==parent || event.origin!==location.origin) return;
+    if (event.data?.studioAI) return AI.settings();
     const id=event.data?.studioLanguage;
     if (typeof id!=='string' || !Object.hasOwn(Languages.names,id) || id===language) return;
     const apply=()=>{
@@ -372,6 +373,7 @@ async function start() {
     }
     tabNavigates = e.key === 'Escape';
   };
+  $('ai').onclick = AI.settings;
   $('undo').onclick = () => editor.workspace.undo(false);
   $('redo').onclick = () => editor.workspace.undo(true);
   $('inspect').onclick = () => showPanel(!panel.classList.contains('shown'));

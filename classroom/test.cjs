@@ -175,6 +175,12 @@ async function checkFirstMobileConnection(browser,root) {
       await editor.locator('#'+id).click();
       await app.waitForFunction(()=>!busy);
     };
+    // The gear beside the globe opens the editor's AI settings.
+    assert.equal(await editor.locator('#ai').isVisible(),false);
+    await page.click('#siteAI');
+    await editor.locator('#ai-feedback-settings[open]').waitFor();
+    assert.equal(await editor.locator('#ai-feedback-settings-title').textContent(),'AI settings');
+    await editor.locator('#ai-feedback-settings>.ai-feedback-button').click();
     const status=()=>editor.locator('footer').textContent();
     assert.equal(await page.locator('.nav-tabs .nav-link').count(),2);
     assert.equal(await editor.locator('#download').count(),0);

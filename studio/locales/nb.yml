@@ -521,3 +521,7 @@ ui:
   pWheelsTry: "Velg to ulike porter og sett dette steget først."
   pStep: "Roboten kan ikke gjøre dette steget slik det er."
   pStepTry: "Prøv andre verdier, eller et annet steg."
+  askAI: "Spør KI"
+  aiSettings: "KI-innstillinger"
+  aiFailed: "KI-hjelpen kunne ikke lastes. Last Brick Studio på nytt og prøv igjen."
+  aiPrivacy: "Spør KI sender programmet ditt og problemet til tjenesten du velger her. Skriv aldri inn en nøkkel som ikke er din."

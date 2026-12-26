@@ -129,13 +129,37 @@ function createEditor(blocks, groups) {
     }
     return b;
   }
+  // The program as a list of what each block says, for a reader without the picture.
+  function say(b) {
+    return b.inputList.flatMap(input => [...input.fieldRow.map(f => f.getText()),
+      input.type === B.inputs.inputTypes.VALUE ? (child => child ?
+        child.type.startsWith('lit_') ? say(child) : '('+say(child)+')' : '…')(input.connection.targetBlock()) : ''])
+      .filter(Boolean).join(' ').replace(/\s+/g,' ').trim();
+  }
+  function outline() {
+    const rows = [];
+    function add(b,depth) {
+      for (; b; b = b.getNextBlock()) {
+        const {kind} = blocks[b.type.slice(3)];
+        rows.push({id:b.id,depth,words:say(b)});
+        for (const name of ['BODY','OTHER']) {
+          const inner = b.getInputTargetBlock(name);
+          if (name === 'OTHER' && kind === 'branch') rows.push({id:b.id,depth,words:t('else')});
+          if (inner) add(inner,depth+1);
+        }
+      }
+    }
+    workspace.getTopBlocks(true).filter(attached).forEach(b => add(b,0));
+    return rows;
+  }
+  function mark(target) {
+    for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('problem',b === target);
+    if (target) workspace.centerOnBlock(target.id,true);
+  }
   return {
-    blockAt,
-    markProblem(path) {
-      const target = path && blockAt(path);
-      for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('problem',b === target);
-      if (target) workspace.centerOnBlock(target.id,true);
-    },
+    commands:blocks, blockAt, outline,
+    point(id) { mark(workspace.getBlockById(id)); },
+    markProblem(path) { mark(path && blockAt(path)); },
     workspace, restore, checkWorkspace, loose, markLoose,
     showLoose() {
       const [first] = loose();

@@ -162,6 +162,7 @@ window.browserStudio = true;
     document.documentElement.classList.add('embedded');
     document.getElementById('guides').hidden=true;
     document.getElementById('language').hidden=true;
+    document.getElementById('ai').hidden=true;
   }
   window.pywebview={api:{request}};
   window.addEventListener('pagehide',release);

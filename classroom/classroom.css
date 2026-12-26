@@ -8,7 +8,7 @@ body { margin:0; overflow:hidden; }
 #quarto-document-content .nav-link { padding:.55rem .8rem; }
 @media (max-width:480px) { #quarto-document-content .nav-link { font-size:.94rem; padding-inline:.5rem } }
 #buildFrame, #studioFrame { width:100%; height:calc(100dvh - var(--tabs, 46px)); border:0; }
-.compact-guide:has(.tab-pane.active>#buildFrame) :is(.nav-tabs,#siteLanguage,#credits) { display:none!important; }
+.compact-guide:has(.tab-pane.active>#buildFrame) :is(.nav-tabs,#siteLanguage,#siteAI,#credits) { display:none!important; }
 .compact-guide:has(.tab-pane.active>#buildFrame) #buildFrame { height:100dvh; }
 #quarto-document-content .tab-pane:not(:has(iframe)) { max-width:58rem; padding:1rem; margin:auto; }
 #quarto-document-content .nav-tabs { padding:0 min(12.2rem,43vw) 0 5px; min-height:46px; }
@@ -33,12 +33,14 @@ body { margin:0; overflow:hidden; }
   border-radius:0; margin:0; padding-top:calc(.55rem + 3px); }
 #quarto-document-content .nav-tabs .nav-link:hover { color:white; border-bottom-color:#52627b; }
 #quarto-document-content .nav-tabs .nav-link.active { color:white; border-bottom-color:#8be6cf; }
-#quarto-document-content .nav-tabs .nav-link:focus-visible,#credits summary:focus-visible,#siteLanguage:focus-visible {
+#quarto-document-content .nav-tabs .nav-link:focus-visible,#credits summary:focus-visible,#siteLanguage:focus-visible,#siteAI:focus-visible {
   outline:3px solid #ffb454; outline-offset:-3px; box-shadow:none; }
 /* Language is chosen once, so it is a globe here. Opening it lists the languages. */
 #siteLanguage { appearance:none; width:42px; padding:0; color:transparent; border-color:transparent; cursor:pointer;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9e3fa' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9'/%3E%3Cpath d='M3.5 9h17M3.5 15h17'/%3E%3C/svg%3E") center/23px no-repeat; }
-#siteLanguage:hover { background-color:#31415c; }
+#siteAI { position:absolute; top:3px; right:88px; z-index:20; min-height:39px; border:1px solid; border-radius:9px; background-color:transparent; width:42px; padding:0; border-color:transparent; cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9e3fa' stroke-width='1.6' stroke-linejoin='round'%3E%3Cpath d='M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zM10.4 3h3.2l.5 2.4 1.7.7 2.1-1.3 2.2 2.2-1.3 2.1.7 1.7 2.4.5v3.2l-2.4.5-.7 1.7 1.3 2.1-2.2 2.2-2.1-1.3-1.7.7-.5 2.4h-3.2l-.5-2.4-1.7-.7-2.1 1.3-2.2-2.2 1.3-2.1-.7-1.7L2 14.5v-3.2l2.5-.5.7-1.7-1.3-2.1 2.2-2.2 2.1 1.3 1.7-.7z'/%3E%3C/svg%3E") center/22px no-repeat; }
+#siteAI:hover,#siteLanguage:hover { background-color:#31415c; }
 #siteLanguage option { color:#192846; background:white; }
 #credits summary { color:#d9e3fa; }
 @media(max-width:570px) {
