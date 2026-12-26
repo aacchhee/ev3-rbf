@@ -1,0 +1,1058 @@
+[
+ {
+  "page": 2,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   1,
+   2
+  ],
+  "attach": []
+ },
+ {
+  "page": 3,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   3,
+   4
+  ],
+  "attach": []
+ },
+ {
+  "page": 4,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   5,
+   6
+  ],
+  "attach": []
+ },
+ {
+  "page": 5,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   7,
+   8
+  ],
+  "attach": []
+ },
+ {
+  "page": 6,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   9,
+   10
+  ],
+  "attach": []
+ },
+ {
+  "page": 7,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   11,
+   12
+  ],
+  "attach": []
+ },
+ {
+  "page": 8,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   13,
+   14
+  ],
+  "attach": []
+ },
+ {
+  "page": 9,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   15,
+   16
+  ],
+  "attach": []
+ },
+ {
+  "page": 10,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   17
+  ],
+  "attach": []
+ },
+ {
+  "page": 11,
+  "module": "model_2.ldr",
+  "inst": [
+   113
+  ],
+  "steps": [
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "attach": []
+ },
+ {
+  "page": 12,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    113
+   ]
+  ]
+ },
+ {
+  "page": 13,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   24,
+   25,
+   26
+  ],
+  "attach": [
+   [
+    120
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   27
+  ],
+  "attach": []
+ },
+ {
+  "page": 15,
+  "module": "model_1.ldr",
+  "inst": [
+   128
+  ],
+  "steps": [
+   28,
+   29,
+   30,
+   31
+  ],
+  "attach": []
+ },
+ {
+  "page": 16,
+  "module": "model_1.ldr",
+  "inst": [
+   128
+  ],
+  "steps": [
+   32,
+   33,
+   34
+  ],
+  "attach": []
+ },
+ {
+  "page": 17,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    128
+   ]
+  ]
+ },
+ {
+  "page": 18,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   35,
+   36
+  ],
+  "attach": []
+ },
+ {
+  "page": 19,
+  "module": "model_getriebe_vorne_extra.ldr",
+  "inst": [
+   138,
+   276
+  ],
+  "steps": [
+   37,
+   38,
+   39
+  ],
+  "attach": []
+ },
+ {
+  "page": 20,
+  "module": "model_getriebe_vorne_extra.ldr",
+  "inst": [
+   138,
+   276
+  ],
+  "steps": [
+   40
+  ],
+  "attach": []
+ },
+ {
+  "page": 21,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [
+   41,
+   42
+  ],
+  "attach": [
+   [
+    138,
+    276
+   ]
+  ]
+ },
+ {
+  "page": 22,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [
+   43,
+   44,
+   45
+  ],
+  "attach": []
+ },
+ {
+  "page": 23,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [
+   46,
+   47
+  ],
+  "attach": []
+ },
+ {
+  "page": 24,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [
+   48,
+   49,
+   50
+  ],
+  "attach": []
+ },
+ {
+  "page": 25,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [
+   51,
+   52
+  ],
+  "attach": []
+ },
+ {
+  "page": 26,
+  "module": "model_getriebe_vorne_extra1.ldr",
+  "inst": [
+   138,
+   336
+  ],
+  "steps": [
+   53,
+   54,
+   55,
+   56,
+   57
+  ],
+  "attach": []
+ },
+ {
+  "page": 27,
+  "module": "model_getriebe_vorne.ldr",
+  "inst": [
+   138
+  ],
+  "steps": [],
+  "attach": [
+   [
+    138,
+    336
+   ]
+  ]
+ },
+ {
+  "page": 28,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    138
+   ]
+  ]
+ },
+ {
+  "page": 29,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   58,
+   59
+  ],
+  "attach": []
+ },
+ {
+  "page": 30,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   60,
+   61
+  ],
+  "attach": [
+   [
+    151
+   ]
+  ]
+ },
+ {
+  "page": 31,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   62,
+   63
+  ],
+  "attach": [
+   [
+    158
+   ]
+  ]
+ },
+ {
+  "page": 32,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   64,
+   65
+  ],
+  "attach": []
+ },
+ {
+  "page": 33,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   66
+  ],
+  "attach": []
+ },
+ {
+  "page": 34,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   67,
+   68,
+   69,
+   70
+  ],
+  "attach": [
+   [
+    174,
+    392
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   71,
+   72
+  ],
+  "attach": [
+   [
+    174,
+    398
+   ]
+  ]
+ },
+ {
+  "page": 36,
+  "module": "extra_m-motor3.ldr",
+  "inst": [
+   174,
+   403
+  ],
+  "steps": [
+   73,
+   74,
+   75
+  ],
+  "attach": []
+ },
+ {
+  "page": 37,
+  "module": "extra_m-motor3.ldr",
+  "inst": [
+   174,
+   403
+  ],
+  "steps": [
+   76,
+   77,
+   78
+  ],
+  "attach": []
+ },
+ {
+  "page": 38,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [],
+  "attach": [
+   [
+    174,
+    403
+   ]
+  ]
+ },
+ {
+  "page": 39,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   79,
+   80
+  ],
+  "attach": []
+ },
+ {
+  "page": 40,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   81,
+   82,
+   83,
+   84,
+   85
+  ],
+  "attach": [
+   [
+    174,
+    417
+   ]
+  ]
+ },
+ {
+  "page": 41,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   86,
+   87,
+   88
+  ],
+  "attach": [
+   [
+    174,
+    424
+   ]
+  ]
+ },
+ {
+  "page": 42,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   89,
+   90
+  ],
+  "attach": []
+ },
+ {
+  "page": 43,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   91,
+   92
+  ],
+  "attach": []
+ },
+ {
+  "page": 44,
+  "module": "medium_motor.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   93
+  ],
+  "attach": []
+ },
+ {
+  "page": 45,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    174
+   ]
+  ]
+ },
+ {
+  "page": 46,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   94,
+   95,
+   96
+  ],
+  "attach": []
+ },
+ {
+  "page": 47,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   97,
+   98
+  ],
+  "attach": []
+ },
+ {
+  "page": 48,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   99,
+   100
+  ],
+  "attach": []
+ },
+ {
+  "page": 49,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   101
+  ],
+  "attach": []
+ },
+ {
+  "page": 50,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   102
+  ],
+  "attach": []
+ },
+ {
+  "page": 51,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   103
+  ],
+  "attach": []
+ },
+ {
+  "page": 52,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   104
+  ],
+  "attach": []
+ },
+ {
+  "page": 53,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   105
+  ],
+  "attach": []
+ },
+ {
+  "page": 54,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   106
+  ],
+  "attach": []
+ },
+ {
+  "page": 55,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   107
+  ],
+  "attach": []
+ },
+ {
+  "page": 56,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   108
+  ],
+  "attach": []
+ },
+ {
+  "page": 57,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   109
+  ],
+  "attach": []
+ },
+ {
+  "page": 58,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   110
+  ],
+  "attach": []
+ },
+ {
+  "page": 59,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   111
+  ],
+  "attach": []
+ },
+ {
+  "page": 60,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   112
+  ],
+  "attach": []
+ },
+ {
+  "page": 61,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   113
+  ],
+  "attach": []
+ },
+ {
+  "page": 62,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   114
+  ],
+  "attach": []
+ },
+ {
+  "page": 63,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   115
+  ],
+  "attach": []
+ },
+ {
+  "page": 64,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   116
+  ],
+  "attach": []
+ },
+ {
+  "page": 65,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   117
+  ],
+  "attach": []
+ },
+ {
+  "page": 66,
+  "module": "grosser_motor.ldr",
+  "inst": [
+   178
+  ],
+  "steps": [
+   118
+  ],
+  "attach": []
+ },
+ {
+  "page": 67,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    178
+   ]
+  ]
+ },
+ {
+  "page": 68,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   119
+  ],
+  "attach": []
+ },
+ {
+  "page": 69,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   120
+  ],
+  "attach": []
+ },
+ {
+  "page": 70,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   121
+  ],
+  "attach": []
+ },
+ {
+  "page": 71,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [
+   122
+  ],
+  "attach": []
+ },
+ {
+  "page": 72,
+  "module": "stuetze.ldr",
+  "inst": [
+   192
+  ],
+  "steps": [
+   123,
+   124,
+   125,
+   126,
+   127,
+   128
+  ],
+  "attach": []
+ },
+ {
+  "page": 73,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    192
+   ]
+  ]
+ },
+ {
+  "page": 74,
+  "module": "farbsensor.ldr",
+  "inst": [
+   194
+  ],
+  "steps": [
+   129,
+   130,
+   131
+  ],
+  "attach": []
+ },
+ {
+  "page": 75,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    194
+   ]
+  ]
+ },
+ {
+  "page": 76,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   132,
+   133
+  ],
+  "attach": []
+ },
+ {
+  "page": 77,
+  "module": "rahmen_extra.ldr",
+  "inst": [
+   198,
+   663
+  ],
+  "steps": [
+   134,
+   135
+  ],
+  "attach": []
+ },
+ {
+  "page": 77,
+  "module": "rahmen_extra.ldr",
+  "inst": [
+   198,
+   664
+  ],
+  "steps": [
+   136,
+   137
+  ],
+  "attach": []
+ },
+ {
+  "page": 78,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [],
+  "attach": [
+   [
+    198,
+    663
+   ],
+   [
+    198,
+    664
+   ]
+  ]
+ },
+ {
+  "page": 79,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   138
+  ],
+  "attach": []
+ },
+ {
+  "page": 80,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   139
+  ],
+  "attach": []
+ },
+ {
+  "page": 81,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   140
+  ],
+  "attach": []
+ },
+ {
+  "page": 82,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   141,
+   142,
+   143,
+   144
+  ],
+  "attach": [
+   [
+    198,
+    680
+   ],
+   [
+    198,
+    681
+   ]
+  ]
+ },
+ {
+  "page": 83,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   145,
+   146,
+   147,
+   148
+  ],
+  "attach": [
+   [
+    198,
+    688
+   ],
+   [
+    198,
+    689
+   ]
+  ]
+ },
+ {
+  "page": 84,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   149
+  ],
+  "attach": []
+ },
+ {
+  "page": 85,
+  "module": "rahmen.ldr",
+  "inst": [
+   198
+  ],
+  "steps": [
+   150
+  ],
+  "attach": []
+ },
+ {
+  "page": 86,
+  "module": "getriebe.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    198
+   ]
+  ]
+ }
+]
