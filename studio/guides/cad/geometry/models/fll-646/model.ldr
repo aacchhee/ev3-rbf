@@ -13,7 +13,7 @@
 1 71 120 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
 1 71 160 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
 0 STEP
-0 // Hang a pair of 11L links on each axle. Point all four down and forward. Add yellow half bushes outside.
+0 // Lay out the four 11L links angled down and forward. Leave the links and yellow half bushes off the shafts until step 6.
 1 71 -100 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
 1 71 -180 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
 1 71 100 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
@@ -29,7 +29,7 @@
 1 71 110 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
 1 71 170 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
 0 STEP
-0 // Let the short 5L links slope back from the hubs. Insert pins in the bottom holes of the long and short links, pointing into the space between each pair.
+0 // Lay out the 5L links sloping back from the hubs. Keep them loose. Reserve the eight grey pins for the runners in step 6.
 1 71 -100 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
 1 71 -180 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
 1 71 100 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
@@ -43,13 +43,13 @@
 1 71 170 80.783482761 34.937195926 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 170 80.783482761 -125.062804074 1 0 0 0 1 0 0 0 1 3673.dat
 0 STEP
-0 // Fit two parallel 15L runners inside each pair. The short link uses the last hole and the long one uses hole 9 from the heel. Both feet point forward.
+0 // Lay two 15L runners parallel for each foot. Count from the heel. Keep holes 1 and 9 free. Assemble each foot separately in step 6.
 1 71 -120 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
 1 71 -160 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
 1 71 120 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
 1 71 160 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
 0 STEP
-0 // Fill the gaps between the runners with two short black beams per foot. Join all three layers through holes 3, 5, 11 and 13 from the heel.
+0 // Seat blue pins in holes 3, 5, 11 and 13 of one runner. Add both black spacers and the other runner. Set grey pins facing out on both sides at 1 and 9. Bring the 5L links onto the heel and hub pins together. Fit the 11L links over hole 9 and the shafts. Add the half bushes.
 1 0 -140 80.783482761 -25.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
 1 0 -140 80.783482761 -185.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
 1 0 140 80.783482761 -25.062804074 0 1 0 -1 0 0 0 0 1 32523.dat

@@ -36,13 +36,13 @@ Independent design · Bevel-wing walking bird · ev3-rbf contributors
 
 ## 2 / 15
 
-**EN** · Hang a pair of 11L links on each axle. Point all four down and forward. Add yellow half bushes outside.
+**EN** · Lay out the four 11L links angled down and forward. Leave the links and yellow half bushes off the shafts until step 6.
 
-**NB** · Heng to 11L-bjelker på hver aksel. La alle fire peke ned og frem. Sett gule halve bøssinger utenpå.
+**NB** · Legg de fire 11L-stagene skrått ned og frem. Vent med å sette stagene og de gule halvforingene på akslene til trinn 6.
 
-**RU** · Подвесьте по две балки 11L на каждую ось. Направьте все четыре вниз и вперёд. Зафиксируйте снаружи жёлтыми полувтулками.
+**RU** · Разложите четыре тяги 11L с наклоном вниз и вперёд. До шага 6 оставьте тяги и жёлтые полувтулки снятыми с осей.
 
-**DE** · Hänge je zwei 11L-Streben auf die Achsen. Richte alle vier nach vorn unten. Sichere sie außen mit gelben halben Buchsen.
+**DE** · Lege die vier 11L-Streben schräg nach unten und vorn aus. Schiebe die Streben und die gelben Halbbuchsen erst in Schritt 6 auf die Achsen.
 
 - **4 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 - **4 ×** Moved to 32123 · Yellow · `4265c`
@@ -73,13 +73,13 @@ Independent design · Bevel-wing walking bird · ev3-rbf contributors
 
 ## 4 / 15
 
-**EN** · Let the short 5L links slope back from the hubs. Insert pins in the bottom holes of the long and short links, pointing into the space between each pair.
+**EN** · Lay out the 5L links sloping back from the hubs. Keep them loose. Reserve the eight grey pins for the runners in step 6.
 
-**NB** · La de korte 5L-bjelkene helle bakover fra navene. Sett pinner i de nederste hullene på lange og korte bjelker, inn mot mellomrommet i hvert par.
+**NB** · Legg 5L-stagene skrått bakover fra navene uten å feste dem. Spar de åtte grå pinnene til meiene i trinn 6.
 
-**RU** · Наклоните короткие балки 5L от ступиц назад. Вставьте штифты в нижние отверстия длинных и коротких балок концами внутрь каждой пары.
+**RU** · Разложите тяги 5L с наклоном назад от ступиц. Пока не крепите их. Отложите восемь серых штифтов для полозьев до шага 6.
 
-**DE** · Neige die kurzen 5L-Streben von den Naben aus nach hinten. Setze Stifte in alle unteren Strebenlöcher. Sie zeigen jeweils nach innen.
+**DE** · Lege die 5L-Streben von den Naben schräg nach hinten aus. Lass sie lose. Lege die acht grauen Stifte für die Kufen in Schritt 6 bereit.
 
 - **4 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 - **8 ×** Technic Pin · Light Bluish Grey · `3673`
@@ -92,13 +92,13 @@ Independent design · Bevel-wing walking bird · ev3-rbf contributors
 
 ## 5 / 15
 
-**EN** · Fit two parallel 15L runners inside each pair. The short link uses the last hole and the long one uses hole 9 from the heel. Both feet point forward.
+**EN** · Lay two 15L runners parallel for each foot. Count from the heel. Keep holes 1 and 9 free. Assemble each foot separately in step 6.
 
-**NB** · Sett inn to parallelle 15L-meier i hvert par. Fest kort bjelke i bakerste hull og lang i hull 9 fra hælen. Begge føtter peker frem.
+**NB** · Legg to 15L-meier parallelt for hver fot. Tell fra hælen. Hold hull 1 og 9 åpne. Bygg hver fot for seg i trinn 6.
 
-**RU** · Поставьте по два параллельных полоза 15L внутри каждой пары. Задняя балка крепится у пятки, передняя в девятом отверстии от пятки. Обе стопы направлены вперёд.
+**RU** · Положите по два полоза 15L параллельно. Считайте от пятки. Оставьте отверстия 1 и 9 свободными. На шаге 6 соберите каждую стопу отдельно.
 
-**DE** · Setze je zwei parallele 15L-Kufen innen ein. Befestige die kurze Strebe im letzten Loch, die lange in Loch 9 von der Ferse aus. Beide Füße zeigen nach vorn.
+**DE** · Lege je Fuß zwei 15L-Kufen parallel. Zähle von der Ferse. Lass die Löcher 1 und 9 frei. Baue jeden Fuß in Schritt 6 separat.
 
 - **4 ×** Technic Beam 15 · Light Bluish Grey · `32278`
 
@@ -110,13 +110,13 @@ Independent design · Bevel-wing walking bird · ev3-rbf contributors
 
 ## 6 / 15
 
-**EN** · Fill the gaps between the runners with two short black beams per foot. Join all three layers through holes 3, 5, 11 and 13 from the heel.
+**EN** · Seat blue pins in holes 3, 5, 11 and 13 of one runner. Add both black spacers and the other runner. Set grey pins facing out on both sides at 1 and 9. Bring the 5L links onto the heel and hub pins together. Fit the 11L links over hole 9 and the shafts. Add the half bushes.
 
-**NB** · Legg to korte svarte bjelker mellom meiene på hver fot. Fest alle tre lag i hull 3, 5, 11 og 13 fra hælen.
+**NB** · Sett blå pinner i hull 3, 5, 11 og 13 på én meie. Legg på begge svarte mellomstykkene og den andre meien. Sett grå pinner utover i hull 1 og 9 på begge sider. Fest 5L på hæl og nav samtidig. Tre 11L over pinnene i hull 9 og akslene. Sett på halvforingene.
 
-**RU** · Вставьте между полозьями каждой стопы две короткие чёрные балки. Скрепите три слоя через отверстия 3, 5, 11 и 13 от пятки.
+**RU** · Вставьте синие штифты в отверстия 3, 5, 11 и 13 одного полоза. Добавьте две чёрные проставки и второй полоз. В отверстиях 1 и 9 с обеих сторон направьте серые штифты наружу. Наденьте тяги 5L сразу на штифты пятки и ступицы, а 11L на штифты в отверстиях 9 и на оси. Добавьте полувтулки.
 
-**DE** · Setze je zwei kurze schwarze Träger zwischen die Kufen. Verbinde alle drei Lagen durch Loch 3, 5, 11 und 13 von der Ferse aus.
+**DE** · Setze blaue Stifte in die Löcher 3, 5, 11 und 13 einer Kufe. Setze beide schwarzen Abstandhalter und die zweite Kufe auf. Graue Stifte zeigen beidseits aus Loch 1 und 9 nach außen. Stecke die 5L-Streben gleichzeitig auf Fersen- und Nabenstifte, die 11L-Streben auf die Stifte in Loch 9 und die Achsen. Ergänze die Halbbuchsen.
 
 - **4 ×** Technic Beam 3 · Black · `32523`
 - **8 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
