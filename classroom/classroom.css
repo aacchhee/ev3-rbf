@@ -53,6 +53,8 @@ body { margin:0; overflow:hidden; }
   #quarto-document-content .nav-tabs { padding:0 132px 0 3px; background-image:none; }
   #quarto-document-content .nav-link { display:flex; align-items:center; text-align:left; padding:3px .4rem 0; }
   /* No room beside the guides on a phone, so it takes the line below. */
-  #siteState { flex-wrap:wrap; position:absolute; top:var(--tabs,46px); left:0; right:0; z-index:10; padding:8px 14px; background:#22345a; }
+  /* At the foot, so that it never covers the buttons of the editor or a guide. */
+  #siteState { flex-wrap:wrap; position:absolute; bottom:0; left:0; right:0; z-index:10; padding:8px 14px; background:#22345a; }
+  body:has(.tab-pane.active>#buildFrame) #siteState { display:none; }
   #siteState span { flex:1 1 70%; }
 }
