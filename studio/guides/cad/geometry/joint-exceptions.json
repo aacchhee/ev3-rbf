@@ -58,5 +58,17 @@
     "finding": "overlap",
     "placements": [140, 161],
     "reason": "FLL Tutorials V5 LXF brick refs 282/286. 32020.dat line with axlehol2 at -20 extends the checker axis to -46. Actual central material stops at -20. The 32184 support ends at -40 in rim-local Z. The entire outer rim stops at -32."
+  },
+  {
+    "model": "droidbot-model-c/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [199, 202],
+    "reason": "DroidBot Model C v1.01 base PDF pp. 94-96, layout rows 195/198. The bush end of 32054 has an open axle bore at X=100, Y=-60, Z=10 to 30 LDU. The coaxial 3L axle 4519 spans Z=-29.5 to 29.5. The pin core test crosses this empty bore."
+  },
+  {
+    "model": "droidbot-model-c/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [204, 202],
+    "reason": "DroidBot Model C v1.01 base PDF pp. 94-96, layout rows 200/198. The bush end of 32054 has an open axle bore at X=100, Y=-60, Z=-30 to -10 LDU. The coaxial 3L axle 4519 spans Z=-29.5 to 29.5. The pin core test crosses this empty bore."
   }
 ]

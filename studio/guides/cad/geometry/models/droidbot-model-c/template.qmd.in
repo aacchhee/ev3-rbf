@@ -1,0 +1,113 @@
+---
+pagetitle: "@TITLE@"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f4f6;color:#1d3046;font:17px/1.46 system-ui,sans-serif}
+main{margin:auto;max-width:1300px;padding:clamp(14px,3vw,38px)}
+header,nav,.views,footer,.parts li{display:flex;align-items:center;gap:.55em;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{font-size:clamp(1.45em,3.5vw,2.25em);line-height:1.15;letter-spacing:-.035em;margin:0}
+h2{font-size:1.18em;margin:0}
+h3{font-size:1em;margin:.9em 0 .4em}
+small,footer{font-size:.86em}
+button,select{background:white;min-height:46px;border:1px solid #becada;color:inherit;border-radius:9px;padding:8px 13px;font:inherit}
+button{cursor:pointer}button:disabled{opacity:.45}button[aria-pressed=true],#next{background:#105b63;color:#fff}
+nav{margin:1em 0 .55em}#jump{flex:1;min-width:120px}
+progress{width:100%;height:8px;display:block;accent-color:#13606e}
+article{margin:15px 0;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);background:white;border-radius:16px;overflow:hidden}
+figure{align-self:start;margin:0;padding:14px;position:sticky;top:4px}
+img{display:block;width:100%;height:clamp(330px,58vh,660px);object-fit:contain}
+.views{margin:12px 0 0;justify-content:center}aside{background:#f9fbfc;padding:clamp(16px,2vw,30px);border-left:1px solid #e3e9ee}
+p{margin:.7em 0}#caption{font-size:1.08em}#refs{display:block;color:#4b657c;overflow-wrap:anywhere}
+.parts{list-style:none;margin:0;padding:0}.parts li{border-top:1px solid #d9e2e8;padding:.4em 0;font-size:.94em;align-items:baseline}
+.parts b{min-width:2.2em;color:#125e69}.parts span{flex:1}.parts code{color:#495f72}
+a{color:#0f5362;text-underline-offset:3px}
+footer{margin-top:1.2em}footer a{display:inline-block;padding:.3em}
+@media (max-aspect-ratio:1/1),(max-width:790px){article{display:block}figure{position:static}img{height:40vh}aside{border:0}main{padding:15px}nav{margin-top:12px}button,select{padding:7px 9px}}
+@media (max-width:500px){#jump{flex-basis:100%;order:-1}nav{justify-content:space-between}}
+</style>
+<main>
+<header><div><h1>@TITLE@</h1><small>@CREDIT@</small></div>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank" rel="noopener"><img id="pic" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><h2></h2><p id="caption"></p><small id="refs"></small><h3></h3><ul class="parts"></ul></aside>
+</article>
+<footer>
+<div><a href="@PAGE@">FLL Tutorials</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md" id="all"></a> · <a href="kit.md">45544</a> · <a href="SOURCES.md" id="fit"></a></div>
+<div>ev3-rbf · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="credits.json">LDraw.org CC BY</a></div>
+</footer>
+</main>
+<script id="book" type="application/json">@DATA@</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s)
+const {cards,ui,terms,colors}=JSON.parse($('#book').textContent)
+const lang=$('#lang'),jump=$('#jump'),pic=$('#pic'),last=cards.length-1
+let page=0,view=0
+function show(){
+ const l=lang.selectedIndex,t=k=>ui[k][l],step=cards[page]
+ document.documentElement.lang=lang.value
+ jump.setAttribute('aria-label',t('step'))
+ $('#prev').textContent='← '+t('prev')
+ $('#prev').disabled=page===0
+ $('#next').textContent=t('next')+' →'
+ $('#next').disabled=page===last
+ jump.replaceChildren(...cards.map((_,i)=>new Option(i?t('step')+' '+i+' / '+last:t('overview'),i)))
+ jump.selectedIndex=page
+ $('progress').max=last
+ $('progress').value=page
+ $('h2').textContent=jump.selectedOptions[0].text
+ $('#caption').textContent=step.caption[l]
+ $('#refs').textContent=page?'PDF · '+t('refs')+' '+step.refs:t('static')
+ $('#all').textContent=t('inventory')
+ $('#fit').textContent=t('source')
+ const row=$('.views')
+ row.replaceChildren()
+ step.views.forEach(([src,k],j)=>{
+   const b=document.createElement('button')
+   b.textContent=t(k)
+   b.setAttribute('aria-pressed',j===view)
+   b.onclick=()=>{view=j;show()}
+   row.appendChild(b)
+ })
+ const [file,k]=step.views[view]
+ pic.alt=$('h2').textContent+' · '+t(k)
+ pic.src=file
+ $('#zoom').href=file
+ $('h3').textContent=page?t('parts')+' · '+step.tray.reduce((n,p)=>n+p[0],0):''
+ $('.parts').replaceChildren(...step.tray.map(([n,d,c])=>{
+    const li=document.createElement('li'),count=document.createElement('b'),name=document.createElement('span'),code=document.createElement('code')
+    count.textContent=n+' ×'
+    name.textContent=terms[d][l]+(d==='11145'||d==='99455'||d==='99380'||d.startsWith('956')?'':' · '+colors[c][l])
+    code.textContent=d
+    li.append(count,name,code)
+    return li
+ }))
+}
+function go(i){if(i<0||i>last)return;page=i;view=0;show();window.scrollTo(0,0)}
+lang.onchange=show
+jump.onchange=()=>go(jump.selectedIndex)
+$('#prev').onclick=()=>go(page-1)
+$('#next').onclick=()=>go(page+1)
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return
+ if(e.key==='ArrowLeft')go(page-1)
+ if(e.key==='ArrowRight')go(page+1)
+})
+show()
+})()
+</script>
+```

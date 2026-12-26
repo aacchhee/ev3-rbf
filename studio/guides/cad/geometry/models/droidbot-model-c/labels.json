@@ -1,0 +1,530 @@
+{
+ "intro": [
+  "Build from 229 pieces. Add one medium motor and one colour sensor to set 45544. Use six of the seven leads. Leave the two medium motors unplugged because the guide beams overlap the modelled plugs. Connecting all devices would also require an eighth lead. The switch is at the front and the colour sensors at the rear. Pale parts are in place. Tap any view to enlarge it.",
+  "Bygg med 229 deler. Suppler sett 45544 med én mellomstor motor og én fargesensor. Bruk seks av de sju kablene. La begge de mellomstore motorene være frakoblet fordi styrebjelkene tar plass der pluggene sitter i modellen. Til alle enhetene trengs det også en åttende kabel. Bryteren er foran og fargesensorene er bak. Lyse deler er montert. Trykk på et bilde for å forstørre det.",
+  "Для сборки нужны 229 деталей. Дополните набор 45544 одним средним мотором и одним датчиком цвета. Используйте шесть из семи кабелей. Оба средних мотора оставьте без подключения. В модели направляющие балки мешают штекерам. Для подключения всех устройств понадобился бы ещё и восьмой кабель. Кнопка спереди, датчики цвета сзади. Установленные детали показаны бледным цветом. Нажмите на рисунок для увеличения.",
+  "Du brauchst 229 Teile. Ergänze den Satz 45544 um einen mittleren Motor und einen Farbsensor. Verwende sechs der sieben Kabel. Lass beide mittleren Motoren ohne Kabel, weil die Führungsträger im Modell den Steckern im Weg sind. Für alle Geräte wäre außerdem ein achtes Kabel nötig. Der Taster ist vorn, die Farbsensoren sind hinten. Blasse Teile sind eingebaut. Tippe zum Vergrößern auf ein Bild."
+ ],
+ "ui": {
+  "overview": [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Übersicht"
+  ],
+  "step": [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  "prev": [
+   "Back",
+   "Tilbake",
+   "Назад",
+   "Zurück"
+  ],
+  "next": [
+   "Next",
+   "Neste",
+   "Дальше",
+   "Weiter"
+  ],
+  "parts": [
+   "Add these pieces",
+   "Legg til disse delene",
+   "Добавьте эти детали",
+   "Diese Teile einbauen"
+  ],
+  "inventory": [
+   "All parts",
+   "Alle deler",
+   "Все детали",
+   "Alle Teile"
+  ],
+  "source": [
+   "Sources and fit",
+   "Kilder og passform",
+   "Источники и проверка",
+   "Quellen und Passung"
+  ],
+  "static": [
+   "Static reconstruction. No physical test.",
+   "Statisk modell. Ikke fysisk testet.",
+   "Статическая модель. Физических испытаний не было.",
+   "Statisches Modell. Kein Praxistest."
+  ],
+  "refs": [
+   "pages",
+   "sider",
+   "страницы",
+   "Seiten"
+  ],
+  "full": [
+   "Assembly",
+   "Montering",
+   "Сборка",
+   "Aufbau"
+  ],
+  "detail": [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  "joint": [
+   "Isolated parts",
+   "Utvalgte deler",
+   "Отдельные детали",
+   "Einzelteile"
+  ],
+  "cover": [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Übersicht"
+  ],
+  "front": [
+   "Switch end",
+   "Bryterenden",
+   "Со стороны кнопки",
+   "Tasterseite"
+  ],
+  "back": [
+   "Sensor end",
+   "Sensorenden",
+   "Со стороны датчиков",
+   "Sensorseite"
+  ],
+  "underside": [
+   "Underside",
+   "Underside",
+   "Вид снизу",
+   "Unterseite"
+  ],
+  "pins": [
+   "Fasteners",
+   "Fester",
+   "Крепления",
+   "Befestigung"
+  ],
+  "gap": [
+   "Clearance",
+   "Klaring",
+   "Зазор",
+   "Freiraum"
+  ],
+  "bench": [
+   "Loose unit",
+   "Løs enhet",
+   "Отдельный узел",
+   "Einzelmodul"
+  ],
+  "benchview": [
+   "Bench assembly",
+   "Delmontering",
+   "Сборка узла",
+   "Baugruppe"
+  ],
+  "axis": [
+   "Axle detail",
+   "Akseldetalj",
+   "Ось крупно",
+   "Achsdetail"
+  ],
+  "battery": [
+   "Battery cover",
+   "Batterideksel",
+   "Крышка батарейного отсека",
+   "Batteriedeckel"
+  ],
+  "offset": [
+   "One hole away",
+   "Ett hull unna",
+   "Сдвиг на одно отверстие",
+   "Ein Loch versetzt"
+  ],
+  "output": [
+   "Outputs up",
+   "Uttak opp",
+   "Выходы вверх",
+   "Abtriebe oben"
+  ],
+  "socket": [
+   "Empty sockets",
+   "Tomme kontakter",
+   "Свободные разъёмы",
+   "Leere Buchsen"
+  ],
+  "pin": [
+   "Top pin",
+   "Øverste pinne",
+   "Верхний штифт",
+   "Oberer Stift"
+  ],
+  "axles": [
+   "Align axles",
+   "Rett inn akslene",
+   "Совместите оси",
+   "Achsen ausrichten"
+  ]
+ },
+ "terms": {
+  "2780": [
+   "Friction pin",
+   "Friksjonspinne",
+   "Штифт с трением",
+   "Reibungsstift"
+  ],
+  "32009": [
+   "Double bent beam",
+   "Dobbeltvinklet bjelke",
+   "Балка с двумя изгибами",
+   "Doppelt gewinkelter Balken"
+  ],
+  "32013": [
+   "Angle connector 1",
+   "Vinkelkobling 1",
+   "Угловой соединитель 1",
+   "Winkelverbinder 1"
+  ],
+  "32034": [
+   "Straight connector 2",
+   "Rett kobling 2",
+   "Прямой соединитель 2",
+   "Gerader Verbinder 2"
+  ],
+  "32054": [
+   "Long pin with bush",
+   "Lang pinne med bøssing",
+   "Длинный штифт со втулкой",
+   "Langer Stift mit Buchse"
+  ],
+  "32062": [
+   "2L axle",
+   "2L-aksel",
+   "Ось 2L",
+   "2L-Achse"
+  ],
+  "32073": [
+   "5L axle",
+   "5L-aksel",
+   "Ось 5L",
+   "5L-Achse"
+  ],
+  "32123b": [
+   "Half bush",
+   "Halvbøssing",
+   "Полувтулка",
+   "Halbbuchse"
+  ],
+  "32140": [
+   "2×4 angle beam",
+   "Vinkelbjelke 2×4",
+   "Угловая балка 2×4",
+   "Winkelbalken 2×4"
+  ],
+  "32184": [
+   "Axle–pin–axle block",
+   "Aksel–pinne–aksel",
+   "Блок ось–штифт–ось",
+   "Achse–Stift–Achse"
+  ],
+  "32278": [
+   "15L beam",
+   "15L-bjelke",
+   "Балка 15L",
+   "15L-Balken"
+  ],
+  "32316": [
+   "5L beam",
+   "5L-bjelke",
+   "Балка 5L",
+   "5L-Balken"
+  ],
+  "32523": [
+   "3L beam",
+   "3L-bjelke",
+   "Балка 3L",
+   "3L-Balken"
+  ],
+  "32524": [
+   "7L beam",
+   "7L-bjelke",
+   "Балка 7L",
+   "7L-Balken"
+  ],
+  "32525": [
+   "11L beam",
+   "11L-bjelke",
+   "Балка 11L",
+   "11L-Balken"
+  ],
+  "32526": [
+   "3×5 angle beam",
+   "Vinkelbjelke 3×5",
+   "Угловая балка 3×5",
+   "Winkelbalken 3×5"
+  ],
+  "3705": [
+   "4L axle",
+   "4L-aksel",
+   "Ось 4L",
+   "4L-Achse"
+  ],
+  "3713": [
+   "Bush",
+   "Bøssing",
+   "Втулка",
+   "Buchse"
+  ],
+  "3749": [
+   "Axle pin without friction",
+   "Akselpinne uten friksjon",
+   "Штифт с полуосью без трения",
+   "Achsstift ohne Reibung"
+  ],
+  "40490": [
+   "9L beam",
+   "9L-bjelke",
+   "Балка 9L",
+   "9L-Balken"
+  ],
+  "41239": [
+   "13L beam",
+   "13L-bjelke",
+   "Балка 13L",
+   "13L-Balken"
+  ],
+  "41678": [
+   "Split cross block",
+   "Delt kryssblokk",
+   "Раздвоенный соединитель",
+   "Geteilter Kreuzblock"
+  ],
+  "4185a": [
+   "Pulley",
+   "Remskive",
+   "Шкив",
+   "Riemenscheibe"
+  ],
+  "41897": [
+   "Tyre, 56 × 28",
+   "Dekk, 56 × 28",
+   "Шина 56 × 28",
+   "Reifen, 56 × 28"
+  ],
+  "42003": [
+   "Axle–pin–pin block",
+   "Aksel–pinne–pinne",
+   "Блок ось–штифт–штифт",
+   "Achse–Stift–Stift"
+  ],
+  "43093": [
+   "Axle pin",
+   "Akselpinne",
+   "Штифт с полуосью",
+   "Achsstift"
+  ],
+  "44294": [
+   "7L axle",
+   "7L-aksel",
+   "Ось 7L",
+   "7L-Achse"
+  ],
+  "4519": [
+   "3L axle",
+   "3L-aksel",
+   "Ось 3L",
+   "3L-Achse"
+  ],
+  "48989": [
+   "Four-pin cross block",
+   "Tverrkobling med fire pinner",
+   "Поперечный блок с 4 штифтами",
+   "Kreuzverbinder mit vier Stiften"
+  ],
+  "55013": [
+   "8L axle with stop",
+   "8L-aksel med stopp",
+   "Ось 8L с упором",
+   "8L-Achse mit Anschlag"
+  ],
+  "55615": [
+   "Four-pin elbow",
+   "Vinkel med fire pinner",
+   "Уголок с 4 штифтами",
+   "Winkel mit vier Stiften"
+  ],
+  "56908": [
+   "Six-spoke rim",
+   "Felg med seks eiker",
+   "Диск с шестью спицами",
+   "Speichenfelge, 6 Speichen"
+  ],
+  "60484": [
+   "T-beam",
+   "T-bjelke",
+   "Т-образная балка",
+   "T-Balken"
+  ],
+  "63869": [
+   "3×2 cross block",
+   "Tverrkobling 3×2",
+   "Поперечный блок 3×2",
+   "Kreuzverbinder 3×2"
+  ],
+  "64178": [
+   "11×5 frame",
+   "Ramme 11×5",
+   "Рамка 11×5",
+   "Rahmen 11×5"
+  ],
+  "64179": [
+   "7×5 frame",
+   "Ramme 7×5",
+   "Рамка 7×5",
+   "Rahmen 7×5"
+  ],
+  "6536": [
+   "1×2 cross block",
+   "Tverrkobling 1×2",
+   "Поперечный блок 1×2",
+   "Kreuzverbinder 1×2"
+  ],
+  "6558": [
+   "3L friction pin",
+   "3L-friksjonspinne",
+   "Штифт 3L с трением",
+   "3L-Reibungsstift"
+  ],
+  "6587": [
+   "3L studded axle",
+   "3L-aksel med knopp",
+   "Ось 3L с выступом",
+   "3L-Achse mit Noppe"
+  ],
+  "6629": [
+   "Bent beam, 6 × 4",
+   "Vinkelbjelke, 6 × 4",
+   "Угловая балка 6 × 4",
+   "Winkelbalken, 6 × 4"
+  ],
+  "92911": [
+   "Ball socket",
+   "Kuleholder",
+   "Опора для шара",
+   "Kugelhalter"
+  ],
+  "95646": [
+   "EV3 brick",
+   "EV3-kloss",
+   "Блок EV3",
+   "EV3-Stein"
+  ],
+  "95648": [
+   "Touch sensor",
+   "Trykksensor",
+   "Датчик касания",
+   "Berührungssensor"
+  ],
+  "95650": [
+   "Colour sensor",
+   "Fargesensor",
+   "Датчик цвета",
+   "Farbsensor"
+  ],
+  "95658": [
+   "Large motor",
+   "Stor motor",
+   "Большой мотор",
+   "Großer Motor"
+  ],
+  "99380": [
+   "Gyro sensor",
+   "Gyrosensor",
+   "Гироскоп",
+   "Gyrosensor"
+  ],
+  "99455": [
+   "Medium motor",
+   "Mellomstor motor",
+   "Средний мотор",
+   "Mittlerer Motor"
+  ],
+  "99948": [
+   "Caster ball",
+   "Støttekule",
+   "Опорный шар",
+   "Stützkugel"
+  ]
+ },
+ "colors": {
+  "0": [
+   "Black",
+   "Svart",
+   "Чёрный",
+   "Schwarz"
+  ],
+  "1": [
+   "Blue",
+   "Blå",
+   "Синий",
+   "Blau"
+  ],
+  "4": [
+   "Red",
+   "Rød",
+   "Красный",
+   "Rot"
+  ],
+  "14": [
+   "Yellow",
+   "Gul",
+   "Жёлтый",
+   "Gelb"
+  ],
+  "15": [
+   "White",
+   "Hvit",
+   "Белый",
+   "Weiß"
+  ],
+  "19": [
+   "Tan",
+   "Beige",
+   "Бежевый",
+   "Beige"
+  ],
+  "28": [
+   "Dark tan",
+   "Mørk beige",
+   "Тёмно-бежевый",
+   "Dunkelbeige"
+  ],
+  "47": [
+   "Clear",
+   "Klar",
+   "Прозрачный",
+   "Transparent"
+  ],
+  "71": [
+   "Light grey",
+   "Lys grå",
+   "Светло-серый",
+   "Hellgrau"
+  ],
+  "72": [
+   "Dark grey",
+   "Mørk grå",
+   "Тёмно-серый",
+   "Dunkelgrau"
+  ],
+  "80": [
+   "Steel",
+   "Stål",
+   "Сталь",
+   "Stahl"
+  ]
+ }
+}

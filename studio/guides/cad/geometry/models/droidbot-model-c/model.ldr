@@ -1,0 +1,366 @@
+0 DroidBot Model C
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design by Sanjay and Arvind Seshan / FLL Tutorials | https://flltutorials.com/en/robotgame/building/one%20kit%20build/2018/06/18/DroidBot-Model-C.html
+0 // Adapted v1.01 base | CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 // Physical PDF page numbers, including the cover. See SOURCES.md and credits.json.
+0 // Controller | PDF 3 | layout rows 1
+0 // Check the vented battery cover. Leave the EV3 off with the display up and the keys forward. Label both ends of six leads. Plug the four sensor leads into numbered ports and the two drive leads into lettered ports. Leave two lettered ports free. Keep the loose ends clear.
+1 15 -160 -80 0 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Drive tie | PDF 4 | layout rows 2-7
+0 // Build the T from an 11L crossbeam and a 7L spine below it. Put black pins in holes 2, 6 and 10. The blue pin goes one hole before the free end.
+1 71 -100 -220 0 1 0 0 0 1 0 0 0 1 32525.dat
+1 71 -40 -200 0 0 0 1 0 1 0 -1 0 0 32524.dat
+1 0 -100 -210 -80 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -100 -210 0 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -100 -210 80 0 0 1 1 0 0 0 1 0 2780.dat
+1 1 0 -200 0 0 0 1 1 0 0 0 1 0 6558.dat
+0 STEP
+0 // Drive motors | PDF 5-6 | layout rows 8-9
+0 // Plug in both large drive motors before fitting the crossbeam. Stand the motors with their sockets up. Press the two outer black pins into the rear rows. The red hubs face out.
+1 15 0 0 -60 0 1 0 0 0 1 1 0 0 95658.dat
+1 15 0 0 60 0 1 0 0 0 1 1 0 0 95658.dat
+0 STEP
+0 // Lettered brace | PDF 7-9 | layout rows 10-13
+0 // Press a white double bend onto an elbow. Add two black pins one empty hole apart. Clip this unit to the motor on the lettered port side.
+1 71 -60 -80 80 -1 0 0 0 -1 0 0 0 1 55615.dat
+1 15 -60 -100 180 1 0 0 0 1 0 0 0 1 32009.dat
+1 0 -70 -80 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Numbered brace | PDF 10-13 | layout rows 14-17
+0 // Mirror the support on the numbered side. Bring the EV3 between the white arms and push both pairs of black pins into its end holes.
+1 71 -60 -80 -80 1 0 0 0 -1 0 0 0 -1 55615.dat
+1 15 -60 -100 -180 1 0 0 0 -1 0 0 0 -1 32009.dat
+1 0 -70 -80 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -40 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Numbered wheel | PDF 14-17 | layout rows 18-23
+0 // On the numbered side, thread the 8L stop axle through an end hole of the four-pin block. Add a bush, the tyre and rim, then the second bush against the hollow rim lip. Slide into the motor hub. Keep the free end hole toward the front.
+1 71 20 0 -180 0 1 0 0 0 1 1 0 0 48989.dat
+1 72 0 0 -110 0 0 1 0 1 0 -1 0 0 55013.dat
+1 71 0 0 -160 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 0 -130 1 0 0 0 1 0 0 0 1 56908.dat
+1 0 0 0 -130 1 0 0 0 1 0 0 0 1 41897.dat
+1 71 0 0 -100 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Lettered wheel | PDF 18-21 | layout rows 24-29
+0 // Build the other wheel the same way. The rim boss faces out. Match both axle depths and keep the four pins of each block vertical.
+1 71 20 0 180 0 1 0 0 0 1 1 0 0 48989.dat
+1 72 0 0 110 0 0 -1 0 1 0 1 0 0 55013.dat
+1 71 0 0 160 1 0 0 0 1 0 0 0 1 3713.dat
+1 71 0 0 130 -1 0 0 0 1 0 0 0 -1 56908.dat
+1 0 0 0 130 -1 0 0 0 1 0 0 0 -1 41897.dat
+1 71 0 0 100 1 0 0 0 1 0 0 0 1 3713.dat
+0 STEP
+0 // Sensor rail | PDF 37 | layout rows 66-72
+0 // Start a loose sensor rail. Centre two 9L beams on a lower 13L beam with a single hole gap. Pin the second and fifth positions on each side of centre.
+1 71 -320 20 0 1 0 0 0 1 0 0 0 1 41239.dat
+1 71 -320 0 -100 1 0 0 0 1 0 0 0 1 40490.dat
+1 0 -320 10 -40 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 -100 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -320 0 100 1 0 0 0 1 0 0 0 1 40490.dat
+1 0 -320 10 40 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 100 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // First colour sensor | PDF 38-40 | layout rows 73-78
+0 // Connect the colour sensor on the numbered side. Point the lens down. Fit the four-pin elbow, then the red 2L axle through the centre. Add connector 1, a long pin and a red beam. Lower this unit onto the rail.
+1 15 -320 -40 -140 0 -1 0 0 0 -1 1 0 0 95650.dat
+1 71 -320 -20 -120 1 0 0 0 1 0 0 0 1 55615.dat
+1 4 -320 -40 -150 0 0 -1 0 1 0 1 0 0 32062.dat
+1 0 -320 -40 -180 0 1 0 1 0 0 0 0 -1 32013.dat
+1 1 -320 -20 -180 0 0 1 1 0 0 0 1 0 6558.dat
+1 4 -300 -20 -180 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 // Second colour sensor | PDF 41-44 | layout rows 79-84
+0 // Connect the second colour sensor. Build the mirror image on the lettered side and press it onto the rail. Check that both windows face down, sockets up and red beams forward.
+1 15 -320 -40 140 0 -1 0 0 0 -1 1 0 0 95650.dat
+1 71 -320 -20 120 -1 0 0 0 1 0 0 0 -1 55615.dat
+1 4 -320 -40 150 0 0 -1 0 1 0 1 0 0 32062.dat
+1 0 -320 -40 180 0 -1 0 1 0 0 0 0 1 32013.dat
+1 1 -320 -20 180 0 0 1 1 0 0 0 1 0 6558.dat
+1 4 -300 -20 180 0 0 1 0 1 0 -1 0 0 32523.dat
+0 STEP
+0 // Top rail | PDF 45-46 | layout rows 85-89
+0 // Seat the two four-pin blocks in the gap between the elbows. Add the black pins below the ends of the 11L top rail, then press the rail down.
+1 71 -320 -20 -40 1 0 0 0 0 -1 0 1 0 48989.dat
+1 0 -320 -30 -100 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -320 -20 40 1 0 0 0 0 -1 0 1 0 48989.dat
+1 0 -320 -30 100 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -320 -40 0 1 0 0 0 1 0 0 0 1 32525.dat
+0 STEP
+0 // Gyro | PDF 47-49 | layout rows 90-97
+0 // Insert two black and two blue pins before pressing on the horizontal 11L beam from the front. Plug in the gyro. With its socket toward the letters, seat it on the blue ends. Put the last two black pins beside it.
+1 71 -300 -20 0 0 1 0 -1 0 0 0 0 1 32525.dat
+1 0 -310 -20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -300 -20 -20 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 -310 -20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -300 -20 20 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 -280 -20 0 1 0 0 0 1 0 0 0 1 99380.dat
+1 0 -290 -20 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -290 -20 40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Caster side A | PDF 50-52 | layout rows 98-104
+0 // Build the caster separately. At the centre and foot of the first T, insert two long pins from the front. Put one short pin between them from the rear. Add the grey block and secure the split block to it with a red axle.
+1 0 -280 20 -60 0 -1 0 0 0 -1 1 0 0 60484.dat
+1 1 -280 -20 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -280 20 -60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -290 0 -60 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -260 0 -40 0 0 -1 1 0 0 0 -1 0 63869.dat
+1 0 -260 0 -40 0 1 0 1 0 0 0 0 -1 41678.dat
+1 4 -260 0 -40 0 0 1 1 0 0 0 1 0 32062.dat
+0 STEP
+0 // Caster side B | PDF 53-55 | layout rows 105-111
+0 // Make a matching second cheek. Check that the split blocks face inward and the two rows of blue pins line up.
+1 0 -280 20 60 0 -1 0 0 0 -1 1 0 0 60484.dat
+1 1 -280 -20 60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -280 20 60 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -290 0 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -260 0 40 0 0 1 1 0 0 0 1 0 63869.dat
+1 0 -260 0 40 0 -1 0 1 0 0 0 0 1 41678.dat
+1 4 -260 0 40 0 0 1 1 0 0 0 1 0 32062.dat
+0 STEP
+0 // Caster cup | PDF 56 | layout rows 112-115
+0 // Press the steel ball into its socket. Insert two long pins through the socket from the front. Bring the socket forward between the two T-beams, guiding both pins into the lower holes of the split blocks.
+1 72 -280 50 0 0 -1 0 0 0 -1 1 0 0 92911.dat
+1 80 -280 50 0 1 0 0 0 1 0 0 0 1 99948.dat
+1 1 -280 10 -20 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -280 10 20 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Reverse joint A | PDF 57-58 | layout rows 116-118
+0 // Turn the caster over. Span the black pin and the adjacent blue pin on the first T with a split block. Join it to a small grey block on the cup pin with a red axle.
+1 0 -300 10 -40 0 -1 0 1 0 0 0 0 1 41678.dat
+1 71 -300 10 -40 0 0 1 1 0 0 0 1 0 6536.dat
+1 4 -300 10 -40 0 0 1 1 0 0 0 1 0 32062.dat
+0 STEP
+0 // Reverse joint B | PDF 59-61 | layout rows 119-121
+0 // Mirror the reverse joint on the second T. Bring the complete caster toward the rail from the front. Engage the projecting pins on both sides of the gyro. Keep the steel ball free.
+1 0 -300 10 40 0 1 0 1 0 0 0 0 -1 41678.dat
+1 71 -300 10 40 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 4 -300 10 40 0 0 1 1 0 0 0 1 0 32062.dat
+0 STEP
+0 // Sensor support | PDF 62-65 | layout rows 122-129
+0 // Insert a black pin in each outer support. Fit two red pins to each loose 5L upright, holes 1 and 3 from the top. Push the uprights on from the front. Slide the complete sensor unit onto the EV3 from the rear, keeping the leads clear.
+1 0 -270 -20 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -270 -20 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -260 -40 -80 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 -260 -40 80 0 1 0 0 0 1 1 0 0 32316.dat
+1 4 -260 -80 -80 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -260 -40 -80 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -260 -80 80 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 -260 -40 80 1 0 0 0 1 0 0 0 1 32054.dat
+0 STEP
+0 // Numbered rails | PDF 22-23 36 | layout rows 30-35 60
+0 // Under the numbered side, fit a short pin to the red sensor beam. From below, put long pins into holes 1, 10, 14 and 15 of a 15L rail, counted from the rear. Bring it in from outside one hole high and lower it onto the wheel block. Fit the middle rail from below, five holes farther back.
+1 15 -60 -20 -180 0 0 1 0 1 0 -1 0 0 32278.dat
+1 1 -200 0 -180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -20 0 -180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 60 0 -180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 80 0 -180 0 0 1 1 0 0 0 1 0 6558.dat
+1 15 -160 0 -180 0 0 1 0 1 0 -1 0 0 32278.dat
+1 0 -280 -10 -180 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Numbered corner | PDF 24-25 | layout rows 36-37
+0 // Fit the white angle beam at the drive end. The last two blue pins enter the short arm. Trap both wheel-block pegs with the lower 15L rail.
+1 15 100 0 -100 -1 0 0 0 1 0 0 0 -1 32526.dat
+1 15 -60 20 -180 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Lettered rails | PDF 26-27 36 | layout rows 38-43 63
+0 // Repeat on the lettered side. Insert the short pin under the red beam. Fit the long pins in holes 1, 10, 14 and 15 from the rear. Slide the upper rail in from outside one hole high, then press down. Fit the middle rail from below, five holes toward the rear.
+1 15 -60 -20 180 0 0 1 0 1 0 -1 0 0 32278.dat
+1 1 -200 0 180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -20 0 180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 60 0 180 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 80 0 180 0 0 1 1 0 0 0 1 0 6558.dat
+1 15 -160 0 180 0 0 1 0 1 0 -1 0 0 32278.dat
+1 0 -280 -10 180 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Lettered corner | PDF 28-29 | layout rows 44-45
+0 // Add the other white corner and lower 15L rail. Check that each tyre clears the long rails.
+1 15 100 0 100 -1 0 0 0 -1 0 0 0 1 32526.dat
+1 15 -60 20 180 0 0 1 0 1 0 -1 0 0 32278.dat
+0 STEP
+0 // Battery corners | PDF 30-33 | layout rows 46-53
+0 // Work underneath. On each side, set two pins in the battery-side tabs and an axle pin in the middle rail. Link the three with a red angle beam.
+1 1 -220 10 180 0 0 1 1 0 0 0 1 0 43093.dat
+1 0 -220 10 120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -200 10 120 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 -220 20 180 1 0 0 0 -1 0 0 0 -1 32140.dat
+1 1 -220 10 -180 0 0 1 1 0 0 0 1 0 43093.dat
+1 0 -220 10 -120 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -200 10 -120 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 -220 20 -180 1 0 0 0 1 0 0 0 1 32140.dat
+0 STEP
+0 // Sensor corners | PDF 34-36 | layout rows 54-59 61-62 64-65
+0 // On each side, insert two black pins from below into the middle rail and two into the sensor rail. Press a grey corner onto all four. Leave its outermost hole free.
+1 71 -240 20 -180 0 0 -1 0 1 0 1 0 0 32526.dat
+1 0 -300 10 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -240 10 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -240 20 180 0 0 -1 0 -1 0 -1 0 0 32526.dat
+1 0 -300 10 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -240 10 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 -140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 -160 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -320 10 160 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Lettered frame | PDF 66-68 | layout rows 130-136
+0 // On the lettered side, put a pin on top of the white arm. Fit two pins under the loose 7×5 frame. Slide it over the arm from outside one hole high and lower it onto the rail. Add the last black pin, the bent beam and the dark tan axle, stud up.
+1 0 -20 -110 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 -30 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 20 -30 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -20 -80 180 0 0 1 1 0 0 0 1 0 64179.dat
+1 0 -60 -130 180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 20 -140 180 0 0 -1 0 -1 0 -1 0 0 6629.dat
+1 28 20 -122 180 0 0 -1 -1 0 0 0 1 0 6587.dat
+0 STEP
+0 // Numbered frame | PDF 69-71 | layout rows 137-143
+0 // On the numbered side repeat the three-pin fit. Guide the raised frame over the white arm from outside, then lower it by one hole. Add the upper black pin and the bent beam. Press the studded axle down until its collar meets the beam.
+1 0 -20 -110 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 -60 -30 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 20 -30 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 71 -20 -80 -180 0 0 1 1 0 0 0 1 0 64179.dat
+1 0 -60 -130 -180 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 20 -140 -180 0 0 -1 0 1 0 1 0 0 6629.dat
+1 28 20 -122 -180 0 0 -1 -1 0 0 0 1 0 6587.dat
+0 STEP
+0 // Rear wall rollers | PDF 72-73 | layout rows 144-149
+0 // Put the round ends of the tan pins up into the two rear corner holes. Slide on the dark pulleys and secure each with a yellow half bush. They must turn freely.
+1 19 -320 30 -180 0 0 1 1 0 0 0 1 0 3749.dat
+1 19 -320 30 180 0 0 1 1 0 0 0 1 0 3749.dat
+1 72 -320 35 -180 1 0 0 0 0 -1 0 1 0 4185a.dat
+1 14 -320 45 -180 1 0 0 0 0 -1 0 1 0 32123b.dat
+1 72 -320 35 180 1 0 0 0 0 -1 0 1 0 4185a.dat
+1 14 -320 45 180 1 0 0 0 0 -1 0 1 0 32123b.dat
+0 STEP
+0 // Drive spine | PDF 74-76 | layout rows 150-158
+0 // Add a black pin in the free end of the spine. Place the two straight connectors above and below its blue pin. Anchor the grey blocks to the motors with the red pins.
+1 0 20 -210 0 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 0 -220 0 0 -1 0 1 0 0 0 0 1 32034.dat
+1 0 0 -180 0 0 -1 0 1 0 0 0 0 1 32034.dat
+1 71 0 -220 -80 0 -1 0 0 0 -1 1 0 0 63869.dat
+1 4 -20 -220 -60 0 0 1 1 0 0 0 1 0 32054.dat
+1 4 -20 -220 -80 0 0 1 1 0 0 0 1 0 32054.dat
+1 71 0 -220 80 0 -1 0 0 0 -1 1 0 0 63869.dat
+1 4 -20 -220 60 0 0 1 1 0 0 0 1 0 32054.dat
+1 4 -20 -220 80 0 0 1 1 0 0 0 1 0 32054.dat
+0 STEP
+0 // First attachment motor | PDF 77-78 | layout rows 159-161 163
+0 // Stand the loose 11×5 frame upright. Insert a short black pin on each side, one hole below the top. On the numbered side, press the motor onto its pin with the red output up and the empty socket down. Leave the opposite pin free. Keep the motor unplugged.
+1 71 20 -160 0 0 1 0 0 0 1 1 0 0 64178.dat
+1 0 20 -240 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 -240 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 15 40 -250 -80 0 -1 0 0 0 1 -1 0 0 99455.dat
+0 STEP
+0 // First upright | PDF 78-80 | layout rows 162 164-167
+0 // Insert a short black pin in the top hole of a loose 13L upright. From the centre, press this pin into the second side hole of the same motor. Fit the round end of an axle pin into hole 9 from the top of the upright. Add the straight connector and the other axle pin from the opposite end.
+1 0 60 -240 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 60 -120 -40 -1 0 0 0 0 1 0 1 0 41239.dat
+1 1 60 -80 -30 0 0 -1 0 1 0 1 0 0 43093.dat
+1 1 60 -80 30 0 0 1 0 1 0 -1 0 0 43093.dat
+1 0 60 -80 0 1 0 0 0 1 0 0 0 1 32034.dat
+0 STEP
+0 // Second motor | PDF 81-84 | layout rows 168-174
+0 // Leave the second medium motor unplugged. Point the red output up and the socket down. Join the motor to the top hole of the second upright with a short pin. From the lettered side, press the motor onto the free frame pin and the upright onto the blue pin together. Fit two lower black pins on each side, pointing out.
+1 0 60 -240 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 60 -120 40 -1 0 0 0 0 1 0 1 0 41239.dat
+1 15 40 -250 80 0 -1 0 0 0 1 -1 0 0 99455.dat
+1 0 20 -60 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 60 -60 50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 20 -60 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 60 -60 -50 0 0 -1 0 1 0 1 0 0 2780.dat
+0 STEP
+0 // Touch unit | PDF 90-92 | layout rows 186-192
+0 // Connect the touch sensor now. Before closing the feet, pass the 3L axle and blue pin through the sensor. Fit a dark block on each side and point both axle pins up. Lift the unit into the frame from below, button forward.
+1 15 0 -80 0 0 0 -1 0 -1 0 -1 0 0 95648.dat
+1 71 0 -80 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 1 -20 -80 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 72 0 -80 -20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 20 -90 -20 0 0 1 1 0 0 0 1 0 43093.dat
+1 72 0 -80 20 0 -1 0 1 0 0 0 0 1 42003.dat
+1 1 20 -90 20 0 0 1 1 0 0 0 1 0 43093.dat
+0 STEP
+0 // Mount the front unit | PDF 85-86 | layout rows 175-177
+0 // Space the two black blocks one hole apart and feed the 7L axle through the feet and both blocks. Bring this whole assembly in from the front one hole higher than its final position. Lower it onto the black pin at the end of the spine. Keep the leads clear.
+1 0 60 20 -20 0 0 -1 0 1 0 1 0 0 32184.dat
+1 0 60 20 20 0 0 -1 0 1 0 1 0 0 32184.dat
+1 71 60 0 0 0 0 -1 0 1 0 1 0 0 44294.dat
+0 STEP
+0 // Locking axles | PDF 87-88 | layout rows 178-181
+0 // Insert two 5L axles from each outer side. Use the upper and lower holes in the motor brackets. Leave the middle holes empty. Pass each axle through both sides of its bracket into a straight black connector. Check that both red outputs still face up.
+1 71 0 -220 -60 0 0 -1 0 1 0 1 0 0 32073.dat
+1 71 0 -180 -60 0 0 -1 0 1 0 1 0 0 32073.dat
+1 71 0 -220 60 0 0 -1 0 1 0 1 0 0 32073.dat
+1 71 0 -180 60 0 0 -1 0 1 0 1 0 0 32073.dat
+0 STEP
+0 // Front corner pins | PDF 89 | layout rows 182-185
+0 // Add two blue pins at the inner end of each white corner. Leave one length above and below each corner.
+1 1 100 0 -100 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 100 0 -120 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 100 0 100 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 100 0 120 0 0 1 1 0 0 0 1 0 6558.dat
+0 STEP
+0 // Lower blocks | PDF 99-100 | layout rows 204-207
+0 // On the bench, insert a long pin from above into each dark block. Hold each block one hole outside its final position and bring it in from the front. Slide it inward onto the end of the 7L axle.
+1 72 80 0 -60 0 1 0 0 0 1 1 0 0 42003.dat
+1 72 80 0 60 0 1 0 0 0 1 1 0 0 42003.dat
+1 1 100 0 -60 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 100 0 60 0 0 1 1 0 0 0 1 0 6558.dat
+0 STEP
+0 // Upper bumper | PDF 93 | layout rows 193
+0 // Lower a 13L beam onto all six blue tips. The outer pin of each pair at the white corners must enter the end hole of the beam.
+1 71 100 -20 0 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Touch linkage | PDF 94-97 | layout rows 194-201
+0 // Build the linkage separately. Insert one red pin from inside the first black connector. Thread the 3L axle through the small grey block into the red bush. Slide the second red bush onto the axle before adding its connector. Point the grey eye down. Fit both blue axle pins and press the unit onto the 13L beam.
+1 0 100 -60 40 0 -1 0 0 0 -1 1 0 0 32013.dat
+1 4 100 -60 40 0 0 -1 0 1 0 1 0 0 32054.dat
+1 1 100 -30 40 0 0 -1 -1 0 0 0 1 0 43093.dat
+1 71 100 -60 0 0 0 -1 0 1 0 1 0 0 6536.dat
+1 71 100 -60 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 0 100 -60 -40 0 -1 0 0 0 -1 1 0 0 32013.dat
+1 4 100 -60 -40 0 0 1 0 1 0 -1 0 0 32054.dat
+1 1 100 -30 -40 0 0 -1 -1 0 0 0 1 0 43093.dat
+0 STEP
+0 // Guide beams | PDF 98 111 | layout rows 202-203
+0 // Leave both downward sockets empty. The plugs would obstruct the 5L beams. Hold each beam one hole outward and slide it in from the front above the wheel. Press inward. Count from the front. The red tip enters hole 1 and the two black pins enter holes 3 and 5.
+1 71 60 -60 -60 0 0 1 1 0 0 0 1 0 32316.dat
+1 71 60 -60 60 0 0 1 1 0 0 0 1 0 32316.dat
+0 STEP
+0 // Lower bumper | PDF 101 | layout rows 208
+0 // Lift the second 13L beam from below onto all six projecting blue ends. It must sit directly under the first beam.
+1 71 100 20 0 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // Centre block | PDF 102 | layout rows 209-211
+0 // Press the short pin up into the middle of the lower beam. Lift the dark block onto the pin, between the two hanging blocks. Thread the 3L axle through all three.
+1 72 80 40 0 0 1 0 0 0 1 1 0 0 42003.dat
+1 71 60 40 0 0 0 -1 0 1 0 1 0 0 4519.dat
+1 0 100 30 0 0 0 1 1 0 0 0 1 0 2780.dat
+0 STEP
+0 // Switch shaft | PDF 103-105 | layout rows 212-217
+0 // Slide the 4L axle through the grey eye into the red button. Fit the dark upright and both black 3L beams around the blue pins. Leave room for the switch to return.
+1 0 100 -40 0 1 0 0 0 1 0 0 0 1 3705.dat
+1 72 130 -20 0 1 0 0 0 1 0 0 0 1 42003.dat
+1 1 130 -20 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 130 0 0 0 0 -1 0 1 0 1 0 0 6558.dat
+1 0 130 -20 -20 -1 0 0 0 0 1 0 1 0 32523.dat
+1 0 130 -20 20 -1 0 0 0 0 1 0 1 0 32523.dat
+0 STEP
+0 // Front skids | PDF 106-109 | layout rows 218-223
+0 // Add two short black pins under each front corner. Fit the red 3L beams below them, keeping the outermost holes open.
+1 0 100 10 140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 100 10 160 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 100 20 160 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 100 10 -140 0 0 1 1 0 0 0 1 0 2780.dat
+1 0 100 10 -160 0 0 1 1 0 0 0 1 0 2780.dat
+1 4 100 20 -160 1 0 0 0 1 0 0 0 1 32523.dat
+0 STEP
+0 // Front wall rollers | PDF 110-111 | layout rows 224-229
+0 // Add the last two tan pins, dark pulleys and yellow half bushes. Check all four wall rollers, the caster and the switch travel. The optional yellow couplings are separate.
+1 19 100 30 -180 0 0 1 1 0 0 0 1 0 3749.dat
+1 19 100 30 180 0 0 1 1 0 0 0 1 0 3749.dat
+1 72 100 35 -180 1 0 0 0 0 -1 0 1 0 4185a.dat
+1 14 100 45 -180 1 0 0 0 0 -1 0 1 0 32123b.dat
+1 72 100 35 180 1 0 0 0 0 -1 0 1 0 4185a.dat
+1 14 100 45 180 1 0 0 0 0 -1 0 1 0 32123b.dat
