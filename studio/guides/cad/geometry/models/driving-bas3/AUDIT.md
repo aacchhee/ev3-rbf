@@ -6,6 +6,10 @@ Original PDF SHA-256 `fa9e60004398c8cfa2ab9c72e1069d5c58d6b85edc1c1ac02fc6de871b
 
 ## Build from loose parts
 
+Use [the 37 stages](BUILD.md) or render [the standalone manual](manual.qmd) with `quarto render manual.qmd`. Start from loose Home parts. The drawings omit the three leads. The photographs show the B/C and A routing. This build is a reconstruction under review.
+
+The [Home inventory](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47) includes the three red straight sleeves, both stop-axle sizes, yellow spacers, two black drive wheels and small grey rollers. Keep 5L plain axles separate from 4L and 8L stop axles. The two 5L shafts at the motor rails enter the outer halves of the red sleeves. The 3L axle seats in the inner halves and spans a one-stud gap. Leave two studs of each 5L axle outside its rail.
+
 The numbers count the cover as page 1. Start with two bare EV3 large motors and the loose beams, connectors and axles in the photos. No assembled base is required.
 
 1. [Pages 2–18](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=2). Pin the long bent black beam to the first motor above the red hub. Fit the grey cross axle and red sleeve. Add the dark wheel axle, its black outside support and the lower bent outrigger with a short outward-facing axle at the tip.
@@ -23,11 +27,16 @@ The numbers count the cover as page 1. Start with two bare EV3 large motors and 
 
 Check all fourteen blue 43093 pins. The cross ends seat in the outer bent beams, the red 6536 elbows on page 24, the red rear brackets on pages 55 and 62, and the tips of the black uprights on page 69. The round ends go through the receiving holes. The elbows face up to meet the long blue pins through the side beams on [page 26](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=26).
 
-The 128 placements show the fork in a single intermediate position. Check the paired red sleeves on page 44, rear wheel brackets on page 59, raised motor lugs on page 97 and yellow spacers on page 120. The fork angle, pointer orientation, shaft lengths concealed inside sleeves, engagement of the knob gears, and pins hidden behind the red pivots are estimates. The scene does not establish backlash or freedom of movement.
+The 128 placements include the fork at one illustrative intermediate angle. Check the paired red sleeves on page 44, rear wheel brackets on page 59, raised motor lugs on page 97 and yellow spacers on page 120. The fork angle, pointer orientation, engagement of the knob gears, and pins hidden behind the red pivots are estimates. The scene does not establish backlash or freedom of movement.
 
 ## Check the reconstruction
 
-Open [model.ldr](model.ldr) with an LDraw viewer and the official [parts library](https://library.ldraw.org/). To recreate the placement list, run `python -B assemble.py` in this folder with Python 3.11 or newer. [The generator](assemble.py) uses 20 LDraw units per stud. The drive axle midpoint is the origin, +Z points towards the fork and +Y points down. Each line beginning with 1 places one library part. The generator rejects duplicate placements and checks the rotation determinant.
+Open [model.ldr](model.ldr) with an LDraw viewer and the official [parts library](https://library.ldraw.org/). To recreate the placement list, run `python -B assemble.py` in this folder with Python 3.11 or newer. [The generator](assemble.py) uses 20 LDraw units per stud. The drive axle midpoint is the origin, +Z points towards the fork and +Y points down. Each line beginning with 1 places one library part. The generator checks rotations and duplicate placements. Run `python -B check_build.py` to compare the stages, counts and transverse shafts. To regenerate the plates from the pinned LDraw ZIP in a scratch directory, run the following from this folder.
+
+```sh
+python -B ../guides.py driving-bas3 --render SCRATCH --write
+python -B ../standalone.py driving-bas3 --parts SCRATCH --render
+```
 
 This is a photographic reconstruction by Brick Studio. It has been compared with the source in rendered views only. It has no physical assembly test or full interference analysis. Use the source photos for cable routing. Flexible cables, their plugs and internal mechanisms are omitted.
 

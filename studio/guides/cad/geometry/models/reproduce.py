@@ -9,6 +9,7 @@ from tempfile import TemporaryDirectory
 from guides import HERE, MODELS, stages
 
 COUNTS = {
+    "driving-bas3": (37, 128),
     "droidbot-jr": (13, 150),
     "nxt-driving-base": (9, 73),
     "simple-sugo": (10, 97),

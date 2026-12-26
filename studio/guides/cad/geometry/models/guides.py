@@ -10,6 +10,7 @@ from render import HERE, stages
 
 # Model name, original booklet, designer, camera for the completed assembly
 MODELS = {
+    "driving-bas3": ("Driving Bas3", "DrivingBas3.pdf", "Ahmad Sahar, Tomafuwi Productions", [-.82,-.55,1]),
     "droidbot-jr": ("DroidBot Jr", "DroidJR.pdf", "Sanjay Seshan & Arvind Seshan · PDF by Anderson Harayashiki Moreira", [1,-.6,.78]),
     "nxt-driving-base": ("NXT Driving Base", "NXTBase.pdf", "Muhannad Al-Khodari, roboticarena.net", [-.82,-.65,1]),
     "simple-sugo": ("Simple SuGo Bot", "EV3SuGo.pdf", "Phil Malone, GEARS", [-.81,-.68,1]),
@@ -68,7 +69,12 @@ def document(key):
         lines += [f"## {n} / {len(groups)}", "", *captions(text), inventory(additions), "",
                   f"![{name} · {n}]({file})", "", source, ""]
         rows = rows + additions
-        jobs.append([f"{key}/{file}", eye, rows, len(rows)-len(additions), 850])
+        # A detached module is illustrated from its first stage until mounting.
+        first = step.get("first", 1)
+        if type(first) is not int or not 1 <= first <= n:
+            raise ValueError((key, n, "invalid subassembly start"))
+        skip = sum(len(parts) for _, parts in groups[:first-1])
+        jobs.append([f"{key}/{file}", eye, rows[skip:], len(rows)-skip-len(additions), 850])
     lines += [f"© 2020 EV3Lessons.com · {by}. Brick Studio · LDraw reconstruction and new instructions · "
               f"[CC BY-NC-SA 4.0]({LICENCE}) · [Parts library](https://library.ldraw.org/)."]
     jobs.append([f"{key}/{stem}.png", final_eye, rows, 0, 1100])
