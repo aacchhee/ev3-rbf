@@ -33,4 +33,16 @@ picture:
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
-  models: [raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier, open-axle, twin-deck, through-shaft, open-differential, long-frame, open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge, ball-caster-rover, bevel-wing-bird, desert-walker, frame-clock, geared-mantis, geared-rim-rover, low-tower-crane, open-rocker, rocking-gorilla, rocking-ice-bird, sample-lab, short-reach, six-foot-crawler, snow-scout, three-axis-grabber, three-light-door, tidepool-crab, twin-ball-collector, twin-belt-collector, twin-roller-rover, volume-meter]
+  models: [ball-caster-rover, bevel-wing-bird, desert-walker, frame-clock, geared-mantis, geared-rim-rover, low-tower-crane, open-rocker, rocking-gorilla, rocking-ice-bird, sample-lab, short-reach, six-foot-crawler, snow-scout, three-axis-grabber, three-light-door, tidepool-crab, twin-ball-collector, twin-belt-collector, twin-roller-rover, volume-meter]
+repair:
+  colour: red
+  text: ["Our check found a part of this design that has to change. Wait for the next version before you build it.", "Kontrollen vår fant noe i konstruksjonen som må endres. Vent på neste versjon før du bygger.", "При проверке нашлась деталь конструкции, которую надо изменить. Подождите новую версию, прежде чем собирать.", "Bei der Prüfung fanden wir eine Stelle, die geändert werden muss. Warte mit dem Bauen auf die nächste Version."]
+  models: [raised-load-cart, compact-maze-rover, perimeter-chassis, relay-rover, long-frame, open-frame-drive]
+battery:
+  colour: red
+  text: ["This version does not fit an EV3 with the rechargeable battery. It fits only with the plain battery cover.", "Denne versjonen passer ikke med det oppladbare batteriet på EV3. Den passer bare med det vanlige batteridekselet.", "Эта версия не подходит к EV3 с аккумулятором, только с обычной крышкой для батареек.", "Diese Version passt nicht zum EV3 mit Akku, nur mit dem normalen Batteriedeckel."]
+  models: [three-arm, paddle-skiff, curve-gauge]
+small:
+  colour: red
+  text: ["We checked this design. A few texts or fastenings still need small fixes.", "Vi har kontrollert denne konstruksjonen. Noen tekster eller fester trenger fortsatt små rettelser.", "Мы проверили эту конструкцию. Осталось немного исправить тексты или крепления.", "Wir haben diese Konstruktion geprüft. Einige Texte oder Befestigungen brauchen noch kleine Korrekturen."]
+  models: [passive-scoop, upright-rover, three-finger-collector, twin-track-sled, locking-frame-carrier, open-axle, twin-deck, through-shaft, open-differential, open-bed, twin-trail]
