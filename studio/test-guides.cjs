@@ -3,7 +3,7 @@ const own=require('node:fs').readdirSync(require('node:path').join(__dirname,'gu
 
 // Colours come with words, and a report leaves nothing to type.
 async function checkReports(book) {
-  const words={green:/^Follows/,yellow:/^Our own version/,red:/^Not certain/};
+  const words={green:/^Follows/,yellow:/^Our own work/,red:/^Not certain/};
   for (const [colour,text] of Object.entries(words)) {
     await book.locator('#colour').selectOption(colour);
     const marks=await book.locator('#cards .mark').allTextContents();
