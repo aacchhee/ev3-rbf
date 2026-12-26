@@ -26,22 +26,10 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 .filters>*{flex:auto}
 #find{flex:3 1 18rem}
 .bar{margin:.75rem 0}
-#results{margin-block:.4rem}
-#results>div:first-child{display:flex;align-items:center;flex-wrap:wrap;gap:.15rem .9rem;flex:1 1 7rem}
-#count{color:#465574;font-size:.9rem;font-variant-numeric:tabular-nums}
-#downloadGuides{background:transparent;font-size:.9rem;padding-inline:.6rem}
-#local{height:1.15rem;width:1.15rem;vertical-align:middle}
 #access,#note{color:#475874}
-#cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:.8rem}
-#cards button{text-align:left;padding:1rem;border-radius:1rem;display:flex;flex-direction:column;gap:.5rem;box-shadow:0 2px 4px #18254406}
 .portrait{display:grid;place-items:center;width:100%;height:12.5rem;background:white;padding:.55rem;border-radius:.65rem;overflow:hidden}
 .portrait>img{display:block;width:100%;height:11.4rem;object-fit:contain}
 .portrait .cutout{max-width:calc(11.4rem * var(--ratio))}
-#cards .modelName{display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem .55rem;width:100%}
-#cards .modelName small{margin-left:auto;font-size:.9rem;font-variant-numeric:tabular-nums}
-#cards b{font-size:1.2rem;letter-spacing:-.02em;line-height:1.25}
-#cards button.guided{border-color:#9bcbc5;background:linear-gradient(120deg,#fff,#e8f8f3)}
-#cards button.guided:hover{border-color:#117364}
 #workshop{margin-top:1rem;padding:clamp(.7rem,3vw,1.4rem);background:#fff;border:1px solid #ccdbeb;border-radius:1rem}
 #chapters{display:flex;gap:.36rem;overflow-x:auto;margin-bottom:.8rem;padding:.25rem .22rem .38rem}
 #chapters button{flex:1 0 auto;font-weight:600;color:#364765;padding:.4rem .65rem;white-space:nowrap}
@@ -103,8 +91,6 @@ main{max-width:78rem;margin:auto;padding:1.15rem}
 }
 @media(max-width:360px){#drawings:has(>:nth-child(3)){grid-template-columns:1fr}}
 #cards small,#credit{color:#48597a}
-#cards .chip{margin-top:auto;padding:.2rem .55rem;border-radius:.45rem;background:#f0effc;color:#453b94;font-size:.86rem;font-weight:600}
-#cards .chip.ready{background:#cdf5ea;color:#125347}
 h1{font-size:1.8rem;letter-spacing:-.036em;margin:.6rem 0 .1rem}
 #detail{max-width:64rem;margin:auto}
 #guideNav{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .8rem;
@@ -285,15 +271,6 @@ h2{font-size:1.2rem;margin:0}
   background:linear-gradient(90deg,#5142be calc(100% * var(--done,0)),#e3e8f1 0)}
 
 /* Library: robots first, then plain rows for guides that live elsewhere. */
-#cards h2{grid-column:1/-1;margin:.5rem 0 0}
-#cards h2:not(:first-child){margin-top:1.6rem}
-#cards button.guided{background:white;border-color:#cbd4e3}
-#cards button:hover,#cards button.guided:hover{border-color:#5142be;background:white}
-#cards button{box-shadow:none}
-#cards .chip{align-self:flex-start}
-#cards .chip:not(.ready){background:none;color:#475874;padding:0;font-weight:500}
-#cards .linked{padding:.7rem .9rem;gap:.15rem;border-radius:.65rem}
-#cards .linked b{font-size:1.02rem}
 
 /* A step is one screen: the drawing leads, words and parts stay beside it. */
 #intro{flex-wrap:nowrap;gap:1rem}
@@ -366,8 +343,6 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 .mark[data-colour=green]::before{content:'✓';background:#1c7f55}
 .mark[data-colour=yellow]::before{content:'~';background:#f3c02c;color:#33270a}
 .mark[data-colour=red]::before{content:'?';background:#c43a31}
-#cards .mark{margin-top:auto}
-#cards .mark+.chip{margin-top:0}
 #sure{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin:.6rem 0;padding:.55rem .8rem;
   background:white;border:1px solid #d9dfee;border-radius:.85rem}
 #sure p{flex:1 1 22rem;margin:0}
@@ -443,3 +418,68 @@ html:not(.side) #drawings .lead{order:-1}
 #drawings .lead{position:relative;grid-template-rows:1fr}
 #drawings .lead>b{position:absolute;inset:.35rem .5rem auto;z-index:1}
 .side #drawings>.lead{align-self:start}
+
+/* The catalogue: kinds first, then one row of filters, then robots. */
+#kinds{display:flex;gap:.55rem}
+#kinds button{flex:1 1 auto;overflow-wrap:normal;display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;align-items:end;gap:0 .55rem;min-height:4.6rem;
+  padding:.45rem .7rem;border:2px solid transparent;border-radius:.9rem;background:white;text-align:left;line-height:1.2}
+#kinds img{grid-row:1/3;width:3.4rem;height:3.5rem;object-fit:contain;align-self:center;mix-blend-mode:multiply}
+#kinds span{font-weight:650;max-width:7.2rem}
+#kinds small{align-self:start;color:#48597a;font-variant-numeric:tabular-nums}
+#kinds button:not(:has(img)){flex:none;grid-template-columns:1fr;padding-inline:1rem}
+#kinds [aria-pressed=true]{border-color:#5142be;background:#f0effc;color:#3a2f94}
+#kinds .empty{opacity:.5}
+#results{flex-wrap:nowrap;margin:.7rem 0 .3rem}
+#results #find{flex:1 1 14rem}
+#results select{flex:0 1 11.5rem}
+#results select.on{border-color:#5142be;background:#f0effc;color:#3a2f94;font-weight:600}
+#results button{flex:none}
+#results #guideZoom{flex:none;width:8.6rem}
+#cards h2{display:flex;align-items:center;gap:.55rem;margin:1.3rem 0 .55rem;font-size:1.3rem;letter-spacing:-.02em}
+#cards h2 small{color:#48597a;font-size:1rem;font-weight:500}
+.showAll{margin-left:auto;border:0;background:none;color:#5142be;font-weight:600;font-size:1rem;letter-spacing:0;text-decoration:underline;text-underline-offset:.2em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(11.5rem,1fr));gap:.7rem;margin-top:.7rem}
+h2+.grid{margin-top:0}
+.grid>button{display:flex;flex-direction:column;gap:.15rem;padding:.55rem .7rem .65rem;border-radius:.9rem;text-align:left}
+.grid>button:hover{border-color:#5142be;background:white}
+.grid .portrait{height:9.6rem;padding:.2rem}
+.grid .portrait>img{height:9.2rem}
+.grid .portrait .cutout{max-width:calc(9.2rem * var(--ratio))}
+.grid .modelName{display:flex;align-items:flex-start;gap:.5rem;width:100%}
+.grid b{font-size:1.08rem;letter-spacing:-.015em;line-height:1.25}
+.grid .mark{margin-left:auto}
+.grid small{color:#48597a;font-size:.92rem}
+#others{margin-top:1.6rem}
+#others summary{display:inline-block;padding:.5rem .2rem;color:#3a4a69;font-weight:600;cursor:pointer}
+#others .grid{gap:.45rem}
+.linked .modelName{flex-direction:column;gap:0}
+.linked b{font-size:1rem}
+#downloadGuides{display:block;margin:1.6rem auto 0;background:transparent;font-size:.95rem}
+/* A shelf is one row: hide the cards that would start a second one. */
+@media(min-width:1240px){.short>:nth-child(n+7){display:none}}
+@media(max-width:1239.9px){.short{grid-template-columns:repeat(4,minmax(0,1fr))}.short>:nth-child(n+5){display:none}}
+@media(max-width:1020px){
+  #kinds{overflow-x:auto;scrollbar-width:none;padding-block:.2rem}
+  #kinds button{flex:0 0 auto;max-width:13rem}
+}
+@media(max-width:760px){
+  .short{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .short>:nth-child(n+4){display:none}
+  #results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}
+  #results #find{grid-column:1/-1}
+  #results #find:has(~#guideZoom){grid-column:1/3}
+  #results #guideZoom{order:-1;width:auto;grid-column:3;grid-row:1;margin:0}
+  #results #find{order:-2}
+  #results select{padding-inline:.5rem;text-overflow:ellipsis}
+  #clear{grid-column:1/-1;min-height:2.3rem;padding:.2rem;border:0;background:none;color:#5142be;text-decoration:underline}
+}
+@media(max-width:560px){
+  .grid,.short{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .short>:nth-child(n+3){display:none}
+  .grid .portrait{height:7.4rem}
+  .grid .portrait>img{height:7rem}
+  .grid .portrait .cutout{max-width:calc(7rem * var(--ratio))}
+  #kinds button{grid-template-columns:1fr;grid-template-rows:auto;justify-items:center;text-align:center;width:7.2rem;padding:.35rem .4rem .45rem;font-size:.92rem}
+  #kinds button:not(:has(img)){align-content:center;width:5.6rem;padding-inline:.4rem}
+  #kinds img{grid-row:auto;height:3.2rem}
+}

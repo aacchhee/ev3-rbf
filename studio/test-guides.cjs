@@ -3,14 +3,15 @@ const own=require('node:fs').readdirSync(require('node:path').join(__dirname,'gu
 const tracked=require('node:fs').readdirSync(require('node:path').join(__dirname,'guides/lessons/cad-tracked'));
 const stepDrawings=id=>tracked.filter(name=>name.startsWith(id+'-step-')).length;
 
+// The list shows one row of each kind, so tests open a robot with an event instead of a visible click.
 // Colours come with words, and a report leaves nothing to type.
 async function checkReports(book) {
   const words={green:/^Follows/,yellow:/^Our own work/,red:/^Not certain/};
   for (const [colour,text] of Object.entries(words)) {
     await book.locator('#colour').selectOption(colour);
-    const marks=await book.locator('#cards .mark').allTextContents();
+    const marks=await book.locator('#cards .mark').evaluateAll(all=>all.map(mark=>mark.getAttribute('aria-label')));
     assert.ok(marks.length && marks.every(mark=>text.test(mark)),colour);
-    assert.equal(await book.locator('#cards button').count(),marks.length);
+    assert.equal(await book.locator('#cards .grid>button').count(),marks.length);
   }
   await book.locator('#colour').selectOption('');
   assert.deepEqual(await book.locator('#kit option').evaluateAll(all=>all.map(option=>option.value)),['','core','home','two','more']);
@@ -20,7 +21,7 @@ async function checkReports(book) {
     assert.equal(await book.locator('#cards [data-id='+hidden+']').count(),0);
   }
   await book.locator('#kit').selectOption('');
-  await book.locator('[data-id=homi3]').click();
+  await book.locator('[data-id=homi3]').dispatchEvent('click');
   assert.equal(await book.locator('#mark').textContent(),"Follows the author's guide");
   assert.equal(await book.locator('#problem').isVisible(),false);
   // The first step names the set to have ready. Later steps leave the room to the drawing.
@@ -33,7 +34,7 @@ async function checkReports(book) {
   const link=async ()=>new URL(await book.locator('#reportOpen').getAttribute('href')).searchParams;
   for (const id of own) {
     const model=require('./guides/own/'+id+'/model.json'), steps=book.locator('#stepNumber');
-    await book.locator('[data-id="'+(model.variantOf || id)+'"]').click();
+    await book.locator('[data-id="'+(model.variantOf || id)+'"]').dispatchEvent('click');
     if (model.variantOf) {
       await book.locator('#variantsTab').click();
       await book.locator('[data-version="'+id+'"]').click();
@@ -78,7 +79,7 @@ async function checkReports(book) {
 }
 // Several actions become numbered lines in every language, and the words themselves stay the same.
 async function checkLines(book) {
-  await book.locator('[data-id=rac3r]').click();
+  await book.locator('[data-id=rac3r]').dispatchEvent('click');
   await book.locator('#stepNumber').selectOption('2');
   const step=book.locator('.step:visible');
   assert.equal(await step.locator('.numbered .line:visible').count(),10);
@@ -96,14 +97,26 @@ module.exports=async book=>{
   };
   const oldSize=book.viewportSize();
   await book.setViewportSize({width:390,height:820});
-  assert.equal(await book.locator('#cards .guided').count(),2);
+  // Kinds are the way in. One row of each stays in view until a kind or a filter is chosen.
+  const kinds=book.locator('#kinds button');
+  assert.equal(await kinds.count(),7);
+  const counts=(await book.locator('#kinds small').allTextContents()).map(Number);
+  assert.equal(counts[0],counts.slice(1).reduce((a,b)=>a+b));
+  assert.equal(await book.locator('#cards .grid.short').first().locator('>button:visible').count(),2);
+  await kinds.nth(1).click();
+  assert.equal(await book.locator('#cards .portrait:visible').count(),counts[1]);
+  await book.locator('#level').selectOption('easy');
+  assert.ok(await book.locator('#cards .portrait').count()<counts[1]);
+  assert.match(await book.locator('#cards .grid small').first().innerText(),/^Easy/);
+  await book.locator('#clear').click();
+  await kinds.first().click();
+  assert.equal(await book.locator('#others').getAttribute('open'),null);
   assert.ok(await book.locator('header #guideZoom').isVisible());
   assert.equal(await book.locator('#back').isVisible(),false);
   assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
   assert.equal(await portraits.count(),28+own.filter(id=>!require('./guides/own/'+id+'/model.json').variantOf).length);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
-  assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
   const pages=require('./guides/card-pages.json');
   const pictures=await portraits.evaluateAll(async pics=>Promise.all(pics.map(async img=>{
     img.loading='eager';
@@ -133,7 +146,7 @@ module.exports=async book=>{
   }
   // Exercise every introduction without loading any external lesson or motor code.
   const published=await book.locator('#cards').evaluate(cards=>{
-    const ids=[...cards.querySelectorAll('button')].map(b=>b.dataset.id);
+    const ids=[...cards.querySelectorAll('.grid>button')].map(b=>b.dataset.id);
     const saved=locale;
     for (const id of ids) {
       for (locale=0;locale<4;locale++) {
@@ -156,7 +169,7 @@ module.exports=async book=>{
   const publicIds=[...new Set(inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own.filter(id=>!require('./guides/own/'+id+'/model.json').variantOf)))];
   assert.deepEqual(published.sort(),publicIds.sort());
   for (const id of ['enterprise','discovery']) {
-    await book.locator('[data-id='+id+']').click();
+    await book.locator('[data-id='+id+']').dispatchEvent('click');
     assert.equal(await book.locator('#reader').isVisible(),false);
     assert.equal(await book.locator('.course:visible .chapter:visible').count(),1);
     const tabs=book.locator('#chapters button');
@@ -233,7 +246,7 @@ module.exports=async book=>{
   await checkLines(book);
   assert.equal(await book.locator('#guideContent .course').count(),202+own.filter(id=>require('./guides/own/'+id+'/model.json').variantOf).length-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
-    await book.locator('[data-id="'+id+'"]').click();
+    await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
     assert.equal(await book.locator('#workshop').isVisible(),false);
     assert.match(await book.locator('#link').getAttribute('href'),/^https:\/\//);
     await book.locator('#list').click();
@@ -245,7 +258,7 @@ module.exports=async book=>{
     const shown=await book.locator('#guide-'+id+' .step:not([data-page="0"])').evaluateAll(rows=>rows.map(row=>Number(row.dataset.page)));
     assert.deepEqual(shown,Array.from({length:pages-from+1},(_,i)=>i+from).filter(page=>!skipped.includes(page)),id);
   }
-  await book.locator('[data-id=droidbot-jr]').click();
+  await book.locator('[data-id=droidbot-jr]').dispatchEvent('click');
   await checkCredit();
   assert.equal(await book.locator('#plateSource').isVisible(),false);
   assert.equal(await book.locator('#stepNumber option').count(),64);
@@ -258,7 +271,7 @@ module.exports=async book=>{
   assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-reference-05\.png$/);
   await droidbotPlate.evaluate(img=>img.decode());
   await book.locator('#list').click();
-  await book.locator('[data-id=robot-arm]').click();
+  await book.locator('[data-id=robot-arm]').dispatchEvent('click');
   assert.equal(await book.locator('#stepNumber option').count(),29);
   await book.locator('#stepNumber').selectOption('19');
   assert.match(await book.locator('.step:visible').innerText(),/Seat their flat faces together/);
@@ -268,7 +281,7 @@ module.exports=async book=>{
   await book.locator('#list').click();
   const shared=[];
   for (const id of ['wytch3','track3r']) {
-    await book.locator('[data-id="'+id+'"]').click();
+    await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
     const steps=book.locator('#stepNumber');
     const group=book.locator('#guide-'+id+' .step[data-plate]');
     const positions=await group.evaluateAll(rows=>rows.map(s=>[
@@ -314,7 +327,7 @@ module.exports=async book=>{
     await book.locator('#list').click();
   }
   for (const [id,n,file,size] of [['wytch3',80,'wytch3-80',1280],['droidbot-2',138,'droidbot-2',1440]]) {
-    await book.locator('[data-id="'+id+'"]').click();
+    await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
     await checkCredit();
     const index=await book.locator('#guide-'+id+' .step').evaluateAll(
       (steps,number)=>steps.findIndex(step=>Number(step.dataset.page)===number),n);
@@ -336,7 +349,7 @@ module.exports=async book=>{
     await book.locator('#list').click();
   }
   for(const [id,{pages}] of Object.entries(require('./guides/cad/pages.json'))){
-    await book.locator('[data-id="'+id+'"]').click();
+    await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
     await checkCredit();
     for(const n of pages){
       const index=await book.locator('#guide-'+id+' .step').evaluateAll(
@@ -362,7 +375,7 @@ module.exports=async book=>{
   }
   for (const [id,[,,folder,views]] of Object.entries(require('./guides/cad/models.json'))) {
     if (!folder) continue;
-    await book.locator('[data-id="'+id+'"]').click();
+    await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
     await checkCredit();
     assert.match(await book.locator('#description').getAttribute('href'),/RobotDesigns.html#panel/);
     const path=require('./guides/cad/order.json')[id]?.map(r=>r[0])||[];
@@ -438,12 +451,12 @@ module.exports=async book=>{
   const sources=JSON.parse(require('node:fs').readFileSync('dist/editor/sources.json','utf8'));
   assert.equal(Object.hasOwn(sources,'fll-554'),false);
   await book.locator('#find').fill('Easy Bot');
-  await book.locator('[data-id=fll-263]').click();
+  await book.locator('[data-id=fll-263]').dispatchEvent('click');
   assert.equal(await book.locator('#workshop').isVisible(),true);
   assert.match(await book.locator('#link').getAttribute('href'),/materials\/263-/);
   await book.locator('#list').click();
   await book.locator('#find').fill('enterprise');
-  await book.locator('[data-id=enterprise]').click();
+  await book.locator('[data-id=enterprise]').dispatchEvent('click');
   await book.locator('#chapters button').nth(2).click();
   await book.locator('#seePage').click();
   assert.equal(await book.locator('#page').inputValue(),'6');

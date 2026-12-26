@@ -164,12 +164,30 @@ module.exports = function stage(dist) {
   const illustrated=items.flatMap(item=>[item.id,...item.profiles.flatMap(p=>p.guide||[])]).filter(id=>
     pieces[id] || supplements[id]?.pages || supplements[id]?.cover || supplements[id]?.own);
   assert.deepEqual(Object.keys(status).sort(),illustrated.sort(),'Give each illustrated guide a colour');
+  // The catalogue: a kind for every robot, and how much work each guide is.
+  const kinds=yaml.parse(get('lessons/kinds.yml')), levels={}, kindOf={};
+  for (const [kind,{name,cover,robots}] of Object.entries(kinds)) {
+    assert.ok(translated(name) && supplements[cover]?.own,kind);
+    for (const id of robots) {
+      assert.ok(!kindOf[id],'Two kinds for '+id);
+      kindOf[id]=kind;
+    }
+    delete kinds[kind].robots;
+  }
+  for (const {id} of items) assert.ok(kindOf[id],'Give '+id+' a kind');
+  for (const id of illustrated) {
+    const guide=html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1];
+    const steps=guide.match(/class="step"/g).length;
+    // A page with several drawings is several steps' work.
+    const drawings=Object.values(crops[id]||{}).reduce((n,page)=>n+page.boxes.length-1,0);
+    levels[id]=require('./levels.cjs')({id,own:own[id],pieces:pieces[id],steps,pages:steps+drawings});
+  }
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(illustrated.map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

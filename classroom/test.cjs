@@ -303,12 +303,12 @@ async function checkFirstMobileConnection(browser,root) {
         return [document.getElementById('find').getBoundingClientRect().top,zoom.height,
           zoom.right<=document.documentElement.clientWidth,row.getBoundingClientRect().height];
       });
-      assert.ok(layout[0]<24 && layout[1]<=48 && layout[2] && layout[3]<(width<480?98:82),JSON.stringify({width,layout}));
+      assert.ok(layout[0]<(width<480?170:120) && layout[1]<=48 && layout[2] && layout[3]<(width<480?110:82),JSON.stringify({width,layout}));
     }
     await page.setViewportSize({width:1204,height:700});
     await book.locator('#more').click();
     assert.equal(await book.locator('#scale').textContent(),'125%');
-    await book.locator('[data-id=enterprise]').click();
+    await book.locator('[data-id=enterprise]').dispatchEvent('click');
     assert.equal(await book.locator('header #guideZoom').isVisible(),true);
     await book.locator('#scale').click();
     assert.equal(await book.locator('#scale').textContent(),'100%');
@@ -386,13 +386,13 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#list').click();
     await page.setViewportSize({width:390,height:820});
     assert.ok(await book.locator('#results #guideZoom').isVisible());
-    await book.locator('[data-id=sk3tchbot]').click();
+    await book.locator('[data-id=sk3tchbot]').dispatchEvent('click');
     assert.equal(await book.locator('#portrait img').count(),0);
     assert.match(await book.locator('#summary').innerText(),/dials/);
     await book.locator('#ideasTab').click();
     assert.equal(await book.locator('#ideas li').count(),3);
     await book.locator('#list').click();
-    await book.locator('[data-id=enterprise]').click();
+    await book.locator('[data-id=enterprise]').dispatchEvent('click');
     await book.locator('#variantsTab').click();
     await book.locator('[data-version=enterprise-dual]').click();
     assert.match(await book.locator('#ports').textContent(),/Color.*Color/);
@@ -418,7 +418,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#downloadGuides').filter({hasText:'Could not save all pictures'}).waitFor();
     await page.waitForFunction(async file=>!!(await caches.match(file)),root+'editor/'+guideFiles[1]);
     missingPicture=null;
-    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('[data-id="simple-sugo"]').dispatchEvent('click');
     await book.locator('#savePictures').click();
     await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
     edition++;
@@ -431,7 +431,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#list').click();
     await book.locator('#downloadGuides').click();
     await book.locator('#downloadGuides').filter({hasText:'Guides ready offline'}).waitFor({timeout:60000});
-    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('[data-id="simple-sugo"]').dispatchEvent('click');
     await book.locator('.sheetPreview img').evaluate(img=>img.decode());
     await book.locator('#savePictures').click();
     await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
@@ -450,14 +450,14 @@ async function checkFirstMobileConnection(browser,root) {
     await page.locator('.nav-link').filter({hasText:'Build guides'}).click();
     // The one offline download includes shared builds, individual frames and parts.
     for(const id of ['track3r','wytch3']) {
-      await book.locator('[data-id="'+id+'"]').click();
+      await book.locator('[data-id="'+id+'"]').dispatchEvent('click');
       await book.locator('#stepNumber').selectOption('22');
       const shared=book.locator('#drawings .plate');
       assert.match(await shared.getAttribute('src'),/assemblies\/track3r-23\.png$/);
       await shared.evaluate(img=>img.decode());
       await book.locator('#list').click();
     }
-    await book.locator('[data-id="triple-torque"]').click();
+    await book.locator('[data-id="triple-torque"]').dispatchEvent('click');
     await book.locator('#stepNumber').selectOption('27');
     assert.match(await book.locator('#drawings .plate').getAttribute('src'),/triple-torque-s19\.10\.png$/);
     await book.locator('#drawings .plate').evaluate(i=>i.decode());
@@ -471,13 +471,13 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('header #lang').selectOption('en');
     await book.locator('html[lang="en"]').waitFor();
     await book.locator('#list').click();
-    await book.locator('[data-id="simple-sugo"]').click();
+    await book.locator('[data-id="simple-sugo"]').dispatchEvent('click');
     await book.locator('#seePage').click();
     await book.locator('#page').fill('12');
     await book.locator('#page').press('Tab');
     await book.locator('#picture').evaluate(img=>img.decode());
     await book.locator('#list').click();
-    await book.locator('[data-id=discovery]').click();
+    await book.locator('[data-id=discovery]').dispatchEvent('click');
     await book.locator('#chapters button').last().click();
     const image=book.locator('.drawing[data-kind=build] img');
     await image.evaluate(img=>img.decode());

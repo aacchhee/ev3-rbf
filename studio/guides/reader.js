@@ -87,8 +87,9 @@ const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(
 const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover || !!supplements[key]?.own;
 // The surest guides come first.
 const colourOf=id=>reasons[status[id]]?.colour;
-const pictureRank=id=>4*['red','yellow','green'].indexOf(colourOf(id))+(sheets.has(id)?2:Number(bundled.has(id)||!!supplements[id]?.cover));
-const catalogue = items.slice().sort((a,b)=>pictureRank(b.id)-pictureRank(a.id));
+// The surest guides come first, and among them the easiest.
+const catalogue = items.slice().sort((a,b)=>['red','yellow','green'].indexOf(colourOf(b.id))-['red','yellow','green'].indexOf(colourOf(a.id))
+  || (levels[a.id]?.work||0)-(levels[b.id]?.work||0));
 const progress = new Map();
 // Captions and quantity labels stay as text even when a drawing is enlarged.
 function art(src,alt='') {
@@ -589,60 +590,130 @@ function cataloguePicture(id) {
   }
   return wrapper;
 }
+let kind='';
+// As many as fit one row of a wide window. The style sheet hides what a narrower one has no room for.
+const PREVIEW=6;
+const filters=['kit','level','colour'].map(el);
+// One card: the robot, how hard it is and which set it takes. The mark says how sure we are of the guide.
+function card(item,fitting) {
+  const profile=item.profiles[0], ready=hasPictures(item.id);
+  const button=node('button','');
+  button.dataset.id=item.id;
+  const title=node('span','');
+  title.className='modelName';
+  title.append(node('b',profileName(profile)));
+  if (ready) {
+    const shown=fitting?.guide || item.id, colour=colourOf(shown);
+    button.append(cataloguePicture(shown),title);
+    if (colour) {
+      const mark=node('span','');
+      mark.className='mark';
+      mark.dataset.colour=colour;
+      mark.title=t(colour);
+      mark.setAttribute('role','img');
+      mark.setAttribute('aria-label',t(colour));
+      title.append(mark);
+    }
+    const set=(fitting ? sets[fitting.id] : sets[item.id])?.map(set=>t('short-'+set)).join(' / ');
+    button.append(node('small',[levels[shown] && t('level-'+levels[shown].level),set].filter(Boolean).join(' · ')));
+  } else {
+    button.classList.add('linked');
+    title.append(node('small',item.author));
+    button.append(title);
+  }
+  button.onclick=()=>{
+    selected=item;
+    // With a set chosen, open the version that set can build.
+    version=(fitting || profile).id;
+    options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
+    view(true);
+    selectTab(el('buildTab'));
+    el('portrait').replaceChildren(...(ready ? [cataloguePicture(item.id)] : []));
+    show();
+    el('title').focus();
+    scrollTo(0,0);
+  };
+  return button;
+}
 function drawCards() {
-  const term = el('find').value.toLowerCase().trim().split(/\s+/);
-  const cards = [], links = [];
+  const term=el('find').value.toLowerCase().trim().split(/\s+/), searching=!!term[0];
+  const [set,level,colour]=filters.map(select=>select.value);
+  const found=Object.fromEntries(Object.keys(kinds).map(id=>[id,{cards:[],links:[]}]));
   for (const item of catalogue) {
-    const profile = item.profiles[0];
-    if (el('group').value && item.group !== el('group').value) continue;
-    if (el('colour').value && colourOf(item.id) !== el('colour').value) continue;
-    const fitting=item.profiles.find(p=>sets[p.id]?.includes(el('kit').value));
-    if (el('kit').value && !fitting) continue;
-    if (el('local').checked && !hasPictures(item.id)) continue;
-    const words = [item.group,item.author,...item.profiles.flatMap(p=>
+    const ready=hasPictures(item.id);
+    // A version counts when it passes every filter on its own.
+    const fitting=item.profiles.find(p=>(!set || sets[p.id]?.includes(set)) &&
+      (!level || levels[p.guide || item.id]?.level===level) && (!colour || colourOf(p.guide || item.id)===colour));
+    if (!fitting) continue;
+    const words=[item.group,item.author,introductions[item.id].summary[locale],introductions[item.id].summary[0],kinds[kindOf[item.id]].name[locale],...item.profiles.flatMap(p=>
       [p.name,profileName(p),...(variants[p.id]?.name || []),p.id,p.lesson,p.kit,...Object.values(p.ports).map(t)])].join(' ').toLowerCase();
     if (!term.every(w=>words.includes(w))) continue;
-    const button = document.createElement('button');
-    const ready = hasPictures(item.id);
-    const course = sheets.has(item.id);
-    const chipLabel = supplements[item.id]?.sourceOnly ? 'sourceOnly' :
-      ready ? (course || sequences[item.id] || supplements[item.id]?.own ? 'guided' : 'pages') : item.kind;
-    const chip = node('span',t(chipLabel));
-    chip.className='chip'+(ready?' ready':'');
-    if (course) button.classList.add('guided');
-    if (ready) button.append(cataloguePicture(item.id));
-    const title=node('span','');
-    title.className='modelName';
-    title.append(node('b',profileName(profile)),node('small',profile.kit+(item.id.startsWith('fll-') ? ' · #'+item.id.slice(4) : '')));
-    if (colourOf(item.id)) {
-      const mark=node('span',t(colourOf(item.id)));
-      mark.className='mark';
-      mark.dataset.colour=colourOf(item.id);
-      button.append(title,mark);
-    } else button.append(title,chip);
-    button.dataset.id = item.id;
-    button.onclick = () => {
-      selected = item;
-      // With a set chosen, open the version that set can build.
-      version = (fitting || profile).id;
-      options('module',[[item.id,t('base')],...Object.keys(item.modules||{}).map(k=>[item.id+'/'+k,t(k)])]);
-      view(true);
-      selectTab(el('buildTab'));
-      if (button.querySelector('.portrait')) el('portrait').replaceChildren(cataloguePicture(item.id));
-      show();
-      el('title').focus();
-      scrollTo(0,0);
-    };
-    if (ready) cards.push(button);
-    else {
-      button.classList.add('linked');
-      links.push(button);
-    }
+    found[kindOf[item.id]][ready ? 'cards' : 'links'].push([item,set || level || colour ? fitting : undefined]);
   }
+  const all=Object.values(found).flatMap(({cards})=>cards), narrowed=searching || filters.some(select=>select.value);
   el('cards').querySelectorAll('img').forEach(img=>URL.revokeObjectURL(img.src));
-  const group = (key,rows)=>rows.length ? [node('h2',t(key)+' · '+rows.length),...rows] : [];
-  el('cards').replaceChildren(...group('withPictures',cards),...group('elsewhere',links));
-  el('count').textContent = cards.length+links.length+' / '+items.length;
+  // The kinds are the way in. Each button says how many robots are left with these filters.
+  el('kinds').replaceChildren(...['',...Object.keys(kinds)].map(id=>{
+    const button=node('button',''), count=id ? found[id].cards.length : all.length;
+    button.dataset.kind=id;
+    button.setAttribute('aria-pressed',String(id===kind));
+    if (id) {
+      const picture=node('img','');
+      picture.alt='';
+      picture.src='illustrations/own/'+kinds[id].cover+'/cover.webp';
+      button.append(picture);
+    }
+    button.append(node('span',id ? kinds[id].name[locale] : t('allKinds')),node('small',String(count)));
+    button.classList.toggle('empty',!count);
+    button.onclick=()=>{
+      kind=id;
+      drawCards();
+      el('kinds').querySelector('[data-kind="'+id+'"]').focus({preventScroll:true});
+    };
+    return button;
+  }));
+  const rows=[];
+  const heading=(text,count)=>{
+    const h=node('h2',text+' ');
+    h.append(node('small',String(count)));
+    return h;
+  };
+  for (const [id,{cards}] of Object.entries(found)) {
+    if (!cards.length || kind && kind!==id) continue;
+    // Without a kind or a filter, every kind shows its first row.
+    const short=!kind && !narrowed && cards.length>PREVIEW;
+    const h=heading(kinds[id].name[locale],cards.length);
+    if (!kind) rows.push(h);
+    if (short) {
+      const more=node('button',t('showAll'));
+      more.className='showAll';
+      more.setAttribute('aria-label',t('showAll')+' · '+kinds[id].name[locale]);
+      more.onclick=()=>{
+        kind=id;
+        drawCards();
+        scrollTo(0,0);
+      };
+      h.append(more);
+    }
+    const grid=node('div','');
+    grid.className='grid'+(short ? ' short' : '');
+    grid.append(...cards.map(([item,fitting])=>card(item,fitting)));
+    rows.push(grid);
+  }
+  const links=Object.entries(found).filter(([id])=>!kind || kind===id).flatMap(([,{links}])=>links);
+  if (!rows.length) rows.push(node('p',t('none')));
+  // Robots with a guide elsewhere stay out of the way, below everything we have pictures for.
+  if (links.length) {
+    const more=node('details',''), grid=node('div','');
+    more.id='others';
+    more.open=searching;
+    more.append(node('summary',t('others')+' · '+links.length),grid);
+    grid.className='grid';
+    grid.append(...links.map(([item])=>card(item)));
+    rows.push(more);
+  }
+  el('cards').replaceChildren(...rows);
+  el('clear').hidden=!narrowed;
 }
 const tabs=['buildTab','ideasTab','variantsTab'].map(el);
 function selectTab(active) {
@@ -843,7 +914,7 @@ function translate() {
   for (const span of document.querySelectorAll('#guideContent span[lang]')) span.hidden=span.lang!==id;
   document.title = 'Brick Studio · '+t('heading');
   zoom(scale);
-  for (const id of ['heading','only','link','wiring','note','credits']) el(id).textContent=t(id);
+  for (const id of ['heading','link','wiring','note','credits']) el(id).textContent=t(id);
   for (const id of ['back','list']) el(id).textContent='← '+t(id);
   for (const id of ['prev','next','focus','overview']) {
     el(id).title=t(id);
@@ -859,14 +930,16 @@ function translate() {
   el('jump').setAttribute('aria-label',t('page'));
   el('lens').querySelector('p').textContent=t('lens');
   el('lens').querySelector('div').setAttribute('aria-label',t('magnify'));
-  for (const id of ['find','group','kit','less','more','page','module']) el(id).setAttribute('aria-label',t(id));
+  for (const id of ['find','level','kit','less','more','page','module']) el(id).setAttribute('aria-label',t(id));
   el('find').placeholder=t('find');
+  el('clear').textContent=t('clear');
+  el('kinds').setAttribute('aria-label',t('allKinds'));
   el('lang').setAttribute('aria-label',t('language'));
   updateResourceButton();
-  options('group',[['',t('group')],...Array.from(new Set(items.map(item=>item.group)),group=>[group,group])],el('group').value);
+  options('level',[['',t('level')],...['easy','medium','hard'].map(level=>[level,t('level-'+level)])],el('level').value);
   options('kit',[['',t('kit')],...['core','home','two','more'].map(set=>[set,t('set-'+set)])],el('kit').value);
   el('colour').setAttribute('aria-label',t('colours'));
-  options('colour',[['',t('colours')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
+  options('colour',[['',t('checked')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
   drawCards();
   if (selected) {
     const reading=!el('reader').hidden && courses.has(section);
@@ -1005,7 +1078,20 @@ el('picture').onclick=event=>{
   const box=el('picture').getBoundingClientRect();
   detailAt((event.clientX-box.left)/box.width,(event.clientY-box.top)/box.height);
 };
-el('find').oninput=el('kit').onchange=el('colour').onchange=el('group').onchange=el('local').onchange=drawCards;
+el('find').oninput=drawCards;
+for (const select of filters) select.onchange=()=>{
+  select.classList.toggle('on',!!select.value);
+  drawCards();
+};
+el('clear').onclick=()=>{
+  el('find').value='';
+  for (const select of filters) {
+    select.value='';
+    select.classList.remove('on');
+  }
+  drawCards();
+  el('find').focus();
+};
 el('module').onchange=show;
 el('lang').onchange=()=>{
   locale=el('lang').selectedIndex;
@@ -1028,7 +1114,6 @@ zoom(args.get('zoom'));
 if (typeof includedPages !== 'undefined') {
   const sections=new Map(Object.entries(includedPages).map(([key,count])=>[key,Array(count)]));
   book={sections,keys:new Set([...sections.keys()].map(k=>k.split('/')[0]))};
-  el('local').checked=true;
 }
 translate();
 // A link such as ?view=guides&robot=simple-sugo-standard opens one robot, or one version of it.
@@ -1036,7 +1121,7 @@ let wanted;
 try { wanted=new URLSearchParams(parent.location.search).get('robot'); } catch {}
 const linked=wanted && items.find(item=>item.profiles.some(p=>p.id===wanted));
 if (linked) {
-  el('cards').querySelector('[data-id="'+linked.id+'"]').click();
+  card(linked).click();
   version=wanted;
   show();
 }

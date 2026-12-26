@@ -6,18 +6,16 @@
 </header>
 <main>
 <section id="library">
-  <div class="filters">
+  <div id="kinds" role="group"></div>
+  <div class="filters" id="results">
     <input id="find" type="search">
     <select id="kit"></select>
-    <select id="group"></select>
+    <select id="level"></select>
     <select id="colour"></select>
+    <button id="clear" type="button" hidden></button>
   </div>
-  <div class="bar" id="results">
-    <div><label><input type="checkbox" id="local"> <span id="only"></span></label>
-      <output id="count"></output>
-      <button id="downloadGuides" type="button" aria-live="polite" hidden></button></div>
-  </div>
-  <div id="cards"></div>
+  <div id="cards" aria-live="polite"></div>
+  <button id="downloadGuides" type="button" aria-live="polite" hidden></button>
 </section>
 <section id="detail" hidden>
   <nav id="guideNav" aria-labelledby="title">
