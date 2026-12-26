@@ -1,239 +1,417 @@
-# GRIPP3R · Mission 4
+# GRIPP3R · Tracked gripper
 
-Start with loose parts from 31313. Follow the 27 stages in order. New parts are in colour, previous parts are pale. The parts list uses LDraw IDs. Scroll to each linked LEGO drawing to check the hole numbers, hidden joints and wiring.
+This 31313 variant replaces the original triangle tracks and gears with a TRACK3R base, one fixed jaw and one driven roller arm. The rear IR sensor uses input 4. Leave the touch sensor out.
 
-**Static reconstruction.** Read the [source record and limitations](AUDIT.md) before building. This pose has no physical fit test. Cables and decals are omitted.
+Start with loose pieces from one 31313 set. Fit each dark part to the pale assembly. A single belt is one piece.
 
-![Assembled GRIPP3R](overview.png)
+159 physical pieces · [LDraw](model.ldr) · [Guide](guide.qmd) · [Checks](AUDIT.md)
 
-[Front](front.png) · [Back](back.png) · [Side](side.png) · [LDraw](model.ldr)
+[LEGO GRIPP3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf) · [LEGO TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [31313, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
 
-## Claw drive
+TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Adapted chassis and new mechanism by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/documentation/licenses-and-legal/legal-information).
+
+![Overview](overview.png)
+
+[Front](front.png) · [Rear](back.png) · [Side](side.png)
+
+## Tracked base
 
 ### 1
 
-Put the red axle block in the long frame. Pin the medium motor between the rails and fit its small bevel gear. Keep the yellow half bush outside the tan gear.
+Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.
 
-[LEGO pp. 4-6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=4) · 1 × grey `64178` · 1 × white `99455` · 1 × red `6536` · 1 × red `32184` · 1 × red `32034` · 2 × grey `4519` · 1 × tan `6589` · 1 × yellow `32123b` · 2 × blue `43093` · 4 × black `2780`
+2 × 64179 · 1 × 48989 · 8 × 2780
 
-![Put the red axle block in the long frame. Pin the medium motor between the rails and fit its small bevel gear. Keep the yellow half bush outside the tan gear.](steps/gripp3r-01.png)
+![Loose parts](parts/01.png)
+
+![Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.](steps/gripp3r-01.png)
 
 ### 2
 
-Stack the grey gears on the first two shafts. Centre the last gear between two red bushes on the long axle. Check the inferred spacing on page 8. The 9L axle should protrude equally on both sides.
+Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.
 
-[LEGO pp. 7-8](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=7) · 2 × grey `32073` · 2 × grey `32270` · 4 × red `3713` · 3 × grey `18575` · 1 × grey `60485`
+2 × 64178 · 4 × 48989
 
-![Stack the grey gears on the first two shafts. Centre the last gear between two red bushes on the long axle. Check the inferred spacing on page 8. The 9L axle should protrude equally on both sides.](steps/gripp3r-02.png)
+![Loose parts](parts/02.png)
+
+![Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.](steps/gripp3r-02.png)
 
 ### 3
 
-Close the box with a second frame. Pin three short spacers in the corners. Stand a small frame on each side with its long edges vertical. Turn the shaft gently. Both black knob gears must turn with it.
+Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.
 
-[LEGO pp. 9-11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=9) · 1 × grey `64178` · 1 × grey `4519` · 1 × red `32184` · 1 × red `6536` · 3 × black `32316` · 6 × black `2780` · 2 × grey `64179` · 2 × black `32072`
+1 × 95658 · 2 × 32054 · 4 × 2780
 
-![Close the box with a second frame. Pin three short spacers in the corners. Stand a small frame on each side with its long edges vertical. Turn the shaft gently. Both black knob gears must turn with it.](steps/gripp3r-03.png)
+![Loose parts](parts/03.png)
+
+Seat the red pins before adding the EV3. The four black pins point up.
+
+![Detail](details/03-1.png)
+
+![Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.](steps/gripp3r-03.png)
 
 ### 4
 
-Join the long grey axles in the red sleeve. Space four upright brackets along the bar. Fit the rubber tyre to the pulley and attach the bar below the claw. Check the pulley clears the sleeve and spins freely.
+Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.
 
-[LEGO pp. 12-15](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=12) · 1 × red `32034` · 2 × grey `44294` · 3 × red `3713` · 4 × red `42003` · 4 × black `2780` · 1 × dark grey `87083` · 1 × grey `4185a` · 1 × rubber black `2815` · 1 × yellow `32123b` · 1 × red `41678` · 2 × black `32523` · 2 × blue `6558`
+2 × 32054 · 1 × 95658 · 1 × 95646
 
-![Join the long grey axles in the red sleeve. Space four upright brackets along the bar. Fit the rubber tyre to the pulley and attach the bar below the claw. Check the pulley clears the sleeve and spins freely.](steps/gripp3r-04.png)
+![Loose parts](parts/04.png)
+
+View from the second motor side with the motor removed.
+
+![Detail](details/04-1.png)
+
+![Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.](steps/gripp3r-04.png)
+
+## First track
 
 ### 5
 
-Pin the 15-hole crossbar above the frames. Fit the roller between two long bent beams. Pin the shorter bent beam on top. Insert the 3L axle from below and the 5.5L stop axle from above through the knob gear. Look down the pivot. The three jaw layers should line up.
+Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.
 
-[LEGO pp. 15-18](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=15) · 1 × black `32278` · 2 × blue `6558` · 2 × black `2780` · 1 × black `32271` · 2 × black `32009` · 2 × grey `48989` · 2 × grey `4519` · 1 × grey `42610` · 1 × rubber black `50951` · 1 × dark grey `59426` · 1 × black `32072`
+1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523
 
-![Pin the 15-hole crossbar above the frames. Fit the roller between two long bent beams. Pin the shorter bent beam on top. Insert the 3L axle from below and the 5.5L stop axle from above through the knob gear. Look down the pivot. The three jaw layers should line up.](steps/gripp3r-05.png)
+![Loose parts](parts/05.png)
+
+Place the blue pin four holes from the rear end.
+
+![Detail](details/05-1.png)
+
+![Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.](steps/gripp3r-05.png)
 
 ### 6
 
-Mirror the three layers and roller. Fit the second pivot, put one bent lever on each pivot and connect the motor to A. Check the estimated gear engagement. Both rollers should approach the centre together.
+Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.
 
-[LEGO pp. 19-23](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=19) · 1 × black `32271` · 2 × black `32009` · 2 × grey `48989` · 2 × grey `4519` · 1 × grey `42610` · 1 × rubber black `50951` · 1 × dark grey `59426` · 1 × black `32072` · 2 × black `32140`
+2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695
 
-![Mirror the three layers and roller. Fit the second pivot, put one bent lever on each pivot and connect the motor to A. Check the estimated gear engagement. Both rollers should approach the centre together.](steps/gripp3r-06.png)
+![Loose parts](parts/06.png)
 
-## Triangular tracks
+![Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.](steps/gripp3r-06.png)
 
 ### 7
 
-Pin two 13-hole rails along the first large motor. Slide the stop axles through hub and rear rail. Centre both rims between yellow half bushes. Sight along the rims. Their outside faces must line up.
+Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.
 
-[LEGO pp. 26-28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=26) · 1 × white `95658` · 1 × grey `32073` · 1 × red `42003` · 2 × black `41239` · 4 × black `2780` · 2 × blue `6558` · 2 × dark grey `55013` · 4 × yellow `32123b` · 2 × black `56145`
+1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713
 
-![Pin two 13-hole rails along the first large motor. Slide the stop axles through hub and rear rail. Centre both rims between yellow half bushes. Sight along the rims. Their outside faces must line up.](steps/gripp3r-07.png)
+![Loose parts](parts/07.png)
+
+Red bush between the two gears.
+
+![Detail](details/07-1.png)
+
+![Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.](steps/gripp3r-07.png)
 
 ### 8
 
-Build the raised gear pair between two L-beams. Stretch a track around the two rims and both gears. Pin the unit alongside the claw drive. The belt should form a triangle. Check for rubbing at the top gear pair.
+Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.
 
-[LEGO pp. 29-32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=29) · 1 × dark grey `87083` · 2 × black `32526` · 2 × black `32316` · 2 × grey `32498` · 2 × blue `6558` · 1 × grey `32138` · 1 × rubber track (53992)
+1 × 32073 · 1 × 32123b · 1 × 56145
 
-![Build the raised gear pair between two L-beams. Stretch a track around the two rims and both gears. Pin the unit alongside the claw drive. The belt should form a triangle. Check for rubbing at the top gear pair.](steps/gripp3r-08.png)
+![Loose parts](parts/08.png)
+
+![Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.](steps/gripp3r-08.png)
 
 ### 9
 
-Mirror the second motor and rails. Point the red hub outwards and fit both axle stops on the inside. Check both yellow bushes are outside the rims.
+Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.
 
-[LEGO pp. 33-35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=33) · 1 × white `95658` · 1 × grey `32073` · 1 × red `42003` · 2 × black `41239` · 4 × black `2780` · 2 × blue `6558` · 2 × dark grey `55013` · 4 × yellow `32123b` · 2 × black `56145`
+1 × 41239 · 1 × 2780 · 1 × 53992
 
-![Mirror the second motor and rails. Point the red hub outwards and fit both axle stops on the inside. Check both yellow bushes are outside the rims.](steps/gripp3r-09.png)
+![Loose parts](parts/09.png)
+
+The black pin and two long axle ends face the body.
+
+![Detail](details/09-1.png)
+
+![Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.](steps/gripp3r-09.png)
+
+## Second track
 
 ### 10
 
-Pin the other two gears above their rail. Seat the second belt over both rims and gears, then join this side to the claw frame. Set both tracks down. Their lower runs should lie flat.
+Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.
 
-[LEGO pp. 36-39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=36) · 1 × dark grey `87083` · 2 × black `32526` · 2 × black `32316` · 2 × grey `32498` · 2 × blue `6558` · 1 × grey `32138` · 1 × rubber track (53992)
+1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523
 
-![Pin the other two gears above their rail. Seat the second belt over both rims and gears, then join this side to the claw frame. Set both tracks down. Their lower runs should lie flat.](steps/gripp3r-10.png)
+![Loose parts](parts/10.png)
 
-## EV3 cradle
+Mirror the three pins.
+
+![Detail](details/10-1.png)
+
+![Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.](steps/gripp3r-10.png)
 
 ### 11
 
-Bridge the underside with two 15-hole beams. Turn the robot up and fit the red sockets and pairs of short beams over the motors. Check the underside beams clear the floor.
+Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.
 
-[LEGO pp. 40-43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=40) · 2 × black `32278` · 16 × black `2780` · 2 × black `32316` · 2 × red `32184` · 2 × blue `43093` · 2 × black `32523` · 2 × blue `6558`
+2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695
 
-![Bridge the underside with two 15-hole beams. Turn the robot up and fit the red sockets and pairs of short beams over the motors. Check the underside beams clear the floor.](steps/gripp3r-11.png)
+![Loose parts](parts/11.png)
+
+![Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.](steps/gripp3r-11.png)
 
 ### 12
 
-Pin a short spacer to each bent side rail. Slide in both tan 3L studded axles and fit a red stop pin at each rear pivot. Leave the red pin heads accessible from outside.
+Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.
 
-[LEGO pp. 44-48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=44) · 2 × black `32523` · 2 × black `32271` · 2 × tan `6587` · 2 × black `6628` · 4 × black `2780` · 2 × red `32054` · 2 × blue `43093` · 2 × red `6536`
+1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713
 
-![Pin a short spacer to each bent side rail. Slide in both tan 3L studded axles and fit a red stop pin at each rear pivot. Leave the red pin heads accessible from outside.](steps/gripp3r-12.png)
+![Loose parts](parts/12.png)
+
+Secure the stack of three spacers.
+
+![Detail](details/12-1.png)
+
+![Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.](steps/gripp3r-12.png)
 
 ### 13
 
-Secure both rear L-brackets with tan 3L axles and red pins. Fit both black links. Tilt the EV3 with its screen towards the rear. Connect A to the claw and B and C to the drives with 25 cm leads. The tilt is estimated. Both links must seat without pulling on the leads.
+Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.
 
-[LEGO pp. 49-52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=49) · 1 × white `95646` · 2 × black `32526` · 2 × black `32523` · 4 × blue `6558` · 2 × tan `6587` · 2 × red `32054` · 2 × black `32293` · 2 × black `6628`
+1 × 32073 · 1 × 32123b · 1 × 56145
 
-![Secure both rear L-brackets with tan 3L axles and red pins. Fit both black links. Tilt the EV3 with its screen towards the rear. Connect A to the claw and B and C to the drives with 25 cm leads. The tilt is estimated. Both links must seat without pulling on the leads.](steps/gripp3r-13.png)
+![Loose parts](parts/13.png)
 
-## Practice load
+![Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.](steps/gripp3r-13.png)
 
 ### 14
 
-Join the two feet around a T-beam. Thread two black 6L axles across the base and two vertically through the top blocks. Stand two tall red beams over the feet and brace them at the top. Stand the feet on a table. The red rails should be parallel.
+Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.
 
-[LEGO pp. 53-55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=53) · 1 × black `60484` · 3 × tan `32556` · 2 × black `32524` · 2 × red `32525` · 2 × blue `6558` · 4 × black `3706` · 4 × red `32184`
+1 × 41239 · 1 × 2780 · 1 × 53992
 
-![Join the two feet around a T-beam. Thread two black 6L axles across the base and two vertically through the top blocks. Stand two tall red beams over the feet and brace them at the top. Stand the feet on a table. The red rails should be parallel.](steps/gripp3r-14.png)
+![Loose parts](parts/14.png)
+
+Turn this face toward the second motor.
+
+![Detail](details/14-1.png)
+
+![Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.](steps/gripp3r-14.png)
+
+## Front motor
 
 ### 15
 
-Stack four large tyres around the red beams. Lock the gear and thin beam on top. Keep the tower separate. Check that the top gear sits flat on the last tyre.
+Push one red stop pin through each upper motor lug. Leave the short bush ends outside.
 
-[LEGO pp. 56-57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=56) · 4 × rubber black `44309` · 1 × grey `32498` · 1 × grey `6632`
+2 × 32054
 
-![Stack four large tyres around the red beams. Lock the gear and thin beam on top. Keep the tower separate. Check that the top gear sits flat on the last tyre.](steps/gripp3r-15.png)
+![Loose parts](parts/15.png)
 
-## Shoulders and chest
+Insert the red pins from the outside.
+
+![Detail](details/15-1.png)
+
+![Push one red stop pin through each upper motor lug. Leave the short bush ends outside.](steps/gripp3r-15.png)
 
 ### 16
 
-Join two bent rails with grey and red crosspieces. Pin the first shoulder to the brick and pass the 8L stop axle through the upper socket and grey sleeve. Check the axle passes through both supports without spreading them.
+Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.
 
-[LEGO pp. 60-63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=60) · 2 × black `32271` · 2 × black `2780` · 1 × grey `4519` · 1 × blue `6558` · 1 × grey `48989` · 1 × red `32291` · 1 × red `41678` · 2 × red `32062` · 1 × red `32054` · 1 × dark grey `55013` · 1 × red `42003` · 1 × grey `62462` · 1 × grey `32039`
+1 × 99455 · 1 × 32073 · 4 × 43093 · 2 × 32034 · 2 × 2780
 
-![Join two bent rails with grey and red crosspieces. Pin the first shoulder to the brick and pass the 8L stop axle through the upper socket and grey sleeve. Check the axle passes through both supports without spreading them.](steps/gripp3r-16.png)
+![Loose parts](parts/16.png)
+
+Fit the short blue axle pins into the side holes first.
+
+![Detail](details/16-1.png)
+
+![Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.](steps/gripp3r-16.png)
 
 ### 17
 
-Face the infrared sensor forward. Stack short black beams under it, then join it to the first shoulder with the red sleeve. The sensor cable socket should face the EV3.
+Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.
 
-[LEGO pp. 64-68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=64) · 1 × white `95654` · 4 × black `32523` · 2 × red `59443` · 2 × blue `6558` · 2 × grey `4519` · 1 × grey `32073` · 2 × black `60483`
+2 × 32034 · 2 × 2780 · 2 × 43093
 
-![Face the infrared sensor forward. Stack short black beams under it, then join it to the first shoulder with the red sleeve. The sensor cable socket should face the EV3.](steps/gripp3r-17.png)
+![Loose parts](parts/17.png)
+
+Keep the black pins accessible for the two locks.
+
+![Detail](details/17-1.png)
+
+![Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.](steps/gripp3r-17.png)
 
 ### 18
 
-Mirror the second shoulder. Pin the long rear crossbar across the brick and route the infrared lead to input 4. Count seven holes from the middle towards each shoulder.
+Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.
 
-[LEGO pp. 69-74](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=69) · 2 × black `32271` · 4 × black `2780` · 1 × grey `4519` · 1 × blue `6558` · 1 × grey `48989` · 1 × red `32291` · 1 × red `41678` · 2 × red `32062` · 1 × red `32054` · 1 × dark grey `55013` · 1 × red `42003` · 1 × grey `62462` · 1 × grey `32039` · 1 × black `32278`
+1 × 44294 · 2 × 3713 · 2 × 59443
 
-![Mirror the second shoulder. Pin the long rear crossbar across the brick and route the infrared lead to input 4. Count seven holes from the middle towards each shoulder.](steps/gripp3r-18.png)
+![Loose parts](parts/18.png)
+
+Leave room in each joiner for a 3L axle.
+
+![Detail](details/18-1.png)
+
+![Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.](steps/gripp3r-18.png)
 
 ### 19
 
-Pin a short white panel over the first pair of bent beams. Fit two red teeth and tilt the panel inward under the sensor. Check the angle on page 78. Leave the sensor face clear.
+Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.
 
-[LEGO pp. 75-78](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=75) · 2 × black `32348` · 1 × white `64683` · 1 × grey `32138` · 1 × red `42003` · 1 × red `32184` · 2 × red `32062` · 1 × grey `4519` · 1 × red `32054` · 1 × blue `43093` · 1 × black `2780` · 1 × black `60483` · 2 × red `41669`
+2 × 4519 · 2 × 32348 · 2 × 2780 · 2 × 41669
 
-![Pin a short white panel over the first pair of bent beams. Fit two red teeth and tilt the panel inward under the sensor. Check the angle on page 78. Leave the sensor face clear.](steps/gripp3r-19.png)
+![Loose parts](parts/19.png)
+
+Insert the two black pins at the bends.
+
+![Detail](details/19-1.png)
+
+![Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.](steps/gripp3r-19.png)
 
 ### 20
 
-Reverse the bracket and panel for the other side. The two red edges meet below the sensor. Compare the panel tips from the front. Both should be level.
+Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.
 
-[LEGO pp. 79-82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=79) · 2 × black `32348` · 1 × white `64391` · 1 × grey `32138` · 1 × red `42003` · 1 × red `32184` · 2 × red `32062` · 1 × grey `4519` · 1 × red `32054` · 1 × blue `43093` · 1 × black `2780` · 1 × black `60483` · 2 × red `41669`
+2 × 32348 · 2 × 43093
 
-![Reverse the bracket and panel for the other side. The two red edges meet below the sensor. Compare the panel tips from the front. Both should be level.](steps/gripp3r-20.png)
+![Loose parts](parts/20.png)
+
+Join the bent beams in pairs before fitting them to the motors.
+
+![Detail](details/20-1.png)
+
+![Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.](steps/gripp3r-20.png)
 
 ### 21
 
-Join the two long white breastplates around a bent centre beam. Add the red teeth. Put one black cam on each side of the centre beam. Clip white covers over the shoulder axles. Pass both red 2L axles through the cams and beam.
+Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A.
 
-[LEGO pp. 83-87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=83) · 1 × black `32009` · 1 × white `64393` · 2 × blue `6558` · 2 × black `2780` · 2 × blue `43093` · 2 × red `41669` · 2 × red `32062` · 2 × black `6575a` · 1 × white `61070` · 1 × white `64681` · 1 × white `61071`
+2 × 6587 · 2 × 3713
 
-![Join the two long white breastplates around a bent centre beam. Add the red teeth. Put one black cam on each side of the centre beam. Clip white covers over the shoulder axles. Pass both red 2L axles through the cams and beam.](steps/gripp3r-21.png)
+![Loose parts](parts/21.png)
 
-## Arm links
+Prepare two identical axles.
+
+![Detail](details/21-1.png)
+
+![Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A.](steps/gripp3r-21.png)
+
+## Rear sensor
 
 ### 22
 
-Line the first forearm with a long white panel. Enclose the grey connector between the upper rails. Seat the elbow axle and join shoulder and wrist. The elbow angle is estimated. Check both axle holes against the inset on page 95 before pressing in.
+Build the rear sensor fork. Insert the grey axle at the long tip and place the two blue pins before adding the second side.
 
-[LEGO pp. 88-95](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=88) · 2 × black `32009` · 3 × blue `6558` · 1 × black `32524` · 1 × black `40490` · 3 × grey `4519` · 2 × grey `48989` · 2 × red `42003` · 1 × red `32192` · 6 × blue `43093` · 1 × white `64681` · 2 × black `2780` · 2 × white `41669` · 2 × black `32271` · 2 × grey `87082` · 2 × red `32013` · 1 × red `32062` · 1 × red `32054`
+1 × 32140 · 1 × 4519 · 2 × 6558
 
-![Line the first forearm with a long white panel. Enclose the grey connector between the upper rails. Seat the elbow axle and join shoulder and wrist. The elbow angle is estimated. Check both axle holes against the inset on page 95 before pressing in.](steps/gripp3r-22.png)
+![Loose parts](parts/22.png)
+
+![Build the rear sensor fork. Insert the grey axle at the long tip and place the two blue pins before adding the second side.](steps/gripp3r-22.png)
 
 ### 23
 
-Build the opposite arm with the other long panel. Insert both pivots from outside and keep the links clear of the track. Look down both wrists. Neither arm should press on a track.
+Face the sensor backward and close the fork. Fit the second grey axle through the two red blocks. Seat both stop pins and connect the sensor to input 4.
 
-[LEGO pp. 96-103](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=96) · 2 × black `32009` · 3 × blue `6558` · 1 × black `32524` · 1 × black `40490` · 3 × grey `4519` · 2 × grey `48989` · 2 × red `42003` · 1 × red `32192` · 6 × blue `43093` · 1 × white `64393` · 2 × black `2780` · 2 × white `41669` · 2 × black `32271` · 2 × grey `87082` · 2 × red `32013` · 1 × red `32062` · 1 × red `32054`
+1 × 74695 · 1 × 95654 · 1 × 32140 · 1 × 32073 · 2 × 42003 · 2 × 32054
 
-![Build the opposite arm with the other long panel. Insert both pivots from outside and keep the links clear of the track. Look down both wrists. Neither arm should press on a track.](steps/gripp3r-23.png)
+![Loose parts](parts/23.png)
+
+Press the rear fork onto both red mounts.
+
+![Detail](details/23-1.png)
+
+![Face the sensor backward and close the fork. Fit the second grey axle through the two red blocks. Seat both stop pins and connect the sensor to input 4.](steps/gripp3r-23.png)
+
+## Motor face
 
 ### 24
 
-Add a red angled connector and two blue axle pins to each long outer cover. Fit the short white shoulder plates above them. Check clearance between the outer covers and elbows.
+Press a black 2L beam over each pair of exposed pins on the red motor mounts.
 
-[LEGO pp. 104-107](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=104) · 1 × white `64393` · 1 × white `64391` · 2 × red `32192` · 4 × blue `43093` · 1 × white `64681` · 1 × white `64683`
+2 × 74695
 
-![Add a red angled connector and two blue axle pins to each long outer cover. Fit the short white shoulder plates above them. Check clearance between the outer covers and elbows.](steps/gripp3r-24.png)
+![Loose parts](parts/24.png)
 
-## Crest and touch switch
+![Press a black 2L beam over each pair of exposed pins on the red motor mounts.](steps/gripp3r-24.png)
 
 ### 25
 
-Build the helmet from two L-shaped sides, red blocks and four small white blades. Pin a short white cover to each side. Check the inferred visor position. Both tapered tips should point forward above the sensor.
+Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.
 
-[LEGO pp. 108-111](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=108) · 1 × grey `4519` · 1 × red `32184` · 1 × red `32014` · 4 × black `32140` · 11 × black `2780` · 2 × blue `6558` · 1 × white `64391` · 4 × white `98347` · 1 × white `64683`
+2 × 2780 · 1 × 40490
 
-![Build the helmet from two L-shaped sides, red blocks and four small white blades. Pin a short white cover to each side. Check the inferred visor position. Both tapered tips should point forward above the sensor.](steps/gripp3r-25.png)
+![Loose parts](parts/25.png)
+
+Align the two pins with the side holes in A.
+
+![Detail](details/25-1.png)
+
+![Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.](steps/gripp3r-25.png)
+
+## Fixed and moving jaws
 
 ### 26
 
-Fit the red sockets to a seven-hole bar. Fan four blades upwards, attach the bar to the helmet and insert the last pair sideways. Fit it above the sensor. Check the crest from above. The two side blades must clear the shoulders.
+Fit the short leg of the L across holes 7 to 9 of the bar. Pin both ends. Secure the straight 7L jaw in the second and fourth holes down.
 
-[LEGO pp. 112-116](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=112) · 1 × black `32524` · 3 × blue `6558` · 2 × black `2780` · 4 × red `6536` · 6 × red `98568p02` · 1 × grey `42610`
+1 × 32526 · 4 × 2780 · 1 × 32524
 
-![Fit the red sockets to a seven-hole bar. Fan four blades upwards, attach the bar to the helmet and insert the last pair sideways. Fit it above the sensor. Check the crest from above. The two side blades must clear the shoulders.](steps/gripp3r-26.png)
+![Loose parts](parts/26.png)
+
+Pin the L before covering the corner.
+
+![Detail](details/26-1.png)
+
+![Fit the short leg of the L across holes 7 to 9 of the bar. Pin both ends. Secure the straight 7L jaw in the second and fourth holes down.](steps/gripp3r-26.png)
 
 ### 27
 
-Fit two L-beams to the touch sensor. Add the grey crosspieces and red bushes. Place it underneath, button towards the claw. Connect input 1 and set the beacon beside the load. Check the estimated height. The button and fittings must clear the floor.
+Hold the other 7L arm horizontal. Lock the red crank behind it with the short red axle in hole 3. Push the 5L through hole 1, crank and bar into A. Fit the red bush.
 
-[LEGO pp. 119-122](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_GRIPP3R.pdf#page=119) · 1 × white `95648` · 1 × grey `32073` · 2 × black `32140` · 2 × grey `48989` · 2 × red `3713` · 4 × black `2780` · 1 × white `72156`
+1 × 32184 · 1 × 32524 · 1 × 32062 · 1 × 32073 · 1 × 3713
 
-![Fit two L-beams to the touch sensor. Add the grey crosspieces and red bushes. Place it underneath, button towards the claw. Connect input 1 and set the beacon beside the load. Check the estimated height. The button and fittings must clear the floor.](steps/gripp3r-27.png)
+![Loose parts](parts/27.png)
+
+Both cross holes take an axle.
+
+![Detail](details/27-1.png)
+
+![Hold the other 7L arm horizontal. Lock the red crank behind it with the short red axle in hole 3. Push the 5L through hole 1, crank and bar into A. Fit the red bush.](steps/gripp3r-27.png)
+
+### 28
+
+Start the fixed roller with a yellow half bush behind the beam. Pass a 5L axle through the last hole. Fit the red bush, leave a half-pitch gap, then add yellow, rim with tyre, yellow.
+
+1 × 32073 · 3 × 32123b · 1 × 3713 · 1 × 42610 · 1 × 50951
+
+![Loose parts](parts/28.png)
+
+Rear half bush first.
+
+![Detail](details/28-1.png)
+
+![Start the fixed roller with a yellow half bush behind the beam. Pass a 5L axle through the last hole. Fit the red bush, leave a half-pitch gap, then add yellow, rim with tyre, yellow.](steps/gripp3r-28.png)
+
+### 29
+
+Repeat on the moving arm. Measure three holes from the beam centre to the tyre centre along each axle. Check both yellow end stops.
+
+1 × 32073 · 3 × 32123b · 1 × 3713 · 1 × 42610 · 1 × 50951
+
+![Loose parts](parts/29.png)
+
+The rim sits between two yellow stops.
+
+![Detail](details/29-1.png)
+
+![Repeat on the moving arm. Measure three holes from the beam centre to the tyre centre along each axle. Check both yellow end stops.](steps/gripp3r-29.png)
+
+### 30
+
+Stack two large loose tyres flat in front. Wire the large motors to B and C. Centre the upper tyre between the rollers at the same depth as the small rims.
+
+2 × 44309
+
+![Loose parts](parts/30.png)
+
+![Stack two large loose tyres flat in front. Wire the large motors to B and C. Centre the upper tyre between the rollers at the same depth as the small rims.](steps/gripp3r-30.png)
+
+Starting with the moving arm horizontal, turn it down toward the stack. Nominal contact is about 57° from open. Stop at first contact. Reverse to release the upper tyre. Keep the stack on the table.
+
+Checked in CAD. The stock mission program uses different gearing. Grip force and belt tension have no physical test.
