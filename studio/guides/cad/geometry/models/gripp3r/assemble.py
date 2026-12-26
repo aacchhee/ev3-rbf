@@ -16,6 +16,10 @@ def build(angle=90):
                   'В этой версии 31313 вместо треугольных гусениц и передачи используются шасси TRACK3R, неподвижная губка и рычаг с роликом от мотора. Задний ИК-датчик подключается ко входу 4. Датчик касания не нужен.|'
                   'Diese Variante aus 31313 verwendet ein TRACK3R-Fahrgestell, eine feste Backe und einen angetriebenen Rollenarm anstelle der Dreiecksketten und des Getriebes. Der hintere IR-Sensor liegt an Eingang 4. Der Tastsensor bleibt übrig.')
     b.test = [
+        ('From the staged position shown, slide the tyre stack about 58 mm toward the robot until the upper tyre is at roller depth. Its centre sits about 3 mm toward the fixed jaw from the robot centreline.|'
+         'Skyv dekkstabelen omtrent 58 mm mot roboten fra den viste startstillingen til det øverste dekket er på høyde med rullene i kjøreretningen. Sentrum av dekket ligger omtrent 3 mm mot den faste kjeven fra robotens midtlinje.|'
+         'Из показанного исходного положения сдвиньте стопку примерно на 58 мм к роботу, до уровня роликов по продольной оси. Центр верхней шины смещён на 3 мм от оси робота к неподвижной губке.|'
+         'Schiebe den Reifenstapel etwa 58 mm aus der gezeigten Ausgangslage zum Roboter, bis der obere Reifen auf Rollentiefe liegt. Seine Mitte liegt etwa 3 mm von der Mittelachse zur festen Backe.'),
         ('Starting with the moving arm horizontal, turn it down toward the stack. Nominal contact is about 57° from open. Stop at first contact. Reverse to release the upper tyre. Keep the stack on the table.|'
          'Start med den bevegelige armen vannrett og drei den ned mot stabelen. Beregnet kontakt er omtrent 57° fra åpen stilling. Stopp straks rullene berører dekket. Drei tilbake for å slippe det øverste dekket. La stabelen stå på bordet.|'
          'От горизонтального положения поверните рычаг вниз к стопке. Расчётный угол касания около 57°. Остановитесь при первом касании. Поверните обратно и отпустите верхнюю шину. Оставьте стопку на столе.|'

@@ -196,7 +196,7 @@ Turn this face toward the second motor.
 
 ### 15
 
-Push one red stop pin through each upper motor lug. Leave the short bush ends outside.
+Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.
 
 2 × 32054
 
@@ -206,7 +206,7 @@ Insert the red pins from the outside.
 
 ![Detail](details/15-1.png)
 
-![Push one red stop pin through each upper motor lug. Leave the short bush ends outside.](steps/gripp3r-15.png)
+![Start a red stop pin from outside each upper motor lug. Leave each pin partly withdrawn until the front motor is in place.](steps/gripp3r-15.png)
 
 ### 16
 
@@ -266,7 +266,7 @@ Insert the two black pins at the bends.
 
 ### 20
 
-Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.
+Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.
 
 2 × 32348 · 2 × 43093
 
@@ -276,7 +276,7 @@ Join the bent beams in pairs before fitting them to the motors.
 
 ![Detail](details/20-1.png)
 
-![Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.](steps/gripp3r-20.png)
+![Connect the outer bent braces with blue axle pins. With the red stops partly withdrawn, lower the motor between the tracks with its output forward. Align the brace holes and press the two red stops in from outside.](steps/gripp3r-20.png)
 
 ### 21
 
@@ -411,6 +411,8 @@ Stack two large loose tyres flat in front. Wire the large motors to B and C. Cen
 ![Loose parts](parts/30.png)
 
 ![Stack two large loose tyres flat in front. Wire the large motors to B and C. Centre the upper tyre between the rollers at the same depth as the small rims.](steps/gripp3r-30.png)
+
+From the staged position shown, slide the tyre stack about 58 mm toward the robot until the upper tyre is at roller depth. Its centre sits about 3 mm toward the fixed jaw from the robot centreline.
 
 Starting with the moving arm horizontal, turn it down toward the stack. Nominal contact is about 57° from open. Stop at first contact. Reverse to release the upper tyre. Keep the stack on the table.
 
