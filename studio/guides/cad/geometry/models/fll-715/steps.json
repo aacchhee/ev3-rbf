@@ -77,10 +77,10 @@
       -1
     ],
     "text": [
-      "Slide the long ends of the bent legs onto the axles. Fit one at each front corner and two around each rear block. All six short ends point down.",
-      "Skyv de lange endene av de bøyde bena på akslene. Fest ett i hvert fremre hjørne og to rundt hver bakre kloss. Alle seks korte ender peker ned.",
-      "Наденьте длинные концы изогнутых ног на оси. Спереди установите по одной ноге, сзади по две вокруг каждого блока. Все шесть коротких концов направлены вниз.",
-      "Schiebe die langen Enden der gebogenen Beine auf die Achsen. Setze vorn je eins und hinten je zwei um die Blöcke. Alle sechs kurzen Enden zeigen nach unten."
+      "Slide one bent leg onto each red axle. At each rear block fit only the forward leg on the grey axle. Keep the other leg loose. Point all short ends down.",
+      "Tre ett bøyd bein på hver rød aksel. På hver bakre grå aksel setter du bare på det fremste beinet. La det andre ligge løst. Vend alle korte ender ned.",
+      "Наденьте на каждую красную ось по изогнутой ноге. На задних серых осях установите только передние ноги каждой пары. Вторые пока отложите. Направьте короткие концы вниз.",
+      "Stecke auf jede rote Achse ein Winkelbein. Setze an jedem hinteren Block nur das vordere Bein auf die graue Achse. Lass das zweite Bein lose. Alle kurzen Enden zeigen nach unten."
     ],
     "source": "Independent design · Three-axis grabber · ev3-rbf contributors",
     "detail_eye": [
@@ -114,10 +114,10 @@
       -0.9
     ],
     "text": [
-      "Pin a 9L extension behind each front leg and between each rear pair. Align its top two holes with the two round leg holes. Check all four tips on a level surface.",
-      "Fest en 9L bak hvert fremre ben og mellom hvert bakre par. Rett de to øverste hullene inn mot de to runde hullene i benet. Sjekk alle fire endene på et plant underlag.",
-      "Добавьте балку 9L позади каждой передней ноги и между задними парами. Совместите два верхних отверстия с круглыми отверстиями ног. Проверьте четыре опоры на ровной поверхности.",
-      "Stifte je einen 9L-Träger hinter die vorderen Beine und zwischen die hinteren Paare. Richte die beiden oberen Löcher an den runden Beinlöchern aus. Prüfe alle vier Spitzen auf ebener Fläche."
+      "Pin a 9L behind each front leg. Centre two blue pins in the top two holes of each rear 9L. Press them into the first leg. Slide the second leg over the pins and grey axle together. Level all four feet.",
+      "Fest en 9L bak hvert forbein. Sentrer to blå pinner i de to øverste hullene på hver bakre 9L. Trykk dem inn i første bein. Tre det andre beinet over pinnene og den grå akselen samtidig. Still alle fire føtter plant.",
+      "Закрепите по балке 9L за каждой передней ногой. Вставьте по два синих штифта в два верхних отверстия каждой задней балки 9L по центру. Прижмите к первой ноге. Наденьте вторую сразу на штифты и серую ось. Выровняйте четыре стопы.",
+      "Befestige je eine 9L-Strebe hinter den Vorderbeinen. Zentriere zwei blaue Stifte in den oberen beiden Löchern jeder hinteren 9L-Strebe. Drücke sie ins erste Bein. Setze das zweite gleichzeitig auf Stifte und graue Achse. Richte die vier Füße eben aus."
     ],
     "source": "Independent design · Three-axis grabber · ev3-rbf contributors",
     "detail_eye": [
@@ -646,10 +646,10 @@
       1
     ],
     "text": [
-      "Stand both long links on the hub pins. Fit red tips inside the links, pointing forward and then down. Keep them clear of the motor casing.",
-      "Sett begge lange bjelker på navpinnene. Fest røde spisser innenfor bjelkene, først frem og så ned. Hold dem unna motorhuset.",
-      "Поставьте длинные балки на штифты ступицы. Изнутри присоедините красные концы вперёд и вниз. Оставьте зазор до корпуса мотора.",
-      "Stelle beide langen Streben auf die Nabenstifte. Setze innen rote Spitzen nach vorn und dann nach unten an. Halte Abstand zum Motorgehäuse."
+      "Lay out the two long links beside the hub. Leave them loose. Turn the red tips forward and down. Put one black pin in each red elbow pointing out.",
+      "Legg de to lange stagene løst ved navet. Vend de røde spissene frem og ned. Sett en svart pinne utover i hver røde vinkel.",
+      "Положите обе длинные тяги рядом со ступицей, пока не закрепляя. Разверните красные концы вперёд и вниз. Вставьте в угол каждой красной детали по чёрному штифту наружу.",
+      "Lege beide langen Streben lose neben die Nabe. Richte die roten Spitzen nach vorn und unten. Setze in jede rote Ecke einen schwarzen Stift nach außen."
     ],
     "source": "Independent design · Three-axis grabber · ev3-rbf contributors",
     "detail_eye": [
@@ -679,10 +679,10 @@
       -0.4
     ],
     "text": [
-      "Fit a short black spacer between the red tips and join all three layers with two blue pins.",
-      "Legg et kort svart mellomstykke mellom de røde spissene og fest alle tre lag med to blå pinner.",
-      "Поставьте короткую чёрную распорку между красными концами. Скрепите три слоя двумя синими штифтами.",
-      "Setze einen kurzen schwarzen Abstandhalter zwischen die roten Spitzen. Verbinde alle drei Lagen mit zwei blauen Stiften."
+      "Fit the two blue pins to one red tip. Add the black spacer and the other tip. Press each long link onto its tip pin and both hub pins from outside. Check clearance to the motor.",
+      "Sett to blå pinner i den ene røde spissen. Fest det svarte mellomstykket og den andre spissen. Trykk hvert langt stag utenfra på pinnen i spissen og de to navpinnene. Sjekk avstanden til motoren.",
+      "Вставьте два синих штифта в одну красную деталь. Добавьте чёрную проставку и вторую деталь. Снаружи наденьте каждую длинную тягу сразу на штифт наконечника и два штифта ступицы. Проверьте зазор до мотора.",
+      "Setze beide blauen Stifte in eine rote Spitze. Ergänze den schwarzen Abstandhalter und die zweite Spitze. Drücke jede lange Strebe von außen auf den Stift der Spitze und die beiden Nabenstifte. Prüfe den Abstand zum Motor."
     ],
     "source": "Independent design · Three-axis grabber · ev3-rbf contributors",
     "detail_eye": [

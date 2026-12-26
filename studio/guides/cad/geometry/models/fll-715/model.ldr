@@ -24,7 +24,7 @@
 1 71 -100 40 80 0 -1 0 0 0 -1 1 0 0 4519.dat
 1 71 100 40 80 0 -1 0 0 0 -1 1 0 0 4519.dat
 0 STEP
-0 // Slide the long ends of the bent legs onto the axles. Fit one at each front corner and two around each rear block. All six short ends point down.
+0 // Slide one bent leg onto each red axle. At each rear block fit only the forward leg on the grey axle. Keep the other leg loose. Point all short ends down.
 1 15 -260 40 -100 0 0 -1 1 0 0 0 -1 0 32009.dat
 1 15 -260 40 60 0 0 -1 1 0 0 0 -1 0 32009.dat
 1 15 -260 40 100 0 0 -1 1 0 0 0 -1 0 32009.dat
@@ -32,7 +32,7 @@
 1 15 260 40 60 0 0 1 1 0 0 0 1 0 32009.dat
 1 15 260 40 100 0 0 1 1 0 0 0 1 0 32009.dat
 0 STEP
-0 // Pin a 9L extension behind each front leg and between each rear pair. Align its top two holes with the two round leg holes. Check all four tips on a level surface.
+0 // Pin a 9L behind each front leg. Centre two blue pins in the top two holes of each rear 9L. Press them into the first leg. Slide the second leg over the pins and grey axle together. Level all four feet.
 1 71 -260 160 -80 -1 0 0 0 0 1 0 1 0 40490.dat
 1 71 -260 160 80 -1 0 0 0 0 1 0 1 0 40490.dat
 1 71 260 160 -80 -1 0 0 0 0 1 0 1 0 40490.dat
@@ -163,7 +163,7 @@
 1 0 30 -60 200 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -100 200 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Stand both long links on the hub pins. Fit red tips inside the links, pointing forward and then down. Keep them clear of the motor casing.
+0 // Lay out the two long links beside the hub. Leave them loose. Turn the red tips forward and down. Put one black pin in each red elbow pointing out.
 1 71 -40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
 1 71 40 -160 200 0 1 0 0 0 -1 -1 0 0 32525.dat
 1 4 -20 -260 200 0 1 0 1 0 0 0 0 -1 32526.dat
@@ -171,7 +171,7 @@
 1 0 -30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 30 -260 200 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Fit a short black spacer between the red tips and join all three layers with two blue pins.
+0 // Fit the two blue pins to one red tip. Add the black spacer and the other tip. Press each long link onto its tip pin and both hub pins from outside. Check clearance to the motor.
 1 0 0 -260 160 0 1 0 -1 0 0 0 0 1 32523.dat
 1 1 0 -260 140 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 -260 180 1 0 0 0 1 0 0 0 1 6558.dat
