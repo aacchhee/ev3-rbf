@@ -16,7 +16,7 @@ Save lesson files as UTF-8 and keep them within 40,000 characters. Windows and A
 
 ### Work across languages
 
-Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the toolbar or the compact Menu. The choice stays on the device. The left categories, block labels, menus, examples menu, simulation controls, warnings and app prompts change language. The program, variable names, student text, comments and Python keywords stay as written. File and permission dialogs use the operating system language. Low-level Python diagnostics can appear in English.
+Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the toolbar or the compact Menu. The choice stays on the device. The left categories, block labels, menus, examples menu, simulation controls, warnings and app prompts change language. The program, variable names, student text, comments and Python keywords stay as written. File and permission dialogs use the operating system language. Python's own message can appear in English below an uncommon problem.
 
 For example, start with English blocks. Convert to Python, put `# min første lyd` above the first beep, select Русский and convert back to blocks. The start block should now read “когда программа запущена”. Save the file from Blocks, switch back to Python, select Deutsch and save again. The two files should match exactly.
 
@@ -24,7 +24,7 @@ Studio writes a shared Python format in UTF-8 with LF line endings. Supported co
 
 Use Python `#` comments for notes. Studio hides Blockly's **Add Comment** and **Disable Block** menu items. If an older workspace has a block note or a disabled block, Studio keeps the workspace and warns before simulation, compilation, playback, saving or conversion. Copy any notes and check the grey blocks before removing them to continue.
 
-Try writing `import math`. A warning appears as you type, and conversion leaves your last valid workspace intact. Syntax mistakes and unsupported constructs have different warnings. You can still edit or save the source directly. Studio does not execute that text. Use VS Code for unrestricted Python and run only trusted files.
+Try writing `import math`. After a short pause, a **Problems** bar appears under the code with a count. Open it to see each line, what is wrong and what to try. Select a problem to jump to its line. A syntax error is listed alone, because Python cannot read past it. Amber entries work in the simulation but not yet on the robot. In blocks, nothing appears while you build. **Run on robot**, **Send** and **Check program** look for problems first, outline the block and explain it in one sentence. `studio/problems.py` maps mistakes to codes, and `studio/locales` holds their explanations in all four languages. Conversion leaves your last valid workspace intact. You can still edit or save the source directly. Studio does not execute that text. Use VS Code for unrestricted Python and run only trusted files.
 
 ### Make things larger
 
@@ -126,7 +126,7 @@ Motor lessons sent from Brick Studio have not been tested on a real brick yet. S
 - **500 rounds** for a loop with no possible motor movement. You can read a sensor, count rounds, change the light or play a beep and still get 500 rounds.
 - **100 rounds** when a motor could move. A motor command inside a branch, another loop or a My Block counts even if you expect to skip it. A motor that might still be running when the loop starts also gives it the shorter limit. Studio keeps the shorter limit for broadcasts and calls whose effects it cannot establish.
 
-**Give the sensor time on every pass.** The brick can read a sensor much faster than the simulator. A loop that only checks the button can use all 500 rounds before anyone presses it. A move or a beep that finishes before the next block already gives the sensor time. Starting a motor or a sound in the background lets the loop continue immediately. Studio warns in both editors, in **Check program** and in the simulation. The warning leaves your code and the timing unchanged.
+**Give the sensor time on every pass.** The brick can read a sensor much faster than the simulator. A loop that only checks the button can use all 500 rounds before anyone presses it. A move or a beep that finishes before the next block already gives the sensor time. Starting a motor or a sound in the background lets the loop continue immediately. Studio advises this in the Python problems, in **Check program** and in the simulation. The warning leaves your code and the timing unchanged.
 
 ```python
 while not robot.pressed(1):

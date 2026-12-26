@@ -63,15 +63,17 @@ export function display(active,label){
   }
   view.layout();
 }
-export function annotate(issue,hint,help) {
+export function annotate(notes) {
   if (!view) return;
-  const model=view.getModel(),markers=[];
-  function mark(line,message,severity,end){
-    if(!line||line>model.getLineCount()) return;
-    markers.push({startLineNumber:line,endLineNumber:line,startColumn:1,
-      endColumn:end||model.getLineMaxColumn(line),severity,message});
-  }
-  if(issue) mark(issue.line,issue.message,monaco.MarkerSeverity.Error);
-  if(hint) mark(hint,help,monaco.MarkerSeverity.Warning,model.getLineFirstNonWhitespaceColumn(hint));
-  monaco.editor.setModelMarkers(model,'brick-studio',markers);
+  const model=view.getModel();
+  monaco.editor.setModelMarkers(model,'brick-studio',notes
+    .filter(({line})=>line && line<=model.getLineCount())
+    .map(({line,text,soft})=>({startLineNumber:line,endLineNumber:line,
+      startColumn:model.getLineFirstNonWhitespaceColumn(line)||1,endColumn:model.getLineMaxColumn(line),
+      severity:soft ? monaco.MarkerSeverity.Warning : monaco.MarkerSeverity.Error,message:text})));
+}
+export function reveal(line) {
+  if (!view || line>view.getModel().getLineCount()) return;
+  view.revealLineInCenterIfOutsideViewport(line);
+  view.setPosition({lineNumber:line,column:view.getModel().getLineMaxColumn(line)});
 }

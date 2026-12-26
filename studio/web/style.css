@@ -142,9 +142,29 @@ aside.running .device { box-shadow:inset 0 0 0 3px #23ac8f; background:#e2f6f3 }
 @media(max-width:1340px) {
   header strong { display:none }
 }
-#warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
-#warning details { margin:0; padding:3px 0; border:0 }
-#warning summary { font-size:inherit; color:inherit }
+/* One sentence about one block. */
+#warning { display:flex; align-items:flex-start; gap:12px; padding:10px 16px; background:#fdeeec; color:#5d1712; border-bottom:1px solid #e9b3ad; font-size:calc(15px * var(--size)); line-height:1.45; overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
+#warning[hidden] { display:none }
+#warning p { flex:1; margin:4px 0 }
+#warning .close { flex:none; min-width:36px; border:0; background:none; color:inherit; font-size:20px; padding:2px 8px }
+#canvas .problem>.blocklyPath { stroke:#e0301e; stroke-width:5px; filter:drop-shadow(0 0 5px #e0301e) }
+/* Problems in Python code sit under it, out of the way until opened. */
+#problems { flex-shrink:0; background:white; border-top:1px solid var(--line); font-size:calc(15px * var(--size)) }
+#problems button { border:0; background:none; color:inherit; font:inherit; border-radius:0 }
+#problems .bar { display:flex; align-items:center; gap:9px; width:100%; min-height:42px; padding:6px 16px }
+#problems .bar b { font-weight:680 }
+#problems .count { background:#b3261e; color:white; border-radius:99px; padding:1px 9px; font-weight:700; font-size:.9em }
+#problems .toggle { color:#52617c }
+#problems .rows { overflow:auto; max-height:min(34vh,300px) }
+#problems .row { display:flex; align-items:center; gap:8px; border-top:1px solid #edf0f6; padding-right:12px }
+#problems .row.chosen { background:#f4f6fb }
+#problems .go { flex:1; display:flex; align-items:flex-start; gap:12px; padding:9px 0 9px 16px; text-align:left; white-space:normal; line-height:1.45; min-width:0 }
+#problems .line { flex:none; min-width:74px; font-weight:650; color:#b3261e; background:#fdecea; border-radius:7px; padding:2px 8px; text-align:center }
+#problems .robot .line,#problems .advice .line { color:#7a4300; background:#fdf0d6 }
+#problems .text { min-width:0; overflow-wrap:anywhere }
+#problems .text b { font-weight:620 }
+#problems .text small { display:block; font-size:.95em; color:#47556f }
+#problems .exact { font-style:italic }
 aside .title,.actions,aside label { flex-wrap:wrap }
 aside label select { width:auto; max-width:100% }
 aside .actions button { white-space:normal; padding:6px; min-width:95px }

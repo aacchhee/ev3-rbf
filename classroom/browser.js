@@ -153,7 +153,7 @@ window.browserStudio = true;
         return connectionHelp(failure);
       }
     }
-    if (!['init','check','convert','simulate','compile','practice'].includes(req.method))
+    if (!['init','check','problems','convert','simulate','compile','practice'].includes(req.method))
       return JSON.stringify({error:'problem'});
     return invoke(raw);
   }

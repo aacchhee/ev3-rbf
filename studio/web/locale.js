@@ -44,6 +44,7 @@ function localize(id) {
   if (window.browserStudio && window!==parent) parent.postMessage({studioLanguage:id},location.origin);
   renderConnection();
   files?.render();
+  problems?.render();
   q('#simulate span').textContent = '  '+t('simulate');
   ['examples','chime','touchDemo','loops','message'].forEach((key,i) =>
     $('sample').options[i].text = t(key));
@@ -69,23 +70,6 @@ function localize(id) {
   for (const key of document.querySelectorAll('.keypad button'))
     key.title = key.ariaLabel = $('button').options[key.dataset.key].text;
   fields();
-}
-
-function warning(issue, advice=[]) {
-  const el = $('warning');
-  el.hidden = !issue && !advice.length;
-  el.replaceChildren();
-  if (!issue) {
-    el.textContent = advice.join(' ');
-    return;
-  }
-  const heading = issue.line ? t('line',{number:issue.line})+' · ' : '';
-  el.append(heading+t(issue.kind === 'syntax' ? 'syntax' : 'unsupported'));
-  if (advice.length) el.append(' · '+advice.join(' '));
-  const detail = document.createElement('details'), summary = document.createElement('summary');
-  summary.textContent = t('details');
-  detail.append(summary,issue.message);
-  el.append(detail);
 }
 
 function eventLabel(what,data) {

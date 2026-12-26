@@ -6,7 +6,7 @@ const samples = {
   loops:"robot.move_speed(20)\nfor _ in range(3):\n    robot.move('forward', 1, 'seconds')\n    robot.steer(100, 0.5, 'rotations')",
   message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)"
 };
-let editor, files, python = false, busy = false, ticket = 0, connected = null;
+let editor, files, problems, python = false, busy = false, ticket = 0, connected = null;
 const requests = new Map();
 window.complete = (id, result) => {
   requests.get(id)?.(result);
@@ -18,9 +18,6 @@ async function send(method, args={}) {
     await new Promise(resolve => { requests.set(++ticket, resolve); window.mobile.request(ticket,raw); }) :
     await window.pywebview.api.request(raw);
   const data = JSON.parse(response);
-  if ((method === 'compile' || method === 'simulate') && (!data.error || data.error === 'untilFault')) {
-    warning(null,data.warnings);
-  }
   if ('error' in data) {
     const message = data.error;
     if (Object.hasOwn(pack().ui,message)) throw Error(t(message,{limit:data.limit}));
@@ -91,7 +88,8 @@ function switchTo(py) {
   window.PythonEditor?.display(py,t('code'));
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
-  warning(null);
+  problems.clear();
+  problems.show([]);
   scheduleCheck();
   if (!py) editor.resize();
   showPanel(false);
@@ -114,33 +112,30 @@ function action(fn) {
   };
 }
 let pendingCheck, revision = 0;
+// Advice stands in the same list, after the problems.
+function findings({problems:found,warnings=[],indent}) {
+  const advice = warnings.map(text => ({stage:'advice',advice:text,line:null}));
+  if (indent && !found.some(p => p.line === indent)) advice.unshift({stage:'advice',advice:t('indent'),line:indent});
+  return [...found,...advice];
+}
+// Look for problems before connecting, sending or simulating.
+async function blocked(simulating=false) {
+  if (!python && editor.loose().length) return problems.loose();
+  const {problems:found} = await send('problems',active());
+  return problems.report(found.filter(p => !simulating || p.stage === 'python'));
+}
 async function checkSource() {
   const ticket = ++revision;
   const source = $('code').value;
-  const {issue,warnings=[],indent} = await send('check',{source});
-  if (ticket === revision && python && source === $('code').value) {
-    const help=t('indent');
-    window.PythonEditor?.annotate(issue,indent,help);
-    if (indent) warnings.unshift(t('line',{number:indent})+' · '+help);
-    warning(issue,warnings);
-  }
-  return issue;
+  const result = await send('check',{source});
+  if (ticket === revision && python && source === $('code').value) problems.show(findings(result));
+  return result.issue && result.problems[0];
 }
 function scheduleCheck() {
   clearTimeout(pendingCheck);
-  const ticket = ++revision;
-  pendingCheck = setTimeout(async () => {
-    if (python) return checkSource().catch(e => status(e.message,true));
-    if (!editor.workspace.getBlocksByType('ev_until').length) return warning(null);
-    // Incomplete stacks are normal while dragging. Report errors on an
-    // explicit action, and never replace a newer lesson's advice.
-    try {
-      const {warnings} = await send('check',{program:editor.read()});
-      if (ticket === revision && !python) warning(null,warnings);
-    } catch {
-      if (ticket === revision && !python) warning(null);
-    }
-  },300);
+  ++revision;
+  // Incomplete stacks are normal while dragging, and half a line is normal while typing.
+  if (python) pendingCheck = setTimeout(() => checkSource().catch(e => status(e.message,true)),900);
 }
 function generate() {
   return send('convert',python ? active() : {...active(),previous:$('code').value});
@@ -162,9 +157,11 @@ function mismatch(title,text,stay,skip) {
 let converted;
 async function convert() {
   if (python) {
-    if (await checkSource()) {
+    const problem = await checkSource();
+    if (problem) {
       status(t('pythonTitle'),true);
-      await mismatch('pythonTitle',$('warning').firstChild.textContent,'pythonStay');
+      await mismatch('pythonTitle',(problem.line ? t('line',{number:problem.line})+': ' : '')+
+        problems.words(problem).join(' '),'pythonStay');
       return;
     }
     const source = $('code').value, result = await generate();
@@ -285,8 +282,7 @@ async function start() {
     removeZoom = installZoom(editor);
     editor.workspace.addChangeListener(e => {
       if (e.isUiEvent) return;
-      // Leave current advice in place until the next check finishes.
-      if (!python) scheduleCheck();
+      if (!python) problems.clear();
       if (document.querySelector('#canvas .loose')) editor.markLoose(true);
       const now = meaning();
       if (known !== undefined && now !== known) files.touch();
@@ -294,6 +290,7 @@ async function start() {
       persist();
     });
   }
+  problems = installProblems();
   files = installFiles({capture, renamed:name => status(name), show(state) {
     editor.restore(state.blocks);
     $('code').value = state.code;
@@ -404,17 +401,17 @@ async function start() {
   });
   $('open').onclick = action(async () => {
     const file = await send('open'), source = file.source.replace(/^\uFEFF/,'');
-    const {issue,warnings} = await send('check',{source});
+    const {issue} = await send('check',{source});
     const program = issue ? [] : (await send('convert',{source})).program;
     files.add(file.name || '',() => {
       editor.load(program);
       $('code').value = source;
       switchTo(true);
     });
-    warning(issue,warnings);
     status(t(issue ? issue.kind : 'opened'));
   });
   const simulate = action(async () => {
+    if (await blocked(true)) return;
     const lesson=active();
     prepareAudio();
     showPanel(true);
@@ -426,6 +423,7 @@ async function start() {
   });
   $('simulate').onclick = () => playing ? stopReplay() : simulate();
   $('compile').onclick = action(async () => {
+    if (await blocked()) return;
     const result = await send('compile',active());
     const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
     const notices = result.untilLimits.map(row => t('untilNotice',row));
@@ -443,7 +441,7 @@ async function start() {
     status(t('battery'));
   });
   for (const [method,done] of Object.entries({play:'played',upload:'uploaded',direct:'streamed'})) $(method).onclick = action(async () => {
-    if (!connected) return;
+    if (!connected || await blocked()) return;
     const lesson = active();
     const result = await send('compile',lesson);
     if (method === 'direct' && !result.tones) throw Error(t('onlySound'));
@@ -452,8 +450,14 @@ async function start() {
     status(t(done));
   });
   // The main action also leads to the connection. Running still needs its own press.
-  const run = $('play').onclick;
-  $('play').onclick = () => connected ? run() : $('connect').click();
+  const run = $('play').onclick, ready = action(async () => { clear = !await blocked(); });
+  let clear;
+  $('play').onclick = async () => {
+    if (connected) return run();
+    clear = false;
+    await ready();
+    if (clear) $('connect').click();
+  };
   $('runtime').classList.add('ready');
   $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
   $('simulate').disabled = $('play').disabled = false;

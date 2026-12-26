@@ -119,7 +119,23 @@ function createEditor(blocks, groups) {
     for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('loose',now.has(b));
     return now.size;
   }
+  // Follow a place in the program, such as [0,'body',2], to the block on screen.
+  function blockAt(path) {
+    let b = workspace.getTopBlocks(true).filter(attached)[path[0]];
+    for (let i=1; b && i<path.length; i+=2) {
+      b = blocks[b.type.slice(3)].kind === 'hat' ? b.getNextBlock() :
+        b.getInputTargetBlock(path[i] === 'body' ? 'BODY' : 'OTHER');
+      for (let n=path[i+1]; b && n; n--) b = b.getNextBlock();
+    }
+    return b;
+  }
   return {
+    blockAt,
+    markProblem(path) {
+      const target = path && blockAt(path);
+      for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('problem',b === target);
+      if (target) workspace.centerOnBlock(target.id,true);
+    },
     workspace, restore, checkWorkspace, loose, markLoose,
     showLoose() {
       const [first] = loose();

@@ -85,9 +85,10 @@ module.exports = async function review({page, click, methods}) {
     const keyword = {en:'Add a wait', nb:'vent', de:'Warte', ru:'ожид'}[language];
     const fast = 'while not robot.pressed(1):\n    level = robot.reflection(3)\nrobot.beep(523,.1)';
     await require('./type-python.cjs')(page,fast);
-    await page.waitForFunction(word => !$('warning').hidden &&
-      $('warning').textContent.toLowerCase().includes(word.toLowerCase()),keyword);
-    const advice = await page.textContent('#warning');
+    await page.waitForSelector('#problems:not([hidden])');
+    if (await page.getAttribute('#problems .bar','aria-expanded') === 'false') await page.click('#problems .bar');
+    await page.locator('#problems .advice',{hasText:keyword}).waitFor();
+    const advice = await page.textContent('#problems .advice .text');
     // A warning must allow conversion, simulation and compilation in either view.
     await click('blocks');
     await click('compile');
@@ -99,13 +100,12 @@ module.exports = async function review({page, click, methods}) {
     await page.evaluate(() => { $('limit').value = 60; });
     await click('simulate');
     assert.ok(await page.isVisible('footer.error'));
-    assert.ok(await page.isVisible('#warning'));
-    assert.ok((await page.textContent('#warning')).includes(advice));
+    assert.equal(await page.isVisible('#warning'),false);
     await click('python');
     await require('./type-python.cjs')(page,'n = 0\nwhile not robot.pressed(1):\n    n += 1\n    robot.led("red")\n    robot.beep(440,.05)\n    robot.wait(.1)');
     await click('compile');
     assert.match(await page.textContent('footer'),/500/);
-    assert.equal(await page.isVisible('#warning'),false);
+    await page.waitForSelector('#problems',{state:'hidden'});
   }
   await click('blocks');
   // Let Blockly lay out the workspace, then change only the banner height.
@@ -120,26 +120,20 @@ module.exports = async function review({page, click, methods}) {
   };
   for (const [width,height] of [[1250,800],[800,1100],[390,780]]) {
     await page.setViewportSize({width,height});
+    // Building stays quiet. Only an explicit check may speak, and the next edit clears it.
     await page.evaluate(async () => {
-      const source = 'while not robot.pressed(1):\n    level = robot.reflection(3)';
-      editor.load((await send('convert',{source})).program);
+      editor.load((await send('convert',{source:'robot.led("red")\nwhile True:\n    robot.wait(1)'})).program);
     });
+    await page.waitForTimeout(1000);
+    if (await page.isVisible('#warning')) failures.push(width+' spoke while building');
+    await page.evaluate(() => $('compile').onclick());
     await page.waitForSelector('#warning:visible');
-    await checkFit(width+' with advice');
-    const jumped = await page.evaluate(async () => {
-      const banner = $('warning');
-      let hidden = false;
-      const observer = new MutationObserver(() => { hidden ||= banner.hidden; });
-      observer.observe(banner,{attributes:true,attributeFilter:['hidden']});
-      editor.workspace.getTopBlocks()[0].moveBy(5,0);
-      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-      observer.disconnect();
-      return hidden;
-    });
-    if (jumped) failures.push(width+' lost advice while moving a block');
+    assert.match(await page.textContent('#warning'),/up to 100/);
+    assert.equal(await page.locator('#canvas .problem').count(),1);
+    await checkFit(width+' with a message');
     await page.evaluate(async () => editor.load((await send('init')).program));
     await page.waitForSelector('#warning',{state:'hidden'});
-    await checkFit(width+' after clearing advice');
+    await checkFit(width+' after clearing the message');
   }
   await page.setViewportSize({width:1250,height:800});
   await page.evaluate(data => {

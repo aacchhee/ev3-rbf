@@ -15,6 +15,8 @@ OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
 BINARY = {ast.Add: "plus", ast.Sub: "minus", ast.Mult: "multiply", ast.Div: "divide",
           ast.Mod: "mod", ast.Lt: "less", ast.Gt: "greater", ast.Eq: "equal",
           ast.And: "and", ast.Or: "or"}
+# Blocks have no sign for these, but "not" says the same.
+OPPOSITE = {ast.GtE: "less", ast.LtE: "greater", ast.NotEq: "equal"}
 PLAIN = "from studio import classroom\n\n\n@classroom\ndef lesson(robot):\n"
 HEAD = "from studio import classroom, ClassroomRobot\n\n\n@classroom\ndef lesson(robot: ClassroomRobot):\n"
 TAIL = '\n\n\nif __name__ == "__main__":\n    lesson.run()\n'
@@ -28,6 +30,11 @@ def node(op, *args, body=None, otherwise=None):
     if otherwise is not None:
         b["otherwise"] = otherwise
     return b
+
+
+class Located(dict):
+    """A block that remembers its Python line and its place in the program."""
+    line = path = None
 
 
 def identifier(text):
@@ -48,6 +55,15 @@ def validate(program):
     count = 0
 
     def visit(block, kinds, depth):
+        try:
+            check(block, kinds, depth)
+        except ValueError as error:
+            # Values are plain dictionaries. The innermost statement is the useful place.
+            if isinstance(block, Located) and not hasattr(error, "block"):
+                error.block = block
+            raise
+
+    def check(block, kinds, depth):
         nonlocal count
         count += 1
         if count > 400 or depth > 24:
@@ -231,6 +247,8 @@ def expr(n):
         op = type(n.ops[0])
         if op in BINARY:
             return node(BINARY[op], expr(n.left), expr(n.comparators[0]))
+        if op in OPPOSITE:
+            return node("not", node(OPPOSITE[op], expr(n.left), expr(n.comparators[0])))
     if isinstance(n, ast.BinOp) and type(n.op) in BINARY:
         return node(BINARY[type(n.op)], expr(n.left), expr(n.right))
     if isinstance(n, ast.BoolOp):
@@ -242,32 +260,53 @@ def expr(n):
     fail(n, "Use a value, variable or supported operator")
 
 
-def statements(body):
+def statements(body, issues=None):
+    """Read each statement. With a list of issues, note a refusal there and go on."""
     out = []
     for n in body:
-        if isinstance(n, ast.Pass):
-            continue
+        try:
+            for block in statement(n, issues):
+                out.append(Located(block))
+                out[-1].line = n.lineno
+        except ValueError as error:
+            if issues is None:
+                raise
+            issues.append((error, n))
+    return out
+
+
+def statement(n, issues):
+    out = []
+    if not isinstance(n, ast.Pass):
         if isinstance(n, ast.Expr):
             out.append(call(n.value, {"action"}))
         elif isinstance(n, ast.Assign) and len(n.targets) == 1 and isinstance(n.targets[0], ast.Name):
             out.append(node("set", n.targets[0].id, expr(n.value)))
         elif isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name) and isinstance(n.op, ast.Add):
             out.append(node("change", n.target.id, expr(n.value)))
+        elif isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name) and isinstance(n.op, ast.Sub):
+            value = expr(n.value)
+            out.append(node("change", n.target.id,
+                            -value if type(value) in (int, float) else node("minus", 0, value)))
+        elif (isinstance(n, ast.AugAssign) and isinstance(n.target, ast.Name)
+              and isinstance(n.op, (ast.Mult, ast.Div, ast.Mod))):
+            out.append(node("set", n.target.id, node(BINARY[type(n.op)], node("variable", n.target.id),
+                                                      expr(n.value))))
         elif isinstance(n, ast.If):
-            out.append(node("if_else" if n.orelse else "if", expr(n.test), body=statements(n.body),
-                            otherwise=statements(n.orelse) if n.orelse else None))
+            out.append(node("if_else" if n.orelse else "if", expr(n.test), body=statements(n.body, issues),
+                            otherwise=statements(n.orelse, issues) if n.orelse else None))
         elif isinstance(n, ast.While) and not n.orelse:
             if isinstance(n.test, ast.Constant) and n.test.value is True:
-                out.append(node("forever", body=statements(n.body)))
+                out.append(node("forever", body=statements(n.body, issues)))
             elif isinstance(n.test, ast.UnaryOp) and isinstance(n.test.op, ast.Not):
-                out.append(node("until", expr(n.test.operand), body=statements(n.body)))
+                out.append(node("until", expr(n.test.operand), body=statements(n.body, issues)))
             else:
-                out.append(node("until", node("not", expr(n.test)), body=statements(n.body)))
+                out.append(node("until", node("not", expr(n.test)), body=statements(n.body, issues)))
         elif (isinstance(n, ast.For) and isinstance(n.target, ast.Name) and n.target.id == "_"
               and isinstance(n.iter, ast.Call) and isinstance(n.iter.func, ast.Name)
               and n.iter.func.id == "range" and len(n.iter.args) == 1
               and not n.iter.keywords and not n.orelse):
-            out.append(node("repeat", expr(n.iter.args[0]), body=statements(n.body)))
+            out.append(node("repeat", expr(n.iter.args[0]), body=statements(n.body, issues)))
         else:
             fail(n, "This statement has no matching block")
     return out
@@ -279,13 +318,29 @@ def simple_def(fn):
                 or any(arg.annotation for arg in a.args) or getattr(fn, "type_params", []))
 
 
+def count_only(body):
+    """Blocks repeat without a counter, so a counter nobody reads is no difference."""
+    uses = [n for statement in body for n in ast.walk(statement)]
+    loops = [n.target for n in uses if isinstance(n, ast.For) and isinstance(n.target, ast.Name)]
+    others = {n.id for n in uses if isinstance(n, ast.Name) and not any(n is t for t in loops)}
+    for target in loops:
+        if target.id not in others:
+            target.id = "_"
+
+
 def from_python(source):
+    return SourceProgram(validate(stacks_of(source)), source)
+
+
+def stacks_of(source, issues=None):
+    """Read the stacks without checking their values. See statements() for issues."""
     if len(source) > MAX_SOURCE_CHARS:
         raise ValueError("The editor accepts up to 40,000 characters")
     try:
         body = ast.parse(source).body
     except SyntaxError as error:
         raise ValueError(f"Line {error.lineno} · {error.msg}") from None
+    count_only(body)
     # Accept either a saved lesson or the bare statements in its body.
     if body and any(ast.dump(body[0]) == ast.dump(ast.parse(h + "    pass").body[0])
                     for h in (HEAD, PLAIN)):
@@ -304,16 +359,18 @@ def from_python(source):
     stacks, flat = [], []
     for n in body:
         if isinstance(n, ast.With) and len(n.items) == 1 and not n.items[0].optional_vars:
-            hat = call(n.items[0].context_expr, {"hat"})
+            hat = Located(call(n.items[0].context_expr, {"hat"}))
             if hat["op"] == "define":
                 fail(n, "Define a My Block with def")
-            hat["body"] = statements(n.body)
+            hat["body"] = statements(n.body, issues)
+            hat.line = n.lineno
             stacks.append(hat)
         elif isinstance(n, ast.FunctionDef) and simple_def(n) and not n.decorator_list:
-            stacks.append(node("define", n.name, ", ".join(a.arg for a in n.args.args),
-                               body=statements(n.body)))
+            stacks.append(Located(node("define", n.name, ", ".join(a.arg for a in n.args.args),
+                                       body=statements(n.body, issues))))
+            stacks[-1].line = n.lineno
         else:
             flat.append(n)
     if flat or not stacks:
-        stacks.insert(0, node("start", body=statements(flat)))
-    return SourceProgram(validate(stacks), source)
+        stacks.insert(0, Located(node("start", body=statements(flat, issues))))
+    return stacks

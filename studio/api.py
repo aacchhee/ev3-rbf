@@ -12,6 +12,7 @@ from .catalog import BLOCKS, GROUPS
 from .language import MAX_SOURCE_CHARS, from_python, node, to_python
 from .loops import polling_warnings
 from .machine import UntilLimitError
+from .problems import find
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
                              node("wait", .1), node("beep", 784, .25)])]
@@ -41,9 +42,13 @@ def respond(request, brick=None):
     lang = request.get("lang", "en")
     if method == "init":
         return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS, pollAdvice=POLL_ADVICE)
+    if method == "problems":
+        return {"problems": find(request)}
     if method == "check":
         if "program" in request:
             return {"issue": None, "warnings": polling_warnings(lesson(request).program, lang)}
+        # An empty lesson is where everyone starts, not a mistake.
+        problems = [p for p in find(request) if p["code"] != "Empty"]
         try:
             text = request["source"]
             if len(text) > MAX_SOURCE_CHARS:
@@ -51,7 +56,7 @@ def respond(request, brick=None):
             tree = ast.parse(text)
             program = from_python(text)
             hint = indentation_hint(tree, text)
-            return {"issue": None, "warnings": polling_warnings(program, lang),
+            return {"issue": None, "problems": problems, "warnings": polling_warnings(program, lang),
                     **({"indent": hint} if hint else {})}
         except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
             syntax = isinstance(exc, SyntaxError)
@@ -59,6 +64,7 @@ def respond(request, brick=None):
             return {"issue": dict(kind="syntax" if syntax else "unsupported",
                                   line=exc.lineno if syntax else int(line[1]) if line else None,
                                   message=str(exc)),
+                    "problems": problems,
                     **({"indent": exc.lineno} if isinstance(exc, IndentationError) else {})}
     if method == "battery":
         level = brick.battery.percentage
