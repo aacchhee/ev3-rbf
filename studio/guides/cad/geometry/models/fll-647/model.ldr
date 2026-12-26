@@ -34,7 +34,7 @@
 1 71 160 38.412667835 -11.15647569 0 1 0 -0.960316696 0 0.278911892 0.278911892 0 0.960316696 40490.dat
 1 71 180 43.99090568 8.049858227 0 1 0 -0.960316696 0 0.278911892 0.278911892 0 0.960316696 32524.dat
 0 STEP
-0 // Stand the two large motors upright below the rails. Hubs up, sockets forward. Push blue pins through the two round holes of each narrow rib.
+0 // Prepare both motors off the frame, hubs up and sockets forward. Set aside two blue pins per rib. Keep both motors loose until step 8.
 1 15 -160 141.6779543 -8.775477442 1 0 0 0 0 -1 0 1 0 95658.dat
 1 15 160 141.6779543 -8.775477442 1 0 0 0 0 -1 0 1 0 95658.dat
 1 1 -160 181.6779543 -68.775477442 1 0 0 0 1 0 0 0 1 6558.dat
@@ -42,7 +42,7 @@
 1 1 160 181.6779543 -68.775477442 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 160 221.6779543 -68.775477442 1 0 0 0 1 0 0 0 1 6558.dat
 0 STEP
-0 // Sandwich each rib between two 11L links. Match holes 1 and 3 from below. Join the upper ends through hole 2 from the front of the 9L rail.
+0 // Put the tan pin in the top of the inner 11L, long end out. Hang it in hole 2 from the front of the outer 9L rail. Fit the blue pins in holes 1 and 3 from below, long ends out. Set the outer 11L aside.
 1 71 -140 121.6779543 -68.775477442 0 1 0 0 0 -1 -1 0 0 32525.dat
 1 71 -180 121.6779543 -68.775477442 0 1 0 0 0 -1 -1 0 0 32525.dat
 1 71 140 121.6779543 -68.775477442 0 1 0 0 0 -1 -1 0 0 32525.dat
@@ -50,7 +50,7 @@
 1 19 -160 21.6779543 -68.775477442 1 0 0 0 1 0 0 0 1 32556.dat
 1 19 160 21.6779543 -68.775477442 1 0 0 0 1 0 0 0 1 32556.dat
 0 STEP
-0 // Use the lower round hole on both faces of each red hub. Add grey pins to the rear pivots. Check that the four upper pins share one transverse axis.
+0 // Align the four rear pivot pins on one axis. Turn both hubs so a round hole faces down. Seat the outer grey pins there. Save the inner hub pins for the 7L links.
 1 71 -130 161.6779543 -8.775477442 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 -190 161.6779543 -8.775477442 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 130 161.6779543 -8.775477442 1 0 0 0 1 0 0 0 1 3673.dat
@@ -60,7 +60,7 @@
 1 71 110 55.14738137 46.462526062 1 0 0 0 1 0 0 0 1 3673.dat
 1 71 190 55.14738137 46.462526062 1 0 0 0 1 0 0 0 1 3673.dat
 0 STEP
-0 // Fit two 7L links per arm from the rear pivots down and forward to the hub pins. The lower ends must point the same way on both sides.
+0 // Hang each inner 7L on its rear pivot. Fit its lower pin pointing out. From outside, seat the motor on that pin and both blue rib pins together. Close the outer 11L, then the outer 7L. Both short links lean forward at the bottom.
 1 71 -120 108.412667835 18.84352431 0 1 0 -0.460316696 0 -0.887754774 -0.887754774 0 0.460316696 32524.dat
 1 71 -200 108.412667835 18.84352431 0 1 0 -0.460316696 0 -0.887754774 -0.887754774 0 0.460316696 32524.dat
 1 71 120 108.412667835 18.84352431 0 1 0 -0.460316696 0 -0.887754774 -0.887754774 0 0.460316696 32524.dat

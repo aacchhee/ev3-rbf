@@ -139,10 +139,10 @@
       -1
     ],
     "text": [
-      "Stand the two large motors upright below the rails. Hubs up, sockets forward. Push blue pins through the two round holes of each narrow rib.",
-      "Hold de store motorene loddrett under bjelkene. Navene opp, kontaktene frem. Sett blå pinner gjennom de to runde hullene i hver smale ribbe.",
-      "Держите большие моторы вертикально под балками. Ступицы вверху, разъёмы впереди. Вставьте синие штифты в два круглых отверстия каждого ребра.",
-      "Halte beide großen Motoren senkrecht unter die Träger. Naben oben, Buchsen vorn. Stecke blaue Stifte durch die beiden runden Löcher jedes schmalen Stegs."
+      "Prepare both motors off the frame, hubs up and sockets forward. Set aside two blue pins per rib. Keep both motors loose until step 8.",
+      "Klargjør motorene utenfor rammen med navene opp og kontaktene frem. Legg to blå pinner ved hver ribbe. Hold motorene løse til trinn 8.",
+      "Подготовьте моторы отдельно, ступицами вверх и разъёмами вперёд. Отложите по два синих штифта для каждого ребра. До шага 8 моторы не крепите.",
+      "Lege die Motoren separat bereit, Naben oben und Buchsen vorn. Lege je zwei blaue Stifte pro Steg zur Seite. Montiere die Motoren erst in Schritt 8."
     ],
     "source": "Independent design · Twin-link knuckle walker · ev3-rbf contributors",
     "detail_eye": [
@@ -168,10 +168,10 @@
       -1
     ],
     "text": [
-      "Sandwich each rib between two 11L links. Match holes 1 and 3 from below. Join the upper ends through hole 2 from the front of the 9L rail.",
-      "Legg en 11L på hver side av ribben. Bruk hull 1 og 3 nedenfra. Fest toppene gjennom hull 2 forfra på 9L-bjelken.",
-      "Поставьте по балке 11L с двух сторон ребра. Используйте отверстия 1 и 3 снизу. Соедините верхние концы через второе спереди отверстие балки 9L.",
-      "Setze auf beide Seiten jedes Stegs 11L-Streben. Nutze Loch 1 und 3 von unten. Verbinde sie oben durch das zweite Loch von vorn im 9L-Träger."
+      "Put the tan pin in the top of the inner 11L, long end out. Hang it in hole 2 from the front of the outer 9L rail. Fit the blue pins in holes 1 and 3 from below, long ends out. Set the outer 11L aside.",
+      "Sett den beige pinnen øverst i indre 11L, lang ende ut. Heng den i hull 2 forfra på ytre 9L. Sett blå pinner i hull 1 og 3 nedenfra med lange ender ut. Legg ytre 11L til side.",
+      "Вставьте бежевый штифт в верх внутренней тяги 11L длинным концом наружу. Подвесьте её во втором спереди отверстии наружной балки 9L. Вставьте синие штифты в отверстия 1 и 3 снизу длинными концами наружу. Отложите наружную тягу 11L.",
+      "Stecke den beigen Stift oben in die innere 11L-Strebe, langes Ende nach außen. Hänge sie in Loch 2 von vorn der äußeren 9L-Schiene ein. Blaue Stifte mit langen Enden nach außen in Loch 1 und 3 von unten stecken. Lege die äußere 11L-Strebe beiseite."
     ],
     "source": "Independent design · Twin-link knuckle walker · ev3-rbf contributors",
     "detail_eye": [
@@ -207,10 +207,10 @@
       0.6
     ],
     "text": [
-      "Use the lower round hole on both faces of each red hub. Add grey pins to the rear pivots. Check that the four upper pins share one transverse axis.",
-      "Bruk det nederste runde hullet på begge sider av hvert røde nav. Sett grå pinner i de bakre festene. De fire øvre pinnene skal ligge på én tverrakse.",
-      "Используйте нижнее круглое отверстие с обеих сторон каждой красной ступицы. Поставьте серые штифты в задние опоры. Все четыре верхних штифта должны быть соосны.",
-      "Nutze auf beiden Seiten jeder roten Nabe das untere runde Loch. Setze graue Stifte an die hinteren Gelenke. Die vier oberen Stifte liegen auf einer Querachse."
+      "Align the four rear pivot pins on one axis. Turn both hubs so a round hole faces down. Seat the outer grey pins there. Save the inner hub pins for the 7L links.",
+      "Rett inn de fire bakre leddpinnene på én akse. Vri begge nav med et rundt hull ned. Sett de ytre grå pinnene der. Spar de indre navpinnene til 7L-stagene.",
+      "Выровняйте четыре задних штифта по одной оси. Поверните ступицы круглым отверстием вниз. Вставьте туда наружные серые штифты. Внутренние оставьте для тяг 7L.",
+      "Richte die vier hinteren Gelenkstifte auf einer Achse aus. Drehe an beiden Naben ein rundes Loch nach unten. Setze dort die äußeren grauen Stifte ein. Hebe die inneren Nabenstifte für die 7L-Streben auf."
     ],
     "source": "Independent design · Twin-link knuckle walker · ev3-rbf contributors",
     "detail_eye": [
@@ -240,10 +240,10 @@
       -0.36
     ],
     "text": [
-      "Fit two 7L links per arm from the rear pivots down and forward to the hub pins. The lower ends must point the same way on both sides.",
-      "Fest to 7L-bjelker per arm fra de bakre festene ned og frem til navet. De nedre endene skal peke samme vei på begge sider.",
-      "Соедините задние опоры со ступицами двумя балками 7L на каждой руке. Нижние концы с обеих сторон направлены вперёд.",
-      "Verbinde jedes hintere Gelenkpaar mit den Nabenstiften über zwei 7L-Streben. Die unteren Enden zeigen auf beiden Seiten nach vorn."
+      "Hang each inner 7L on its rear pivot. Fit its lower pin pointing out. From outside, seat the motor on that pin and both blue rib pins together. Close the outer 11L, then the outer 7L. Both short links lean forward at the bottom.",
+      "Heng indre 7L på bakre ledd. Sett nedre pinne utover. Press motoren utenfra på denne pinnen og begge blå ribbepinnene samtidig. Sett på ytre 11L og deretter ytre 7L. Begge korte stag heller frem nederst.",
+      "Подвесьте внутреннюю тягу 7L на задний шарнир. Вставьте нижний штифт наружу. Снаружи наденьте мотор сразу на него и на оба синих штифта ребра. Установите наружную тягу 11L, затем 7L. Нижние концы коротких тяг направлены вперёд.",
+      "Hänge die innere 7L-Strebe hinten ein. Stecke ihren unteren Stift nach außen. Drücke den Motor von außen zugleich auf diesen Stift und die zwei blauen Stegstifte. Setze außen zuerst die 11L-, dann die 7L-Strebe auf. Beide kurzen Streben zeigen unten nach vorn."
     ],
     "source": "Independent design · Twin-link knuckle walker · ev3-rbf contributors",
     "detail_eye": [

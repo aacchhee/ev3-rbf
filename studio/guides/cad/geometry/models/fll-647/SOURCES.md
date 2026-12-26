@@ -4,7 +4,7 @@ Original design and instructions by ev3-rbf contributors. [FLLCasts material 647
 
 ## Resting position
 
-Two large motors form the forearms. The new design uses laminated shoulder rails, paired 11L links and two 7L crank followers on each arm. Fit the long links around each motor rib before the shorter links cover the lower hub holes. The two arms mirror each other across the EV3. The lower crank holes point down together. The generator solves the spacing of the transverse pivots and levels the rear supports with the runners.
+Two large motors form the forearms. The new design uses laminated shoulder rails, paired 11L links and two 7L crank followers on each arm. Keep the motor free until the inner links are hung. Align all three supports before closing the outer links. The two arms mirror each other across the EV3. The lower crank holes point down together. The generator solves the spacing of the transverse pivots and levels the rear supports with the runners.
 
 The ultrasonic head uses a fixed bar above the eyes. Check the sightline and leave room for the sensor lead. Two motor cables and one sensor cable are needed. Route them clear of the links. The twin wheels sit above the ground. They are decorative.
 
@@ -17,3 +17,7 @@ From the models directory run `python -B fll-647/assemble.py SCRATCH` with the p
 ## Illustrated guide
 
 Open [guide.qmd](guide.qmd) with Quarto or read [the illustrated sequence](BUILD.md). See the [kit comparison](kit.md) for counts and additional parts. From the parent directory run `python -B wildlife.py fll-647` after rebuilding the plates. Preview with `quarto preview fll-647/guide.qmd`.
+
+## Assembly order
+
+The pictures show the position of each part in the finished joint. Where a caption asks you to keep a layer loose, set the parts aside in the illustrated orientation. Press the sides together only at the step specified. Seat a collared pin in one layer before adding the next. Never force the stop ring through a hole. This sequence still needs a physical fit check.
