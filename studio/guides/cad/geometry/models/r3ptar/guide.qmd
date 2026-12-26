@@ -1,0 +1,528 @@
+---
+lang: en
+format:
+  html:
+    embed-resources: true
+    toc: false
+---
+
+<style>
+:root { --track-ink: #153951; --track-accent: #00605c }
+main { color: var(--track-ink); max-width: 56rem; margin: auto; }
+h2,h3 { scroll-margin-top: 5rem }
+#toolrow { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; background: white; padding: .5rem 0; border-bottom: 2px solid var(--track-accent) }
+#toolrow select, #toolrow a { display:inline-flex; align-items:center; min-height:44px; padding-inline:.55rem; color:var(--track-accent) }
+#step-list { scroll-margin-top:6rem; display: flex; flex-wrap: wrap; gap: .3rem }
+#step-list a { min-width: 44px; min-height: 44px; background: #e7f4f2; color: var(--track-accent); border-radius:.45rem; display:grid; place-items:center; font-weight:600; text-decoration:none }
+main img { max-width: 100%; height: auto; object-fit: contain; display:block; margin:auto }
+main img.tray { max-height: 10rem; }
+main img.build { max-height: 62vh; }
+.pieces { color:#145653; font-weight:600; overflow-wrap:anywhere }
+#stock-table td, #stock-table th { text-align:left; padding: .35rem .65rem; border-bottom:1px solid #cad9de }
+#stock-table {font-size: .92em; width:100%; }
+@media(max-width:590px) { #toolrow { font-size:.85rem; gap:.15rem } #stock-table td,#stock-table th { padding:.2rem; overflow-wrap:anywhere } }
+@media print { #toolrow { display:none } h3 { break-before:page } }
+</style>
+
+<div id="toolrow">
+<select id="guide-language" aria-label="Language · Språk · Язык · Sprache">
+<option value="en">English</option>
+<option value="nb">Norsk bokmål</option>
+<option value="ru">Русский</option>
+<option value="de">Deutsch</option>
+</select>
+<a href="#step-list"><span lang="en" data-guide-caption="en">Stages</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этапы</span><span lang="de" data-guide-caption="de" hidden>Schritte</span></a>
+<a href="#parts"><span lang="en" data-guide-caption="en">Parts used</span><span lang="nb" data-guide-caption="nb" hidden>Deler i bruk</span><span lang="ru" data-guide-caption="ru" hidden>Расход деталей</span><span lang="de" data-guide-caption="de" hidden>Teilebedarf</span> · 150</a>
+</div>
+
+# R3PTAR · <span lang="en" data-guide-caption="en">Tracked cobra</span><span lang="nb" data-guide-caption="nb" hidden>Beltekobra</span><span lang="ru" data-guide-caption="ru" hidden>Кобра на гусеницах</span><span lang="de" data-guide-caption="de" hidden>Kettenkobra</span>
+
+<span lang="en" data-guide-caption="en">This 31313 variant uses the TRACK3R drive. Motor A swings a four-bar neck sideways. The IR head stays level. The wheeled tail and snapping jaw are omitted.</span><span lang="nb" data-guide-caption="nb" hidden>Denne varianten av 31313 bruker TRACK3R-understellet. Motor A svinger en firleddet hals sidelengs. IR-hodet holder seg vannrett. Halen med hjul og den bevegelige kjeven er utelatt.</span><span lang="ru" data-guide-caption="ru" hidden>Эта версия 31313 использует привод TRACK3R. Мотор A отклоняет четырёхзвенную шею в стороны. Голова с ИК-датчиком остаётся горизонтальной. Хвост на колёсах и подвижная челюсть исключены.</span><span lang="de" data-guide-caption="de" hidden>Diese Variante aus 31313 fährt mit dem TRACK3R-Antrieb. Motor A schwenkt den Hals über ein Viergelenk seitwärts. Der IR-Kopf bleibt waagerecht. Der Schwanz mit Rädern und der bewegliche Kiefer entfallen.</span>
+
+<span lang="en" data-guide-caption="en">Start with loose pieces from one 31313 set. Fit each dark part to the pale assembly. A single belt is one piece.</span><span lang="nb" data-guide-caption="nb" hidden>Bruk løse deler fra ett sett 31313. Monter delene i sterk farge på den lyse modellen. Et helt belte er én del.</span><span lang="ru" data-guide-caption="ru" hidden>Начните с отдельных деталей одного набора 31313. Новые детали показаны ярко, ранее установленные бледно. Каждая гусеница считается одной деталью.</span><span lang="de" data-guide-caption="de" hidden>Beginne mit den Einzelteilen eines Sets 31313. Setze die kräftig gefärbten Teile auf die blasse Baugruppe. Jedes Kettenband zählt als ein Teil.</span>
+
+![](overview.png){.build}
+
+[LEGO R3PTAR](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [LEGO TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [31313, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
+
+TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Adapted chassis and new mechanism by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/documentation/licenses-and-legal/legal-information).
+
+<nav id="step-list" aria-label="Steps">
+<a href="#step-1">1</a>
+<a href="#step-2">2</a>
+<a href="#step-3">3</a>
+<a href="#step-4">4</a>
+<a href="#step-5">5</a>
+<a href="#step-6">6</a>
+<a href="#step-7">7</a>
+<a href="#step-8">8</a>
+<a href="#step-9">9</a>
+<a href="#step-10">10</a>
+<a href="#step-11">11</a>
+<a href="#step-12">12</a>
+<a href="#step-13">13</a>
+<a href="#step-14">14</a>
+<a href="#step-15">15</a>
+<a href="#step-16">16</a>
+<a href="#step-17">17</a>
+<a href="#step-18">18</a>
+<a href="#step-19">19</a>
+<a href="#step-20">20</a>
+<a href="#step-21">21</a>
+<a href="#step-22">22</a>
+<a href="#step-23">23</a>
+<a href="#step-24">24</a>
+<a href="#step-25">25</a>
+<a href="#step-26">26</a>
+<a href="#step-27">27</a>
+<a href="#step-28">28</a>
+<a href="#step-29">29</a>
+</nav>
+
+## <span lang="en" data-guide-caption="en">Tracked base</span><span lang="nb" data-guide-caption="nb" hidden>Belteunderstell</span><span lang="ru" data-guide-caption="ru" hidden>Гусеничное шасси</span><span lang="de" data-guide-caption="de" hidden>Kettenfahrgestell</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 1 {#step-1}
+
+<span lang="en" data-guide-caption="en">Join the two small frames with one four-pin block. Put black pins in holes two and four along both side rails, counting from the middle.</span><span lang="nb" data-guide-caption="nb" hidden>Koble de to små rammene med en kloss med fire tapper. Sett svarte pinner i hull to og fire langs begge sider, regnet fra midten.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините две малые рамы блоком с четырьмя штифтами. Вставьте чёрные штифты во второе и четвёртое отверстия по обеим сторонам от центра.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die beiden kleinen Rahmen mit einem Vierfachverbinder. Setze schwarze Stifte von der Mitte aus in die zweiten und vierten Löcher beider Seiten.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 64179 · 1 × 48989 · 8 × 2780</p>
+
+![](parts/01.png){.tray}
+
+![](steps/r3ptar-01.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 2 {#step-2}
+
+<span lang="en" data-guide-caption="en">Press a long frame onto each row of four pins. Fit two four-pin blocks inside each long frame.</span><span lang="nb" data-guide-caption="nb" hidden>Trykk en lang ramme på hver rad med fire pinner. Sett to klosser med fire tapper i hver langramme.</span><span lang="ru" data-guide-caption="ru" hidden>Установите по длинной раме на каждый ряд из четырёх штифтов. Вставьте в каждую длинную раму два блока с четырьмя штифтами.</span><span lang="de" data-guide-caption="de" hidden>Drücke je einen langen Rahmen auf die vier Stifte. Setze zwei Vierfachverbinder in jeden langen Rahmen.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 64178 · 4 × 48989</p>
+
+![](parts/02.png){.tray}
+
+![](steps/r3ptar-02.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 3 {#step-3}
+
+<span lang="en" data-guide-caption="en">Lay the first large motor alongside the frames, with its red hub at the front. Fasten it with two red stop pins. Point the four black pins up for the EV3.</span><span lang="nb" data-guide-caption="nb" hidden>Legg den første store motoren langs rammene med det røde navet foran. Fest den med to røde stoppinner. Vend de fire svarte pinnene opp mot EV3.</span><span lang="ru" data-guide-caption="ru" hidden>Положите первый большой мотор вдоль рам красной ступицей вперёд. Закрепите двумя красными штифтами с упором. Четыре чёрных штифта для EV3 направьте вверх.</span><span lang="de" data-guide-caption="de" hidden>Lege den ersten großen Motor mit der roten Nabe nach vorn neben die Rahmen. Sichere ihn mit zwei roten Stiften mit Anschlag. Die vier schwarzen Stifte für den EV3 zeigen nach oben.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 95658 · 2 × 32054 · 4 × 2780</p>
+
+![](parts/03.png){.tray}
+
+<span lang="en" data-guide-caption="en">Seat the red pins before adding the EV3. The four black pins point up.</span><span lang="nb" data-guide-caption="nb" hidden>Monter røde pinner før EV3. De fire svarte pinnene peker opp.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте красные штифты до установки EV3. Четыре чёрных штифта направлены вверх.</span><span lang="de" data-guide-caption="de" hidden>Setze die roten Stifte vor dem EV3 ein. Die vier schwarzen Stifte zeigen nach oben.</span>
+
+![](details/03-1.png){.build}
+
+![](steps/r3ptar-03.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 4 {#step-4}
+
+<span lang="en" data-guide-caption="en">Mirror the motor and the two stop pins. Fit the AA battery cover before pressing the EV3 onto all four black pins.</span><span lang="nb" data-guide-caption="nb" hidden>Speil motoren og de to stoppinnene. Sett på AA-batteridekselet før du trykker EV3 på alle fire svarte pinner.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте второй мотор и два красных штифта зеркально. Закройте отсек элементов AA и посадите EV3 на все четыре чёрных штифта.</span><span lang="de" data-guide-caption="de" hidden>Spiegle Motor und Anschlagstifte. Schließe den Deckel des AA-Batteriefachs und drücke den EV3 auf alle vier schwarzen Stifte.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32054 · 1 × 95658 · 1 × 95646</p>
+
+![](parts/04.png){.tray}
+
+<span lang="en" data-guide-caption="en">View from the second motor side with the motor removed.</span><span lang="nb" data-guide-caption="nb" hidden>Sett fra siden til den andre motoren uten motor.</span><span lang="ru" data-guide-caption="ru" hidden>Вид со стороны второго мотора, мотор снят.</span><span lang="de" data-guide-caption="de" hidden>Blick von der zweiten Motorseite ohne Motor.</span>
+
+![](details/04-1.png){.build}
+
+![](steps/r3ptar-04.png){.build}
+
+## <span lang="en" data-guide-caption="en">First track</span><span lang="nb" data-guide-caption="nb" hidden>Første belte</span><span lang="ru" data-guide-caption="ru" hidden>Первая гусеница</span><span lang="de" data-guide-caption="de" hidden>Erste Kette</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 5 {#step-5}
+
+<span lang="en" data-guide-caption="en">Start the first track on the bench. Count 13 holes in the outer rail. Pin a 3L beam at each end with its middle hole over the last hole of the rail.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg det første beltet på bordet. Tell 13 hull i den ytre skinnen. Fest en 3L-bjelke i hver ende med midthullet over siste hull i skinnen.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите первую гусеницу на столе. Отсчитайте 13 отверстий во внешней балке. Установите с каждого конца по балке 3L средним отверстием над крайним отверстием длинной балки.</span><span lang="de" data-guide-caption="de" hidden>Beginne die erste Kette auf dem Tisch. Zähle 13 Löcher an der äußeren Schiene. Setze an beiden Enden einen 3L-Balken mit dem mittleren Loch über das letzte Schienenloch.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523</p>
+
+![](parts/05.png){.tray}
+
+<span lang="en" data-guide-caption="en">Place the blue pin four holes from the rear end.</span><span lang="nb" data-guide-caption="nb" hidden>Sett den blå pinnen i fjerde hull bakfra.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте синий штифт в четвёртое отверстие сзади.</span><span lang="de" data-guide-caption="de" hidden>Stecke den blauen Stift von hinten ins vierte Loch.</span>
+
+![](details/05-1.png){.build}
+
+![](steps/r3ptar-05.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 6 {#step-6}
+
+<span lang="en" data-guide-caption="en">Feed the two 8L stop axles from the outside. Slide a rim and yellow half bush onto the drive axle. Add two 2L spacers to the other axle.</span><span lang="nb" data-guide-caption="nb" hidden>Skyv inn begge 8L-akslingene med stopp fra utsiden. Sett felg og gul halvbøssing på drivakslingen og to 2L-avstandsstykker på den andre.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте обе оси 8L с упором снаружи. Наденьте на ведущую ось обод и жёлтую полувтулку. Установите две проставки 2L на другую ось.</span><span lang="de" data-guide-caption="de" hidden>Schiebe die beiden 8L-Achsen mit Anschlag von außen ein. Setze Felge und gelbe Halbbuchse auf die Antriebsachse. Stecke zwei 2L-Abstandhalter auf die andere Achse.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695</p>
+
+![](parts/06.png){.tray}
+
+![](steps/r3ptar-06.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 7 {#step-7}
+
+<span lang="en" data-guide-caption="en">Stack the third spacer and lock it with the black pin. Slide the two gears onto a 5L axle with a red bush between them.</span><span lang="nb" data-guide-caption="nb" hidden>Legg på det tredje avstandsstykket og lås med den svarte pinnen. Sett de to tannhjulene på en 5L-aksling med rød bøssing mellom.</span><span lang="ru" data-guide-caption="ru" hidden>Добавьте третью проставку и закрепите чёрным штифтом. Наденьте на ось 5L две шестерни с красной втулкой между ними.</span><span lang="de" data-guide-caption="de" hidden>Setze den dritten Abstandhalter auf und sichere ihn mit dem schwarzen Stift. Stecke beide Zahnräder mit einer roten Buchse dazwischen auf eine 5L-Achse.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713</p>
+
+![](parts/07.png){.tray}
+
+<span lang="en" data-guide-caption="en">Red bush between the two gears.</span><span lang="nb" data-guide-caption="nb" hidden>Rød bøssing mellom tannhjulene.</span><span lang="ru" data-guide-caption="ru" hidden>Красная втулка между шестернями.</span><span lang="de" data-guide-caption="de" hidden>Rote Buchse zwischen den Zahnrädern.</span>
+
+![](details/07-1.png){.build}
+
+![](steps/r3ptar-07.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 8 {#step-8}
+
+<span lang="en" data-guide-caption="en">Place the second rim on the other 5L axle with the yellow half bush on its inner side. Keep both rims parallel.</span><span lang="nb" data-guide-caption="nb" hidden>Sett den andre felgen på den andre 5L-akslingen med gul halvbøssing på innsiden. Hold felgene parallelle.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте второй обод на другую ось 5L. Жёлтую полувтулку наденьте изнутри. Проверьте параллельность ободов.</span><span lang="de" data-guide-caption="de" hidden>Setze die zweite Felge auf die andere 5L-Achse, die gelbe Halbbuchse nach innen. Richte die Felgen parallel aus.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32073 · 1 × 32123b · 1 × 56145</p>
+
+![](parts/08.png){.tray}
+
+![](steps/r3ptar-08.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 9 {#step-9}
+
+<span lang="en" data-guide-caption="en">Close the inner rail and insert the last black pin. Loop one continuous belt around both rims. Slide the long axles into the motor and frame together.</span><span lang="nb" data-guide-caption="nb" hidden>Lukk med den indre skinnen og den siste svarte pinnen. Legg ett helt belte rundt begge felgene. Før de lange akslingene inn i motor og ramme samtidig.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте внутреннюю балку и последний чёрный штифт. Натяните одну цельную гусеницу на оба обода. Одновременно введите длинные оси в мотор и раму.</span><span lang="de" data-guide-caption="de" hidden>Schließe die innere Schiene mit dem letzten schwarzen Stift. Lege ein ganzes Gummiband um beide Felgen. Führe die langen Achsen gleichzeitig in Motor und Rahmen ein.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 41239 · 1 × 2780 · 1 × 53992</p>
+
+![](parts/09.png){.tray}
+
+<span lang="en" data-guide-caption="en">The black pin and two long axle ends face the body.</span><span lang="nb" data-guide-caption="nb" hidden>Den svarte pinnen og de to lange akselendene vender mot kroppen.</span><span lang="ru" data-guide-caption="ru" hidden>Чёрный штифт и две длинные оси обращены к корпусу.</span><span lang="de" data-guide-caption="de" hidden>Der schwarze Stift und die beiden langen Achsenden zeigen zum Rumpf.</span>
+
+![](details/09-1.png){.build}
+
+![](steps/r3ptar-09.png){.build}
+
+## <span lang="en" data-guide-caption="en">Second track</span><span lang="nb" data-guide-caption="nb" hidden>Andre belte</span><span lang="ru" data-guide-caption="ru" hidden>Вторая гусеница</span><span lang="de" data-guide-caption="de" hidden>Zweite Kette</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 10 {#step-10}
+
+<span lang="en" data-guide-caption="en">Start the opposite track on a fresh 13L rail. Mirror the 3L beams and the blue pin so the long ends point toward the chassis.</span><span lang="nb" data-guide-caption="nb" hidden>Begynn det andre beltet på en ny 13L-skinne. Speil 3L-bjelkene og den blå pinnen slik at de lange endene peker mot understellet.</span><span lang="ru" data-guide-caption="ru" hidden>Начните вторую гусеницу на новой балке 13L. Зеркально поставьте балки 3L и синий штифт длинными концами к шасси.</span><span lang="de" data-guide-caption="de" hidden>Beginne die andere Kette mit einer neuen 13L-Schiene. Spiegle die 3L-Balken und den blauen Stift. Die langen Enden zeigen zum Fahrgestell.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 41239 · 2 × 2780 · 1 × 6558 · 2 × 32523</p>
+
+![](parts/10.png){.tray}
+
+<span lang="en" data-guide-caption="en">Mirror the three pins.</span><span lang="nb" data-guide-caption="nb" hidden>Speil de tre pinnene.</span><span lang="ru" data-guide-caption="ru" hidden>Установите три штифта зеркально.</span><span lang="de" data-guide-caption="de" hidden>Spiegle die drei Stifte.</span>
+
+![](details/10-1.png){.build}
+
+![](steps/r3ptar-10.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 11 {#step-11}
+
+<span lang="en" data-guide-caption="en">Insert both 8L axles from the outer face. Repeat the rim, half bush and the first two spacers.</span><span lang="nb" data-guide-caption="nb" hidden>Før begge 8L-akslingene inn fra utsiden. Gjenta med felg, halvbøssing og de to første avstandsstykkene.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте обе оси 8L снаружи. Повторите установку обода, полувтулки и первых двух проставок.</span><span lang="de" data-guide-caption="de" hidden>Führe beide 8L-Achsen von außen ein. Wiederhole Felge, Halbbuchse und die ersten beiden Abstandhalter.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 55013 · 1 × 56145 · 1 × 32123b · 2 × 74695</p>
+
+![](parts/11.png){.tray}
+
+![](steps/r3ptar-11.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 12 {#step-12}
+
+<span lang="en" data-guide-caption="en">Fit the third spacer and its pin. Put the red bush between the gears on the 5L axle.</span><span lang="nb" data-guide-caption="nb" hidden>Sett inn tredje avstandsstykke med pinnen. Sett den røde bøssingen mellom tannhjulene på 5L-akslingen.</span><span lang="ru" data-guide-caption="ru" hidden>Установите третью проставку и штифт. Поместите красную втулку между шестернями на оси 5L.</span><span lang="de" data-guide-caption="de" hidden>Befestige den dritten Abstandhalter mit seinem Stift. Setze die rote Buchse auf der 5L-Achse zwischen die Zahnräder.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 74695 · 1 × 2780 · 1 × 32073 · 2 × 32498 · 1 × 3713</p>
+
+![](parts/12.png){.tray}
+
+<span lang="en" data-guide-caption="en">Secure the stack of three spacers.</span><span lang="nb" data-guide-caption="nb" hidden>Fest stabelen med tre avstandsstykker.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите три проставки вместе.</span><span lang="de" data-guide-caption="de" hidden>Sichere die drei übereinanderliegenden Abstandhalter.</span>
+
+![](details/12-1.png){.build}
+
+![](steps/r3ptar-12.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 13 {#step-13}
+
+<span lang="en" data-guide-caption="en">Add the remaining rim, axle and half bush. Check the yellow pieces face inward on both tracks.</span><span lang="nb" data-guide-caption="nb" hidden>Sett inn siste felg, aksling og halvbøssing. Sjekk at de gule delene vender innover på begge belter.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте последний обод, ось и полувтулку. На обеих гусеницах жёлтые детали должны быть внутри.</span><span lang="de" data-guide-caption="de" hidden>Montiere die letzte Felge mit Achse und Halbbuchse. An beiden Ketten zeigen die gelben Teile nach innen.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32073 · 1 × 32123b · 1 × 56145</p>
+
+![](parts/13.png){.tray}
+
+![](steps/r3ptar-13.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 14 {#step-14}
+
+<span lang="en" data-guide-caption="en">Fit the inner rail and its pin, wrap the second belt and seat both axles. Roll each belt slowly by hand to check for binding.</span><span lang="nb" data-guide-caption="nb" hidden>Fest den indre skinnen med pinnen, legg på det andre beltet og skyv begge akslingene inn. Drei beltene sakte for hånd og se at de går fritt.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите внутреннюю балку штифтом, натяните вторую гусеницу и посадите обе оси. Медленно проверните гусеницы рукой и убедитесь, что их не заедает.</span><span lang="de" data-guide-caption="de" hidden>Montiere die innere Schiene mit dem Stift, lege das zweite Band auf und schiebe beide Achsen hinein. Bewege jede Kette langsam von Hand und prüfe den freien Lauf.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 41239 · 1 × 2780 · 1 × 53992</p>
+
+![](parts/14.png){.tray}
+
+<span lang="en" data-guide-caption="en">Turn this face toward the second motor.</span><span lang="nb" data-guide-caption="nb" hidden>Vend denne siden mot den andre motoren.</span><span lang="ru" data-guide-caption="ru" hidden>Поверните эту сторону ко второму мотору.</span><span lang="de" data-guide-caption="de" hidden>Drehe diese Seite zum zweiten Motor.</span>
+
+![](details/14-1.png){.build}
+
+![](steps/r3ptar-14.png){.build}
+
+## <span lang="en" data-guide-caption="en">Front motor</span><span lang="nb" data-guide-caption="nb" hidden>Motor foran</span><span lang="ru" data-guide-caption="ru" hidden>Передний мотор</span><span lang="de" data-guide-caption="de" hidden>Frontmotor</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 15 {#step-15}
+
+<span lang="en" data-guide-caption="en">Push one red stop pin through each upper motor lug. Leave the short bush ends outside.</span><span lang="nb" data-guide-caption="nb" hidden>Trykk en rød stoppinne gjennom det øvre festet på hver motor. La de korte bøssingendene være på utsiden.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте по красному штифту с упором в верхнее крепление каждого мотора. Короткие концы со втулкой оставьте снаружи.</span><span lang="de" data-guide-caption="de" hidden>Stecke je einen roten Anschlagstift durch die obere Motorlasche. Die kurzen Buchsenenden bleiben außen.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32054</p>
+
+![](parts/15.png){.tray}
+
+<span lang="en" data-guide-caption="en">Insert the red pins from the outside.</span><span lang="nb" data-guide-caption="nb" hidden>Før de røde pinnene inn fra utsiden.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте красные штифты снаружи.</span><span lang="de" data-guide-caption="de" hidden>Stecke die roten Stifte von außen ein.</span>
+
+![](details/15-1.png){.build}
+
+![](steps/r3ptar-15.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 16 {#step-16}
+
+<span lang="en" data-guide-caption="en">Start the medium motor separately. Slide the 5L axle through the middle side hole. Fit the rear red sleeves with the black pins facing up and blue ends facing out.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg den mellomstore motoren for seg. Før 5L-akslingen gjennom det midterste sidehullet. Monter de bakre røde hylsene med svarte pinner opp og blå ender ut.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите средний мотор отдельно. Проденьте ось 5L через среднее боковое отверстие. Установите задние красные муфты чёрными штифтами вверх и синими концами наружу.</span><span lang="de" data-guide-caption="de" hidden>Baue den mittleren Motor separat. Führe die 5L-Achse durch das mittlere Seitenloch. Stecke die hinteren roten Hülsen mit schwarzen Stiften nach oben und blauen Enden nach außen auf.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 99455 · 1 × 32073 · 4 × 43093 · 2 × 32034 · 2 × 2780</p>
+
+![](parts/16.png){.tray}
+
+<span lang="en" data-guide-caption="en">Fit the short blue axle pins into the side holes first.</span><span lang="nb" data-guide-caption="nb" hidden>Sett de korte blå akselpinnene i sidehullene først.</span><span lang="ru" data-guide-caption="ru" hidden>Сначала поставьте короткие синие штифты в боковые отверстия.</span><span lang="de" data-guide-caption="de" hidden>Stecke zuerst die kurzen blauen Achsstifte in die seitlichen Löcher.</span>
+
+![](details/16-1.png){.build}
+
+![](steps/r3ptar-16.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 17 {#step-17}
+
+<span lang="en" data-guide-caption="en">Seat the second pair of sleeves over the exposed axle ends. Keep the black pins parallel to the first pair.</span><span lang="nb" data-guide-caption="nb" hidden>Sett det andre hylseparet på akselenden på hver side. Hold de svarte pinnene parallelle med det første paret.</span><span lang="ru" data-guide-caption="ru" hidden>Посадите вторую пару муфт на концы оси. Чёрные штифты должны быть параллельны первой паре.</span><span lang="de" data-guide-caption="de" hidden>Setze das zweite Hülsenpaar auf die freien Achsenden. Die schwarzen Stifte stehen parallel zum ersten Paar.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32034 · 2 × 2780 · 2 × 43093</p>
+
+![](parts/17.png){.tray}
+
+<span lang="en" data-guide-caption="en">Keep the black pins accessible for the two locks.</span><span lang="nb" data-guide-caption="nb" hidden>Hold de svarte pinnene frie for de to låsene.</span><span lang="ru" data-guide-caption="ru" hidden>Оставьте чёрные штифты свободными для двух фиксаторов.</span><span lang="de" data-guide-caption="de" hidden>Lass die schwarzen Stifte für die zwei Riegel frei.</span>
+
+![](details/17-1.png){.build}
+
+![](steps/r3ptar-17.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 18 {#step-18}
+
+<span lang="en" data-guide-caption="en">Centre the 7L axle through the next side hole toward the drive socket. Put a red bush and a red axle joiner on each side.</span><span lang="nb" data-guide-caption="nb" hidden>Sentrer 7L-akslingen i neste sidehull mot drivuttaket. Sett en rød bøssing og en rød skjøtehylse på hver side.</span><span lang="ru" data-guide-caption="ru" hidden>Отцентрируйте ось 7L в следующем отверстии ближе к выходу мотора. Поставьте с каждой стороны красную втулку и красную муфту оси.</span><span lang="de" data-guide-caption="de" hidden>Zentriere die 7L-Achse im nächsten Loch zum Abtrieb. Setze auf jede Seite eine rote Buchse und einen roten Achsverbinder.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 44294 · 2 × 3713 · 2 × 59443</p>
+
+![](parts/18.png){.tray}
+
+<span lang="en" data-guide-caption="en">Leave room in each joiner for a 3L axle.</span><span lang="nb" data-guide-caption="nb" hidden>La det være plass i hver skjøtehylse til en 3L-aksling.</span><span lang="ru" data-guide-caption="ru" hidden>Оставьте в каждой муфте место для оси 3L.</span><span lang="de" data-guide-caption="de" hidden>Lass in jedem Verbinder Platz für eine 3L-Achse.</span>
+
+![](details/18-1.png){.build}
+
+![](steps/r3ptar-18.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 19 {#step-19}
+
+<span lang="en" data-guide-caption="en">Fit a 3L axle in each joiner. Slide a bent support over each axle and both blue pin ends. Secure the white teeth and fit the black pins.</span><span lang="nb" data-guide-caption="nb" hidden>Sett en 3L-aksling i hver skjøtehylse. Skyv en knekkbjelke på hver aksling og begge blå pinner. Fest de hvite tennene og sett inn de svarte pinnene.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте оси 3L в муфты. Наденьте угловые опоры на оси и оба синих конца. Установите белые зубья и чёрные штифты.</span><span lang="de" data-guide-caption="de" hidden>Stecke je eine 3L-Achse in die Verbinder. Schiebe die Winkelbalken auf die Achsen und die beiden blauen Stiftenden. Befestige die weißen Zähne und die schwarzen Stifte.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 4519 · 2 × 32348 · 2 × 2780 · 2 × 41669</p>
+
+![](parts/19.png){.tray}
+
+<span lang="en" data-guide-caption="en">Insert the two black pins at the bends.</span><span lang="nb" data-guide-caption="nb" hidden>Sett begge svarte pinner i knekkene.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте два чёрных штифта в изгибы.</span><span lang="de" data-guide-caption="de" hidden>Setze die beiden schwarzen Stifte an den Knicken ein.</span>
+
+![](details/19-1.png){.build}
+
+![](steps/r3ptar-19.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 20 {#step-20}
+
+<span lang="en" data-guide-caption="en">Connect the outer bent braces with blue axle pins. Lower the motor between the tracks with its output facing forward. Press the braces onto the red stop pins.</span><span lang="nb" data-guide-caption="nb" hidden>Fest de ytre knekkbjelkene med blå akselpinner. Senk motoren mellom beltene med uttaket fremover. Trykk bjelkene på de røde stoppinnene.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините наружные опоры синими штифтами с осью. Опустите мотор между гусеницами выходом вперёд. Посадите опоры на красные штифты.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die äußeren Winkelbalken mit blauen Achsstiften. Senke den Motor zwischen die Ketten, Abtrieb nach vorn. Drücke die Streben auf die roten Anschlagstifte.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 32348 · 2 × 43093</p>
+
+![](parts/20.png){.tray}
+
+<span lang="en" data-guide-caption="en">Join the bent beams in pairs before fitting them to the motors.</span><span lang="nb" data-guide-caption="nb" hidden>Koble knekkbjelkene parvis før de festes til motorene.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините угловые балки попарно перед установкой на моторы.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die Winkelbalken paarweise, bevor du sie an den Motoren befestigst.</span>
+
+![](details/20-1.png){.build}
+
+![](steps/r3ptar-20.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 21 {#step-21}
+
+<span lang="en" data-guide-caption="en">Slide a red bush up to the stud on each dark tan axle. Push the free end in through the motor lug and brace. Leave the studs outside. Connect the medium motor to A.</span><span lang="nb" data-guide-caption="nb" hidden>Skyv en rød bøssing inn til knotten på hver mørk beige aksling. Før den frie enden gjennom motorfestet og støtten. La knottene vende ut. Koble den mellomstore motoren til A.</span><span lang="ru" data-guide-caption="ru" hidden>Сдвиньте красную втулку до выступа на каждой тёмно-бежевой оси. Вставьте свободный конец через проушину мотора в опору. Выступы остаются снаружи. Подключите средний мотор к A.</span><span lang="de" data-guide-caption="de" hidden>Schiebe auf jede dunkelbeige Achse eine rote Buchse bis zur Noppe. Schiebe das freie Ende durch Motorlasche und Strebe. Die Noppen bleiben außen. Schließe den mittleren Motor an A an.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 6587 · 2 × 3713</p>
+
+![](parts/21.png){.tray}
+
+<span lang="en" data-guide-caption="en">Prepare two identical axles.</span><span lang="nb" data-guide-caption="nb" hidden>Gjør klar to like akslinger.</span><span lang="ru" data-guide-caption="ru" hidden>Подготовьте две одинаковые оси.</span><span lang="de" data-guide-caption="de" hidden>Bereite zwei gleiche Achsen vor.</span>
+
+![](details/21-1.png){.build}
+
+![](steps/r3ptar-21.png){.build}
+
+## <span lang="en" data-guide-caption="en">Motor face</span><span lang="nb" data-guide-caption="nb" hidden>Motorfront</span><span lang="ru" data-guide-caption="ru" hidden>Передняя опора</span><span lang="de" data-guide-caption="de" hidden>Motorfront</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 22 {#step-22}
+
+<span lang="en" data-guide-caption="en">Press a black 2L beam over each pair of exposed pins on the red motor mounts.</span><span lang="nb" data-guide-caption="nb" hidden>Trykk en svart 2L-bjelke på hvert par frie pinner på de røde motorfestene.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините каждую пару выступающих штифтов на красных креплениях мотора чёрной балкой 2L.</span><span lang="de" data-guide-caption="de" hidden>Stecke auf jedes freie Stiftpaar der roten Motorhalterungen einen schwarzen 2L-Balken.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 74695</p>
+
+![](parts/22.png){.tray}
+
+![](steps/r3ptar-22.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 23 {#step-23}
+
+<span lang="en" data-guide-caption="en">Put two black pins beside the motor socket. Fit a 9L bar across them. Keep its middle hole clear for the shaft.</span><span lang="nb" data-guide-caption="nb" hidden>Sett to svarte pinner ved siden av motoruttaket. Fest en 9L-bjelke på tvers. Hold midthullet fritt for akslingen.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте два чёрных штифта по бокам от выхода мотора. Установите поперечную балку 9L. Оставьте среднее отверстие для оси.</span><span lang="de" data-guide-caption="de" hidden>Stecke zwei schwarze Stifte neben den Abtrieb. Setze einen 9L-Balken quer darüber. Lasse das mittlere Loch für die Achse frei.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 2 × 2780 · 1 × 40490</p>
+
+![](parts/23.png){.tray}
+
+<span lang="en" data-guide-caption="en">Pin positions before the bar.</span><span lang="nb" data-guide-caption="nb" hidden>Pinner før tverrbjelken.</span><span lang="ru" data-guide-caption="ru" hidden>Штифты до установки поперечины.</span><span lang="de" data-guide-caption="de" hidden>Stifte vor der Querstrebe.</span>
+
+![](details/23-1.png){.build}
+
+![](steps/r3ptar-23.png){.build}
+
+## <span lang="en" data-guide-caption="en">Cobra linkage</span><span lang="nb" data-guide-caption="nb" hidden>Koblingen til kobraen</span><span lang="ru" data-guide-caption="ru" hidden>Механизм кобры</span><span lang="de" data-guide-caption="de" hidden>Kobragestänge</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 24 {#step-24}
+
+<span lang="en" data-guide-caption="en">Hold the driven 9L upright. Lock the red crank on its front with a red 2L axle through hole 3. Pass a grey 5L through hole 1, the crossbar and into motor A. Fit the red bush.</span><span lang="nb" data-guide-caption="nb" hidden>Hold den drevne 9L-bjelken loddrett. Lås sveiven foran med en rød 2L-aksling i hull 3. Før grå 5L gjennom hull 1, tverrbjelken og inn i motor A. Monter rød bøssing.</span><span lang="ru" data-guide-caption="ru" hidden>Держите ведущую балку 9L вертикально. Закрепите кривошип спереди красной осью 2L в отверстии 3. Проведите серую ось 5L через отверстие 1 и поперечину в мотор A. Наденьте красную втулку.</span><span lang="de" data-guide-caption="de" hidden>Halte den angetriebenen 9L-Balken senkrecht. Sichere die Kurbel vorn mit der roten 2L-Achse in Loch 3. Schiebe die graue 5L-Achse durch Loch 1 und die Querstrebe in Motor A. Setze die rote Buchse auf.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32184 · 1 × 40490 · 1 × 32062 · 1 × 32073 · 1 × 3713</p>
+
+![](parts/24.png){.tray}
+
+<span lang="en" data-guide-caption="en">Both crank holes are keyed.</span><span lang="nb" data-guide-caption="nb" hidden>Begge hullene i sveiven er krysshull.</span><span lang="ru" data-guide-caption="ru" hidden>Оба отверстия кривошипа крестообразные.</span><span lang="de" data-guide-caption="de" hidden>Beide Kurbelbohrungen sind Kreuzlöcher.</span>
+
+![](details/24-1.png){.build}
+
+![](steps/r3ptar-24.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 25 {#step-25}
+
+<span lang="en" data-guide-caption="en">Count four holes from the motor shaft to the end of the crossbar. Fit the second upright on a 3L axle. Capture the joint with two yellow half bushes without squeezing the beams.</span><span lang="nb" data-guide-caption="nb" hidden>Tell fire hull fra motorakslingen til enden av tverrbjelken. Fest den andre stolpen på en 3L-aksling. Lås med to gule halvbøssinger uten å klemme bjelkene sammen.</span><span lang="ru" data-guide-caption="ru" hidden>Отсчитайте четыре шага от оси мотора до края поперечины. Установите вторую стойку на ось 3L. Закрепите двумя жёлтыми полувтулками, не сжимая балки.</span><span lang="de" data-guide-caption="de" hidden>Zähle von der Motorachse vier Lochabstände zum Ende der Querstrebe. Setze den zweiten Balken auf eine 3L-Achse. Sichere ihn mit zwei gelben Halbbuchsen, ohne die Balken einzuklemmen.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 40490 · 1 × 4519 · 2 × 32123b</p>
+
+![](parts/25.png){.tray}
+
+<span lang="en" data-guide-caption="en">Fit one yellow stop on each side.</span><span lang="nb" data-guide-caption="nb" hidden>Sett en gul stopper på hver side.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте жёлтые ограничители с двух сторон.</span><span lang="de" data-guide-caption="de" hidden>Bringe auf beiden Seiten einen gelben Anschlag an.</span>
+
+![](details/25-1.png){.build}
+
+![](steps/r3ptar-25.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 26 {#step-26}
+
+<span lang="en" data-guide-caption="en">Bridge the top holes with a black 5L on the front. Use a 3L axle and two yellow half bushes at each end. Both uprights must remain parallel.</span><span lang="nb" data-guide-caption="nb" hidden>Fest en svart 5L på forsiden over de øverste hullene. Bruk en 3L-aksling og to gule halvbøssinger i hver ende. Stolpene skal være parallelle.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините верхние отверстия спереди чёрной балкой 5L. Поставьте ось 3L и две жёлтые полувтулки на каждом конце. Стойки должны оставаться параллельными.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die obersten Löcher vorn mit einem schwarzen 5L-Balken. Verwende an beiden Enden je eine 3L-Achse und zwei gelbe Halbbuchsen. Die Arme bleiben parallel.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32316 · 2 × 4519 · 4 × 32123b</p>
+
+![](parts/26.png){.tray}
+
+![](steps/r3ptar-26.png){.build}
+
+## <span lang="en" data-guide-caption="en">Head and fangs</span><span lang="nb" data-guide-caption="nb" hidden>Hode og hoggtenner</span><span lang="ru" data-guide-caption="ru" hidden>Голова и клыки</span><span lang="de" data-guide-caption="de" hidden>Kopf und Fangzähne</span>
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 27 {#step-27}
+
+<span lang="en" data-guide-caption="en">Pin the small L to holes 2 and 3 on the top bar, starting at the driven end. Fit the grey block with a black pin below and a blue axle pin in the top cross hole.</span><span lang="nb" data-guide-caption="nb" hidden>Fest den lille L-bjelken i hull 2 og 3 fra den drevne siden på toppbjelken. Fest den grå klossen med svart pinne nederst og blå akselpinne i krysshullet øverst.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите малый уголок в отверстиях 2 и 3 верхней балки от ведущего конца. Поставьте серый блок на чёрный штифт снизу и синий штифт с осью в верхнее крестовое отверстие.</span><span lang="de" data-guide-caption="de" hidden>Befestige den kleinen Winkel an Loch 2 und 3 vom angetriebenen Ende der oberen Strebe. Sichere den grauen Block unten mit einem schwarzen Stift und oben mit einem blauen Achsstift im Kreuzloch.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32140 · 3 × 2780 · 1 × 48989 · 1 × 43093</p>
+
+![](parts/27.png){.tray}
+
+<span lang="en" data-guide-caption="en">Push the axle end into the L. Keep both round ends facing forward.</span><span lang="nb" data-guide-caption="nb" hidden>Sett akselenden inn i L-bjelken. Begge runde endene skal vende fremover.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте конец с осью в уголок. Оба круглых конца направлены вперёд.</span><span lang="de" data-guide-caption="de" hidden>Drücke das Achsende in den Winkel. Beide runden Enden zeigen nach vorn.</span>
+
+![](details/27-1.png){.build}
+
+![](steps/r3ptar-27.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 28 {#step-28}
+
+<span lang="en" data-guide-caption="en">Point the dark sensor windows forward. Slide a 3 × 5 L on each side of the grey four-pin block. Put the blue 3L pins through the first and third sensor holes.</span><span lang="nb" data-guide-caption="nb" hidden>Vend de mørke sensorvinduene fremover. Fest en 3 × 5 L-bjelke på hver side av den grå klossen med fire tapper. Sett blå 3L-pinner i første og tredje sensorhull.</span><span lang="ru" data-guide-caption="ru" hidden>Поверните тёмные окна датчика вперёд. Поставьте уголки 3 × 5 с двух сторон серого блока с четырьмя штифтами. Вставьте синие штифты 3L в первое и третье отверстия датчика.</span><span lang="de" data-guide-caption="de" hidden>Richte die dunklen Sensorfenster nach vorn. Setze je einen 3 × 5-Winkel auf beide Seiten des grauen Vierfachverbinders. Schiebe die blauen 3L-Stifte durch das erste und dritte Sensorloch.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 95654 · 2 × 32526 · 2 × 6558</p>
+
+![](parts/28.png){.tray}
+
+<span lang="en" data-guide-caption="en">Leave the central hole for the teeth.</span><span lang="nb" data-guide-caption="nb" hidden>La midthullet stå åpent til tennene.</span><span lang="ru" data-guide-caption="ru" hidden>Оставьте среднее отверстие для клыков.</span><span lang="de" data-guide-caption="de" hidden>Das mittlere Loch bleibt für die Zähne frei.</span>
+
+![](details/28-1.png){.build}
+
+![](steps/r3ptar-28.png){.build}
+
+### <span lang="en" data-guide-caption="en">Stage</span><span lang="nb" data-guide-caption="nb" hidden>Trinn</span><span lang="ru" data-guide-caption="ru" hidden>Этап</span><span lang="de" data-guide-caption="de" hidden>Schritt</span> 29 {#step-29}
+
+<span lang="en" data-guide-caption="en">Centre the 5L axle in the middle sensor hole. Press both white teeth onto it pointing down. Connect the tracks to B and D and leave slack in the 50 cm lead to input 4.</span><span lang="nb" data-guide-caption="nb" hidden>Sentrer en 5L-aksling i det midterste sensorhullet. Fest de hvite tennene med spissene ned. Koble beltene til B og D og la 50 cm-ledningen til inngang 4 ha slakk.</span><span lang="ru" data-guide-caption="ru" hidden>Отцентрируйте ось 5L в среднем отверстии датчика. Наденьте белые клыки остриём вниз. Подключите гусеницы к B и D. Оставьте запас длины кабеля 50 см к входу 4.</span><span lang="de" data-guide-caption="de" hidden>Zentriere die 5L-Achse im mittleren Sensorloch. Setze die weißen Zähne mit den Spitzen nach unten auf. Verbinde die Ketten mit B und D. Führe das 50-cm-Kabel locker zu Eingang 4.</span>
+
+<p class="pieces"><span lang="en" data-guide-caption="en">Loose parts</span><span lang="nb" data-guide-caption="nb" hidden>Løse deler</span><span lang="ru" data-guide-caption="ru" hidden>Детали</span><span lang="de" data-guide-caption="de" hidden>Einzelteile</span> · 1 × 32073 · 2 × 41669</p>
+
+![](parts/29.png){.tray}
+
+<span lang="en" data-guide-caption="en">The cable leaves above the bracket.</span><span lang="nb" data-guide-caption="nb" hidden>Ledningen går ut over festet.</span><span lang="ru" data-guide-caption="ru" hidden>Кабель выходит над креплением.</span><span lang="de" data-guide-caption="de" hidden>Das Kabel verläuft über der Halterung.</span>
+
+![](details/29-1.png){.build}
+
+![](steps/r3ptar-29.png){.build}
+
+<span lang="en" data-guide-caption="en">Start with both arms upright. Limit A to 18° either side of centre. Check the cable clears the grey block at both ends of travel. The original mission program uses a different linkage.</span><span lang="nb" data-guide-caption="nb" hidden>Start med begge armene loddrett. Begrens A til 18° på hver side av midten. Sjekk at kabelen går klar av den grå klossen i begge ytterstillinger. Originalprogrammet bruker en annen mekanisme.</span><span lang="ru" data-guide-caption="ru" hidden>Начинайте с вертикальных рычагов. Ограничьте ход A углом 18° в каждую сторону от центра. В крайних положениях кабель не должен задевать серый блок. В исходной программе используется другой механизм.</span><span lang="de" data-guide-caption="de" hidden>Beginne mit senkrechten Armen. Begrenze A auf 18° zu jeder Seite der Mitte. Prüfe in beiden Endlagen, ob das Kabel am grauen Block vorbeiläuft. Das Originalprogramm verwendet ein anderes Gestänge.</span>
+
+<span lang="en" data-guide-caption="en">Checked in CAD. Cable flex, torque and track tension need a physical test.</span><span lang="nb" data-guide-caption="nb" hidden>Kontrollert i CAD. Kabelbøy, dreiemoment og beltestramming må testes fysisk.</span><span lang="ru" data-guide-caption="ru" hidden>Проверено в CAD. Изгиб кабеля, момент мотора и натяжение гусениц требуют проверки на модели.</span><span lang="de" data-guide-caption="de" hidden>In CAD geprüft. Kabelbiegung, Drehmoment und Kettenspannung müssen am Modell geprüft werden.</span>
+
+## <span lang="en" data-guide-caption="en">Parts used</span><span lang="nb" data-guide-caption="nb" hidden>Deler i bruk</span><span lang="ru" data-guide-caption="ru" hidden>Расход деталей</span><span lang="de" data-guide-caption="de" hidden>Teilebedarf</span> {#parts}
+
+**150** · [31313](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
+
+<table id="stock-table"><thead><tr><th>LDraw</th><th>LEGO</th><th><span lang="en" data-guide-caption="en">Colour</span><span lang="nb" data-guide-caption="nb" hidden>Farge</span><span lang="ru" data-guide-caption="ru" hidden>Цвет</span><span lang="de" data-guide-caption="de" hidden>Farbe</span></th><th><span lang="en" data-guide-caption="en">Used / set</span><span lang="nb" data-guide-caption="nb" hidden>Brukt / sett</span><span lang="ru" data-guide-caption="ru" hidden>Нужно / есть</span><span lang="de" data-guide-caption="de" hidden>Bedarf / Set</span></th></tr></thead><tbody>
+<tr><td>2780</td><td>4121715</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>31 / 95</td></tr>
+<tr><td>32034</td><td>4234429</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>4 / 6</td></tr>
+<tr><td>32054</td><td>4140806</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>6 / 10</td></tr>
+<tr><td>32062</td><td>4142865</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>1 / 12</td></tr>
+<tr><td>32073</td><td>4211639</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>7 / 9</td></tr>
+<tr><td>32123b</td><td>4239601</td><td><span lang="en" data-guide-caption="en">yellow</span><span lang="nb" data-guide-caption="nb" hidden>gul</span><span lang="ru" data-guide-caption="ru" hidden>жёлтый</span><span lang="de" data-guide-caption="de" hidden>gelb</span></td><td>10 / 11</td></tr>
+<tr><td>32140</td><td>4120017</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>1 / 8</td></tr>
+<tr><td>32184</td><td>4128598</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>1 / 17</td></tr>
+<tr><td>32316</td><td>4142135</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>1 / 10</td></tr>
+<tr><td>32348</td><td>4128593</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>4 / 4</td></tr>
+<tr><td>32498</td><td>4255563</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>4 / 5</td></tr>
+<tr><td>32523</td><td>4142822</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>4 / 12</td></tr>
+<tr><td>32526</td><td>4142823</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>2 / 6</td></tr>
+<tr><td>3713</td><td>4227155</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>7 / 9</td></tr>
+<tr><td>40490</td><td>4645732</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>3 / 8</td></tr>
+<tr><td>41239</td><td>4522933</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>4 / 4</td></tr>
+<tr><td>41669</td><td>4173941</td><td><span lang="en" data-guide-caption="en">white</span><span lang="nb" data-guide-caption="nb" hidden>hvit</span><span lang="ru" data-guide-caption="ru" hidden>белый</span><span lang="de" data-guide-caption="de" hidden>weiß</span></td><td>4 / 4</td></tr>
+<tr><td>43093</td><td>4206482</td><td><span lang="en" data-guide-caption="en">blue</span><span lang="nb" data-guide-caption="nb" hidden>blå</span><span lang="ru" data-guide-caption="ru" hidden>синий</span><span lang="de" data-guide-caption="de" hidden>blau</span></td><td>9 / 28</td></tr>
+<tr><td>44294</td><td>4211805</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>1 / 2</td></tr>
+<tr><td>4519</td><td>4211815</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>5 / 22</td></tr>
+<tr><td>48989</td><td>4225033</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>6 / 12</td></tr>
+<tr><td>53992</td><td>6044688</td><td><span lang="en" data-guide-caption="en">rubber</span><span lang="nb" data-guide-caption="nb" hidden>gummi</span><span lang="ru" data-guide-caption="ru" hidden>резина</span><span lang="de" data-guide-caption="de" hidden>Gummi</span></td><td>2 / 2</td></tr>
+<tr><td>55013</td><td>4499858</td><td><span lang="en" data-guide-caption="en">dark grey</span><span lang="nb" data-guide-caption="nb" hidden>mørk grå</span><span lang="ru" data-guide-caption="ru" hidden>тёмно-серый</span><span lang="de" data-guide-caption="de" hidden>dunkelgrau</span></td><td>4 / 6</td></tr>
+<tr><td>56145</td><td>4299389</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>4 / 4</td></tr>
+<tr><td>59443</td><td>4513174</td><td><span lang="en" data-guide-caption="en">red</span><span lang="nb" data-guide-caption="nb" hidden>rød</span><span lang="ru" data-guide-caption="ru" hidden>красный</span><span lang="de" data-guide-caption="de" hidden>rot</span></td><td>2 / 3</td></tr>
+<tr><td>64178</td><td>4540797</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>2 / 2</td></tr>
+<tr><td>64179</td><td>4539880</td><td><span lang="en" data-guide-caption="en">grey</span><span lang="nb" data-guide-caption="nb" hidden>grå</span><span lang="ru" data-guide-caption="ru" hidden>серый</span><span lang="de" data-guide-caption="de" hidden>grau</span></td><td>2 / 2</td></tr>
+<tr><td>6558</td><td>4514553</td><td><span lang="en" data-guide-caption="en">blue</span><span lang="nb" data-guide-caption="nb" hidden>blå</span><span lang="ru" data-guide-caption="ru" hidden>синий</span><span lang="de" data-guide-caption="de" hidden>blau</span></td><td>4 / 38</td></tr>
+<tr><td>6587</td><td>6031821</td><td><span lang="en" data-guide-caption="en">dark tan</span><span lang="nb" data-guide-caption="nb" hidden>mørk beige</span><span lang="ru" data-guide-caption="ru" hidden>тёмно-бежевый</span><span lang="de" data-guide-caption="de" hidden>dunkelbeige</span></td><td>2 / 4</td></tr>
+<tr><td>74695</td><td>6006140</td><td><span lang="en" data-guide-caption="en">black</span><span lang="nb" data-guide-caption="nb" hidden>svart</span><span lang="ru" data-guide-caption="ru" hidden>чёрный</span><span lang="de" data-guide-caption="de" hidden>schwarz</span></td><td>8 / 10</td></tr>
+<tr><td>95646</td><td>6009996</td><td><span lang="en" data-guide-caption="en">white</span><span lang="nb" data-guide-caption="nb" hidden>hvit</span><span lang="ru" data-guide-caption="ru" hidden>белый</span><span lang="de" data-guide-caption="de" hidden>weiß</span></td><td>1 / 1</td></tr>
+<tr><td>95654</td><td>6009811</td><td><span lang="en" data-guide-caption="en">white</span><span lang="nb" data-guide-caption="nb" hidden>hvit</span><span lang="ru" data-guide-caption="ru" hidden>белый</span><span lang="de" data-guide-caption="de" hidden>weiß</span></td><td>1 / 1</td></tr>
+<tr><td>95658</td><td>6009430</td><td><span lang="en" data-guide-caption="en">white</span><span lang="nb" data-guide-caption="nb" hidden>hvit</span><span lang="ru" data-guide-caption="ru" hidden>белый</span><span lang="de" data-guide-caption="de" hidden>weiß</span></td><td>2 / 2</td></tr>
+<tr><td>99455</td><td>6008577</td><td><span lang="en" data-guide-caption="en">white</span><span lang="nb" data-guide-caption="nb" hidden>hvit</span><span lang="ru" data-guide-caption="ru" hidden>белый</span><span lang="de" data-guide-caption="de" hidden>weiß</span></td><td>1 / 1</td></tr>
+</tbody></table>
+
+[LEGO R3PTAR](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_R3PTAR.pdf) · [LEGO TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [31313, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
+
+TRACK3R · [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Adapted chassis and new mechanism by ev3-rbf contributors. [LDraw.org](https://library.ldraw.org/documentation/licenses-and-legal/legal-information).
+
+<script>
+const language = document.getElementById('guide-language');
+function translate() {
+  document.documentElement.lang = language.value;
+  document.querySelectorAll('[data-guide-caption]').forEach(
+    p => p.hidden = p.dataset.guideCaption !== language.value);
+}
+language.addEventListener('change', translate);
+translate();
+</script>
