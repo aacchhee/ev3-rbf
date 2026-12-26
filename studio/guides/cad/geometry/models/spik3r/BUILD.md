@@ -242,6 +242,10 @@ Install both rear L-beams. Leave a red stop pin partway through the top hole of 
 
 ### 29
 
+![Parts for one outer leg](outer-leg-parts.png)
+
+![Fasteners before closing the leg](outer-leg-fasteners.png)
+
 Make one outer leg. Put the blade and red angle connector between two bent beams, with a blue pin at the knee.
 
 [LEGO pp. 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 2 × black `32271` · 1 × blue `6558` · 1 × grey `4519` · 1 × grey `87082` · 1 × red `32192` · 1 × blue `43093` · 1 × red `98568p02`

@@ -101,10 +101,26 @@ def close_links(body):
         def rotate(v):
             return Vec(c*v.x+s*v.z, v.y, c*v.z-s*v.x)
 
-        # Rotate the whole output arm including its blades as a single unit.
-        for idx in (*range(lower, lower+3), *range(upper, upper+5), axle, leg):
+        # Rotate the two joined output arms about their common tan pivot.
+        for idx in (*range(lower, lower+3), *range(upper, upper+5), leg):
             pid, col, point, *basis = body[idx]
             body[idx] = pid, col, pivot + rotate(point-pivot), *map(rotate, basis)
+
+        # LEGO pp. 56–57, step 28. The 3L mounting axle crosses the
+        # axle bore of the red 42003 and the second round hole of each
+        # outer-leg beam. The two beam centres flank the block by 20 LDU.
+        _, _, block, block_x, block_y, _ = body[upper+4]
+        axis = block_x.unit()
+        bore = block - 20*axis.cross(block_y).unit().cross(axis)
+        pid, col, _, old_x, _, old_z = body[leg]
+        z = axis if sum(a*b for a,b in zip(old_z, axis)) > 0 else -axis
+        x = (old_x - z*sum(a*b for a,b in zip(old_x, z))).unit()
+        body[leg] = pid, col, bore + 20*x + 20*z, x, z.cross(x), z
+        pid, col, _, old_axis, _, _ = body[axle]
+        x = axis if sum(a*b for a,b in zip(old_axis, axis)) > 0 else -axis
+        y = x.cross(Y).unit()
+        body[axle] = pid, col, bore, x, y, x.cross(y)
+
         pid, col, _, _, up, _ = body[link]
         z = (pivot+radial-start).unit()
         x = up.cross(z).unit()

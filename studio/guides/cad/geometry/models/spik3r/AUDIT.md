@@ -22,6 +22,14 @@ The OMR [1215](https://library.ldraw.org/webgl/omr/1215) and [1530](https://libr
 - Four 25 cm cables are specified in the stages and omitted from CAD, along with decorative stickers and battery cells. Tail D, walking motor B, claw motor A, infrared sensor 4. The LEGO sequence shows no touch sensor on input 1. Verify cable slack at the tail and leg pivots. The loaded pose illustrates p. 26. Leave the magazine empty during assembly.
 - The offline checks cover finite rigid transforms, duplicate placements, LDraw part resolution and visible changes in each of 45 stages. Some pins are concealed by later parts within a stage. There has been no physical build, wire routing, collision or motion test.
 
+## Outer leg fasteners
+
+[LEGO pp. 56–57, step 28](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) shows four 3L axles inside the leg assemblies and four more at the chassis pivots. Each mounting axle (4519) crosses the red block (42003) and the second hole from the straight end of both leg beams (32271). Both beams touch the faces of the block. The generator seats each complete leg against that bore and keeps the four link-bar supports in their original positions. The rear leg bores were about 7 LDU off that line before seating.
+
+[LEGO pp. 47 and 51](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=47) and p. 56 show blue axle pins (43093) through six grey connector eyes (87082). The strict geometry checker treats the eye as part of a solid stem axis. The six listed exceptions cover those individual crossings. The per-model check measures the bore and pin axes in every instance.
+
+The [kit inventory, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47) supplies six black ball pins (4184169) and 22 grey 3L axles (4211815). This model uses all six and all 22. The four red 11L beams (4562805) remain available for other models. The [Quarto manual](spik3r.qmd) has a four-language selector and links to each stage.
+
 ## Offline reproduction
 
 From this folder, with Python 3.11+ and Node.js 22.15+ available, use the local official `build/ldraw-library.zip` at the repository root (SHA-256 `5aa29ab0e89f8956922eb3ccee8bdc98b99c1b51f2766ca3419315b9ad210241`).
@@ -29,6 +37,7 @@ From this folder, with Python 3.11+ and Node.js 22.15+ available, use the local 
 ```sh
 python -B build.py
 python -B build.py --render
+quarto render spik3r.qmd
 ```
 
 The first command rebuilds the LDraw model, [four-language chapters](assemblies.yml) and manual from the selected records and [stage text](instructions.txt). The second also recreates the pictures. To verify the source selection independently, run `python -B convert.py /path/to/1215.json` against a saved viewer response before the commands above. No other source downloads are needed.

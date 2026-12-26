@@ -15,6 +15,24 @@ INTRO = ("Start with loose parts from 31313 and four 25 cm cables. Build the tai
          "Leave the EV3 off. Never point the launcher at anyone.")
 
 
+def outer_leg_parts(rows):
+    upright = [1, 0, 0, 0, 1, 0, 0, 0, 1]
+    across = [0, 0, 1, 0, 1, 0, -1, 0, 0]
+    blade_side = [0, -1, 0, 1, 0, 0, 0, 0, 1]
+    positions = [
+        ([-110, 0, -100], across),
+        ([125, 0, -120], upright),
+        ([125, 0, -70], upright),
+        ([125, 0, -20], upright),
+        ([125, 0, 35], upright),
+        ([125, 0, 90], upright),
+        ([65, 0, 125], blade_side),
+        ([-110, 0, 0], across),
+    ]
+    return [[pid, colour, origin, axes]
+            for (pid, colour, _, _), (origin, axes) in zip(rows, positions, strict=True)]
+
+
 class Scorpion(Build):
     def __init__(self):
         super().__init__(__file__, 5, front=(0, 0, -1), intro=INTRO, credits=CREDIT)
@@ -63,8 +81,12 @@ if __name__ == "__main__":
     text = text.replace("### 32\n", "### 32\n\n![Four walking links from above](links.png)\n")
     for n in (35, 36):
         text = text.replace(f"### {n}\n", f"### {n}\n\n![Inner face and pins](pins-{n}.png)\n")
+    text = text.replace("### 29\n", "### 29\n\n![Parts for one outer leg](outer-leg-parts.png)\n\n"
+                        "![Fasteners before closing the leg](outer-leg-fasteners.png)\n")
     text = text.replace("## Separate beacon bug", "![Sensor on the front crossbar](mounted.png)\n\n## Separate beacon bug")
     path.write_text(text, encoding="utf8", newline="\n")
+    from manual import write_manual
+    write_manual(book, text)
     if "--render" in sys.argv:
         from plates import render_jobs
         from render import stages
@@ -80,5 +102,7 @@ if __name__ == "__main__":
             jobs.append([f"crank-{i+1}.png", [side, 0, 0], cranks[3*i:3*i+3], 0, 320])
         for n, x in ((35, -1), (36, 1)):
             jobs.append([f"pins-{n}.png", [x, .52, -.45], groups[n-1][1], 0, 680])
+        jobs.append(["outer-leg-fasteners.png", [1, -.6, 1], groups[28][1][:6], 0, 800])
+        jobs.append(["outer-leg-parts.png", [.002, -1, 0], outer_leg_parts(groups[28][1]), 0, 800])
         jobs.append(["mounted.png", [.44, -.34, -1], robot, len(robot)-20, 900])
         render_jobs(HERE, jobs)

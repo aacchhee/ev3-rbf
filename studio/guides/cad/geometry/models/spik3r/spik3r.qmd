@@ -1,0 +1,478 @@
+---
+title: SPIK3R
+lang: en
+format:
+  html:
+    embed-resources: true
+---
+
+<style>
+#step-list ol { display: flex; flex-wrap: wrap; gap: .25rem; list-style: none; padding: 0; }
+#step-list a { display: grid; place-items: center; min-width: 2.75rem; min-height: 2.75rem; }
+</style>
+
+<label for="guide-language">Language · Språk · Язык · Sprache</label>
+<select id="guide-language">
+  <option value="en">English</option>
+  <option value="nb">Norsk bokmål</option>
+  <option value="ru">Русский</option>
+  <option value="de">Deutsch</option>
+</select>
+
+<span lang="en" data-guide-caption="en">Start with the loose parts from 31313. Keep the EV3 off and the magazine empty during assembly.</span><span lang="nb" data-guide-caption="nb" hidden>Start med de løse delene fra 31313. Hold EV3 avslått og magasinet tomt under byggingen.</span><span lang="ru" data-guide-caption="ru" hidden>Начните с отдельных деталей набора 31313. Не включайте EV3 и оставьте магазин пустым при сборке.</span><span lang="de" data-guide-caption="de" hidden>Beginne mit den losen Teilen aus 31313. Lass den EV3 ausgeschaltet und das Magazin beim Bauen leer.</span>
+
+![SPIK3R](overview.png)
+
+[LEGO](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf) · Original SPIK3R LDraw assembly by [Philippe Hurbain (Philo)](https://library.ldraw.org/omr/sets/1018). Regrouped, corrected and illustrated by ev3-rbf contributors under [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).
+
+<nav id="step-list" aria-labelledby="step-list-title">
+<p id="step-list-title"><span lang="en" data-guide-caption="en">Build stages</span><span lang="nb" data-guide-caption="nb" hidden>Byggetrinn</span><span lang="ru" data-guide-caption="ru" hidden>Этапы сборки</span><span lang="de" data-guide-caption="de" hidden>Bauschritte</span></p>
+<ol>
+<li><a href="#step-1">1</a></li>
+<li><a href="#step-2">2</a></li>
+<li><a href="#step-3">3</a></li>
+<li><a href="#step-4">4</a></li>
+<li><a href="#step-5">5</a></li>
+<li><a href="#step-6">6</a></li>
+<li><a href="#step-7">7</a></li>
+<li><a href="#step-8">8</a></li>
+<li><a href="#step-9">9</a></li>
+<li><a href="#step-10">10</a></li>
+<li><a href="#step-11">11</a></li>
+<li><a href="#step-12">12</a></li>
+<li><a href="#step-13">13</a></li>
+<li><a href="#step-14">14</a></li>
+<li><a href="#step-15">15</a></li>
+<li><a href="#step-16">16</a></li>
+<li><a href="#step-17">17</a></li>
+<li><a href="#step-18">18</a></li>
+<li><a href="#step-19">19</a></li>
+<li><a href="#step-20">20</a></li>
+<li><a href="#step-21">21</a></li>
+<li><a href="#step-22">22</a></li>
+<li><a href="#step-23">23</a></li>
+<li><a href="#step-24">24</a></li>
+<li><a href="#step-25">25</a></li>
+<li><a href="#step-26">26</a></li>
+<li><a href="#step-27">27</a></li>
+<li><a href="#step-28">28</a></li>
+<li><a href="#step-29">29</a></li>
+<li><a href="#step-30">30</a></li>
+<li><a href="#step-31">31</a></li>
+<li><a href="#step-32">32</a></li>
+<li><a href="#step-33">33</a></li>
+<li><a href="#step-34">34</a></li>
+<li><a href="#step-35">35</a></li>
+<li><a href="#step-36">36</a></li>
+<li><a href="#step-37">37</a></li>
+<li><a href="#step-38">38</a></li>
+<li><a href="#step-39">39</a></li>
+<li><a href="#step-40">40</a></li>
+<li><a href="#step-41">41</a></li>
+<li><a href="#step-42">42</a></li>
+<li><a href="#step-43">43</a></li>
+<li><a href="#step-44">44</a></li>
+<li><a href="#step-45">45</a></li>
+</ol>
+</nav>
+
+## <span lang="en" data-guide-caption="en">Tail and launcher</span><span lang="nb" data-guide-caption="nb" hidden>Hale og utskyter</span><span lang="ru" data-guide-caption="ru" hidden>Хвост и пусковой механизм</span><span lang="de" data-guide-caption="de" hidden>Schwanz und Werfer</span>
+
+### <span lang="en" data-guide-caption="en">Stage 1</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 1</span><span lang="ru" data-guide-caption="ru" hidden>Этап 1</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 1</span> {#step-1}
+
+<span lang="en" data-guide-caption="en">Seat the large motor upright on two pins at the end of the 5 × 7 frame.</span><span lang="nb" data-guide-caption="nb" hidden>Fest den store motoren stående på to pinner i enden av rammen på 5 × 7.</span><span lang="ru" data-guide-caption="ru" hidden>Установите большой мотор вертикально на два штифта у края рамки 5 × 7.</span><span lang="de" data-guide-caption="de" hidden>Stelle den großen Motor am Ende des 5 × 7-Rahmens auf zwei Stifte.</span>
+
+[LEGO pp. 4-5](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=4) · 1 × grey `64179` · 2 × black `2780` · 1 × white `99550c01` · 1 × red `99617c01`
+
+![SPIK3R · 1](steps/spik3r-01.png)
+
+### <span lang="en" data-guide-caption="en">Stage 2</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 2</span><span lang="ru" data-guide-caption="ru" hidden>Этап 2</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 2</span> {#step-2}
+
+<span lang="en" data-guide-caption="en">Fit the grey block to the taller bent beam. Join both beams with blue and black pins and attach them to the frame.</span><span lang="nb" data-guide-caption="nb" hidden>Fest den grå klossen på den høyeste vinkelbjelken. Koble bjelkene med blå og svarte pinner og fest dem på rammen.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте серый блок на высокую изогнутую балку. Соедините балки синими и чёрным штифтами и закрепите на рамке.</span><span lang="de" data-guide-caption="de" hidden>Setze den grauen Block an den höheren Winkelbalken. Verbinde beide Balken mit blauen und schwarzen Stiften und befestige sie am Rahmen.</span>
+
+[LEGO pp. 6](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=6) · 1 × grey `48989` · 1 × black `32009` · 2 × blue `43093` · 1 × black `32271` · 1 × black `2780`
+
+![SPIK3R · 2](steps/spik3r-02.png)
+
+### <span lang="en" data-guide-caption="en">Stage 3</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 3</span><span lang="ru" data-guide-caption="ru" hidden>Этап 3</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 3</span> {#step-3}
+
+<span lang="en" data-guide-caption="en">Mirror the support on the other side. Keep both grey blocks against the motor.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg den andre støtten speilvendt. La begge grå klossene ligge mot motoren.</span><span lang="ru" data-guide-caption="ru" hidden>Повторите опору зеркально. Оба серых блока должны прилегать к мотору.</span><span lang="de" data-guide-caption="de" hidden>Spiegle die Stütze auf der Gegenseite. Beide grauen Blöcke liegen am Motor an.</span>
+
+[LEGO pp. 7](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=7) · 1 × grey `48989` · 1 × black `32009` · 2 × blue `43093` · 1 × black `32271` · 1 × black `2780`
+
+![SPIK3R · 3](steps/spik3r-03.png)
+
+### <span lang="en" data-guide-caption="en">Stage 4</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 4</span><span lang="ru" data-guide-caption="ru" hidden>Этап 4</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 4</span> {#step-4}
+
+<span lang="en" data-guide-caption="en">Join the upright L-beams with blue pins and the 5L axle. Fit a red tooth at each end. Leave four black pins pointing out.</span><span lang="nb" data-guide-caption="nb" hidden>Forbind de stående L-bjelkene med blå pinner og akslingen på 5L. Sett en rød tann i hver ende. La fire svarte pinner peke ut.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините вертикальные уголки синими штифтами и осью 5L. Наденьте красные зубцы на концы. Оставьте четыре чёрных штифта снаружи.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die stehenden L-Balken mit blauen Stiften und der 5L-Achse. Setze je einen roten Zahn auf die Enden. Vier schwarze Stifte zeigen nach außen.</span>
+
+[LEGO pp. 8-11](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=8) · 3 × blue `6558` · 2 × black `32526` · 4 × black `2780` · 1 × grey `32073` · 1 × black `74695` · 2 × red `41669`
+
+![SPIK3R · 4](steps/spik3r-04.png)
+
+### <span lang="en" data-guide-caption="en">Stage 5</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 5</span><span lang="ru" data-guide-caption="ru" hidden>Этап 5</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 5</span> {#step-5}
+
+<span lang="en" data-guide-caption="en">Put two long pins through opposite hub holes on each side. Pin a 5L beam to a 7L beam, add the red connector and axle and fit the first arm.</span><span lang="nb" data-guide-caption="nb" hidden>Sett to lange pinner i motsatte navhull på hver side. Fest en 5L-bjelke til en 7L-bjelke. Monter den røde koblingen, akslingen og første arm.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте по два длинных штифта в противоположные отверстия ступиц. Соедините балки 5L и 7L, добавьте красный соединитель и ось и установите первый рычаг.</span><span lang="de" data-guide-caption="de" hidden>Stecke je zwei lange Stifte in gegenüberliegende Nabenlöcher. Verbinde 5L- und 7L-Balken, ergänze roten Verbinder und Achse und montiere den ersten Arm.</span>
+
+[LEGO pp. 11-12](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=11) · 4 × blue `6558` · 1 × black `32524` · 4 × black `2780` · 1 × black `32316` · 1 × red `41678` · 1 × red `32062`
+
+![SPIK3R · 5](steps/spik3r-05.png)
+
+### <span lang="en" data-guide-caption="en">Stage 6</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 6</span><span lang="ru" data-guide-caption="ru" hidden>Этап 6</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 6</span> {#step-6}
+
+<span lang="en" data-guide-caption="en">Make the second arm with the 5L beam outside. Align the red axles at the same height.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg den andre armen med 5L-bjelken ytterst. Still de røde akslingene i samme høyde.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите второй рычаг с балкой 5L снаружи. Выровняйте красные оси по высоте.</span><span lang="de" data-guide-caption="de" hidden>Baue den zweiten Arm mit dem 5L-Balken außen. Richte die roten Achsen auf gleicher Höhe aus.</span>
+
+[LEGO pp. 13](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=13) · 1 × black `32524` · 4 × black `2780` · 1 × black `32316` · 1 × red `41678` · 1 × red `32062`
+
+![SPIK3R · 6](steps/spik3r-06.png)
+
+### <span lang="en" data-guide-caption="en">Stage 7</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 7</span><span lang="ru" data-guide-caption="ru" hidden>Этап 7</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 7</span> {#step-7}
+
+<span lang="en" data-guide-caption="en">Bridge the pivot with the short axle and two links. Point the long axle forwards and close both sides with bent beams and short braces.</span><span lang="nb" data-guide-caption="nb" hidden>Forbind leddet med den korte akslingen og to leddstykker. Rett den lange akslingen fremover og lukk sidene med vinkelbjelker og korte stag.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините шарнир короткой осью и двумя звеньями. Длинную ось направьте вперёд. Закройте бока уголками и короткими планками.</span><span lang="de" data-guide-caption="de" hidden>Verbinde das Gelenk mit der kurzen Achse und zwei Laschen. Richte die lange Achse nach vorn. Schließe beide Seiten mit Winkelbalken und kurzen Streben.</span>
+
+[LEGO pp. 14-17](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=14) · 2 × black `32140` · 2 × blue `43093` · 2 × black `74695` · 1 × grey `4519` · 1 × grey `32039` · 1 × grey `32073` · 2 × black `32523`
+
+![SPIK3R · 7](steps/spik3r-07.png)
+
+### <span lang="en" data-guide-caption="en">Stage 8</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 8</span><span lang="ru" data-guide-caption="ru" hidden>Этап 8</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 8</span> {#step-8}
+
+<span lang="en" data-guide-caption="en">Slide the launcher onto the axle and engage both side pivots.</span><span lang="nb" data-guide-caption="nb" hidden>Skyv utskyteren på akslingen og fest den i begge sideleddene.</span><span lang="ru" data-guide-caption="ru" hidden>Надвиньте пусковой механизм на ось и закрепите в обоих боковых шарнирах.</span><span lang="de" data-guide-caption="de" hidden>Schiebe den Werfer auf die Achse und raste beide seitlichen Gelenke ein.</span>
+
+[LEGO pp. 18-19](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=18) · 1 × black `54271`
+
+![SPIK3R · 8](steps/spik3r-08.png)
+
+### <span lang="en" data-guide-caption="en">Stage 9</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 9</span><span lang="ru" data-guide-caption="ru" hidden>Этап 9</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 9</span> {#step-9}
+
+<span lang="en" data-guide-caption="en">Make the magazine cap separately. Pass a long pin through the red connector and add panels 3 and 4 with two black pins.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg toppen av magasinet separat. Før en lang pinne gjennom den røde koblingen og fest panel 3 og 4 med to svarte pinner.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите верх магазина отдельно. Проведите длинный штифт через красную деталь и добавьте панели 3 и 4 с двумя чёрными штифтами.</span><span lang="de" data-guide-caption="de" hidden>Baue den Magazindeckel separat. Schiebe einen langen Stift durch den roten Verbinder und ergänze die Verkleidungen 3 und 4 mit zwei schwarzen Stiften.</span>
+
+[LEGO pp. 20](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=20) · 1 × blue `6558` · 1 × red `32013` · 1 × white `64391` · 1 × white `64683` · 2 × black `2780`
+
+![SPIK3R · 9](steps/spik3r-09.png)
+
+### <span lang="en" data-guide-caption="en">Stage 10</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 10</span><span lang="ru" data-guide-caption="ru" hidden>Этап 10</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 10</span> {#step-10}
+
+<span lang="en" data-guide-caption="en">Join the two red blocks with a 3L axle. Fit the magazine and clip it to the launcher. Centre the 3L axle so both red blocks sit against the grey connector.</span><span lang="nb" data-guide-caption="nb" hidden>Koble de røde klossene med en 3L-aksling. Sett på magasinet og fest det til utskyteren. Sentrer 3L-akslingen slik at begge røde klosser ligger mot den grå koblingen.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините красные блоки осью 3L. Установите магазин и защёлкните его на пусковом механизме. Расположите ось 3L по центру, чтобы оба красных блока прилегали к серому соединителю.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die roten Blöcke mit einer 3L-Achse. Befestige das Magazin und raste es am Werfer ein. Zentriere die 3L-Achse so, dass beide roten Blöcke am grauen Verbinder anliegen.</span>
+
+[LEGO pp. 21-22](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=21) · 2 × red `32184` · 1 × grey `4519` · 1 × grey `32039` · 1 × black `53550`
+
+![SPIK3R · 10](steps/spik3r-10.png)
+
+### <span lang="en" data-guide-caption="en">Stage 11</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 11</span><span lang="ru" data-guide-caption="ru" hidden>Этап 11</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 11</span> {#step-11}
+
+<span lang="en" data-guide-caption="en">Set two grey blocks across the free end of the frame. Mount the EV3 with its screen up and connect the tail motor to D.</span><span lang="nb" data-guide-caption="nb" hidden>Sett to grå klosser på den frie rammeenden. Fest EV3-klossen med skjermen opp og koble halemotoren til D.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте два серых блока на свободный край рамки. Закрепите EV3 экраном вверх и подключите мотор хвоста к D.</span><span lang="de" data-guide-caption="de" hidden>Setze zwei graue Blöcke ans freie Rahmenende. Montiere den EV3 mit dem Display nach oben und verbinde den Schwanzmotor mit D.</span>
+
+[LEGO pp. 23-25](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=23) · 2 × grey `48989` · 1 × white `95646`
+
+![SPIK3R · 11](steps/spik3r-11.png)
+
+### <span lang="en" data-guide-caption="en">Stage 12</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 12</span><span lang="ru" data-guide-caption="ru" hidden>Этап 12</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 12</span> {#step-12}
+
+<span lang="en" data-guide-caption="en">The drawing shows three balls in the magazine. Keep the launcher empty while assembling the base.</span><span lang="nb" data-guide-caption="nb" hidden>Tegningen viser tre baller i magasinet. La utskyteren være tom mens du bygger understellet.</span><span lang="ru" data-guide-caption="ru" hidden>На рисунке три шарика в магазине. Во время сборки основания оставьте его пустым.</span><span lang="de" data-guide-caption="de" hidden>Die Zeichnung zeigt drei Kugeln im Magazin. Lass den Werfer beim Bau des Fahrgestells leer.</span>
+
+[LEGO pp. 26](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=26) · 3 × red `54821`
+
+![SPIK3R · 12](steps/spik3r-12.png)
+
+## <span lang="en" data-guide-caption="en">Walking drive</span><span lang="nb" data-guide-caption="nb" hidden>Gangmekanisme</span><span lang="ru" data-guide-caption="ru" hidden>Привод ног</span><span lang="de" data-guide-caption="de" hidden>Laufantrieb</span>
+
+### <span lang="en" data-guide-caption="en">Stage 13</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 13</span><span lang="ru" data-guide-caption="ru" hidden>Этап 13</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 13</span> {#step-13}
+
+<span lang="en" data-guide-caption="en">Set the tail aside. Fit a stop axle to the second large motor. Pin on a 15L rail and a grey block. Add four blue pins and the red bush.</span><span lang="nb" data-guide-caption="nb" hidden>Legg halen til side. Sett en aksling med stopp i den andre store motoren. Fest en 15L-bjelke og en grå kloss. Sett inn fire blå pinner og den røde bøssingen.</span><span lang="ru" data-guide-caption="ru" hidden>Отложите хвост. Вставьте ось с упором во второй большой мотор. Прикрепите рейку 15L и серый блок, добавьте четыре синих штифта и красную втулку.</span><span lang="de" data-guide-caption="de" hidden>Lege den Schwanz beiseite. Setze eine Achse mit Anschlag in den zweiten großen Motor. Befestige eine 15L-Schiene und einen grauen Block. Ergänze vier blaue Stifte und die rote Buchse.</span>
+
+[LEGO pp. 29-30](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=29) · 1 × white `95658` · 1 × dark grey `59426` · 1 × blue `43093` · 1 × black `32278` · 1 × grey `48989` · 4 × blue `6558` · 1 × red `3713`
+
+![SPIK3R · 13](steps/spik3r-13.png)
+
+### <span lang="en" data-guide-caption="en">Stage 14</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 14</span><span lang="ru" data-guide-caption="ru" hidden>Этап 14</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 14</span> {#step-14}
+
+<span lang="en" data-guide-caption="en">Place four red connectors over the blue pins. Link the rear pair with a short black beam and the tan axle.</span><span lang="nb" data-guide-caption="nb" hidden>Sett fire røde koblinger på de blå pinnene. Forbind det bakerste paret med en kort svart bjelke og den beige akslingen.</span><span lang="ru" data-guide-caption="ru" hidden>Установите четыре красных соединителя на синие штифты. Свяжите заднюю пару короткой чёрной балкой и бежевой осью.</span><span lang="de" data-guide-caption="de" hidden>Setze vier rote Verbinder auf die blauen Stifte. Verbinde das hintere Paar mit einem kurzen schwarzen Balken und der beigen Achse.</span>
+
+[LEGO pp. 31](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=31) · 4 × red `42003` · 4 × black `2780` · 1 × dark tan `6587` · 1 × black `74695`
+
+![SPIK3R · 14](steps/spik3r-14.png)
+
+### <span lang="en" data-guide-caption="en">Stage 15</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 15</span><span lang="ru" data-guide-caption="ru" hidden>Этап 15</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 15</span> {#step-15}
+
+<span lang="en" data-guide-caption="en">Add the bent brace and short beams. Leave the second 15L rail projecting forwards.</span><span lang="nb" data-guide-caption="nb" hidden>Monter vinkelstaget og de korte bjelkene. La den andre 15L-bjelken stikke frem.</span><span lang="ru" data-guide-caption="ru" hidden>Добавьте угловую опору и короткие балки. Вторую рейку 15L направьте вперёд.</span><span lang="de" data-guide-caption="de" hidden>Montiere die Winkelstrebe und die kurzen Balken. Lass die zweite 15L-Schiene nach vorn überstehen.</span>
+
+[LEGO pp. 32](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=32) · 1 × grey `4519` · 1 × black `32348` · 1 × black `2780` · 1 × black `32523` · 1 × black `32316` · 1 × black `32278`
+
+![SPIK3R · 15](steps/spik3r-15.png)
+
+### <span lang="en" data-guide-caption="en">Stage 16</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 16</span><span lang="ru" data-guide-caption="ru" hidden>Этап 16</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 16</span> {#step-16}
+
+<span lang="en" data-guide-caption="en">Assemble the medium motor separately. Pin a black T-piece on each side of its output.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg den mellomstore motoren separat. Fest ett svart T-stykke på hver side av akselutgangen.</span><span lang="ru" data-guide-caption="ru" hidden>Подготовьте средний мотор отдельно. Закрепите по чёрной Т-образной детали по бокам вала.</span><span lang="de" data-guide-caption="de" hidden>Bereite den mittleren Motor separat vor. Befestige je ein schwarzes T-Stück neben dem Abtrieb.</span>
+
+[LEGO pp. 33](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=33) · 1 × white `99455` · 4 × black `2780` · 2 × black `60484`
+
+![SPIK3R · 16](steps/spik3r-16.png)
+
+### <span lang="en" data-guide-caption="en">Stage 17</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 17</span><span lang="ru" data-guide-caption="ru" hidden>Этап 17</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 17</span> {#step-17}
+
+<span lang="en" data-guide-caption="en">Add grey blocks and long blue pins. Plug in a 25 cm cable before joining this motor to the front of the rail.</span><span lang="nb" data-guide-caption="nb" hidden>Sett på grå klosser og lange blå pinner. Koble til en kabel på 25 cm før du fester motoren fremst på bjelken.</span><span lang="ru" data-guide-caption="ru" hidden>Добавьте серые блоки и длинные синие штифты. Подключите кабель 25 см и закрепите мотор спереди на рейке.</span><span lang="de" data-guide-caption="de" hidden>Ergänze graue Blöcke und lange blaue Stifte. Stecke ein 25-cm-Kabel ein und befestige den Motor vorn an der Schiene.</span>
+
+[LEGO pp. 34-35](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=34) · 2 × grey `48989` · 2 × blue `6558`
+
+![SPIK3R · 17](steps/spik3r-17.png)
+
+### <span lang="en" data-guide-caption="en">Stage 18</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 18</span><span lang="ru" data-guide-caption="ru" hidden>Этап 18</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 18</span> {#step-18}
+
+<span lang="en" data-guide-caption="en">Turn the base. Add the opposite stop axle, rail, grey block and four blue pins. Use a yellow half bush on this side.</span><span lang="nb" data-guide-caption="nb" hidden>Snu understellet. Monter motsatt aksling med stopp, bjelke, grå kloss og fire blå pinner. Bruk en gul halvbøssing på denne siden.</span><span lang="ru" data-guide-caption="ru" hidden>Разверните основание. Добавьте вторую ось с упором, рейку, серый блок и четыре синих штифта. Здесь нужна жёлтая полувтулка.</span><span lang="de" data-guide-caption="de" hidden>Drehe das Fahrgestell. Montiere die zweite Anschlagachse, die Schiene, den grauen Block und vier blaue Stifte. Verwende hier eine gelbe Halbbuchse.</span>
+
+[LEGO pp. 35-36](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=35) · 1 × dark grey `59426` · 1 × blue `43093` · 1 × black `32278` · 1 × grey `48989` · 4 × blue `6558` · 1 × yellow `32123b`
+
+![SPIK3R · 18](steps/spik3r-18.png)
+
+### <span lang="en" data-guide-caption="en">Stage 19</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 19</span><span lang="ru" data-guide-caption="ru" hidden>Этап 19</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 19</span> {#step-19}
+
+<span lang="en" data-guide-caption="en">Build up the second side with the rear pair of red connectors, bent brace and short beams. Add the front pair last.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg den andre siden med de bakre røde koblingene, vinkelstaget og de korte bjelkene. Sett på det fremre paret til slutt.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите вторую сторону из задней пары красных соединителей, угловой опоры и коротких балок. Переднюю пару поставьте последней.</span><span lang="de" data-guide-caption="de" hidden>Montiere das hintere rote Verbinderpaar, die Winkelstrebe und die kurzen Balken auf der zweiten Seite. Setze das vordere Paar zuletzt auf.</span>
+
+[LEGO pp. 37-39](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=37) · 4 × red `42003` · 5 × black `2780` · 1 × dark tan `6587` · 1 × black `74695` · 1 × grey `4519` · 1 × black `32348` · 1 × black `32316` · 1 × black `32523`
+
+![SPIK3R · 19](steps/spik3r-19.png)
+
+### <span lang="en" data-guide-caption="en">Stage 20</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 20</span><span lang="ru" data-guide-caption="ru" hidden>Этап 20</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 20</span> {#step-20}
+
+<span lang="en" data-guide-caption="en">Stretch a tyre over the small pulley. Fit its offset blue pin, close the rail and mount the two L-beams.</span><span lang="nb" data-guide-caption="nb" hidden>Tre et dekk på den lille remskiven. Fest den blå pinnen utenfor sentrum, lukk siden med bjelken og monter de to L-bjelkene.</span><span lang="ru" data-guide-caption="ru" hidden>Натяните шину на малый шкив. Вставьте синий штифт со смещением от центра, закрепите рейку и два уголка.</span><span lang="de" data-guide-caption="de" hidden>Ziehe einen Reifen auf die kleine Riemenscheibe. Setze den blauen Stift außermittig ein und befestige Schiene und beide L-Balken.</span>
+
+[LEGO pp. 40-41](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=40) · 1 × grey `4185a` · 1 × rubber black `2815` · 1 × blue `43093` · 1 × black `32278` · 2 × black `32526`
+
+![SPIK3R · 20](steps/spik3r-20.png)
+
+### <span lang="en" data-guide-caption="en">Stage 21</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 21</span><span lang="ru" data-guide-caption="ru" hidden>Этап 21</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 21</span> {#step-21}
+
+<span lang="en" data-guide-caption="en">Flip the base. Pin on the 9L crossbar. Make four lower pivots from 5L beams, double pins and tan pins.</span><span lang="nb" data-guide-caption="nb" hidden>Snu understellet opp ned. Fest tverrbjelken på 9L. Lag fire nedre ledd av 5L-bjelker, dobbeltpinner og beige pinner.</span><span lang="ru" data-guide-caption="ru" hidden>Переверните основание и закрепите поперечину 9L. Соберите четыре нижних шарнира из балок 5L, двойных и бежевых штифтов.</span><span lang="de" data-guide-caption="de" hidden>Drehe das Fahrgestell um. Befestige den 9L-Querbalken. Baue vier untere Gelenke aus 5L-Balken, Doppelstiften und beigen Stiften.</span>
+
+[LEGO pp. 41-42](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=41) · 2 × black `2780` · 1 × black `40490` · 4 × tan `32556` · 4 × black `32316` · 4 × grey `32138`
+
+![SPIK3R · 21](steps/spik3r-21.png)
+
+### <span lang="en" data-guide-caption="en">Stage 22</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 22</span><span lang="ru" data-guide-caption="ru" hidden>Этап 22</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 22</span> {#step-22}
+
+<span lang="en" data-guide-caption="en">Make four upper arms. Each 7L beam carries two pins, a red connector and a ball pin. Place the balls towards the centre.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg fire overarmer. Hver 7L-bjelke får to pinner, en rød kobling og en kulepinne. La kulene vende mot midten.</span><span lang="ru" data-guide-caption="ru" hidden>Сделайте четыре верхних рычага. На каждой балке 7L закрепите два штифта, красный соединитель и шаровой штифт. Шарики должны быть ближе к центру.</span><span lang="de" data-guide-caption="de" hidden>Baue vier obere Arme. Jeder 7L-Balken trägt zwei Stifte, einen roten Verbinder und einen Kugelstift. Die Kugeln liegen zur Mitte hin.</span>
+
+[LEGO pp. 43](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=43) · 4 × black `32524` · 8 × black `2780` · 4 × black `6628` · 4 × red `42003`
+
+![SPIK3R · 22](steps/spik3r-22.png)
+
+### <span lang="en" data-guide-caption="en">Stage 23</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 23</span><span lang="ru" data-guide-caption="ru" hidden>Этап 23</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 23</span> {#step-23}
+
+<span lang="en" data-guide-caption="en">Fit tyres to both outer pulleys. Add the short cranks with opposite offsets as shown in the two insets. Point one round hole straight up and the other straight down.</span><span lang="nb" data-guide-caption="nb" hidden>Sett dekk på de ytre remskivene. Fest de korte sveivene i motsatt retning som vist i de to detaljbildene. La det ene runde hullet peke rett opp og det andre rett ned.</span><span lang="ru" data-guide-caption="ru" hidden>Наденьте шины на наружные шкивы. Разверните короткие кривошипы в противоположные стороны, как показано на двух вставках. Направьте одно круглое отверстие строго вверх, а другое строго вниз.</span><span lang="de" data-guide-caption="de" hidden>Bereife die beiden äußeren Riemenscheiben. Setze die kurzen Kurbeln gemäß den Detailbildern gegeneinander versetzt auf. Ein rundes Loch zeigt senkrecht nach oben, das andere nach unten.</span>
+
+[LEGO pp. 44](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=44) · 2 × grey `4185a` · 2 × rubber black `2815` · 2 × black `74695`
+
+![SPIK3R · 23](crank-1.png)
+
+![SPIK3R · 23](crank-2.png)
+
+![SPIK3R · 23](steps/spik3r-23.png)
+
+## <span lang="en" data-guide-caption="en">Legs and body</span><span lang="nb" data-guide-caption="nb" hidden>Bein og kropp</span><span lang="ru" data-guide-caption="ru" hidden>Ноги и корпус</span><span lang="de" data-guide-caption="de" hidden>Beine und Körper</span>
+
+### <span lang="en" data-guide-caption="en">Stage 24</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 24</span><span lang="ru" data-guide-caption="ru" hidden>Этап 24</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 24</span> {#step-24}
+
+<span lang="en" data-guide-caption="en">Sandwich a bent beam between two L-beams. Fit the long pivot axle with a red bush on each side.</span><span lang="nb" data-guide-caption="nb" hidden>Fest en vinkelbjelke mellom to L-bjelker. Monter den lange leddakslingen med en rød bøssing på hver side.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите изогнутую балку между двумя уголками. Вставьте длинную ось и установите по красной втулке с каждой стороны.</span><span lang="de" data-guide-caption="de" hidden>Lege einen Winkelbalken zwischen zwei L-Balken. Montiere die lange Gelenkachse mit je einer roten Buchse pro Seite.</span>
+
+[LEGO pp. 45-46](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=45) · 2 × black `32140` · 3 × blue `6558` · 1 × black `32348` · 1 × grey `4519` · 1 × grey `44294` · 2 × red `3713`
+
+![SPIK3R · 24](steps/spik3r-24.png)
+
+### <span lang="en" data-guide-caption="en">Stage 25</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 25</span><span lang="ru" data-guide-caption="ru" hidden>Этап 25</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 25</span> {#step-25}
+
+<span lang="en" data-guide-caption="en">Add a long bent beam. Use the grey connector and blue axle pin to hold the red blade fitting. Close with a second beam and mount the leg.</span><span lang="nb" data-guide-caption="nb" hidden>Legg til en lang vinkelbjelke. Fest den røde bladholderen med den grå koblingen og blå akselpinnen. Lukk med en ny bjelke og monter beinet.</span><span lang="ru" data-guide-caption="ru" hidden>Добавьте длинную изогнутую балку. Закрепите красный держатель лезвия серой деталью и синим штифтом с осью. Закройте второй балкой и установите ногу.</span><span lang="de" data-guide-caption="de" hidden>Setze einen langen Winkelbalken an. Befestige den roten Klingenhalter mit grauem Verbinder und blauem Achsstift. Schließe das Bein mit dem zweiten Balken und montiere es.</span>
+
+[LEGO pp. 46-48](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=46) · 2 × black `32009` · 1 × grey `4519` · 1 × grey `87082` · 1 × blue `43093` · 1 × red `32034` · 1 × red `98568p02`
+
+![SPIK3R · 25](steps/spik3r-25.png)
+
+### <span lang="en" data-guide-caption="en">Stage 26</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 26</span><span lang="ru" data-guide-caption="ru" hidden>Этап 26</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 26</span> {#step-26}
+
+<span lang="en" data-guide-caption="en">Make the opposite middle leg. Reverse the axle projection and place the two long beams around the blade holder. Seat the leg in its pivot.</span><span lang="nb" data-guide-caption="nb" hidden>Bygg det andre midtbeinet. La akslingen stikke ut på motsatt side og sett de lange bjelkene rundt bladholderen. Monter beinet i leddet.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите вторую среднюю ногу. Выведите ось с другой стороны и расположите длинные балки вокруг держателя лезвия. Вставьте ногу в шарнир.</span><span lang="de" data-guide-caption="de" hidden>Baue das andere Mittelbein. Lass die Achse auf der Gegenseite herausragen und lege die langen Balken um den Klingenhalter. Setze das Bein ins Gelenk.</span>
+
+[LEGO pp. 49-52](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=49) · 2 × black `32140` · 3 × blue `6558` · 1 × black `32348` · 2 × grey `4519` · 1 × grey `44294` · 2 × red `3713` · 2 × black `32009` · 1 × grey `87082` · 1 × blue `43093` · 1 × red `32034` · 1 × red `98568p02`
+
+![SPIK3R · 26](steps/spik3r-26.png)
+
+### <span lang="en" data-guide-caption="en">Stage 27</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 27</span><span lang="ru" data-guide-caption="ru" hidden>Этап 27</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 27</span> {#step-27}
+
+<span lang="en" data-guide-caption="en">Add the upper 9L crossbar. Fit yellow half bushes on the two stop axles and push them through the middle leg mounts.</span><span lang="nb" data-guide-caption="nb" hidden>Monter den øvre tverrbjelken på 9L. Sett gule halvbøssinger på de to akslingene med stopp og skyv dem gjennom festene for midtbeina.</span><span lang="ru" data-guide-caption="ru" hidden>Добавьте верхнюю поперечину 9L. Наденьте жёлтые полувтулки на две оси с упором и продвиньте их через крепления средних ног.</span><span lang="de" data-guide-caption="de" hidden>Montiere den oberen 9L-Querbalken. Stecke gelbe Halbbuchsen auf die beiden Anschlagachsen und schiebe sie durch die Halter der Mittelbeine.</span>
+
+[LEGO pp. 53-54](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=53) · 2 × dark grey `87083` · 1 × black `40490` · 2 × yellow `32123b`
+
+![SPIK3R · 27](steps/spik3r-27.png)
+
+### <span lang="en" data-guide-caption="en">Stage 28</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 28</span><span lang="ru" data-guide-caption="ru" hidden>Этап 28</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 28</span> {#step-28}
+
+<span lang="en" data-guide-caption="en">Install both rear L-beams. Leave a red stop pin partway through the top hole of each.</span><span lang="nb" data-guide-caption="nb" hidden>Fest begge bakre L-bjelker. Sett en rød stoppepinne halvveis inn i det øverste hullet på hver.</span><span lang="ru" data-guide-caption="ru" hidden>Установите два задних уголка. В верхнее отверстие каждого наживите красный штифт с упором.</span><span lang="de" data-guide-caption="de" hidden>Befestige beide hinteren L-Balken. Stecke je einen roten Anschlagstift teilweise ins obere Loch.</span>
+
+[LEGO pp. 55](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=55) · 4 × black `2780` · 2 × black `32526` · 2 × red `32054`
+
+![SPIK3R · 28](steps/spik3r-28.png)
+
+### <span lang="en" data-guide-caption="en">Stage 29</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 29</span><span lang="ru" data-guide-caption="ru" hidden>Этап 29</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 29</span> {#step-29}
+
+<span lang="en" data-guide-caption="en">Make one outer leg. Put the blade and red angle connector between two bent beams, with a blue pin at the knee.</span><span lang="nb" data-guide-caption="nb" hidden>Lag ett ytterbein. Legg bladet og den røde vinkelkoblingen mellom to vinkelbjelker med en blå pinne i kneet.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите одну крайнюю ногу. Поставьте лезвие и красный уголок между изогнутыми балками, в колено вставьте синий штифт.</span><span lang="de" data-guide-caption="de" hidden>Baue ein Außenbein. Setze Klinge und roten Winkelverbinder zwischen zwei Winkelbalken. Stecke einen blauen Stift ins Knie.</span>
+
+[LEGO pp. 56](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 2 × black `32271` · 1 × blue `6558` · 1 × grey `4519` · 1 × grey `87082` · 1 × red `32192` · 1 × blue `43093` · 1 × red `98568p02`
+
+<span lang="en" data-guide-caption="en">Insert the grey connector and its blue pin before fitting the second beam.</span><span lang="nb" data-guide-caption="nb" hidden>Sett inn den grå koblingen med den blå pinnen før du monterer den andre bjelken.</span><span lang="ru" data-guide-caption="ru" hidden>Установите серый соединитель с синим штифтом перед второй балкой.</span><span lang="de" data-guide-caption="de" hidden>Setze den grauen Verbinder mit dem blauen Stift ein, bevor du den zweiten Balken montierst.</span>
+
+![SPIK3R · 29](outer-leg-parts.png)
+
+![SPIK3R · 29](outer-leg-fasteners.png)
+
+![SPIK3R · 29](steps/spik3r-29.png)
+
+### <span lang="en" data-guide-caption="en">Stage 30</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 30</span><span lang="ru" data-guide-caption="ru" hidden>Этап 30</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 30</span> {#step-30}
+
+<span lang="en" data-guide-caption="en">Make three more outer legs. Insert a short axle at each outer pivot and fit all four legs with the blades down.</span><span lang="nb" data-guide-caption="nb" hidden>Lag tre ytterbein til. Sett en kort aksling i hvert ytre ledd og fest alle fire beina med bladene ned.</span><span lang="ru" data-guide-caption="ru" hidden>Соберите ещё три крайние ноги. Вставьте короткую ось в каждый внешний шарнир. Установите четыре ноги лезвиями вниз.</span><span lang="de" data-guide-caption="de" hidden>Baue drei weitere Außenbeine. Stecke je eine kurze Achse in die äußeren Gelenke und montiere alle vier Beine mit den Klingen nach unten.</span>
+
+[LEGO pp. 56-57](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=56) · 6 × black `32271` · 3 × blue `6558` · 7 × grey `4519` · 3 × grey `87082` · 3 × red `32192` · 3 × blue `43093` · 3 × red `98568p02`
+
+![SPIK3R · 30](steps/spik3r-30.png)
+
+### <span lang="en" data-guide-caption="en">Stage 31</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 31</span><span lang="ru" data-guide-caption="ru" hidden>Этап 31</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 31</span> {#step-31}
+
+<span lang="en" data-guide-caption="en">Fit two ball ends to the red cross block. Pin it to one crank and snap the long links onto the front and rear balls. Use the upper crank hole first. The two long links run on the same side of the chassis.</span><span lang="nb" data-guide-caption="nb" hidden>Sett to kuleledd på den røde krysskoblingen. Fest den på den ene sveiven og klikk de lange stagene på kulene foran og bak. Bruk det øvre sveivhullet først. Begge de lange stagene ligger på samme side av understellet.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте два шаровых наконечника в красный блок. Закрепите его на кривошипе и защёлкните длинные тяги на переднем и заднем шариках. Начните с верхнего отверстия кривошипа. Обе длинные тяги идут вдоль одной стороны шасси.</span><span lang="de" data-guide-caption="de" hidden>Setze zwei Kugelköpfe in den roten Kreuzverbinder. Befestige ihn an einer Kurbel und drücke die langen Stangen auf die vordere und hintere Kugel. Beginne am oberen Kurbelloch. Beide langen Stangen verlaufen auf derselben Fahrgestellseite.</span>
+
+[LEGO pp. 58](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × grey `3673` · 1 × red `32184` · 2 × grey `2736` · 2 × black `32293`
+
+![SPIK3R · 31](steps/spik3r-31.png)
+
+### <span lang="en" data-guide-caption="en">Stage 32</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 32</span><span lang="ru" data-guide-caption="ru" hidden>Этап 32</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 32</span> {#step-32}
+
+<span lang="en" data-guide-caption="en">Repeat on the other crank. Check all four outer sockets from above. Keep the cable between the rails. Use the lower crank hole and put the two links on the remaining side.</span><span lang="nb" data-guide-caption="nb" hidden>Gjenta på den andre sveiven. Kontroller alle fire ytre kulefestene ovenfra. Hold kabelen mellom bjelkene. Bruk det nedre sveivhullet og legg begge stagene på den andre siden.</span><span lang="ru" data-guide-caption="ru" hidden>Повторите со вторым кривошипом. Проверьте сверху четыре внешних шарнира. Оставьте кабель между рейками. Вставьте штифт в нижнее отверстие кривошипа и разместите обе тяги с другой стороны.</span><span lang="de" data-guide-caption="de" hidden>Wiederhole den Aufbau an der zweiten Kurbel. Prüfe alle vier äußeren Gelenkpfannen von oben. Führe das Kabel zwischen den Schienen. Nutze das untere Kurbelloch und lege beide Stangen auf die andere Seite.</span>
+
+[LEGO pp. 58-59](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=58) · 1 × grey `3673` · 1 × red `32184` · 2 × grey `2736` · 2 × black `32293`
+
+![SPIK3R · 32](links.png)
+
+![SPIK3R · 32](steps/spik3r-32.png)
+
+### <span lang="en" data-guide-caption="en">Stage 33</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 33</span><span lang="ru" data-guide-caption="ru" hidden>Этап 33</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 33</span> {#step-33}
+
+<span lang="en" data-guide-caption="en">Attach two 5L braces with red stop pins at their tips. Connect a 25 cm cable to the walking motor.</span><span lang="nb" data-guide-caption="nb" hidden>Fest to 5L-stag med røde stoppepinner i endene. Koble en kabel på 25 cm til gangmotoren.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите две распорки 5L с красными штифтами на концах. Подключите кабель 25 см к мотору ног.</span><span lang="de" data-guide-caption="de" hidden>Montiere zwei 5L-Streben mit roten Anschlagstiften an den Spitzen. Schließe ein 25-cm-Kabel an den Laufmotor an.</span>
+
+[LEGO pp. 60-61](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=60) · 2 × black `2780` · 2 × black `32316` · 2 × red `32054`
+
+![SPIK3R · 33](steps/spik3r-33.png)
+
+### <span lang="en" data-guide-caption="en">Stage 34</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 34</span><span lang="ru" data-guide-caption="ru" hidden>Этап 34</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 34</span> {#step-34}
+
+<span lang="en" data-guide-caption="en">Lower the tail and EV3 onto the four supports and press in the red pins. Connect the medium motor to A and the walking motor to B. Fit the rear white panels. The two rear pins enter the frame and the front pair enters the EV3.</span><span lang="nb" data-guide-caption="nb" hidden>Senk halen og EV3-klossen på de fire støttene og trykk inn de røde pinnene. Koble den mellomstore motoren til A og gangmotoren til B. Fest de hvite bakpanelene. De to bakre pinnene går inn i rammen og de fremre i EV3-klossen.</span><span lang="ru" data-guide-caption="ru" hidden>Опустите хвост с EV3 на четыре опоры и вдавите красные штифты. Подключите средний мотор к A, мотор ног к B. Поставьте задние белые панели. Задние штифты входят в рамку, передние в блок EV3.</span><span lang="de" data-guide-caption="de" hidden>Setze Schwanz und EV3 auf die vier Stützen und drücke die roten Stifte ein. Verbinde den mittleren Motor mit A und den Laufmotor mit B. Montiere die weißen Heckverkleidungen. Die hinteren Stifte greifen in den Rahmen, die vorderen in den EV3.</span>
+
+[LEGO pp. 62-63](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=62) · 1 × white `64391` · 1 × white `64683`
+
+![SPIK3R · 34](steps/spik3r-34.png)
+
+### <span lang="en" data-guide-caption="en">Stage 35</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 35</span><span lang="ru" data-guide-caption="ru" hidden>Этап 35</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 35</span> {#step-35}
+
+<span lang="en" data-guide-caption="en">Join panels 4 and 5 around a black 3L beam with two long pins. Use three black pins to attach them to the brick, long tip forwards. Use the end holes of the black beam. Leave the middle hole of the long panel’s three side holes free.</span><span lang="nb" data-guide-caption="nb" hidden>Fest panel 4 og 5 rundt en svart 3L-bjelke med to lange pinner. Bruk tre svarte pinner til å feste dem på klossen med den lange spissen frem. Bruk endehullene i den svarte bjelken. La det midterste av de tre sidehullene i det lange panelet stå åpent.</span><span lang="ru" data-guide-caption="ru" hidden>Соедините панели 4 и 5 двумя длинными штифтами через чёрную балку 3L. Прикрепите к блоку тремя чёрными штифтами, длинным концом вперёд. Используйте крайние отверстия чёрной балки. Среднее из трёх боковых отверстий длинной панели оставьте свободным.</span><span lang="de" data-guide-caption="de" hidden>Verbinde die Verkleidungen 4 und 5 mit zwei langen Stiften um einen schwarzen 3L-Balken. Befestige sie mit drei schwarzen Stiften am EV3. Die lange Spitze zeigt nach vorn. Nutze die äußeren Löcher des schwarzen Balkens. Lass das mittlere der drei Seitenlöcher der langen Verkleidung frei.</span>
+
+[LEGO pp. 64-65](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=64) · 1 × black `32523` · 2 × blue `6558` · 1 × white `64391` · 1 × white `64681` · 3 × black `2780`
+
+![SPIK3R · 35](pins-35.png)
+
+![SPIK3R · 35](steps/spik3r-35.png)
+
+### <span lang="en" data-guide-caption="en">Stage 36</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 36</span><span lang="ru" data-guide-caption="ru" hidden>Этап 36</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 36</span> {#step-36}
+
+<span lang="en" data-guide-caption="en">Mirror the fairing with panels 3 and 6. Insert one black pin in the short panel and two in the long panel.</span><span lang="nb" data-guide-caption="nb" hidden>Speil dekselet med panel 3 og 6. Sett én svart pinne i det korte panelet og to i det lange.</span><span lang="ru" data-guide-caption="ru" hidden>Повторите зеркально с панелями 3 и 6. Вставьте один чёрный штифт в короткую панель и два в длинную.</span><span lang="de" data-guide-caption="de" hidden>Spiegle die Verkleidung mit den Teilen 3 und 6. Setze einen schwarzen Stift ins kurze und zwei ins lange Teil.</span>
+
+[LEGO pp. 66-68](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=66) · 1 × black `32523` · 2 × blue `6558` · 1 × white `64683` · 1 × white `64393` · 3 × black `2780`
+
+![SPIK3R · 36](pins-36.png)
+
+![SPIK3R · 36](steps/spik3r-36.png)
+
+## <span lang="en" data-guide-caption="en">Claws and infrared sensor</span><span lang="nb" data-guide-caption="nb" hidden>Klør og infrarød sensor</span><span lang="ru" data-guide-caption="ru" hidden>Клешни и ИК-датчик</span><span lang="de" data-guide-caption="de" hidden>Scheren und Infrarotsensor</span>
+
+### <span lang="en" data-guide-caption="en">Stage 37</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 37</span><span lang="ru" data-guide-caption="ru" hidden>Этап 37</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 37</span> {#step-37}
+
+<span lang="en" data-guide-caption="en">Start one claw on a long bent beam. Join the tip with two axles and a pin. Fit a ball pin and two small wheels at the base.</span><span lang="nb" data-guide-caption="nb" hidden>Start én klo med en lang vinkelbjelke. Fest spissen med to akslinger og en pinne. Monter en kulepinne og to små hjul innerst.</span><span lang="ru" data-guide-caption="ru" hidden>Начните клешню с длинной изогнутой балки. Соедините конец двумя осями и штифтом. У основания добавьте шаровой штифт и два маленьких колеса.</span><span lang="de" data-guide-caption="de" hidden>Beginne eine Schere mit einem langen Winkelbalken. Verbinde die Spitze mit zwei Achsen und einem Stift. Montiere einen Kugelstift und zwei kleine Räder an der Basis.</span>
+
+[LEGO pp. 71-72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=71) · 1 × black `32009` · 2 × grey `4519` · 1 × blue `6558` · 1 × black `32271` · 1 × grey `48989` · 1 × black `6628` · 2 × grey `42610`
+
+![SPIK3R · 37](steps/spik3r-37.png)
+
+### <span lang="en" data-guide-caption="en">Stage 38</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 38</span><span lang="ru" data-guide-caption="ru" hidden>Этап 38</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 38</span> {#step-38}
+
+<span lang="en" data-guide-caption="en">Close the claw with the second bent beam and add two red teeth. Make another matching claw and turn it over.</span><span lang="nb" data-guide-caption="nb" hidden>Lukk kloen med den andre vinkelbjelken og sett på to røde tenner. Lag en lik klo og snu den.</span><span lang="ru" data-guide-caption="ru" hidden>Закройте клешню второй балкой и добавьте два красных зубца. Соберите такую же клешню и переверните её.</span><span lang="de" data-guide-caption="de" hidden>Schließe die Schere mit dem zweiten Winkelbalken und ergänze zwei rote Zähne. Baue eine zweite gleiche Schere und drehe sie um.</span>
+
+[LEGO pp. 72](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=72) · 3 × black `32009` · 4 × red `41669` · 2 × grey `4519` · 1 × blue `6558` · 1 × black `32271` · 1 × grey `48989` · 1 × black `6628` · 2 × grey `42610`
+
+![SPIK3R · 38](steps/spik3r-38.png)
+
+### <span lang="en" data-guide-caption="en">Stage 39</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 39</span><span lang="ru" data-guide-caption="ru" hidden>Этап 39</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 39</span> {#step-39}
+
+<span lang="en" data-guide-caption="en">Fit the two stop axles vertically. Mount both claws with their teeth facing in and place the 9L beam across the pivots.</span><span lang="nb" data-guide-caption="nb" hidden>Sett inn de to akslingene med stopp loddrett. Monter klørne med tennene innover og legg 9L-bjelken over leddene.</span><span lang="ru" data-guide-caption="ru" hidden>Вставьте две оси с упором вертикально. Установите клешни зубцами внутрь и положите балку 9L поперёк шарниров.</span><span lang="de" data-guide-caption="de" hidden>Stecke beide Anschlagachsen senkrecht ein. Montiere die Scheren mit den Zähnen nach innen und lege den 9L-Balken über die Gelenke.</span>
+
+[LEGO pp. 73](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=73) · 2 × dark grey `87083` · 1 × black `40490`
+
+![SPIK3R · 39](steps/spik3r-39.png)
+
+### <span lang="en" data-guide-caption="en">Stage 40</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 40</span><span lang="ru" data-guide-caption="ru" hidden>Этап 40</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 40</span> {#step-40}
+
+<span lang="en" data-guide-caption="en">Place the yellow spacer between the cams. Add the thin beam and two ball ends. Link both claws to the medium motor.</span><span lang="nb" data-guide-caption="nb" hidden>Legg den gule avstandsringen mellom kammene. Monter den tynne bjelken og to kuleledd. Koble klørne til den mellomstore motoren.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте жёлтое кольцо между кулачками. Добавьте тонкую балку и два шаровых наконечника. Соедините обе клешни со средним мотором.</span><span lang="de" data-guide-caption="de" hidden>Setze den gelben Abstandhalter zwischen die Nocken. Ergänze den dünnen Balken und zwei Kugelköpfe. Verbinde beide Scheren mit dem mittleren Motor.</span>
+
+[LEGO pp. 74-75](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=74) · 2 × black `6575` · 1 × yellow `32123b` · 1 × grey `6632` · 2 × grey `2736` · 2 × black `2739a` · 1 × dark tan `6587`
+
+![SPIK3R · 40](steps/spik3r-40.png)
+
+### <span lang="en" data-guide-caption="en">Stage 41</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 41</span><span lang="ru" data-guide-caption="ru" hidden>Этап 41</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 41</span> {#step-41}
+
+<span lang="en" data-guide-caption="en">Slide the red mounts and infrared sensor onto the 5L axle. Fit two yellow half bushes at each end and insert four black pins.</span><span lang="nb" data-guide-caption="nb" hidden>Tre de røde festene og den infrarøde sensoren på 5L-akslingen. Sett to gule halvbøssinger i hver ende og monter fire svarte pinner.</span><span lang="ru" data-guide-caption="ru" hidden>Наденьте красные крепления и ИК-датчик на ось 5L. Поставьте по две жёлтые полувтулки на концы и вставьте четыре чёрных штифта.</span><span lang="de" data-guide-caption="de" hidden>Schiebe rote Halter und Infrarotsensor auf die 5L-Achse. Setze je zwei gelbe Halbbuchsen an die Enden und stecke vier schwarze Stifte ein.</span>
+
+[LEGO pp. 78-79](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=78) · 1 × grey `32073` · 4 × yellow `32123b` · 2 × red `6536` · 1 × grey `95654` · 4 × black `2780`
+
+![SPIK3R · 41](steps/spik3r-41.png)
+
+### <span lang="en" data-guide-caption="en">Stage 42</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 42</span><span lang="ru" data-guide-caption="ru" hidden>Этап 42</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 42</span> {#step-42}
+
+<span lang="en" data-guide-caption="en">Put two white teeth on each red upright. Fit the 25 cm cable before mounting the sensor above the claws, then connect it to port 4.</span><span lang="nb" data-guide-caption="nb" hidden>Fest to hvite tenner på hver røde støtte. Koble til kabelen på 25 cm før du monterer sensoren over klørne. Koble den til port 4.</span><span lang="ru" data-guide-caption="ru" hidden>Поставьте по два белых зубца на красные стойки. Подключите кабель 25 см, закрепите датчик над клешнями и подсоедините к порту 4.</span><span lang="de" data-guide-caption="de" hidden>Stecke je zwei weiße Zähne auf die roten Stützen. Stecke das 25-cm-Kabel ein, befestige den Sensor über den Scheren und verbinde ihn mit Anschluss 4.</span>
+
+[LEGO pp. 80-82](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=80) · 2 × red `42003` · 2 × grey `4519` · 4 × white `41669`
+
+![SPIK3R · 42](mounted.png)
+
+![SPIK3R · 42](steps/spik3r-42.png)
+
+## <span lang="en" data-guide-caption="en">Separate beacon bug</span><span lang="nb" data-guide-caption="nb" hidden>Separat insekt med IR-sender</span><span lang="ru" data-guide-caption="ru" hidden>Отдельный жук с ИК-маяком</span><span lang="de" data-guide-caption="de" hidden>Separater Käfer mit IR-Sender</span>
+
+### <span lang="en" data-guide-caption="en">Stage 43</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 43</span><span lang="ru" data-guide-caption="ru" hidden>Этап 43</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 43</span> {#step-43}
+
+<span lang="en" data-guide-caption="en">Start with the handheld beacon. Insert two black pins on either side, clear of the buttons.</span><span lang="nb" data-guide-caption="nb" hidden>Start med IR-senderen. Sett inn to svarte pinner på hver side uten å dekke knappene.</span><span lang="ru" data-guide-caption="ru" hidden>Начните с ручного маяка. Вставьте по два чёрных штифта с боков, оставив кнопки свободными.</span><span lang="de" data-guide-caption="de" hidden>Nimm den Handsender. Stecke je zwei schwarze Stifte an die Seiten und halte die Tasten frei.</span>
+
+[LEGO pp. 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=85) · 1 × white `72156` · 4 × black `2780`
+
+![SPIK3R · 43](steps/spik3r-43.png)
+
+### <span lang="en" data-guide-caption="en">Stage 44</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 44</span><span lang="ru" data-guide-caption="ru" hidden>Этап 44</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 44</span> {#step-44}
+
+<span lang="en" data-guide-caption="en">Alternate three short beams and two red blocks on each axle. Add the red bush and attach both rows of legs.</span><span lang="nb" data-guide-caption="nb" hidden>Tre tre korte bjelker og to røde klosser vekselvis på hver aksling. Sett på den røde bøssingen og fest begge beinradene.</span><span lang="ru" data-guide-caption="ru" hidden>Чередуйте на каждой оси три короткие балки и два красных блока. Добавьте красную втулку и закрепите оба ряда ног.</span><span lang="de" data-guide-caption="de" hidden>Schiebe je drei kurze Balken und zwei rote Blöcke abwechselnd auf jede Achse. Ergänze die rote Buchse und befestige beide Beinreihen.</span>
+
+[LEGO pp. 85](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=85) · 4 × red `6536` · 2 × dark grey `55013` · 6 × black `32523` · 2 × red `3713`
+
+![SPIK3R · 44](steps/spik3r-44.png)
+
+### <span lang="en" data-guide-caption="en">Stage 45</span><span lang="nb" data-guide-caption="nb" hidden>Trinn 45</span><span lang="ru" data-guide-caption="ru" hidden>Этап 45</span><span lang="de" data-guide-caption="de" hidden>Bauschritt 45</span> {#step-45}
+
+<span lang="en" data-guide-caption="en">Pin a pair of white pincers to each red block. Slide the blocks onto the free axle ends. Keep the bug separate from SPIK3R.</span><span lang="nb" data-guide-caption="nb" hidden>Fest to hvite klør på hver røde kloss. Skyv klossene på de frie akselendene. Hold insektet atskilt fra SPIK3R.</span><span lang="ru" data-guide-caption="ru" hidden>Закрепите по паре белых клешней на красных блоках. Наденьте блоки на свободные концы осей. Жук остаётся отдельно от SPIK3R.</span><span lang="de" data-guide-caption="de" hidden>Befestige je zwei weiße Zangen an den roten Blöcken. Schiebe die Blöcke auf die freien Achsenden. Der Käfer bleibt von SPIK3R getrennt.</span>
+
+[LEGO pp. 86-87](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_SPIK3R.pdf#page=86) · 2 × red `6536` · 2 × black `2780` · 4 × white `98347`
+
+![SPIK3R · 45](steps/spik3r-45.png)
+
+<script>
+const languageSelector = document.querySelector("#guide-language");
+function updateGuideLanguage() {
+  const language = languageSelector.value;
+  document.documentElement.lang = language;
+  for (const caption of document.querySelectorAll("[data-guide-caption]")) {
+    caption.hidden = caption.dataset.guideCaption !== language;
+  }
+}
+languageSelector.addEventListener("change", updateGuideLanguage);
+updateGuideLanguage();
+</script>

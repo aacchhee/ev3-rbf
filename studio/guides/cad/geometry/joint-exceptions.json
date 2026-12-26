@@ -88,5 +88,41 @@
     "finding": "overlap",
     "placements": [161, 166],
     "reason": "Gyro Boy p. 67, step 44, insets 1–2. The 45590 mesh ends at world X = 10 LDU where the inward 32014 sleeve begins. The axial primitives of 45590 extend to X = 30 LDU, beyond its physical surfaces."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [200, 201],
+    "reason": "LEGO PDF page 47, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the first middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [217, 218],
+    "reason": "LEGO PDF page 51, middle-leg substep 6, shows the blue 43093 through the transverse round eye of the second middle leg's 87082. The solid-axis approximation of the grey connector spans its hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [238, 240],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, shows the blue 43093 through the transverse round eye of the first of four outer 87082 connectors. The flagged axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [246, 248],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the same through-eye 43093 seating on the second outer leg. The flagged 87082 axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [254, 256],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the through-eye 43093 seating on the third outer leg. The flagged 87082 axis spans the hollow eye."
+  },
+  {
+    "model": "spik3r/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [262, 264],
+    "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the through-eye 43093 seating on the fourth outer leg. The flagged 87082 axis spans the hollow eye."
   }
 ]

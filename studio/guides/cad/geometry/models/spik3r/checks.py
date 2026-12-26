@@ -15,6 +15,35 @@ def verify(path):
     match("crank pins", [p.at(x=-.5) for p in pins], [p.at(z=1) for p in (a,b)])
     match("crank blocks", [p.at(x=.5) for p in pins], [p.p for p in model.parts(32184, 31, 32)])
 
+    # LEGO pp. 56–57, step 28. The outer pivot axle passes through
+    # the red block and both of the leg's second holes.
+    pivots = model.parts(42003, 22)
+    axles = model.parts(4519, 30)
+    leg_beams = model.parts(32271, 29, 30)
+    if len(pivots) != 4 or len(leg_beams) != 8:
+        raise ValueError("Expected four two-beam outer legs")
+    for block in pivots:
+        bore = block.at(y=-1)
+        axle = min(axles, key=lambda p: distance(p.p, bore))
+        close("outer pivot axle centre", axle.p, bore)
+        parallel("outer pivot axle direction", axle.x, block.x)
+        for side in (-1, 1):
+            centre = bore + side*block.x
+            beam = min(leg_beams, key=lambda p: distance(p.at(z=1), centre))
+            close("outer beam second hole", beam.at(z=1), centre)
+            parallel("outer beam second-hole axis", beam.y, axle.x)
+
+    # The blue axle pin crosses the eye of each grey connector.
+    leg_steps = (25, 26, 29, 30)
+    eyes = model.parts(87082, *leg_steps)
+    eye_pins = model.parts(43093, *leg_steps)
+    if len(eyes) != 6 or len(eye_pins) != 6:
+        raise ValueError("Expected six eye and axle-pin pairs")
+    for eye in eyes:
+        pin = min(eye_pins, key=lambda p: distance(eye.p, p.at(x=-.5)))
+        close("leg connector bore centre", pin.at(x=-.5), eye.p)
+        parallel("leg connector bore axis", pin.x, eye.y)
+
     # Towball centres are displaced along -X by 12 or 10 LDU.
     for pid, length, stages, arms in ((32293, 8, (31, 32), (22,)),
                                       ("2739a", 5, (40,), (37, 38))):
