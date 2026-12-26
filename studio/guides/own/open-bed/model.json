@@ -22,10 +22,10 @@
  "steps": [
   {
    "text": [
-    "Turn the large motor over. Fit short blue ends in the outer holes of each foot. Press a black 3L spacer onto each pair.",
-    "Snu den store motoren. Stikk de korte blå endene i ytterhullene i hver fot. Press en svart 3L-bjelke på hvert par.",
-    "Переверните большой мотор. Вставьте короткие синие концы в крайние отверстия каждой лапки. На каждую пару наденьте чёрную балку 3L.",
-    "Drehe den großen Motor um. Stecke die kurzen blauen Enden in die äußeren Löcher jedes Fußes. Schiebe je einen schwarzen 3L-Balken auf die Stifte."
+    "You need sets 45544 and 45560 and two 25 cm leads. The rechargeable battery and the cover for six AA cells both fit. Turn the large motor over. Push the short ends of four long blue pins into the outer holes of both feet. Press a black 3L beam onto each pair.",
+    "Du trenger settene 45544 og 45560 og to kabler på 25 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Snu den store motoren. Skyv kortendene av fire lange blå pinner inn i ytterhullene i begge føttene. Trykk en svart 3L-bjelke på hvert par.",
+    "Нужны наборы 45544 и 45560 и два кабеля 25 см. Подходят и аккумулятор, и крышка для шести батареек AA. Переверните большой мотор. Вставьте короткие концы четырёх длинных синих штифтов в крайние отверстия обеих лапок. На каждую пару наденьте чёрную балку 3L.",
+    "Du brauchst die Sets 45544 und 45560 und zwei Kabel mit 25 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Drehe den großen Motor um. Stecke die kurzen Enden von vier langen blauen Stiften in die äußeren Löcher beider Füße. Drücke je einen schwarzen 3L-Balken auf jedes Paar."
    ],
    "parts": "95658-15:1 6558-1:4 32523-0:2"
   },
@@ -51,20 +51,20 @@
   },
   {
    "text": [
-    "Slide a 9L axle through both bearings to the centre of the red motor hub. On the other side fit a separate 7L axle. Catch its inner tip with a yellow half bush. Keep a gap between shafts.",
-    "Skyv en 9L-aksel gjennom begge lagrene til midten av det røde motornavet. Sett en egen 7L-aksel på motsatt side. Lås den innerst med en gul halvbøssing. Hold akslene fra hverandre.",
-    "Введите ось 9L через обе опоры до середины красной ступицы мотора. С другой стороны установите отдельную ось 7L. Закрепите её изнутри жёлтой полувтулкой. Между осями должен остаться зазор.",
-    "Schiebe die 9L-Achse durch beide Lager bis zur Mitte der Motornabe. Setze gegenüber eine eigene 7L-Achse ein. Sichere sie innen mit einer gelben Halbbuchse. Lasse eine Lücke zwischen den Achsen."
+    "Right side, seen from the tail: from outside, push a 9L axle through the centre holes of both rails. Slip a yellow half bush onto its inner tip. Then push the axle to the middle of the red hub. Do the same on the left side with a 7L axle, but this one must not reach the hub. On both sides 4.5L stick out of the outer rail. Push both half bushes against the inner rails.",
+    "Høyre side, sett bakfra: Skyv en 9L-aksel utenfra gjennom midthullene i begge bjelkene. Sett en gul halvbøssing på den indre enden. Skyv så akselen til midten av det røde navet. Gjør det samme på venstre side med en 7L-aksel, men den skal ikke nå navet. På begge sider stikker 4,5L ut av den ytre bjelken. Skyv begge halvbøssingene inn mot de indre bjelkene.",
+    "Правая сторона, если смотреть сзади: вставьте снаружи ось 9L в средние отверстия обеих балок. На её внутренний конец наденьте жёлтую полувтулку. Затем введите ось до середины красной ступицы. Слева сделайте то же с осью 7L, но она не должна доставать до ступицы. С обеих сторон из внешней балки торчит 4,5L. Прижмите обе полувтулки к внутренним балкам.",
+    "Rechte Seite, von hinten gesehen: Schiebe eine 9L-Achse von außen durch die Mittellöcher beider Träger. Stecke eine gelbe Halbbuchse auf ihre innere Spitze. Schiebe die Achse dann bis zur Mitte der roten Nabe. Mache das Gleiche auf der linken Seite mit einer 7L-Achse, aber sie darf die Nabe nicht erreichen. Auf beiden Seiten ragen 4,5L aus dem äußeren Träger. Schiebe beide Halbbuchsen an die inneren Träger."
    ],
-   "parts": "60485-71:1 44294-71:1 32123b-14:1",
+   "parts": "60485-71:1 44294-71:1 32123b-14:2",
    "detail": true
   },
   {
    "text": [
-    "Add a yellow half bush and two grey bushes to each outer end. Leave the free shaft just enough play to turn without driving the motor.",
-    "Tre en gul halvbøssing og to grå bøssinger på hver ytterende. La den frie akselen ha nok slakk til å rotere uten å dra motoren med seg.",
-    "Снаружи наденьте на каждую ось жёлтую полувтулку и две серые втулки. Оставьте люфт, чтобы свободная ось вращалась отдельно от мотора.",
-    "Schiebe außen je eine gelbe Halbbuchse und zwei graue Buchsen auf. Lasse genug Spiel, damit sich die freie Achse unabhängig vom Motor dreht."
+    "On each outer end slide on a yellow half bush and two grey bushes, up to the outer rail. 2L stay free for the wheel. Turn the 7L axle by hand. It must spin without turning the motor.",
+    "Skyv en gul halvbøssing og to grå bøssinger på hver ytterende, inn til den ytre bjelken. 2L skal være fri til hjulet. Drei 7L-akselen for hånd. Den skal gå rundt uten å dra med seg motoren.",
+    "На каждый наружный конец наденьте жёлтую полувтулку и две серые втулки до внешней балки. Для колеса остаётся 2L. Поверните ось 7L рукой. Она должна вращаться отдельно от мотора.",
+    "Schiebe auf jedes äußere Ende eine gelbe Halbbuchse und zwei graue Buchsen bis an den äußeren Träger. 2L bleiben für das Rad frei. Drehe die 7L-Achse von Hand. Sie muss sich drehen, ohne den Motor mitzunehmen."
    ],
    "parts": "32123b-14:2 3713-71:4",
    "detail": true
@@ -161,52 +161,52 @@
   },
   {
    "text": [
-    "Square both bars to the chassis. Insert a 4L axle from below through the key and centre hole into the medium motor. Fit a grey bush underneath.",
-    "Still begge bjelkene vinkelrett på understellet. Før en 4L-aksel nedenfra gjennom krysshullet og midten inn i den mellomstore motoren. Sett på en grå bøssing under.",
-    "Поставьте балки перпендикулярно раме. Введите ось 4L снизу через рычаг и центральное отверстие в средний мотор. Установите снизу серую втулку.",
-    "Stelle beide Balken quer zum Fahrgestell. Führe eine 4L-Achse von unten durch Hebel und Mittelloch in den mittleren Motor. Setze unten eine graue Buchse auf."
+    "Set both bars at right angles to the truck. Push a 4L axle up from below through the cross hole of the black lever and the bar into the medium motor, as far as it goes. Slide a grey bush on below. Turn the bars 15° to each side by hand. If they feel stiff, move the grey bush down a little.",
+    "Still begge bjelkene på tvers av bilen. Skyv en 4L-aksel opp nedenfra gjennom krysshullet i den svarte armen og bjelken inn i den mellomstore motoren, så langt den går. Skyv en grå bøssing på under. Drei bjelkene 15° til hver side for hånd. Går det tungt, flytter du den grå bøssingen litt ned.",
+    "Поставьте обе балки поперёк грузовика. Снизу вставьте ось 4L через крестовое отверстие чёрного рычага и балку в средний мотор до упора. Снизу наденьте серую втулку. Поверните балки рукой на 15° в каждую сторону. Если идёт туго, сдвиньте серую втулку чуть вниз.",
+    "Stelle beide Balken quer zum Lkw. Schiebe eine 4L-Achse von unten durch das Kreuzloch des schwarzen Hebels und den Balken in den mittleren Motor, so weit es geht. Schiebe unten eine graue Buchse auf. Drehe die Balken von Hand 15° nach jeder Seite. Geht es schwer, schiebe die graue Buchse etwas nach unten."
    ],
    "parts": "3705-0:1 3713-71:1",
    "detail": true
   },
   {
    "text": [
-    "Slide a 6L axle through each black block. Keep 1L inside for a grey bush. Fit a grey bush and yellow half bush outside. Check for free rotation.",
-    "Skyv en 6L-aksel gjennom hver svarte kloss. La 1L stå igjen til en grå bøssing innerst. Sett en grå bøssing og en gul halvbøssing utenpå. Sjekk fri rotasjon.",
-    "Проденьте ось 6L через каждый чёрный блок. Оставьте 1L внутри для серой втулки. Снаружи поставьте серую втулку и жёлтую полувтулку. Проверьте свободное вращение.",
-    "Führe eine 6L-Achse durch jeden schwarzen Block. Lasse innen 1L für eine graue Buchse. Setze außen eine graue Buchse und eine gelbe Halbbuchse auf. Prüfe den Freilauf."
+    "Push a 6L axle through each black block until 1L sticks out inside. Put a grey bush there. Outside slide on a grey bush, then a yellow half bush. Both axles must spin freely.",
+    "Skyv en 6L-aksel gjennom hver svarte kloss til 1L stikker ut på innsiden. Sett en grå bøssing der. Skyv en grå bøssing og så en gul halvbøssing på utsiden. Begge akslene skal gå fritt.",
+    "Вставьте в каждый чёрный блок ось 6L, чтобы изнутри торчало 1L. Наденьте туда серую втулку. Снаружи наденьте серую втулку, затем жёлтую полувтулку. Обе оси должны свободно вращаться.",
+    "Schiebe durch jeden schwarzen Block eine 6L-Achse, bis innen 1L heraussteht. Stecke dort eine graue Buchse auf. Schiebe außen eine graue Buchse und dann eine gelbe Halbbuchse auf. Beide Achsen müssen frei drehen."
    ],
    "parts": "3706-0:2 3713-71:4 32123b-14:2",
    "detail": true
   },
   {
    "text": [
-    "Pin both ends of each vertical row on the EV3. On both sides count from the bed. Pin upper rail holes 1 and 9 and lower rail hole 10. Hold the EV3 above the rails with ports A–D facing the bed.",
-    "Sett pinner i begge ender av hver loddrette hullrad på EV3-klossen. Tell fra planet på begge sider. Sett pinner i hull 1 og 9 øverst og hull 10 nederst. Hold EV3-klossen over bjelkene med portene A–D mot planet.",
-    "Вставьте штифты в крайние отверстия каждого вертикального ряда EV3. С обеих сторон считайте от кузова. Поставьте штифты в отверстия 1 и 9 верхней балки и 10 нижней. Держите EV3 над балками портами A–D к кузову.",
-    "Bestücke die Enden jeder senkrechten Lochreihe am EV3. Zähle beidseits ab der Ladefläche. Setze Stifte oben in Loch 1 und 9 und unten in Loch 10. Halte den EV3 mit den Anschlüssen A–D zur Ladefläche über die Träger."
+    "Put the battery into the EV3 now. Later you must take the cab posts off to reach it. Push black pins into the top and bottom hole of each upright row on the EV3. On both sides count from the bed: put pins into holes 1 and 9 of the upper rail and hole 10 of the lower rail. Plug a 25 cm lead into the large motor. Its socket faces the front. Bring the lead up and back over the motor to the bed. Hold the EV3 above the rails with ports A–D facing the bed and plug the lead into port B.",
+    "Sett batteriet i EV3-klossen nå. Senere må du ta av stolpene for å komme til. Skyv svarte pinner i det øverste og det nederste hullet i hver loddrette rad på klossen. Tell fra planet på begge sider: Sett pinner i hull 1 og 9 i den øvre bjelken og hull 10 i den nedre. Sett en kabel på 25 cm i den store motoren. Kontakten vender fremover. Før kabelen opp og bakover over motoren til planet. Hold klossen over bjelkene med portene A–D mot planet, og sett kabelen i port B.",
+    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять стойки кабины. Вставьте чёрные штифты в верхнее и нижнее отверстия каждого вертикального ряда EV3. С обеих сторон считайте от кузова: вставьте штифты в отверстия 1 и 9 верхней балки и в отверстие 10 нижней. Вставьте кабель 25 см в большой мотор. Его разъём смотрит вперёд. Проведите кабель вверх и назад над мотором к кузову. Держите EV3 над балками портами A–D к кузову и вставьте кабель в порт B.",
+    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du dafür die Stützen abnehmen. Stecke schwarze Stifte in das obere und das untere Loch jeder senkrechten Reihe am EV3. Zähle auf beiden Seiten von der Ladefläche: Stecke Stifte in Loch 1 und 9 des oberen Trägers und Loch 10 des unteren. Stecke ein 25-cm-Kabel in den großen Motor. Seine Buchse zeigt nach vorn. Führe das Kabel nach oben und über den Motor zurück zur Ladefläche. Halte den EV3 mit den Anschlüssen A–D zur Ladefläche über die Träger und stecke das Kabel in Anschluss B."
    ],
    "parts": "95646-15:1 2780-0:14",
    "detail": true
   },
   {
    "text": [
-    "Count down each white 15L post. Fit holes 3 and 5 to the EV3 and holes 11 and 15 to the rails. The rear posts catch the blue pins. Keep both leads above the steering bars.",
-    "Tell ovenfra på hver hvite 15L-stolpe. Fest hull 3 og 5 til EV3-klossen og hull 11 og 15 til bjelkene. De bakre stolpene festes på de blå pinnene. Hold begge ledningene over styrestagene.",
-    "Считайте сверху на каждой белой стойке 15L. Закрепите отверстия 3 и 5 на EV3, а 11 и 15 на балках. Задние стойки наденьте на синие штифты. Проложите оба провода над рулевыми тягами.",
-    "Zähle an jeder weißen 15L-Stütze von oben. Befestige Loch 3 und 5 am EV3 und Loch 11 und 15 an den Trägern. Die hinteren Stützen greifen auf die blauen Stifte. Führe beide Kabel über den Lenkstangen."
+    "Press four white 15L posts on from outside. Count down each post: holes 3 and 5 go onto the EV3, holes 11 and 15 onto the rails. The rear posts take the blue pins. Plug the second 25 cm lead into the top of the medium motor. Lay it over the right edge of the EV3, beside the screen, and into port A. Right means seen from the bed. No lead may hang down to the steering bars.",
+    "Trykk fire hvite 15L-stolper på utenfra. Tell ovenfra på hver stolpe: Hull 3 og 5 går på klossen, hull 11 og 15 på bjelkene. De bakre stolpene går på de blå pinnene. Sett den andre kabelen på 25 cm i toppen av den mellomstore motoren. Legg den over høyre kant av klossen, ved siden av skjermen, og inn i port A. Høyre er sett fra planet. Ingen kabel skal henge ned til styrebjelkene.",
+    "Наденьте снаружи четыре белые стойки 15L. Считайте каждую стойку сверху: отверстия 3 и 5 идут на EV3, 11 и 15 — на балки. Задние стойки садятся на синие штифты. Вставьте второй кабель 25 см сверху в средний мотор. Проложите его по правому краю EV3, рядом с экраном, в порт A. Правая сторона — если смотреть от кузова. Кабели не должны свисать к рулевым балкам.",
+    "Drücke vier weiße 15L-Stützen von außen auf. Zähle jede Stütze von oben: Loch 3 und 5 kommen auf den EV3, Loch 11 und 15 auf die Träger. Die hinteren Stützen sitzen auf den blauen Stiften. Stecke das zweite 25-cm-Kabel oben in den mittleren Motor. Lege es über die rechte Kante des EV3, neben dem Display, in Anschluss A. Rechts gilt von der Ladefläche aus. Kein Kabel darf bis zu den Lenkbalken hängen."
    ],
    "parts": "32278-15:4",
    "detail": true
   },
   {
    "text": [
-    "Seat four tyres and fit the rims with the deep faces out. Sight along the truck. Both front wheels must point straight ahead. Only one rear wheel should turn the motor.",
-    "Sett på fire dekk og skyv felgene på med fordypningen ut. Se langs bilen. Begge forhjul skal peke rett frem. Bare ett bakhjul skal dra motoren rundt.",
-    "Установите четыре шины и наденьте диски выемками наружу. Посмотрите вдоль рамы. Оба передних колеса должны смотреть прямо. Только одно заднее колесо должно вращать мотор.",
-    "Ziehe vier Reifen auf und schiebe die Felgen mit der Vertiefung nach außen auf. Peile am Lkw entlang. Beide Vorderräder müssen gerade stehen. Nur ein Hinterrad soll den Motor mitdrehen."
+    "Pull the tyres onto the rims. Slide each wheel on, deep side out, until it touches the bushes. Push a yellow half bush onto each front axle end, in the deep side of the wheel. Set the front wheels straight ahead. Only one rear wheel turns the motor, so the truck may pull to one side. Correct that with the steering. Carry the truck by the lower rails. The front bars hang only on the steering axle.",
+    "Sett dekkene på felgene. Skyv hvert hjul på med den dype siden ut, til det ligger mot bøssingene. Skyv en gul halvbøssing på hver ende av forakslene, inne i den dype siden av hjulet. Still forhjulene rett frem. Bare ett bakhjul drives av motoren, så bilen kan dra til én side. Rett det opp med styringen. Bær bilen i de nedre bjelkene. Bjelkene foran henger bare i styreakselen.",
+    "Наденьте шины на диски. Наденьте каждое колесо глубокой стороной наружу до втулок. На концы передних осей, в углубление колёс, наденьте жёлтые полувтулки. Поставьте передние колёса прямо. Мотор вращает только одно заднее колесо, поэтому грузовик может тянуть в сторону. Исправляйте это рулём. Переносите грузовик за нижние балки. Передние балки держатся только на рулевой оси.",
+    "Ziehe die Reifen auf die Felgen. Schiebe jedes Rad mit der tiefen Seite nach außen auf, bis es an den Buchsen liegt. Stecke auf jedes Ende der Vorderachsen eine gelbe Halbbuchse, in die tiefe Seite des Rads. Stelle die Vorderräder gerade. Der Motor treibt nur ein Hinterrad an, deshalb kann der Lkw zu einer Seite ziehen. Gleiche das mit der Lenkung aus. Trage den Lkw an den unteren Trägern. Die vorderen Balken hängen nur an der Lenkachse."
    ],
-   "parts": "56908-71:4 41897-0:4",
+   "parts": "56908-71:4 41897-0:4 32123b-14:2",
    "detail": true
   }
  ]

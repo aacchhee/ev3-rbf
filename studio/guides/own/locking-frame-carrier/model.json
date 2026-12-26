@@ -22,149 +22,150 @@
  "steps": [
   {
    "text": [
-    "Set the EV3 screen up with ports A–D towards you. This study proposes the hidden joints. Insert the short tips of two blue 3L pins in the top and bottom holes of each near vertical row.",
-    "Legg EV3 med skjermen opp og portene A–D mot deg. De skjulte skjøtene i denne modellen er forslag. Sett kortendene på to blå 3L-pinner i øverste og nederste hull i hver av de nærmeste loddrette radene.",
-    "Положите EV3 экраном вверх, портами A–D к себе. Скрытые соединения этой модели предложены как вариант. Вставьте короткие концы двух синих штифтов 3L в верхнее и нижнее отверстия каждого ближнего вертикального ряда.",
-    "Lege den EV3 mit dem Display nach oben und den Anschlüssen A–D zu dir. Die verdeckten Verbindungen dieses Modells sind Vorschläge. Stecke die kurzen Enden zweier blauer 3L-Stifte ins oberste und unterste Loch jeder nahen senkrechten Reihe."
+    "You need the sets 45544 and 45560. Fit the battery first. You can still change it later. Lay the EV3 down with the display up and ports A–D towards you. Ports A–D are the front. Left and right are as you see them from behind, so port D is on the right. Push the short ends of two blue 3L pins into the top and bottom holes of the front vertical row on each side.",
+    "Du trenger settene 45544 og 45560. Sett i batteriet først. Du kan fortsatt bytte det senere. Legg EV3 med skjermen opp og port A–D mot deg. Port A–D er foran. Venstre og høyre er sett bakfra, så port D er til høyre. Trykk kortendene av to blå 3L-pinner i det øverste og det nederste hullet i den fremre loddrette raden på hver side.",
+    "Нужны наборы 45544 и 45560. Сначала вставьте аккумулятор или батарейки. Потом их тоже можно заменить. Положите EV3 экраном вверх, портами A–D к себе. Порты A–D находятся спереди. Лево и право указаны, если смотреть сзади, поэтому порт D справа. С каждой стороны вставьте короткие концы двух синих штифтов 3L в верхнее и нижнее отверстия переднего вертикального ряда.",
+    "Du brauchst die Sets 45544 und 45560. Setze zuerst den Akku oder die Batterien ein. Du kannst sie auch später wechseln. Lege den EV3 mit dem Display nach oben und den Anschlüssen A–D zu dir. Die Anschlüsse A–D sind vorn. Links und rechts gelten von hinten gesehen, Anschluss D ist also rechts. Stecke auf jeder Seite die kurzen Enden von zwei blauen 3L-Stiften in das oberste und das unterste Loch der vorderen senkrechten Reihe."
    ],
    "parts": "6558-1:4 95646-15:1",
    "detail": true
   },
   {
    "text": [
-    "On the cup side, fit holes 5 and 7 of a grey 7L over the blue pins. On the other side use holes 3 and 5 of a 5L. Count from the top. The far beam length is inferred.",
-    "På koppsiden setter du en grå 7L på de blå pinnene med hull 5 og 7. På motsatt side bruker du hull 3 og 5 i en 5L. Tell ovenfra. Lengden på bjelken på den bortre siden er antatt.",
-    "Со стороны подстаканника наденьте серую балку 7L на синие штифты через отверстия 5 и 7. С другой стороны используйте отверстия 3 и 5 балки 5L. Считайте сверху. Длина дальней балки предположительна.",
-    "Setze auf der Becherseite einen grauen 7L-Träger mit den Löchern 5 und 7 auf die blauen Stifte. Verwende auf der anderen Seite die Löcher 3 und 5 eines 5L-Trägers. Zähle von oben. Die Länge des Trägers auf der abgewandten Seite ist eine Annahme."
+    "On the right side (port D), press holes 5 and 7 of a grey 7L beam onto the blue pins. On the left side, press on holes 3 and 5 of a grey 5L beam. Count from the top.",
+    "På høyre side (port D) trykker du hull 5 og 7 på en grå 7L-bjelke på de blå pinnene. På venstre side bruker du hull 3 og 5 på en grå 5L-bjelke. Tell ovenfra.",
+    "Справа (порт D) наденьте на синие штифты отверстия 5 и 7 серой балки 7L. Слева наденьте отверстия 3 и 5 серой балки 5L. Считайте сверху.",
+    "Drücke rechts (Anschluss D) Loch 5 und 7 eines grauen 7L-Balkens auf die blauen Stifte. Drücke links Loch 3 und 5 eines grauen 5L-Balkens darauf. Zähle von oben."
    ],
    "parts": "32316-71:1 32524-71:1",
    "detail": true
   },
   {
    "text": [
-    "Fit a black 2L pin two holes behind each top blue pin. Hang a white double bend by its third hole from the top. Point the feet back. Insert a blue 3L pin through hole 6, leaving the long end out.",
-    "Sett en svart 2L-pinne to hull bak hver øvre blå pinne. Heng en hvit dobbeltbøyd bjelke på det tredje hullet ovenfra. La føttene peke bakover. Før en blå 3L-pinne gjennom hull 6 med langenden ut.",
-    "Вставьте чёрный штифт 2L на два отверстия позади каждого верхнего синего штифта. Подвесьте белую балку с двойным изгибом за третье отверстие сверху. Направьте лапки назад. Вставьте синий штифт 3L через отверстие 6 длинным концом наружу.",
-    "Setze zwei Löcher hinter jedem oberen blauen Stift einen schwarzen 2L-Stift ein. Hänge einen weißen doppelt gewinkelten Träger am dritten Loch von oben auf. Richte die Füße nach hinten. Stecke einen blauen 3L-Stift durch Loch 6, sodass das lange Ende außen bleibt."
+    "On each side, push a black pin into the EV3 two holes behind the top blue pin. Hang a white double bend on it by its third hole from the top. Its lower end points back. Push the short end of a blue 3L pin from outside into hole 6. The long end sticks out.",
+    "På hver side trykker du en svart pinne i EV3 to hull bak den øverste blå pinnen. Heng en hvit dobbeltvinkel på den i det tredje hullet ovenfra. Den nedre enden peker bakover. Trykk kortenden av en blå 3L-pinne utenfra i hull 6. Langenden stikker ut.",
+    "С каждой стороны вставьте в EV3 чёрный штифт, на два отверстия позади верхнего синего штифта. Повесьте на него белую балку с двойным изгибом за третье отверстие сверху. Её нижний конец направлен назад. Снаружи вставьте короткий конец синего штифта 3L в отверстие 6. Длинный конец торчит наружу.",
+    "Stecke auf jeder Seite einen schwarzen Stift in den EV3, zwei Löcher hinter dem oberen blauen Stift. Hänge einen weißen Doppelwinkel am dritten Loch von oben daran. Sein unteres Ende zeigt nach hinten. Stecke von außen das kurze Ende eines blauen 3L-Stifts in Loch 6. Das lange Ende steht heraus."
    ],
    "parts": "2780-0:2 32009-15:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Push the two grey 3×5 angles onto the three blue tips on each side. Point both short arms back. Add a black pin at each elbow for the motor.",
-    "Trykk de to grå 3×5-vinklene på de tre blå pinneendene på hver sin side. La begge kortarmene peke bakover. Sett en svart pinne i hver knekk til motoren.",
-    "Наденьте два серых уголка 3×5 на три синих конца с каждой стороны, по одному уголку на сторону. Направьте оба коротких плеча назад. На каждом сгибе установите чёрный штифт для мотора.",
-    "Drücke die beiden grauen 3×5-Winkel auf die drei blauen Stiftenden der jeweiligen Seite. Richte beide kurzen Schenkel nach hinten. Setze an jedem Knick einen schwarzen Stift für den Motor ein."
+    "On each side, push one grey 3×5 angle onto the three blue tips. Its short arm points back. Push a black pin into its bend for the motor.",
+    "På hver side trykker du én grå 3×5-vinkel på de tre blå pinneendene. Kortarmen peker bakover. Trykk en svart pinne i knekken til motoren.",
+    "С каждой стороны наденьте один серый уголок 3×5 на три синих конца. Его короткое плечо направлено назад. В сгиб вставьте чёрный штифт для мотора.",
+    "Drücke auf jeder Seite einen grauen 3×5-Winkel auf die drei blauen Stiftenden. Sein kurzer Schenkel zeigt nach hinten. Stecke einen schwarzen Stift für den Motor in den Knick."
    ],
    "parts": "2780-0:2 32526-71:2",
    "detail": true
   },
   {
    "text": [
-    "Press a large motor onto each black and blue pair through the end holes of its upper tab. Both red hubs face out at the A–D end. Keep both cable sockets clear.",
-    "Trykk en stor motor på hvert svart og blått pinnepar gjennom endehullene i den øvre fliken. Begge røde nav vender ut ved A–D. Hold begge kabelkontaktene frie.",
-    "На каждую пару из чёрного и синего штифтов наденьте большой мотор через крайние отверстия верхнего выступа. Обе красные ступицы направлены наружу со стороны A–D. Оставьте оба разъёма для кабелей свободными.",
-    "Drücke je einen großen Motor mit den Endlöchern seiner oberen Lasche auf jedes schwarz-blaue Stiftpaar. Beide roten Naben zeigen am A–D-Ende nach außen. Halte beide Kabelbuchsen frei."
+    "Press a large motor onto each pair of black and blue pins, through the end holes of its upper tab. Both red hubs are at the front and face outwards. The cable sockets are at the back.",
+    "Trykk en stor motor på hvert par av svart og blå pinne, gjennom endehullene i den øvre fliken. Begge de røde navene er foran og vender utover. Kabelkontaktene er bak.",
+    "На каждую пару из чёрного и синего штифтов наденьте большой мотор крайними отверстиями его верхнего ушка. Обе красные ступицы находятся спереди и направлены наружу. Разъёмы для кабелей находятся сзади.",
+    "Drücke auf jedes Paar aus schwarzem und blauem Stift einen großen Motor, mit den Endlöchern seiner oberen Lasche. Beide roten Naben sind vorn und zeigen nach außen. Die Kabelbuchsen sind hinten."
    ],
    "parts": "95658-15:2",
    "detail": true
   },
   {
    "text": [
-    "Turn over. This roller support follows the proposed Easy Bot underside. Insert the short tips of blue pins into the last holes of the inner motor tabs. Hang a white 3×5 angle from each tip, long arm pointing back.",
-    "Snu modellen. Rullestøtten følger forslaget til underside på Easy Bot. Sett kortendene på blå pinner i de siste hullene i de indre motorflikene. Heng en hvit 3×5-vinkel på hver pinneende med langarmen bakover.",
-    "Переверните модель. Роликовая опора повторяет предложенный вариант нижней части Easy Bot. Вставьте короткие концы синих штифтов в последние отверстия внутренних выступов моторов. На каждый конец подвесьте белый уголок 3×5 длинным плечом назад.",
-    "Drehe das Modell um. Diese Rollenstütze folgt dem Vorschlag für die Unterseite des Easy Bot. Stecke die kurzen Enden blauer Stifte in die letzten Löcher der inneren Motorlaschen. Hänge an jedes Ende einen weißen 3×5-Winkel mit dem langen Schenkel nach hinten."
+    "Turn the robot upside down. Push the short end of a blue 3L pin from inside into the rear hole of each inner motor tab. Hang a white 3×5 angle on each pin by the end hole of its short arm. The long arm points back.",
+    "Snu roboten opp ned. Trykk kortenden av en blå 3L-pinne innenfra i det bakre hullet i hver indre motorflik. Heng en hvit 3×5-vinkel på hver pinne i endehullet på kortarmen. Langarmen peker bakover.",
+    "Переверните робота. Изнутри вставьте короткий конец синего штифта 3L в заднее отверстие внутреннего ушка каждого мотора. На каждый штифт повесьте белый уголок 3×5 за крайнее отверстие короткого плеча. Длинное плечо направлено назад.",
+    "Drehe den Roboter auf den Kopf. Stecke von innen das kurze Ende eines blauen 3L-Stifts in das hintere Loch jeder inneren Motorlasche. Hänge an jeden Stift einen weißen 3×5-Winkel am Endloch seines kurzen Schenkels. Der lange Schenkel zeigt nach hinten."
    ],
    "parts": "32526-15:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Fit blue axle pins to the white cross holes, axle ends out. Seat each long blue pin by its short end in a grey angle. Press the grey angle onto the two waiting tips from inside. The long end goes out through the white angle and into the motor tab towards the hub. Point the short arm down.",
-    "Sett blå akselpinner i de hvite krysshullene med akselendene ut. Sett kortenden av hver lang blå pinne i en grå vinkel. Trykk den grå vinkelen på de to utstikkende endene fra innsiden. Langenden går utover gjennom den hvite vinkelen og inn i motorfliken mot navet. Vend kortarmen ned.",
-    "Вставьте синие осевые штифты в белые крестовые отверстия осевыми концами наружу. Вставьте короткий конец каждого длинного синего штифта в серый уголок. Изнутри наденьте серый уголок на два выступающих конца. Длинный конец проходит наружу через белый уголок и входит в ушко мотора в сторону ступицы. Короткое плечо направьте вниз.",
-    "Stecke blaue Achsstifte mit den Achsenden nach außen in die weißen Kreuzlöcher. Setze das kurze Ende jedes langen blauen Stifts in einen grauen Winkel. Drücke den grauen Winkel von innen auf die beiden vorstehenden Spitzen. Das lange Ende führt nach außen durch den weißen Winkel in die Motorlasche zur Nabe hin. Richte den kurzen Schenkel nach unten."
+    "Push the cross end of a blue axle pin from inside into the cross hole at the rear tip of each white double bend from step 3. Push the short end of a blue 3L pin into the end hole of the long arm of a grey 3×5 angle, one for each side. Press each grey angle on from inside, short arm at the back and pointing away from the EV3. Its next two holes go onto the two waiting pins. The long blue end goes out through the white double bend into the motor tab.",
+    "Trykk kryssenden av en blå akselpinne innenfra i krysshullet bakerst på hver hvite dobbeltvinkel fra trinn 3. Trykk kortenden av en blå 3L-pinne i endehullet på langarmen til en grå 3×5-vinkel, én til hver side. Trykk hver grå vinkel på innenfra, med kortarmen bak og pekende bort fra EV3. De to neste hullene går på de to pinnene som venter. Den lange blå enden går ut gjennom den hvite dobbeltvinkelen og inn i motorfliken.",
+    "Изнутри вставьте крестовой конец синего осевого штифта в крестовое отверстие на заднем конце каждой белой балки с двойным изгибом из шага 3. Для каждой стороны возьмите серый уголок 3×5 и вставьте короткий конец синего штифта 3L в крайнее отверстие его длинного плеча. Изнутри наденьте каждый серый уголок так, чтобы короткое плечо было сзади и направлено от EV3. Два следующих отверстия входят на два готовых штифта. Длинный синий конец проходит наружу через белую балку с двойным изгибом в ушко мотора.",
+    "Stecke von innen das Kreuzende eines blauen Achsstifts in das Kreuzloch am hinteren Ende jedes weißen Doppelwinkels aus Schritt 3. Stecke das kurze Ende eines blauen 3L-Stifts in das Endloch des langen Schenkels eines grauen 3×5-Winkels, einer für jede Seite. Drücke jeden grauen Winkel von innen auf, kurzer Schenkel hinten und vom EV3 weg. Die nächsten zwei Löcher gehen auf die zwei wartenden Stifte. Das lange blaue Ende geht nach außen durch den weißen Doppelwinkel in die Motorlasche."
    ],
    "parts": "32526-71:2 43093-1:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Press the short end of a blue 3L pin into hole 2 from the front of each loose grey 7L rail. Slide its long end inwards through both angles. Add a red stop in hole 1 and the nearer angle. Keep the red collars outside.",
-    "Trykk kortenden av en blå 3L-pinne inn i hull 2 forfra på hver løs grå 7L-skinne. Før langenden innover gjennom begge vinklene. Sett en rød stopper i hull 1 og inn i nærmeste vinkel. La de røde kragene være på utsiden.",
-    "Вставьте короткий конец синего штифта 3L во второе отверстие спереди каждой отдельной серой балки 7L. Проведите длинный конец внутрь через оба уголка. Вставьте красный стопор в отверстие 1 и ближний уголок. Красные буртики оставьте снаружи.",
-    "Drücke das kurze Ende eines blauen 3L-Stifts in Loch 2 von vorne an jeder losen grauen 7L-Schiene. Schiebe das lange Ende nach innen durch beide Winkel. Setze einen roten Anschlag in Loch 1 und den näheren Winkel. Die roten Bünde bleiben außen."
+    "Push the short end of a blue 3L pin into hole 2 from the front of each loose grey 7L beam. Push the long end inwards through both the white and the grey 3×5 angle. Push a red stop pin from outside through hole 1 into the white angle. Its red collar stays outside.",
+    "Trykk kortenden av en blå 3L-pinne i hull 2 forfra på hver løse grå 7L-bjelke. Trykk langenden innover gjennom både den hvite og den grå 3×5-vinkelen. Trykk en rød stoppepinne utenfra gjennom hull 1 og inn i den hvite vinkelen. Den røde kragen er på utsiden.",
+    "Вставьте короткий конец синего штифта 3L во второе отверстие спереди каждой свободной серой балки 7L. Проведите длинный конец внутрь через белый и серый уголки 3×5. Снаружи вставьте красный штифт с упором через отверстие 1 в белый уголок. Красный буртик остаётся снаружи.",
+    "Stecke das kurze Ende eines blauen 3L-Stifts in Loch 2 von vorn jedes losen grauen 7L-Balkens. Schiebe das lange Ende nach innen durch den weißen und den grauen 3×5-Winkel. Stecke von außen einen roten Anschlagstift durch Loch 1 in den weißen Winkel. Sein roter Bund bleibt außen."
    ],
    "parts": "32054-4:2 32524-71:2 6558-1:2",
    "detail": true
   },
   {
    "text": [
-    "Insert the round tan pins into the back ends of the rails from outside. Push one thin pulley onto each cross end. The far pulley is inferred. Check that both pins can turn.",
-    "Sett de runde beige pinnene utenfra inn i bakendene av skinnene. Skyv en tynn remskive på hver korsformede ende. Remskiven på bortre side er antatt. Sjekk at begge pinnene kan rotere.",
-    "Снаружи вставьте круглые бежевые штифты в задние концы направляющих. На каждый крестообразный конец наденьте тонкий шкив. Наличие дальнего шкива предполагается. Проверьте, что оба штифта могут вращаться.",
-    "Stecke die runden beigen Stifte von außen in die hinteren Schienenenden. Schiebe je eine dünne Riemenscheibe auf jedes kreuzförmige Ende. Die Riemenscheibe auf der abgewandten Seite ist eine Annahme. Prüfe, ob sich beide Stifte drehen können."
+    "Push the round end of a tan axle pin from outside into the rear hole of each grey 7L beam. Press a thin pulley onto each cross end. Both pulleys must turn easily. They roll straight ahead only and slide sideways when the robot turns.",
+    "Trykk rundenden av en beige akselpinne utenfra i det bakerste hullet på hver grå 7L-bjelke. Trykk et tynt hjul på hver kryssende. Begge hjulene skal gå lett rundt. De ruller bare rett fram og glir sidelengs når roboten svinger.",
+    "Снаружи вставьте круглый конец бежевого осевого штифта в заднее отверстие каждой серой балки 7L. На каждый крестовой конец наденьте тонкий шкив. Оба шкива должны легко вращаться. Они катятся только прямо, а при повороте робота скользят вбок.",
+    "Stecke von außen das runde Ende eines beigen Achsstifts in das hinterste Loch jedes grauen 7L-Balkens. Drücke auf jedes Kreuzende ein dünnes Rad. Beide Räder müssen leicht laufen. Sie rollen nur geradeaus und rutschen seitwärts, wenn der Roboter dreht."
    ],
    "parts": "3749-19:2 4185b-72:2",
    "detail": true
   },
   {
    "text": [
-    "Fit the proposed 5L axles into the red hubs, leaving 3½ modules outside. Seat both rims in their tyres. Slide the wheels onto the axles with the deep recesses out. Check a gap on each side.",
-    "Sett de foreslåtte 5L-akslene inn i de røde navene slik at 3½ moduler stikker ut. Sett begge felgene i dekkene. Skyv hjulene på akslene med de dype fordypningene ut. Sjekk klaringen på hver side.",
-    "Вставьте предложенные оси 5L в красные ступицы, оставив снаружи по 3½ модуля. Установите оба диска в шины. Наденьте колёса на оси глубокими выемками наружу. Проверьте зазор с обеих сторон.",
-    "Setze die vorgeschlagenen 5L-Achsen in die roten Naben ein, sodass außen 3½ Module überstehen. Setze beide Felgen in die Reifen ein. Schiebe die Räder mit den tiefen Vertiefungen nach außen auf die Achsen. Prüfe den Abstand auf beiden Seiten."
+    "Turn the robot the right way up. Push a grey 5L axle into each red hub. About 3½ studs stay outside. Plug in the motors with 35 cm cables. The left motor goes to port B, the right motor to port C. Lead the cables forward over the motors, beside the EV3. They must stay away from the wheels.",
+    "Snu roboten riktig vei. Skyv en grå 5L-aksel inn i hvert røde nav. Omtrent 3½ knott skal være utenfor. Koble til motorene med kabler på 35 cm. Venstre motor går til port B, høyre motor til port C. Før kablene fremover over motorene, ved siden av EV3. De må holde seg unna hjulene.",
+    "Поставьте робота правильно. В каждую красную ступицу вставьте серую ось 5L. Снаружи остаётся около 3½ модуля. Подключите моторы кабелями 35 см. Левый мотор идёт к порту B, правый к порту C. Проведите кабели вперёд над моторами, рядом с EV3. Они не должны касаться колёс.",
+    "Drehe den Roboter wieder richtig herum. Schiebe eine graue 5L-Achse in jede rote Nabe. Etwa 3½ Noppen bleiben außen. Schließe die Motoren mit 35-cm-Kabeln an. Der linke Motor kommt an Anschluss B, der rechte an Anschluss C. Führe die Kabel über den Motoren nach vorn, neben dem EV3. Sie müssen von den Rädern wegbleiben."
    ],
-   "parts": "32073-71:2 41897-0:2 56908-71:2",
+   "parts": "32073-71:2",
    "detail": true
   },
   {
    "text": [
-    "Build the proposed cup support separately. Hold a white 3×5 angle with its short arm on top pointing back. Put one black cross block on each face of this arm. Pass two grey 3L axles through all three layers at the ends. Keep the two vertical bores open.",
-    "Bygg den foreslåtte koppstøtten separat. Hold en hvit 3×5-vinkel med kortarmen øverst pekende bakover. Legg en svart krysskobling på hver side av denne armen. Før to grå 3L-aksler gjennom alle tre lagene i endene. Hold de to loddrette boringene åpne.",
-    "Отдельно соберите предложенную опору подстаканника. Держите белый уголок 3×5 коротким плечом сверху, направив его назад. Приложите по чёрному крестовому соединителю к обеим сторонам этого плеча. По краям пропустите две серые оси 3L через все три слоя. Оставьте оба вертикальных отверстия открытыми.",
-    "Baue die vorgeschlagene Becherhalterung separat. Halte einen weißen 3×5-Winkel mit dem kurzen Schenkel oben nach hinten. Lege an jede Seite dieses Schenkels einen schwarzen Kreuzverbinder. Führe an den Enden zwei graue 3L-Achsen durch alle drei Lagen. Lasse beide senkrechten Bohrungen offen."
+    "Press a 56 mm tyre onto each six-spoke rim. Push the wheels onto the axles, deep side out. Turn both wheels by hand. The tyres must not touch the motors or the cables.",
+    "Trykk et dekk på 56 mm på hver felg med seks eiker. Trykk hjulene på akslene med den dype siden ut. Drei begge hjulene for hånd. Dekkene skal ikke være borti motorene eller kablene.",
+    "Наденьте шину 56 мм на каждый шестиспицевый обод. Наденьте колёса на оси глубокой стороной наружу. Прокрутите оба колеса рукой. Шины не должны касаться моторов и кабелей.",
+    "Drücke einen 56-mm-Reifen auf jede Felge mit sechs Speichen. Drücke die Räder auf die Achsen, tiefe Seite nach außen. Drehe beide Räder von Hand. Die Reifen dürfen weder Motoren noch Kabel berühren."
+   ],
+   "parts": "41897-0:2 56908-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the support on the table. Hold a white 3×5 angle with its short arm on top, pointing back. Lay a black three-hole block against each face of this short arm. Push a grey 3L axle through all three parts at each end of the blocks. The middle holes of the blocks point up.",
+    "Bygg støtten på bordet. Hold en hvit 3×5-vinkel med kortarmen øverst, pekende bakover. Legg en svart trehullsblokk mot hver side av kortarmen. Skyv en grå 3L-aksel gjennom alle tre delene i hver ende av blokkene. Midthullene i blokkene peker opp.",
+    "Соберите опору на столе. Держите белый уголок 3×5 коротким плечом сверху, направив его назад. К каждой стороне короткого плеча приложите чёрный соединитель с тремя отверстиями. На каждом конце соединителей проведите серую ось 3L через все три детали. Средние отверстия соединителей направлены вверх.",
+    "Baue die Stütze auf dem Tisch. Halte einen weißen 3×5-Winkel mit dem kurzen Schenkel oben, nach hinten gerichtet. Lege an jede Seite dieses Schenkels einen schwarzen Dreilochverbinder. Schiebe an beiden Enden der Verbinder eine graue 3L-Achse durch alle drei Teile. Die mittleren Löcher der Verbinder zeigen nach oben."
    ],
    "parts": "32184-0:2 32526-15:1 4519-71:2",
    "detail": true
   },
   {
    "text": [
-    "Seat two black pins in the top holes of the blocks. Hold two 5×7 frames upright and parallel, one module apart, with their lower centre holes over the pins. Check the position, then set both frames aside until step 14.",
-    "Sett to svarte pinner i topphullene på blokkene. Hold to 5 × 7-rammer loddrett og parallelt med én modul mellom, med de nedre midthullene over pinnene. Sjekk plasseringen og legg begge rammene til side til trinn 14.",
-    "Вставьте два чёрных штифта в верхние отверстия соединителей. Держите две рамки 5 × 7 вертикально и параллельно на расстоянии одного модуля, нижними центральными отверстиями над штифтами. Проверьте положение и отложите обе рамки до шага 14.",
-    "Stecke zwei schwarze Stifte in die oberen Löcher der Verbinder. Halte zwei 5 × 7-Rahmen senkrecht und parallel mit einem Modul Abstand, die unteren Mittellöcher über den Stiften. Prüfe die Lage und lege beide Rahmen bis Schritt 14 beiseite."
+    "Build the frame on the table. Hold a grey 5×7 frame upright. Push the short ends of four blue 3L pins into holes 1 and 5 from the bottom of both long edges. Press a second frame onto the long ends with its long edges level. Its lower edge is flush with the first frame, and it sticks out two studs at the back as a handle. Press a third upright frame onto the four tips.",
+    "Bygg rammen på bordet. Hold en grå 5×7-ramme på høykant. Trykk kortendene av fire blå 3L-pinner i hull 1 og 5 nedenfra på begge langsidene. Trykk en ramme til på langendene, med langsidene vannrett. Den nedre kanten er i flukt med den første rammen, og den stikker to knotter ut bak som et håndtak. Trykk en tredje ramme på høykant på de fire spissene.",
+    "Соберите рамку на столе. Держите серую рамку 5×7 вертикально. На обеих длинных сторонах вставьте короткие концы четырёх синих штифтов 3L в отверстия 1 и 5, считая снизу. На длинные концы наденьте вторую рамку длинными сторонами горизонтально. Её нижний край вровень с первой рамкой, а сзади она выступает на два модуля, как ручка. На четыре конца наденьте третью рамку, вертикально.",
+    "Baue den Rahmen auf dem Tisch. Halte einen grauen 5×7-Rahmen hochkant. Stecke an beiden langen Seiten die kurzen Enden von vier blauen 3L-Stiften in Loch 1 und 5 von unten. Drücke einen zweiten Rahmen mit waagerechten langen Seiten auf die langen Enden. Seine Unterkante ist bündig mit dem ersten Rahmen, und er steht hinten zwei Noppen als Griff über. Drücke einen dritten Rahmen hochkant auf die vier Spitzen."
    ],
-   "parts": "2780-0:2 64179-71:2",
+   "parts": "64179-71:3 6558-1:4",
    "detail": true
   },
   {
    "text": [
-    "Hold the middle frame with its long edges horizontal and the handle projecting two modules back. Check the bottom corners and the holes four modules above against the outer frames. Keep the three frames loose. This orientation is inferred.",
-    "Hold midtrammen med langsidene vannrett og håndtaket to moduler bakover. Sammenlign de nedre hjørnene og hullene fire moduler over dem med ytterrammene. La alle tre rammene være løse. Retningen er antatt.",
-    "Держите среднюю рамку длинными сторонами горизонтально, ручка выступает на два модуля назад. Сверьте нижние углы и отверстия на четыре модуля выше с наружными рамками. Пока не скрепляйте три рамки. Ориентация предположительная.",
-    "Halte den mittleren Rahmen mit waagerechten Längsseiten und zwei Module nach hinten ragendem Griff. Vergleiche die unteren Ecken und die Löcher vier Module darüber mit den äußeren Rahmen. Lass alle drei Rahmen lose. Die Ausrichtung ist geschätzt."
+    "Push a black pin into the top hole of each black block. Press the frame down onto both pins at once, handle to the back. The pins go into the middle hole under each upright frame.",
+    "Trykk en svart pinne i det øverste hullet på hver svarte blokk. Trykk rammen ned på begge pinnene samtidig, med håndtaket bakover. Pinnene går i midthullet under hver ramme på høykant.",
+    "В верхнее отверстие каждого чёрного соединителя вставьте чёрный штифт. Наденьте рамку сверху сразу на оба штифта, ручкой назад. Штифты входят в среднее отверстие снизу каждой вертикальной рамки.",
+    "Stecke einen schwarzen Stift in das obere Loch jedes schwarzen Verbinders. Drücke den Rahmen auf beide Stifte gleichzeitig, Griff nach hinten. Die Stifte gehen in das mittlere Loch unten an jedem hochkanten Rahmen."
    ],
-   "parts": "64179-71:1"
-  },
-  {
-   "text": [
-    "Seat four short blue pin ends in the outermost frame at the marked corners. Slide the middle frame and then the inner frame over all four long ends. Press both upright frames down onto the black pins together. Leave the open frame empty.",
-    "Sett fire korte blå pinneender i den ytterste rammen ved de markerte hjørnene. Tre først midtrammen og så den innerste rammen på alle fire langendene. Trykk begge stående rammer samtidig ned på de svarte pinnene. La den åpne rammen være tom.",
-    "Вставьте четыре коротких конца синих штифтов в отмеченные углы самой наружной рамки. Наденьте на все четыре длинных конца сначала среднюю, затем внутреннюю рамку. Одновременно опустите обе вертикальные рамки на чёрные штифты и прижмите. Оставьте проём пустым.",
-    "Stecke vier kurze blaue Stiftenden an den markierten Ecken in den äußersten Rahmen. Schiebe zuerst den mittleren, dann den inneren Rahmen auf alle vier langen Enden. Drücke beide aufrechten Rahmen gleichzeitig nach unten auf die schwarzen Stifte. Lass den offenen Rahmen leer."
-   ],
-   "parts": "6558-1:4",
+   "parts": "2780-0:2",
    "detail": true
   },
   {
    "text": [
-    "On the D side, hold the white upright inside the projecting grey 7L. Push two red stops in from the screen side. Match grey holes 1 and 3 from the top to white holes 3 and 5 from the elbow. The white elbow is inferred. Check for twist with the frame empty.",
-    "På D-siden holder du den hvite stolpen på innsiden av den utstikkende grå 7L-bjelken. Sett to røde stoppere inn fra skjermsiden. Rett inn hull 1 og 3 ovenfra på den grå bjelken med hull 3 og 5 fra knekken på den hvite vinkelen. Den hvite vinkelen er antatt. Sjekk om rammen vrir seg mens den er tom.",
-    "Со стороны D держите белую стойку с внутренней стороны выступающей серой балки 7L. Вставьте два красных стопора со стороны экрана. Совместите отверстия 1 и 3 серой балки, считая сверху, с отверстиями 3 и 5 белого уголка, считая от сгиба. Белый уголок предположительный. Проверьте, не перекашивается ли пустая рамка.",
-    "Halte auf der D-Seite den weißen Pfosten innen an den vorstehenden grauen 7L-Träger. Schiebe zwei rote Anschläge von der Displayseite ein. Richte die grauen Löcher 1 und 3 von oben an den weißen Löchern 3 und 5 vom Knick aus. Der weiße Winkel ist eine Annahme. Prüfe den leeren Rahmen auf Verwindung."
+    "On the right side (port D), hold the white arm against the inner side of the grey 7L beam that sticks up. Push two red stop pins in from the display side. White holes 3 and 5 from the bend meet grey holes 1 and 3 from the top. Pull lightly on the empty frame. It must not twist or come loose. Then test it with a light load only.",
+    "På høyre side (port D) holder du den hvite armen mot innsiden av den grå 7L-bjelken som stikker opp. Trykk to røde stoppepinner inn fra skjermsiden. Hvitt hull 3 og 5 fra knekken møter grått hull 1 og 3 ovenfra. Dra lett i den tomme rammen. Den skal ikke vri seg eller løsne. Prøv den så med bare lett last.",
+    "Справа (порт D) приложите белое плечо к внутренней стороне выступающей вверх серой балки 7L. Со стороны экрана вставьте два красных штифта с упором. Белые отверстия 3 и 5 от сгиба совпадают с серыми отверстиями 1 и 3 сверху. Слегка потяните пустую рамку. Она не должна перекашиваться или отсоединяться. Затем проверьте её только с лёгким грузом.",
+    "Halte rechts (Anschluss D) den weißen Schenkel an die Innenseite des grauen 7L-Balkens, der nach oben ragt. Stecke zwei rote Anschlagstifte von der Displayseite ein. Weiße Löcher 3 und 5 vom Knick treffen graue Löcher 1 und 3 von oben. Ziehe leicht am leeren Rahmen. Er darf sich nicht verdrehen oder lösen. Teste ihn danach nur mit einer leichten Last."
    ],
    "parts": "32054-4:2",
    "detail": true

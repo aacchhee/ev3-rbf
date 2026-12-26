@@ -19,190 +19,190 @@
  "steps": [
   {
    "text": [
-    "Slide the 7L shaft through the large motor until it is flush on the right. This proposal uses the shaft encoder.",
-    "Skyv 7L-akselen gjennom den store motoren til den ligger i flukt på høyre side. Forslaget bruker motorens rotasjonsmåler.",
-    "Вставьте ось 7L в большой мотор заподлицо справа. В этом варианте угол измеряет датчик мотора.",
-    "Schiebe die 7L-Achse rechts bündig durch den großen Motor. Dieser Entwurf nutzt dessen Drehgeber."
+    "You need sets 45544 and 45560, one 25 cm lead and one 35 cm lead. The rechargeable battery and the cover for six AA cells both fit. Push the 7L axle through the red hub of the large motor until it is flush on one side. The long end marks the wheel side. The other side is called the far side.",
+    "Du trenger settene 45544 og 45560, én kabel på 25 cm og én på 35 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Skyv 7L-akselen gjennom det røde navet på den store motoren til den er i flukt på én side. Den lange enden viser hjulsiden. Den andre siden kalles motsatt side.",
+    "Нужны наборы 45544 и 45560, один кабель 25 см и один кабель 35 см. Подходят и аккумулятор, и крышка для шести батареек AA. Вставьте ось 7L в красную ступицу большого мотора так, чтобы с одной стороны она была заподлицо. Длинный конец показывает сторону колеса. Другая сторона называется противоположной.",
+    "Du brauchst die Sets 45544 und 45560, ein Kabel mit 25 cm und eines mit 35 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Schiebe die 7L-Achse durch die rote Nabe des großen Motors, bis sie auf einer Seite bündig ist. Das lange Ende zeigt die Radseite. Die andere Seite heißt Gegenseite."
    ],
    "parts": "95658-15:1 44294-71:1"
   },
   {
    "text": [
-    "Before fitting the wheel, centre a grey 3L axle in the rear hole above the hub. Push the blue pin through the front hole from the left, long end first.",
-    "Før hjulet monteres, sentrer en grå 3L-aksel i bakre hull over navet. Skyv den blå pinnen inn fra venstre i fremre hull med langenden først.",
-    "До установки колеса отцентрируйте серую ось 3L в заднем отверстии над ступицей. Спереди вставьте синий штифт слева длинным концом вперёд.",
-    "Setze vor der Radmontage die graue 3L-Achse mittig in das hintere Loch über der Nabe. Stecke den blauen Stift von links mit dem langen Ende zuerst durch das vordere Loch."
+    "Find the row of three holes on top of the motor, behind the red hub. Push the grey 3L axle halfway through the rear hole. Push the long blue pin into the front hole from the wheel side, long end first, until it stops.",
+    "Finn raden med tre hull oppå motoren, bak det røde navet. Skyv den grå 3L-akselen halvveis gjennom det bakre hullet. Skyv den lange blå pinnen inn i det fremre hullet fra hjulsiden, med langenden først, til den stopper.",
+    "Найдите ряд из трёх отверстий сверху на моторе, за красной ступицей. Вставьте серую ось 3L в заднее отверстие до середины. В переднее отверстие вставьте длинный синий штифт со стороны колеса, длинным концом вперёд, до упора.",
+    "Suche die Reihe mit drei Löchern oben auf dem Motor, hinter der roten Nabe. Schiebe die graue 3L-Achse halb durch das hintere Loch. Stecke den langen blauen Stift von der Radseite in das vordere Loch, das lange Ende zuerst, bis zum Anschlag."
    ],
    "parts": "4519-71:1 6558-1:1",
    "detail": true
   },
   {
    "text": [
-    "On the right fit the bent arm with its rear cross hole on the grey axle and the tip down. Join the left ends with the short beam.",
-    "Sett vinkelarmen til høyre med bakre krysshull på den grå akselen og spissen ned. Sett den korte bjelken på venstre side.",
-    "Справа наденьте заднее крестовое отверстие изогнутого рычага на серую ось. Кончик направьте вниз. Соедините концы слева короткой балкой.",
-    "Setze rechts das hintere Kreuzloch des Winkelarms auf die graue Achse. Die Spitze zeigt nach unten. Verbinde die linken Enden mit dem kurzen Träger."
+    "Far side, first picture: put the bent arm on. The cross hole at its rear end goes on the grey axle, its third hole goes on the blue pin. The tip points down at the front. Wheel side, second picture: press the grey 3L beam onto both ends.",
+    "Motsatt side, første bilde: Sett på vinkelarmen. Krysshullet i bakenden går på den grå akselen, og det tredje hullet går på den blå pinnen. Spissen peker ned foran. Hjulsiden, andre bilde: Trykk den grå 3L-bjelken på begge endene.",
+    "Противоположная сторона, первый рисунок: наденьте изогнутую балку. Крестовое отверстие на её заднем конце наденьте на серую ось, третье отверстие — на синий штифт. Кончик впереди смотрит вниз. Сторона колеса, второй рисунок: наденьте серую балку 3L на оба конца.",
+    "Gegenseite, erstes Bild: Setze den Winkelbalken auf. Das Kreuzloch am hinteren Ende kommt auf die graue Achse, das dritte Loch auf den blauen Stift. Die Spitze zeigt vorn nach unten. Radseite, zweites Bild: Drücke den grauen 3L-Balken auf beide Enden."
    ],
    "parts": "32271-71:1 32523-71:1",
    "detail": true
   },
   {
    "text": [
-    "From the left, fit the blue connector's cross end into the arm tip. Press the yellow sight onto the round end, pointing down. Only the rolling tyre measures distance.",
-    "Sett kryssenden av den blå koblingen inn fra venstre i armspissen. Fest det gule siktet pekende ned på den runde enden. Bare dekket måler lengden.",
-    "Слева вставьте крестовой конец синего соединителя в кончик рычага. На круглый конец наденьте жёлтый указатель вниз. Расстояние измеряет только колесо.",
-    "Stecke das Kreuzende des blauen Verbinders von links in die Armspitze. Drücke den gelben Zeiger nach unten gerichtet auf das runde Ende. Nur das rollende Rad misst die Strecke."
+    "The picture shows the front. Push the cross end of the blue axle pin into the cross hole at the arm tip, from the wheel side. Press the top hole of the yellow 3L beam onto the round end and turn the beam straight down. The yellow beam is a sight. It shows the direction and does not touch the paper.",
+    "Bildet viser forsiden. Skyv kryssenden av den blå akselpinnen inn i krysshullet i armspissen, fra hjulsiden. Trykk det øverste hullet i den gule 3L-bjelken på den runde enden, og vri bjelken rett ned. Den gule bjelken er et sikte. Den viser retningen og berører ikke papiret.",
+    "На рисунке вид спереди. Со стороны колеса вставьте крестовой конец синего осевого штифта в крестовое отверстие на кончике балки. На круглый конец наденьте верхнее отверстие жёлтой балки 3L и поверните её прямо вниз. Жёлтая балка служит прицелом. Она показывает направление и не касается бумаги.",
+    "Das Bild zeigt die Vorderseite. Stecke das Kreuzende des blauen Achsstifts von der Radseite in das Kreuzloch an der Armspitze. Drücke das obere Loch des gelben 3L-Balkens auf das runde Ende und drehe den Balken senkrecht nach unten. Der gelbe Balken ist ein Zeiger. Er zeigt die Richtung und berührt das Papier nicht."
    ],
    "parts": "43093-1:1 32523-14:1",
    "detail": true
   },
   {
    "text": [
-    "Seat one bush against the left red hub. Leave the four round holes open.",
-    "Sett en bøssing mot det røde navet til venstre. La de fire runde hullene være åpne.",
-    "Прижмите втулку к левому красному диску. Оставьте четыре круглых отверстия свободными.",
-    "Schiebe eine Buchse an die linke rote Nabe. Lass die vier runden Löcher frei."
+    "Slide a grey bush onto the long axle end until it touches the red hub.",
+    "Skyv en grå bøssing på den lange akselenden til den ligger mot det røde navet.",
+    "Наденьте серую втулку на длинный конец оси до красной ступицы.",
+    "Schiebe eine graue Buchse auf das lange Achsende, bis sie an der roten Nabe liegt."
    ],
    "parts": "3713-71:1",
    "detail": true
   },
   {
    "text": [
-    "Fit the tyre to the rim. Slide it onto the shaft with the recess facing out.",
-    "Sett dekket på felgen. Skyv hjulet på akselen med fordypningen ut.",
-    "Наденьте шину на обод. Установите колесо углублением наружу.",
-    "Ziehe den Reifen auf die Felge. Stecke sie mit der Vertiefung nach außen auf die Achse."
+    "Pull the tyre onto the rim. Slide the wheel onto the axle, deep side out, until it touches the bush.",
+    "Sett dekket på felgen. Skyv hjulet på akselen med den dype siden ut, til det ligger mot bøssingen.",
+    "Наденьте шину на диск. Наденьте колесо на ось глубокой стороной наружу до втулки.",
+    "Ziehe den Reifen auf die Felge. Schiebe das Rad mit der tiefen Seite nach außen auf die Achse, bis es an der Buchse liegt."
    ],
    "parts": "56908-71:1 41897-0:1"
   },
   {
    "text": [
-    "Fit the outer bush without squeezing the hub. Follow the line with the tyre. The yellow sight sits 28 mm to the side and only shows direction. One wheel turn equals one encoder turn.",
-    "Sett på den ytre bøssingen uten å klemme navet. Følg linjen med dekket. Det gule siktet står 28 mm til siden og viser bare retningen. Én hjulomdreining gir én målt omdreining.",
-    "Установите внешнюю втулку, не зажимая ступицу. Ведите шину по линии. Жёлтый указатель смещён на 28 мм в сторону и показывает только направление. Один оборот колеса равен одному обороту энкодера.",
-    "Setze die äußere Buchse ohne Druck auf die Nabe. Folge der Linie mit dem Reifen. Der gelbe Zeiger sitzt 28 mm seitlich versetzt und zeigt nur die Richtung an. Eine Radumdrehung entspricht einer Geberumdrehung."
+    "Slide on the second grey bush until it is flush with the axle end. Turn the wheel by hand. The red hub must turn with it. One turn is about 176 mm. Roll the wheel along a 1 m ruler and correct this number in your program.",
+    "Skyv på den andre grå bøssingen til den er i flukt med akselenden. Drei hjulet for hånd. Det røde navet skal følge med. Én omdreining er omtrent 176 mm. Rull hjulet langs en linjal på 1 m, og rett tallet i programmet ditt.",
+    "Наденьте вторую серую втулку вровень с концом оси. Поверните колесо рукой. Красная ступица должна вращаться вместе с ним. Один оборот — примерно 176 мм. Прокатите колесо вдоль линейки длиной 1 м и уточните это число в программе.",
+    "Schiebe die zweite graue Buchse auf, bis sie mit dem Achsende bündig ist. Drehe das Rad von Hand. Die rote Nabe muss sich mitdrehen. Eine Umdrehung sind etwa 176 mm. Rolle das Rad an einem 1-m-Lineal entlang und korrigiere die Zahl in deinem Programm."
    ],
    "parts": "3713-71:1",
    "detail": true
   },
   {
    "text": [
-    "Turn the motor over. In the wheel-side fork fit the grey 3L axle in the centre and the short end of the long blue pin at the back. Opposite, fit the blue axle pin cross end first and a black pin at the back.",
-    "Snu motoren. På hjulsiden setter du den grå 3L-akselen i midten av gaffelen og kortenden av den lange blå pinnen bakerst. På motsatt side setter du den blå akselpinnen med kryssenden først og en svart pinne bakerst.",
-    "Переверните мотор. Со стороны колеса вставьте серую ось 3L в центр вилки, сзади поставьте длинный синий штифт коротким концом внутрь. Напротив вставьте синий переходник крестовым концом внутрь, сзади — чёрный штифт.",
-    "Drehe den Motor um. Setze auf der Radseite die graue 3L-Achse mittig in die Gabel und hinten das kurze Ende des langen blauen Stifts. Gegenüber kommt der blaue Achsstift mit dem Kreuzende zuerst hinein, hinten ein schwarzer Stift."
+    "Turn the motor over. Its rear fork has three holes on each side. Wheel side: push a grey 3L axle 1L deep into the middle hole and the short end of a long blue pin into the rear hole. Far side: push a blue axle pin into the middle hole, cross end first, and a black pin into the rear hole.",
+    "Snu motoren. Den bakre gaffelen har tre hull på hver side. Hjulsiden: Skyv en grå 3L-aksel 1L inn i det midterste hullet og kortenden av en lang blå pinne inn i det bakre hullet. Motsatt side: Skyv en blå akselpinne inn i det midterste hullet med kryssenden først, og en svart pinne inn i det bakre hullet.",
+    "Переверните мотор. В его задней вилке по три отверстия с каждой стороны. Сторона колеса: вставьте серую ось 3L на 1L в среднее отверстие, а короткий конец длинного синего штифта — в заднее. Противоположная сторона: вставьте синий осевой штифт крестовым концом в среднее отверстие, чёрный штифт — в заднее.",
+    "Drehe den Motor um. Seine hintere Gabel hat auf jeder Seite drei Löcher. Radseite: Stecke eine graue 3L-Achse 1L tief in das mittlere Loch und das kurze Ende eines langen blauen Stifts in das hintere Loch. Gegenseite: Stecke einen blauen Achsstift mit dem Kreuzende zuerst in das mittlere Loch und einen schwarzen Stift in das hintere Loch."
    ],
    "parts": "4519-71:1 43093-1:1 6558-1:1 2780-0:1",
    "detail": true
   },
   {
    "text": [
-    "Fit the 15L rails over the ends using holes 2 and 3 from the wheel.",
-    "Monter 15L-bjelkene over endene med hull 2 og 3 fra hjulet.",
-    "Установите балки 15L на выступающие концы через отверстия 2 и 3 от колеса.",
-    "Setze die 15L-Träger mit Loch 2 und 3 vom Rad aus auf die Enden."
+    "Press a grey 13L beam onto each side of the fork. Count from the wheel: holes 2 and 3 go onto the ends. The beams point to the back.",
+    "Trykk en grå 13L-bjelke på hver side av gaffelen. Tell fra hjulet: Hull 2 og 3 går på endene. Bjelkene peker bakover.",
+    "Наденьте серую балку 13L на каждую сторону вилки. Считайте от колеса: на концы идут отверстия 2 и 3. Балки направлены назад.",
+    "Drücke auf jede Seite der Gabel einen grauen 13L-Balken. Zähle vom Rad aus: Loch 2 und 3 kommen auf die Enden. Die Balken zeigen nach hinten."
    ],
-   "parts": "32278-15:2",
+   "parts": "41239-71:2",
    "detail": true
   },
   {
    "text": [
-    "Fit the white L beam on the grey axle and the blue pin. From the top, insert the black pin in hole 2 and the red axle in hole 3.",
-    "Fest den hvite L-bjelken på den grå akselen og den blå pinnen. Sett svart pinne i hull 2 og rød aksel i hull 3 ovenfra.",
-    "Наденьте белый уголок на серую ось и синий штифт. Считая сверху, вставьте чёрный штифт в отверстие 2, красную ось в отверстие 3.",
-    "Setze den weißen Winkel auf die graue Achse und den blauen Stift. Stecke von oben gezählt den schwarzen Stift in Loch 2 und die rote Achse in Loch 3."
+    "Turn the motor upright again. Wheel side: press the white L beam onto the grey axle and the blue pin. Its corner sits on the axle and its long arm points up. Count the long arm from the top. Push a black pin into hole 2 and a red 2L axle into hole 3.",
+    "Snu motoren riktig vei igjen. Hjulsiden: Trykk den hvite L-bjelken på den grå akselen og den blå pinnen. Hjørnet sitter på akselen, og langarmen peker opp. Tell langarmen ovenfra. Skyv en svart pinne inn i hull 2 og en rød 2L-aksel inn i hull 3.",
+    "Верните мотор в прежнее положение. Сторона колеса: наденьте белую угловую балку на серую ось и синий штифт. Угол сидит на оси, длинное плечо смотрит вверх. Считайте длинное плечо сверху. Вставьте чёрный штифт в отверстие 2 и красную ось 2L в отверстие 3.",
+    "Drehe den Motor wieder richtig herum. Radseite: Drücke den weißen Winkelbalken auf die graue Achse und den blauen Stift. Die Ecke sitzt auf der Achse, der lange Arm zeigt nach oben. Zähle den langen Arm von oben. Stecke einen schwarzen Stift in Loch 2 und eine rote 2L-Achse in Loch 3."
    ],
    "parts": "32526-15:1 2780-0:1 32062-4:1",
    "detail": true
   },
   {
    "text": [
-    "Set the sensor on both ends with its button up and body toward the wheel. Plug in from below. Run the lead back along the outside, clear of the tyre.",
-    "Fest sensoren på begge endene med knappen opp og huset mot hjulet. Sett pluggen inn nedenfra. Før ledningen bakover på utsiden, vekk fra dekket.",
-    "Наденьте датчик на оба крепления кнопкой вверх и корпусом к колесу. Вставьте штекер снизу. Отведите провод назад по внешней стороне, подальше от шины.",
-    "Setze den Sensor auf beide Enden. Die Taste zeigt nach oben, das Gehäuse zum Rad. Stecke das Kabel von unten ein und führe es außen nach hinten. Halte es vom Reifen fern."
+    "Press the touch sensor onto the black pin and the red axle, red button up. Plug the 35 cm lead into it from below. Run the lead back along the outside of the beam, away from the tyre.",
+    "Trykk trykksensoren på den svarte pinnen og den røde akselen, med den røde knappen opp. Sett kabelen på 35 cm inn nedenfra. Før kabelen bakover på utsiden av bjelken, vekk fra dekket.",
+    "Наденьте датчик касания на чёрный штифт и красную ось, красной кнопкой вверх. Вставьте в него снизу кабель 35 см. Проведите кабель назад снаружи балки, подальше от шины.",
+    "Drücke den Berührungssensor auf den schwarzen Stift und die rote Achse, die rote Taste nach oben. Stecke das 35-cm-Kabel von unten ein. Führe es außen am Balken nach hinten, weg vom Reifen."
    ],
    "parts": "95648-15:1",
    "detail": true
   },
   {
    "text": [
-    "Fix the four blocks at holes 12 and 14 with 3L axles. Keep the eyes upright one hole farther back.",
-    "Fest klossene i hull 12 og 14 med 3L-aksler. Øynene skal stå opp ett hull bak.",
-    "Закрепите блоки осями 3L в отверстиях 12 и 14. Проушины смотрят вверх на шаг дальше.",
-    "Befestige die Blöcke mit 3L-Achsen in Loch 12 und 14. Die Ösen zeigen ein Loch weiter hinten nach oben."
+    "Hold two grey blocks against the outside of each beam. Their cross holes sit at beam holes 10 and 12, counted from the wheel. Their round holes point up and lie one hole farther back. Push a 3L axle through each block and the beam. Lock both axle ends with yellow half bushes.",
+    "Hold to grå klosser mot utsiden av hver bjelke. Krysshullene skal stå ved hull 10 og 12, telt fra hjulet. De runde hullene peker opp og ligger ett hull lenger bak. Skyv en 3L-aksel gjennom hver kloss og bjelken. Lås begge akselendene med gule halvbøssinger.",
+    "Приложите по два серых блока к каждой балке снаружи. Их крестовые отверстия стоят у отверстий 10 и 12 балки, если считать от колеса. Круглые отверстия смотрят вверх и лежат на одно отверстие дальше назад. Вставьте ось 3L через каждый блок и балку. Закрепите оба конца оси жёлтыми полувтулками.",
+    "Halte je zwei graue Blöcke außen an jeden Balken. Ihre Kreuzlöcher liegen an Loch 10 und 12, vom Rad aus gezählt. Die runden Löcher zeigen nach oben und liegen ein Loch weiter hinten. Schiebe durch jeden Block und den Balken eine 3L-Achse. Sichere beide Achsenden mit gelben Halbbuchsen."
    ],
-   "parts": "6536-71:4 4519-71:4",
+   "parts": "6536-71:4 4519-71:4 32123b-14:8",
    "detail": true
   },
   {
    "text": [
-    "Fit full bushes on the four axle ends. Leave the 13L runners loose with holes 1 and 3 lined up below the eyes.",
-    "Sett hele bøssinger på de fire akselendene. La 13L-meiene ligge løst med hull 1 og 3 under øynene.",
-    "Наденьте целые втулки на четыре конца осей. Пока не крепите полозья 13L. Совместите отверстия 1 и 3 с проушинами снизу.",
-    "Setze ganze Buchsen auf die vier Achsenden. Lege die 13L-Kufen lose mit Loch 1 und 3 unter die Ösen."
+    "Lay a white 15L beam under the blocks on each side. Count from the wheel: holes 1 and 3 line up with the round holes in the blocks. The beams stay loose until the next step.",
+    "Legg en hvit 15L-bjelke under klossene på hver side. Tell fra hjulet: Hull 1 og 3 skal stå rett under de runde hullene i klossene. Bjelkene ligger løst til neste trinn.",
+    "Положите под блоки с каждой стороны белую балку 15L. Считайте от колеса: отверстия 1 и 3 должны стоять под круглыми отверстиями блоков. До следующего шага балки не закреплены.",
+    "Lege auf jeder Seite einen weißen 15L-Balken unter die Blöcke. Zähle vom Rad aus: Loch 1 und 3 liegen unter den runden Löchern der Blöcke. Die Balken bleiben bis zum nächsten Schritt lose."
    ],
-   "parts": "3713-71:4 41239-71:2",
+   "parts": "32278-15:2",
    "detail": true
   },
   {
    "text": [
-    "First put short black pins pointing up in holes 3 and 11 of each runner. Press the rear eye onto pin 3 and a red spacer onto pin 11. Push blue pins through holes 1 and 13, long ends down.",
-    "Sett først korte svarte pinner opp i hull 3 og 11 i hver meie. Trykk bakre øye på pinne 3 og et rødt avstandsstykke på pinne 11. Før de blå pinnene med langenden ned gjennom hull 1 og 13.",
-    "Сначала вставьте короткие чёрные штифты вверх в отверстия 3 и 11 полозьев. На штифт 3 наденьте заднюю проушину, на 11 красную проставку. В отверстия 1 и 13 вставьте синие штифты длинными концами вниз.",
-    "Stecke zuerst kurze schwarze Stifte nach oben in Loch 3 und 11 jeder Kufe. Drücke die hintere Öse auf Stift 3 und den roten Abstandhalter auf Stift 11. Stecke blaue Stifte mit dem langen Ende nach unten durch Loch 1 und 13."
+    "Do this on both white beams. Count from the wheel. Put black pins into holes 1 and 13 from above, half sticking up. Press the front block onto pin 1 and the first hole of a red 3L beam onto pin 13. Push long blue pins down through the rear block into hole 3 and through the red beam into hole 15, long end first. Four short blue tips stay up.",
+    "Gjør dette på begge de hvite bjelkene. Tell fra hjulet. Sett svarte pinner ovenfra i hull 1 og 13, så halvparten stikker opp. Trykk den fremre klossen på pinne 1 og det første hullet i en rød 3L-bjelke på pinne 13. Skyv lange blå pinner ned gjennom den bakre klossen i hull 3 og gjennom den røde bjelken i hull 15, med langenden først. Fire korte blå ender stikker opp.",
+    "Сделайте это на обеих белых балках. Считайте от колеса. Вставьте сверху чёрные штифты в отверстия 1 и 13, чтобы половина торчала вверх. На штифт 1 наденьте передний блок, на штифт 13 — первое отверстие красной балки 3L. Вставьте сверху длинные синие штифты длинным концом вперёд: через задний блок в отверстие 3 и через красную балку в отверстие 15. Четыре коротких синих конца торчат вверх.",
+    "Mache das an beiden weißen Balken. Zähle vom Rad aus. Stecke schwarze Stifte von oben in Loch 1 und 13, sodass die Hälfte nach oben steht. Drücke den vorderen Block auf Stift 1 und das erste Loch eines roten 3L-Balkens auf Stift 13. Stecke lange blaue Stifte mit dem langen Ende zuerst von oben durch den hinteren Block in Loch 3 und durch den roten Balken in Loch 15. Vier kurze blaue Enden stehen nach oben."
    ],
    "parts": "6558-1:4 2780-0:4 32523-4:2",
    "detail": true
   },
   {
    "text": [
-    "Route the motor lead through the gap. Lower the brick onto the four tips.",
-    "Legg motorledningen i åpningen. Senk klossen ned på de fire endene.",
-    "Выведите кабель мотора через проём. Опустите блок на четыре штифта.",
-    "Führe das Motorkabel durch den Zwischenraum. Senke den Stein auf die vier Spitzen."
+    "Put the battery into the EV3 now. Later you must lift the EV3 off to reach it. Turn ports A–D towards the wheel and press the EV3 onto the four blue tips. Plug the 25 cm lead into the motor and port A. Plug the touch sensor lead into port 1, the outer port on the wheel side.",
+    "Sett batteriet i EV3-klossen nå. Senere må du løfte av klossen for å komme til. Vend portene A–D mot hjulet, og trykk klossen på de fire blå endene. Koble kabelen på 25 cm til motoren og port A. Koble kabelen fra trykksensoren til port 1, den ytterste porten på hjulsiden.",
+    "Вставьте батарею в блок EV3 сейчас. Потом для этого придётся снять блок. Поверните порты A–D к колесу и наденьте блок на четыре синих конца. Соедините мотор с портом A кабелем 25 см. Кабель датчика касания вставьте в порт 1, крайний порт со стороны колеса.",
+    "Setze die Batterien oder den Akku jetzt in den EV3 ein. Später musst du den EV3 dafür abnehmen. Drehe die Anschlüsse A–D zum Rad und drücke den EV3 auf die vier blauen Enden. Verbinde Motor und Anschluss A mit dem 25-cm-Kabel. Stecke das Kabel des Berührungssensors in Anschluss 1, den äußeren Anschluss auf der Radseite."
    ],
    "parts": "95646-15:1",
    "detail": true
   },
   {
    "text": [
-    "Insert a pin in the centre hole of each upper side group.",
-    "Sett en pinne i midthullet i hver øvre hullgruppe på sidene.",
-    "Вставьте штифт в среднее отверстие каждой верхней боковой группы.",
-    "Stecke je einen Stift in das mittlere Loch jeder oberen Seitengruppe."
+    "Each long side of the EV3 has two groups of holes. Look at the top row of each group. Push a black pin into the hole nearest the wheel. That makes two pins per side.",
+    "Hver langside av EV3-klossen har to hullgrupper. Se på den øverste raden i hver gruppe. Skyv en svart pinne inn i hullet nærmest hjulet. Det blir to pinner på hver side.",
+    "На каждой длинной стороне EV3 есть две группы отверстий. Найдите верхний ряд каждой группы. Вставьте чёрный штифт в отверстие, ближайшее к колесу. Получится по два штифта на сторону.",
+    "Jede lange Seite des EV3 hat zwei Lochgruppen. Schau auf die obere Reihe jeder Gruppe. Stecke einen schwarzen Stift in das Loch, das dem Rad am nächsten ist. Das sind zwei Stifte pro Seite."
    ],
    "parts": "2780-0:4",
    "detail": true
   },
   {
    "text": [
-    "Set both frames upright using their lower corners. Check the two top edges are level.",
-    "Sett begge rammene loddrett på de nederste hjørnene. Kontroller at overkantene er i samme høyde.",
-    "Закрепите рамки вертикально за нижние углы. Проверьте высоту верхних кромок.",
-    "Stelle beide Rahmen auf die unteren Ecken. Prüfe die gleiche Höhe der Oberkanten."
+    "Stand a 5×7 frame upright on each side, long edge down. Press its two lower corner holes onto the pins.",
+    "Sett en 5×7-ramme loddrett på hver side med langsiden ned. Trykk de to nederste hjørnehullene på pinnene.",
+    "Поставьте с каждой стороны раму 5×7 вертикально, длинной стороной вниз. Наденьте её нижние угловые отверстия на штифты.",
+    "Stelle auf jeder Seite einen 5×7-Rahmen aufrecht, die lange Kante nach unten. Drücke die beiden unteren Ecklöcher auf die Stifte."
    ],
    "parts": "64179-71:2",
    "detail": true
   },
   {
    "text": [
-    "Insert three upward pins per frame. Keep a gap between neighbouring pins.",
-    "Sett tre pinner oppover i hver ramme. La det være avstand mellom pinnene.",
-    "Вставьте по три штифта вверх в каждую рамку с промежутками.",
-    "Stecke drei Stifte je Rahmen nach oben ein. Lass jeweils Abstand."
+    "The top edge of each frame has three holes that point up. Push black pins into the front and the middle one. Leave the rear hole empty.",
+    "Overkanten på hver ramme har tre hull som peker opp. Skyv svarte pinner inn i det fremre og det midterste. La det bakre hullet være tomt.",
+    "На верхней кромке каждой рамы три отверстия смотрят вверх. Вставьте чёрные штифты в переднее и среднее. Заднее оставьте пустым.",
+    "Die Oberkante jedes Rahmens hat drei Löcher, die nach oben zeigen. Stecke schwarze Stifte in das vordere und das mittlere. Das hintere Loch bleibt leer."
    ],
-   "parts": "2780-0:6",
+   "parts": "2780-0:4",
    "detail": true
   },
   {
    "text": [
-    "Bridge both frames with three 11L beams. Check hand clearance before using this proposed handle. No load test.",
-    "Forbind rammene med tre 11L-bjelker. Kontroller plass til hånden under håndtaket. Belastningen er ikke testet.",
-    "Соедините рамки тремя балками 11L. Проверьте зазор для руки. Нагрузка не проверялась.",
-    "Verbinde beide Rahmen mit drei 11L-Balken. Prüfe den Platz für die Hand unter dem Griff. Kein Belastungstest."
+    "Press two 11L beams across, end holes on the pins. The EV3 buttons stay free behind the grip. Lift the tool 2 cm above the table and hold it there. If a beam slides up, press the pins in again. If it still slides, carry the tool by the EV3. In use, one hand holds the grip and the other presses the touch sensor.",
+    "Trykk to 11L-bjelker på tvers med endehullene på pinnene. Knappene på EV3-klossen er fri bak håndtaket. Løft måleren 2 cm over bordet og hold den der. Glir en bjelke opp, trykker du pinnene inn igjen. Glir den fortsatt, bærer du måleren i EV3-klossen. I bruk holder én hånd i håndtaket, og den andre trykker på trykksensoren.",
+    "Наденьте две балки 11L поперёк крайними отверстиями на штифты. Кнопки EV3 остаются свободными за ручкой. Поднимите прибор на 2 см над столом и подержите. Если балка ползёт вверх, прижмите штифты ещё раз. Если она всё равно ползёт, носите прибор за EV3. При работе одна рука держит ручку, другая нажимает на датчик касания.",
+    "Drücke zwei 11L-Balken quer auf, die Endlöcher auf die Stifte. Die EV3-Tasten bleiben hinter dem Griff frei. Hebe das Gerät 2 cm über den Tisch und halte es dort. Rutscht ein Balken hoch, drücke die Stifte noch einmal fest. Rutscht er weiter, trage das Gerät am EV3. Beim Messen hält eine Hand den Griff, die andere drückt den Berührungssensor."
    ],
-   "parts": "32525-71:3",
+   "parts": "32525-71:2",
    "detail": true
   }
  ]

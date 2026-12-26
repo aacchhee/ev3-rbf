@@ -5,10 +5,10 @@
  "ports": {},
  "optional": "",
  "summary": [
-  "Two geared motors move long legs. Keep both motors in step. Extra parts beyond the two sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
-  "To motorer med tannhjul beveger lange bein. La motorene gå i takt. Deler i tillegg til de to settene: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
-  "Два мотора с шестернями двигают длинные ноги. Моторы должны работать в такт. Детали сверх двух наборов: 6× 10928, 8× 3648, 7× 3707, 8× 4265.",
-  "Zwei Motoren mit Zahnrädern bewegen lange Beine. Beide Motoren müssen im Takt laufen. Teile zusätzlich zu den beiden Sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265."
+  "Two geared motors move long legs. Keep both motors in step. Extra parts beyond the two sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265, 8× 6538.",
+  "To motorer med tannhjul beveger lange bein. La motorene gå i takt. Deler i tillegg til de to settene: 6× 10928, 8× 3648, 7× 3707, 8× 4265, 8× 6538.",
+  "Два мотора с шестернями двигают длинные ноги. Моторы должны работать в такт. Детали сверх двух наборов: 6× 10928, 8× 3648, 7× 3707, 8× 4265, 8× 6538.",
+  "Zwei Motoren mit Zahnrädern bewegen lange Beine. Beide Motoren müssen im Takt laufen. Teile zusätzlich zu den beiden Sets: 6× 10928, 8× 3648, 7× 3707, 8× 4265, 8× 6538."
  ],
  "projects": [
   "tracks",
