@@ -188,6 +188,11 @@ async function convert() {
       return;
     }
     const source = $('code').value, result = await generate();
+    if (result.pythonOnly?.length) {
+      status(t('noBlocksTitle'),true);
+      await mismatch('noBlocksTitle',t('noBlocks',{steps:[...new Set(result.pythonOnly.map(step => step.name))].join(', ')}),'pythonStay');
+      return;
+    }
     // Keep block positions when no structural edit was made, and always keep loose blocks.
     let same = false;
     try { same = JSON.stringify(editor.read(true)) === JSON.stringify(result.program); } catch {}
@@ -438,7 +443,7 @@ async function start() {
   $('save').onclick = action(async () => {
     editor.checkWorkspace();
     const raw = python && await checkSource();
-    const source = raw ? $('code').value : (await generate()).source;
+    const source = python ? $('code').value : (await generate()).source;
     const {name} = await send('export',{source,name:files.name});
     files.saved(name);
     status(t(raw ? 'original' : 'saved'));

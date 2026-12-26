@@ -300,3 +300,28 @@ aside.running .device { box-shadow:inset 0 -5px #c5cedb,0 0 0 3px #23ac8f; backg
   .keypad { grid-template:repeat(3,38px)/repeat(3,54px) }
 }
 @media(prefers-reduced-motion:reduce) { * { transition:none!important } }
+/* Blocks that students make themselves. */
+.paint { position:absolute }
+#canvas .rainbow>.blocklyPath { fill:url(#rainbow) }
+#canvas .rainbow .ownInput { font-weight:700 }
+#own { width:27rem; color:var(--ink) }
+#own h2 { margin-top:0 }
+#own label { display:grid; justify-content:stretch; gap:5px; font-weight:600 }
+#own input { width:100%; min-height:44px; font-size:16px; font-weight:400; padding:0 13px }
+#ownInputs { display:grid; gap:7px; margin:12px 0 7px }
+#ownInputs div { display:flex; gap:7px }
+#ownInputs button { flex:none; width:44px; font-size:18px }
+#ownNote { min-height:1.4em; margin:9px 0; color:#9d2231 }
+#ownPython { display:block; padding:9px 11px; border-radius:8px; background:#eef1f8; overflow-wrap:anywhere }
+#own .actions { display:flex }
+#own .actions button { min-height:44px }
+#own #ownDone { background:var(--accent); border-color:var(--accent); color:white }
+#own #ownDone:disabled { opacity:.45 }
+#canvas .ownCategory { --rainbow:#c4304a,#b05300,#2a7a3b,#1f66c4,#7a3fb0; border-image:linear-gradient(var(--rainbow)) 1 }
+#canvas .ownCategory.blocklyToolboxSelected { border-image:linear-gradient(#c4304a,#c4304a) 1; background-image:linear-gradient(90deg,var(--rainbow)) }
+#canvas .blocklyFlyoutButton { cursor:pointer }
+#canvas .blocklyFlyoutButtonBackground { fill:white; stroke:var(--accent); stroke-width:1.5px }
+#canvas .blocklyFlyoutButtonShadow { fill:none }
+#canvas .blocklyFlyoutButton .blocklyText { fill:var(--accent); font-weight:600 }
+#canvas .blocklyFlyoutButton:hover .blocklyFlyoutButtonBackground { fill:#efeaff }
+#canvas .blocklyFlyoutLabelText { fill:#48597a }

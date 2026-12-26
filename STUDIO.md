@@ -101,11 +101,11 @@ The reference is the 2020 [EV3 Classroom Coding Blocks Visual Overview](https://
 | Sensors | 28 | Color, raw color, reflection and calibration, ambient, infrared nearness, remote and beacon, touch, distance, gyro, buttons and timer |
 | Operators | 16 | Arithmetic, comparisons, logic, random, strings, rounding and maths |
 | Variables | 11 | Variables and one-based list operations |
-| My Blocks | 3 | Define, call and combine arguments |
+| My Blocks | Your own | Make a block with named inputs, use it anywhere and give a value back |
 
-Each program starts with one or more event stacks. Use **Events → when program starts** to anchor a new stack. Snap a rounded reporter into a value field. A loose block produces an error instead of disappearing. In My Blocks, separate input names with commas and use the corresponding variable reporter inside the definition. Names must be Python identifiers.
+Each program starts with one or more event stacks. Use **Events → when program starts** to anchor a new stack. Snap a rounded reporter into a value field. A loose block produces an error instead of disappearing. Choose **My Blocks → Make a block** to name a rainbow block and its inputs. Each input gets a slot of its own, and a rounded reporter to use inside the definition. The pencil on the definition changes the name or the inputs, and every use follows. A block that gives a value back is round.
 
-Both views serialize to the same lesson. Use assignments, `+=`, `if`, `else`, `for _ in range(n)`, `while not` or `while True`. Multiple stacks use `with robot.start():` and other event methods. Calls to custom blocks use `robot.call`. The parser accepts the classroom subset and rejects other imports and unrelated statements. Advanced `@brick_lesson` and model programs still use the original library directly.
+Both views serialize to the same lesson. Use assignments, `+=`, `if`, `else`, `for _ in range(n)`, `while not` or `while True`. Multiple stacks use `with robot.start():` and other event methods. A block of your own is a function: `def drive_square(side, speed):` and `drive_square(20, 50)`. The parser accepts the classroom subset and rejects other imports and unrelated statements. Advanced `@brick_lesson` and model programs still use the original library directly.
 
 The classroom steering block uses −100 for a left spin and +100 for a right spin. The existing Python method uses the opposite sign and twice the magnitude. A block with steering −25, speed 30 and two seconds exports as `robot.drive(2, speed=30, turn=50)`. Tests compare the compiled bytes against the original library.
 

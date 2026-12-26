@@ -2,7 +2,7 @@
   "private": true,
   "scripts": {
     "build": "node stage.cjs",
-    "test": "node test-ui.cjs && node test-ai.cjs"
+    "test": "node test-ui.cjs && node test-own.cjs && node test-ai.cjs"
   },
   "dependencies": {
     "blockly": "12.3.1",

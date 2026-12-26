@@ -9,6 +9,7 @@
   <script defer src="blockly_compressed.js"></script>
   <script defer src="languages.js"></script>
   <script defer src="locale.js"></script>
+  <script defer src="own-blocks.js"></script>
   <script defer src="blocks.js"></script>
   <script defer src="zoom.js"></script>
   <script defer src="guides.js"></script>
@@ -144,6 +145,20 @@
       <h2 id="mismatchTitle"></h2>
       <p id="mismatchText"></p>
       <div class="actions"><button id="mismatchSkip" value="skip"></button><button id="mismatchStay" value="stay" autofocus></button></div>
+    </form>
+  </dialog>
+  <svg width="0" height="0" aria-hidden="true" class="paint"><defs><linearGradient id="rainbow">
+    <stop offset="0" stop-color="#c4304a"/><stop offset=".25" stop-color="#b05300"/><stop offset=".5" stop-color="#2a7a3b"/>
+    <stop offset=".75" stop-color="#1f66c4"/><stop offset="1" stop-color="#7a3fb0"/></linearGradient></defs></svg>
+  <dialog id="own" aria-labelledby="ownTitle">
+    <form method="dialog">
+      <h2 id="ownTitle"></h2>
+      <label><span id="ownNameLabel"></span><input id="ownName" maxlength="32" autocomplete="off"></label>
+      <div id="ownInputs"></div>
+      <button id="ownAdd" type="button"></button>
+      <p id="ownNote" role="status"></p>
+      <code id="ownPython"></code>
+      <div class="actions"><button id="ownCancel" type="button" onclick="this.closest('dialog').close('cancel')"></button><button id="ownDone" value="done"></button></div>
     </form>
   </dialog>
   <dialog id="pair">
