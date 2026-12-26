@@ -487,6 +487,11 @@ async function checkFirstMobileConnection(browser,root) {
     const guideEntry=await page.context().newPage();
     await guideEntry.goto(root+'editor/build.html?view=guides&lang=ru');
     await guideEntry.frameLocator('#buildFrame').locator('html[lang=ru] #downloadGuides').waitFor();
+    // A link can name a robot, or one version of it.
+    await guideEntry.goto(root+'?view=guides&robot=simple-sugo-standard&lang=en');
+    const named=guideEntry.frameLocator('#buildFrame');
+    await named.locator('#title').filter({hasText:'Standard parts'}).waitFor();
+    assert.match(await named.locator('#drawings .lead img').getAttribute('src'),/simple-sugo-standard\/1\.webp$/);
     await guideEntry.close();
     assert.deepEqual(unexpected,[]);
     console.log('Offline reload, code files, Studio, WebAssembly, illustrated guides and Web Serial doubles passed');

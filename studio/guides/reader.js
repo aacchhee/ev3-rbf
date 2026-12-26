@@ -1031,6 +1031,15 @@ if (typeof includedPages !== 'undefined') {
   el('local').checked=true;
 }
 translate();
+// A link such as ?view=guides&robot=simple-sugo-standard opens one robot, or one version of it.
+let wanted;
+try { wanted=new URLSearchParams(parent.location.search).get('robot'); } catch {}
+const linked=wanted && items.find(item=>item.profiles.some(p=>p.id===wanted));
+if (linked) {
+  el('cards').querySelector('[data-id="'+linked.id+'"]').click();
+  version=wanted;
+  show();
+}
 if (window!==parent) parent.postMessage({guide:'ready'},'*');
 storedPack().then(async file=>{
   if (file && !book) {
