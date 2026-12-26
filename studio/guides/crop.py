@@ -14,7 +14,7 @@ SMALL = 320
 PANELS = {'porter': {page: [[x, y, 455, 404] for y in (213, 657, 1094) for x in (77, 577)]
                      for page in range(3, 16)}}
 # One step a page, with its number and parts in the upper left corner.
-SPLIT = {'homi3', 'quadcopter', 'quadcopter/controller', 'im-possible-too'}
+SPLIT = {'homi3', 'quadcopter', 'quadcopter/controller', 'im-possible-too', 'droidbot-jr', 'sambot'}
 
 def papers(image):
     """The paper under the drawing, then the page around it. A part-assembly has a coloured band on white."""
@@ -100,7 +100,7 @@ if __name__ == '__main__':
         for step in re.findall(r'<[^>]*class="step[^>]*>', part):
             page = int((re.search(r'data-page="(\d+)"', step) or [0, 0])[1])
             file = folder/guide/f'{page}.webp'
-            if not page or 'data-plate' in step or not file.is_file(): continue
+            if not page or not file.is_file(): continue
             image = Image.open(file)
             panels = PANELS.get(guide, {}).get(page)
             view = dict(boxes=panels) if panels else crop(image, guide in SPLIT, guide in ROWS)

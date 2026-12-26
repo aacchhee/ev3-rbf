@@ -23,6 +23,8 @@ function everyPage(order,chapters,pages,text) {
   assert.equal(new Set(rows).size,rows.length);
   let at=0;
   const filled=chapters.map(({title,steps})=>({title,steps:steps.flatMap(step=>{
+    // A drawing of ours without an author page stays where it is.
+    if (step.page==null) return [step];
     const end=rows.indexOf(step.page,Math.max(at-1,0));
     assert.ok(end>=0,'page '+step.page+' is out of order');
     const before=rows.slice(at,end).map(page=>({page,text}));
@@ -89,11 +91,15 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       for (const {title,steps} of course) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
-        for (const {page,text,plate,parts} of steps) {
+        for (const {page,text,plate,parts,tray} of steps) {
           const sourcePage=page ?? lesson.pageForPlate?.[plate];
           if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
           const ref=sourcePage || (pages===1?1:0);
-          const figure=plate?' data-plate="'+plateName(plate)+'"':'';
+          for (const part of tray?.split(' ')||[]) {
+            assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
+            assert.ok(plate && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
+          }
+          const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'');
           const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';
           html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+inventory+'</span></p>');
         }

@@ -567,7 +567,7 @@ robots:
     summary: ["A leg crank moves this walking porter while a second motor steers.","En sveiv driver beina til bæreren mens en annen motor styrer.","Кривошип двигает ноги носильщика, а второй мотор задаёт направление.","Eine Kurbel bewegt die Beine des Trägers. Ein zweiter Motor lenkt."]
     projects: ["stride","ir","slalom"]
   - models: ["im-possible-too"]
-    summary: ["One crank sets a chain of linked parts in motion.","Én sveiv setter flere sammenkoblede deler i bevegelse.","Одна рукоятка приводит в движение цепочку связанных деталей.","Eine Kurbel bewegt eine ganze Kette verbundener Teile."]
+    summary: ["One motor turns both feet of this walker through a row of gears.","Én motor dreier begge føttene på denne gåroboten gjennom en rekke tannhjul.","Один мотор через ряд шестерён поворачивает обе стопы этого шагающего робота.","Ein Motor dreht über eine Reihe von Zahnrädern beide Füße dieses Laufroboters."]
     projects: ["phase","mock","cycle"]
   - models: ["roost3r"]
     summary: ["A motor brings this mechanical rooster to life when its infrared sensor spots a visitor.","En motor vekker hanen til live når den infrarøde sensoren oppdager en gjest.","Мотор оживляет петуха, когда ИК-датчик замечает гостя.","Ein Motor erweckt den Hahn zum Leben, wenn der Infrarotsensor Besuch erkennt."]

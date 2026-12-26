@@ -87,7 +87,7 @@ class NxtBot(Robot):
 
 
 class NxtDrivingBase(TwoWheelVehicle):
-    """Use measured geometry for a converted NXT chassis."""
+    """Use measured geometry for an NXT chassis with an EV3 brick."""
 
 
 class NxtCampBot(Robot):

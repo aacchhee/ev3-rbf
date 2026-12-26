@@ -432,10 +432,14 @@ function showCourse() {
       el('drawings').append(...ownAssembly(index+1));
     } else if(plate) {
       if (page>0 && page<=pagesFor(section)?.length) {
+        // Our drawing explains the author's page. It never takes its place.
         el('seePage').hidden=false;
-        el('seePage').textContent=t('fullPage')+' '+page;
-        el('seePage').onclick=openPage;
+        const [thumb]=companionPage(page,openPage);
+        thumb.classList.add('drawing');
+        thumb.prepend(node('b',t('original')+' · '+page));
+        el('drawings').append(thumb);
       }
+      if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
       const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector('span:not([hidden])').textContent);
       view.className='plate';
       el('frameHint').hidden=false;

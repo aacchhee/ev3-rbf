@@ -200,16 +200,20 @@ module.exports=async book=>{
   }
   // An author's guide shows every building page as a step, once and in building order.
   for (const [id,pages,from,skipped] of [['homi3',64,2,[]],['quadcopter',43,2,[43]],['cor3',50,3,[37,42,48,50]],['simple-sugo',12,2,[12]],
-    ['droidbot-2',138,2,[]],['driving-bas3',132,2,[]],['nxt-rov3r',109,2,[]],['roost3r',187,2,[]],['east3r-bunny',132,2,[]],['wytch3',97,2,[]]]) {
+    ['droidbot-2',138,2,[]],['driving-bas3',132,2,[]],['nxt-rov3r',109,2,[]],['roost3r',187,2,[]],['east3r-bunny',132,2,[]],['wytch3',97,2,[]],
+    ['droidbot-jr',62,3,[]],['sambot',50,2,[]],['im-possible-too',59,2,[]],['seesaw',14,2,[]],['nxt-driving-base',24,1,[]]]) {
     const shown=await book.locator('#guide-'+id+' .step:not([data-page="0"])').evaluateAll(rows=>rows.map(row=>Number(row.dataset.page)));
     assert.deepEqual(shown,Array.from({length:pages-from+1},(_,i)=>i+from).filter(page=>!skipped.includes(page)),id);
   }
   await book.locator('[data-id=droidbot-jr]').click();
   await checkCredit();
   assert.equal(await book.locator('#plateSource').isVisible(),false);
-  assert.equal(await book.locator('#stepNumber option').count(),12);
-  await book.locator('#stepNumber').selectOption('4');
-  assert.match(await book.locator('.step:visible').innerText(),/hollow ends/);
+  assert.equal(await book.locator('#stepNumber option').count(),61);
+  await book.locator('#stepNumber').selectOption('19');
+  assert.match(await book.locator('.step:visible').innerText(),/hollow end/);
+  // Our drawing stands beside the author's page, never instead of it.
+  await book.locator('#stepNumber').selectOption('25');
+  assert.equal(await book.locator('#drawings .sheetPreview').count(),1);
   const droidbotPlate=book.locator('#drawings .plate');
   assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-reference-05\.png$/);
   await droidbotPlate.evaluate(img=>img.decode());
