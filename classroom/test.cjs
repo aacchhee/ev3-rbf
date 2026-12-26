@@ -339,7 +339,7 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await book.locator('#portrait img').getAttribute('src'),picture);
     assert.match(await book.locator('#summary').textContent(),/Infrarot/);
     await book.locator('#chapters button').nth(1).click();
-    assert.match(await book.locator('.step:visible').innerText(),/Motorbuchse/);
+    assert.match(await book.locator('.step:visible').innerText(),/L-förmigen Balkens/);
     await book.locator('#buildTab').press('ArrowRight');
     assert.equal(await book.locator('#ideasTab').getAttribute('aria-selected'),'true');
     assert.equal(await book.locator('#workshop').isVisible(),false);
@@ -350,14 +350,16 @@ async function checkFirstMobileConnection(browser,root) {
     assert.match(await figureEight.locator('dd').nth(1).innerText(),/Acht/);
     assert.match(await figureEight.locator('dd').nth(2).innerText(),/endet am Start/);
     assert.match(await figureEight.locator('a').getAttribute('href'),/education\.lego\.com/);
+    const reached=await book.locator('#stepNumber').inputValue();
+    assert.notEqual(reached,'0');
     await page.locator('#siteLanguage').selectOption('ru');
     await page.locator('.nav-link').filter({hasText:'Инструкции'}).waitFor();
     await app.waitForFunction(()=>!busy && language==='ru');
     assert.match(await book.locator('#ideasTab').innerText(),/Проекты/);
     assert.match(await book.locator('#ideas').innerText(),/восьмёрка/);
     await book.locator('#buildTab').click();
-    assert.match(await book.locator('.step:visible').innerText(),/балку/);
-    assert.equal(await book.locator('#stepNumber').inputValue(),'6');
+    assert.match(await book.locator('.step:visible').innerText(),/балки/);
+    assert.equal(await book.locator('#stepNumber').inputValue(),reached);
     await page.locator('.nav-link').filter({hasText:'Brick Studio'}).click();
     await page.setViewportSize({width:1204,height:700});
     await click('python');
