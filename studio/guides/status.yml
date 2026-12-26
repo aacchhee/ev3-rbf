@@ -1,0 +1,36 @@
+# How sure we are of each guide that Brick Studio shows. Texts are English, Norwegian Bokmål, Russian and German.
+# Green: an author's guide exists, we found no errors in it, and ours follows it. Yellow: seems right, but it is our own.
+# Red: something is still uncertain. When unsure, use the more careful colour.
+# After somebody has built a model and reported it, move it to a green reason.
+author:
+  colour: green
+  text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
+  models: [cor3, droidbot-jr, homi3, nxt-driving-base, simple-sugo, sambot, quadcopter, seesaw, porter, im-possible-too]
+redrawn:
+  colour: green
+  text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
+  models: [enterprise, discovery]
+built:
+  colour: green
+  text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
+  models: []
+steps:
+  colour: yellow
+  text: ["The author shared a 3D model. The building steps are ours.", "Forfatteren har delt en 3D-modell. Byggetrinnene er våre.", "Автор опубликовал 3D-модель. Шаги сборки составили мы.", "Der Autor hat ein 3D-Modell veröffentlicht. Die Bauschritte sind von uns."]
+  models: [track3r, endeavour, compact-bot, cyberbot, nxtbot, nxt-camp-bot, four-wheel-sumo, triple-torque, flipper-sumo]
+design:
+  colour: yellow
+  text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
+  models: []
+photos:
+  colour: red
+  text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]
+  models: [droidbot-2, wytch3, driving-bas3, nxt-rov3r, roost3r, east3r-bunny]
+picture:
+  colour: red
+  text: ["Our 3D picture is not fully checked. Build from LEGO's own guide.", "3D-bildet vårt er ikke ferdig kontrollert. Bygg etter LEGOs egen veiledning.", "Наш 3D-рисунок проверен не полностью. Собирайте по инструкции LEGO.", "Unser 3D-Bild ist noch nicht ganz geprüft. Baue nach der Anleitung von LEGO."]
+  models: [robot-arm]
+checking:
+  colour: red
+  text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]
+  models: [raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier, open-axle, twin-deck, through-shaft, open-differential, long-frame, open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge]

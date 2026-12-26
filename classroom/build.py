@@ -116,6 +116,8 @@ def offline():
     thumbnails = {legacy / model / f"{page}.webp" for model, (page, *_) in cards.items()}
     resources = [p.relative_to(editor).as_posix() for p in sorted(illustrations.rglob("*"))
                  if p.is_file() and (p.suffix in {".png", ".webp"})
+                 # Our own models are saved one by one, only their covers come along here.
+                 and ("own" not in p.relative_to(illustrations).parts or p.stem == "cover")
                  and (not p.is_relative_to(legacy) or p in thumbnails
                       or p.relative_to(legacy).parts[0] in rebuilt)]
     (editor / "guide-resources.json").write_text(json.dumps(resources), encoding="utf-8")

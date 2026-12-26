@@ -53,7 +53,7 @@ function sourceFor(key,index) {
 }
 const guides = new Map();
 for (const item of items) {
-  guides.set(item.id,item.url);
+  if (item.url) guides.set(item.id,item.url);
   for (const [name,url] of Object.entries(item.modules || {})) guides.set(item.id+'/'+name,url);
 }
 function zoom(value) {
@@ -84,8 +84,10 @@ const courses = new Map(Array.from(document.querySelectorAll('#guideContent .cou
 const sheets = new Map([...courses].map(([id,course])=>[id,[...course.querySelectorAll('.sheets img')]]).filter(([,images])=>images.length));
 const bundled=new Map(Object.entries(supplements).filter(([,v])=>v.pages).map(([id,v])=>[id,Array(v.pages)]));
 const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(key);
-const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover;
-const pictureRank=id=>sheets.has(id)?2:Number(bundled.has(id)||!!supplements[id]?.cover);
+const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover || !!supplements[key]?.own;
+// The surest guides come first.
+const colourOf=id=>reasons[status[id]]?.colour;
+const pictureRank=id=>4*['red','yellow','green'].indexOf(colourOf(id))+(sheets.has(id)?2:Number(bundled.has(id)||!!supplements[id]?.cover));
 const catalogue = items.slice().sort((a,b)=>pictureRank(b.id)-pictureRank(a.id));
 const progress = new Map();
 // Captions and quantity labels stay as text even when a drawing is enlarged.
@@ -112,14 +114,14 @@ function drawing(area,label,step,caption=t('step')+' '+step) {
   };
   return button;
 }
-function partTray(inventory) {
+function partTray(inventory,folder='cad',type='.png') {
   const list=node('span','');
   list.className='inventory';
   for (const entry of inventory.split(' ')) {
     const [id,count='1']=entry.split(':');
-    const part=id.startsWith('933c01_')?t('plug'):id.split('_')[0].replace(/[gwrd]$/,'');
+    const part=id.startsWith('933c01_')?t('plug'):folder==='cad'?id.split('_')[0].replace(/[gwrd]$/,''):id.split('-')[0];
     const item=node('span','');
-    item.append(art('illustrations/cad/'+id+'.png'),node('strong',count+'× '),node('small',part));
+    item.append(art('illustrations/'+folder+'/'+id+type),node('strong',count+'× '),node('small',part));
     list.append(item);
   }
   return list;
@@ -146,6 +148,19 @@ function assembly(step) {
   view.className='plate';
   views.push(drawing(view,'build',n));
   return views;
+}
+// Our own models have a parts tray, sometimes a close-up, and the build.
+function ownAssembly(n) {
+  const [parts,detail]=supplements[section].own[n-1], path='illustrations/own/'+section+'/'+n;
+  const views=[drawing(partTray(parts,'own/parts','.webp'),'parts',n)];
+  if (detail) views.push(drawing(plateView(path+'-d.webp',t('detail')+' '+n),'detail',n));
+  views.push(drawing(plateView(path+'.webp',t('build')+' '+n),'build',n));
+  return views;
+}
+function plateView(src,alt) {
+  const view=art(src,alt);
+  view.className='plate';
+  return view;
 }
 function pageDrawing(number){
   const [file,kind,source]=pageViews[section][number];
@@ -188,6 +203,7 @@ function showFrame(index,n,step,overview,last){
   el('drawings').append(assembly);
 }
 function sourceLink(page) {
+  if (!guides.get(section)) return;
   const url=new URL(guides.get(section));
   if (!args.has('native') && page && /\.pdf$/i.test(url.pathname)) url.hash='page='+page;
   el('link').href=url.href;
@@ -255,13 +271,13 @@ el('downloadGuides').onclick=async()=>{
 const downloads=new Map();
 function downloadControl() {
   const button=el('savePictures'),info=supplements[section];
-  button.hidden=!info?.pages || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
+  button.hidden=!(info?.pages || info?.own) || !!(models[section] || pageViews[section]) || !tabbed || !navigator.serviceWorker?.controller;
   if (button.hidden) return;
   const state=downloads.get(section);
   const amount=(info.bytes/1e6).toLocaleString(document.documentElement.lang,{maximumFractionDigits:1});
   button.disabled=!!state && !state.failed;
   button.textContent=state?.done ? t('ready')+' ✓' :
-    state?.failed ? t('retryPictures') : state ? state.count+' / '+(info.pages+(sequences[section]?.flat().length||0)) :
+    state?.failed ? t('retryPictures') : state ? state.count+' / '+((info.own ? info.own.length : info.pages)+(sequences[section]?.flat().length||0)) :
       t('savePictures')+' · '+amount+' MB';
 }
 el('savePictures').onclick=async()=>{
@@ -271,6 +287,11 @@ el('savePictures').onclick=async()=>{
   downloadControl();
   try {
     const files=Array.from({length:info.pages},(_,i)=>sourceFor(id,i));
+    if (info.own) {
+      const path='illustrations/own/';
+      files.push(path+id+'/cover.webp',...new Set(info.own.flatMap(([parts,detail],i)=>[path+id+'/'+(i+1)+'.webp',
+        ...(detail?[path+id+'/'+(i+1)+'-d.webp']:[]),...parts.split(' ').map(p=>path+'parts/'+p.split(':')[0]+'.webp')])));
+    }
     for(const n of sequences[id]?.flat()||[]) files.push(frameUrl(id,n));
     for(const file of files) {
       if (controller!==navigator.serviceWorker.controller) return;
@@ -309,9 +330,11 @@ function showCourse() {
   const info=supplements[section];
   const redrawn=models[section]||pageViews[section];
   const hasPlates=!!course.querySelector('[data-plate]');
-  const credit=info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
+  const credit=info?.own ? t('ownCredit') : info ? info.credit[locale].replace(/ · CC BY-NC-SA 4\.0$/,'') : t('credits');
   el('credits').textContent=redrawn||hasPlates ? credit+' · '+t('redraw') : credit;
-  el('licence').hidden=!!info && !info.license;
+  el('licence').hidden=!!info && !info.license && !info.own;
+  el('licence').href=info?.own ? 'https://library.ldraw.org/documentation/licenses-and-legal/legal-information' : 'https://creativecommons.org/licenses/by-nc-sa/4.0/';
+  el('licence').textContent=info?.own ? 'LDraw.org ↗' : 'CC BY-NC-SA 4.0';
   el('plateSource').hidden=!hasPlates || !['track3r','wytch3'].includes(section);
   el('cadSources').hidden=!models[section];
   if (models[section]) {
@@ -320,6 +343,7 @@ function showCourse() {
   }
   el('description').textContent=t('description');
   el('originalPicture').textContent=t('originalPicture');
+  el('chapters').hidden=!!info?.own;
   const chapters = [...course.querySelectorAll('.chapter')];
   const steps = [...course.querySelectorAll('.step')];
   // A single path covers every illustrated step, including separate modules.
@@ -379,7 +403,12 @@ function showCourse() {
     };
     const plate=step.dataset.plate;
     el('seePage').hidden=!!plate;
-    if(plate) {
+    if (supplements[section]?.own) {
+      el('seePage').hidden=true;
+      el('frameHint').hidden=false;
+      el('frameHint').textContent=t('added');
+      el('drawings').append(...ownAssembly(index+1));
+    } else if(plate) {
       if (page>0 && page<=pagesFor(section)?.length) {
         el('seePage').hidden=false;
         el('seePage').textContent=t('fullPage')+' '+page;
@@ -446,7 +475,10 @@ function cataloguePicture(id) {
   picture.alt='';
   picture.loading='lazy';
   picture.decoding='async';
-  if (supplements[id]?.cover) {
+  if (supplements[id]?.own) {
+    picture.src='illustrations/own/'+id+'/cover.webp';
+    wrapper.append(picture);
+  } else if (supplements[id]?.cover) {
     picture.src='illustrations/assemblies/'+supplements[id].cover+'.png';
     wrapper.append(picture);
   } else if (covers[id]) {
@@ -482,6 +514,7 @@ function drawCards() {
   for (const item of catalogue) {
     const profile = item.profiles[0];
     if (el('group').value && item.group !== el('group').value) continue;
+    if (el('colour').value && colourOf(item.id) !== el('colour').value) continue;
     if (el('kit').value && String(profile.kit) !== el('kit').value) continue;
     if (el('local').checked && !hasPictures(item.id)) continue;
     const words = [item.group,item.author,...item.profiles.flatMap(p=>
@@ -492,16 +525,22 @@ function drawCards() {
     const course = sheets.has(item.id);
     const chipLabel = supplements[item.id]?.finishedPose ? 'finishedPose' :
       supplements[item.id]?.sourceOnly ? 'sourceOnly' :
-      ready ? (course || sequences[item.id] ? 'guided' : 'pages') : item.kind;
+      ready ? (course || sequences[item.id] || item.own ? 'guided' : 'pages') : item.kind;
     const chip = node('span',t(chipLabel));
     chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');
     const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
-    if (pagesFor(item.id)||supplements[item.id]?.cover) button.append(cataloguePicture(item.id));
+    if (ready) button.append(cataloguePicture(item.id));
     const title=node('span','');
     title.className='modelName';
     title.append(node('b',prefix+profileName(profile)),node('small',String(profile.kit)));
-    button.append(title,chip);
+    if (colourOf(item.id)) {
+      const mark=node('span',t(colourOf(item.id)));
+      mark.className='mark';
+      mark.dataset.colour=colourOf(item.id);
+      button.append(title,mark);
+      if (chipLabel==='finishedPose') button.append(chip);
+    } else button.append(title,chip);
     button.dataset.id = item.id;
     button.onclick = () => {
       selected = item;
@@ -574,13 +613,65 @@ function introduction(id) {
     return li;
   }));
 }
+// A yellow or red guide asks for the one thing we cannot do here: somebody building it.
+function sure() {
+  const reason=reasons[status[selected.id]];
+  el('sure').hidden=!reason;
+  if (!reason) return;
+  el('mark').textContent=t(reason.colour);
+  el('mark').dataset.colour=reason.colour;
+  el('why').textContent=reason.text[locale];
+  el('builtIt').textContent='✓ '+t('builtIt');
+  el('problem').textContent='! '+t('problem');
+  el('builtIt').parentElement.hidden=reason.colour==='green';
+}
+const ticks={builtIt:['builtHolds','builtSame','builtMoves','builtRuns'],
+  problem:['issueFit','issuePicture','issueParts','issueText','issueLoose']};
+function openReport(kind) {
+  const name=el('title').textContent;
+  el('reportTitle').textContent=t(kind)+' · '+name;
+  el('reportHelp').textContent=t('reportHelp');
+  el('reportOpen').textContent=t('reportOpen');
+  el('closeReport').setAttribute('aria-label',t('close'));
+  const step=el('reportStep').querySelector('select'), steps=el('stepNumber');
+  el('reportStep').hidden=kind!=='problem' || !steps.options.length;
+  el('reportStep').querySelector('span').textContent=t('step');
+  step.replaceChildren(...Array.from(steps.options,(_,i)=>new Option(i+1,i+1,false,i===steps.selectedIndex)));
+  el('reportTicks').replaceChildren(...ticks[kind].map(key=>{
+    const label=node('label',''), box=node('input','');
+    box.type='checkbox';
+    box.value=key;
+    label.append(box,' '+t(key));
+    return label;
+  }));
+  // The title stays in English, so all reports sort together.
+  const fill=()=>{
+    const rows=[...el('reportTicks').querySelectorAll('input')].map(box=>'- ['+(box.checked?'x':' ')+'] '+t(box.value));
+    const at=el('reportStep').hidden ? '' : ' · step '+step.value;
+    const body=['**'+name+'**'+(at&&' · '+t('step')+' '+step.value),'',...rows,'',t('reportPhoto'),'',
+      '`'+section+' · '+editions[selected.id]+' · '+colourOf(selected.id)+'`'].join('\n');
+    const url=new URL('https://github.com/aacchhee/ev3-rbf/issues/new');
+    url.searchParams.set('title',(kind==='problem'?'Problem: ':'Built: ')+name+at);
+    url.searchParams.set('body',body);
+    el('reportOpen').href=url.href;
+  };
+  el('report').oninput=fill;
+  fill();
+  el('report').showModal();
+}
+for (const kind of Object.keys(ticks)) el(kind).onclick=()=>openReport(kind);
+el('closeReport').onclick=()=>el('report').close();
+el('reportOpen').onclick=()=>el('report').close();
 function show() {
   const p = selected.profiles.find(p=>p.id===el('variant').value);
   section = el('module').value;
   el('title').textContent = profileName(p);
   introduction(selected.id);
-  el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,p.id])].join(' · ');
-  el('link').href = guides.get(section);
+  sure();
+  el('credit').textContent = [...new Set([selected.group,sheets.has(selected.id)?'Sanjay & Arvind Seshan':selected.author,p.kit,selected.own?'':p.id].filter(Boolean))].join(' · ');
+  el('link').href = guides.get(section) || '#';
+  document.querySelector('.source').hidden=!!selected.own;
+  document.querySelector('#detail article').hidden=!!selected.own && !Object.keys(p.ports).length;
   el('link').textContent = t(selected.kind==='pages' ? 'pdf':'link');
   el('access').textContent = t(selected.kind);
   el('ports').replaceChildren();
@@ -663,6 +754,8 @@ function translate() {
     const values = new Set(items.map(i=>filter==='group'?i.group:String(i.profiles[0].kit)));
     options(filter,[['',t(filter)],...Array.from(values,x=>[x,x])],el(filter).value);
   }
+  el('colour').setAttribute('aria-label',t('colours'));
+  options('colour',[['',t('colours')],...['green','yellow','red'].map(c=>[c,t(c)])],el('colour').value);
   drawCards();
   if (selected) {
     const reading=!el('reader').hidden && courses.has(section);
@@ -802,7 +895,7 @@ el('picture').onclick=event=>{
   const box=el('picture').getBoundingClientRect();
   detailAt((event.clientX-box.left)/box.width,(event.clientY-box.top)/box.height);
 };
-el('find').oninput=el('kit').onchange=el('group').onchange=el('local').onchange=drawCards;
+el('find').oninput=el('kit').onchange=el('colour').onchange=el('group').onchange=el('local').onchange=drawCards;
 el('module').onchange=el('variant').onchange=show;
 el('lang').onchange=()=>{
   locale=el('lang').selectedIndex;
@@ -836,7 +929,7 @@ storedPack().then(async file=>{
   }
 }).catch(()=>{});
 document.addEventListener('keydown',event=>{
-  if (el('largeDrawing').open) return;
+  if (el('largeDrawing').open || el('report').open) return;
   if (event.key==='Escape') {
     if (!el('thumbs').hidden) closeOverview();
     else if (document.body.classList.contains('reading')) el('focus').click();

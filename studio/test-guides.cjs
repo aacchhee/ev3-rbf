@@ -1,4 +1,57 @@
 const assert=require('node:assert/strict');
+const own=require('node:fs').readdirSync(require('node:path').join(__dirname,'guides/own')).filter(id=>id!=='parts');
+
+// Colours come with words, and a report leaves nothing to type.
+async function checkReports(book) {
+  const words={green:/^Follows/,yellow:/^Our own version/,red:/^Not certain/};
+  for (const [colour,text] of Object.entries(words)) {
+    await book.locator('#colour').selectOption(colour);
+    const marks=await book.locator('#cards .mark').allTextContents();
+    assert.ok(marks.length && marks.every(mark=>text.test(mark)),colour);
+    assert.equal(await book.locator('#cards button').count(),marks.length);
+  }
+  await book.locator('#colour').selectOption('');
+  await book.locator('[data-id=enterprise]').click();
+  assert.equal(await book.locator('#mark').textContent(),"Follows the author's guide");
+  assert.equal(await book.locator('#problem').isVisible(),false);
+  await book.locator('#list').click();
+  const link=async ()=>new URL(await book.locator('#reportOpen').getAttribute('href')).searchParams;
+  for (const id of own) {
+    await book.locator('[data-id="'+id+'"]').click();
+    const model=require('./guides/own/'+id+'/model.json'), steps=book.locator('#stepNumber');
+    assert.equal(await steps.locator('option').count(),model.steps.length,id);
+    assert.equal(await book.locator('.source').isVisible(),false);
+    assert.match(await book.locator('#credits').textContent(),/^Model inspired by Fllcasts .*LDraw\.org/);
+    assert.match(await book.locator('#licence').getAttribute('href'),/^https:\/\/library\.ldraw\.org\//);
+    for (let i=0;i<model.steps.length;i++) {
+      await steps.selectOption(String(i));
+      assert.equal(await book.locator('.step:visible span:visible').textContent(),model.steps[i].text[0]);
+      assert.equal(await book.locator('.drawing').count(),model.steps[i].detail?3:2);
+      assert.equal(await book.locator('.inventory strong').count(),model.steps[i].parts.split(' ').length);
+      await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
+    }
+    if (id==='curve-gauge') {
+      await steps.selectOption('6');
+      await book.locator('#problem').click();
+      await book.locator('#reportTicks input').nth(1).check();
+      let report=await link();
+      assert.equal(report.get('title'),'Problem: Curve Gauge · step 7');
+      assert.match(report.get('body'),/- \[ \] A part does not fit\n- \[x\] The picture is unclear/);
+      await book.locator('#reportStep select').selectOption('3');
+      report=await link();
+      assert.match(report.get('title'),/step 3$/);
+      await book.locator('#closeReport').click();
+      await book.locator('#builtIt').click();
+      assert.equal(await book.locator('#reportStep').isVisible(),false);
+      report=await link();
+      assert.equal(report.get('title'),'Built: Curve Gauge');
+      assert.match(report.get('body'),/`curve-gauge · [\da-f]{7} · (red|yellow)`$/);
+      await book.keyboard.press('Escape');
+      assert.ok(await book.locator('#workshop').isVisible());
+    }
+    await book.locator('#list').click();
+  }
+}
 module.exports=async book=>{
   const checkCredit=async ()=>{
     const link=book.locator('#licence');
@@ -13,7 +66,7 @@ module.exports=async book=>{
   assert.equal(await book.locator('#back').isVisible(),false);
   assert.ok(await book.locator('#lang').isVisible());
   const portraits=book.locator('#cards .portrait img');
-  assert.equal(await portraits.count(),28);
+  assert.equal(await portraits.count(),28+own.length);
   assert.equal(await book.locator('#cards [data-id=domabot] img').count(),0);
   assert.equal(await book.locator('#cards button').filter({hasText:'EV3Lessons'}).count(),0);
   const pages=require('./guides/card-pages.json');
@@ -32,6 +85,9 @@ module.exports=async book=>{
     } else if (id==='robot-arm') {
       assert.equal(file,'illustrations/assemblies/robot-arm-reference.png');
       assert.equal(Math.max(w,h),1000);
+    } else if (own.includes(id)) {
+      assert.equal(file,'illustrations/own/'+id+'/cover.webp');
+      assert.equal(Math.max(w,h)>=1000,true,id);
     } else if(pages[id]){
       const [n,width,height]=pages[id];
       assert.deepEqual([file,w,h],['illustrations/ev3lessons/'+id+'/'+n+'.webp',width,height]);
@@ -62,7 +118,7 @@ module.exports=async book=>{
   });
   const inventory=require('./guides/catalogue.json');
   const active=new Set(require('./guides/subscription-guides.json'));
-  const publicIds=inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id);
+  const publicIds=inventory.filter(item=>item.kind!=='subscription' || active.has(item.id)).map(item=>item.id).concat(own);
   assert.deepEqual(published.sort(),publicIds.sort());
   for (const id of ['enterprise','discovery']) {
     await book.locator('[data-id='+id+']').click();
@@ -134,6 +190,7 @@ module.exports=async book=>{
     }
     await book.locator('#list').click();
   }
+  await checkReports(book);
   assert.equal(await book.locator('#guideContent .course').count(),202-(inventory.length-published.length));
   for (const id of ['telegraph','luuma','mindcub3r']) {
     await book.locator('[data-id="'+id+'"]').click();

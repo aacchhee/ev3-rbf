@@ -1,0 +1,200 @@
+{
+ "name": "Passive Scoop",
+ "kit": "45544",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "The front opening gathers loose objects as the vehicle drives forward.",
+  "Åpningen foran samler opp løse gjenstander mens bilen kjører framover.",
+  "При движении вперёд предметы попадают в передний проём.",
+  "Beim Vorwärtsfahren sammelt die Frontöffnung lose Gegenstände ein."
+ ],
+ "projects": [
+  "pickup",
+  "dock",
+  "return"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Place the EV3 screen up with ports 1–4 towards you. Fit black pins in the lowest hole at each end of both side rows. All concealed joints in this study are inferred.",
+    "Legg EV3 med skjermen opp og portene 1–4 mot deg. Sett svarte pinner i det nederste hullet i hver ende av begge sideradene. Alle skjulte skjøter i denne modellen er antatt.",
+    "Положите EV3 экраном вверх, портами 1–4 к себе. Вставьте чёрные штифты в нижнее отверстие на каждом конце обоих боковых рядов. Все скрытые соединения этой модели восстановлены предположительно.",
+    "Lege den EV3 mit dem Display nach oben und den Anschlüssen 1–4 zu dir. Setze schwarze Stifte in das unterste Loch an jedem Ende beider seitlichen Reihen. Alle verdeckten Verbindungen dieses Modells beruhen auf Annahmen."
+   ],
+   "parts": "2780-0:4 95646-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press one white 15L beam onto each side, using holes 4 and 12. The arms must project equally at both ends. Insert a black pin in hole 7 counting from the 1–4 end.",
+    "Trykk en hvit 15L-bjelke på hver side gjennom hull 4 og 12. Armene skal stikke like langt ut i begge ender. Sett en svart pinne i hull 7 regnet fra enden med portene 1–4.",
+    "С каждой стороны наденьте белую балку 15L через отверстия 4 и 12. Плечи должны одинаково выступать с обоих концов. Вставьте чёрный штифт в отверстие 7 со стороны портов 1–4.",
+    "Drücke auf jeder Seite einen weißen 15L-Träger mit den Löchern 4 und 12 auf. Die Arme müssen an beiden Enden gleich weit überstehen. Setze einen schwarzen Stift in Loch 7 vom Ende mit den Anschlüssen 1–4."
+   ],
+   "parts": "2780-0:2 32278-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Use white for this pair to stay within the Core inventory. Hang each white 3×5 angle from the exposed pin by hole 2 from the top. Point the short arms towards ports 1–4. Put a black pin in the first and last hole of each short arm. Hold the angles upright.",
+    "Bruk hvite vinkler her for å klare deg med delene i Core-settet. Heng hver hvite 3×5-vinkel på den frie pinnen med hull 2 ovenfra. La kortarmene peke mot portene 1–4. Sett en svart pinne i første og siste hull på hver kortarm. Hold vinklene loddrett.",
+    "Для этой пары возьмите белые детали, чтобы хватило набора Core. Подвесьте каждый белый уголок 3×5 на выступающий штифт за отверстие 2 сверху. Направьте короткие плечи к портам 1–4. В первое и последнее отверстия каждого короткого плеча вставьте по чёрному штифту. Держите уголки вертикально.",
+    "Verwende für dieses Paar weiße Teile, damit der Core-Satz ausreicht. Hänge jeden weißen 3×5-Winkel mit Loch 2 von oben an den freien Stift. Richte die kurzen Schenkel zu den Anschlüssen 1–4. Stecke je einen schwarzen Stift ins erste und letzte Loch jedes kurzen Schenkels. Halte die Winkel senkrecht."
+   ],
+   "parts": "2780-0:4 32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide the end holes of the upper tabs on both motors onto the paired pins. Keep the red hubs at the numbered end. Support the motor backs until the proposed rear tie is fitted.",
+    "Skyv endehullene i begge motorenes øvre fliker inn på pinneparene. Hold de røde navene ved den nummererte enden. Støtt motorene bak til den foreslåtte bakre avstiveren er montert.",
+    "Наденьте крайние отверстия верхних выступов обоих моторов на пары штифтов. Красные ступицы должны быть со стороны пронумерованных портов. Поддерживайте моторы сзади до установки предложенной задней стяжки.",
+    "Schiebe die Endlöcher der oberen Laschen beider Motoren auf die Stiftpaare. Die roten Naben bleiben am nummerierten Ende. Stütze die Motoren hinten ab, bis die vorgeschlagene hintere Strebe sitzt."
+   ],
+   "parts": "95658-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Proposed rear tie. Turn over. Push both grey four-pin elbows into the outer holes of the two underside rows at the A–D end. Spare pegs face outwards. Fit a black pin in the bottom corner of each elbow, aimed back.",
+    "Forslag til bakre avstiver. Snu modellen. Trykk begge grå vinkelkoblingene med fire pinner inn i de ytterste hullene i de to radene på undersiden ved A–D. Frie pinner peker ut. Sett en svart pinne i nederste hjørne av hver vinkelkobling slik at den peker bakover.",
+    "Вариант задней стяжки. Переверните модель. Вставьте оба серых угловых соединителя с четырьмя штифтами в крайние отверстия двух нижних рядов со стороны A–D. Свободные штифты направьте наружу. В нижний угол каждого соединителя вставьте чёрный штифт, направив его назад.",
+    "Vorschlag für die hintere Strebe. Drehe das Modell um. Drücke beide grauen Winkelverbinder mit vier Stiften am A–D-Ende in die äußeren Löcher der beiden Reihen auf der Unterseite. Die freien Stifte zeigen nach außen. Setze in die untere Ecke jedes Verbinders einen schwarzen Stift, der nach hinten zeigt."
+   ],
+   "parts": "2780-0:2 55615-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "At each motor back, place the short tips of two blue pins in the inner and middle holes of the lower row. Slide red 3L beams onto them through the end hole and the middle hole of each beam. This spacer arrangement is inferred.",
+    "Sett kortendene på to blå pinner i det indre og det midterste hullet i nederste rad bak på hver motor. Skyv røde 3L-bjelker på pinnene gjennom ett endehull og midthullet i hver bjelke. Denne plasseringen av avstandsstykkene er antatt.",
+    "Сзади на каждом моторе вставьте короткие концы двух синих штифтов во внутреннее и среднее отверстия нижнего ряда. Наденьте на них красные балки 3L через крайнее и среднее отверстия каждой балки. Расположение этих проставок предположительное.",
+    "Stecke hinten an jedem Motor die kurzen Enden zweier blauer Stifte ins innere und mittlere Loch der unteren Reihe. Schiebe rote 3L-Träger mit je einem Endloch und dem mittleren Loch darauf. Diese Anordnung der Abstandhalter beruht auf einer Annahme."
+   ],
+   "parts": "32523-4:2 6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a white 15L rear beam onto the six tips in one movement. The black pins use holes 5 and 11. Check that both motor sockets remain clear. The source does not show this underside.",
+    "Trykk en hvit 15L-bjelke bak på alle seks pinneendene samtidig. Bruk hull 5 og 11 til de svarte pinnene. Sjekk at begge motorkontaktene er frie. Kilden viser ikke denne undersiden.",
+    "Сзади одновременно наденьте белую балку 15L на все шесть концов штифтов. Чёрные штифты входят в отверстия 5 и 11. Проверьте доступ к обоим разъёмам моторов. В источнике эта часть снизу не показана.",
+    "Drücke hinten einen weißen 15L-Träger in einem Zug auf alle sechs Stiftenden. Die schwarzen Stifte sitzen in den Löchern 5 und 11. Prüfe, ob beide Motorbuchsen frei bleiben. Die Quelle zeigt diese Unterseite nicht."
+   ],
+   "parts": "32278-15:1"
+  },
+  {
+   "text": [
+    "At the numbered end, press two grey straight four-pin blocks into the outside holes of the two underside rows. Two pegs on each side now point towards the floor. These supports are inferred from the visible grey ends.",
+    "Ved den nummererte enden trykker du to grå rette firepinnekoblinger inn i de ytre hullene i de to radene på undersiden. To pinner på hver side peker nå mot gulvet. Disse støttene er antatt ut fra de synlige grå endene.",
+    "Со стороны пронумерованных портов вставьте два прямых серых соединителя с четырьмя штифтами в наружные отверстия двух нижних рядов. С каждой стороны по два штифта теперь направлены к полу. Конструкция опор предположена по видимым серым концам.",
+    "Drücke am nummerierten Ende zwei gerade graue Vierstiftverbinder in die äußeren Löcher der beiden Reihen auf der Unterseite. Je zwei Stifte pro Seite zeigen jetzt zum Boden. Die Stützen wurden aus den sichtbaren grauen Enden abgeleitet."
+   ],
+   "parts": "48989-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Make two mirrored collectors separately. Put a black split block around the cross hole at the long end of each black 4×6 bend. The fork follows the beam outwards. Push a red 2L axle through both cheeks and the beam. This fork joint is inferred.",
+    "Bygg to speilvendte samlearmer hver for seg. Sett en svart gaffelkobling rundt krysshullet i den lange enden av hver svart 4×6-vinkel. Gaffelen følger bjelken utover. Skyv en rød 2L-aksel gjennom begge gaffelsidene og bjelken. Dette gaffelfestet er antatt.",
+    "Отдельно соберите два зеркальных захвата. Охватите чёрной вилкой крестообразное отверстие на длинном конце каждого чёрного уголка 4×6. Вилка идёт вдоль балки наружу. Проденьте красную ось 2L через обе щёки вилки и балку. Это крепление вилки восстановлено предположительно.",
+    "Baue zwei spiegelbildliche Sammelarme separat. Setze einen schwarzen Gabelverbinder um das Kreuzloch am langen Ende jedes schwarzen 4×6-Winkels. Die Gabel folgt dem Träger nach außen. Schiebe eine rote 2L-Achse durch beide Gabelwangen und den Träger. Diese Gabelverbindung beruht auf einer Annahme."
+   ],
+   "parts": "32062-4:2 41678-0:2 6629-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit two black pins through the twin holes of each fork, projecting inwards. Press hole 2 of each short arm onto the outer grey peg below the brick. Leave the inner peg free. This is a passive collector. Its final spread and tip details are inferred.",
+    "Sett to svarte pinner gjennom hullparet i hver gaffel slik at de stikker innover. Trykk hull 2 i hver kortarm på den ytre grå pinnen under klossen. La den indre pinnen stå fri. Dette er en passiv samler. Endelig åpning og utforming av spissene er antatt.",
+    "Вставьте два чёрных штифта в парные отверстия каждой вилки выступающими концами внутрь. Наденьте отверстие 2 каждого короткого плеча на наружный серый штифт под блоком. Внутренний штифт оставьте свободным. Захват пассивный. Конечный размах и форма наконечников предположительны.",
+    "Stecke zwei schwarze Stifte durch das Lochpaar jeder Gabel, sodass sie nach innen ragen. Drücke Loch 2 jedes kurzen Schenkels auf den äußeren grauen Stift unter dem Stein. Lasse den inneren Stift frei. Der Sammler ist passiv. Die endgültige Öffnungsweite und die Form der Spitzen beruhen auf Annahmen."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the sensor head separately with the barrels facing you. Seat the short ends of two blue 3L pins in the end holes of the right grey angle’s short arm. Slide the sensor tab onto both long ends, then press on the other angle. Both long arms hang down at the back.",
+    "Bygg sensorhodet separat med sylindrene mot deg. Sett kortendene av to blå 3L-pinner i endehullene på den korte armen av høyre grå vinkel. Tre sensorfliken på begge langendene og trykk deretter den andre vinkelen på. Begge langarmene henger ned bak.",
+    "Соберите головку датчика отдельно, цилиндрами к себе. Вставьте короткие концы двух синих штифтов 3L в крайние отверстия короткого плеча правого серого уголка. Наденьте ушко датчика на оба длинных конца, затем прижмите второй уголок. Оба длинных плеча свисают сзади.",
+    "Baue den Sensorkopf separat mit den Zylindern zu dir. Stecke die kurzen Enden zweier blauer 3L-Stifte in die Endlöcher des kurzen Schenkels am rechten grauen Winkel. Schiebe die Sensorlasche auf beide langen Enden und drücke dann den anderen Winkel auf. Beide langen Schenkel hängen hinten nach unten."
+   ],
+   "parts": "32526-71:2 6558-1:2 95652-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a straight four-pin connector onto the lowest and third holes of each hanging arm. Add grey 7L uprights outside them using holes 2 and 4 from the top. The grey connectors between the layers are inferred.",
+    "Trykk en rett firepinnekobling inn i nederste og tredje hull nedenfra i hver hengende arm. Fest grå 7L-stolper utenpå med hull 2 og 4 ovenfra. De grå koblingene mellom lagene er antatt.",
+    "Вставьте прямой соединитель с четырьмя штифтами в нижнее и третье снизу отверстия каждого свисающего плеча. Снаружи установите серые стойки 7L через отверстия 2 и 4 сверху. Серые соединители между слоями восстановлены предположительно.",
+    "Drücke je einen geraden Vierstiftverbinder ins unterste und dritte Loch von unten jedes hängenden Schenkels. Setze außen graue 7L-Stützen mit den Löchern 2 und 4 von oben auf. Die grauen Verbinder zwischen den Lagen beruhen auf Annahmen."
+   ],
+   "parts": "32524-71:2 48989-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Attach two more four-pin connectors to the bottom three holes of the 7L beams. Press the top three holes of the white angles onto these tips with the elbows below and short arms facing forwards.",
+    "Fest to firepinnekoblinger til i de tre nederste hullene i 7L-bjelkene. Trykk de tre øverste hullene i de hvite vinklene på pinneendene med knekkene nederst og kortarmene frem.",
+    "Закрепите ещё два соединителя с четырьмя штифтами в трёх нижних отверстиях балок 7L. Наденьте на выступающие концы три верхних отверстия белых уголков. Сгибы должны быть внизу, короткие плечи направлены вперёд.",
+    "Befestige zwei weitere Vierstiftverbinder an den unteren drei Löchern der 7L-Träger. Drücke die oberen drei Löcher der weißen Winkel auf diese Stiftenden. Die Knicke liegen unten, die kurzen Schenkel zeigen nach vorn."
+   ],
+   "parts": "32526-15:2 48989-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lower the complete arch over the EV3. Insert two red stops from each side through the end holes of the white feet into the near side rows. Verify the sensor looks forward above the collector.",
+    "Senk hele buen ned over EV3. Før to røde stoppepinner fra hver side gjennom endehullene i de hvite føttene og inn i de nærmeste sideradene. Sjekk at sensoren ser fremover over samleren.",
+    "Опустите готовую арку на EV3. С каждой стороны вставьте два красных штифта с упором через крайние отверстия белых лапок в ближайшие боковые ряды. Убедитесь, что датчик направлен вперёд над захватом.",
+    "Senke den ganzen Bogen über den EV3. Stecke von jeder Seite zwei rote Stifte mit Anschlag durch die Endlöcher der weißen Füße in die jeweils nahen seitlichen Reihen. Prüfe, ob der Sensor über dem Sammler nach vorn blickt."
+   ],
+   "parts": "32054-4:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a grey 7L axle into each red hub, flush at the inner face, then add a grey bush. Axle length is inferred. The preview ends at bare shafts. Wheel choice, rear floor support and the collector sweep remain open.",
+    "Skyv en grå 7L-aksel inn i hvert røde nav i flukt med innsiden. Sett på en grå bøssing. Aksellengden er antatt. Forhåndsvisningen slutter med bare aksler. Hjulvalg, gulvstøtte bak og samlerens sveipeområde er fortsatt åpne spørsmål.",
+    "Вставьте серую ось 7L в каждую красную ступицу заподлицо с внутренней поверхностью и наденьте серую втулку. Длина оси предположительна. В конце обзора видны только оси без колёс. Выбор колёс, задняя опора на пол и зона охвата захвата остаются открытыми вопросами.",
+    "Schiebe je eine graue 7L-Achse innen bündig in jede rote Nabe und setze eine graue Buchse auf. Die Achslänge ist eine Annahme. Die Vorschau endet bei den nackten Achsen. Radwahl, hintere Bodenstütze und Schwenkbereich des Sammlers sind noch offen."
+   ],
+   "parts": "3713-71:2 44294-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Optional rear support. From behind, pin two red 2×4 angles to the rear beam. From each end, use a blue axle pin in hole 4, cross end in the red angle, and a black pin in hole 6. The short legs point down on either side of the middle hole.",
+    "Valgfri støtte bak. Fest to røde 2×4-vinkler bakfra på bakbjelken. Regnet fra hver ende: blå akselpinne i hull 4, med kryssenden i den røde vinkelen, og svart pinne i hull 6. Kortarmene peker ned på hver side av midthullet.",
+    "Дополнительная задняя опора. Сзади закрепите два красных уголка 2×4 на задней балке. Считая от каждого конца: в отверстии 4 синий осевой штифт крестовым концом в уголке, в отверстии 6 чёрный штифт. Короткие плечи направьте вниз по обе стороны среднего отверстия.",
+    "Optionale hintere Stütze. Befestige von hinten zwei rote 2×4-Winkel am hinteren Träger. Von jedem Ende gezählt: in Loch 4 ein blauer Achsstift mit dem Kreuzende im roten Winkel, in Loch 6 ein schwarzer Stift. Die kurzen Schenkel zeigen beiderseits des mittleren Lochs nach unten."
+   ],
+   "parts": "2780-0:2 32140-4:2 43093-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press black pins through the low holes in the angles. Push on the socket from behind, opening down, then clip in the ball. This independent addition provides a third contact.",
+    "Trykk svarte pinner gjennom de nedre hullene i vinklene. Skyv kuleholderen på bakfra med åpningen ned og klikk kulen på plass. Dette separate tillegget gir et tredje kontaktpunkt.",
+    "Пропустите чёрные штифты через нижние отверстия уголков. Сзади наденьте держатель отверстием вниз и защёлкните шар. Это самостоятельное дополнение даёт третью точку опоры.",
+    "Drücke schwarze Stifte durch die unteren Löcher der Winkel. Schiebe die Kugelpfanne von hinten mit der Öffnung nach unten auf und raste die Kugel ein. Diese eigenständige Ergänzung schafft einen dritten Kontaktpunkt."
+   ],
+   "parts": "2780-0:2 92911-72:1 99948-494:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Optional wheels. Seat 56 mm tyres on both six-spoke rims. Point the deep recesses out. Push the hubs up to the grey bushes. Keep both arms in their illustrated spread while checking tyre clearance and free rolling. Drive forward or turn gently. A target can slip out when the robot reverses. If an arm turns outwards by about 14°, it touches the tyre.",
+    "Valgfrie hjul. Sett 56 mm dekk på begge felgene med seks eiker. Vend de dype fordypningene ut. Skyv navene helt inn til de grå bøssingene. Hold armene i åpningen som vist mens du sjekker at dekkene har klaring og hjulene ruller fritt. Kjør forover eller sving forsiktig. Gjenstanden kan gli ut når roboten rygger. Hvis en arm dreier omtrent 14° utover, treffer den dekket.",
+    "Дополнительные колёса. Наденьте шины 56 мм на оба диска с шестью спицами. Глубокие выемки направьте наружу. Сдвиньте ступицы до серых втулок. Удерживая оба плеча разведёнными, как показано, проверьте зазор у шин и свободное качение. Двигайтесь вперёд или плавно поворачивайте. При движении назад предмет может выскользнуть. Если плечо повернётся наружу примерно на 14°, оно коснётся шины.",
+    "Optionale Räder. Ziehe 56-mm-Reifen auf beide Felgen mit sechs Speichen. Die tiefen Vertiefungen zeigen nach außen. Schiebe die Naben bis an die grauen Buchsen. Halte beide Arme wie abgebildet gespreizt und prüfe, ob die Reifen Platz haben und die Räder frei rollen. Fahre vorwärts oder lenke sanft. Beim Rückwärtsfahren kann der Gegenstand herausrutschen. Dreht sich ein Arm etwa 14° nach außen, berührt er den Reifen."
+   ],
+   "parts": "41897-0:2 56908-71:2",
+   "detail": true
+  }
+ ]
+}

@@ -14,7 +14,7 @@ function translations(values) {
 
 // Quarto includes the same translated chapters in the native and browser readers.
 // Image paths stay out of the HTML until a student opens a particular drawing.
-module.exports=function catalogue(get,urls,dir,dist,excluded) {
+module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   const html=[], supplements={}, art=dist+'/illustrations';
   require('./cad/credits.cjs').check('guides/lessons/cad-tracked');
   const assemblies=yaml.parse(get('lessons/assemblies.yml'));
@@ -78,6 +78,28 @@ module.exports=function catalogue(get,urls,dir,dist,excluded) {
       html.push('</div>');
     }
   }
+  // Our own models carry one drawing and one parts tray for every step.
+  for (const [id,{credit,steps}] of Object.entries(own)) {
+    const input='guides/own/'+id, output=art+'/own/'+id;
+    let bytes=0;
+    const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...(detail?[(i+1)+'-d.webp']:[])])];
+    assert.deepEqual(fs.readdirSync(input).sort(),['model.json',...files].sort(),id);
+    fs.mkdirSync(output,{recursive:true});
+    for (const file of files) {
+      bytes+=fs.statSync(input+'/'+file).size;
+      fs.copyFileSync(input+'/'+file,output+'/'+file);
+    }
+    supplements[id]={pages:0,bytes,credit:Array(4).fill(credit),own:steps.map(({parts,detail})=>{
+      for (const part of parts.split(' ')) {
+        assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
+        assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
+      }
+      return [parts,Number(!!detail)];
+    })};
+    html.push('<div id="guide-'+id+'" class="course" hidden><div class="chapter"><h2>'+translations(['Build','Bygg','Сборка','Bauen'])+'</h2>',
+      ...steps.map(({text},i)=>'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');
+  }
+  fs.cpSync('guides/own/parts',art+'/own/parts',{recursive:true});
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(dir+'_catalogue.qmd','```{=html}\n'+html.join('\n')+'\n```\n');
   fs.cpSync('guides/lessons/cad',art+'/cad',{recursive:true});

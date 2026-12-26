@@ -1,0 +1,160 @@
+{
+ "name": "Long Frame",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "This speed-focused car lets you compare wheel travel with motor turns.",
+  "Denne raske bilen lar deg sammenligne kjørelengde med motoromdreininger.",
+  "Скоростная машина позволяет сравнивать путь с числом оборотов мотора.",
+  "Mit diesem schnellen Fahrzeug vergleichst du Fahrstrecke und Motorumdrehungen."
+ ],
+ "projects": [
+  "speed",
+  "sprint",
+  "tyres"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Centre a 7L axle through the red hub. Leave 2L on each side. The cable socket points towards the nose.",
+    "Sentrer en 7L-aksel i det røde navet. La 2L stikke ut på hver side. Kabelkontakten peker fremover.",
+    "Выставьте ось 7L по центру красной ступицы. С обеих сторон должно выступать по 2L. Гнездо кабеля направлено вперёд.",
+    "Schiebe eine 7L-Achse mittig durch die rote Nabe. Auf jeder Seite bleiben 2L frei. Die Kabelbuchse zeigt nach vorn."
+   ],
+   "parts": "95658-15:1 44294-71:1"
+  },
+  {
+   "text": [
+    "Fit the 20-tooth gear on the near end and a grey bush opposite it. Leave the last module clear for each bearing.",
+    "Sett tannhjulet med 20 tenner på nærmeste ende og en grå bøssing på den andre. La 1L stå igjen til hvert lager.",
+    "На ближний конец наденьте шестерню с 20 зубьями, на дальний — серую втулку. Оставьте по 1L для опор.",
+    "Stecke das Rad mit 20 Zähnen auf das nahe Ende und gegenüber eine graue Buchse. Lasse für jedes Lager 1L frei."
+   ],
+   "parts": "32269-0:1 3713-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "On a separate 12L axle, place the 12-tooth gear and bush opposite the first pair. Set the shafts two holes apart. Mesh a tooth with a gap.",
+    "Sett tannhjulet med 12 tenner og bøssingen på en egen 12L-aksel, rett overfor det første paret. Hold to hullavstander mellom akslene. Legg en tann i et mellomrom.",
+    "На отдельной оси 12L установите шестерню с 12 зубьями и втулку напротив первой пары. Между осями два шага. Совместите зуб с впадиной.",
+    "Setze das Rad mit 12 Zähnen und die Buchse auf eine eigene 12L-Achse, gegenüber dem ersten Paar. Halte zwei Lochabstände ein. Lege einen Zahn in eine Lücke."
+   ],
+   "parts": "3708-0:1 32270-0:1 3713-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn the motor over. Put the short blue ends into the two outer holes on each foot. Slide a black 3L beam onto each pair.",
+    "Snu motoren. Sett de korte blå endene i de to ytterste hullene på hver fot. Tre en svart 3L-bjelke på hvert par.",
+    "Переверните мотор. Вставьте короткие синие концы в крайние отверстия каждой лапки. На каждую пару наденьте чёрную балку 3L.",
+    "Drehe den Motor um. Stecke die kurzen blauen Enden in die äußeren Löcher jedes Fußes. Schiebe je einen schwarzen 3L-Balken auf die Stifte."
+   ],
+   "parts": "6558-1:4 32523-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Count from the rear of each white 15L rail. Guide the long axle through hole 2, the motor axle through 4 and the blue ends through 11 and 13.",
+    "Tell bakfra på hver hvite 15L-bjelke. Før den lange akselen gjennom hull 2, motorakselen gjennom 4 og de blå endene gjennom 11 og 13.",
+    "Считайте сзади на каждой белой балке 15L. Длинная ось проходит через отверстие 2, ось мотора через 4, синие концы через 11 и 13.",
+    "Zähle an den weißen 15L-Trägern von hinten. Führe die lange Achse durch Loch 2, die Motorachse durch 4 und die blauen Enden durch 11 und 13."
+   ],
+   "parts": "32278-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Join holes 2 and 3 of an outer 5L beam to the last two white holes. Use holes 4 and 5 to attach a second 5L beam inside. Keep the motor socket accessible.",
+    "Fest hull 2 og 3 i en ytre 5L-bjelke til de to siste hvite hullene. Bruk hull 4 og 5 til en ny 5L-bjelke innenfor. La motorkontakten være tilgjengelig.",
+    "Соедините отверстия 2 и 3 наружной балки 5L с двумя последними белыми отверстиями. К отверстиям 4 и 5 присоедините вторую балку 5L изнутри. Оставьте доступ к разъёму мотора.",
+    "Verbinde Loch 2 und 3 eines äußeren 5L-Balkens mit den letzten beiden weißen Löchern. Setze innen an Loch 4 und 5 einen weiteren 5L-Balken. Halte die Motorbuchse frei."
+   ],
+   "parts": "2780-0:8 32316-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Insert black pins in the last two holes of each inner grey 5L beam. Leave the four tips exposed. Keep both white 15L rails aside until step 8.",
+    "Sett svarte pinner i de to siste hullene på hver indre grå 5L-bjelke. La de fire endene være frie. Vent med begge hvite 15L-bjelkene til trinn 8.",
+    "Вставьте чёрные штифты в два последних отверстия каждой внутренней серой балки 5L. Оставьте четыре конца свободными. Отложите обе белые балки 15L до шага 8.",
+    "Stecke schwarze Stifte in die letzten beiden Löcher der inneren grauen 5L-Balken. Lass alle vier Enden frei. Lege beide weißen 15L-Träger bis Schritt 8 beiseite."
+   ],
+   "parts": "2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the four pins in the 5 × 7 frame first. Hold the frame between the rails. Press each white 15L rail on from outside over all four tips at once. Count from the rear. Holes 2 and 3 take the 5L beam pins, 8 and 10 the frame pins.",
+    "Sett de fire pinnene i 5 × 7-rammen først. Hold rammen mellom bjelkene. Press hver hvite 15L-bjelke på utenfra over alle fire endene samtidig. Tell bakfra. Bruk hull 2 og 3 til pinnene fra 5L-bjelken, 8 og 10 til pinnene fra rammen.",
+    "Сначала вставьте четыре штифта в раму 5 × 7. Придерживайте раму между балками. Наденьте каждую белую балку 15L снаружи сразу на четыре конца. Считайте сзади. Отверстия 2 и 3 — для штифтов балки 5L, 8 и 10 — для штифтов рамы.",
+    "Setze zuerst die vier Stifte in den 5 × 7-Rahmen. Halte ihn zwischen die Träger. Drücke jeden weißen 15L-Träger von außen auf alle vier Enden zugleich. Zähle von hinten. Loch 2 und 3 nehmen die Stifte der 5L-Balken auf, 8 und 10 die Rahmenstifte."
+   ],
+   "parts": "64179-71:1 2780-0:4 32278-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Prepare the EV3 separately, screen up and motor ports towards the large wheels. Insert black pins in the top and bottom of each vertical row.",
+    "Klargjør EV3-klossen for seg, med skjermen opp og motorportene mot de store hjulene. Sett svarte pinner øverst og nederst i hver loddrette rad.",
+    "Подготовьте блок EV3 отдельно. Экран сверху, порты моторов обращены к большим колёсам. Вставьте чёрные штифты сверху и снизу в каждом вертикальном ряду.",
+    "Bereite den EV3 separat vor. Das Display zeigt nach oben, die Motoranschlüsse zu den großen Rädern. Stecke schwarze Stifte oben und unten in jede senkrechte Reihe."
+   ],
+   "parts": "95646-15:1 2780-0:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin hole 6 of each extension, counting from the rear. Support the EV3. Press on only the two rear 7L posts from outside. Count down from the top. Holes 1 and 3 take the EV3 pins and hole 7 the rail pin. Leave both front posts off.",
+    "Sett en pinne i hull 6 bakfra på hver forlengelse. Støtt EV3-klossen. Press bare de to bakre 7L-stolpene på utenfra. Tell ovenfra. Bruk hull 1 og 3 til pinnene fra klossen og hull 7 til pinnen fra bjelken. Vent med begge fremre stolper.",
+    "Вставьте по штифту в отверстие 6 каждого удлинителя, считая сзади. Придерживайте блок EV3. Наденьте снаружи только две задние стойки 7L. Сверху отсчитайте отверстия 1 и 3 для штифтов блока и 7 для штифта балки. Передние стойки пока отложите.",
+    "Stecke je einen Stift in Loch 6 der Verlängerungen, von hinten gezählt. Stütze den EV3-Stein ab. Drücke nur die zwei hinteren 7L-Stützen von außen auf. Von oben nehmen Loch 1 und 3 die Stifte am Stein auf, Loch 7 den am Träger. Lass beide vorderen Stützen weg."
+   ],
+   "parts": "2780-0:2 32524-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "From outside, insert the short ends of the four blue pins into rail holes 14 and 15, counting from the rear. On each side press the front 7L post onto the EV3 pins and pin 14 from outside. Press the white angle onto pin 15 from outside, short arm down. Leave the long tips for step 12.",
+    "Før kortendene av de fire blå pinnene inn utenfra i hull 14 og 15 på bjelkene, telt bakfra. På hver side presser du den fremre 7L-stolpen på EV3-pinnene og pinnen i hull 14 utenfra. Press den hvite vinkelen på pinnen i hull 15 utenfra med kortarmen ned. La de lange endene stå ut til trinn 12.",
+    "Снаружи вставьте короткие концы четырёх синих штифтов в отверстия 14 и 15 балок, считая сзади. С каждой стороны наденьте снаружи переднюю стойку 7L на штифты EV3 и штифт 14. Наденьте снаружи белый уголок на штифт 15 коротким плечом вниз. Оставьте длинные концы для шага 12.",
+    "Stecke die kurzen Enden der vier blauen Stifte von außen in Loch 14 und 15 der Träger, von hinten gezählt. Drücke je Seite die vordere 7L-Stütze von außen auf die EV3-Stifte und den Stift in Loch 14. Drücke den weißen Winkel von außen auf Stift 15, kurzer Arm nach unten. Lass die langen Enden für Schritt 12 frei."
+   ],
+   "parts": "6558-1:4 32524-71:2 32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lock each blue pair with holes 2 and 3 of a red beam. Insert the round tan ends into the lowest holes. The cross ends face out.",
+    "Lås hvert blått pinnepar med hull 2 og 3 i en rød bjelke. Sett de runde beige endene i de nederste hullene med kryssene ut.",
+    "Зафиксируйте каждую пару отверстиями 2 и 3 красной балки. Вставьте круглые бежевые концы в нижние отверстия крестовиной наружу.",
+    "Sichere jedes blaue Paar mit Loch 2 und 3 eines roten Balkens. Setze die runden beigen Enden in die untersten Löcher. Die Kreuzenden zeigen nach außen."
+   ],
+   "parts": "32523-4:2 3749-19:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the narrow pulleys without tyres. Keep them on the tan ends with yellow half bushes. Each pulley must turn independently.",
+    "Sett på de smale trinsene uten dekk. Lås dem på de beige endene med gule halvbøssinger. Hver trinse skal kunne rulle fritt.",
+    "Наденьте узкие шкивы без шин. Закрепите их жёлтыми полувтулками. Каждый шкив должен вращаться независимо.",
+    "Setze die schmalen Rollen ohne Reifen auf. Sichere sie mit gelben Halbbuchsen. Jede Rolle soll sich unabhängig drehen."
+   ],
+   "parts": "4185b-72:2 32123b-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit the wide tyres to the two rims. Slide the rims onto the rear axle, deep side out. Leave a gap at each rail. Route the lead above the gears.",
+    "Legg brede dekk på begge felgene. Skyv felgene på bakakselen med fordypningen ut. La det være litt klaring ved hver bjelke. Før kabelen over tannhjulene.",
+    "Установите широкие шины. Наденьте диски на заднюю ось выемкой наружу. Оставьте зазор у балок. Проведите кабель над шестернями.",
+    "Ziehe die breiten Reifen auf die Felgen. Schiebe die Felgen mit der Vertiefung nach außen auf die Hinterachse. Lasse Spiel neben den Trägern. Führe das Kabel über den Zahnrädern."
+   ],
+   "parts": "56908-71:2 41897-0:2",
+   "detail": true
+  }
+ ]
+}

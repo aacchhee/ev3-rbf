@@ -1,0 +1,293 @@
+{
+ "name": "Twin Trail",
+ "kit": "45544 + 45560",
+ "lesson": "fll-car",
+ "ports": {
+  "A": "medium",
+  "B": "large"
+ },
+ "optional": "",
+ "summary": [
+  "Two tracks drive this vehicle and skis steer it. Turn the tracks by hand first.",
+  "To belter driver dette kjøretøyet, og ski styrer det. Drei beltene for hånd først.",
+  "Две гусеницы ведут эту машину, а лыжи задают направление. Сначала проверните гусеницы рукой.",
+  "Zwei Ketten treiben dieses Fahrzeug an, Skier lenken es. Drehe die Ketten zuerst von Hand."
+ ],
+ "projects": [
+  "mock",
+  "shadow",
+  "reverse"
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Centre two 12L axles. Run the drive shaft through the red hub and the idler through the last fork hole.",
+    "Sentrer to 12L-aksler. Før drivakselen gjennom navet og løpeakselen gjennom siste gaffelhull.",
+    "Отцентрируйте две оси 12L. Ведущую пропустите через красную ступицу, ведомую через крайнее отверстие вилки.",
+    "Zentriere zwei 12L-Achsen. Führe den Antrieb durch die rote Nabe und den Mitläufer durch das letzte Gabelloch."
+   ],
+   "parts": "95658-15:1 3708-0:2"
+  },
+  {
+   "text": [
+    "Put black pins in the first fork holes.",
+    "Sett svarte pinner i de første gaffelhullene.",
+    "Вставьте чёрные штифты в первые отверстия вилки.",
+    "Stecke schwarze Stifte in die ersten Gabellöcher."
+   ],
+   "parts": "2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit both 11L bearing rails. Use holes 1 and 10 for the shafts, hole 3 for the pin.",
+    "Sett på to 11L-bjelker. Bruk hull 1 og 10 til akslene og hull 3 til pinnen.",
+    "Поставьте балки 11L. Оси идут в отверстия 1 и 10, штифт в 3.",
+    "Setze beide 11L-Lagerträger auf. Die Achsen belegen Loch 1 und 10, der Stift Loch 3."
+   ],
+   "parts": "32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre long pins above the drive hub.",
+    "Sentrer lange pinner over drivnavet.",
+    "Отцентрируйте длинные штифты над ступицей.",
+    "Zentriere lange Stifte über der Antriebsnabe."
+   ],
+   "parts": "6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit white 15L beams using holes 1 and 3 from the rear.",
+    "Fest hvite 15L-bjelker i hull 1 og 3 bakfra.",
+    "Установите белые балки 15L за отверстия 1 и 3 сзади.",
+    "Setze weiße 15L-Träger mit Loch 1 und 3 von hinten auf."
+   ],
+   "parts": "32278-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin red posts at hole 4 and white L beams at hole 9. Turn their long arms back. Fit one top pin to each post and three to each L beam.",
+    "Fest røde stolper i hull 4 og hvite L-bjelker i hull 9. Vend langarmene bakover. Sett én øvre pinne i hver stolpe og tre i hver L-bjelke.",
+    "Закрепите красные стойки в отверстиях 4, белые угольники в отверстиях 9. Длинные плечи направьте назад. Сверху вставьте по одному штифту в стойки и по три в угольники.",
+    "Stecke rote Stützen an Loch 4 und weiße Winkel an Loch 9. Die langen Schenkel zeigen nach hinten. Setze oben je einen Stift in die Stützen und drei in jeden Winkel."
+   ],
+   "parts": "2780-0:12 32523-4:2 32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the upper rails at holes 9, 11, 13 and 14. Put red axles in holes 2 and 12 with the eyes at holes 1 and 13.",
+    "Sett øvre bjelker på hull 9, 11, 13 og 14. Fest røde aksler i hull 2 og 12 med øynene ved hull 1 og 13.",
+    "Посадите верхние балки на отверстия 9, 11, 13 и 14. Красные оси вставьте в отверстия 2 и 12, проушины разверните к 1 и 13.",
+    "Setze die oberen Träger an Loch 9, 11, 13 und 14. Stecke rote Achsen in Loch 2 und 12. Die Ösen liegen an Loch 1 und 13."
+   ],
+   "parts": "32278-15:2 6536-71:4 32062-4:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Start on the left. Fit two bushes per axle.",
+    "Start til venstre. Sett to bøssinger på hver aksel.",
+    "Начните слева. Наденьте по две втулки на ось.",
+    "Beginne links. Setze je zwei Buchsen auf beide Achsen."
+   ],
+   "parts": "3713-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Align the sprockets nine hole pitches apart. For easier closure, keep them off the axles and build the belt around both on the table. The drawings show their final positions.",
+    "Rett inn kjedehjulene med ni hullavstander mellom sentrene. For å lukke beltet lettere kan du la hjulene ligge på bordet og bygge beltet rundt begge før montering. Bildene viser sluttposisjonene.",
+    "Выставьте звёздочки на расстоянии девяти шагов между центрами. Чтобы легче замкнуть гусеницу, соберите её вокруг обеих звёздочек на столе до установки на оси. На рисунках показано конечное положение.",
+    "Richte die Kettenräder mit neun Lochabständen zwischen den Achsen aus. Zum leichteren Schließen kannst du die Kette auf dem Tisch um beide Räder legen, bevor du sie aufsteckst. Die Bilder zeigen die Endlage."
+   ],
+   "parts": "57519-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "For the table build, set both half bushes aside until the loop is closed. If the sprockets are already on the axles, fit the half bushes now. Leave the idler free.",
+    "Bygger du på bordet, legg halvbøssingene til side til beltet er lukket. Er hjulene på akslene, sett på halvbøssingene nå. Løpehjulet skal gå fritt.",
+    "При сборке на столе отложите полувтулки до замыкания гусеницы. Если звёздочки уже на осях, наденьте полувтулки сейчас. Ведомая звёздочка должна вращаться свободно.",
+    "Beim Bau auf dem Tisch legst du die halben Buchsen bis zum Schließen der Kette beiseite. Sitzen die Räder schon auf den Achsen, setze die halben Buchsen jetzt auf. Lass das Leitrad frei laufen."
+   ],
+   "parts": "32123-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Join six links across the upper run and five around the drive end. Keep the broad faces out.",
+    "Klikk sammen seks ledd på toppen og fem rundt drivhjulet. Vend flatsidene ut.",
+    "Соедините шесть звеньев сверху и пять вокруг привода. Плоские стороны наружу.",
+    "Verbinde sechs Glieder oben und fünf um das Antriebsrad. Die flachen Seiten zeigen nach außen."
+   ],
+   "parts": "57518-0:11",
+   "detail": true
+  },
+  {
+   "text": [
+    "Add six links below and five around the idler. Close the 22-link loop. If built on the table, slide both sprockets onto the two axles together, then fit both half bushes. Check tooth seating and free rotation.",
+    "Legg seks ledd under og fem rundt løpehjulet. Lukk beltet med 22 ledd. Har du bygd på bordet, skyv begge kjedehjulene på akslene samtidig og sett på halvbøssingene. Kontroller tanninngrepet og at hjulene går fritt.",
+    "Добавьте шесть звеньев снизу и пять вокруг ведомой звёздочки. Замкните 22 звена. При сборке на столе наденьте обе звёздочки на оси одновременно, затем поставьте полувтулки. Проверьте зацепление и свободный ход.",
+    "Füge unten sechs Glieder und um das Leitrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Beim Tischaufbau schiebst du beide Räder gleichzeitig auf die Achsen und setzt dann die halben Buchsen auf. Prüfe Zahneingriff und Freilauf."
+   ],
+   "parts": "57518-0:11",
+   "detail": true
+  },
+  {
+   "text": [
+    "Repeat on the right with two bushes per axle.",
+    "Gjenta til høyre med to bøssinger per aksel.",
+    "Справа также поставьте по две втулки на ось.",
+    "Setze rechts ebenfalls je zwei Buchsen auf beide Achsen."
+   ],
+   "parts": "3713-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Align the sprockets nine hole pitches apart. For easier closure, keep them off the axles and build the belt around both on the table. The drawings show their final positions.",
+    "Rett inn kjedehjulene med ni hullavstander mellom sentrene. For å lukke beltet lettere kan du la hjulene ligge på bordet og bygge beltet rundt begge før montering. Bildene viser sluttposisjonene.",
+    "Выставьте звёздочки на расстоянии девяти шагов между центрами. Чтобы легче замкнуть гусеницу, соберите её вокруг обеих звёздочек на столе до установки на оси. На рисунках показано конечное положение.",
+    "Richte die Kettenräder mit neun Lochabständen zwischen den Achsen aus. Zum leichteren Schließen kannst du die Kette auf dem Tisch um beide Räder legen, bevor du sie aufsteckst. Die Bilder zeigen die Endlage."
+   ],
+   "parts": "57519-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "For the table build, set both half bushes aside until the loop is closed. If the sprockets are already on the axles, fit the half bushes now. Leave the idler free.",
+    "Bygger du på bordet, legg halvbøssingene til side til beltet er lukket. Er hjulene på akslene, sett på halvbøssingene nå. Løpehjulet skal gå fritt.",
+    "При сборке на столе отложите полувтулки до замыкания гусеницы. Если звёздочки уже на осях, наденьте полувтулки сейчас. Ведомая звёздочка должна вращаться свободно.",
+    "Beim Bau auf dem Tisch legst du die halben Buchsen bis zum Schließen der Kette beiseite. Sitzen die Räder schon auf den Achsen, setze die halben Buchsen jetzt auf. Lass das Leitrad frei laufen."
+   ],
+   "parts": "32123-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Join six links across the upper run and five around the drive end. Keep the broad faces out.",
+    "Klikk sammen seks ledd på toppen og fem rundt drivhjulet. Vend flatsidene ut.",
+    "Соедините шесть звеньев сверху и пять вокруг привода. Плоские стороны наружу.",
+    "Verbinde sechs Glieder oben und fünf um das Antriebsrad. Die flachen Seiten zeigen nach außen."
+   ],
+   "parts": "57518-0:11",
+   "detail": true
+  },
+  {
+   "text": [
+    "Add six links below and five around the idler. Close the 22-link loop. If built on the table, slide both sprockets onto the two axles together, then fit both half bushes. Check tooth seating and free rotation.",
+    "Legg seks ledd under og fem rundt løpehjulet. Lukk beltet med 22 ledd. Har du bygd på bordet, skyv begge kjedehjulene på akslene samtidig og sett på halvbøssingene. Kontroller tanninngrepet og at hjulene går fritt.",
+    "Добавьте шесть звеньев снизу и пять вокруг ведомой звёздочки. Замкните 22 звена. При сборке на столе наденьте обе звёздочки на оси одновременно, затем поставьте полувтулки. Проверьте зацепление и свободный ход.",
+    "Füge unten sechs Glieder und um das Leitrad fünf hinzu. Schließe die Kette mit 22 Gliedern. Beim Tischaufbau schiebst du beide Räder gleichzeitig auf die Achsen und setzt dann die halben Buchsen auf. Prüfe Zahneingriff und Freilauf."
+   ],
+   "parts": "57518-0:11",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin two bridges over the eyes. Leave upward pins two holes either side of each centre.",
+    "Fest to broer over øynene. Sett pinner opp to hull fra midten på hver side.",
+    "Закрепите две перемычки над проушинами. Вставьте штифты вверх в двух шагах от центра.",
+    "Setze zwei Brücken auf die Ösen. Stecke beidseits zwei Löcher neben der Mitte Stifte nach oben."
+   ],
+   "parts": "2780-0:8 32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the controller. Keep the leads above the track returns.",
+    "Sett på klossen. Hold kablene over beltenes øvre løp.",
+    "Установите блок. Держите кабели выше верхних ветвей гусениц.",
+    "Setze den Stein auf. Führe die Kabel über den oberen Kettenläufen."
+   ],
+   "parts": "95646-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Extend both lower beams with 9L rails. Overlap three holes and pin the outer two.",
+    "Forleng med to 9L-bjelker. Overlapp tre hull og fest de to ytterste.",
+    "Удлините обе балки рейками 9L. Перекройте три отверстия и закрепите крайние два.",
+    "Verlängere beide Balken mit 9L-Trägern. Überlappe drei Löcher und verbinde die äußeren zwei."
+   ],
+   "parts": "2780-0:4 40490-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pin the steering beam under both eyes. Hold the blocks outside the rails with the cross holes at hole 7. Leave the cross holes open.",
+    "Fest styrebjelken under begge øynene. Hold klossene utenfor bjelkene med krysshullene ved hull 7. La krysshullene stå åpne.",
+    "Закрепите рулевую балку под двумя проушинами. Удерживайте блоки снаружи реек крестовыми отверстиями у отверстий 7. Оставьте их открытыми.",
+    "Stecke den Lenkträger unter beide Ösen. Halte die Blöcke außen mit den Kreuzlöchern an Loch 7 der Schienen. Lasse die Kreuzlöcher frei."
+   ],
+   "parts": "6536-71:2 2780-0:2 32524-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Place the 5L shaft between the pins. Point both offset holes forward. Retain the blocks with a bush.",
+    "Sett 5L-akselen mellom pinnene. Vend begge rundhull frem. Lås klossene med en bøssing.",
+    "Поставьте ось 5L между штифтами. Направьте отверстия вперёд. Зафиксируйте блоки втулкой.",
+    "Setze die 5L-Achse zwischen die Stifte. Richte beide Rundlöcher nach vorn. Sichere die Blöcke mit einer Buchse."
+   ],
+   "parts": "32073-71:1 6536-71:2 3713-71:1 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the motor. Press one 3L axle through each block and rail into the motor at hole 7. Insert red stop pins from outside at hole 9.",
+    "Sett på motoren. Press en 3L-aksel gjennom hver kloss og bjelke inn i motoren ved hull 7. Sett inn røde stoppepinner utenfra i hull 9.",
+    "Установите мотор. В отверстиях 7 вставьте оси 3L через каждый блок и рейку в мотор. В отверстия 9 вставьте красные штифты упорами наружу.",
+    "Setze den Motor auf. Schiebe bei Loch 7 je eine 3L-Achse durch Block und Schiene in den Motor. Setze rote Anschlagstifte von außen in Loch 9."
+   ],
+   "parts": "99455-15:1 4519-71:2 32054-4:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Centre both 10L bars. Add two bushes on every side of each block.",
+    "Sentrer to 10L-aksler. Sett to bøssinger på hver side av hver kloss.",
+    "Отцентрируйте оси 10L. Наденьте по две втулки с обеих сторон каждого блока.",
+    "Zentriere beide 10L-Achsen. Stecke je zwei Buchsen auf jede Seite der Blöcke."
+   ],
+   "parts": "3737-0:2 3713-71:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hang each 7L leg from its top two holes. Secure the ends with bushes.",
+    "Heng hvert 7L-bein i de to øverste hullene. Lås med bøssinger.",
+    "Подвесьте стойки 7L за верхние два отверстия. Закрепите втулками.",
+    "Hänge jedes 7L-Bein an den oberen beiden Löchern ein. Sichere die Enden mit Buchsen."
+   ],
+   "parts": "32524-71:2 3713-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Left ski · Centre two skid rails around the leg. Join at hole 4 with a smooth pin. Pin the red nose across holes 5 and 7. Leave the pivot free.",
+    "Venstre ski · Legg to meier rundt beinet. Fest i hull 4 med en glatt pinne. Fest den røde tuppen ved hull 5 og 7. La skien vippe fritt.",
+    "Левая лыжа · Поставьте полозья вокруг стойки. Соедините гладким штифтом в отверстии 4. Закрепите красный носок через отверстия 5 и 7. Оставьте лыже свободный ход.",
+    "Linker Ski · Lege zwei Kufen um das Bein. Verbinde sie in Loch 4 mit einem glatten Stift. Befestige die rote Spitze an Loch 5 und 7. Die Kufe bleibt kippbar."
+   ],
+   "parts": "32524-71:2 32556-19:1 32523-4:1 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Right ski · Centre two skid rails around the leg. Join at hole 4 with a smooth pin. Pin the red nose across holes 5 and 7. Leave the pivot free.",
+    "Høyre ski · Legg to meier rundt beinet. Fest i hull 4 med en glatt pinne. Fest den røde tuppen ved hull 5 og 7. La skien vippe fritt.",
+    "Правая лыжа · Поставьте полозья вокруг стойки. Соедините гладким штифтом в отверстии 4. Закрепите красный носок через отверстия 5 и 7. Оставьте лыже свободный ход.",
+    "Rechter Ski · Lege zwei Kufen um das Bein. Verbinde sie in Loch 4 mit einem glatten Stift. Befestige die rote Spitze an Loch 5 und 7. Die Kufe bleibt kippbar."
+   ],
+   "parts": "32524-71:2 32556-19:1 32523-4:1 6558-1:2",
+   "detail": true
+  }
+ ]
+}

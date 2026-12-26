@@ -328,3 +328,36 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 @media(max-height:29.99rem){.stepBar{position:relative}}
+
+/* How sure we are: a colour, a shape and words, so the colour is never alone. */
+.mark{display:inline-flex;align-items:center;gap:.4rem;font-size:.9rem;font-weight:600;color:#273653}
+.mark::before{flex:none;display:grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:50%;
+  font:700 .85rem/1 "Segoe UI",Roboto,sans-serif;color:white}
+.mark[data-colour=green]::before{content:'✓';background:#1c7f55}
+.mark[data-colour=yellow]::before{content:'~';background:#f3c02c;color:#33270a}
+.mark[data-colour=red]::before{content:'?';background:#c43a31}
+#cards .mark{margin-top:auto}
+#cards .mark+.chip{margin-top:0}
+#sure{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin:.6rem 0;padding:.55rem .8rem;
+  background:white;border:1px solid #d9dfee;border-radius:.85rem}
+#sure p{flex:1 1 22rem;margin:0}
+#sure .mark{margin-right:.3rem;vertical-align:middle}
+#report{width:min(94vw,30rem);max-height:95dvh;border:0;border-radius:1rem;padding:1rem;color:#192846}
+#report::backdrop{background:#0f1938b8}
+#report h2{flex:1;margin:0;font-size:1.2rem;line-height:1.25}
+#closeReport{font-size:1.35rem;line-height:1}
+#report label{display:flex;align-items:center;gap:.6rem;min-height:2.75rem}
+#reportStep{margin-top:.6rem}
+#reportTicks{margin:.4rem 0}
+#reportTicks input{flex:none;width:1.3rem;height:1.3rem}
+#reportHelp{margin:.4rem 0 .9rem;color:#475874;font-size:.94rem}
+#reportOpen{display:inline-block;text-decoration:none;background:#8be6cf;color:#103a33}
+#reportOpen:hover{background:#b3ffed}
+/* While building, the drawing matters more than our explanation. */
+@media(max-width:700px){
+  .stepping #why{display:none}
+  .stepping #sure{padding:.4rem .6rem;gap:.35rem .6rem}
+  .stepping #sure p{flex:0 1 auto}
+  .stepping #sure .bar{margin:0;gap:.35rem;flex:1 1 auto}
+  .stepping #sure button{padding:.3rem .55rem;font-size:.9rem;min-height:2.75rem}
+}
