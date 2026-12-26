@@ -2,15 +2,29 @@
   {
     "page": 2,
     "eye": [
-      0.94,
-      -0.24,
+      0.8,
+      0.7,
       1
     ],
     "text": [
-      "Join each motor to the EV3 with a white L beam between them. Point the hubs outwards and the sockets up.",
-      "Fest hver motor til EV3-klossen med en hvit L-bjelke imellom. La navene vende utover og kontaktene opp.",
-      "Соедините каждый мотор с блоком EV3 через белую угловую балку. Ступицы смотрят наружу, разъёмы вверх.",
-      "Verbinde jeden Motor über einen weißen L-Träger mit dem EV3-Stein. Die Naben zeigen nach außen und die Buchsen nach oben."
+      "Face the numbered ports forward. On each side press the short ends of two long blue pins into the top and bottom holes. Slide a white L over them, long arm forward, short arm down. Insert the axle pin between them, cross out.",
+      "Vend tallportene frem. På hver side setter du de korte endene på to lange blå pinner i øverste og nederste hull. Skyv en hvit L over pinnene med lang arm frem og kort arm ned. Sett akselpinnen mellom dem med krysset ut.",
+      "Поверните блок цифровыми портами вперёд. С каждой стороны вставьте два длинных синих штифта короткими концами в верхнее и нижнее отверстия. Наденьте белый уголок длинной стороной вперёд, короткой вниз. Вставьте между ними штифт крестовиной наружу.",
+      "Zahlenanschlüsse nach vorn. Stecke auf jeder Seite die kurzen Enden zweier langer blauer Stifte oben und unten in den Stein. Schiebe den weißen Winkel darüber, langer Arm nach vorn, kurzer nach unten. Setze den Achsstift dazwischen, Kreuz nach außen."
+    ]
+  },
+  {
+    "page": 2,
+    "eye": [
+      -0.9,
+      -0.6,
+      1
+    ],
+    "text": [
+      "Press a motor onto each set of three pins. The centre cross fits its keyed hole. Keep the red hubs outside and the cable sockets up.",
+      "Trykk en motor på hvert sett med tre pinner. Krysset i midten passer i korshullet. La de røde navene vende ut og kontaktene opp.",
+      "Установите каждый мотор на три штифта. Совместите средний штифт с крестовым отверстием. Красные ступицы смотрят наружу, разъёмы вверх.",
+      "Drücke jeden Motor auf seine drei Stifte. Das mittlere Kreuz passt in das Kreuzloch. Die roten Naben zeigen nach außen und die Buchsen nach oben."
     ]
   },
   {
@@ -30,16 +44,92 @@
   {
     "page": 4,
     "eye": [
-      -1,
-      0.65,
-      0.55
+      1,
+      -0.28,
+      0.38
+    ],
+    "first": 4,
+    "text": [
+      "Fit the tyre to the rim. Insert the black 6L axle flush with the outer edge. On the inner face put four black pins in the side holes. Leave top and bottom free.",
+      "Sett dekket på felgen. Før den svarte 6L-akselen inn til ytterkanten. Sett fire svarte pinner i sidehullene på innsiden. La øverste og nederste hull stå tomme.",
+      "Установите шину на диск. Вставьте чёрную ось 6L вровень с внешним краем. Изнутри вставьте четыре чёрных штифта по бокам. Оставьте верхнее и нижнее отверстия свободными.",
+      "Ziehe den Reifen auf die Felge. Schiebe die schwarze 6L-Achse bis zum Außenrand ein. Stecke innen vier schwarze Stifte in die Seitenlöcher. Lasse oben und unten je ein Loch frei."
+    ]
+  },
+  {
+    "page": 4,
+    "eye": [
+      1,
+      -0.28,
+      0.38
     ],
     "text": [
-      "Insert the 6L axle in each wheel. Use four black pins to hold the disc and two long blue pins to lock it to the motor hub. Check the inset for the hole pattern.",
-      "Sett en 6L-aksel i hvert hjul. Fest skiven med fire svarte pinner og lås den til motornavet med to lange blå pinner. Se hullmønsteret i detaljbildet.",
-      "Вставьте в каждое колесо ось 6L. Закрепите диск четырьмя чёрными штифтами и соедините его со ступицей двумя длинными синими. Сверьте отверстия с рисунком.",
-      "Setze eine 6L-Achse in jedes Rad. Befestige die Scheibe mit vier schwarzen Stiften und verbinde sie mit zwei langen blauen Stiften mit der Nabe. Prüfe die Löcher im Detailbild."
+      "Press a grey disc onto the axle and its four pins. Seat the centre against the rim boss. The four pin tips should be flush with the face towards the motor.",
+      "Trykk en grå skive på akselen og de fire pinnene til midten treffer felgnavet. Pinnespissene skal ligge plant med skiven på motorsiden.",
+      "Наденьте серый диск на ось и четыре штифта до упора в выступ обода. Концы штифтов должны быть заподлицо с диском со стороны мотора.",
+      "Drücke eine graue Scheibe über die Achse und vier Stifte bis zur Felgennabe. Die Stiftenden schließen auf der Motorseite bündig mit der Scheibe ab."
+    ],
+    "first": 4
+  },
+  {
+    "page": 4,
+    "eye": [
+      1,
+      -0.28,
+      0.38
+    ],
+    "text": [
+      "Insert the long ends of the two blue pins through the free holes in the disc and rim. Align both short ends and the axle with the red motor hub and press the wheel on.",
+      "Før de lange endene av de to blå pinnene gjennom de ledige hullene i skiven og felgen. Rett de korte endene og akselen mot det røde motornavet og trykk hjulet på.",
+      "Вставьте синие штифты длинными концами в свободные отверстия диска и обода. Совместите короткие концы и ось с красной ступицей мотора. Установите колесо.",
+      "Stecke die langen Enden der beiden blauen Stifte durch die freien Löcher in Scheibe und Felge. Richte die kurzen Enden und die Achse an der roten Motornabe aus und drücke das Rad auf."
+    ],
+    "first": 4
+  },
+  {
+    "page": 4,
+    "eye": [
+      -1,
+      -0.28,
+      -0.38
+    ],
+    "first": 7,
+    "text": [
+      "Mirror the wheel. Fit the tyre to the rim. Insert the black 6L axle flush with the outer edge. On the inner face put four black pins in the side holes. Leave top and bottom free.",
+      "Speilvend det andre hjulet. Sett dekket på felgen. Før den svarte 6L-akselen inn til ytterkanten. Sett fire svarte pinner i sidehullene på innsiden. La øverste og nederste hull stå tomme.",
+      "Повторите зеркально. Установите шину на диск. Вставьте чёрную ось 6L вровень с внешним краем. Изнутри вставьте четыре чёрных штифта по бокам. Оставьте верхнее и нижнее отверстия свободными.",
+      "Baue das zweite Rad spiegelbildlich. Ziehe den Reifen auf die Felge. Schiebe die schwarze 6L-Achse bis zum Außenrand ein. Stecke innen vier schwarze Stifte in die Seitenlöcher. Lasse oben und unten je ein Loch frei."
     ]
+  },
+  {
+    "page": 4,
+    "eye": [
+      -1,
+      -0.28,
+      -0.38
+    ],
+    "text": [
+      "Press a grey disc onto the axle and its four pins. Seat the centre against the rim boss. The four pin tips should be flush with the face towards the motor.",
+      "Trykk en grå skive på akselen og de fire pinnene til midten treffer felgnavet. Pinnespissene skal ligge plant med skiven på motorsiden.",
+      "Наденьте серый диск на ось и четыре штифта до упора в выступ обода. Концы штифтов должны быть заподлицо с диском со стороны мотора.",
+      "Drücke eine graue Scheibe über die Achse und vier Stifte bis zur Felgennabe. Die Stiftenden schließen auf der Motorseite bündig mit der Scheibe ab."
+    ],
+    "first": 7
+  },
+  {
+    "page": 4,
+    "eye": [
+      -1,
+      -0.28,
+      -0.38
+    ],
+    "text": [
+      "Insert the long ends of the two blue pins through the free holes in the disc and rim. Align both short ends and the axle with the red motor hub and press the wheel on.",
+      "Før de lange endene av de to blå pinnene gjennom de ledige hullene i skiven og felgen. Rett de korte endene og akselen mot det røde motornavet og trykk hjulet på.",
+      "Вставьте синие штифты длинными концами в свободные отверстия диска и обода. Совместите короткие концы и ось с красной ступицей мотора. Установите колесо.",
+      "Stecke die langen Enden der beiden blauen Stifte durch die freien Löcher in Scheibe und Felge. Richte die kurzen Enden und die Achse an der roten Motornabe aus und drücke das Rad auf."
+    ],
+    "first": 7
   },
   {
     "page": 5,
@@ -49,10 +139,10 @@
       -1
     ],
     "text": [
-      "Turn the base over. Pin the red beam to the rear. Centre the yellow roller on the 5L axle with a half bush on each side.",
-      "Snu understellet. Fest den røde bjelken bak. Sentrer den gule rullen på 5L-akselen med en halvbøssing på hver side.",
-      "Переверните основание. Закрепите красную балку сзади. Установите жёлтый ролик посередине оси 5L с полувтулкой с каждой стороны.",
-      "Drehe das Fahrgestell um. Befestige den roten Träger hinten. Zentriere die gelbe Rolle mit je einer Halbbuchse pro Seite auf der 5L-Achse."
+      "Turn the base over. Pin the red beam to the rear. Centre the yellow roller on the 5L axle with a half bush on each side. The matching yellow rim is inferred.",
+      "Snu understellet. Fest den røde bjelken bak. Sentrer den gule rullen på 5L-akselen med en halvbøssing på hver side. Valget av gul felg bygger på en antakelse.",
+      "Переверните основание. Закрепите красную балку сзади. Установите жёлтый ролик посередине оси 5L с полувтулкой с каждой стороны. Подходящий жёлтый обод выбран предположительно.",
+      "Drehe das Fahrgestell um. Befestige den roten Träger hinten. Zentriere die gelbe Rolle mit je einer Halbbuchse pro Seite auf der 5L-Achse. Die Wahl der passenden gelben Felge beruht auf einer Annahme."
     ]
   },
   {
@@ -63,38 +153,66 @@
       1
     ],
     "text": [
-      "Put four short pins below the numbered ports. Add one black and one long blue pin on each side.",
-      "Sett fire korte pinner under de nummererte portene. Sett en svart og en lang blå pinne på hver side.",
-      "Вставьте четыре коротких штифта под пронумерованными портами. По бокам добавьте по одному чёрному и одному длинному синему штифту.",
-      "Setze vier kurze Stifte unter die nummerierten Anschlüsse. Ergänze auf jeder Seite einen schwarzen und einen langen blauen Stift."
+      "Below the numbered ports insert the four short pins in the outer two holes on each side. On each white rail put a black pin next to the motor, then a blue pin short end first. Leave one front hole free as on page 7.",
+      "Sett fire korte pinner i de to ytterste hullene på hver side under tallportene. På hver hvit skinne setter du en svart pinne nærmest motoren og en blå med kort ende inn. La ett hull foran stå tomt som på side 7.",
+      "Установите четыре коротких штифта в две крайние пары отверстий под цифровыми портами. В каждую белую балку вставьте чёрный штифт рядом с мотором, затем синий коротким концом внутрь. Оставьте одно отверстие спереди, как на с. 7.",
+      "Stecke vier kurze Stifte in die äußeren Lochpaare unter den Zahlenanschlüssen. Setze in jede weiße Schiene neben den Motor einen schwarzen Stift und dann einen blauen mit dem kurzen Ende voran. Lasse vorn ein Loch frei wie auf Seite 7."
     ]
   },
   {
     "page": 7,
     "eye": [
-      -1,
-      0.62,
-      0.89
+      0.8,
+      -0.2,
+      1
     ],
     "text": [
-      "Fit the lower white brackets and the red side supports as mirror pairs. Leave room for the sensors.",
-      "Monter de hvite festene under og de røde sidestøttene parvis og speilvendt. La det være plass til sensorene.",
-      "Установите симметрично белые нижние кронштейны и красные боковые опоры. Оставьте место для датчиков.",
-      "Montiere die unteren weißen Winkel und die roten Seitenstützen spiegelbildlich. Lass Platz für die Sensoren."
+      "Press each red short arm over the side pins, long arm pointing down. Skip one hole below the blue pin. Put a black pin in the next hole, pointing out.",
+      "Trykk den korte røde armen over sidepinnene med den lange armen ned. Hopp over ett hull under den blå pinnen. Sett en svart pinne i neste hull med spissen ut.",
+      "Наденьте короткую сторону красного уголка на боковые штифты длинной стороной вниз. Пропустите одно отверстие под синим штифтом. В следующее вставьте чёрный штифт наружу.",
+      "Drücke den kurzen roten Arm auf die seitlichen Stifte. Der lange Arm zeigt nach unten. Lasse ein Loch unter dem blauen Stift frei. Setze den schwarzen Stift im nächsten Loch nach außen ein."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      -0.5,
+      1,
+      1
+    ],
+    "text": [
+      "Turn the base over. Attach each white L by its two inner holes to the pins below the numbered ports. The long arms point forward along the outer edges.",
+      "Snu basen. Fest de hvite vinklene i de to innerste hullene på pinnene under tallportene. De lange armene peker frem langs ytterkantene.",
+      "Переверните основу. Наденьте белые уголки двумя внутренними отверстиями на штифты под цифровыми портами. Длинные стороны идут вперёд по краям.",
+      "Drehe die Basis um. Stecke die beiden inneren Löcher jedes weißen Winkels auf die Stifte unter den Zahlenanschlüssen. Die langen Arme zeigen außen nach vorn."
     ]
   },
   {
     "page": 8,
     "eye": [
-      0.68,
+      0.35,
+      1,
+      0.4
+    ],
+    "text": [
+      "With the underside up, drop a grey 4L stop axle into the second hole from each tip. Leave the first hole free. Hold the stops in their recesses as you turn the base upright.",
+      "Med undersiden opp setter du en grå 4L-aksel med stopp i det andre hullet fra hver spiss. La det første hullet stå tomt. Hold stoppene i fordypningene og snu basen tilbake.",
+      "Снизу вставьте серые оси 4L с упором во вторые отверстия от концов. Оставьте первые пустыми. Придерживая упоры в углублениях, переверните основу обратно.",
+      "Stecke von unten je eine graue 4L-Achse mit Anschlag ins zweite Loch von der Spitze aus. Lasse das erste frei. Halte die Anschläge in den Vertiefungen und drehe die Basis wieder um."
+    ]
+  },
+  {
+    "page": 8,
+    "eye": [
       -0.45,
+      -0.65,
       1
     ],
     "text": [
-      "Point both colour sensors down. Fit the separate SumoEyes board across the lower arms and connect it to port 2. Its outline is estimated. Verify the mounting holes in the photo.",
-      "Vend begge fargesensorene ned. Legg det separate SumoEyes-kortet over de nedre armene og koble det til port 2. Formen er anslått. Sjekk festehullene på bildet.",
-      "Направьте оба датчика цвета вниз. Установите отдельную плату SumoEyes на нижние опоры и подключите её к порту 2. Контур приблизительный. Сверьте крепёжные отверстия с фото.",
-      "Richte beide Farbsensoren nach unten. Montiere die separate SumoEyes-Platine quer über den unteren Armen und verbinde sie mit Anschluss 2. Die Form ist geschätzt. Prüfe die Befestigungslöcher am Foto."
+      "Connect the short lead to the separate NXTSumoEyes-v2 and port 2 first. Slide the module over both axles, eyes forward. Its shape is approximate. Fit two colour sensors to the red arms, lenses down, sockets out.",
+      "Koble først den korte kabelen til den separate NXTSumoEyes-v2 og port 2. Skyv modulen på akslene med øynene frem. Formen er anslått. Fest to fargesensorer på de røde armene med linsene ned og kontaktene ut.",
+      "Сначала подключите отдельный NXTSumoEyes-v2 коротким кабелем к порту 2. Наденьте модуль на обе оси глазами вперёд. Форма условна. Закрепите на красных рычагах два датчика цвета линзами вниз, разъёмами наружу.",
+      "Verbinde zuerst den separaten NXTSumoEyes-v2 mit dem kurzen Kabel mit Port 2. Schiebe das Modul mit den Augen nach vorn über beide Achsen. Die Form ist geschätzt. Setze zwei Farbsensoren mit Linsen nach unten und Buchsen nach außen auf die roten Arme."
     ]
   },
   {
@@ -119,24 +237,38 @@
       1
     ],
     "text": [
-      "Join the two grey angles with the white front bar. Fit the catcher below the sensors and check that both lenses are clear.",
-      "Koble de to grå vinklene med den hvite frontbjelken. Fest fangeren under sensorene og sjekk at begge linsene er frie.",
-      "Соедините два серых уголка белой поперечиной. Закрепите захват под датчиками. Обе линзы должны оставаться открытыми.",
-      "Verbinde die beiden grauen Winkel mit der weißen Frontstrebe. Montiere den Fänger unter den Sensoren und prüfe, ob beide Linsen frei sind."
+      "Put the white 15L bar above the grey elbows. Use holes 2, 4, 12 and 14, counted from one end. This variant puts the arms beneath the white tips. Join the pins and check the bar clears both sensors.",
+      "Legg den hvite 15L-bjelken over de grå vinklene. Bruk hull 2, 4, 12 og 14 fra én ende. I denne varianten ligger armene under de hvite spissene. Fest pinnene og sjekk at bjelken går klar av begge sensorene.",
+      "Положите белую балку 15L на серые уголки. Используйте отверстия 2, 4, 12 и 14 от одного конца. В этом варианте уголки находятся под концами белых опор. Соедините штифты. Проверьте зазор у обоих датчиков.",
+      "Lege den weißen 15L-Balken auf die grauen Winkel. Nutze die Löcher 2, 4, 12 und 14 von einem Ende aus. So liegen die Arme unter den weißen Spitzen. Verbinde die Stifte und prüfe den Abstand zu beiden Sensoren."
     ]
   },
   {
     "page": 11,
     "eye": [
-      0.76,
-      -0.56,
+      0.25,
+      -0.85,
       -1
     ],
     "text": [
-      "Fit the rear cable guides. Route each motor lead away from the wheels to ports A and D as shown in the original photo.",
-      "Fest kabelføringene bak. Før motorkablene unna hjulene til port A og D som på originalbildet.",
-      "Установите задние направляющие. Проведите провода моторов подальше от колёс к портам A и D, как на фото.",
-      "Setze die hinteren Kabelführungen ein. Führe die Motorkabel wie im Originalfoto abseits der Räder zu A und D."
+      "Connect each motor lead and lay it flat between the posts. From the gap between motors, slide a blue pin long end first through the inner post. Stop at the collar. Leave the short end visible. Route the leads to A and D.",
+      "Koble til motorkablene og legg dem flatt mellom stolpene. Fra åpningen mellom motorene skyver du en blå pinne med lang ende først gjennom den innerste stolpen. Stopp ved kragen. La den korte enden stikke ut. Før kablene til A og D.",
+      "Подключите провода моторов и уложите их плоско между стойками. Из промежутка между моторами вставьте синий штифт длинным концом во внутреннюю стойку до буртика. Короткий конец остаётся на виду. Подведите провода к A и D.",
+      "Schließe die Motorkabel an und lege sie flach zwischen die Pfosten. Schiebe je einen blauen Stift vom Zwischenraum der Motoren aus mit dem langen Ende durch den inneren Pfosten bis zum Bund. Das kurze Ende bleibt sichtbar. Führe die Kabel zu A und D."
+    ]
+  },
+  {
+    "page": 11,
+    "eye": [
+      0,
+      -0.26,
+      -1
+    ],
+    "text": [
+      "Press the short ends of two blue pins into the top and bottom side holes. Lay the lead between them. Fit a red 3L beam flush with the pin tips. Leave a one-stud gap for the cable. Repeat on the other side, clear of the tyres.",
+      "Trykk de korte endene av to blå pinner inn i øvre og nedre sidehull. Legg kabelen mellom dem. Fest en rød 3L-bjelke i flukt med pinnespissene. La én knott stå fri til kabelen. Gjenta på den andre siden, klar av dekkene.",
+      "Вставьте два синих штифта короткими концами в верхнее и нижнее боковые отверстия. Уложите провод между ними. Наденьте красную балку 3L вровень с концами штифтов. Оставьте зазор в один модуль для провода. Повторите с другой стороны, вдали от шин.",
+      "Stecke die kurzen Enden zweier blauer Stifte in das obere und untere Seitenloch. Lege das Kabel dazwischen. Setze den roten 3L-Balken bündig auf die Stiftenden. Lasse eine Noppe Platz für das Kabel. Wiederhole dies auf der anderen Seite mit Abstand zum Reifen."
     ]
   }
 ]

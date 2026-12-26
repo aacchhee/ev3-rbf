@@ -78,7 +78,8 @@ def document(key):
         skip = sum(len(parts) for _, parts in groups[:first-1])
         previous = sum(len(parts) for _, parts in groups[first-1:mount-1])
         jobs.append([f"{key}/{file}", eye, rows[skip:], previous, 850])
-    lines += [f"© 2020 EV3Lessons.com · {by}. Brick Studio · LDraw reconstruction and new instructions · "
+    owner = "© GEARS Inc." if key == "simple-sugo" else "© 2020 EV3Lessons.com"
+    lines += [f"{owner} · {by}. Brick Studio · LDraw reconstruction and new instructions · "
               f"[CC BY-NC-SA 4.0]({LICENCE}) · [Parts library](https://library.ldraw.org/)."]
     jobs.append([f"{key}/{stem}.png", final_eye, rows, 0, 1100])
     print(f"{key}: {len(groups)} stages, {len(rows)} placements", flush=True)

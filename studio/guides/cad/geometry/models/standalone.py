@@ -131,8 +131,10 @@ def make(key, scratch, render):
                  f'<h2>{labels(5)} · {len(rows)}</h2>', tray(counts),
                  f'<p><a href="{original}#page={page}">{labels(6)} · {page}</a></p>',
                  '</div></div></article>']
-    html += [f'<footer><a href="{original}">{escape(author)}</a> · © 2020 EV3Lessons.com ·',
-             f'Brick Studio · <a href="{LICENCE}">CC BY-NC-SA 4.0</a> ·',
+    owner = "© GEARS Inc." if key == "simple-sugo" else "© 2020 EV3Lessons.com"
+    credit = "Brick Studio redraw and new instructions" if key == "simple-sugo" else "Brick Studio"
+    html += [f'<footer><a href="{original}">{escape(author)}</a> · {owner} ·',
+             f'{credit} · <a href="{LICENCE}">CC BY-NC-SA 4.0</a> ·',
              '<a href="https://library.ldraw.org/">LDraw.org</a></footer>',
              '<script>const labels = ' + json.dumps(LABELS) + ';' + SCRIPT + '</script>', '```', '']
     qmd = folder / 'manual.qmd'

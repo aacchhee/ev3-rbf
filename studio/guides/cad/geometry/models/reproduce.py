@@ -14,7 +14,7 @@ COUNTS = {
     "droidbot-jr": (13, 150),
     "nxt-rov3r": (39, 150),
     "nxt-driving-base": (9, 73),
-    "simple-sugo": (10, 97),
+    "simple-sugo": (19, 96),
     "sambot": (13, 140),
     "im-possible-too": (16, 231),
     "cor3": (11, 174),

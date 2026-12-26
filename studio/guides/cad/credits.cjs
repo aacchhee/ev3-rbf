@@ -70,7 +70,9 @@ function fields(file){
   const page=name.match(/-p([1-9]\d*)$/)?.[1];
   const credit=loose?'Part '+name.split('_')[0]+' for David Luders EV3 guides':part?'Part '+name+' for the Enterprise and Discovery guides by '+brothers:'Original design by '+designs[id][0];
   return {
-    Copyright:'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
+    Copyright:id==='simple-sugo'
+      ? 'Original design (c) GEARS Inc., Phil Malone. Brick Studio redraw under CC BY-NC-SA 4.0.'
+      : 'Brick Studio redraw under CC BY-NC-SA 4.0. Original guides (c) 2020 EV3Lessons.com.',
     License:'https://creativecommons.org/licenses/by-nc-sa/4.0/',
     Source:page ? source.split('#')[0]+'#page='+page : source,
     Description:credit+'. Redrawn with parts from LDraw.org.'

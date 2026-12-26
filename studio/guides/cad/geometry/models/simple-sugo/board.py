@@ -9,7 +9,7 @@ def board():
         '0 Author: Brick Studio',
         '0 Geometry inferred from photographs by Phil Malone, GEARS.',
         '0 https://ev3lessons.com/RobotDesigns/instructions/EV3SuGo.pdf#page=8',
-        '0 https://creativecommons.org/licenses/by-nc-sa/4.0/',
+        '0 http://mindsensors.com/pdfs/SumoEyes-User-Guide.pdf',
         '0 BFC NOCERTIFY',
     ]
 
@@ -24,20 +24,26 @@ def board():
 
     # Two plates with holes eight pitches apart. Only the exterior is represented.
     for y in (-10, 7):
-        slab(-68,68,y,y+3,-18,18,16)
+        slab(-70,70,y,y+3,-20.5,20.5,16)
         for s in (-1, 1):
             def ring(index, level, outer):
-                a = index * pi / 16
+                # Trace every inside and outside corner of the keyed opening and outer plate.
+                from math import atan2
+                near = atan2(2.65,6.15)
+                corner = atan2(20.5,10)
+                angles = (0, near, pi/4, corner, pi/2-near, pi/2, pi/2+near, pi-corner, 3*pi/4, pi-near)
+                a = (index//10) * pi + angles[index%10]
                 x, z = cos(a), sin(a)
-                r = min(12/max(abs(x),1e-6),18/max(abs(z),1e-6)) if outer else 7
+                r = min(10/max(abs(x),1e-6),20.5/max(abs(z),1e-6)) if outer else min(
+                    6.15/max(abs(x),abs(z)),2.65/max(min(abs(x),abs(z)),1e-6))
                 return (s*(80+x*r), level, z*r)
-            for i in range(32):
+            for i in range(20):
                 for h in (y, y+3):
                     quad(16, ring(i,h,True), ring(i+1,h,True), ring(i+1,h,False), ring(i,h,False))
                 for edge in (True, False):
                     quad(16, ring(i,y,edge), ring(i,y+3,edge), ring(i+1,y+3,edge), ring(i+1,y,edge))
     slab(-18,18,-7,7,-14,14,72)
-    slab(-15,15,10,31,-13,10,71)
+    slab(-15,15,10,52.5,-13,10,71)
     for x in (-46,0,46):
         slab(x-6,x+6,-6,6,7,18,72)
     return '\n'.join(lines)+'\n'
