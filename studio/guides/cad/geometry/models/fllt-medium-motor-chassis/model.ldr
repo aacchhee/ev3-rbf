@@ -1,0 +1,401 @@
+0 Medium Motor Chassis
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Original design by Sam Last / FLL Tutorials | https://flltutorials.com/en/robotgame/building/2018/06/06/Medium-Motor-Chassis.html
+0 // Adapted placements and sequence: CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+0 // Source Brick refIDs per step below. See SOURCES.md and credits.json.
+0 // Left drive | source refs 0 9 11 10 1 20 19 30 18
+0 // Left and right are as you face the upright EV3 display. The bumper is at the opposite end. Label seven leads by device. Connect the left drive motor. Point its hub down. Fit two axle pins, the black joint and the 3L axle. Slip the 13L beam into the fork. Add the four-pin block and a long pin from inside, then the red 5L beam.
+1 4 -30 -50 -50 0.707107 -0.707107 0 0 0 -1 0.707107 0.707107 0 99543.dat
+1 15 -30 -50 -50 0 -1 0 0 0 -1 1 0 0 99535c01.dat
+1 1 -30 -50 -70 0 1 0 1 0 0 0 0 -1 43093.dat
+1 1 -30 -50 -30 0 1 0 1 0 0 0 0 -1 43093.dat
+1 0 -30 -50 -50 -1 0 0 0 -1 0 0 0 1 87408.dat
+1 71 -30 -40 -50 0 0.707107 0.707107 -1 0 0 0 -0.707107 0.707107 4519.dat
+1 0 -70 -80 -50 1 0 0 0 0 1 0 -1 0 41239.dat
+1 71 -70 -40 -30 1 0 0 0 1 0 0 0 1 48989.dat
+1 1 -70 -80 -30 0 0 -1 0 -1 0 -1 0 0 6558.dat
+1 4 -70 -60 -10 1 0 0 0 0 -1 0 1 0 32316.dat
+0 STEP
+0 // Left fork | source refs 195 198 193 196 194 197
+0 // Push two long pins through the lower end of the 13L beam from inside. Slide a red block over their short ends and a dark grey block over the long ends. Fit two axle pins from the bumper side.
+1 1 -70 20 -50 0 0 -1 0 -1 0 -1 0 0 6558.dat
+1 1 -70 0 -50 0 0 -1 0 -1 0 -1 0 0 6558.dat
+1 72 -70 20 -70 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 4 -70 20 -30 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 1 -80 40 -70 1 0 0 0 0 -1 0 1 0 43093.dat
+1 1 -80 40 -30 1 0 0 0 0 -1 0 1 0 43093.dat
+0 STEP
+0 // Right drive | source refs 7 4 5 3 24 21 22 275 23
+0 // Build the right drive separately. Plug it in and repeat step 1 in mirror image. On both motors, keep the collar of the long blue pin between the inner fork and the red 5L beam. Leave the gear off.
+1 15 -30 -50 70 0 -1 0 0 0 -1 1 0 0 99535c01.dat
+1 4 -30 -50 70 0.707107 -0.707107 0 0 0 -1 0.707107 0.707107 0 99543.dat
+1 1 -30 -50 50 0 0 1 1 0 0 0 1 0 43093.dat
+1 1 -30 -50 90 0 0 1 1 0 0 0 1 0 43093.dat
+1 0 -30 -50 70 -1 0 0 0 -1 0 0 0 1 87408.dat
+1 71 -30 -40 70 0 0.707107 0.707107 -1 0 0 0 -0.707107 0.707107 4519.dat
+1 0 -70 -80 70 1 0 0 0 0 1 0 -1 0 41239.dat
+1 71 -70 -40 50 1 0 0 0 1 0 0 0 1 48989.dat
+1 1 -70 -80 50 0 0 1 0 -1 0 1 0 0 6558.dat
+1 4 -70 -60 30 1 0 0 0 0 -1 0 1 0 32316.dat
+0 STEP
+0 // Right fork | source refs 223 226 222 225 221 224
+0 // Repeat step 2 on the right. Both lower blocks are dark grey on this side. Bring the two motors together, outputs down, with the red 5L beams facing each other. Hold the pair for the next step.
+1 1 -70 0 70 0 0 1 0 -1 0 1 0 0 6558.dat
+1 1 -70 20 70 0 0 1 0 -1 0 1 0 0 6558.dat
+1 72 -70 20 50 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 72 -70 20 90 1 0 0 0 -1 0 0 0 -1 42003.dat
+1 1 -80 40 50 1 0 0 0 0 -1 0 1 0 43093.dat
+1 1 -80 40 90 1 0 0 0 0 -1 0 1 0 43093.dat
+0 STEP
+0 // Cross shaft | source refs 8 6
+0 // Hold the grey bush between the two red beams. Thread the 9L axle through both motor forks and the bush. Centre it.
+1 71 -70 -100 10 0 1 0 -1 0 0 0 0 1 6590.dat
+1 71 -70 -100 10 0 0 1 0 1 0 -1 0 0 60485.dat
+0 STEP
+0 // Drive ties | source refs 100 101 272 274 95 273 94 96 97 2 25
+0 // From below, insert four short pins and add both red 9L ties. Press two long pins up into the tie nearest the display before fitting the black 5L beam. Only now add both 12-tooth double bevel gears.
+1 0 -10 -50 70 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -10 -50 -50 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -50 -50 70 0 1 0 1 0 0 0 0 -1 2780.dat
+1 0 -50 -50 -50 0 1 0 1 0 0 0 0 -1 2780.dat
+1 4 -10 -40 10 -1 0 0 0 -1 0 0 0 1 40490.dat
+1 4 -50 -40 10 -1 0 0 0 -1 0 0 0 1 40490.dat
+1 1 -10 -20 30 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -10 -20 -10 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -10 -20 10 -1 0 0 0 -1 0 0 0 1 32316.dat
+1 0 -30 -20 -50 0.707107 0.707107 0 0 0 -1 -0.707107 0.707107 0 32270.dat
+1 0 -30 -20 70 0.707107 0.707107 0 0 0 -1 -0.707107 0.707107 0 32270.dat
+0 STEP
+0 // EV3 stops | source refs 93 99 92 98 91 90 102
+0 // Fit two grey cross blocks to the exposed blue pins. Insert the axle pins from the display side and press on the transverse 5L beam. Add its two short pins for the EV3.
+1 71 -10 0 50 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -10 0 10 -1 0 0 0 0 -1 0 -1 0 6536.dat
+1 1 0 0 50 -1 0 0 0 0 1 0 1 0 43093.dat
+1 1 0 0 10 -1 0 0 0 0 1 0 1 0 43093.dat
+1 4 10 0 10 0 -1 0 1 0 0 0 0 1 32316.dat
+1 0 20 0 30 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 20 0 -10 -1 0 0 0 1 0 0 0 -1 2780.dat
+0 STEP
+0 // Upper pair | source refs 12 15 26 251 17 14 16 13
+0 // Connect both upper motors and the gyro while loose. Point the outputs up. Set the motors over the two 13L beams. Insert the long pins from outside. Hold the gyro between two bushes and thread the second 9L axle.
+1 15 -110 -230 70 0 1 0 0 0 1 1 0 0 99455.dat
+1 15 -110 -230 -50 0 1 0 0 0 1 1 0 0 99455.dat
+1 1 -70 -200 -70 0 0 -1 0 1 0 1 0 0 6558.dat
+1 1 -70 -200 90 0 0 1 0 1 0 -1 0 0 6558.dat
+1 15 -70 -180 10 0 0 1 0 1 0 -1 0 0 99380.dat
+1 71 -70 -180 30 0 -1 0 1 0 0 0 0 1 6590.dat
+1 71 -70 -180 -10 0 -1 0 1 0 0 0 0 1 6590.dat
+1 71 -70 -180 10 0 0 1 0 1 0 -1 0 0 60485.dat
+0 STEP
+0 // Outputs | source refs 27 31 28 29 32 33 276 277 278 279
+0 // Insert a red 2L axle in each output. Stack a red pulley and then a yellow pulley on each axle. Plug two blue axle pins into each pair from above.
+1 4 -110 -230 70 0 0 -1 1 0 0 0 -1 0 32062.dat
+1 4 -110 -230 -50 0 0 -1 1 0 0 0 -1 0 32062.dat
+1 4 -110 -235 70 0 -1 0 0 0 -1 1 0 0 4185.dat
+1 14 -110 -245 70 0 -1 0 0 0 -1 1 0 0 4185.dat
+1 14 -110 -245 -50 0 -1 0 0 0 -1 1 0 0 4185.dat
+1 4 -110 -235 -50 0 -1 0 0 0 -1 1 0 0 4185.dat
+1 1 -130 -250 -50 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -90 -250 -50 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -130 -250 70 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -90 -250 70 0 1 0 -1 0 0 0 0 1 43093.dat
+0 STEP
+0 // EV3 cradle | source refs 106 254 63 105 253 255 64
+0 // On the bench, put one short pin at each end of both dark grey 13L rails. Check the gyro plug. Connect all seven leads to the loose EV3 using the ports for your program. Keep the two colour sensor ends free. Fit the rails behind the EV3 and slide the unit onto the two waiting pins from the display side.
+1 72 10 -120 70 0 1 0 0 0 1 1 0 0 41239.dat
+1 72 10 -120 -50 0 1 0 0 0 1 1 0 0 41239.dat
+1 0 20 0 70 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 20 -240 70 1 0 0 0 0 -1 0 1 0 2780.dat
+1 0 20 -240 -50 1 0 0 0 0 -1 0 1 0 2780.dat
+1 0 20 0 -50 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 15 110 -120 10 0 -1 0 0 0 -1 1 0 0 95646.dat
+0 STEP
+0 // Left rail | source refs 34 36 39 40 37 35 38
+0 // Build the left rail separately. Press the short ends of both long blue pins down into the lower red block until the collars rest on top. Lower the yellow 9L beam over the long ends using the first two holes at one end. Press the upper red block onto the tips. Fit both axle pins with their round ends facing inward. Keep the rail loose.
+1 4 -50 -120 -90 0 1 0 0 0 1 1 0 0 42003.dat
+1 1 -30 -140 -90 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 -50 -140 -90 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 14 30 -140 -90 0 0 -1 0 -1 0 -1 0 0 40490.dat
+1 4 -50 -160 -90 0 1 0 0 0 1 1 0 0 42003.dat
+1 1 -70 -120 -80 0 -1 0 0 0 1 -1 0 0 43093.dat
+1 1 -70 -160 -80 0 -1 0 0 0 1 -1 0 0 43093.dat
+0 STEP
+0 // Mount left | source refs 41 45 43 42 44 88 89 65
+0 // Use two short pins to attach the yellow 7L beam underneath. Fit the bent connector, then the red upright from the display end. Add two short pins and the other bent connector. Press the complete rail inward from the left.
+1 0 110 -130 -90 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 10 -130 -90 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 50 -120 -90 0 0 -1 0 1 0 1 0 0 32524.dat
+1 71 70 -100 -90 0 1 0 0 0 1 1 0 0 55615.dat
+1 4 90 -40 -90 0 1 0 0 0 -1 -1 0 0 32524.dat
+1 0 100 -40 -90 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 100 -80 -90 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 110 -40 -90 1 0 0 0 0 -1 0 1 0 55615.dat
+0 STEP
+0 // Right rail | source refs 263 258 261 257 259 260 262
+0 // Build the right rail separately. Press the short ends of both long blue pins down into the lower red block until the collars rest on top. Lower the yellow 9L beam over the long ends using the first two holes at one end. Press the upper red block onto the tips. Fit both axle pins with their round ends facing inward. Keep the rail loose.
+1 4 -50 -120 110 0 1 0 0 0 1 1 0 0 42003.dat
+1 1 -50 -140 110 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 1 -30 -140 110 0 0 1 -1 0 0 0 -1 0 6558.dat
+1 14 30 -140 110 0 0 -1 0 -1 0 -1 0 0 40490.dat
+1 4 -50 -160 110 0 1 0 0 0 1 1 0 0 42003.dat
+1 1 -70 -160 100 0 1 0 0 0 1 1 0 0 43093.dat
+1 1 -70 -120 100 0 1 0 0 0 1 1 0 0 43093.dat
+0 STEP
+0 // Mount right | source refs 256 264 61 60 59 62 250 67
+0 // Attach the yellow 7L beam with two short pins. Fit the bent connector and the red upright. Add two short pins and the second bent connector. Press the complete rail inward from the right.
+1 0 10 -130 110 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 90 -130 110 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 50 -120 110 0 0 -1 0 1 0 1 0 0 32524.dat
+1 71 70 -100 110 0 1 0 0 0 1 1 0 0 55615.dat
+1 4 90 -40 110 0 1 0 0 0 -1 -1 0 0 32524.dat
+1 0 100 -80 110 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 100 -40 110 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 110 -40 110 -1 0 0 0 0 -1 0 -1 0 55615.dat
+0 STEP
+0 // Elbows | source refs 252 107 82 84 83 85 86 87
+0 // Fit the two short pins in the upper motors. Slide the red elbows onto the projecting pins from outside. Add an axle pin and a short pin to each elbow before closing the top.
+1 0 -90 -220 -80 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 0 -90 -220 100 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 4 -30 -200 -90 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 4 -30 -200 110 0 0 -1 -1 0 0 0 1 0 32140.dat
+1 1 -30 -200 -100 0 -1 0 0 0 -1 1 0 0 43093.dat
+1 1 -30 -200 120 0 1 0 0 0 -1 -1 0 0 43093.dat
+1 0 -90 -200 -100 0 -1 0 0 0 -1 1 0 0 2780.dat
+1 0 -90 -200 120 0 -1 0 0 0 -1 1 0 0 2780.dat
+0 STEP
+0 // Bridge | source refs 103 104 72 79 81 80 74 76 78 77 73
+0 // Fit a short pin on the bumper side of each upper motor. Separately join each bent connector to a cross block with two axle pins. Slide the two units in from opposite sides. Press the 11L bridge on from the bumper end.
+1 0 -130 -220 100 0 0 -1 0 1 0 1 0 0 2780.dat
+1 0 -130 -220 -80 0 0 -1 0 1 0 1 0 0 2780.dat
+1 71 -150 -200 -90 0 0 1 -1 0 0 0 -1 0 55615.dat
+1 1 -150 -210 -90 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -110 -210 -90 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 -130 -220 -90 0 -1 0 1 0 0 0 0 1 32184.dat
+1 71 -150 -200 110 0 -1 0 -1 0 0 0 0 -1 55615.dat
+1 1 -150 -210 110 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -110 -210 110 0 1 0 -1 0 0 0 0 1 43093.dat
+1 4 -130 -220 110 0 -1 0 1 0 0 0 0 1 32184.dat
+1 14 -170 -200 10 0 1 0 -1 0 0 0 0 1 32525.dat
+0 STEP
+0 // Top rails | source refs 69 70 71 75
+0 // Seat both four-pin blocks on the EV3 from the sides. Fit each yellow 15L beam over its block and the exposed pins. Keep the upper pulley pins clear of the leads.
+1 71 90 -200 110 0 -1 0 -1 0 0 0 0 -1 48989.dat
+1 71 90 -200 -90 0 -1 0 -1 0 0 0 0 -1 48989.dat
+1 14 -30 -200 -110 0 0 -1 -1 0 0 0 1 0 32278.dat
+1 14 -30 -200 130 0 0 -1 -1 0 0 0 1 0 32278.dat
+0 STEP
+0 // Sensors | source refs 183 185 186 187 188 189 190 191 192 184
+0 // Plug in both colour sensors before threading their 9L axle. Hold each sensor between two small cross blocks, windows down. Centre the triple block between the larger blocks. Slide the whole stack onto all four axle pins from the bumper end.
+1 71 -90 20 -70 0 0 -1 0 1 0 1 0 0 6536.dat
+1 71 -90 20 90 0 0 -1 0 1 0 1 0 0 6536.dat
+1 4 -110 20 -10 0 -1 0 0 0 -1 1 0 0 42003.dat
+1 4 -110 20 30 0 -1 0 0 0 -1 1 0 0 42003.dat
+1 15 -90 20 70 0 1 0 0 0 -1 -1 0 0 95650.dat
+1 15 -90 20 -50 0 1 0 0 0 -1 -1 0 0 95650.dat
+1 71 -90 20 50 0 0 -1 0 1 0 1 0 0 6536.dat
+1 71 -90 20 10 0 0 -1 0 -1 0 -1 0 0 63869.dat
+1 71 -90 20 -30 0 0 -1 0 1 0 1 0 0 6536.dat
+1 71 -90 20 10 0 0 1 0 1 0 -1 0 0 60485.dat
+0 STEP
+0 // Sensor brace | source refs 217 218 213 210 211 214 216 212 215 219 220
+0 // Fit two short pins and the 9L yellow beam from the bumper end. Add the two axle pins and two short pins before fitting the 2L beams. Insert the last two pins from below. Check all seven leads before the wheels and rollers go on.
+1 0 -80 -20 -30 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 -80 -20 50 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 14 -90 -20 10 0 1 0 -1 0 0 0 0 1 40490.dat
+1 0 -100 0 30 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 1 -100 -20 30 -1 0 0 0 0 1 0 1 0 43093.dat
+1 1 -100 -20 -10 -1 0 0 0 0 1 0 1 0 43093.dat
+1 0 -100 0 -10 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 -110 -20 30 0 1 0 0 0 1 1 0 0 60483.dat
+1 4 -110 -20 -10 0 1 0 0 0 1 1 0 0 60483.dat
+1 0 -130 30 30 0 -1 0 -1 0 0 0 0 -1 2780.dat
+1 0 -130 30 -10 0 -1 0 -1 0 0 0 0 -1 2780.dat
+0 STEP
+0 // Rear rails | source refs 66 68
+0 // Lift both yellow 3 × 5 elbows onto the rear bent connectors from below. Point the long arms toward the wheels.
+1 14 30 -20 -130 0 0 1 0 -1 0 1 0 0 32526.dat
+1 14 30 -20 150 0 0 1 0 1 0 -1 0 0 32526.dat
+0 STEP
+0 // Rear sockets | source refs 46 265 271 58 47 56 48 55 57 267 49 52
+0 // Insert four short pins from the display end, then attach the two red 5L uprights. Insert two more pins in each upright from the wheel side. Press the dark grey cross blocks onto them.
+1 0 100 0 -90 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 100 0 110 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 100 20 -90 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 100 20 110 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 4 110 40 -90 0 -1 0 0 0 -1 1 0 0 32316.dat
+1 4 110 40 110 0 -1 0 0 0 -1 1 0 0 32316.dat
+1 0 100 40 -90 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 100 40 110 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 100 60 110 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 0 100 60 -90 -1 0 0 0 1 0 0 0 -1 2780.dat
+1 72 90 60 110 0 0 1 0 -1 0 1 0 0 42003.dat
+1 72 90 60 -90 0 0 1 0 -1 0 1 0 0 42003.dat
+0 STEP
+0 // Rollers | source refs 266 268 269 270 51 53 54 50
+0 // Between the rear supports, align two bare rims, the centre bush and two more rims. Place one half bush outside each support. Slide the 12L axle through the row. Check the rims turn freely.
+1 0 90 80 -60 0 1 0 1 0 0 0 0 -1 55981.dat
+1 0 90 80 -20 0 -1 0 1 0 0 0 0 1 55981.dat
+1 0 90 80 80 0 -1 0 1 0 0 0 0 1 55981.dat
+1 0 90 80 40 0 1 0 1 0 0 0 0 -1 55981.dat
+1 14 90 80 125 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 90 80 -105 1 0 0 0 1 0 0 0 1 32123a.dat
+1 4 90 80 10 0 1 0 -1 0 0 0 0 1 6590.dat
+1 0 90 80 12 0 0 1 0 1 0 -1 0 0 3708.dat
+0 STEP
+0 // Left wheel | source refs 143 146 147 141 140 145 144 142
+0 // Build the left wheel. From below, hold the tan bevel gear, half bush and full bush in line. Stretch the tyre onto the rim. Hold a half bush against its inner face and lift both into place. Add the outer half bush and feed the 6L axle in from the left.
+1 19 -30 0 -33 1 0 0 0 -1 0 0 0 -1 6589.dat
+1 14 -30 0 -45 1 0 0 0 1 0 0 0 1 32123a.dat
+1 71 -30 0 -60 0 1 0 -1 0 0 0 0 1 6590.dat
+1 15 -30 0 -100 1 0 0 0 1 0 0 0 1 2903.dat
+1 0 -30 0 -100 1 0 0 0 1 0 0 0 1 2902.dat
+1 14 -30 0 -85 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 -30 0 -115 1 0 0 0 1 0 0 0 1 32123a.dat
+1 0 -30 0 -82 0 0 1 0 1 0 -1 0 0 3706.dat
+0 STEP
+0 // Right wheel | source refs 242 248 249 244 245 246 247 243
+0 // Repeat on the right. Going outward, fit the tan gear, half bush and full bush. Lift the tyre and rim together with the inner half bush. Add the last half bush and feed the 6L axle in from the right.
+1 19 -30 0 87 -1 0 0 0 1 0 0 0 -1 6589.dat
+1 14 -30 0 75 1 0 0 0 1 0 0 0 1 32123a.dat
+1 71 -30 0 60 0 1 0 -1 0 0 0 0 1 6590.dat
+1 15 -30 0 120 1 0 0 0 1 0 0 0 1 2903.dat
+1 0 -30 0 120 1 0 0 0 1 0 0 0 1 2902.dat
+1 14 -30 0 105 1 0 0 0 1 0 0 0 1 32123a.dat
+1 14 -30 0 135 1 0 0 0 1 0 0 0 1 32123a.dat
+1 0 -30 0 100 0 0 1 0 1 0 -1 0 0 3706.dat
+0 STEP
+0 // Axle ends | source refs 137 118
+0 // Slide the two four-pin blocks over the ends of the wheel axles from outside. Keep their pins vertical.
+1 71 -50 0 -130 0 -1 0 0 0 1 -1 0 0 48989.dat
+1 71 -50 0 150 0 -1 0 0 0 1 -1 0 0 48989.dat
+0 STEP
+0 // Wall rails | source refs 139 136 162 235 117 238 239 241
+0 // On the bench, insert three short pins into each yellow 9L beam from below. Lower the beams onto the four-pin blocks, with the short pins still pointing down.
+1 14 -70 -20 -130 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 -150 -10 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 10 -10 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -110 -10 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 -70 -20 150 0 0 1 0 1 0 -1 0 0 40490.dat
+1 0 -150 -10 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -110 -10 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 10 -10 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // Bumper tie | source refs 133 132 134 236 237
+0 // Fit three short pins to the underside of the yellow 15L beam. Attach the 9L beam at the centre. Hold this pair across the bumper end until the next step.
+1 14 -170 -20 10 -1 0 0 0 1 0 0 0 -1 32278.dat
+1 0 -170 -10 130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 -10 -110 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 -10 10 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 -170 0 10 1 0 0 0 1 0 0 0 1 40490.dat
+0 STEP
+0 // Lower corners | source refs 163 164 116 120 161 115 135 131
+0 // From below, insert two long pins per side at the rear elbows. Lift the two 7L beams onto the pins. Fit the 3 × 5 elbows at the bumper, joining the long crossbeam to the sides.
+1 1 90 0 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 30 0 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 90 0 150 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 30 0 150 0 0 1 1 0 0 0 1 0 6558.dat
+1 14 50 0 -130 0 0 -1 0 1 0 1 0 0 32524.dat
+1 14 50 0 150 0 0 -1 0 1 0 1 0 0 32524.dat
+1 14 -90 0 -130 0 0 -1 0 1 0 1 0 0 32526.dat
+1 14 -90 0 150 0 0 -1 0 -1 0 -1 0 0 32526.dat
+0 STEP
+0 // Rear bushes | source refs 150 130 160 156 110 157 108 114
+0 // From below, fit a long pin at each bumper elbow and one at the left rear. Hold the two rear bushes and lift both 2L beams into position. Pass the last long pin up through the right 2L beam. Support the bushes until the axles go in.
+1 1 -90 20 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -90 20 150 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 110 20 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 4 110 0 -110 0 1 0 0 0 -1 -1 0 0 6590.dat
+1 4 110 0 130 0 1 0 0 0 -1 -1 0 0 6590.dat
+1 4 110 20 -110 -1 0 0 0 1 0 0 0 -1 60483.dat
+1 14 110 20 130 1 0 0 0 1 0 0 0 1 60483.dat
+1 1 110 20 150 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Bumper pins | source refs 205 209 227 228 175
+0 // Insert all four long pins from below into the two bumper elbows. Lift the 15L beam over them before closing either corner.
+1 1 -170 20 110 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -170 20 150 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -170 20 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -170 20 -90 0 0 1 1 0 0 0 1 0 6558.dat
+1 14 -170 20 10 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Wall centres | source refs 138 119 148 151
+0 // Lift the 13L beams onto the exposed pins under both walls. Fit the two long pins from below on the left only.
+1 14 -30 20 -130 0 0 -1 0 -1 0 -1 0 0 41239.dat
+1 14 -30 20 150 0 0 -1 0 -1 0 -1 0 0 41239.dat
+1 1 10 40 -130 0 0 -1 1 0 0 0 -1 0 6558.dat
+1 1 -50 40 -130 0 0 -1 1 0 0 0 -1 0 6558.dat
+0 STEP
+0 // Side panels | source refs 149 127 154 113 128 129 121
+0 // Fit the two 7L beams and both rear elbows from below. Keep the rear bushes aligned. Insert the three long pins on the right from below.
+1 14 -30 40 -130 0 0 -1 0 1 0 1 0 0 32524.dat
+1 14 -30 40 150 0 0 -1 0 1 0 1 0 0 32524.dat
+1 14 50 40 -130 0 0 1 0 -1 0 1 0 0 32140.dat
+1 14 50 40 150 0 0 1 0 1 0 -1 0 0 32140.dat
+1 1 10 40 150 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -50 40 150 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 70 40 150 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Front elbows | source refs 171 200 204 229 172 199 206 230
+0 // Seat all four small elbows beneath the bumper beam. Insert a short pin from below into each elbow. Their ends should face down.
+1 14 -110 40 -130 0 0 -1 0 1 0 1 0 0 32140.dat
+1 14 -110 40 150 0 0 -1 0 -1 0 -1 0 0 32140.dat
+1 14 -170 40 50 1 0 0 0 1 0 0 0 1 32140.dat
+1 14 -170 40 -30 1 0 0 0 -1 0 0 0 -1 32140.dat
+1 0 -170 50 -110 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 50 130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 50 70 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 50 -50 0 0 -1 1 0 0 0 -1 0 2780.dat
+0 STEP
+0 // Bumper core | source refs 173 178 181 177 180 174 176 179 182
+0 // On the bench, use the axle pins to fit two cross blocks under the 13L beam. Add the four-pin block above it. Push the bent connectors on from the display side and cap them with the 3L beam. Lift the entire unit into the bumper from below.
+1 14 -170 60 10 1 0 0 0 1 0 0 0 1 41239.dat
+1 1 -170 70 -30 0 1 0 1 0 0 0 0 -1 43093.dat
+1 1 -170 70 50 0 1 0 1 0 0 0 0 -1 43093.dat
+1 4 -170 80 -30 0 0 1 1 0 0 0 1 0 6536.dat
+1 4 -170 80 50 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 -170 40 10 -1 0 0 0 0 1 0 1 0 48989.dat
+1 71 -150 40 -10 0 0 1 0 -1 0 1 0 0 55615.dat
+1 71 -150 40 30 0 0 1 0 -1 0 1 0 0 55615.dat
+1 71 -150 20 10 -1 0 0 0 1 0 0 0 -1 32523.dat
+0 STEP
+0 // Bottom rails | source refs 165 169 126 152 122 170 201 203 231
+0 // Fit two long pins on the left and one on the right from below. Lift both 15L side beams over the pins. Now add the four long pins at the bumper end.
+1 1 70 60 -130 0 0 1 1 0 0 0 1 0 6558.dat
+1 1 -70 60 -130 0 0 -1 1 0 0 0 -1 0 6558.dat
+1 1 -70 60 150 0 0 -1 1 0 0 0 -1 0 6558.dat
+1 14 -30 60 -130 0 0 -1 0 1 0 1 0 0 32278.dat
+1 14 -30 60 150 0 0 -1 0 1 0 1 0 0 32278.dat
+1 1 -130 60 -130 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -130 60 150 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -170 60 90 0 1 0 -1 0 0 0 0 1 6558.dat
+1 1 -170 60 -70 0 1 0 -1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Side skids | source refs 167 168 240 124 166 125
+0 // Insert two short pins from below in each side beam. Fit one 11L beam per side over the projecting pins.
+1 0 -110 70 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 90 70 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -110 70 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 90 70 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 -10 80 -130 0 0 -1 0 1 0 1 0 0 32525.dat
+1 14 -10 80 150 0 0 -1 0 1 0 1 0 0 32525.dat
+0 STEP
+0 // Bumper corners | source refs 207 208 233 234 202 232
+0 // Add four short pins beneath the bumper corners. Lift both yellow 3 × 5 elbows onto the exposed long and short pins.
+1 0 -170 70 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 70 110 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 70 -90 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 -170 70 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 14 -170 80 70 1 0 0 0 1 0 0 0 1 32526.dat
+1 14 -170 80 -50 1 0 0 0 -1 0 0 0 -1 32526.dat
+0 STEP
+0 // Rear shafts | source refs 153 123 158 111 159 112 155 109
+0 // Insert a short pin into each rear corner. Hold the red bushes above the last two 2L beams. Lift the beams onto the pins, then thread both 6L axles upward through the stacks. Check the wheels and rear rollers by hand and keep all leads clear.
+1 0 110 70 -130 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 0 110 70 150 0 0 -1 1 0 0 0 -1 0 2780.dat
+1 4 110 60 -110 0 1 0 0 0 -1 -1 0 0 6590.dat
+1 4 110 60 130 0 1 0 0 0 -1 -1 0 0 6590.dat
+1 4 110 80 -110 -1 0 0 0 1 0 0 0 -1 60483.dat
+1 14 110 80 130 1 0 0 0 1 0 0 0 1 60483.dat
+1 0 110 32 -110 0 1 0 1 0 0 0 0 -1 3706.dat
+1 0 110 30 130 0 1 0 1 0 0 0 0 -1 3706.dat

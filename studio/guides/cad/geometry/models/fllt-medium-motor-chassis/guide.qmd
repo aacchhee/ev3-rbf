@@ -1,0 +1,2370 @@
+---
+pagetitle: "Medium Motor Chassis"
+engine: markdown
+filters: [ctm-assessment]
+format:
+  html:
+    theme: none
+    minimal: true
+    html-math-method: plain
+---
+
+```{=html}
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f4f6;color:#1d3046;font:17px/1.46 system-ui,sans-serif}
+main{margin:auto;max-width:1300px;padding:clamp(14px,3vw,38px)}
+header,nav,.views,footer,.parts li{display:flex;align-items:center;gap:.55em;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+h1{font-size:clamp(1.45em,3.5vw,2.25em);line-height:1.15;letter-spacing:-.035em;margin:0}
+h2{font-size:1.18em;margin:0}
+h3{font-size:1em;margin:.9em 0 .4em}
+small,footer{font-size:.86em}
+button,select{background:white;min-height:46px;border:1px solid #becada;color:inherit;border-radius:9px;padding:8px 13px;font:inherit}
+button{cursor:pointer}button:disabled{opacity:.45}button[aria-pressed=true],#next{background:#105b63;color:#fff}
+nav{margin:1em 0 .55em}#jump{flex:1;min-width:120px}
+progress{width:100%;height:8px;display:block;accent-color:#13606e}
+article{margin:15px 0;display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,1fr);background:white;border-radius:16px;overflow:hidden}
+figure{align-self:start;margin:0;padding:14px;position:sticky;top:4px}
+img{display:block;width:100%;height:clamp(330px,58vh,660px);object-fit:contain}
+.views{margin:12px 0 0;justify-content:center}aside{background:#f9fbfc;padding:clamp(16px,2vw,30px);border-left:1px solid #e3e9ee}
+p{margin:.7em 0}#caption{font-size:1.08em}#refs{display:block;color:#4b657c;overflow-wrap:anywhere}
+.parts{list-style:none;margin:0;padding:0}.parts li{border-top:1px solid #d9e2e8;padding:.4em 0;font-size:.94em;align-items:baseline}
+.parts b{min-width:2.2em;color:#125e69}.parts span{flex:1}.parts code{color:#495f72}
+a{color:#0f5362;text-underline-offset:3px}
+footer{margin-top:1.2em}footer a{display:inline-block;padding:.3em}
+@media (max-aspect-ratio:1/1),(max-width:790px){article{display:block}figure{position:static}img{height:40vh}aside{border:0}main{padding:15px}nav{margin-top:12px}button,select{padding:7px 9px}}
+@media (max-width:500px){#jump{flex-basis:100%;order:-1}nav{justify-content:space-between}}
+</style>
+<main>
+<header><div><h1>Medium Motor Chassis</h1><small>Sam Last / FLL Tutorials</small></div>
+<select id="lang" aria-label="Language"><option value="en">English</option><option value="nb">Norsk bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev"></button><select id="jump" aria-label="Step"></select><button id="next"></button></nav>
+<progress></progress>
+<article>
+<figure><a id="zoom" target="_blank" rel="noopener"><img id="pic" alt=""></a><div class="views"></div></figure>
+<aside aria-live="polite"><h2></h2><p id="caption"></p><small id="refs"></small><h3></h3><ul class="parts"></ul></aside>
+</article>
+<footer>
+<div><a href="https://flltutorials.com/en/robotgame/building/2018/06/06/Medium-Motor-Chassis.html">FLL Tutorials</a> · <a href="model.ldr">LDraw</a> · <a href="parts.md" id="all"></a> · <a href="kit.md">45544</a> · <a href="SOURCES.md" id="fit"></a></div>
+<div>ev3-rbf · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="credits.json">LDraw.org CC BY</a></div>
+</footer>
+</main>
+<script id="book" type="application/json">
+{
+ "cards": [
+  {
+   "caption": [
+    "Start with 280 loose pieces and seven separate leads. Beyond set 45544 you need three more medium motors, another colour sensor and the extra parts listed under 45544. Pale pieces are already in place. Check each detail before closing a joint. Tap a picture to zoom.",
+    "Start med 280 løse deler og sju kabler. I tillegg til sett 45544 trenger du tre mellomstore motorer, en fargesensor til og delene i listen under 45544. Lyse deler er allerede montert. Sjekk detaljbildene før du lukker festene. Trykk på bildet for å forstørre.",
+    "Подготовьте 280 отдельных деталей и семь кабелей. Помимо набора 45544 понадобятся ещё три средних мотора, один датчик цвета и другие детали из списка 45544. Уже установленные детали показаны бледнее. Перед закрытием креплений изучите крупные планы. Нажмите на рисунок для увеличения.",
+    "Beginne mit 280 Einzelteilen und sieben separaten Kabeln. Zusätzlich zu Set 45544 brauchst du drei mittlere Motoren, einen weiteren Farbsensor und die übrigen Teile aus der Liste 45544. Bereits montierte Teile sind blass. Prüfe vor dem Schließen die Details. Tippe zum Vergrößern auf ein Bild."
+   ],
+   "views": [
+    [
+     "cover.png",
+     "cover"
+    ],
+    [
+     "front.png",
+     "front"
+    ],
+    [
+     "back.png",
+     "back"
+    ],
+    [
+     "underside.png",
+     "underside"
+    ]
+   ],
+   "tray": []
+  },
+  {
+   "caption": [
+    "Left and right are as you face the upright EV3 display. The bumper is at the opposite end. Label seven leads by device. Connect the left drive motor. Point its hub down. Fit two axle pins, the black joint and the 3L axle. Slip the 13L beam into the fork. Add the four-pin block and a long pin from inside, then the red 5L beam.",
+    "Venstre og høyre gjelder når du ser rett mot den loddrette EV3-skjermen. Støtfangeren er i motsatt ende. Merk sju kabler med navnet på enheten de skal kobles til. Koble til venstre drivmotor. Vend navet ned. Monter to akselpinner, det svarte leddet og 3L-akselen. Skyv 13L-bjelken inn i gaffelen. Sett på klossen med fire pinner og en lang pinne fra innsiden, deretter den røde 5L-bjelken.",
+    "Определяйте левую и правую стороны, глядя прямо на вертикальный экран EV3. Бампер находится на противоположном конце. Пометьте семь кабелей по названиям устройств. Подключите левый ходовой мотор. Направьте ступицу вниз. Установите два штифта с полуосью, чёрный шарнир и ось 3L. Вдвиньте балку 13L в вилку. С внутренней стороны установите блок с четырьмя штифтами и длинный штифт, затем красную балку 5L.",
+    "Links und rechts gelten mit Blick auf das aufrecht stehende EV3-Display. Der Stoßfänger liegt am gegenüberliegenden Ende. Beschrifte sieben Kabel mit dem Namen des jeweiligen Geräts. Schließe den linken Fahrmotor an. Richte seine Nabe nach unten. Montiere zwei Achsstifte, das schwarze Gelenk und die 3L-Achse. Schiebe den 13L-Balken in die Gabel. Setze von innen den Vierstiftblock und einen langen Stift ein, dann den roten 5L-Balken."
+   ],
+   "refs": "0 9 11 10 1 20 19 30 18",
+   "views": [
+    [
+     "steps/01-pins.png",
+     "pins"
+    ],
+    [
+     "steps/01-joint.png",
+     "joint"
+    ],
+    [
+     "steps/01.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "99455",
+     15
+    ],
+    [
+     2,
+     "43093",
+     1
+    ],
+    [
+     1,
+     "87408",
+     0
+    ],
+    [
+     1,
+     "4519",
+     71
+    ],
+    [
+     1,
+     "41239",
+     0
+    ],
+    [
+     1,
+     "48989",
+     71
+    ],
+    [
+     1,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "32316",
+     4
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Push two long pins through the lower end of the 13L beam from inside. Slide a red block over their short ends and a dark grey block over the long ends. Fit two axle pins from the bumper side.",
+    "Skyv to lange pinner fra innsiden gjennom den nedre enden av 13L-bjelken. Skyv en rød kloss på de korte endene og en mørkegrå kloss på de lange endene. Sett inn to akselpinner fra støtfangersiden.",
+    "Изнутри проденьте два длинных штифта через нижний конец балки 13L. Наденьте красный блок на короткие концы, а тёмно-серый блок на длинные. Вставьте два штифта с полуосью со стороны бампера.",
+    "Schiebe zwei lange Stifte von innen durch das untere Ende des 13L-Balkens. Schiebe einen roten Block auf die kurzen Enden und einen dunkelgrauen Block auf die langen Enden. Setze zwei Achsstifte von der Stoßfängerseite ein."
+   ],
+   "refs": "195 198 193 196 194 197",
+   "views": [
+    [
+     "steps/02-pins.png",
+     "pins"
+    ],
+    [
+     "steps/02-gap.png",
+     "gap"
+    ],
+    [
+     "steps/02-detail.png",
+     "detail"
+    ],
+    [
+     "steps/02.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "42003",
+     72
+    ],
+    [
+     1,
+     "42003",
+     4
+    ],
+    [
+     2,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Build the right drive separately. Plug it in and repeat step 1 in mirror image. On both motors, keep the collar of the long blue pin between the inner fork and the red 5L beam. Leave the gear off.",
+    "Bygg høyre drivverk separat. Koble til motoren og gjenta trinn 1 speilvendt. På begge motorene skal kragen på den lange blå pinnen ligge mellom den indre gaffelarmen og den røde 5L-bjelken. Vent med å montere tannhjulet.",
+    "Соберите правый привод отдельно. Подключите мотор и повторите шаг 1 зеркально. На обоих моторах буртик длинного синего штифта должен находиться между внутренним плечом вилки и красной балкой 5L. Шестерню пока не устанавливайте.",
+    "Baue den rechten Antrieb separat. Schließe den Motor an und wiederhole Schritt 1 spiegelverkehrt. Bei beiden Motoren muss der Kragen des langen blauen Stifts zwischen dem inneren Gabelarm und dem roten 5L-Balken liegen. Lass das Zahnrad vorerst weg."
+   ],
+   "refs": "7 4 5 3 24 21 22 275 23",
+   "views": [
+    [
+     "steps/03-pins.png",
+     "pins"
+    ],
+    [
+     "steps/03-gap.png",
+     "gap"
+    ],
+    [
+     "steps/03.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "99455",
+     15
+    ],
+    [
+     2,
+     "43093",
+     1
+    ],
+    [
+     1,
+     "87408",
+     0
+    ],
+    [
+     1,
+     "4519",
+     71
+    ],
+    [
+     1,
+     "41239",
+     0
+    ],
+    [
+     1,
+     "48989",
+     71
+    ],
+    [
+     1,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "32316",
+     4
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Repeat step 2 on the right. Both lower blocks are dark grey on this side. Bring the two motors together, outputs down, with the red 5L beams facing each other. Hold the pair for the next step.",
+    "Gjenta trinn 2 på høyre side. Her er begge de nedre klossene mørkegrå. Før motorene sammen med akseluttakene ned og de røde 5L-bjelkene mot hverandre. Hold motorene sammen til neste trinn.",
+    "Повторите шаг 2 справа. С этой стороны оба нижних блока тёмно-серые. Сведите моторы так, чтобы выходы валов смотрели вниз, а красные балки 5L друг на друга. Удерживайте моторы вместе до следующего шага.",
+    "Wiederhole Schritt 2 rechts. Auf dieser Seite sind beide unteren Blöcke dunkelgrau. Führe die Motoren mit den Abtrieben nach unten zusammen. Die roten 5L-Balken zeigen zueinander. Halte die Motoren für den nächsten Schritt zusammen."
+   ],
+   "refs": "223 226 222 225 221 224",
+   "views": [
+    [
+     "steps/04-pins.png",
+     "pins"
+    ],
+    [
+     "steps/04-gap.png",
+     "gap"
+    ],
+    [
+     "steps/04-detail.png",
+     "detail"
+    ],
+    [
+     "steps/04.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     2,
+     "42003",
+     72
+    ],
+    [
+     2,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Hold the grey bush between the two red beams. Thread the 9L axle through both motor forks and the bush. Centre it.",
+    "Hold den grå bøssingen mellom de to røde bjelkene. Før 9L-akselen gjennom begge motorgaflene og bøssingen. Sentrer akselen.",
+    "Удерживайте серую втулку между двумя красными балками. Проденьте ось 9L через обе вилки моторов и втулку. Отцентрируйте ось.",
+    "Halte die graue Buchse zwischen den beiden roten Balken. Führe die 9L-Achse durch beide Motorgabeln und die Buchse. Richte die Achse mittig aus."
+   ],
+   "refs": "8 6",
+   "views": [
+    [
+     "steps/05-joint.png",
+     "joint"
+    ],
+    [
+     "steps/05-detail.png",
+     "detail"
+    ],
+    [
+     "steps/05.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "6590",
+     71
+    ],
+    [
+     1,
+     "60485",
+     71
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "From below, insert four short pins and add both red 9L ties. Press two long pins up into the tie nearest the display before fitting the black 5L beam. Only now add both 12-tooth double bevel gears.",
+    "Sett inn fire korte pinner nedenfra og monter begge de røde 9L-tverrbjelkene. Trykk to lange pinner opp i tverrbjelken nærmest skjermen før du setter på den svarte 5L-bjelken. Først nå monterer du begge de dobbeltkoniske tannhjulene med 12 tenner.",
+    "Вставьте снизу четыре коротких штифта и установите обе красные поперечины 9L. Вставьте снизу вверх два длинных штифта в ближайшую к экрану поперечину, прежде чем установить чёрную балку 5L. Только теперь установите обе двойные конические шестерни на 12 зубьев.",
+    "Setze von unten vier kurze Stifte ein und bringe beide roten 9L-Querbalken an. Drücke zwei lange Stifte von unten in den Querbalken am Display, bevor du den schwarzen 5L-Balken aufsetzt. Montiere erst jetzt beide Doppelkegelräder mit 12 Zähnen."
+   ],
+   "refs": "100 101 272 274 95 273 94 96 97 2 25",
+   "views": [
+    [
+     "steps/06-pins.png",
+     "pins"
+    ],
+    [
+     "steps/06-joint.png",
+     "joint"
+    ],
+    [
+     "steps/06-gap.png",
+     "gap"
+    ],
+    [
+     "steps/06-detail.png",
+     "detail"
+    ],
+    [
+     "steps/06.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "40490",
+     4
+    ],
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "32316",
+     0
+    ],
+    [
+     2,
+     "32270",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit two grey cross blocks to the exposed blue pins. Insert the axle pins from the display side and press on the transverse 5L beam. Add its two short pins for the EV3.",
+    "Sett to grå tverrkoblinger på de utstikkende blå pinnene. Sett inn akselpinnene fra skjermsiden og trykk på 5L-tverrbjelken. Sett de to korte pinnene til EV3-klossen i bjelken.",
+    "Наденьте два серых поперечных соединителя на выступающие синие штифты. Вставьте штифты с полуосью со стороны экрана и наденьте поперечную балку 5L. Вставьте в неё два коротких штифта для крепления блока EV3.",
+    "Setze zwei graue Kreuzverbinder auf die herausragenden blauen Stifte. Stecke die Achsstifte von der Displayseite ein und drücke den 5L-Querbalken auf. Setze seine beiden kurzen Stifte für den EV3 ein."
+   ],
+   "refs": "93 99 92 98 91 90 102",
+   "views": [
+    [
+     "steps/07-pins.png",
+     "pins"
+    ],
+    [
+     "steps/07-joint.png",
+     "joint"
+    ],
+    [
+     "steps/07-detail.png",
+     "detail"
+    ],
+    [
+     "steps/07.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "6536",
+     71
+    ],
+    [
+     2,
+     "43093",
+     1
+    ],
+    [
+     1,
+     "32316",
+     4
+    ],
+    [
+     2,
+     "2780",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Connect both upper motors and the gyro while loose. Point the outputs up. Set the motors over the two 13L beams. Insert the long pins from outside. Hold the gyro between two bushes and thread the second 9L axle.",
+    "Koble til begge de øvre motorene og gyrosensoren før montering. Vend akseluttakene opp. Sett motorene over de to 13L-bjelkene. Sett inn de lange pinnene fra utsiden. Hold gyrosensoren mellom to bøssinger og før den andre 9L-akselen gjennom.",
+    "Подключите оба верхних мотора и гироскоп до установки. Направьте выходы валов вверх. Поставьте моторы над двумя балками 13L. Вставьте длинные штифты снаружи. Удерживая гироскоп между двумя втулками, проденьте вторую ось 9L.",
+    "Schließe beide oberen Motoren und den Gyrosensor vor dem Einbau an. Richte die Abtriebe nach oben. Setze die Motoren über die beiden 13L-Balken. Stecke die langen Stifte von außen ein. Halte den Gyrosensor zwischen zwei Buchsen und führe die zweite 9L-Achse hindurch."
+   ],
+   "refs": "12 15 26 251 17 14 16 13",
+   "views": [
+    [
+     "steps/08-pins.png",
+     "pins"
+    ],
+    [
+     "steps/08-gap.png",
+     "gap"
+    ],
+    [
+     "steps/08-detail.png",
+     "detail"
+    ],
+    [
+     "steps/08.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "99455",
+     15
+    ],
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "99380",
+     15
+    ],
+    [
+     2,
+     "6590",
+     71
+    ],
+    [
+     1,
+     "60485",
+     71
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Insert a red 2L axle in each output. Stack a red pulley and then a yellow pulley on each axle. Plug two blue axle pins into each pair from above.",
+    "Sett en rød 2L-aksel i hvert akseluttak. Tre først en rød og deretter en gul remskive på hver aksel. Sett inn to blå akselpinner ovenfra i hvert par remskiver.",
+    "Вставьте по красной оси 2L в каждый выход вала. Наденьте на каждую ось сначала красный, а затем жёлтый шкив. Вставьте сверху по два синих штифта с полуосью в каждую пару шкивов.",
+    "Stecke in jeden Abtrieb eine rote 2L-Achse. Schiebe auf jede Achse zuerst eine rote und dann eine gelbe Riemenscheibe. Setze von oben zwei blaue Achsstifte in jedes Riemenscheibenpaar ein."
+   ],
+   "refs": "27 31 28 29 32 33 276 277 278 279",
+   "views": [
+    [
+     "steps/09-joint.png",
+     "joint"
+    ],
+    [
+     "steps/09-detail.png",
+     "detail"
+    ],
+    [
+     "steps/09.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32062",
+     4
+    ],
+    [
+     2,
+     "4185",
+     4
+    ],
+    [
+     2,
+     "4185",
+     14
+    ],
+    [
+     4,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "On the bench, put one short pin at each end of both dark grey 13L rails. Check the gyro plug. Connect all seven leads to the loose EV3 using the ports for your program. Keep the two colour sensor ends free. Fit the rails behind the EV3 and slide the unit onto the two waiting pins from the display side.",
+    "Legg begge de mørkegrå 13L-skinnene på arbeidsbordet og sett en kort pinne i hver ende av hver skinne. Sjekk kontakten på gyrosensoren. Koble alle sju kablene til den løse EV3-klossen. Bruk portene som programmet ditt angir. La de to kabelendene til fargesensorene være frie. Monter skinnene bak EV3-klossen og skyv enheten inn på de to klargjorte pinnene fra skjermsiden.",
+    "На рабочем столе вставьте по одному короткому штифту в каждый конец обеих тёмно-серых направляющих 13L. Проверьте подключение гироскопа. Подключите все семь кабелей к незакреплённому блоку EV3, выбрав порты согласно вашей программе. Оставьте свободными два конца кабелей для датчиков цвета. Установите направляющие сзади блока EV3 и надвиньте узел со стороны экрана на два уже установленных штифта.",
+    "Setze auf der Arbeitsfläche an beiden Enden der beiden dunkelgrauen 13L-Schienen je einen kurzen Stift ein. Prüfe den Stecker am Gyrosensor. Schließe alle sieben Kabel am losen EV3 an. Verwende die Anschlüsse, die dein Programm vorgibt. Lass die beiden Kabelenden für die Farbsensoren frei. Befestige die Schienen hinter dem EV3 und schiebe die Baugruppe von der Displayseite auf die beiden vorbereiteten Stifte."
+   ],
+   "refs": "106 254 63 105 253 255 64",
+   "views": [
+    [
+     "steps/10-pins.png",
+     "pins"
+    ],
+    [
+     "steps/10-bench.png",
+     "bench"
+    ],
+    [
+     "steps/10-joint.png",
+     "joint"
+    ],
+    [
+     "steps/10-detail.png",
+     "detail"
+    ],
+    [
+     "steps/10.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "41239",
+     72
+    ],
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "95646",
+     15
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Build the left rail separately. Press the short ends of both long blue pins down into the lower red block until the collars rest on top. Lower the yellow 9L beam over the long ends using the first two holes at one end. Press the upper red block onto the tips. Fit both axle pins with their round ends facing inward. Keep the rail loose.",
+    "Bygg venstre skinne for seg. Trykk de korte endene på de to lange blå pinnene ned i den nedre røde klossen til kragene hviler på toppen. Tre den gule 9L-bjelken ned over de lange endene. Bruk de to første hullene fra den ene enden. Trykk den øvre røde klossen på pinnene. Sett inn begge akselpinnene med de runde endene innover. Vent med å montere skinnen.",
+    "Соберите левую направляющую отдельно. Вставьте два длинных синих штифта короткими концами вниз в нижний красный блок до упора в буртики. Наденьте жёлтую балку 9L на длинные концы через первые два отверстия с одного края. Сверху наденьте второй красный блок. Вставьте оба штифта с полуосью круглыми концами внутрь. Пока не крепите направляющую.",
+    "Baue die linke Schiene separat. Drücke die kurzen Enden der beiden langen blauen Stifte von oben in den unteren roten Block, bis die Kragen aufliegen. Schiebe den gelben 9L-Balken mit den ersten beiden Löchern an einem Ende über die langen Stifte. Drücke den oberen roten Block auf die Spitzen. Setze beide Achsstifte mit den runden Enden nach innen ein. Lass die Schiene noch lose."
+   ],
+   "refs": "34 36 39 40 37 35 38",
+   "views": [
+    [
+     "steps/11-pins.png",
+     "preload"
+    ],
+    [
+     "steps/11-beam.png",
+     "beam"
+    ],
+    [
+     "steps/11.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "42003",
+     4
+    ],
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "40490",
+     14
+    ],
+    [
+     2,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Use two short pins to attach the yellow 7L beam underneath. Fit the bent connector, then the red upright from the display end. Add two short pins and the other bent connector. Press the complete rail inward from the left.",
+    "Fest den gule 7L-bjelken på undersiden med to korte pinner. Monter den bøyde koblingen og sett deretter på den røde stolpen fra skjermenden. Sett inn to korte pinner og monter den andre bøyde koblingen. Trykk den ferdige skinnen inn fra venstre.",
+    "Закрепите жёлтую балку 7L снизу двумя короткими штифтами. Установите изогнутый соединитель, затем со стороны экрана установите красную стойку. Вставьте два коротких штифта и установите второй изогнутый соединитель. Вдавите готовую направляющую слева к центру.",
+    "Befestige den gelben 7L-Balken mit zwei kurzen Stiften an der Unterseite. Setze den gebogenen Verbinder ein und bringe dann die rote Stütze vom Displayende her an. Setze zwei kurze Stifte und den zweiten gebogenen Verbinder ein. Drücke die fertige Schiene von links nach innen."
+   ],
+   "refs": "41 45 43 42 44 88 89 65",
+   "views": [
+    [
+     "steps/12-pins.png",
+     "pins"
+    ],
+    [
+     "steps/12-bench.png",
+     "bench"
+    ],
+    [
+     "steps/12-joint.png",
+     "joint"
+    ],
+    [
+     "steps/12-detail.png",
+     "detail"
+    ],
+    [
+     "steps/12.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "32524",
+     14
+    ],
+    [
+     2,
+     "55615",
+     71
+    ],
+    [
+     1,
+     "32524",
+     4
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Build the right rail separately. Press the short ends of both long blue pins down into the lower red block until the collars rest on top. Lower the yellow 9L beam over the long ends using the first two holes at one end. Press the upper red block onto the tips. Fit both axle pins with their round ends facing inward. Keep the rail loose.",
+    "Bygg høyre skinne for seg. Trykk de korte endene på de to lange blå pinnene ned i den nedre røde klossen til kragene hviler på toppen. Tre den gule 9L-bjelken ned over de lange endene. Bruk de to første hullene fra den ene enden. Trykk den øvre røde klossen på pinnene. Sett inn begge akselpinnene med de runde endene innover. Vent med å montere skinnen.",
+    "Соберите правую направляющую отдельно. Вставьте два длинных синих штифта короткими концами вниз в нижний красный блок до упора в буртики. Наденьте жёлтую балку 9L на длинные концы через первые два отверстия с одного края. Сверху наденьте второй красный блок. Вставьте оба штифта с полуосью круглыми концами внутрь. Пока не крепите направляющую.",
+    "Baue die rechte Schiene separat. Drücke die kurzen Enden der beiden langen blauen Stifte von oben in den unteren roten Block, bis die Kragen aufliegen. Schiebe den gelben 9L-Balken mit den ersten beiden Löchern an einem Ende über die langen Stifte. Drücke den oberen roten Block auf die Spitzen. Setze beide Achsstifte mit den runden Enden nach innen ein. Lass die Schiene noch lose."
+   ],
+   "refs": "263 258 261 257 259 260 262",
+   "views": [
+    [
+     "steps/13-pins.png",
+     "preload"
+    ],
+    [
+     "steps/13-beam.png",
+     "beam"
+    ],
+    [
+     "steps/13.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "42003",
+     4
+    ],
+    [
+     2,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "40490",
+     14
+    ],
+    [
+     2,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Attach the yellow 7L beam with two short pins. Fit the bent connector and the red upright. Add two short pins and the second bent connector. Press the complete rail inward from the right.",
+    "Fest den gule 7L-bjelken med to korte pinner. Monter den bøyde koblingen og den røde stolpen. Sett inn to korte pinner og monter den andre bøyde koblingen. Trykk den ferdige skinnen inn fra høyre.",
+    "Закрепите жёлтую балку 7L двумя короткими штифтами. Установите изогнутый соединитель и красную стойку. Вставьте два коротких штифта и установите второй изогнутый соединитель. Вдавите готовую направляющую справа к центру.",
+    "Befestige den gelben 7L-Balken mit zwei kurzen Stiften. Montiere den gebogenen Verbinder und die rote Stütze. Setze zwei kurze Stifte und den zweiten gebogenen Verbinder ein. Drücke die fertige Schiene von rechts nach innen."
+   ],
+   "refs": "256 264 61 60 59 62 250 67",
+   "views": [
+    [
+     "steps/14-pins.png",
+     "pins"
+    ],
+    [
+     "steps/14-bench.png",
+     "bench"
+    ],
+    [
+     "steps/14-joint.png",
+     "joint"
+    ],
+    [
+     "steps/14-detail.png",
+     "detail"
+    ],
+    [
+     "steps/14.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "32524",
+     14
+    ],
+    [
+     2,
+     "55615",
+     71
+    ],
+    [
+     1,
+     "32524",
+     4
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit the two short pins in the upper motors. Slide the red elbows onto the projecting pins from outside. Add an axle pin and a short pin to each elbow before closing the top.",
+    "Sett de to korte pinnene i de øvre motorene. Skyv de røde vinkelstykkene på de utstikkende pinnene fra utsiden. Sett en akselpinne og en kort pinne i hvert vinkelstykke før du lukker toppen.",
+    "Вставьте два коротких штифта в верхние моторы. Снаружи наденьте красные уголки на выступающие штифты. Вставьте в каждый уголок по одному штифту с полуосью и одному короткому штифту, прежде чем закрыть верх.",
+    "Setze die beiden kurzen Stifte in die oberen Motoren ein. Schiebe die roten Winkelstücke von außen auf die herausragenden Stifte. Setze in jedes Winkelstück einen Achsstift und einen kurzen Stift ein, bevor du die Oberseite schließt."
+   ],
+   "refs": "252 107 82 84 83 85 86 87",
+   "views": [
+    [
+     "steps/15-pins.png",
+     "pins"
+    ],
+    [
+     "steps/15-joint.png",
+     "joint"
+    ],
+    [
+     "steps/15-detail.png",
+     "detail"
+    ],
+    [
+     "steps/15.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "32140",
+     4
+    ],
+    [
+     2,
+     "43093",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit a short pin on the bumper side of each upper motor. Separately join each bent connector to a cross block with two axle pins. Slide the two units in from opposite sides. Press the 11L bridge on from the bumper end.",
+    "Sett en kort pinne i hver øvre motor på siden mot støtfangeren. Bygg to separate enheter ved å feste hver av de bøyde koblingene til en tverrkobling med to akselpinner. Skyv enhetene inn fra hver sin side. Trykk 11L-broen på fra støtfangersiden.",
+    "Вставьте в каждый верхний мотор по короткому штифту со стороны бампера. Соберите два отдельных узла. К каждому изогнутому соединителю прикрепите поперечный соединитель двумя штифтами с полуосью. Вдвиньте оба узла с противоположных сторон. Установите перемычку 11L со стороны бампера.",
+    "Stecke auf der Stoßfängerseite in jeden oberen Motor einen kurzen Stift. Baue zwei separate Einheiten. Befestige an jedem gebogenen Verbinder einen Kreuzverbinder mit zwei Achsstiften. Schiebe die beiden Baugruppen von gegenüberliegenden Seiten ein. Drücke die 11L-Brücke von der Stoßfängerseite auf."
+   ],
+   "refs": "103 104 72 79 81 80 74 76 78 77 73",
+   "views": [
+    [
+     "steps/16-bench.png",
+     "bench"
+    ],
+    [
+     "steps/16-pins.png",
+     "pins"
+    ],
+    [
+     "steps/16-joint.png",
+     "joint"
+    ],
+    [
+     "steps/16-detail.png",
+     "detail"
+    ],
+    [
+     "steps/16.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "55615",
+     71
+    ],
+    [
+     4,
+     "43093",
+     1
+    ],
+    [
+     2,
+     "32184",
+     4
+    ],
+    [
+     1,
+     "32525",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Seat both four-pin blocks on the EV3 from the sides. Fit each yellow 15L beam over its block and the exposed pins. Keep the upper pulley pins clear of the leads.",
+    "Fest begge klossene med fire pinner på EV3-klossen fra sidene. Sett hver gule 15L-bjelke på den tilhørende klossen og de utstikkende pinnene. Hold pinnene på de øvre remskivene unna kablene.",
+    "Установите с боков на EV3 оба блока с четырьмя штифтами. Наденьте каждую жёлтую балку 15L на соответствующий блок и выступающие штифты. Следите, чтобы штифты верхних шкивов не касались кабелей.",
+    "Setze die beiden Vierstiftblöcke von den Seiten an den EV3. Stecke jeden gelben 15L-Balken auf seinen Block und die herausragenden Stifte. Halte die Stifte der oberen Riemenscheiben von den Kabeln fern."
+   ],
+   "refs": "69 70 71 75",
+   "views": [
+    [
+     "steps/17-pins.png",
+     "pins"
+    ],
+    [
+     "steps/17-joint.png",
+     "joint"
+    ],
+    [
+     "steps/17-detail.png",
+     "detail"
+    ],
+    [
+     "steps/17.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "48989",
+     71
+    ],
+    [
+     2,
+     "32278",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Plug in both colour sensors before threading their 9L axle. Hold each sensor between two small cross blocks, windows down. Centre the triple block between the larger blocks. Slide the whole stack onto all four axle pins from the bumper end.",
+    "Koble til begge fargesensorene før du fører 9L-akselen gjennom dem. Hold hver sensor mellom to små tverrkoblinger med sensorvinduene ned. Sentrer trippelklossen mellom de større klossene. Skyv hele enheten inn på alle fire akselpinnene fra støtfangersiden.",
+    "Подключите оба датчика цвета, прежде чем продеть через них ось 9L. Удерживайте каждый датчик между двумя малыми поперечными соединителями, направив окна вниз. Расположите тройной блок посередине между большими блоками. Со стороны бампера надвиньте весь узел на все четыре штифта с полуосью.",
+    "Schließe beide Farbsensoren an, bevor du die 9L-Achse hindurchführst. Halte jeden Sensor mit den Fenstern nach unten zwischen zwei kleinen Kreuzverbindern. Richte den Dreifachblock mittig zwischen den größeren Blöcken aus. Schiebe die gesamte Baugruppe von der Stoßfängerseite auf alle vier Achsstifte."
+   ],
+   "refs": "183 185 186 187 188 189 190 191 192 184",
+   "views": [
+    [
+     "steps/18-bench.png",
+     "bench"
+    ],
+    [
+     "steps/18-pins.png",
+     "pins"
+    ],
+    [
+     "steps/18-joint.png",
+     "joint"
+    ],
+    [
+     "steps/18-detail.png",
+     "detail"
+    ],
+    [
+     "steps/18.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "6536",
+     71
+    ],
+    [
+     2,
+     "42003",
+     4
+    ],
+    [
+     2,
+     "95650",
+     15
+    ],
+    [
+     1,
+     "63869",
+     71
+    ],
+    [
+     1,
+     "60485",
+     71
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit two short pins and the 9L yellow beam from the bumper end. Add the two axle pins and two short pins before fitting the 2L beams. Insert the last two pins from below. Check all seven leads before the wheels and rollers go on.",
+    "Monter to korte pinner og den gule 9L-bjelken fra støtfangersiden. Sett inn de to akselpinnene og to korte pinner før du monterer 2L-bjelkene. Sett inn de to siste pinnene nedenfra. Sjekk alle sju kablene før du monterer hjulene og rullene.",
+    "Установите два коротких штифта и жёлтую балку 9L со стороны бампера. Вставьте два штифта с полуосью и два коротких штифта до установки балок 2L. Вставьте последние два штифта снизу. Проверьте все семь кабелей перед установкой колёс и роликов.",
+    "Setze zwei kurze Stifte und den gelben 9L-Balken von der Stoßfängerseite ein. Stecke die beiden Achsstifte und zwei kurze Stifte ein, bevor du die 2L-Balken montierst. Setze die letzten beiden Stifte von unten ein. Prüfe alle sieben Kabel vor dem Einbau der Räder und Rollen."
+   ],
+   "refs": "217 218 213 210 211 214 216 212 215 219 220",
+   "views": [
+    [
+     "steps/19-pins.png",
+     "pins"
+    ],
+    [
+     "steps/19-joint.png",
+     "joint"
+    ],
+    [
+     "steps/19-detail.png",
+     "detail"
+    ],
+    [
+     "steps/19.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     6,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "40490",
+     14
+    ],
+    [
+     2,
+     "43093",
+     1
+    ],
+    [
+     2,
+     "60483",
+     4
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Lift both yellow 3 × 5 elbows onto the rear bent connectors from below. Point the long arms toward the wheels.",
+    "Løft begge de gule 3 × 5-vinkelstykkene opp på de bakre bøyde koblingene nedenfra. Vend de lange armene mot hjulene.",
+    "Подведите оба жёлтых уголка 3 × 5 снизу и наденьте их на задние изогнутые соединители. Направьте длинные плечи к колёсам.",
+    "Setze beide gelben 3 × 5-Winkelstücke von unten auf die hinteren gebogenen Verbinder. Richte die langen Arme zu den Rädern aus."
+   ],
+   "refs": "66 68",
+   "views": [
+    [
+     "steps/20-joint.png",
+     "joint"
+    ],
+    [
+     "steps/20-detail.png",
+     "detail"
+    ],
+    [
+     "steps/20.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32526",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Insert four short pins from the display end, then attach the two red 5L uprights. Insert two more pins in each upright from the wheel side. Press the dark grey cross blocks onto them.",
+    "Sett inn fire korte pinner fra skjermenden og fest deretter de to røde 5L-stolpene. Sett to pinner til i hver stolpe fra hjulsiden. Trykk de mørkegrå tverrkoblingene på pinnene.",
+    "Вставьте четыре коротких штифта со стороны экрана, затем закрепите две красные стойки 5L. Вставьте ещё по два штифта в каждую стойку со стороны колёс. Наденьте на них тёмно-серые поперечные соединители.",
+    "Setze vom Displayende her vier kurze Stifte ein und befestige dann die beiden roten 5L-Stützen. Stecke von der Radseite zwei weitere Stifte in jede Stütze. Drücke die dunkelgrauen Kreuzverbinder darauf."
+   ],
+   "refs": "46 265 271 58 47 56 48 55 57 267 49 52",
+   "views": [
+    [
+     "steps/21-pins.png",
+     "pins"
+    ],
+    [
+     "steps/21-joint.png",
+     "joint"
+    ],
+    [
+     "steps/21-detail.png",
+     "detail"
+    ],
+    [
+     "steps/21.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     7,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "2780",
+     4
+    ],
+    [
+     2,
+     "32316",
+     4
+    ],
+    [
+     2,
+     "42003",
+     72
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Between the rear supports, align two bare rims, the centre bush and two more rims. Place one half bush outside each support. Slide the 12L axle through the row. Check the rims turn freely.",
+    "Legg to felger uten dekk, den midtre bøssingen og to felger til på linje mellom de bakre støttene. Plasser en halvbøssing på utsiden av hver støtte. Skyv 12L-akselen gjennom hele raden. Sjekk at felgene roterer fritt.",
+    "Расположите в ряд между задними опорами два обода без шин, центральную втулку и ещё два обода. Снаружи каждой опоры поместите по полувтулке. Проденьте ось 12L через весь ряд. Проверьте, что обода свободно вращаются.",
+    "Richte zwischen den hinteren Stützen zwei Felgen ohne Reifen, die mittlere Buchse und zwei weitere Felgen in einer Reihe aus. Lege außen an jede Stütze eine Halbbuchse. Schiebe die 12L-Achse durch die ganze Reihe. Prüfe, ob sich die Felgen frei drehen."
+   ],
+   "refs": "266 268 269 270 51 53 54 50",
+   "views": [
+    [
+     "steps/22-gap.png",
+     "gap"
+    ],
+    [
+     "steps/22-joint.png",
+     "joint"
+    ],
+    [
+     "steps/22-detail.png",
+     "detail"
+    ],
+    [
+     "steps/22.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "55981",
+     0
+    ],
+    [
+     2,
+     "32123a",
+     14
+    ],
+    [
+     1,
+     "6590",
+     4
+    ],
+    [
+     1,
+     "3708",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Build the left wheel. From below, hold the tan bevel gear, half bush and full bush in line. Stretch the tyre onto the rim. Hold a half bush against its inner face and lift both into place. Add the outer half bush and feed the 6L axle in from the left.",
+    "Bygg venstre hjul. Hold det beige koniske tannhjulet, en halvbøssing og en hel bøssing på linje nedenfra. Tre dekket på felgen. Hold en halvbøssing mot innsiden av hjulet og løft begge på plass. Sett på den ytre halvbøssingen og før 6L-akselen inn fra venstre.",
+    "Соберите левое колесо. Поддерживая снизу бежевую коническую шестерню, полувтулку и полную втулку, выровняйте их по одной оси. Натяните шину на обод. Прижмите полувтулку к внутренней стороне колеса и поднимите их вместе на место. Добавьте наружную полувтулку и вставьте ось 6L слева.",
+    "Baue das linke Rad. Halte das beige Kegelrad, eine Halbbuchse und eine ganze Buchse von unten in einer Linie. Ziehe den Reifen auf die Felge. Halte eine Halbbuchse an die Innenseite des Rads und hebe beides zusammen an seinen Platz. Setze die äußere Halbbuchse an und schiebe die 6L-Achse von links ein."
+   ],
+   "refs": "143 146 147 141 140 145 144 142",
+   "views": [
+    [
+     "steps/23-gap.png",
+     "gap"
+    ],
+    [
+     "steps/23-joint.png",
+     "joint"
+    ],
+    [
+     "steps/23-detail.png",
+     "detail"
+    ],
+    [
+     "steps/23.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "6589",
+     19
+    ],
+    [
+     3,
+     "32123a",
+     14
+    ],
+    [
+     1,
+     "6590",
+     71
+    ],
+    [
+     1,
+     "2903",
+     15
+    ],
+    [
+     1,
+     "2902",
+     0
+    ],
+    [
+     1,
+     "3706",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Repeat on the right. Going outward, fit the tan gear, half bush and full bush. Lift the tyre and rim together with the inner half bush. Add the last half bush and feed the 6L axle in from the right.",
+    "Gjenta på høyre side. Sett det beige tannhjulet, en halvbøssing og en hel bøssing på plass i denne rekkefølgen innenfra og utover. Løft dekket og felgen sammen med den indre halvbøssingen. Sett på den siste halvbøssingen og før 6L-akselen inn fra høyre.",
+    "Повторите сборку справа. В направлении от центра наружу установите бежевую шестерню, полувтулку и полную втулку. Поднимите шину с ободом вместе с внутренней полувтулкой. Добавьте последнюю полувтулку и вставьте ось 6L справа.",
+    "Wiederhole den Aufbau rechts. Setze von innen nach außen das beige Zahnrad, eine Halbbuchse und eine ganze Buchse ein. Hebe den Reifen samt Felge und innerer Halbbuchse an. Füge die letzte Halbbuchse hinzu und schiebe die 6L-Achse von rechts ein."
+   ],
+   "refs": "242 248 249 244 245 246 247 243",
+   "views": [
+    [
+     "steps/24-gap.png",
+     "gap"
+    ],
+    [
+     "steps/24-joint.png",
+     "joint"
+    ],
+    [
+     "steps/24-detail.png",
+     "detail"
+    ],
+    [
+     "steps/24.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "6589",
+     19
+    ],
+    [
+     3,
+     "32123a",
+     14
+    ],
+    [
+     1,
+     "6590",
+     71
+    ],
+    [
+     1,
+     "2903",
+     15
+    ],
+    [
+     1,
+     "2902",
+     0
+    ],
+    [
+     1,
+     "3706",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Slide the two four-pin blocks over the ends of the wheel axles from outside. Keep their pins vertical.",
+    "Skyv de to klossene med fire pinner inn på endene av hjulakslene fra utsiden. Hold pinnene loddrette.",
+    "Надвиньте снаружи на концы колёсных осей два блока с четырьмя штифтами. Штифты должны стоять вертикально.",
+    "Schiebe die beiden Vierstiftblöcke von außen auf die Enden der Radachsen. Richte ihre Stifte senkrecht aus."
+   ],
+   "refs": "137 118",
+   "views": [
+    [
+     "steps/25-joint.png",
+     "joint"
+    ],
+    [
+     "steps/25-detail.png",
+     "detail"
+    ],
+    [
+     "steps/25.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "48989",
+     71
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "On the bench, insert three short pins into each yellow 9L beam from below. Lower the beams onto the four-pin blocks, with the short pins still pointing down.",
+    "Legg de gule 9L-bjelkene på arbeidsbordet og sett tre korte pinner inn i hver bjelke nedenfra. Senk bjelkene ned på klossene med fire pinner. De korte pinnene skal fortsatt peke ned.",
+    "На рабочем столе вставьте снизу по три коротких штифта в каждую жёлтую балку 9L. Опустите балки на блоки с четырьмя штифтами. Короткие штифты по-прежнему должны смотреть вниз.",
+    "Stecke auf der Arbeitsfläche von unten drei kurze Stifte in jeden gelben 9L-Balken. Senke die Balken auf die Vierstiftblöcke. Die kurzen Stifte zeigen weiterhin nach unten."
+   ],
+   "refs": "139 136 162 235 117 238 239 241",
+   "views": [
+    [
+     "steps/26-bench.png",
+     "bench"
+    ],
+    [
+     "steps/26-joint.png",
+     "joint"
+    ],
+    [
+     "steps/26-detail.png",
+     "detail"
+    ],
+    [
+     "steps/26.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "40490",
+     14
+    ],
+    [
+     6,
+     "2780",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit three short pins to the underside of the yellow 15L beam. Attach the 9L beam at the centre. Hold this pair across the bumper end until the next step.",
+    "Sett tre korte pinner på undersiden av den gule 15L-bjelken. Fest 9L-bjelken på midten. Hold bjelkeparet på tvers ved støtfangeren til neste trinn.",
+    "Вставьте три коротких штифта снизу в жёлтую балку 15L. Закрепите балку 9L по центру. До следующего шага удерживайте обе балки поперёк шасси со стороны бампера.",
+    "Setze drei kurze Stifte an der Unterseite des gelben 15L-Balkens ein. Befestige den 9L-Balken in der Mitte. Halte das Balkenpaar bis zum nächsten Schritt quer am Stoßfängerende."
+   ],
+   "refs": "133 132 134 236 237",
+   "views": [
+    [
+     "steps/27-bench.png",
+     "bench"
+    ],
+    [
+     "steps/27-detail.png",
+     "detail"
+    ],
+    [
+     "steps/27.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "32278",
+     14
+    ],
+    [
+     3,
+     "2780",
+     0
+    ],
+    [
+     1,
+     "40490",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "From below, insert two long pins per side at the rear elbows. Lift the two 7L beams onto the pins. Fit the 3 × 5 elbows at the bumper, joining the long crossbeam to the sides.",
+    "Sett inn to lange pinner på hver side nedenfra ved de bakre vinkelstykkene. Løft de to 7L-bjelkene opp på pinnene. Monter 3 × 5-vinkelstykkene ved støtfangeren slik at de kobler den lange tverrbjelken til sidene.",
+    "У задних уголков вставьте снизу по два длинных штифта с каждой стороны. Поднимите две балки 7L и наденьте их на штифты. Установите уголки 3 × 5 у бампера, чтобы соединить длинную поперечную балку с боковинами.",
+    "Setze an den hinteren Winkelstücken von unten zwei lange Stifte pro Seite ein. Hebe die beiden 7L-Balken auf die Stifte. Verbinde den langen Querbalken über die 3 × 5-Winkelstücke am Stoßfänger mit den Seiten."
+   ],
+   "refs": "163 164 116 120 161 115 135 131",
+   "views": [
+    [
+     "steps/28-pins.png",
+     "pins"
+    ],
+    [
+     "steps/28-joint.png",
+     "joint"
+    ],
+    [
+     "steps/28-detail.png",
+     "detail"
+    ],
+    [
+     "steps/28.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "6558",
+     1
+    ],
+    [
+     2,
+     "32524",
+     14
+    ],
+    [
+     2,
+     "32526",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "From below, fit a long pin at each bumper elbow and one at the left rear. Hold the two rear bushes and lift both 2L beams into position. Pass the last long pin up through the right 2L beam. Support the bushes until the axles go in.",
+    "Sett inn en lang pinne nedenfra ved hvert vinkelstykke på støtfangeren og én bak til venstre. Hold de to bakre bøssingene og løft begge 2L-bjelkene på plass. Før den siste lange pinnen opp gjennom høyre 2L-bjelke. Støtt bøssingene til akslene er på plass.",
+    "Вставьте снизу по длинному штифту у каждого уголка бампера и один сзади слева. Удерживая две задние втулки, поднимите обе балки 2L на место. Проденьте последний длинный штифт снизу вверх через правую балку 2L. Поддерживайте втулки до установки осей.",
+    "Setze von unten an jedem Winkelstück des Stoßfängers einen langen Stift ein und einen weiteren hinten links. Halte die beiden hinteren Buchsen fest und hebe beide 2L-Balken an ihren Platz. Schiebe den letzten langen Stift von unten durch den rechten 2L-Balken. Stütze die Buchsen, bis die Achsen eingesetzt sind."
+   ],
+   "refs": "150 130 160 156 110 157 108 114",
+   "views": [
+    [
+     "steps/29-gap.png",
+     "gap"
+    ],
+    [
+     "steps/29-gapr.png",
+     "gapr"
+    ],
+    [
+     "steps/29-pins.png",
+     "pins"
+    ],
+    [
+     "steps/29-detail.png",
+     "detail"
+    ],
+    [
+     "steps/29.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "6558",
+     1
+    ],
+    [
+     2,
+     "6590",
+     4
+    ],
+    [
+     1,
+     "60483",
+     4
+    ],
+    [
+     1,
+     "60483",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Insert all four long pins from below into the two bumper elbows. Lift the 15L beam over them before closing either corner.",
+    "Sett alle de fire lange pinnene inn i de to vinkelstykkene på støtfangeren nedenfra. Løft 15L-bjelken opp på pinnene før du lukker noen av hjørnene.",
+    "Вставьте все четыре длинных штифта снизу в два уголка бампера. Поднимите балку 15L и наденьте её на штифты, прежде чем закрывать любой из двух углов.",
+    "Stecke alle vier langen Stifte von unten in die beiden Winkelstücke des Stoßfängers. Hebe den 15L-Balken auf die Stifte, bevor du eine der beiden Ecken schließt."
+   ],
+   "refs": "205 209 227 228 175",
+   "views": [
+    [
+     "steps/30-pins.png",
+     "pins"
+    ],
+    [
+     "steps/30-detail.png",
+     "detail"
+    ],
+    [
+     "steps/30.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "6558",
+     1
+    ],
+    [
+     1,
+     "32278",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Lift the 13L beams onto the exposed pins under both walls. Fit the two long pins from below on the left only.",
+    "Løft 13L-bjelkene opp på de utstikkende pinnene under begge sideveggene. Sett inn de to lange pinnene nedenfra bare på venstre side.",
+    "Поднимите балки 13L и наденьте их на выступающие штифты под обеими стенками. Вставьте два длинных штифта снизу только с левой стороны.",
+    "Hebe die 13L-Balken auf die herausragenden Stifte unter beiden Seitenwänden. Setze die beiden langen Stifte nur links von unten ein."
+   ],
+   "refs": "138 119 148 151",
+   "views": [
+    [
+     "steps/31-joint.png",
+     "joint"
+    ],
+    [
+     "steps/31-detail.png",
+     "detail"
+    ],
+    [
+     "steps/31.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "41239",
+     14
+    ],
+    [
+     2,
+     "6558",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit the two 7L beams and both rear elbows from below. Keep the rear bushes aligned. Insert the three long pins on the right from below.",
+    "Monter de to 7L-bjelkene og begge de bakre vinkelstykkene nedenfra. Hold de bakre bøssingene på linje. Sett inn de tre lange pinnene på høyre side nedenfra.",
+    "Установите снизу две балки 7L и оба задних уголка. Следите, чтобы задние втулки оставались на одной линии. Вставьте три длинных штифта справа снизу.",
+    "Montiere die beiden 7L-Balken und beide hinteren Winkelstücke von unten. Halte die hinteren Buchsen aufeinander ausgerichtet. Setze die drei langen Stifte rechts von unten ein."
+   ],
+   "refs": "149 127 154 113 128 129 121",
+   "views": [
+    [
+     "steps/32-pins.png",
+     "pins"
+    ],
+    [
+     "steps/32-joint.png",
+     "joint"
+    ],
+    [
+     "steps/32-detail.png",
+     "detail"
+    ],
+    [
+     "steps/32.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "32524",
+     14
+    ],
+    [
+     2,
+     "32140",
+     14
+    ],
+    [
+     3,
+     "6558",
+     1
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Seat all four small elbows beneath the bumper beam. Insert a short pin from below into each elbow. Their ends should face down.",
+    "Monter alle de fire små vinkelstykkene under støtfangerbjelken. Sett en kort pinne inn i hvert vinkelstykke nedenfra. Pinneendene skal peke ned.",
+    "Установите все четыре маленьких уголка под балкой бампера. Вставьте снизу в каждый уголок по короткому штифту. Концы штифтов должны смотреть вниз.",
+    "Setze alle vier kleinen Winkelstücke unter den Stoßfängerbalken. Stecke von unten einen kurzen Stift in jedes Winkelstück. Die Stiftenden sollen nach unten zeigen."
+   ],
+   "refs": "171 200 204 229 172 199 206 230",
+   "views": [
+    [
+     "steps/33-pins.png",
+     "pins"
+    ],
+    [
+     "steps/33-joint.png",
+     "joint"
+    ],
+    [
+     "steps/33-detail.png",
+     "detail"
+    ],
+    [
+     "steps/33.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "32140",
+     14
+    ],
+    [
+     4,
+     "2780",
+     0
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "On the bench, use the axle pins to fit two cross blocks under the 13L beam. Add the four-pin block above it. Push the bent connectors on from the display side and cap them with the 3L beam. Lift the entire unit into the bumper from below.",
+    "Arbeid på bordet. Fest to tverrkoblinger under 13L-bjelken med akselpinnene. Sett klossen med fire pinner oppå bjelken. Trykk de bøyde koblingene på fra skjermsiden og sett 3L-bjelken oppå dem. Løft hele enheten inn i støtfangeren nedenfra.",
+    "На рабочем столе закрепите два поперечных соединителя под балкой 13L штифтами с полуосью. Сверху на балку установите блок с четырьмя штифтами. Наденьте изогнутые соединители со стороны экрана и накройте их балкой 3L. Поднимите весь узел снизу внутрь бампера.",
+    "Befestige auf der Arbeitsfläche zwei Kreuzverbinder mit den Achsstiften unter dem 13L-Balken. Setze den Vierstiftblock oben auf den Balken. Drücke die gebogenen Verbinder von der Displayseite auf und setze den 3L-Balken darauf. Hebe die gesamte Baugruppe von unten in den Stoßfänger."
+   ],
+   "refs": "173 178 181 177 180 174 176 179 182",
+   "views": [
+    [
+     "steps/34-bench.png",
+     "bench"
+    ],
+    [
+     "steps/34-gap.png",
+     "gap"
+    ],
+    [
+     "steps/34-joint.png",
+     "joint"
+    ],
+    [
+     "steps/34-detail.png",
+     "detail"
+    ],
+    [
+     "steps/34.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     1,
+     "41239",
+     14
+    ],
+    [
+     2,
+     "43093",
+     1
+    ],
+    [
+     2,
+     "6536",
+     4
+    ],
+    [
+     1,
+     "48989",
+     71
+    ],
+    [
+     2,
+     "55615",
+     71
+    ],
+    [
+     1,
+     "32523",
+     71
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Fit two long pins on the left and one on the right from below. Lift both 15L side beams over the pins. Now add the four long pins at the bumper end.",
+    "Sett inn to lange pinner til venstre og én til høyre nedenfra. Løft begge 15L-sidebjelkene opp på pinnene. Sett nå inn de fire lange pinnene ved støtfangeren.",
+    "Вставьте снизу два длинных штифта слева и один справа. Поднимите обе боковые балки 15L и наденьте их на штифты. Теперь вставьте четыре длинных штифта со стороны бампера.",
+    "Setze von unten links zwei lange Stifte und rechts einen ein. Hebe beide 15L-Seitenbalken auf die Stifte. Setze jetzt die vier langen Stifte am Stoßfängerende ein."
+   ],
+   "refs": "165 169 126 152 122 170 201 203 231",
+   "views": [
+    [
+     "steps/35-pins.png",
+     "pins"
+    ],
+    [
+     "steps/35-joint.png",
+     "joint"
+    ],
+    [
+     "steps/35-detail.png",
+     "detail"
+    ],
+    [
+     "steps/35.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     7,
+     "6558",
+     1
+    ],
+    [
+     2,
+     "32278",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Insert two short pins from below in each side beam. Fit one 11L beam per side over the projecting pins.",
+    "Sett inn to korte pinner nedenfra i hver sidebjelke. Sett en 11L-bjelke på de utstikkende pinnene på hver side.",
+    "Вставьте снизу по два коротких штифта в каждую боковую балку. С каждой стороны наденьте на выступающие штифты по балке 11L.",
+    "Setze von unten zwei kurze Stifte in jeden Seitenbalken ein. Stecke auf jeder Seite einen 11L-Balken auf die herausragenden Stifte."
+   ],
+   "refs": "167 168 240 124 166 125",
+   "views": [
+    [
+     "steps/36-pins.png",
+     "pins"
+    ],
+    [
+     "steps/36-detail.png",
+     "detail"
+    ],
+    [
+     "steps/36.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "32525",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Add four short pins beneath the bumper corners. Lift both yellow 3 × 5 elbows onto the exposed long and short pins.",
+    "Sett inn fire korte pinner under hjørnene på støtfangeren. Løft begge de gule 3 × 5-vinkelstykkene opp på de utstikkende lange og korte pinnene.",
+    "Вставьте четыре коротких штифта под углами бампера. Поднимите оба жёлтых уголка 3 × 5 и наденьте их на выступающие длинные и короткие штифты.",
+    "Setze vier kurze Stifte unter den Ecken des Stoßfängers ein. Hebe beide gelben 3 × 5-Winkelstücke auf die herausragenden langen und kurzen Stifte."
+   ],
+   "refs": "207 208 233 234 202 232",
+   "views": [
+    [
+     "steps/37-pins.png",
+     "pins"
+    ],
+    [
+     "steps/37-detail.png",
+     "detail"
+    ],
+    [
+     "steps/37.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     4,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "32526",
+     14
+    ]
+   ]
+  },
+  {
+   "caption": [
+    "Insert a short pin into each rear corner. Hold the red bushes above the last two 2L beams. Lift the beams onto the pins, then thread both 6L axles upward through the stacks. Check the wheels and rear rollers by hand and keep all leads clear.",
+    "Sett en kort pinne i hvert bakre hjørne. Hold de røde bøssingene over de to siste 2L-bjelkene. Løft bjelkene opp på pinnene og før deretter begge 6L-akslene nedenfra og opp gjennom de stablede delene. Sjekk hjulene og de bakre rullene for hånd og hold alle kablene unna dem.",
+    "Вставьте по короткому штифту в каждый задний угол. Удерживайте красные втулки над двумя последними балками 2L. Поднимите балки и наденьте их на штифты, затем проденьте обе оси 6L снизу вверх через все слои деталей. Проверьте колёса и задние ролики вручную. Держите все кабели в стороне от них.",
+    "Stecke in jede hintere Ecke einen kurzen Stift. Halte die roten Buchsen über den letzten beiden 2L-Balken. Hebe die Balken auf die Stifte und führe dann beide 6L-Achsen von unten nach oben durch die Stapel. Prüfe die Räder und die hinteren Rollen von Hand und halte alle Kabel davon fern."
+   ],
+   "refs": "153 123 158 111 159 112 155 109",
+   "views": [
+    [
+     "steps/38-gap.png",
+     "gap"
+    ],
+    [
+     "steps/38-gapr.png",
+     "gapr"
+    ],
+    [
+     "steps/38-detail.png",
+     "detail"
+    ],
+    [
+     "steps/38.png",
+     "full"
+    ]
+   ],
+   "tray": [
+    [
+     2,
+     "2780",
+     0
+    ],
+    [
+     2,
+     "6590",
+     4
+    ],
+    [
+     1,
+     "60483",
+     4
+    ],
+    [
+     1,
+     "60483",
+     14
+    ],
+    [
+     2,
+     "3706",
+     0
+    ]
+   ]
+  }
+ ],
+ "terms": {
+  "99455": [
+   "Medium motor",
+   "Mellomstor motor",
+   "Средний мотор",
+   "Mittlerer Motor"
+  ],
+  "4519": [
+   "3L axle",
+   "3L-aksel",
+   "Ось 3L",
+   "3L-Achse"
+  ],
+  "32270": [
+   "12-tooth double bevel gear",
+   "Dobbelt konisk tannhjul, 12 tenner",
+   "Двусторонняя шестерня, 12 зубьев",
+   "Doppelkegelrad, 12 Zähne"
+  ],
+  "43093": [
+   "Axle pin",
+   "Akselpinne",
+   "Штифт с полуосью",
+   "Achsstift"
+  ],
+  "87408": [
+   "Toggle joint",
+   "Vippeledd",
+   "Шарнир",
+   "Kippgelenk"
+  ],
+  "60485": [
+   "9L axle",
+   "9L-aksel",
+   "Ось 9L",
+   "9L-Achse"
+  ],
+  "6590": [
+   "Bush",
+   "Bøssing",
+   "Втулка",
+   "Buchse"
+  ],
+  "32316": [
+   "5L beam",
+   "5L-bjelke",
+   "Балка 5L",
+   "5L-Balken"
+  ],
+  "48989": [
+   "Four-pin cross block",
+   "Tverrkobling med fire pinner",
+   "Поперечный блок с 4 штифтами",
+   "Kreuzverbinder mit vier Stiften"
+  ],
+  "41239": [
+   "13L beam",
+   "13L-bjelke",
+   "Балка 13L",
+   "13L-Balken"
+  ],
+  "6558": [
+   "3L friction pin",
+   "3L-friksjonspinne",
+   "Штифт 3L с трением",
+   "3L-Reibungsstift"
+  ],
+  "40490": [
+   "9L beam",
+   "9L-bjelke",
+   "Балка 9L",
+   "9L-Balken"
+  ],
+  "2780": [
+   "Friction pin",
+   "Friksjonspinne",
+   "Штифт с трением",
+   "Reibungsstift"
+  ],
+  "6536": [
+   "1×2 cross block",
+   "Tverrkobling 1×2",
+   "Поперечный блок 1×2",
+   "Kreuzverbinder 1×2"
+  ],
+  "99380": [
+   "Gyro sensor",
+   "Gyrosensor",
+   "Гироскоп",
+   "Gyrosensor"
+  ],
+  "32062": [
+   "2L axle",
+   "2L-aksel",
+   "Ось 2L",
+   "2L-Achse"
+  ],
+  "4185": [
+   "Pulley",
+   "Remskive",
+   "Шкив",
+   "Riemenscheibe"
+  ],
+  "42003": [
+   "Axle–pin–pin block",
+   "Aksel–pinne–pinne",
+   "Блок ось–штифт–штифт",
+   "Achse–Stift–Stift"
+  ],
+  "95646": [
+   "EV3 brick",
+   "EV3-kloss",
+   "Блок EV3",
+   "EV3-Stein"
+  ],
+  "55615": [
+   "Four-pin elbow",
+   "Vinkel med fire pinner",
+   "Уголок с 4 штифтами",
+   "Winkel mit vier Stiften"
+  ],
+  "32524": [
+   "7L beam",
+   "7L-bjelke",
+   "Балка 7L",
+   "7L-Balken"
+  ],
+  "32278": [
+   "15L beam",
+   "15L-bjelke",
+   "Балка 15L",
+   "15L-Balken"
+  ],
+  "32525": [
+   "11L beam",
+   "11L-bjelke",
+   "Балка 11L",
+   "11L-Balken"
+  ],
+  "32184": [
+   "Axle–pin–axle block",
+   "Aksel–pinne–aksel",
+   "Блок ось–штифт–ось",
+   "Achse–Stift–Achse"
+  ],
+  "32140": [
+   "2×4 angle beam",
+   "Vinkelbjelke 2×4",
+   "Угловая балка 2×4",
+   "Winkelbalken 2×4"
+  ],
+  "95650": [
+   "Colour sensor",
+   "Fargesensor",
+   "Датчик цвета",
+   "Farbsensor"
+  ],
+  "63869": [
+   "3×2 cross block",
+   "Tverrkobling 3×2",
+   "Поперечный блок 3×2",
+   "Kreuzverbinder 3×2"
+  ],
+  "60483": [
+   "2L beam",
+   "2L-bjelke",
+   "Балка 2L",
+   "2L-Balken"
+  ],
+  "32523": [
+   "3L beam",
+   "3L-bjelke",
+   "Балка 3L",
+   "3L-Balken"
+  ],
+  "2902": [
+   "Motorcycle tyre",
+   "Motorsykkeldekk",
+   "Мотоциклетная шина",
+   "Motorradreifen"
+  ],
+  "2903": [
+   "Motorcycle rim",
+   "Motorsykkelfelg",
+   "Мотоциклетный обод",
+   "Motorradfelge"
+  ],
+  "3706": [
+   "6L axle",
+   "6L-aksel",
+   "Ось 6L",
+   "6L-Achse"
+  ],
+  "6589": [
+   "12-tooth bevel gear",
+   "Konisk tannhjul, 12 tenner",
+   "Коническая шестерня, 12 зубьев",
+   "Kegelrad, 12 Zähne"
+  ],
+  "32123a": [
+   "Half bush",
+   "Halvbøssing",
+   "Полувтулка",
+   "Halbbuchse"
+  ],
+  "3708": [
+   "12L axle",
+   "12L-aksel",
+   "Ось 12L",
+   "12L-Achse"
+  ],
+  "55981": [
+   "Open rim 14×18",
+   "Åpen felg 14×18",
+   "Открытый обод 14×18",
+   "Offene Felge 14×18"
+  ],
+  "32526": [
+   "3×5 angle beam",
+   "Vinkelbjelke 3×5",
+   "Угловая балка 3×5",
+   "Winkelbalken 3×5"
+  ]
+ },
+ "colors": {
+  "0": [
+   "Black",
+   "Svart",
+   "Чёрный",
+   "Schwarz"
+  ],
+  "1": [
+   "Blue",
+   "Blå",
+   "Синий",
+   "Blau"
+  ],
+  "4": [
+   "Red",
+   "Rød",
+   "Красный",
+   "Rot"
+  ],
+  "14": [
+   "Yellow",
+   "Gul",
+   "Жёлтый",
+   "Gelb"
+  ],
+  "15": [
+   "White",
+   "Hvit",
+   "Белый",
+   "Weiß"
+  ],
+  "19": [
+   "Tan",
+   "Beige",
+   "Бежевый",
+   "Beige"
+  ],
+  "28": [
+   "Dark tan",
+   "Mørk beige",
+   "Тёмно-бежевый",
+   "Dunkelbeige"
+  ],
+  "47": [
+   "Clear",
+   "Klar",
+   "Прозрачный",
+   "Transparent"
+  ],
+  "71": [
+   "Light grey",
+   "Lys grå",
+   "Светло-серый",
+   "Hellgrau"
+  ],
+  "72": [
+   "Dark grey",
+   "Mørk grå",
+   "Тёмно-серый",
+   "Dunkelgrau"
+  ]
+ },
+ "ui": {
+  "overview": [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Übersicht"
+  ],
+  "step": [
+   "Step",
+   "Trinn",
+   "Шаг",
+   "Schritt"
+  ],
+  "prev": [
+   "Back",
+   "Tilbake",
+   "Назад",
+   "Zurück"
+  ],
+  "next": [
+   "Next",
+   "Neste",
+   "Дальше",
+   "Weiter"
+  ],
+  "parts": [
+   "Add these pieces",
+   "Legg til disse delene",
+   "Добавьте эти детали",
+   "Diese Teile einbauen"
+  ],
+  "inventory": [
+   "All parts",
+   "Alle deler",
+   "Все детали",
+   "Alle Teile"
+  ],
+  "source": [
+   "Sources and fit",
+   "Kilder og passform",
+   "Источники и проверка",
+   "Quellen und Passung"
+  ],
+  "static": [
+   "Static reconstruction. No physical test.",
+   "Statisk modell. Ikke fysisk testet.",
+   "Статическая модель. Физических испытаний не было.",
+   "Statisches Modell. Kein Praxistest."
+  ],
+  "refs": [
+   "source bricks",
+   "deler i kilden",
+   "детали оригинала",
+   "Originalteile"
+  ],
+  "full": [
+   "Assembly",
+   "Montering",
+   "Сборка",
+   "Aufbau"
+  ],
+  "detail": [
+   "Detail",
+   "Detalj",
+   "Деталь",
+   "Detail"
+  ],
+  "joint": [
+   "Isolated parts",
+   "Utvalgte deler",
+   "Отдельные детали",
+   "Einzelteile"
+  ],
+  "cover": [
+   "Overview",
+   "Oversikt",
+   "Обзор",
+   "Übersicht"
+  ],
+  "front": [
+   "End A",
+   "Ende A",
+   "Торец A",
+   "Seite A"
+  ],
+  "back": [
+   "End B",
+   "Ende B",
+   "Торец B",
+   "Seite B"
+  ],
+  "underside": [
+   "Underside",
+   "Underside",
+   "Вид снизу",
+   "Unterseite"
+  ],
+  "bench": [
+   "Build separately",
+   "Bygg for seg",
+   "Соберите отдельно",
+   "Separat bauen"
+  ],
+  "pins": [
+   "Fasteners",
+   "Fester",
+   "Крепления",
+   "Befestigung"
+  ],
+  "gap": [
+   "Clearance",
+   "Klaring",
+   "Зазор",
+   "Freiraum"
+  ],
+  "test": [
+   "Beam fit",
+   "Bjelkefeste",
+   "Посадка балок",
+   "Balkensitz"
+  ],
+  "offset": [
+   "Before sliding",
+   "Før innskyving",
+   "Перед сдвигом",
+   "Vor dem Einschieben"
+  ],
+  "approach": [
+   "Approach",
+   "Før montering",
+   "Перед установкой",
+   "Vor dem Einsetzen"
+  ],
+  "gapr": [
+   "Clearance R",
+   "Klaring H",
+   "Зазор справа",
+   "Freiraum rechts"
+  ],
+  "preload": [
+   "Pins first",
+   "Pinner først",
+   "Сначала штифты",
+   "Zuerst Stifte"
+  ],
+  "beam": [
+   "Add the beam",
+   "Sett på bjelken",
+   "Затем балка",
+   "Dann Balken"
+  ]
+ }
+}
+</script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s)
+const {cards,ui,terms,colors}=JSON.parse($('#book').textContent)
+const lang=$('#lang'),jump=$('#jump'),pic=$('#pic'),last=cards.length-1
+let page=0,view=0
+function show(){
+ const l=lang.selectedIndex,t=k=>ui[k][l],step=cards[page]
+ document.documentElement.lang=lang.value
+ jump.setAttribute('aria-label',t('step'))
+ $('#prev').textContent='← '+t('prev')
+ $('#prev').disabled=page===0
+ $('#next').textContent=t('next')+' →'
+ $('#next').disabled=page===last
+ jump.replaceChildren(...cards.map((_,i)=>new Option(i?t('step')+' '+i+' / '+last:t('overview'),i)))
+ jump.selectedIndex=page
+ $('progress').max=last
+ $('progress').value=page
+ $('h2').textContent=jump.selectedOptions[0].text
+ $('#caption').textContent=step.caption[l]
+ $('#refs').textContent=page?'LXF · '+t('refs')+' '+step.refs:t('static')
+ $('#all').textContent=t('inventory')
+ $('#fit').textContent=t('source')
+ const row=$('.views')
+ row.replaceChildren()
+ step.views.forEach(([src,k],j)=>{
+   const b=document.createElement('button')
+   b.textContent=t(k)
+   b.setAttribute('aria-pressed',j===view)
+   b.onclick=()=>{view=j;show()}
+   row.appendChild(b)
+ })
+ const [file,k]=step.views[view]
+ pic.alt=$('h2').textContent+' · '+t(k)
+ pic.src=file
+ $('#zoom').href=file
+ $('h3').textContent=page?t('parts')+' · '+step.tray.reduce((n,p)=>n+p[0],0):''
+ $('.parts').replaceChildren(...step.tray.map(([n,d,c])=>{
+    const li=document.createElement('li'),count=document.createElement('b'),name=document.createElement('span'),code=document.createElement('code')
+    count.textContent=n+' ×'
+    name.textContent=terms[d][l]+(d==='11145'||d==='99455'||d==='99380'||d.startsWith('956')?'':' · '+colors[c][l])
+    code.textContent=d
+    li.append(count,name,code)
+    return li
+ }))
+}
+function go(i){if(i<0||i>last)return;page=i;view=0;show();window.scrollTo(0,0)}
+lang.onchange=show
+jump.onchange=()=>go(jump.selectedIndex)
+$('#prev').onclick=()=>go(page-1)
+$('#next').onclick=()=>go(page+1)
+document.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.ctrlKey||e.altKey||e.metaKey)return
+ if(e.key==='ArrowLeft')go(page-1)
+ if(e.key==='ArrowRight')go(page+1)
+})
+show()
+})()
+</script>
+```
