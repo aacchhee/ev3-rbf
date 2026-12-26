@@ -1,0 +1,184 @@
+0 Open Axle · 383 · Original variant
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors, inspired by FLLCasts 383 - https://www.fllcasts.com/materials/383-dwell-lego-mindstorms-ev3-car-with-a-medium-motor
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Set the differential crown on the right.
+1 72 0 0 0 0 0 1 0 1 0 -1 0 0 62821.dat
+0 STEP
+0 // Place the planet on the upper stud. Turn it until both side gears mesh, teeth inward.
+1 19 -17 0 0 0 0 1 0 1 0 -1 0 0 6589.dat
+1 19 0 -17 0 0.965925826 -0.258819045 0 0 0 1 -0.258819045 -0.965925826 0 6589.dat
+1 19 17 0 0 0 0 -1 0 1 0 1 0 0 6589.dat
+0 STEP
+0 // Seat the case inside a 5 × 7 frame. Turn the 20-tooth pinion at the short end until its teeth enter the gaps in the crown.
+1 71 0 0 0 1 0 0 0 1 0 0 0 1 64179.dat
+1 0 0 0 40 0.987688341 -0.156434465 0 0.156434465 0.987688341 0 0 0 1 32269.dat
+0 STEP
+0 // Feed a 4L axle through the end wall into the pinion. Add a bush outside.
+1 0 0 0 70 0 0.987688341 -0.156434465 0 0.156434465 0.987688341 1 0 0 3705.dat
+1 71 0 0 80 0.987688341 -0.156434465 0 0.156434465 0.987688341 0 0 0 1 3713.dat
+0 STEP
+0 // Slide the drive motor onto the axle. Turn the output hub to fit. The cable socket faces the steering end.
+1 15 0 0 90 1 0 0 0 1 0 0 0 1 99455.dat
+0 STEP
+0 // Fit two black pins to each side of the motor nose.
+1 0 -30 -20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -20 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 20 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit both red beams vertically. Keep the middle holes clear.
+1 4 -40 0 100 0 1 0 0 0 1 1 0 0 32523.dat
+1 4 40 0 100 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Place two pins in each frame side and one in each red beam.
+1 0 -50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 100 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Work off the chassis. Push one black pin through the bottom of each blue post and each white L beam. Leave one hole length outward.
+1 0 -50 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 0 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -40 -20 80 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 40 -20 80 0 1 0 0 0 1 1 0 0 32523.dat
+1 15 -40 -40 100 0 -1 0 1 0 0 0 0 1 32526.dat
+1 15 40 -40 100 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // On each loose 13L rail fit the blue post inside hole 7 and the white leg inside hole 12, arm pointing back. Press the units onto pins 1, 5 and 8.
+1 71 -60 0 80 0 1 0 -1 0 0 0 0 1 41239.dat
+1 71 60 0 80 0 1 0 -1 0 0 0 0 1 41239.dat
+0 STEP
+0 // Pass each 8L half-shaft through its two bearings into its own side gear. Keep the centre clear.
+1 0 -90 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+1 0 90 0 0 1 0 0 0 1 0 0 0 1 3707.dat
+0 STEP
+0 // Fit two spacers per shaft. Check the crown can turn between the frame walls.
+1 71 -80 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 80 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Pin a blue spacer to holes 2 and 4 of each long arm. Use short ends in the posts and grey axles at the elbows. Face the eyes apart.
+1 71 -60 -40 -20 1 0 0 0 0 1 0 -1 0 6536.dat
+1 4 -70 -40 -20 1 0 0 0 1 0 0 0 1 32062.dat
+1 1 -60 -40 80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -60 -40 180 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 -60 -40 180 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 -60 -40 140 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -60 -40 120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -60 -40 160 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 60 -40 -20 1 0 0 0 0 1 0 -1 0 6536.dat
+1 4 70 -40 -20 1 0 0 0 1 0 0 0 1 32062.dat
+1 1 60 -40 80 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 60 -40 180 1 0 0 0 0 -1 0 1 0 6536.dat
+1 71 60 -40 180 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 60 -40 140 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 60 -40 120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 60 -40 160 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit the white 15L rails to five points per side. Both pins through each spacer keep the deck square. Two holes project at the front.
+1 15 -80 -40 100 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 80 -40 100 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Overlap the 9L rails by two holes. Pin a grey L beam inside each at holes 4 and 6 counting from the rear. Turn the short legs up.
+1 0 -70 -40 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -40 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -40 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -40 240 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 -40 300 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 60 -40 300 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 -40 -40 280 0 1 0 -1 0 0 0 0 1 32526.dat
+1 71 40 -40 280 0 1 0 -1 0 0 0 0 1 32526.dat
+1 0 -50 -40 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -40 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -40 280 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -40 320 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit red axles in the next-to-last holes. Pin the 9L crossbar above them.
+1 71 -80 -40 360 1 0 0 0 0 -1 0 1 0 6536.dat
+1 4 -70 -40 360 1 0 0 0 1 0 0 0 1 32062.dat
+1 71 80 -40 360 1 0 0 0 0 -1 0 1 0 6536.dat
+1 4 70 -40 360 1 0 0 0 1 0 0 0 1 32062.dat
+1 0 -80 -50 380 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 80 -50 380 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 -60 380 0 0 1 0 1 0 -1 0 0 40490.dat
+0 STEP
+0 // Centre the 5L steering shaft in the bar. Add a bush underneath and a pin on either side above.
+1 0 -20 -70 380 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -70 380 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 0 -40 380 0 -1 0 1 0 0 0 0 1 32073.dat
+1 71 0 -40 380 0 1 0 0 0 1 1 0 0 3713.dat
+0 STEP
+0 // Lower the motor onto the shaft and pins with the socket up. From outside, press a red stop pin through each grey arm into the motor side. Leave the collars outside.
+1 15 0 -70 380 1 0 0 0 0 -1 0 1 0 99455.dat
+1 4 -40 -80 360 1 0 0 0 1 0 0 0 1 32054.dat
+1 4 40 -80 360 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Stack the two cross blocks below the bush. Point the round holes forward and insert long pins.
+1 71 0 -20 380 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 0 0 380 0 0 1 1 0 0 0 1 0 6536.dat
+1 1 0 -20 400 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0 400 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit white L beams on both sides with their long arms pointing back.
+1 15 -20 0 320 0 1 0 -1 0 0 0 0 1 32526.dat
+1 15 20 0 320 0 1 0 -1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Pin a 5L beam outside each arm at holes 1 and 4 counting from the rear.
+1 0 -30 0 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 0 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 0 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -40 0 360 0 1 0 -1 0 0 0 0 1 32316.dat
+1 71 40 0 360 0 1 0 -1 0 0 0 0 1 32316.dat
+0 STEP
+0 // Hold two half bushes between the arms. Feed a separate 9L axle into each from hole 2. Add four outer bushes. Leave running clearance.
+1 71 -90 0 340 1 0 0 0 1 0 0 0 1 60485.dat
+1 71 90 0 340 1 0 0 0 1 0 0 0 1 60485.dat
+1 14 -5 0 340 0 0 1 0 1 0 -1 0 0 32123.dat
+1 14 5 0 340 0 0 1 0 1 0 -1 0 0 32123.dat
+1 71 -60 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -80 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -100 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -120 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 60 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 80 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 100 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 120 0 340 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit the tyres and slide both wheels on with the deep recess outward.
+1 71 -130 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -130 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 130 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 130 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Fit a full bush to each rear shaft. Check the differential turns without binding.
+1 71 -160 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 160 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit the tyres and slide both wheels on with the deep recess outward.
+1 71 -150 0 340 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -150 0 340 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 150 0 340 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 150 0 340 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Fit yellow half bushes on the two front shafts. Check that each front wheel turns freely.
+1 14 -175 0 340 0 0 1 0 1 0 -1 0 0 32123.dat
+1 14 175 0 340 0 0 1 0 1 0 -1 0 0 32123.dat
+0 STEP
+0 // Bridge the eye pairs above the drive motor. Leave four blue ends upward.
+1 71 0 -60 -40 0 0 1 0 1 0 -1 0 0 32524.dat
+1 71 0 -60 200 0 0 1 0 1 0 -1 0 0 32524.dat
+1 1 -60 -60 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 -60 -60 200 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 -60 -40 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 -60 200 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Lower the controller after checking cable access. Leave the front axle straight. Steering stops remain untested.
+1 15 0 -160 80 1 0 0 0 1 0 0 0 1 95646.dat
