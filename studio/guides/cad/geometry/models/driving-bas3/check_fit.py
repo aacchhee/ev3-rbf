@@ -49,6 +49,17 @@ def main():
         _, name, matrix = rows[index]
         return placed(library.triangles(name), matrix)
 
+    # The stop flanges must meet the face, never enter the cross holes.
+    for pin, seat, face in [(13, 1, 30), (38, 26, 30), (17, 15, 90), (42, 40, 90)]:
+        shoulder = 78 if face == 30 else 38
+        assert abs(rows[pin][2][0, 3]) - shoulder == face
+        assert not len(hits(triangles(pin), triangles(seat))), pin
+    for axle, rim, tyre, pointer in [(13, 81, 82, 83), (38, 87, 88, 89)]:
+        tip = triangles(pointer)
+        assert np.isclose(abs(triangles(axle)[:, :, 0]).max() - abs(tip[:, :, 0]).min(), 8.5)
+        assert not len(hits(triangles(rim), tip)) and not len(hits(triangles(tyre), tip))
+    print("Both pointers clear the tyres and rims. All four stop flanges seat outside the bores.")
+
     assert rows[96][1] == rows[113][1] == '32270.dat'
     motor, fork = triangles(96), triangles(113)
     a, b = (rows[i][2][:3, 3] for i in (96, 113))

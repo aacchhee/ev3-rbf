@@ -14,13 +14,13 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 1 / 37
 
-**EN** · Start with one large motor. Push the long blue pin through the middle top hole. Press the bent rail onto it with the short leg towards the red hub.
+**EN** · Start with one large motor. Push the long blue pin through the round top hole nearest the red hub. Press the bent rail onto it with the short leg towards the hub.
 
-**NB** · Begynn med én stor motor. Skyv den lange blå pinnen gjennom det midterste hullet øverst. Trykk den bøyde skinnen på pinnen med den korte enden mot det røde navet.
+**NB** · Begynn med én stor motor. Skyv den lange blå pinnen gjennom det runde hullet øverst nærmest det røde navet. Trykk den bøyde skinnen på pinnen med den korte enden mot navet.
 
-**RU** · Возьмите один большой мотор. Вставьте длинный синий штифт в среднее отверстие сверху. Наденьте на него изогнутую балку коротким концом к красной ступице.
+**RU** · Возьмите один большой мотор. Вставьте длинный синий штифт в верхнее круглое отверстие, ближайшее к красной ступице. Наденьте на него изогнутую балку коротким концом к ступице.
 
-**DE** · Nimm einen großen Motor. Schiebe den langen blauen Stift durch das mittlere Loch oben. Drücke die gebogene Schiene mit dem kurzen Schenkel zur roten Nabe hin auf den Stift.
+**DE** · Nimm einen großen Motor. Schiebe den langen blauen Stift durch das obere runde Loch direkt an der roten Nabe. Drücke die gebogene Schiene mit dem kurzen Schenkel zur Nabe hin auf den Stift.
 
 1 × `95658` · 1 × `6558` · 1 × `32271`
 
@@ -366,13 +366,13 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 23 / 37
 
-**EN** · Fit a tyre around a rim. Slide the wheel onto the drive axle, spokes out, and add a white pointer.
+**EN** · Fit a tyre to the rim. Slide the wheel onto the axle with the spokes out. Press the white pointer onto the tip of the axle with its curved tooth bending away from the tyre.
 
-**NB** · Tre et dekk på en felg. Skyv hjulet inn på drivakselen med eikene ut og sett på en hvit viser.
+**NB** · Sett dekket på felgen. Skyv hjulet inn på akselen med eikene ut. Trykk den hvite viseren på akselenden slik at spissen bøyer seg bort fra dekket.
 
-**RU** · Наденьте шину на обод. Установите колесо на ведущую ось спицами наружу и добавьте белый указатель.
+**RU** · Наденьте шину на диск. Установите колесо спицами наружу. Насадите белый указатель на конец оси так, чтобы его кончик изгибался в сторону от шины.
 
-**DE** · Ziehe einen Reifen auf eine Felge. Schiebe das Rad mit den Speichen nach außen auf die Antriebsachse und setze einen weißen Zeiger auf.
+**DE** · Ziehe den Reifen auf die Felge. Schiebe das Rad mit den Speichen nach außen auf die Achse. Stecke den weißen Zeiger so auf das Achsende, dass sich seine Spitze vom Reifen wegbiegt.
 
 1 × `56145` · 1 × `44309` · 1 × `41669`
 
@@ -398,13 +398,13 @@ Ahmad Sahar, Tomafuwi Productions · [PDF](https://ev3lessons.com/RobotDesigns/i
 
 ## 25 / 37
 
-**EN** · Fit the second wheel and pointer. Route the motor leads to B and C clear of both tyres, as on pages 84–89.
+**EN** · Fit the second wheel and point the curved tip away from the tyre as before. Route the leads to B and C clear of both tyres as on pages 84–89.
 
-**NB** · Monter det andre hjulet og viseren. Før motorkablene til B og C som vist på side 84–89. Pass på at kablene ikke berører dekkene.
+**NB** · Monter det andre hjulet med spissen på viseren vendt bort fra dekket. Legg kablene til B og C slik at de går klar av begge dekkene som på side 84–89.
 
-**RU** · Установите второе колесо и указатель. Проложите кабели моторов к портам B и C, как на страницах 84–89. Кабели не должны касаться шин.
+**RU** · Установите второе колесо. Направьте загнутый кончик указателя от шины. Проложите провода к портам B и C вдали от обеих шин, как на страницах 84–89.
 
-**DE** · Bringe das zweite Rad und den Zeiger an. Führe die Motorkabel wie auf den Seiten 84–89 zu B und C. Halte die Kabel von beiden Reifen fern.
+**DE** · Montiere das zweite Rad. Die Spitze des Zeigers zeigt wieder vom Reifen weg. Führe die Kabel wie auf den Seiten 84–89 mit Abstand zu beiden Reifen zu B und C.
 
 1 × `56145` · 1 × `44309` · 1 × `41669`
 

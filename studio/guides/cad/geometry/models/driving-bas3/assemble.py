@@ -60,12 +60,12 @@ def side(s, photos):
     for y in (-20, 20):
         part(2780, black, s*110, y, 0)
     step(hub, 'Drive axle and bearing')
-    part(55013, dark, s*110, 0, 0, out(-s))
+    part(55013, dark, s*108, 0, 0, out(-s))
     part(32523, black, s*120, 0, 0, 'zxy')
     step(foot, 'Bent support and stop axle')
     part(32348, black, s*100, 4, 148, 'YXZ')
     part(43093, blue, s*90, -44, 52, tilt(out(s), rail_angle))
-    part(87083, dark, s*130, 4, 148, out(-s))
+    part(87083, dark, s*128, 4, 148, out(-s))
 
 
 side(1, (5, 9, 11, 15, 18))
@@ -124,7 +124,7 @@ for s, brace, wheel in ((1, 70, 75), (-1, 78, 83)):
     step(wheel, 'Wheel and pointer')
     part(56145, black, s*159, 0, 0, 'zyX' if s == 1 else 'Zyx')
     part(44309, black, s*159, 0, 0, 'Zyx')
-    part(41669, white, s*189, 0, 0, 'yXz')
+    part(41669, white, s*189, 0, 0, 'Yxz' if s == 1 else 'yXz')
 
 step(93, 'Lift motor and first 12T double bevel gear')
 part(99455, white, 0, -80, 130, 'xYZ')

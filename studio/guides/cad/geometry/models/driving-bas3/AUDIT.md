@@ -33,6 +33,8 @@ The numbers count the cover as page 1. Start with two bare EV3 large motors and 
 
 ## What to compare
 
+Use the upper round hole nearest the hub in [the first motor view](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=3). Keep the middle cross hole free. Seat the 8L and 4L axle flanges against the inner faces. Each stop takes up 2 LDraw units outside its bore. In [the first wheel](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=75) and [its mirror](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=83) turn the curved white tips outwards. The drawing leaves 8.5 units of each drive axle inside the pointer. Check grip and tyre clearance by hand.
+
 Check all fourteen blue 43093 pins. The cross ends seat in the outer bent beams, the red 6536 elbows on page 24, the red rear brackets on pages 55 and 62, and the tips of the black uprights on page 69. The round ends go through the receiving holes. The elbows face up to meet the long blue pins through the side beams on [page 26](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf#page=26).
 
 The 128 placements include the fork at one illustrative intermediate angle. Check the paired red sleeves on page 44, rear wheel brackets on page 59, raised motor lugs on page 97 and yellow spacers on page 120. The fork angle, pointer orientation, timing of the substitute gears, and pins hidden behind the red pivots are estimates. The scene does not establish backlash or freedom of movement.
