@@ -5,7 +5,7 @@
 author:
   colour: green
   text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
-  models: [cor3, homi3, simple-sugo, quadcopter, porter]
+  models: [cor3, homi3, simple-sugo, quadcopter, porter, nxt-driving-base]
 redrawn:
   colour: green
   text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
@@ -17,11 +17,15 @@ built:
 steps:
   colour: yellow
   text: ["The author shared a 3D model. The building steps are ours.", "Forfatteren har delt en 3D-modell. Byggetrinnene er våre.", "Автор опубликовал 3D-модель. Шаги сборки составили мы.", "Der Autor hat ein 3D-Modell veröffentlicht. Die Bauschritte sind von uns."]
-  models: [track3r, triple-torque, flipper-sumo]
+  models: [track3r, triple-torque, flipper-sumo, endeavour, compact-bot, nxt-camp-bot]
 drawn:
   colour: yellow
   text: ["There is an author's guide. Our own drawings of it still need a second check.", "Det finnes en veiledning fra forfatteren. Tegningene våre av den må kontrolleres en gang til.", "Есть инструкция автора. Наши рисунки к ней ещё нужно проверить второй раз.", "Es gibt eine Anleitung des Autors. Unsere Zeichnungen dazu brauchen noch eine zweite Prüfung."]
   models: []
+own-fix:
+  colour: yellow
+  text: ["These are the author's own pages. One part is a little too short, so we added our own fix. Nobody has tried it yet.", "Dette er forfatterens egne sider. Én del er litt for kort, så vi har lagt til vår egen løsning. Ingen har prøvd den ennå.", "Это страницы самого автора. Одна деталь чуть коротка, поэтому мы добавили своё решение. Его ещё никто не пробовал.", "Das sind die Seiten des Autors. Ein Teil ist etwas zu kurz, deshalb haben wir eine eigene Lösung ergänzt. Noch niemand hat sie ausprobiert."]
+  models: [seesaw]
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
@@ -29,11 +33,11 @@ design:
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
-  models: [nxt-driving-base, seesaw, enterprise, discovery, droidbot-jr, sambot, im-possible-too]
+  models: []
 finished:
   colour: red
   text: ["The pictures show only the finished robot. Drawings of each step are coming.", "Bildene viser bare den ferdige roboten. Tegninger av hvert trinn kommer.", "На рисунках пока только готовый робот. Рисунки каждого шага появятся позже.", "Die Bilder zeigen nur den fertigen Roboter. Zeichnungen für jeden Schritt folgen."]
-  models: [endeavour, compact-bot, cyberbot, nxtbot, nxt-camp-bot, four-wheel-sumo]
+  models: []
 photos:
   colour: red
   text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]
@@ -49,7 +53,7 @@ checking:
 repaired:
   colour: red
   text: ["We repaired this design after our first check. The second check is still running.", "Vi har rettet denne konstruksjonen etter første kontroll. Den andre kontrollen pågår ennå.", "После первой проверки мы исправили эту конструкцию. Вторая проверка ещё идёт.", "Wir haben diese Konstruktion nach der ersten Kontrolle verbessert. Die zweite Kontrolle läuft noch."]
-  models: [raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier, open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge, open-axle, twin-deck, through-shaft, open-differential, long-frame]
+  models: [raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier, open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge, open-axle, twin-deck, through-shaft, open-differential, long-frame, enterprise, discovery, droidbot-jr, sambot, im-possible-too, four-wheel-sumo, cyberbot, nxtbot]
 repair:
   colour: red
   text: ["Our check found a part of this design that has to change. Wait for the next version before you build it.", "Kontrollen vår fant noe i konstruksjonen som må endres. Vent på neste versjon før du bygger.", "При проверке нашлась деталь конструкции, которую надо изменить. Подождите новую версию, прежде чем собирать.", "Bei der Prüfung fanden wir eine Stelle, die geändert werden muss. Warte mit dem Bauen auf die nächste Version."]
