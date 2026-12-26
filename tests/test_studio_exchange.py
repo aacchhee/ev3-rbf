@@ -38,7 +38,7 @@ if __name__ == "__main__":
 
 class LessonExchange(unittest.TestCase):
     def test_same_export_for_python_and_browser_number_spelling(self):
-        a = exchange("convert", source="robot.wait(1.0)")["source"]
+        a = exchange("convert", program=from_python("robot.wait(1.0)"))["source"]
         b = exchange("convert", program=from_python("robot.wait(1)"))["source"]
         self.assertEqual(a, b)
 

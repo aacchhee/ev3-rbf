@@ -107,6 +107,11 @@ function installFiles({capture, show, renamed}) {
       fill();
       render();
     },
+    // Change the text of the programs that wait in other tabs.
+    async rewrite(change) {
+      for (const {state} of list) if (state?.code) state.code = await change(state.code);
+      store();
+    },
     starter() { list[current].starter = true; },
     restored() { list[current].dirty = true; },
     touch() {

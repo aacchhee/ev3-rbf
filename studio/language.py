@@ -3,7 +3,8 @@
 import ast
 import keyword
 import math
-from textwrap import indent
+import re
+from textwrap import dedent, indent
 
 from .catalog import BLOCKS, STEPS
 from .comments import preserve
@@ -170,6 +171,21 @@ def render(b):
     return text
 
 
+def tidy(text):
+    """Leave out brackets around a whole value: if (a > b): and x = (a + b)."""
+    out = []
+    for line in text.split("\n"):
+        found = re.fullmatch(r"(\s*(?:(?:el)?if |while |return |[^\W\d]\w* \+?= ))\((.*)\)(:?)", line)
+        if found:
+            try:
+                if ast.dump(ast.parse(f"({found[2]})")) == ast.dump(ast.parse(found[2])):
+                    line = found[1] + found[2] + found[3]
+            except SyntaxError:
+                pass        # the first and the last bracket are not a pair
+        out.append(line)
+    return "\n".join(out)
+
+
 def suite(body):
     return indent("\n".join(map(render, body)) or "pass", "    ")
 
@@ -188,8 +204,10 @@ def python_only(program):
     return [b for b in every(program) if b["op"] not in BLOCKS]
 
 
-def natural(program):
-    """Rewrite block habits as a student would write them: f(1, 2), for i in range(3), global score."""
+def natural(program, steps=None):
+    """Rewrite block habits as a student would write them: f(1, 2), for i in range(3), global score.
+
+    With steps, rewrite only those steps of the program."""
     known = {b["args"][0]: parameters(b["args"][1]) for b in program if b["op"] == "define"}
     names = {b["args"][0] for b in every(program) if b["op"] in ("set", "change", "variable")}
     own = {name for ps in known.values() for name in ps}
@@ -224,6 +242,8 @@ def natural(program):
                 out.append(new)
         return out
 
+    if steps is not None:
+        return body(steps)
     out = []
     for stack in program:
         new = dict(stack, body=body(stack["body"]), args=list(map(value, stack["args"])))
@@ -266,13 +286,22 @@ class SourceProgram(list):
         self.source = source
 
 
-def to_python(program, previous=None):
+def to_python(program, previous=None, bare=False):
+    """The lesson as a file for any Python editor. Bare text is what Brick Studio shows."""
     validate(program)
     source = getattr(program, "source", "")
-    program = natural(program)
-    body = program[0]["body"] if len(program) == 1 and program[0]["op"] == "start" else program
-    generated = HEAD + suite(body) + TAIL
-    return preserve(previous if previous is not None else source, generated)
+    stacks = natural(program)
+    starts = [s for s in stacks if s["op"] == "start"]
+    if len(stacks) == 1 and starts:
+        text = suite(stacks[0]["body"])
+    elif bare and len(starts) == 1 and all(s["op"] in ("start", "define") for s in stacks):
+        # A program with functions reads like any Python file: the functions first.
+        text = "\n\n\n".join(indent(render(s), "    ") for s in stacks if s["op"] == "define")
+        text += "\n\n\n" + suite(starts[0]["body"])
+    else:
+        text = "\n\n".join(map(suite, ([s] for s in stacks))) if bare else suite(stacks)
+    text = tidy(dedent(text)) + "\n" if bare else HEAD + text + TAIL
+    return preserve(previous if previous is not None else source, text)
 
 
 def from_python(source):

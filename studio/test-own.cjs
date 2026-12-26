@@ -161,8 +161,18 @@ const shot = name => process.env.SHOTS && page.screenshot({path:path.join(proces
   await page.evaluate(() => { $('language').value = 'en'; $('language').onchange(); });
   await done();
 
-  // Python that has no block stays in Python, and is saved as it was typed.
+  // A visit to the blocks changes only the line that was changed there.
   await click('python');
+  const events = '# Two stacks\nwith robot.start():\n    robot.led("green")\n\n    robot.wait(0.5)   # half\n\n'+
+    'with robot.when_touch(1, "pressed"):\n    robot.beep(1000, 1)\n';
+  await type(page,events);
+  await click('blocks');
+  await page.evaluate(() => editor.workspace.getAllBlocks().find(b => b.type === 'ev_beep')
+    .getInputTargetBlock('A0').setFieldValue(800,'VALUE'));
+  await click('python');
+  assert.equal(await page.inputValue('#code'),events.replace('1000','800'));
+
+  // Python that has no block stays in Python, and is saved with the lines that other editors need.
   const typed = 'for i in range(3):\n    print(i)   # count\n    if i == 1: break\n';
   await type(page,typed);
   await page.click('#blocks');
@@ -173,7 +183,8 @@ const shot = name => process.env.SHOTS && page.screenshot({path:path.join(proces
   await done();
   assert.equal(await page.getAttribute('#python','aria-pressed'),'true');
   await click('save');
-  assert.equal(exported,typed);
+  assert.match(exported,/^from studio import classroom/);
+  assert.ok(exported.includes(typed.trimEnd().replace(/^/gm,'    ')));
   await click('simulate');
   assert.match(await page.textContent('#events'),/text.*1/);
 

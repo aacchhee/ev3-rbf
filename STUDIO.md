@@ -20,7 +20,7 @@ Choose **English**, **Norsk bokmål**, **Русский** or **Deutsch** in the 
 
 For example, start with English blocks. Convert to Python, put `# min første lyd` above the first beep, select Русский and convert back to blocks. The start block should now read “когда программа запущена”. Save the file from Blocks, switch back to Python, select Deutsch and save again. The two files should match exactly.
 
-Studio writes a shared Python format in UTF-8 with LF line endings. Supported code is normalized on export. Comment text stays in the source. A comment can move if a statement is rewritten, removed or split across lines. An orphaned comment goes before the next surviving statement or at file end. Comments are visible in Python and need no extra project file.
+Studio saves Python files in UTF-8 with LF line endings. Code stays as the student wrote it, see [what the editor shows](#what-the-editor-shows-and-what-a-file-holds). Comment text stays in the source. A comment can move if a statement is rewritten, removed or split across lines. An orphaned comment goes before the next surviving statement or at file end. Comments are visible in Python and need no extra project file.
 
 Use Python `#` comments for notes. Studio hides Blockly's **Add Comment** and **Disable Block** menu items. If an older workspace has a block note or a disabled block, Studio keeps the workspace and warns before simulation, compilation, playback, saving or conversion. Copy any notes and check the grey blocks before removing them to continue.
 
@@ -66,6 +66,13 @@ def lesson(robot: ClassroomRobot):
 if __name__ == "__main__":
     lesson.run()
 ```
+
+### What the editor shows and what a file holds
+
+1. The editor shows only the student's own lines, whether the program starts in blocks or in Python. The frame above (import, `@classroom`, `def lesson` and the last two lines) is never added there.
+2. A pasted or opened program that has a frame of its own keeps it.
+3. After a visit to the blocks, only lines that were changed there are written anew. Comments, blank lines and quotes stay. If a program can't be kept that way, Studio says so before it switches. [keep.py](studio/keep.py) does this and reads its result again, so the text always means the same as the blocks.
+4. **Save code** puts the frame around the program, so that the file also runs here. Brick Studio takes it off when it opens the file.
 
 **Run Python File** executes all top-level code in the file. Use it only for trusted scripts. To read a student's file as a lesson, use **Simulate the current Studio lesson** in Run and Debug from this trusted checkout, or use the installed environment in a terminal.
 
@@ -185,7 +192,7 @@ On 26 December 2026 these programs were sent from the website to one EV3 with th
 - Gyro angle, colour together with reflected light, distance
 - Three stacks at the same time, with a light, a sound and an image
 
-Still untested: driving on the floor, My Blocks, and both apps.
+Still untested: driving on the floor, My Blocks made from blocks, and both apps.
 
 If the gyro angle changes while the robot stands still, unplug the gyro sensor and plug it in again without moving the robot.
 

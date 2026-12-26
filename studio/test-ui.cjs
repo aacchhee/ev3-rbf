@@ -34,7 +34,7 @@ let browser, page, file;
     if (req.method === 'guide') { guideLanguages.push(req.language); return '{}'; }
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
-    assert.ok(['init','check','problems','convert','compile','simulate','practice'].includes(req.method));
+    assert.ok(['init','check','problems','convert','wrap','unwrap','compile','simulate','practice'].includes(req.method));
     return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
@@ -150,7 +150,7 @@ let browser, page, file;
   await click('palette');
   await click('python');
   const initial = await page.inputValue('#code');
-  assert.match(initial,/from studio import classroom/);
+  assert.match(initial,/^robot\.volume\(20\)\n/);
   await page.locator('#pythonEditor .view-line').first().waitFor();
   assert.ok(await page.locator('#pythonEditor .view-line span').evaluateAll(spans=>
     new Set(spans.map(span=>getComputedStyle(span).color)).size>=3));
@@ -191,12 +191,12 @@ let browser, page, file;
   await click('simulate');
   assert.match(await page.textContent('#events'),/600 Hz/);
   await click('save');
-  assert.match(file,/600/);
+  assert.match(file,/^from studio import classroom[^]*600/);
   await click('open');
-  assert.equal(await page.inputValue('#code'),file);
+  assert.equal(await page.inputValue('#code'),initial.replace('523','600'));
   await page.reload();
   await page.waitForSelector('#play:enabled');
-  assert.equal(await page.inputValue('#code'),file);
+  assert.equal(await page.inputValue('#code'),initial.replace('523','600'));
   // The virtual brick stands beside the code where both fit, and a simulation opens it elsewhere.
   const brick = () => page.isVisible('#screen');
   await page.setViewportSize({width:920,height:620});
@@ -235,24 +235,27 @@ let browser, page, file;
     assert.equal(await page.getAttribute('html','lang'),id);
   };
   const asPython = async () => page.inputValue('#code');
+  // A saved file has the lines around the lesson that other Python editors need.
+  const framed = text => 'from studio import classroom, ClassroomRobot\n\n\n@classroom\ndef lesson(robot: ClassroomRobot):\n'+
+    text.trimEnd().replace(/^(?=.)/gm,'    ')+'\n\n\nif __name__ == "__main__":\n    lesson.run()\n';
   await click('python');
   const edited = '# Føler · Датчик · Gerät\n'+initial.replace('523, 0.15)','523, 0.15)  # пуск');
   await require('./type-python.cjs')(page,edited);
   await click('save');
-  assert.equal(file,edited);
+  assert.equal(file,framed(edited));
   await language('ru');
   assert.equal(await asPython(),edited);
   await click('blocks');
   assert.match((await page.textContent('#canvas')).replaceAll('\u00a0',' '),/когда программа запущена/);
   await click('save');
-  assert.equal(file,edited);
+  assert.equal(file,framed(edited));
   await page.screenshot({path:'russian.png'});
   const target = {nb:'når programmet starter',de:'wenn das Programm startet',en:'when program starts'};
   for (const id of ['nb','de','en']) {
     await language(id);
     assert.ok(((await page.textContent('#canvas')).replaceAll('\u00a0',' ')).includes(target[id]));
     await click('save');
-    assert.equal(file,edited);
+    assert.equal(file,framed(edited));
   }
   await page.evaluate(() => {
     const volume = editor.workspace.getTopBlocks()[0].getNextBlock();
@@ -260,7 +263,7 @@ let browser, page, file;
     volume.dispose(true);
   });
   await click('python');
-  assert.equal(await asPython(),edited.replace('523','629').replace('    robot.volume(20)\n',''));
+  assert.equal(await asPython(),edited.replace('523','629').replace('robot.volume(20)\n',''));
   const beforeError = await page.evaluate(() => editor.read());
   const complex = '# keep\nimport os\nx = os.name\n';
   await require('./type-python.cjs')(page,complex);

@@ -190,14 +190,18 @@ async function convert() {
       await mismatch('noBlocksTitle',t('noBlocks',{steps:[...new Set(result.pythonOnly.map(step => step.name))].join(', ')}),'pythonStay');
       return;
     }
+    if (!result.keeps && converted?.source !== source &&
+        !await mismatch('layoutTitle',t('layoutText'),'pythonStay','layoutSkip')) return;
     // Keep block positions when no structural edit was made, and always keep loose blocks.
+    // The order of the stacks can differ between the text and the canvas.
+    const stacks = program => JSON.stringify(program.map(stack => JSON.stringify(stack)).sort());
     let same = false;
-    try { same = JSON.stringify(editor.read(true)) === JSON.stringify(result.program); } catch {}
+    try { same = stacks(editor.read(true)) === stacks(result.program); } catch {}
     if (!same) editor.load(result.program,
       editor.loose().map(b => Blockly.serialization.blocks.save(b,{addCoordinates:true})));
     converted = {source,program:JSON.stringify(result.program)};
     switchTo(false);
-    status(t('convertedBlocks')+(result.source === source ? '' : ' '+t('pythonOnly')));
+    status(t('convertedBlocks')+(source.includes('#') ? ' '+t('pythonOnly') : ''));
     return;
   }
   editor.checkWorkspace();
@@ -379,6 +383,12 @@ async function start() {
   if (saved?.blocks) {
     editor.restore(saved.blocks);
     $('code').value = saved.code;
+    // Earlier versions put the lines for other Python editors into every program. Take them out once.
+    if (!localStorage.getItem('own-code-v1')) {
+      const plain = async source => (await send('unwrap',{source})).source;
+      $('code').value = await plain(saved.code || '');
+      await files.rewrite(plain);
+    }
     switchTo(saved.python);
     if (!localStorage.getItem('lesson-tabs')) files.restored();
   } else {
@@ -386,6 +396,7 @@ async function start() {
     known = meaning();
     files.starter();
   }
+  try { localStorage.setItem('own-code-v1','1'); } catch {}
   files.render();
 
   // The keys on the virtual brick and the menu below it hold the same input.
@@ -434,13 +445,14 @@ async function start() {
   $('save').onclick = action(async () => {
     editor.checkWorkspace();
     const raw = python && await checkSource();
-    const source = python ? $('code').value : (await generate()).source;
+    // The file also runs in other Python editors. The lines for that stay out of the student's way here.
+    const {source} = await send('wrap',{source:python ? $('code').value : (await generate()).source});
     const {name} = await send('export',{source,name:files.name});
     files.saved(name);
     status(t(raw ? 'original' : 'saved'));
   });
   $('open').onclick = action(async () => {
-    const file = await send('open'), source = file.source.replace(/^\uFEFF/,'');
+    const file = await send('open'), {source} = await send('unwrap',{source:file.source.replace(/^\uFEFF/,'')});
     const {issue} = await send('check',{source});
     const program = issue ? [] : (await send('convert',{source})).program;
     files.add(file.name || '',() => {

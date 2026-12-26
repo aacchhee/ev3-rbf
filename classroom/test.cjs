@@ -273,7 +273,14 @@ async function checkFirstMobileConnection(browser,root) {
     await click('save');
     const saved=await download;
     assert.equal(saved.suggestedFilename(),'student.py');
-    assert.deepEqual(fs.readFileSync(await saved.path()),file);
+    // The file also runs in other editors. Opened here again, it shows only the student's own lines.
+    const framed=fs.readFileSync(await saved.path());
+    assert.match(framed.toString(),/^from studio import classroom[^]*\n    robot\.beep[^]*lesson\.run\(\)\n$/);
+    const again=page.waitForEvent('filechooser');
+    await editor.locator('#open').click();
+    await (await again).setFiles({name:'framed.py',mimeType:'text/plain',buffer:framed});
+    await app.waitForFunction(()=>!busy);
+    assert.equal(await editor.locator('#code').inputValue(),sample);
     await click('blocks');
     const book=page.frameLocator('#buildFrame');
     await page.setViewportSize({width:820,height:390});

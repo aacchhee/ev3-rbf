@@ -7,7 +7,8 @@ from hashlib import sha256
 
 from . import Lesson
 from .catalog import BLOCKS, GROUPS, WRITTEN
-from .language import MAX_SOURCE_CHARS, from_python, node, python_only, to_python
+from .keep import edited, keeps, unwrap, wrap
+from .language import MAX_SOURCE_CHARS, from_python, node, python_only
 from .problems import find, locate, refused
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
@@ -83,6 +84,8 @@ def respond(request, brick=None):
         if not 0 <= level <= 100:
             raise ValueError("Check the connected brick")
         return {"battery": level}
+    if method in ("wrap", "unwrap"):
+        return {"source": (wrap if method == "wrap" else unwrap)(request["source"])}
     project = lesson(request)
     if method == "convert":
         previous = request.get("previous")
@@ -94,9 +97,9 @@ def respond(request, brick=None):
                 lines.setdefault(WRITTEN.get(b["op"], b["op"]), getattr(b, "line", None))
             return dict(program=[], source=request["source"],
                         pythonOnly=[dict(name=name, line=line) for name, line in lines.items()])
-        if previous:
-            from_python(previous)
-        return dict(program=project.program, source=to_python(project.program, previous))
+        if "source" in request:
+            return dict(program=project.program, source=request["source"], keeps=keeps(request["source"]))
+        return dict(program=project.program, source=edited(project.program, previous))
     if method == "simulate":
         try:
             project.program = locate(project.program)
