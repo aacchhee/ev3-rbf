@@ -1,0 +1,104 @@
+0 Curve Gauge · 757 · Original variant
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors, inspired by FLLCasts 757 - https://www.fllcasts.com/materials/757-rollbar-a-lego-mindstorms-ev3-distance-measuring-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Slide the 7L shaft through the large motor until it is flush on the right. This proposal uses the shaft encoder.
+1 15 0 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 71 -40 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+0 STEP
+0 // Before fitting the wheel, centre a grey 3L axle in the rear hole above the hub. Push the blue pin through the front hole from the left, long end first.
+1 71 0 -60 -80 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // On the right fit the bent arm with its rear cross hole on the grey axle and the tip down. Join the left ends with the short beam.
+1 71 20 -60 -80 0 -1 0 1 0 0 0 0 1 32271.dat
+1 71 -20 -60 -60 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // From the left, fit the blue connector's cross end into the arm tip. Press the yellow sight onto the round end, pointing down. Only the rolling tyre measures distance.
+1 1 10 -28 64 1 0 0 0 0.6 0.8 0 -0.8 0.6 43093.dat
+1 14 0 -8 64 0 1 0 0 0 1 1 0 0 32523.dat
+0 STEP
+0 // Seat one bush against the left red hub. Leave the four round holes open.
+1 71 -40 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Fit the tyre to the rim. Slide it onto the shaft with the recess facing out.
+1 71 -70 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -70 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+0 STEP
+0 // Fit the outer bush without squeezing the hub. The tyre touches the line. One wheel turn equals one encoder turn in this layout.
+1 71 -100 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+0 STEP
+0 // Turn the motor over. In the wheel-side fork fit the grey 3L axle in the centre and the short end of the long blue pin at the back. Opposite, fit the blue axle pin cross end first and a black pin at the back.
+1 71 -40 0 -160 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 30 0 -160 -1 0 0 0 1 0 0 0 -1 43093.dat
+1 1 -40 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 30 0 -180 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Fit the 15L rails over the ends using holes 2 and 3 from the wheel.
+1 15 -40 0 -280 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 40 0 -280 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Fit the white L beam on the grey axle and the blue pin. From the top, insert the black pin in hole 2 and the red axle in hole 3.
+1 15 -60 -80 -160 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -70 -60 -160 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -70 -40 -160 1 0 0 0 1 0 0 0 1 32062.dat
+0 STEP
+0 // Set the sensor on both ends with its button up and body toward the wheel. Plug in from below. Run the lead back along the outside, clear of the tyre.
+1 15 -80 -40 -160 1 0 0 0 0 1 0 -1 0 95648.dat
+0 STEP
+0 // Fix the four blocks at holes 12 and 14 with 3L axles. Keep the eyes upright one hole farther back.
+1 71 -60 0 -360 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -60 0 -360 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 -60 0 -400 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 -60 0 -400 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 60 0 -360 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 60 0 -360 1 0 0 0 1 0 0 0 1 4519.dat
+1 71 60 0 -400 1 0 0 0 0 1 0 -1 0 6536.dat
+1 71 60 0 -400 1 0 0 0 1 0 0 0 1 4519.dat
+0 STEP
+0 // Fit full bushes on the four axle ends. Leave the 13L runners loose with holes 1 and 3 lined up below the eyes.
+1 71 -80 0 -360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -80 0 -400 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 80 0 -360 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 80 0 -400 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -60 20 -500 1 0 0 0 1 0 0 0 1 41239.dat
+1 71 60 20 -500 1 0 0 0 1 0 0 0 1 41239.dat
+0 STEP
+0 // First put short black pins pointing up in holes 3 and 11 of each runner. Press the rear eye onto pin 3 and a red spacer onto pin 11. Push blue pins through holes 1 and 13, long ends down.
+1 1 -60 0 -380 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 0 -380 0 -1 0 1 0 0 0 0 1 6558.dat
+1 0 -60 10 -420 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 10 -420 0 -1 0 1 0 0 0 0 1 2780.dat
+1 4 -60 0 -600 1 0 0 0 1 0 0 0 1 32523.dat
+1 4 60 0 -600 1 0 0 0 1 0 0 0 1 32523.dat
+1 0 -60 10 -580 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 10 -580 0 -1 0 1 0 0 0 0 1 2780.dat
+1 1 -60 0 -620 0 -1 0 1 0 0 0 0 1 6558.dat
+1 1 60 0 -620 0 -1 0 1 0 0 0 0 1 6558.dat
+0 STEP
+0 // Route the motor lead through the gap. Lower the brick onto the four tips.
+1 15 0 -100 -500 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Insert a pin in the centre hole of each upper side group.
+1 0 -90 -100 -560 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -100 -440 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -100 -560 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -100 -440 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Set both frames upright using their lower corners. Check the two top edges are level.
+1 71 -100 -140 -500 0 -1 0 1 0 0 0 0 1 64179.dat
+1 71 100 -140 -500 0 -1 0 1 0 0 0 0 1 64179.dat
+0 STEP
+0 // Insert three upward pins per frame. Keep a gap between neighbouring pins.
+1 0 -100 -190 -540 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -190 -500 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -100 -190 -460 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -190 -540 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -190 -500 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -190 -460 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Bridge both frames with three 11L beams. Check hand clearance before using this proposed handle. No load test.
+1 71 0 -200 -540 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -200 -500 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -200 -460 0 0 1 0 1 0 -1 0 0 32525.dat

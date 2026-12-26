@@ -1,0 +1,554 @@
+[
+  {
+    "eye": [
+      -1,
+      -0.4,
+      1
+    ],
+    "text": [
+      "Slide the 7L shaft through the large motor until it is flush on the right. This proposal uses the shaft encoder.",
+      "Skyv 7L-akselen gjennom den store motoren til den ligger i flukt på høyre side. Forslaget bruker motorens rotasjonsmåler.",
+      "Вставьте ось 7L в большой мотор заподлицо справа. В этом варианте угол измеряет датчик мотора.",
+      "Schiebe die 7L-Achse rechts bündig durch den großen Motor. Dieser Entwurf nutzt dessen Drehgeber."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "first": 1,
+    "last": 2
+  },
+  {
+    "eye": [
+      1,
+      -0.65,
+      0.7
+    ],
+    "text": [
+      "Before fitting the wheel, centre a grey 3L axle in the rear hole above the hub. Push the blue pin through the front hole from the left, long end first.",
+      "Før hjulet monteres, sentrer en grå 3L-aksel i bakre hull over navet. Skyv den blå pinnen inn fra venstre i fremre hull med langenden først.",
+      "До установки колеса отцентрируйте серую ось 3L в заднем отверстии над ступицей. Спереди вставьте синий штифт слева длинным концом вперёд.",
+      "Setze vor der Radmontage die graue 3L-Achse mittig in das hintere Loch über der Nabe. Stecke den blauen Stift von links mit dem langen Ende zuerst durch das vordere Loch."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      0,
+      2,
+      3
+    ],
+    "detail_eye": [
+      1,
+      -0.65,
+      0.7
+    ],
+    "first": 3,
+    "last": 4
+  },
+  {
+    "eye": [
+      1,
+      -0.45,
+      0.6
+    ],
+    "text": [
+      "On the right fit the bent arm with its rear cross hole on the grey axle and the tip down. Join the left ends with the short beam.",
+      "Sett vinkelarmen til høyre med bakre krysshull på den grå akselen og spissen ned. Sett den korte bjelken på venstre side.",
+      "Справа наденьте заднее крестовое отверстие изогнутого рычага на серую ось. Кончик направьте вниз. Соедините концы слева короткой балкой.",
+      "Setze rechts das hintere Kreuzloch des Winkelarms auf die graue Achse. Die Spitze zeigt nach unten. Verbinde die linken Enden mit dem kurzen Träger."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "detail_eye": [
+      -1,
+      -0.4,
+      0.6
+    ],
+    "first": 5,
+    "last": 6
+  },
+  {
+    "eye": [
+      -0.2,
+      -0.25,
+      1
+    ],
+    "text": [
+      "From the left, fit the blue connector's cross end into the arm tip. Press the yellow sight onto the round end, pointing down. Only the rolling tyre measures distance.",
+      "Sett kryssenden av den blå koblingen inn fra venstre i armspissen. Fest det gule siktet pekende ned på den runde enden. Bare dekket måler lengden.",
+      "Слева вставьте крестовой конец синего соединителя в кончик рычага. На круглый конец наденьте жёлтый указатель вниз. Расстояние измеряет только колесо.",
+      "Stecke das Kreuzende des blauen Verbinders von links in die Armspitze. Drücke den gelben Zeiger nach unten gerichtet auf das runde Ende. Nur das rollende Rad misst die Strecke."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      4,
+      6,
+      7
+    ],
+    "detail_eye": [
+      -0.2,
+      -0.25,
+      1
+    ],
+    "first": 7,
+    "last": 8
+  },
+  {
+    "eye": [
+      -1,
+      0.25,
+      1
+    ],
+    "text": [
+      "Seat one bush against the left red hub. Leave the four round holes open.",
+      "Sett en bøssing mot det røde navet til venstre. La de fire runde hullene være åpne.",
+      "Прижмите втулку к левому красному диску. Оставьте четыре круглых отверстия свободными.",
+      "Schiebe eine Buchse an die linke rote Nabe. Lass die vier runden Löcher frei."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      0,
+      1,
+      8
+    ],
+    "detail_eye": [
+      -1,
+      0.25,
+      1
+    ],
+    "first": 9,
+    "last": 9
+  },
+  {
+    "eye": [
+      -1,
+      -0.25,
+      0.7
+    ],
+    "text": [
+      "Fit the tyre to the rim. Slide it onto the shaft with the recess facing out.",
+      "Sett dekket på felgen. Skyv hjulet på akselen med fordypningen ut.",
+      "Наденьте шину на обод. Установите колесо углублением наружу.",
+      "Ziehe den Reifen auf die Felge. Stecke sie mit der Vertiefung nach außen auf die Achse."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "first": 10,
+    "last": 11
+  },
+  {
+    "eye": [
+      -1,
+      0.07,
+      0.18
+    ],
+    "text": [
+      "Fit the outer bush without squeezing the hub. The tyre touches the line. One wheel turn equals one encoder turn in this layout.",
+      "Sett på den ytre bøssingen uten å klemme navet. Dekket følger linjen. Én hjulomdreining gir én målt omdreining her.",
+      "Установите наружную втулку без зажима. Шина касается линии. Один оборот колеса даёт один оборот датчика.",
+      "Setze die äußere Buchse ohne Druck auf die Nabe. Der Reifen folgt der Linie. Eine Radumdrehung entspricht hier einer Geberumdrehung."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      9,
+      10,
+      1,
+      11
+    ],
+    "detail_eye": [
+      -1,
+      0.07,
+      0.18
+    ],
+    "first": 12,
+    "last": 12
+  },
+  {
+    "eye": [
+      -0.8,
+      1,
+      -0.7
+    ],
+    "text": [
+      "Turn the motor over. In the wheel-side fork fit the grey 3L axle in the centre and the short end of the long blue pin at the back. Opposite, fit the blue axle pin cross end first and a black pin at the back.",
+      "Snu motoren. På hjulsiden setter du den grå 3L-akselen i midten av gaffelen og kortenden av den lange blå pinnen bakerst. På motsatt side setter du den blå akselpinnen med kryssenden først og en svart pinne bakerst.",
+      "Переверните мотор. Со стороны колеса вставьте серую ось 3L в центр вилки, сзади поставьте длинный синий штифт коротким концом внутрь. Напротив вставьте синий переходник крестовым концом внутрь, сзади — чёрный штифт.",
+      "Drehe den Motor um. Setze auf der Radseite die graue 3L-Achse mittig in die Gabel und hinten das kurze Ende des langen blauen Stifts. Gegenüber kommt der blaue Achsstift mit dem Kreuzende zuerst hinein, hinten ein schwarzer Stift."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      0,
+      12,
+      13,
+      14,
+      15
+    ],
+    "detail_eye": [
+      0.8,
+      1,
+      -0.7
+    ],
+    "first": 13,
+    "last": 16
+  },
+  {
+    "eye": [
+      1,
+      0.65,
+      -0.4
+    ],
+    "text": [
+      "Fit the 15L rails over the ends using holes 2 and 3 from the wheel.",
+      "Monter 15L-bjelkene over endene med hull 2 og 3 fra hjulet.",
+      "Установите балки 15L на выступающие концы через отверстия 2 и 3 от колеса.",
+      "Setze die 15L-Träger mit Loch 2 und 3 vom Rad aus auf die Enden."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "detail_eye": [
+      -1,
+      0.6,
+      -0.5
+    ],
+    "first": 17,
+    "last": 18
+  },
+  {
+    "eye": [
+      -1,
+      -0.5,
+      -0.4
+    ],
+    "text": [
+      "Fit the white L beam on the grey axle and the blue pin. From the top, insert the black pin in hole 2 and the red axle in hole 3.",
+      "Fest den hvite L-bjelken på den grå akselen og den blå pinnen. Sett svart pinne i hull 2 og rød aksel i hull 3 ovenfra.",
+      "Наденьте белый уголок на серую ось и синий штифт. Считая сверху, вставьте чёрный штифт в отверстие 2, красную ось в отверстие 3.",
+      "Setze den weißen Winkel auf die graue Achse und den blauen Stift. Stecke von oben gezählt den schwarzen Stift in Loch 2 und die rote Achse in Loch 3."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      16,
+      12,
+      14,
+      18,
+      19,
+      20
+    ],
+    "detail_eye": [
+      -1,
+      -0.5,
+      -0.4
+    ],
+    "first": 19,
+    "last": 21
+  },
+  {
+    "eye": [
+      -1,
+      -0.4,
+      0.5
+    ],
+    "text": [
+      "Set the sensor on both ends with its button up and body toward the wheel. Plug in from below. Run the lead back along the outside, clear of the tyre.",
+      "Fest sensoren på begge endene med knappen opp og huset mot hjulet. Sett pluggen inn nedenfra. Før ledningen bakover på utsiden, vekk fra dekket.",
+      "Наденьте датчик на оба крепления кнопкой вверх и корпусом к колесу. Вставьте штекер снизу. Отведите провод назад по внешней стороне, подальше от шины.",
+      "Setze den Sensor auf beide Enden. Die Taste zeigt nach oben, das Gehäuse zum Rad. Stecke das Kabel von unten ein und führe es außen nach hinten. Halte es vom Reifen fern."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "detail_eye": [
+      0.6,
+      0.4,
+      1
+    ],
+    "first": 22,
+    "last": 22
+  },
+  {
+    "eye": [
+      0.7,
+      -0.85,
+      -0.7
+    ],
+    "text": [
+      "Fix the four blocks at holes 12 and 14 with 3L axles. Keep the eyes upright one hole farther back.",
+      "Fest klossene i hull 12 og 14 med 3L-aksler. Øynene skal stå opp ett hull bak.",
+      "Закрепите блоки осями 3L в отверстиях 12 и 14. Проушины смотрят вверх на шаг дальше.",
+      "Befestige die Blöcke mit 3L-Achsen in Loch 12 und 14. Die Ösen zeigen ein Loch weiter hinten nach oben."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      16,
+      17,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "detail_eye": [
+      0.7,
+      -0.85,
+      -0.7
+    ],
+    "first": 23,
+    "last": 30
+  },
+  {
+    "eye": [
+      1,
+      0.8,
+      -0.45
+    ],
+    "text": [
+      "Fit full bushes on the four axle ends. Leave the 13L runners loose with holes 1 and 3 lined up below the eyes.",
+      "Sett hele bøssinger på de fire akselendene. La 13L-meiene ligge løst med hull 1 og 3 under øynene.",
+      "Наденьте целые втулки на четыре конца осей. Пока не крепите полозья 13L. Совместите отверстия 1 и 3 с проушинами снизу.",
+      "Setze ganze Buchsen auf die vier Achsenden. Lege die 13L-Kufen lose mit Loch 1 und 3 unter die Ösen."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "detail_eye": [
+      -1,
+      0.7,
+      -0.65
+    ],
+    "first": 31,
+    "last": 36
+  },
+  {
+    "eye": [
+      0.55,
+      -1,
+      -0.3
+    ],
+    "text": [
+      "First put short black pins pointing up in holes 3 and 11 of each runner. Press the rear eye onto pin 3 and a red spacer onto pin 11. Push blue pins through holes 1 and 13, long ends down.",
+      "Sett først korte svarte pinner opp i hull 3 og 11 i hver meie. Trykk bakre øye på pinne 3 og et rødt avstandsstykke på pinne 11. Før de blå pinnene med langenden ned gjennom hull 1 og 13.",
+      "Сначала вставьте короткие чёрные штифты вверх в отверстия 3 и 11 полозьев. На штифт 3 наденьте заднюю проушину, на 11 красную проставку. В отверстия 1 и 13 вставьте синие штифты длинными концами вниз.",
+      "Stecke zuerst kurze schwarze Stifte nach oben in Loch 3 und 11 jeder Kufe. Drücke die hintere Öse auf Stift 3 und den roten Abstandhalter auf Stift 11. Stecke blaue Stifte mit dem langen Ende nach unten durch Loch 1 und 13."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "detail_eye": [
+      0.55,
+      -1,
+      -0.3
+    ],
+    "first": 37,
+    "last": 46
+  },
+  {
+    "eye": [
+      1,
+      -0.4,
+      0.6
+    ],
+    "text": [
+      "Route the motor lead through the gap. Lower the brick onto the four tips.",
+      "Legg motorledningen i åpningen. Senk klossen ned på de fire endene.",
+      "Выведите кабель мотора через проём. Опустите блок на четыре штифта.",
+      "Führe das Motorkabel durch den Zwischenraum. Senke den Stein auf die vier Spitzen."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      34,
+      35,
+      46
+    ],
+    "detail_eye": [
+      -1,
+      0.75,
+      0.6
+    ],
+    "first": 47,
+    "last": 47
+  },
+  {
+    "eye": [
+      1,
+      -0.6,
+      -0.5
+    ],
+    "text": [
+      "Insert a pin in the centre hole of each upper side group.",
+      "Sett en pinne i midthullet i hver øvre hullgruppe på sidene.",
+      "Вставьте штифт в среднее отверстие каждой верхней боковой группы.",
+      "Stecke je einen Stift in das mittlere Loch jeder oberen Seitengruppe."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "detail_eye": [
+      -1,
+      -0.45,
+      -0.6
+    ],
+    "first": 48,
+    "last": 51
+  },
+  {
+    "eye": [
+      -1,
+      -0.4,
+      0.6
+    ],
+    "text": [
+      "Set both frames upright using their lower corners. Check the two top edges are level.",
+      "Sett begge rammene loddrett på de nederste hjørnene. Kontroller at overkantene er i samme høyde.",
+      "Закрепите рамки вертикально за нижние углы. Проверьте высоту верхних кромок.",
+      "Stelle beide Rahmen auf die unteren Ecken. Prüfe die gleiche Höhe der Oberkanten."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "detail_eye": [
+      1,
+      -0.4,
+      -0.6
+    ],
+    "first": 52,
+    "last": 53
+  },
+  {
+    "eye": [
+      0.5,
+      -1,
+      0.8
+    ],
+    "text": [
+      "Insert three upward pins per frame. Keep a gap between neighbouring pins.",
+      "Sett tre pinner oppover i hver ramme. La det være avstand mellom pinnene.",
+      "Вставьте по три штифта вверх в каждую рамку с промежутками.",
+      "Stecke drei Stifte je Rahmen nach oben ein. Lass jeweils Abstand."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "detail_eye": [
+      0.5,
+      -1,
+      0.8
+    ],
+    "first": 54,
+    "last": 59
+  },
+  {
+    "eye": [
+      1,
+      -0.7,
+      1
+    ],
+    "text": [
+      "Bridge both frames with three 11L beams. Check hand clearance before using this proposed handle. No load test.",
+      "Forbind rammene med tre 11L-bjelker. Kontroller plass til hånden under håndtaket. Belastningen er ikke testet.",
+      "Соедините рамки тремя балками 11L. Проверьте зазор для руки. Нагрузка не проверялась.",
+      "Verbinde beide Rahmen mit drei 11L-Balken. Prüfe den Platz für die Hand unter dem Griff. Kein Belastungstest."
+    ],
+    "source": "FLLCasts 757 · inspiration · independent variant",
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      51,
+      52,
+      59,
+      60,
+      61
+    ],
+    "detail_eye": [
+      -1,
+      0.65,
+      0.7
+    ],
+    "first": 60,
+    "last": 62
+  }
+]
