@@ -37,13 +37,14 @@ def stand(b):
     step(3, REAR, 3)
     bent(b, 32348, WHITE, (1, 3, -11), U, Z)
     for y, z in ((3, -11), (-1.8, -8.6), (1, -11)):
-        b.axle(3, (0, y, z))
+        flat = (.8*Z+.6*U) if y == -1.8 else Y
+        b.part(4519, GREY, (0, y, z), X, flat)
     b.part(32184, BLACK, (0, 2, -11), X, Y)
     step(4, FRONT, 3)
     along = .8*Z + .6*U
     bent(b, 32348, WHITE, (0, -1.2, -9.4), along, .8*U - .6*Z)
     for y, z in ((-1.2, -9.4), (-6, -7)):
-        b.axle(3, (0, y, z))
+        b.part(4519, GREY, (0, y, z), X, along if y == -1.2 else Y)
     b.pin((0, -4, -7), X, 6558)
     bent(b, 32348, WHITE, (-1, 3, -11), U, Z)
     step(5, [-.7, -.42, -1])
@@ -131,10 +132,10 @@ def gyro(b):
 def motor(b):
     b.stage(17, [-.8, -.6, 1], 17)
     b.part(99455, WHITE, (0, -12, -3.5), -X, Y)
-    # Place a gap between two central knobs opposite each side wheel.
-    diagonal = (X+Y).unit()
-    b.part(32062, RED, (0, -12, -3.5), Z, diagonal)
-    b.part(32072, BLACK, (0, -12, -3), diagonal, Z.cross(diagonal))
+    # Keep the motor's input socket on its native X/Y flats. Clock both
+    # transverse outputs half a knob pitch from the input.
+    b.part(32062, RED, (0, -12, -3.5), Z, X)
+    b.part(32072, BLACK, (0, -12, -3), X, Y)
     for s in (-1, 1):
         b.pin((s*1.5, -11, -4))
         b.part(55615, GREY, (s*2, -10, -5), Y*s, Z)
@@ -160,9 +161,10 @@ def motor(b):
         bent(b, 60484, BLACK, (s*2, -12, -2), -Z, Y)
         bent(b, 32140, RED, (s*3, -12, 0), -Z, Y)
         b.pin((s*2.5, -12, -3), X)
-        b.axle(4, (s*2.5, -12, -2))
-        b.wheel(32072, BLACK, (s, -12, -2), X)
-        b.wheel(59443, RED, (s*4.5, -12, -2), X)
+        flat = (Y+Z).unit()
+        b.part(3705, BLACK, (s*2.5, -12, -2), X, flat)
+        b.part(32072, BLACK, (s, -12, -2), flat, X.cross(flat))
+        b.part(59443, RED, (s*4.5, -12, -2), flat, X.cross(flat))
     b.stage(22, [.68, .18, -1], 7)
     b.axle(3, (0, -11, -13))
     b.part(45590, BLACK, (0, -11, -13), Y, Z)
@@ -192,12 +194,13 @@ def head(b):
         bent(b, 6629, BLACK, (s*4, -18, -4), out, up)
         b.pin((s*4.5, -17.4, -3.2), X)
         b.pin((s*4.5, -13, 0), X)
-        b.pin((s*3.5, -18, -4), s*X, 43093)
+        b.part(43093, BLUE, (s*3.5, -18, -4), s*X, up)
         b.pin((s*4, -15.6, -.8), s*X, 32054)
 
     def rail(s):
         bent(b, 32271, GREY, (s*5, -17.28, 4.96), slope, -.96*Y-.28*Z)
-        b.pin((s*4.5, -16.8, -2.4), s*X, 43093)
+        # At the short end of the 32271 the key follows the toe, not the long rail.
+        b.part(43093, BLUE, (s*4.5, -16.8, -2.4), s*X, up)
         bent(b, 32526, WHITE, (s*5, -21.8, -2.4), up, out)
 
     b.stage(23, [-1, -.45, -.65], 7)
@@ -227,8 +230,9 @@ def head(b):
 def arms(b):
     # Shoulder gears share a transverse shaft. The forearms use a second
     # right triangle in the plane through the white bent liftarm.
-    along = .8*Y+.6*Z
-    across = .8*Z-.6*Y
+    # Match the 45-degree flats of the transverse sleeves. This pose
+    # keeps the same keyed orientation on both sides of the gear train.
+    along, across = (Y+Z).unit(), (Z-Y).unit()
     for s, first in ((1, 30), (-1, 37)):
         side = X*s
         eye, other = [s, -.58, .72], [-s, -.4, .8]
@@ -245,7 +249,7 @@ def arms(b):
         for i in (-1, 1):
             b.pin(root+along*i, across, 6558)
         b.stage(first+1, eye, 7)
-        b.axle(2, centre-.5*side, side)
+        b.part(32062, RED, centre-.5*side, side, along)
         b.part(32013, BLACK, root, across, side.cross(across))
         b.pin(root, across, 6558)
         b.beam(5, root-along-across, along, across, GREY)
@@ -263,29 +267,29 @@ def arms(b):
         joint = pivot+3*side+run-across
         start = joint+outward-run
         bent(b, 6629, BLACK, start, run, across)
-        b.pin(start-.5*outward, outward, 43093)
+        b.part(43093, BLUE, start-.5*outward, outward, run)
         b.pin(start+2*run-.5*outward, outward)
         b.part(48989, GREY, joint, outward, run)
         elbow = start+5*run
         front, down = .6*run+.8*across, .8*run-.6*across
         b.stage(first+4, eye, first+3)
-        b.pin(elbow+.5*outward, outward, 43093)
+        b.part(43093, BLUE, elbow+.5*outward, outward, down)
         for step in (1, 2):
             b.pin(elbow+step*front+.5*outward, outward)
         # Two parallel 3L axles pass through different rows (pp.92–96).
         b.part(41678, BLACK, elbow+outward+1.5*front-down, front, -outward*s)
         b.part(42003, DARK, elbow+outward-down, outward, -down)
         b.part(60483, BLACK, elbow+outward+1.5*front-2*down, front.cross(down), front)
-        b.axle(3, elbow+outward+front-down, front)
+        b.part(4519, GREY, elbow+outward+front-down, front, down)
         b.part(57518, BLACK, start+run-.85*across+1.2*outward, run*s, outward)
         b.stage(first+5, other, first+3)
         hand = elbow+2*front-down
         b.part(95650 if s > 0 else 95652, WHITE, hand, down*s, outward)
-        b.pin(hand-.5*down, down, 43093)
+        b.part(43093, BLUE, hand-.5*down, down, outward)
         b.pin(hand-front-.5*down, down)
         b.part(87082, GREY, hand+front-down, down, outward)
         b.part(41678, BLACK, hand-.5*front-down+outward, front, -down*s)
-        b.axle(3, hand-front-down+outward, front)
+        b.part(4519, GREY, hand-front-down+outward, front, down)
         b.stage(first+6, eye, 7 if s > 0 else 1)
         # The source arrow passes through the corner of the row of three.
         # The other two holes extend forward from the grey eye.

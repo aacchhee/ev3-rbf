@@ -1111,7 +1111,7 @@ Stecke den blauen Balken quer auf die Stützen. Verbinde zwei Kettenglieder auf 
 
 ## 21 · Gyro and rear motor
 
-Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.
+Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Set both side wheels at 45° so their gaps face the centre knobs.
 
 :::
 
@@ -1119,7 +1119,7 @@ Pin each red angle to a black T. Insert a 4L shaft from outside with the red sle
 
 ## 21 · Gyro og bakre motor
 
-Fest hver rød vinkel på en svart T. Skyv 4L-akslingen inn utenfra med rød hylse ute og knotthjul inne. Prøv inngrepet for hånd. Stopp ved motstand. La hver innovervendte knott treffe et mellomrom i midthjulet.
+Fest hver rød vinkel på en svart T. Skyv 4L-akslingen inn utenfra med rød hylse ute og knotthjul inne. Prøv inngrepet for hånd. Stopp ved motstand. Sett begge sidehjulene i 45° slik at mellomrommene møter knottene på midthjulet.
 
 :::
 
@@ -1127,7 +1127,7 @@ Fest hver rød vinkel på en svart T. Skyv 4L-akslingen inn utenfra med rød hyl
 
 ## 21 · Гироскоп и задний мотор
 
-Соедините красные уголки с чёрными Т-балками. Вставьте оси 4L снаружи, красные муфты снаружи, шестерни внутри. Проверьте зацепление вручную. При заедании остановитесь. Направьте внутренние выступы боковых шестерён в зазоры центральной.
+Соедините красные уголки с чёрными Т-балками. Вставьте оси 4L снаружи, красные муфты снаружи, шестерни внутри. Проверьте зацепление вручную. При заедании остановитесь. Установите боковые шестерни под 45°, зазорами к выступам центральной.
 
 :::
 
@@ -1135,7 +1135,7 @@ Fest hver rød vinkel på en svart T. Skyv 4L-akslingen inn utenfra med rød hyl
 
 ## 21 · Gyrosensor und hinterer Motor
 
-Verbinde jeden roten Winkel mit einem schwarzen T. Stecke die 4L-Achsen von außen ein, mit roter Hülse außen und Knopfrad innen. Prüfe den Eingriff von Hand. Bei Widerstand anhalten. Die inneren Zapfen der Seitenräder greifen in die Lücken des mittleren Rads.
+Verbinde jeden roten Winkel mit einem schwarzen T. Stecke die 4L-Achsen von außen ein, mit roter Hülse außen und Knopfrad innen. Prüfe den Eingriff von Hand. Bei Widerstand anhalten. Stelle beide Seitenräder auf 45°, sodass ihre Lücken zu den Zapfen des mittleren Rads zeigen.
 
 :::
 
@@ -1666,7 +1666,7 @@ Drücke schwarze Stifte von unten durch den Rahmen. Raste den Drehkranz mit Zäh
 
 ## 31 · Colour sensor arm
 
-Slide the red 2L axle and black connector into the centre. Add the third long blue pin and the first 5L beam. The red sleeve points down and back.
+Hold the fork at 45°. Align the red 2L axle with the sleeve and black connector. Slide it in without twisting. Add the third long blue pin and the first 5L beam. Point the red sleeve down and back.
 
 :::
 
@@ -1674,7 +1674,7 @@ Slide the red 2L axle and black connector into the centre. Add the third long bl
 
 ## 31 · Arm med fargesensor
 
-Før den røde 2L-akslingen og den svarte koblingen inn i midten. Sett på tredje lange blå pinne og første 5L-bjelke. Den røde hylsen peker ned og bakover.
+Hold gaffelen i 45°. Rett inn den røde 2L-akslingen etter hylsen og den svarte koblingen. Skyv den inn uten å vri. Fest tredje lange blå pinne og første 5L-bjelke. Den røde hylsen peker ned og bakover.
 
 :::
 
@@ -1682,7 +1682,7 @@ Før den røde 2L-akslingen og den svarte koblingen inn i midten. Sett på tredj
 
 ## 31 · Рука с датчиком цвета
 
-Вставьте в центр красную ось 2L с чёрным соединителем. Добавьте третий длинный синий штифт и первую балку 5L. Красная муфта смотрит вниз и назад.
+Держите вилку под 45°. Совместите красную ось 2L с муфтой и чёрным соединителем. Вставьте ось без поворота. Добавьте третий длинный синий штифт и первую балку 5L. Направьте красную муфту вниз и назад.
 
 :::
 
@@ -1690,7 +1690,7 @@ Før den røde 2L-akslingen og den svarte koblingen inn i midten. Sett på tredj
 
 ## 31 · Arm mit Farbsensor
 
-Schiebe die rote 2L-Achse mit schwarzem Verbinder mittig ein. Ergänze den dritten langen blauen Stift und den ersten 5L-Balken. Die rote Hülse zeigt schräg nach hinten unten.
+Halte die Gabel im 45°-Winkel. Richte die rote 2L-Achse an Hülse und schwarzem Verbinder aus. Schiebe sie ohne Verdrehen ein. Ergänze den dritten langen blauen Stift und den ersten 5L-Balken. Die rote Hülse zeigt nach hinten und unten.
 
 :::
 
@@ -2056,7 +2056,7 @@ Spiegle den Schulterrahmen an Anschluss 4. Drücke beide Stifte hoch, setze den 
 
 ## 38 · Ultrasonic arm and stand
 
-Insert the second central 2L axle with its black block. Pin the grey beam and red sleeve to the fork. Align both sleeves at rest.
+Keep the second fork at 45° too. Match the cross holes of the red sleeve and black block before inserting the 2L axle. Pin the grey beam to the fork. Both red sleeves point down and back at rest.
 
 :::
 
@@ -2064,7 +2064,7 @@ Insert the second central 2L axle with its black block. Pin the grey beam and re
 
 ## 38 · Ultralydarm og stativ
 
-Sett den andre 2L-akslingen med svart kloss i midten. Fest grå bjelke og rød hylse på gaffelen. Begge hylsene skal ha samme vinkel i ro.
+Hold også den andre gaffelen i 45°. Rett inn krysshullene i den røde hylsen og den svarte klossen før du setter inn 2L-akslingen. Fest den grå bjelken på gaffelen. Begge røde hylser peker ned og bakover i ro.
 
 :::
 
@@ -2072,7 +2072,7 @@ Sett den andre 2L-akslingen med svart kloss i midten. Fest grå bjelke og rød h
 
 ## 38 · Ультразвуковой датчик и подставка
 
-Вставьте вторую ось 2L с чёрным блоком в центр. Установите серую балку и красную муфту на вилку. В покое углы муфт совпадают.
+Держите вторую вилку под 45°. Совместите крестовые отверстия красной муфты и чёрного блока перед установкой оси 2L. Закрепите серую балку на вилке. В покое обе красные муфты направлены вниз и назад.
 
 :::
 
@@ -2080,7 +2080,7 @@ Sett den andre 2L-akslingen med svart kloss i midten. Fest grå bjelke og rød h
 
 ## 38 · Ultraschallarm und Ständer
 
-Setze die zweite 2L-Achse mit schwarzem Block mittig ein. Befestige den grauen Balken und die rote Hülse an der Gabel. Richte beide Hülsen im Ruhezustand gleich aus.
+Halte auch die zweite Gabel im 45°-Winkel. Richte die Kreuzlöcher der roten Hülse und des schwarzen Blocks aus, bevor du die 2L-Achse einsetzt. Befestige den grauen Balken an der Gabel. In Ruhe zeigen beide roten Hülsen nach hinten und unten.
 
 :::
 

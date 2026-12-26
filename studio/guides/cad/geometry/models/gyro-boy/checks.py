@@ -53,7 +53,8 @@ def verify(path):
 
     # One knob on each output points towards the middle of an input gap.
     gear = m.one(32072, 17)
-    close("input phase", gear.x, (X+Y)*(1/sqrt(2)))
+    close("input phase", gear.x, X)
+    parallel("motor key", gear.x, m.one(99455).x)
     close("input shaft", gear.p, m.one(32062, 17).at(x=.5))
     parallel("input axle key", gear.x, m.one(32062, 17).y)
     brick = m.one("95646c01")
@@ -72,9 +73,11 @@ def verify(path):
         cap = m.one(32271, 27 if s == 1 else 29)
         close("red pivot", cap.at(z=6), link.at(z=4)+s*X)
         close("rail bolt", cap.at(z=1)-s*.5*X, brick.at(-4.5*s,2,-4))
+        toe = next(p for p in m.parts(43093, cap.stage) if abs(p.p.x) == 4.5)
+        parallel("rail toe key", toe.y, white.z)
 
         wheel = next(p for p in m.parts(32072,21) if p.p.x*s > 0)
-        parallel("output phase", wheel.y, Z)
+        parallel("output phase", wheel.x, (Y+Z)*(1/sqrt(2)))
         close("output gear", wheel.p, gear.p+s*X+Z)
         fixed, fork = m.one(99010, arm), m.one(99009, arm)
         close("turntable ring", fixed.p, fork.p)
@@ -83,6 +86,18 @@ def verify(path):
         match("shoulder holes", [p.p for p in m.parts(6558, arm)],
               [fork.at(x,1,0) for x in (-1,1)])
         pivot = m.one(32013, arm+1)
+        shaft = m.one(32062, arm+1)
+        joiner = next(p for p in m.parts(59443, 21) if p.p.x*s > 0)
+        inner = next(p for p in m.parts(3705, 21) if p.p.x*s > 0)
+        close("inner sleeve end", inner.at(x=1.5*s), joiner.at(z=-.5*s))
+        close("outer sleeve end", shaft.at(x=-.5), joiner.at(z=.5*s))
+        close("angle connector socket", shaft.at(x=.5), pivot.at(z=-1))
+        parallel("connector axis", shaft.x, pivot.z)
+        parallel("knob wheel key", wheel.x, inner.y)
+        parallel("sleeve input key", joiner.x, inner.y)
+        parallel("sleeve output key", joiner.x, shaft.y)
+        parallel("angle connector key", shaft.y, pivot.y)
+        parallel("fork in neutral position", shaft.y, fork.x)
         close("centre pin", pivot.p, m.one(6558, arm+1).p)
         sleeve = m.one(59443, arm+1)
         close("red sleeve", sleeve.at(z=.5), m.one(43093, arm+1).at(x=.5))
@@ -109,6 +124,7 @@ def verify(path):
             close("split sleeve", shaft.at(x=.5), peg.p)
             close("short beam", shaft.at(x=.5), bar.at(z=1-row))
             parallel("wrist axle", shaft.x, peg.x)
+            parallel("wrist axle key", shaft.y, bar.z)
             match("fork pins", [peg.at(i,0,-1) for i in (-.5,.5)],
                   [p.at(x=.5) for p in m.parts(2780, arm+4)] if not row else
                   [m.one(43093, arm+5).at(x=-.5), m.one(2780, arm+5).at(x=-.5)])

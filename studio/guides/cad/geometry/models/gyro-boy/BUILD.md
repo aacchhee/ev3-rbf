@@ -176,11 +176,11 @@ Pin the blue beam across the upright tips. Hinge two tread links over the front 
 
 ### 21
 
-Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.
+Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Set both side wheels at 45° so their gaps face the centre knobs.
 
 [LEGO pp. 63-66](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=63) · 2 × black `60484` · 2 × red `32140` · 2 × black `2780` · 2 × black `3705` · 2 × black `32072` · 2 × red `59443`
 
-![Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Face each inward knob into a gap in the central wheel.](steps/gyro-boy-21.png)
+![Pin each red angle to a black T. Insert a 4L shaft from outside with the red sleeve out and knob wheel in. Check the inferred mesh by hand. Stop if the wheels bind. Set both side wheels at 45° so their gaps face the centre knobs.](steps/gyro-boy-21.png)
 
 ### 22
 
@@ -260,11 +260,11 @@ Push black pins up through the frame. Snap the turntable together with its teeth
 
 ### 31
 
-Slide the red 2L axle and black connector into the centre. Add the third long blue pin and the first 5L beam. The red sleeve points down and back.
+Hold the fork at 45°. Align the red 2L axle with the sleeve and black connector. Slide it in without twisting. Add the third long blue pin and the first 5L beam. Point the red sleeve down and back.
 
 [LEGO pp. 86-87](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=86) · 1 × red `32062` · 1 × black `32013` · 1 × blue `6558` · 1 × grey `32316` · 1 × blue `43093` · 1 × red `59443`
 
-![Slide the red 2L axle and black connector into the centre. Add the third long blue pin and the first 5L beam. The red sleeve points down and back.](steps/gyro-boy-31.png)
+![Hold the fork at 45°. Align the red 2L axle with the sleeve and black connector. Slide it in without twisting. Add the third long blue pin and the first 5L beam. Point the red sleeve down and back.](steps/gyro-boy-31.png)
 
 ### 32
 
@@ -318,11 +318,11 @@ Mirror the shoulder frame on the port 4 side. Push the two pins up, clip on the 
 
 ### 38
 
-Insert the second central 2L axle with its black block. Pin the grey beam and red sleeve to the fork. Align both sleeves at rest.
+Keep the second fork at 45° too. Match the cross holes of the red sleeve and black block before inserting the 2L axle. Pin the grey beam to the fork. Both red sleeves point down and back at rest.
 
 [LEGO pp. 102-103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt9b683d3a8c4c4078/5f8801eba0ee6b216678e013/ev3-model-core-set-gyro-boy.pdf?locale=en-us#page=102) · 1 × red `32062` · 1 × black `32013` · 1 × blue `6558` · 1 × grey `32316` · 1 × blue `43093` · 1 × red `59443`
 
-![Insert the second central 2L axle with its black block. Pin the grey beam and red sleeve to the fork. Align both sleeves at rest.](steps/gyro-boy-38.png)
+![Keep the second fork at 45° too. Match the cross holes of the red sleeve and black block before inserting the 2L axle. Pin the grey beam to the fork. Both red sleeves point down and back at rest.](steps/gyro-boy-38.png)
 
 ### 39
 
