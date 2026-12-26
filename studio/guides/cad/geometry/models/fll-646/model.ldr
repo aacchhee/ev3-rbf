@@ -1,0 +1,126 @@
+0 Bevel-wing walking bird
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/646-alice-the-rooster-robot-built-with-lego-mindstorms-ev3
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Set the large motors parallel, hubs low at the rear. Slide a 6L axle through the round rib hole nearest each hub. Add a bush on both sides.
+1 15 -140 0 0 1 0 0 0 0.8 0.6 0 -0.6 0.8 95658.dat
+1 15 140 0 0 1 0 0 0 0.8 0.6 0 -0.6 0.8 95658.dat
+1 0 -140 -72 4 1 0 0 0 0.8 0.6 0 -0.6 0.8 3706.dat
+1 0 140 -72 4 1 0 0 0 0.8 0.6 0 -0.6 0.8 3706.dat
+1 71 -120 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+1 71 -160 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+1 71 120 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+1 71 160 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 3713.dat
+0 STEP
+0 // Hang a pair of 11L links on each axle. Point all four down and forward. Add yellow half bushes outside.
+1 71 -100 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
+1 71 -180 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
+1 71 100 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
+1 71 180 4.39174138 -60.531402037 0 1 0 -0.64531402 0 -0.763917414 -0.763917414 0 0.64531402 32525.dat
+1 14 -85 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+1 14 -195 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+1 14 85 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+1 14 195 -72 4 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+0 STEP
+0 // Use the same low round hole on both faces of each hub. Keep the centre cross free.
+1 71 -110 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
+1 71 -170 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
+1 71 110 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
+1 71 170 16 -12 1 0 0 0 0.8 0.6 0 -0.6 0.8 3673.dat
+0 STEP
+0 // Let the short 5L links slope back from the hubs. Insert pins in the bottom holes of the long and short links, pointing into the space between each pair.
+1 71 -100 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
+1 71 -180 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
+1 71 100 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
+1 71 180 48.39174138 11.468597963 0 1 0 0.586714949 0 -0.809793535 -0.809793535 0 -0.586714949 32316.dat
+1 71 -110 80.783482761 34.937195926 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -110 80.783482761 -125.062804074 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -170 80.783482761 34.937195926 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 -170 80.783482761 -125.062804074 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 110 80.783482761 34.937195926 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 110 80.783482761 -125.062804074 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 170 80.783482761 34.937195926 1 0 0 0 1 0 0 0 1 3673.dat
+1 71 170 80.783482761 -125.062804074 1 0 0 0 1 0 0 0 1 3673.dat
+0 STEP
+0 // Fit two parallel 15L runners inside each pair. The short link uses the last hole and the long one uses hole 9 from the heel. Both feet point forward.
+1 71 -120 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 -160 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 120 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
+1 71 160 80.783482761 -105.062804074 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Fill the gaps between the runners with two short black beams per foot. Join all three layers through holes 3, 5, 11 and 13 from the heel.
+1 0 -140 80.783482761 -25.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 -140 80.783482761 -185.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 140 80.783482761 -25.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
+1 0 140 80.783482761 -185.062804074 0 1 0 -1 0 0 0 0 1 32523.dat
+1 1 -140 80.783482761 -5.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -140 80.783482761 -45.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -140 80.783482761 -165.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -140 80.783482761 -205.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 80.783482761 -5.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 80.783482761 -45.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 80.783482761 -165.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 140 80.783482761 -205.062804074 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Hold the EV3 between the motors with the display underneath. Put black pins in the two ends of each front column.
+1 15 0 -132 -176 1 0 0 0 -0.8 -0.6 0 0.6 -0.8 95646.dat
+1 0 -90 -180 -240 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 -90 -212 -216 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 90 -180 -240 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 90 -212 -216 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+0 STEP
+0 // Fit a 5L between each motor fork and the EV3. The inset shows the two loose spacers. Match holes 2 and 4. Trap the blue pins between the inner fork tabs and the brick as you bring them together.
+1 71 -100 -96 -128 0 1 0 -0.8 0 0.6 0.6 0 0.8 32316.dat
+1 71 100 -96 -128 0 1 0 -0.8 0 0.6 0.6 0 0.8 32316.dat
+1 1 -100 -108 -144 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 -100 -84 -112 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 100 -108 -144 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 100 -84 -112 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+0 STEP
+0 // Fit the white 9L uprights to the front pins. Place a grey 3L inside each post, one hole below the top. Leave the lowest hole in each 3L open.
+1 15 -100 -244 -192 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 40490.dat
+1 15 100 -244 -192 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 40490.dat
+1 71 -80 -276 -168 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32523.dat
+1 71 80 -276 -168 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32523.dat
+1 1 -80 -276 -168 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 -80 -292 -156 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 80 -276 -168 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+1 1 80 -292 -156 1 0 0 0 0.8 0.6 0 -0.6 0.8 6558.dat
+0 STEP
+0 // Set the white angles beside their blue pins with the short arms down and the long arms back. Leave them loose until the motor is between them in step 12.
+1 15 -60 -244 -92 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 32526.dat
+1 15 60 -244 -92 0 1 0 0.8 0 -0.6 -0.6 0 -0.8 32526.dat
+0 STEP
+0 // Turn the medium motor socket forward. Attach a black 3L upright to each side of the drive end. Red collars face out at the top.
+1 15 0 -274 -132 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 99455.dat
+1 0 -40 -280 -140 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32523.dat
+1 0 40 -280 -140 0 1 0 -0.6 0 -0.8 -0.8 0 0.6 32523.dat
+1 4 -40 -296 -128 1 0 0 0 0.8 0.6 0 -0.6 0.8 32054.dat
+1 4 40 -296 -128 -1 0 0 0 0.8 -0.6 0 -0.6 -0.8 32054.dat
+1 0 -30 -264 -152 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 30 -264 -152 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+0 STEP
+0 // Pin each black upright to its white bracket before pressing the sides together. Slide the 12L axle through both posts and the lower motor tabs. Cap both ends.
+1 0 -50 -280 -140 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 50 -280 -140 1 0 0 0 0.8 0.6 0 -0.6 0.8 2780.dat
+1 0 0 -260 -180 1 0 0 0 0.8 0.6 0 -0.6 0.8 3708.dat
+1 14 -115 -260 -180 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+1 14 115 -260 -180 0 0 1 -0.6 0.8 0 -0.8 -0.6 0 4265c.dat
+0 STEP
+0 // Slide the 3L axle into the motor cross. Add one full bush and a black 12-tooth double bevel gear. Leave the space behind it open.
+1 71 0 -268 -124 0 -1 0 0.6 0 -0.8 0.8 0 0.6 4519.dat
+1 71 0 -268 -124 1 0 0 0 0.8 0.6 0 -0.6 0.8 3713.dat
+1 0 0 -256 -108 1 0 0 0 0.8 0.6 0 -0.6 0.8 32270.dat
+0 STEP
+0 // Thread the 10L shaft across the brackets. Seat a bush inside each bracket. Place the second 12-tooth gear beside the bush on the left in the rear view. Check that a tooth faces a gap.
+1 0 0 -244 -92 1 0 0 0 0.928032088 0.37250026 0 -0.37250026 0.928032088 3737.dat
+1 0 20 -244 -92 0 0 1 -0.37250026 0.928032088 0 -0.928032088 -0.37250026 0 32270.dat
+1 71 40 -244 -92 0 0 1 -0.37250026 0.928032088 0 -0.928032088 -0.37250026 0 3713.dat
+1 71 -40 -244 -92 0 0 1 -0.37250026 0.928032088 0 -0.928032088 -0.37250026 0 3713.dat
+0 STEP
+0 // Slide both wing crosses onto the shaft. Keep the free round holes behind the shaft and both tips high. Fit the half bushes. Check the gap over the EV3 before trying any movement.
+1 0 -80 -244 -92 1 0 0 0 0.928032088 0.37250026 0 -0.37250026 0.928032088 60935.dat
+1 0 80 -244 -92 1 0 0 0 0.928032088 0.37250026 0 -0.37250026 0.928032088 60935.dat
+1 14 -95 -244 -92 0 0 1 -0.37250026 0.928032088 0 -0.928032088 -0.37250026 0 4265c.dat
+1 14 95 -244 -92 0 0 1 -0.37250026 0.928032088 0 -0.928032088 -0.37250026 0 4265c.dat

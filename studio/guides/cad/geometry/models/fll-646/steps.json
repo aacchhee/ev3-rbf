@@ -1,0 +1,505 @@
+[
+  {
+    "eye": [
+      1,
+      -0.42,
+      -1
+    ],
+    "text": [
+      "Set the large motors parallel, hubs low at the rear. Slide a 6L axle through the round rib hole nearest each hub. Add a bush on both sides.",
+      "Hold de store motorene parallelt med navene lavt bak. Før en 6L-aksel gjennom det runde hullet nærmest navet i hver ribbe. Sett på en bøssing på hver side.",
+      "Установите большие моторы параллельно, ступицами назад и вниз. Проведите ось 6L через ближнее к ступице круглое отверстие ребра. Добавьте втулки с обеих сторон.",
+      "Richte die großen Motoren parallel aus, Naben hinten unten. Schiebe je eine 6L-Achse durch das runde Stegloch neben der Nabe. Setze beidseits eine Buchse auf."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -1,
+      -0.2,
+      -0.3
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "first": 1,
+    "last": 8
+  },
+  {
+    "eye": [
+      -0.8,
+      0.45,
+      -1
+    ],
+    "text": [
+      "Hang a pair of 11L links on each axle. Point all four down and forward. Add yellow half bushes outside.",
+      "Heng to 11L-bjelker på hver aksel. La alle fire peke ned og frem. Sett gule halve bøssinger utenpå.",
+      "Подвесьте по две балки 11L на каждую ось. Направьте все четыре вниз и вперёд. Зафиксируйте снаружи жёлтыми полувтулками.",
+      "Hänge je zwei 11L-Streben auf die Achsen. Richte alle vier nach vorn unten. Sichere sie außen mit gelben halben Buchsen."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      1,
+      0.26,
+      0.65
+    ],
+    "focus": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "first": 9,
+    "last": 16
+  },
+  {
+    "eye": [
+      -1,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Use the same low round hole on both faces of each hub. Keep the centre cross free.",
+      "Bruk det samme nedre runde hullet på begge sider av hvert nav. Hold krysset i midten fritt.",
+      "Вставьте штифты с двух сторон в одно и то же нижнее круглое отверстие каждой ступицы. Оставьте центральный крест свободным.",
+      "Nutze auf beiden Seiten jeder Nabe dasselbe untere runde Loch. Lass das zentrale Kreuz frei."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      1,
+      0.2,
+      0.55
+    ],
+    "focus": [
+      0,
+      1,
+      16,
+      17,
+      18,
+      19
+    ],
+    "first": 17,
+    "last": 20
+  },
+  {
+    "eye": [
+      1,
+      -0.2,
+      -0.3
+    ],
+    "text": [
+      "Let the short 5L links slope back from the hubs. Insert pins in the bottom holes of the long and short links, pointing into the space between each pair.",
+      "La de korte 5L-bjelkene helle bakover fra navene. Sett pinner i de nederste hullene på lange og korte bjelker, inn mot mellomrommet i hvert par.",
+      "Наклоните короткие балки 5L от ступиц назад. Вставьте штифты в нижние отверстия длинных и коротких балок концами внутрь каждой пары.",
+      "Neige die kurzen 5L-Streben von den Naben aus nach hinten. Setze Stifte in alle unteren Strebenlöcher. Sie zeigen jeweils nach innen."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -1,
+      0.45,
+      0.58
+    ],
+    "focus": [
+      16,
+      17,
+      18,
+      19,
+      8,
+      9,
+      10,
+      11,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "first": 21,
+    "last": 32
+  },
+  {
+    "eye": [
+      0.4,
+      0.7,
+      -1
+    ],
+    "text": [
+      "Fit two parallel 15L runners inside each pair. The short link uses the last hole and the long one uses hole 9 from the heel. Both feet point forward.",
+      "Sett inn to parallelle 15L-meier i hvert par. Fest kort bjelke i bakerste hull og lang i hull 9 fra hælen. Begge føtter peker frem.",
+      "Поставьте по два параллельных полоза 15L внутри каждой пары. Задняя балка крепится у пятки, передняя в девятом отверстии от пятки. Обе стопы направлены вперёд.",
+      "Setze je zwei parallele 15L-Kufen innen ein. Befestige die kurze Strebe im letzten Loch, die lange in Loch 9 von der Ferse aus. Beide Füße zeigen nach vorn."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -0.6,
+      0.8,
+      1
+    ],
+    "focus": [
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "first": 33,
+    "last": 36
+  },
+  {
+    "eye": [
+      -0.6,
+      0.8,
+      -0.9
+    ],
+    "text": [
+      "Fill the gaps between the runners with two short black beams per foot. Join all three layers through holes 3, 5, 11 and 13 from the heel.",
+      "Legg to korte svarte bjelker mellom meiene på hver fot. Fest alle tre lag i hull 3, 5, 11 og 13 fra hælen.",
+      "Вставьте между полозьями каждой стопы две короткие чёрные балки. Скрепите три слоя через отверстия 3, 5, 11 и 13 от пятки.",
+      "Setze je zwei kurze schwarze Träger zwischen die Kufen. Verbinde alle drei Lagen durch Loch 3, 5, 11 und 13 von der Ferse aus."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      0.6,
+      -0.45,
+      1
+    ],
+    "focus": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "first": 37,
+    "last": 48
+  },
+  {
+    "eye": [
+      0.6,
+      0.55,
+      -1
+    ],
+    "text": [
+      "Hold the EV3 between the motors with the display underneath. Put black pins in the two ends of each front column.",
+      "Hold EV3 mellom motorene med skjermen ned. Sett svarte pinner i endene av hver fremre hullrekke.",
+      "Удерживайте EV3 между моторами экраном вниз. Установите чёрные штифты в крайние отверстия каждой передней колонки.",
+      "Halte den EV3 mit dem Display nach unten zwischen den Motoren. Setze schwarze Stifte an beide Enden jeder vorderen Lochreihe."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -0.8,
+      -0.22,
+      -1
+    ],
+    "focus": [
+      48,
+      49,
+      50,
+      51,
+      52
+    ],
+    "first": 49,
+    "last": 53
+  },
+  {
+    "eye": [
+      -1,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Fit a 5L between each motor fork and the EV3. The inset shows the two loose spacers. Match holes 2 and 4. Trap the blue pins between the inner fork tabs and the brick as you bring them together.",
+      "Legg en 5L mellom hver motorgaffel og EV3. Detaljbildet viser de to løse avstandsstykkene. Bruk hull 2 og 4. Sett i de blå pinnene før du presser de indre gaflene mot klossen.",
+      "Установите балку 5L между каждой вилкой и EV3. На врезке показаны обе проставки отдельно. Используйте отверстия 2 и 4. Вставьте синие штифты до соединения внутренних проушин с блоком.",
+      "Setze je einen 5L-Träger zwischen Motorgabel und EV3. Die Detailansicht zeigt beide Abstandhalter einzeln. Nutze Loch 2 und 4. Stecke die blauen Stifte ein, bevor du die inneren Laschen und den Stein zusammendrückst."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -1,
+      0.35,
+      0.8
+    ],
+    "focus": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58
+    ],
+    "first": 54,
+    "last": 59
+  },
+  {
+    "eye": [
+      1,
+      -0.42,
+      -1
+    ],
+    "text": [
+      "Fit the white 9L uprights to the front pins. Place a grey 3L inside each post, one hole below the top. Leave the lowest hole in each 3L open.",
+      "Sett hvite 9L-stolper på pinnene foran. Legg en grå 3L innenfor hver stolpe ett hull fra toppen. Hold nederste hull i hver 3L fritt.",
+      "Поставьте белые стойки 9L на передние штифты. Установите серую балку 3L изнутри, на одно отверстие ниже верха. Оставьте её нижнее отверстие свободным.",
+      "Stecke die weißen 9L-Stützen auf die vorderen Stifte. Setze innen je einen grauen 3L-Träger ein Loch unter der Spitze an. Lass dessen unteres Loch frei."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -1,
+      -0.2,
+      -0.3
+    ],
+    "focus": [
+      48,
+      49,
+      50,
+      51,
+      52,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "first": 60,
+    "last": 67
+  },
+  {
+    "eye": [
+      0.9,
+      -0.7,
+      0.6
+    ],
+    "text": [
+      "Set the white angles beside their blue pins with the short arms down and the long arms back. Leave them loose until the motor is between them in step 12.",
+      "Legg de hvite vinklene ved siden av de blå pinnene med korte armer ned og lange bakover. La dem være løse til motoren er mellom dem i trinn 12.",
+      "Положите белые угольники рядом с синими штифтами короткими плечами вниз, длинными назад. Закрепите их только на шаге 12, когда между ними будет мотор.",
+      "Lege die weißen Winkel neben ihre blauen Stifte. Die kurzen Schenkel zeigen nach unten, die langen nach hinten. Lass die Winkel lose, bis in Schritt 12 der Motor dazwischen liegt."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -0.6,
+      -0.65,
+      -0.8
+    ],
+    "focus": [
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
+    ],
+    "first": 68,
+    "last": 69
+  },
+  {
+    "eye": [
+      -0.85,
+      -0.5,
+      0.9
+    ],
+    "text": [
+      "Turn the medium motor socket forward. Attach a black 3L upright to each side of the drive end. Red collars face out at the top.",
+      "Vend kontakten på den mellomstore motoren frem. Fest en loddrett svart 3L på hver side av drivenden. Røde krager vender ut øverst.",
+      "Разверните средний мотор разъёмом вперёд. По бокам выходного вала закрепите вертикальные чёрные балки 3L. Красные втулки сверху смотрят наружу.",
+      "Richte die Buchse des mittleren Motors nach vorn. Setze beidseits am Abtrieb einen schwarzen 3L-Träger senkrecht an. Die roten Kragen zeigen oben nach außen."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      0.8,
+      0.25,
+      -0.7
+    ],
+    "focus": [
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "first": 70,
+    "last": 76
+  },
+  {
+    "eye": [
+      1,
+      -0.12,
+      0.56
+    ],
+    "text": [
+      "Pin each black upright to its white bracket before pressing the sides together. Slide the 12L axle through both posts and the lower motor tabs. Cap both ends.",
+      "Fest de svarte stolpene i de hvite vinklene før du presser sidene sammen. Skyv 12L-akselen gjennom stolpene og de nedre motorfestene. Lås begge ender.",
+      "Соедините чёрные стойки с белыми угольниками перед сжатием боковин. Проведите ось 12L через стойки и нижние проушины мотора. Закрепите концы.",
+      "Stifte die schwarzen Streben an die weißen Winkel, bevor du die Seiten zusammendrückst. Schiebe die 12L-Achse durch beide Stützen und die unteren Motorlaschen. Sichere beide Enden."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -1,
+      0.2,
+      0.7
+    ],
+    "focus": [
+      69,
+      70,
+      71,
+      67,
+      68,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "first": 77,
+    "last": 81
+  },
+  {
+    "eye": [
+      -1,
+      -0.35,
+      1
+    ],
+    "text": [
+      "Slide the 3L axle into the motor cross. Add one full bush and a black 12-tooth double bevel gear. Leave the space behind it open.",
+      "Skyv 3L-akselen inn i motorkrysset. Sett på en hel bøssing og et svart dobbelt konisk tannhjul med 12 tenner. La plassen bak stå fri.",
+      "Вставьте ось 3L в крестовину мотора. Наденьте полную втулку и чёрную двойную коническую шестерню с 12 зубьями. Оставьте место за ней.",
+      "Schiebe die 3L-Achse ins Motorkreuz. Setze eine ganze Buchse und ein schwarzes Doppelkegelrad mit 12 Zähnen auf. Lass dahinter Platz."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      1,
+      -0.32,
+      0.7
+    ],
+    "focus": [
+      69,
+      67,
+      68,
+      81,
+      82,
+      83
+    ],
+    "first": 82,
+    "last": 84
+  },
+  {
+    "eye": [
+      0.45,
+      -0.92,
+      1
+    ],
+    "text": [
+      "Thread the 10L shaft across the brackets. Seat a bush inside each bracket. Place the second 12-tooth gear beside the bush on the left in the rear view. Check that a tooth faces a gap.",
+      "Tre 10L-akselen gjennom vinklene. Sett en bøssing innenfor hver vinkel. Sett det andre 12-tannshjulet ved bøssingen til venstre sett bakfra. Sjekk at en tann møter et mellomrom.",
+      "Проведите ось 10L через угольники. Поставьте втулки изнутри. Вторую шестерню с 12 зубьями установите у левой втулки, если смотреть сзади. Совместите зуб с впадиной.",
+      "Schiebe die 10L-Achse quer durch die Winkel. Setze innen je eine Buchse auf. Platziere das zweite 12er-Rad von hinten gesehen neben der linken Buchse. Ein Zahn zeigt in eine Lücke."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -0.65,
+      -0.55,
+      1
+    ],
+    "focus": [
+      81,
+      82,
+      83,
+      67,
+      68,
+      84,
+      85,
+      86,
+      87
+    ],
+    "first": 85,
+    "last": 88
+  },
+  {
+    "eye": [
+      0.65,
+      -0.22,
+      1
+    ],
+    "text": [
+      "Slide both wing crosses onto the shaft. Keep the free round holes behind the shaft and both tips high. Fit the half bushes. Check the gap over the EV3 before trying any movement.",
+      "Skyv krysshullene i vingene på akselen. La de runde hullene vende bakover og begge spissene opp. Sett på halve bøssinger. Sjekk klaringen over EV3 før du beveger vingene.",
+      "Наденьте крылья крестовыми отверстиями на ось. Оставьте круглые отверстия сзади, а кончики вверху. Закрепите полувтулками. Проверьте зазор над блоком EV3 до движения.",
+      "Schiebe beide Flügel mit den Kreuzlöchern auf die Achse. Die runden Löcher zeigen nach hinten, beide Spitzen nach oben. Setze halbe Buchsen auf. Prüfe vor jeder Bewegung den Abstand zum EV3."
+    ],
+    "source": "Independent design · Bevel-wing walking bird · ev3-rbf contributors",
+    "detail_eye": [
+      -0.5,
+      -0.8,
+      -0.75
+    ],
+    "focus": [
+      84,
+      85,
+      86,
+      87,
+      67,
+      68,
+      88,
+      89,
+      90,
+      91
+    ],
+    "first": 89,
+    "last": 92
+  }
+]
