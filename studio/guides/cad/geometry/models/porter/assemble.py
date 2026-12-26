@@ -154,15 +154,23 @@ crank(-1)
 leg(-1)
 # Geometry from page 8. Infrared head and second side of arch.
 bow(-1)
-# The head looks ahead. Compensate for the whole model's lean.
+# Adapt prints 32-34 into a braced, forward-facing sensor carrier.
+# From the 7L axle to each blue anchor is 40 LDU. The short leg
+# of the L is also 40. The diagonal between their ends is 60.
+pitch = asin(1/8)
+c, d = cos(pitch), sin(pitch)
+corner_y, corner_z = -320 - 40*c, 40 - 40*d
+head_y, head_z = corner_y - 60*d, corner_z + 60*c
+angle = degrees(pitch)
+brace = degrees(atan2(-320 - corner_y, 80 - corner_z))
 for s in (-1, 1):
-    beam(3, black, s*40, -320, 40, -60)
-    beam(5, black, s*20, -354.641, 60, -15)
-    pin(2780, black, s*30, -354.641, 60)
-part(95654, white, 0, -364.994, 98.637, tilt('XyZ', 15))
-part(32073, grey, 0, -364.994, 98.637, tilt('xyz', 15))
+    part(32526, black, s*20, corner_y - 80*d, corner_z + 80*c, tilt('yxZ', angle))
+    beam(5, black, s*40, corner_y, corner_z, brace)
+    pin(2780, black, s*30, corner_y, corner_z)
+part(95654, white, 0, head_y, head_z, tilt('XyZ', angle))
+part(32073, grey, 0, head_y, head_z, tilt('xyz', angle))
 for s in (-1, 1):
-    part(3713, red, s*40, -364.994, 98.637, tilt('Zyx', 15))
+    part(3713, red, s*40, head_y, head_z, tilt('Zyx', angle))
 
 # Geometry from page 10. EV3 side rails and red front ties.
 part(95646, white, 0, -100, 460, 'XyZ')
@@ -266,11 +274,20 @@ for s in (1, -1):
 for centre in retainers:
     part(3713, red, *centre, 'Zyx')
 
+# Two independent collars on the shoulder axle. The blue axle pins
+# key into the end holes of the shoulders. The long blue pin crosses
+# the front mounting hole of the sensor and both L beams.
+for s in (1, -1):
+    part(3713, red, s*40, -320, 40, 'Zyx')
+for s in (1, -1):
+    pin(43093, blue, s*50, -320, 80)
+part(6558, blue, 0, head_y - 20*d, head_z + 20*c, 'XyZ')
+
 # Keep the ordered placement numbers independent of the viewpoint and caption.
 # They refer to the parts emitted above, starting with the large motor at number 1.
 steps = json.loads(Path(__file__).with_name("steps.json").read_text(encoding="utf8"))
-assert len(placements) == 228 and len(steps) == 47
-assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 229))
+assert len(placements) == 233 and len(steps) == 52
+assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 234))
 for stage, step in enumerate(steps, 1):
     assert len(step["text"]) == 4 and all(s.strip() for s in step["text"])
     if stage > 1:

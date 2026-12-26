@@ -21,7 +21,7 @@ COUNTS = {
     "homi3": (45, 226),
     "quadcopter": (19, 185),
     "quadcopter/controller": (8, 51),
-    "porter": (47, 228),
+    "porter": (52, 233),
     "seesaw": (10, 182),
 }
 

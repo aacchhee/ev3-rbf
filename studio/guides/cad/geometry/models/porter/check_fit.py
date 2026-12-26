@@ -17,7 +17,7 @@ def rotation(angle):
 
 
 def cross_bore(library, shaft, socket):
-    # 32271 has a cross bore at each end. Only the one coaxial with
+    # A bent beam may have a cross bore at each end. Only the one coaxial with
     # the current shaft determines the correct quarter-turn orientation.
     _, _, a = shaft
     _, part, b = socket
@@ -33,20 +33,116 @@ def cross_bore(library, shaft, socket):
     raise AssertionError((shaft, socket))
 
 
+def head_support(library, by_id):
+    # Printed steps 32 and 33. A red bush against each inner shoulder
+    # captures the 7L shaft. The two upper bushes belong to the 5L axle.
+    assert sum(n == '3713.dat' for _, n, _ in by_id.values()) == 12
+    centres = {i: rotation(15) @ pose[:3, 3] for i, (_, _, pose) in by_id.items()}
+    for axle, left, right, stop in ((59, 230, 229, 50), (106, 107, 108, 30)):
+        _, name, matrix = by_id[axle]
+        x = placed(library.pin_axis(name), matrix)[:, 0]
+        assert np.allclose(sorted(x), [-stop-19.5, stop+19.5], atol=.001)
+        for bush, sign in ((left, -1), (right, 1)):
+            _, name, pose = by_id[bush]
+            assert name == "3713.dat"
+            assert np.allclose(centres[bush][1:], centres[axle][1:], atol=.001)
+            lo, hi = sorted(sign * placed(library.holes(name)[0], pose)[:, 0])
+            # The lower bushes seat against shoulders. The upper ones
+            # sit outside the two L-beams and end at the axle tips.
+            edge = stop if axle == 59 else stop + 20
+            assert np.allclose([lo, hi], [edge-20, edge], atol=.001)
+    for shoulder, anchor, pin in ((47, 231, 104), (87, 232, 101)):
+        cross_bore(library, by_id[anchor], by_id[shoulder])
+        a, b, c = (centres[i][1:] for i in (59, anchor, pin))
+        sides = [np.linalg.norm(v) for v in (b-a, c-a, c-b)]
+        assert np.allclose(sides, [40, 40, 60], atol=.001)
+    assert np.allclose(centres[106], centres[105], atol=.001)
+    assert np.allclose(np.linalg.norm(centres[106] - centres[233]), 20., atol=.001)
+    # Centre axle and front pin must occupy different sensor holes.
+    _, _, sensor = by_id[105]
+    forward = sensor[:3, :3].T @ (by_id[233][2][:3, 3] - sensor[:3, 3])
+    assert np.allclose(forward, [0, 0, -20], atol=.001)
+    assert abs(sensor[:3, 1] @ by_id[106][2][:3, 1]) > .99999
+
+    # Shoulder closes from the open side. Project the swept mesh onto
+    # the plane normal to insertion, looking for a separating direction.
+    # Only the listed sockets and shafts may cross that route.
+    points = {i: placed(library.triangles(name), pose).reshape(-1, 3)
+              for i, (stage, name, pose) in by_id.items() if stage <= 27}
+    angles = np.deg2rad(np.arange(360))
+    axes = np.stack([np.cos(angles), np.sin(angles)])
+
+    def reaching(mesh, sign, limit):
+        # Ignore triangles which cannot reach the opposite part in x.
+        # For example, only the overhanging IR case crosses the rail.
+        triangles = mesh.reshape(-1, 3, 3)
+        mask = (sign * triangles[:, :, 0]).max(1) > limit + .001
+        return triangles[mask, :, 1:].reshape(-1, 2)
+
+    def slide(group, prior, mates, direction=1):
+        contacts = set()
+        for i in group:
+            moving = points[i]
+            for j in prior:
+                fixed = points[j]
+                if (direction*moving[:, 0]).max() <= (direction*fixed[:, 0]).min() + .001:
+                    continue
+                a, b = moving[:, 1:], fixed[:, 1:]
+                if np.any(a.max(0) <= b.min(0) + .001) or np.any(b.max(0) <= a.min(0) + .001):
+                    continue
+                if (i, j) not in mates:
+                    a = reaching(moving, direction, (direction*fixed[:, 0]).min())
+                    b = reaching(fixed, -direction, (-direction*moving[:, 0]).min())
+                    gaps = (a @ axes).min(0) - (b @ axes).max(0)
+                    assert gaps.max() > 0, (i, j, gaps.max())
+                else:
+                    contacts.add((i, j))
+        assert contacts == mates
+        prior.extend(group)
+
+    # Assemble the carrier off the model and fit each bush from its end.
+    carrier = [102]
+    slide([233], carrier, {(233, 102)})
+    slide([105], carrier, {(105, 233)})
+    slide([99], carrier, {(99, 233)})
+    slide([106], carrier, {(106, 102), (106, 105), (106, 99)})
+    slide([107], carrier, {(107, 106)})
+    slide([108], carrier, {(108, 106)}, direction=-1)
+    installed = [i for i in points if by_id[i][0] < 21]
+    sequence = [
+        (21, [59], {(59, 47)}),
+        (21, [229], {(229, 59)}),
+        (22, [103, 104, 231], {(231, 47)}),
+        (23, carrier[:3], set()),
+        (24, carrier[3:], set()),
+        (25, [230], {(230, 59)}),
+        (26, [100, 101, 232], {(101, 99)}),
+        (27, [87], {(87, 3), (87, 5), (87, 59), (87, 232)}),
+        (27, [88, 89, 90, 91], {(89, 8), (90, 87), (91, 87)}),
+    ]
+    for stage, group, mates in sequence:
+        assert all(by_id[i][0] == stage for i in group)
+        if stage == 25:
+            slide(carrier, installed, {(102, 59), (99, 59), (102, 104)})
+        if stage not in (23, 24):
+            slide(group, installed, mates)
+    assert sorted(installed) == sorted(points)
+
+
 def wheel_access(library, by_id):
     # Start the leading tip at x=70 on the inner bearing. At that
     # point the opposite end must clear the other installed half axle.
     for axle, opposite, mount in ((142, 148, 144), (148, 142, 150)):
         stage, name, pose = by_id[axle]
-        assert name == "32209.dat" and stage == 31
+        assert name == "32209.dat" and stage == 36
         assert by_id[mount][0] > stage
         direction = np.sign(pose[0, 3])
         ends = direction * placed(library.pin_axis(name), pose)[:, 0]
         _, other, transform = by_id[opposite]
         far_end = max(direction * placed(library.pin_axis(other), transform)[:, 0])
         assert 70 - np.ptp(ends) > far_end
-    assert all(by_id[i][0] == 30 for i in (140, 141, 146, 147))
-    assert [by_id[i][0] for i in (144, 150, 139)] == [32, 32, 32]
+    assert all(by_id[i][0] == 35 for i in (140, 141, 146, 147))
+    assert [by_id[i][0] for i in (144, 150, 139)] == [37, 37, 37]
 
 
 def roller(library, by_id, offset):
@@ -98,31 +194,30 @@ def check(library):
     base = model(library, HERE / "model.ldr")
     steps = json.loads((HERE / 'steps.json').read_text(encoding="utf8"))
     order = [i for s in steps for i in s["placements"]]
-    assert len(base) == len(order) == 228 and base[-1][0] == len(steps) == 47
-    assert sorted(order) == list(range(1, 229))
+    assert len(base) == len(order) == 233 and base[-1][0] == len(steps) == 52
+    assert sorted(order) == list(range(1, 234))
 
-    for pin, brace in ((57, 55), (58, 56), (110, 108), (111, 109)):
+    for pin, brace in ((57, 55), (58, 56), (115, 113), (116, 114)):
         cross_bore(library, base[pin-1], base[brace-1])
     assert np.allclose(base[71][2][:3, 1], base[77][2][:3, 0], atol=1e-5)
-    for position in (100, 101, 102):
-        assert np.allclose(base[position-1][2][:3, 1], [0, 1, 0])
+    head_support(library, dict(zip(order, base, strict=True)))
 
     # Printed steps 49-52. LDraw 87082 has a central round through hole.
     # The stock checker models the full length as a solid pin. These IDs
     # refer to the final placement order, counting from one in model.ldr.
     expected = {
-        (147, 151): "left inner bearing on stopped axle",
-        (148, 151): "left outer bearing on stopped axle",
-        (149, 153): "right inner bearing on stopped axle",
-        (150, 153): "right outer bearing on stopped axle",
-        (155, 158): "left motor attachment",
-        (156, 159): "right motor attachment",
+        (152, 156): "left inner bearing on stopped axle",
+        (153, 156): "left outer bearing on stopped axle",
+        (154, 158): "right inner bearing on stopped axle",
+        (155, 158): "right outer bearing on stopped axle",
+        (160, 163): "left motor attachment",
+        (161, 164): "right motor attachment",
     }
     for i, j in expected:
         _, name, a = base[i-1]
         _, member, b = base[j-1]
         assert name == "87082.dat"
-        assert member == ("2780.dat" if j in (158, 159) else "32209.dat")
+        assert member == ("2780.dat" if j in (163, 164) else "32209.dat")
         (bore,) = library.holes(name)
         assert np.allclose(bore, [[0., -10., 0.], [0., 10., 0.]])
         segment = placed(library.pin_axis(member), b)
@@ -197,7 +292,14 @@ def check_fasteners(library, by_id):
         mask = (owners != i) & (d < 1) & (np.abs(axes @ u) > .99985) & (span > 3)
         attached[i] = set(owners[mask])
         assert len(attached[i]) >= 2, (i, part, attached[i])
-    assert len(attached) == 125
+    assert len(attached) == 128
+    # Two axles on distinct levels, both retained. The second
+    # sensor mount and the two triangulated braces prevent pitch.
+    assert attached[59] == {47, 87, 99, 102, 229, 230}
+    assert attached[106] == {99, 102, 105, 107, 108}
+    assert attached[233] == {99, 102, 105}
+    assert attached[104] == {102, 103} and attached[101] == {99, 100}
+    assert attached[231] == {47, 103} and attached[232] == {87, 100}
     # Both ends of the steering bar and the two red mounting brackets.
     assert {140, 141, 143, 217} <= attached[142]
     assert {146, 147, 149, 219} <= attached[148]

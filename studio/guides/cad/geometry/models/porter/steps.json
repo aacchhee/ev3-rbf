@@ -414,28 +414,117 @@
   {
     "page": 8,
     "eye": [
-      0.7,
-      -0.52,
+      -0.65,
+      -0.64,
       1.0
     ],
     "placements": [
       59,
-      99,
-      100,
-      101,
-      102,
+      229
+    ],
+    "text": [
+      "Slide the grey 7L axle into the first round shoulder hole. Push one red bush against the inside face.",
+      "Skyv den grå 7L-akselen inn i det første runde skulderhullet. Trykk en rød bøssing mot innsiden.",
+      "Вставьте серую ось 7L в первое круглое отверстие плеча. Прижмите красную втулку к плечу изнутри.",
+      "Stecke die graue 7L-Achse in das erste runde Schulterloch. Schiebe eine rote Buchse innen bis an die Schulter."
+    ]
+  },
+  {
+    "page": 8,
+    "eye": [
+      -0.6,
+      -0.44,
+      1.0
+    ],
+    "placements": [
       103,
       104,
-      105,
+      231
+    ],
+    "text": [
+      "Place a black pin in hole 1 of a 5L beam, pointing in. Fit the round blue end in hole 4. Press the cross end into the shoulder tip.",
+      "Sett en svart pinne i hull 1 på en 5L-bjelke med enden innover. Sett den runde blå enden i hull 4. Trykk kryssenden inn i skulderspissen.",
+      "Вставьте чёрный штифт в отверстие 1 балки 5L концом внутрь. В отверстие 4 вставьте круглый конец синего штифта. Вставьте крестообразный конец в край плеча.",
+      "Setze einen schwarzen Stift nach innen in Loch 1 eines 5L-Balkens. Stecke das runde blaue Ende in Loch 4. Drücke das Kreuzende in die Schulterspitze."
+    ],
+    "first": 22
+  },
+  {
+    "page": 8,
+    "eye": [
+      -0.85,
+      0.43,
+      0.95
+    ],
+    "placements": [
+      102,
+      233,
+      105
+    ],
+    "text": [
+      "Build the head separately. Put the short end of the blue 3L pin in the tip of the long arm of an L-beam. Fit the front sensor hole over the long end.",
+      "Bygg hodet for seg. Sett den korte enden av den blå 3L-pinnen ytterst på L-bjelkens lange arm. Skyv det fremste sensorhullet over den lange enden.",
+      "Соберите голову отдельно. Вставьте короткий конец синего штифта 3L в крайнее отверстие длинной стороны уголка 3×5. Наденьте датчик передним отверстием на длинный конец.",
+      "Baue den Kopf separat. Stecke das kurze Ende des blauen 3L-Stifts in die Spitze des langen L-Schenkels. Schiebe das vordere Sensorloch auf das lange Ende."
+    ],
+    "first": 23
+  },
+  {
+    "page": 8,
+    "eye": [
+      -0.85,
+      0.83,
+      1.0
+    ],
+    "placements": [
+      99,
       106,
       107,
       108
     ],
     "text": [
-      "Build the infrared head with the eyes forward. Centre the sensor on its axle.",
-      "Bygg hodet med den infrarøde sensoren og øynene vendt fremover. Sentrer sensoren på akselen.",
-      "Соберите голову с инфракрасным датчиком так, чтобы глаза смотрели вперёд. Расположите датчик посередине оси.",
-      "Baue den Kopf mit dem Infrarotsensor so, dass die Augen nach vorn zeigen. Richte den Sensor mittig auf seiner Achse aus."
+      "Fit the second L-beam over the pin. Centre a grey 5L axle through both beams and the sensor cross hole. Press a red bush onto each end.",
+      "Sett den andre L-bjelken på pinnen. Sentrer en grå 5L-aksel gjennom begge bjelkene og krysshullet i sensoren. Sett en rød bøssing på hver ende.",
+      "Установите второй уголок на штифт. Пропустите серую ось 5L через оба уголка и крестообразное отверстие датчика. Выровняйте ось и наденьте по красной втулке на каждый конец.",
+      "Stecke den zweiten L-Balken auf den Stift. Zentriere eine graue 5L-Achse in beiden Balken und im Kreuzloch des Sensors. Drücke auf jedes Ende eine rote Buchse."
+    ],
+    "first": 23
+  },
+  {
+    "page": 8,
+    "eye": [
+      -0.66,
+      -0.3,
+      1.0
+    ],
+    "placements": [
+      230
+    ],
+    "text": [
+      "Slide the two short arms onto the 7L axle. Press the first L-corner onto the black pin. Slide the second red shoulder bush up to the outer arm.",
+      "Skyv de korte armene inn på 7L-akselen. Trykk det første L-hjørnet på den svarte pinnen. Skyv den andre røde skulderbøssingen inntil den ytre armen.",
+      "Наденьте короткие стороны уголков на ось 7L. Защёлкните первый угол на чёрном штифте. Придвиньте вторую красную втулку к наружному уголку.",
+      "Schiebe die beiden kurzen Schenkel auf die 7L-Achse. Drücke den ersten L-Winkel auf den schwarzen Stift. Schiebe die zweite rote Schulterbuchse bis zum äußeren Schenkel."
+    ],
+    "first": 21
+  },
+  {
+    "page": 8,
+    "eye": [
+      -0.91,
+      -0.33,
+      0.74
+    ],
+    "placements": [
+      100,
+      101,
+      232
+    ],
+    "text": [
+      "Mirror the first 5L beam. Pin hole 1 to the second L-corner. The blue cross end in hole 4 points out.",
+      "Speilvend den første 5L-bjelken. Fest hull 1 til det andre L-hjørnet med en pinne. Den blå kryssenden i hull 4 peker ut.",
+      "Зеркально повторите первую балку 5L. Соедините отверстие 1 со вторым углом чёрным штифтом. Синий крестообразный конец в отверстии 4 направлен наружу.",
+      "Spiegle den ersten 5L-Balken. Verbinde Loch 1 mit dem zweiten L-Winkel. Das blaue Kreuzende in Loch 4 zeigt nach außen."
     ],
     "first": 21
   },
@@ -454,10 +543,10 @@
       91
     ],
     "text": [
-      "Close the shoulder around the head support.",
-      "Lukk skulderen rundt hodestøtten.",
-      "Замкните плечо вокруг опоры головы.",
-      "Schließe die Schulter um die Kopfstütze."
+      "Align the second shoulder with the 7L axle and blue cross end. Press it up to the red bush. Fit the lower bend and pins.",
+      "Rett inn den andre skulderen mot 7L-akselen og den blå kryssenden. Trykk den inntil den røde bøssingen. Monter den nedre vinkelen og pinnene.",
+      "Совместите второе плечо с осью 7L и синим крестообразным концом. Прижмите плечо к красной втулке. Установите нижнюю изогнутую балку и штифты.",
+      "Richte die zweite Schulter an der 7L-Achse und am blauen Kreuzende aus. Drücke sie an die rote Buchse. Setze den unteren Winkel und die Stifte ein."
     ]
   },
   {
@@ -479,7 +568,7 @@
       "Подготовьте вторую диагональную распорку. Повторите перекрытие первой распорки зеркально.",
       "Bereite die zweite Diagonalstrebe vor. Übernimm die Überlappung der ersten Strebe spiegelverkehrt."
     ],
-    "first": 23
+    "first": 28
   },
   {
     "page": 8,
@@ -524,7 +613,7 @@
       "Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.",
       "Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 9,
@@ -551,7 +640,7 @@
       "Закрепите первую изогнутую продольную балку. Соберите нижнюю стяжку из серых муфт и красных соединителей.",
       "Befestige die erste gebogene Schiene. Baue die untere Querverbindung mit grauen Hülsen und roten Verbindern."
     ],
-    "first": 26
+    "first": 31
   },
   {
     "page": 10,
@@ -569,7 +658,7 @@
       "Замкните стяжку второй изогнутой продольной балкой.",
       "Schließe die Querverbindung mit der anderen gebogenen Schiene."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 10,
@@ -593,7 +682,7 @@
       "Установите сверху поперёк тележки три отдельные оси. Поверните красные концы вниз.",
       "Setze oben drei einzelne Achsen quer ein. Drehe die roten Enden nach unten."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 10,
@@ -614,7 +703,7 @@
       "Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.",
       "Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 11,
@@ -636,7 +725,7 @@
       "Установите четыре серые опоры осей на первую балку с 13 отверстиями. Два крепления мотора пока отложите.",
       "Befestige vier graue Lager am ersten Balken mit 13 Löchern. Lege die beiden Motorhalter vorerst beiseite."
     ],
-    "first": 30
+    "first": 35
   },
   {
     "page": 11,
@@ -657,7 +746,7 @@
       "Продвиньте каждую ось с упором от центра наружу через две опоры. Пройдя первую опору, наденьте на ось красную втулку, затем проведите ось через вторую опору.",
       "Schiebe jede Achse mit Anschlag von der Mitte nach außen durch die beiden Lager. Stecke nach dem ersten Lager eine rote Buchse auf die Achse und schiebe sie dann durch das zweite Lager."
     ],
-    "first": 30
+    "first": 35
   },
   {
     "page": 11,
@@ -679,7 +768,7 @@
       "Установите две внутренние опоры отверстиями к мотору. Закройте узел второй балкой и вставьте оба чёрных крепёжных штифта.",
       "Montiere die beiden inneren Stützen mit den Löchern zum Motor hin. Setze den zweiten Balken auf und stecke beide schwarzen Befestigungsstifte ein."
     ],
-    "first": 30
+    "first": 35
   },
   {
     "page": 12,
@@ -703,7 +792,7 @@
       "Направьте крепёжные проушины в сторону от блока EV3. Установите штифты с полуосью и вертикальные красные блоки.",
       "Richte die Befestigungsösen vom EV3-Stein weg aus. Bringe die Achsstifte und die aufrechten roten Blöcke an."
     ],
-    "first": 33
+    "first": 38
   },
   {
     "page": 12,
@@ -727,7 +816,7 @@
       "Установите мотор за колёсной балкой. Проденьте чёрную ось через нижние звенья.",
       "Montiere den Motor hinter dem Radträger. Schiebe die schwarze Achse durch die unteren Laschen."
     ],
-    "first": 30
+    "first": 35
   },
   {
     "page": 13,
@@ -746,7 +835,7 @@
       "Закрепите мотор и колёсную балку под блоком EV3. Вставьте чёрную ось 4L и наденьте на её конец красный соединитель.",
       "Befestige Motor und Radträger unter dem EV3-Stein. Setze die schwarze 4L-Achse ein und schiebe den roten Verbinder auf ihr Ende."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 13,
@@ -764,7 +853,7 @@
       "Вставьте красную ось 2L с другой стороны соединителя.",
       "Stecke die rote 2L-Achse von der anderen Seite in den Verbinder."
     ],
-    "first": 35
+    "first": 40
   },
   {
     "page": 13,
@@ -787,7 +876,7 @@
       "Установите красный рычаг. Ориентируйтесь на конечное положение на странице 16. Проденьте бежевый штифт 3L через верхнее отверстие и наденьте на каждый конец по ободу с гладкой шиной.",
       "Montiere den roten Arm. Richte dich nach der Endposition auf Seite 16. Schiebe einen beigefarbenen 3L-Stift durch das oberste Loch und stecke auf jedes Ende eine Felge mit einem glatten Reifen."
     ],
-    "first": 37
+    "first": 42
   },
   {
     "page": 13,
@@ -812,7 +901,7 @@
       "Закрепите обе верхние боковые оси. Наденьте заострённые красные наконечники.",
       "Befestige die beiden oberen Seitenachsen. Setze die spitzen roten Endstücke auf."
     ],
-    "first": 25
+    "first": 30
   },
   {
     "page": 14,
@@ -879,7 +968,7 @@
       "Начните сборку лотка. Соедините первые две белые панели широкими концами и вставьте четыре штифта для рам.",
       "Beginne mit der Ladefläche. Verbinde die ersten beiden weißen Paneele an den breiten Enden und setze vier Stifte für die Rahmen ein."
     ],
-    "first": 41
+    "first": 46
   },
   {
     "page": 14,
@@ -904,7 +993,7 @@
       "Соберите вторую пару панелей зеркально, направив короткое остриё к шагающему роботу.",
       "Baue das zweite Paneelpaar spiegelverkehrt. Die kürzere Spitze zeigt zum Laufroboter."
     ],
-    "first": 42
+    "first": 47
   },
   {
     "page": 15,
@@ -923,7 +1012,7 @@
       "Вставьте две серые рамы между парами панелей. Убедитесь, что их короткие стороны соприкасаются.",
       "Drücke die beiden grauen Rahmen zwischen die Paneelpaare. Prüfe, ob ihre kurzen Enden aneinanderliegen."
     ],
-    "first": 41
+    "first": 46
   },
   {
     "page": 15,
@@ -944,7 +1033,7 @@
       "Переверните лоток и установите два серых шарнирных блока в задних углах.",
       "Drehe die Ladefläche um und befestige die beiden grauen Scharnierblöcke an den hinteren Ecken."
     ],
-    "first": 41
+    "first": 46
   },
   {
     "page": 15,
