@@ -1,4 +1,5 @@
 // The Python catalogue is the single source of block signatures and menus.
+// My Blocks take their shape from the student instead, see own-blocks.js.
 function createEditor(blocks, groups) {
   const B = Blockly;
   const isName = x => typeof x === 'string' && x.startsWith('@');
@@ -21,6 +22,7 @@ function createEditor(blocks, groups) {
   }));
   for (const [op, spec] of Object.entries(blocks)) {
     const {group, args, kind} = spec, label = pack().blocks[op];
+    if (OWN.includes(op)) continue;
     const def = {type:'ev_'+op, message0:label.replace(/%(?!\d)/g,'%%'),
       args0:Object.values(args).map((d,i) => field(d,'A'+i)), inputsInline:true, colour:groups[group]};
     if (['bool','value'].includes(kind)) def.output = kind === 'bool' ? 'Boolean' : null;
@@ -44,9 +46,12 @@ function createEditor(blocks, groups) {
   for (const key of Object.keys(literal)) {
     categories.find(c => c.name === 'Operators').contents.push({kind:'block', type:'lit_'+key});
   }
+  Object.assign(categories.find(c => c.name === 'My Blocks'),{contents:undefined,custom:'OWN',
+    cssconfig:{row:'blocklyToolboxCategory ownCategory'}});
   for (const group of categories) group.name = pack().groups[group.name];
   for (const d of definitions) delete B.Blocks[d.type];
   B.defineBlocksWithJsonArray(definitions);
+  defineOwnBlocks(blocks);
   const workspace = B.inject('canvas', {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
     comments:false, disable:false,
@@ -55,11 +60,28 @@ function createEditor(blocks, groups) {
     zoom:{controls:false, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
+  let inputsOf = {};
+  const own = installOwnBlocks(workspace,blocks);
   function stack(body) {
     return body?.length ? {block:body.reduceRight((next,b) => encode(b, next), null)} : undefined;
   }
+  const socket = v => typeof v === 'object' ? {shadow:{type:'lit_number',fields:{VALUE:'1'}},block:encode(v)} :
+    {shadow:{type:'lit_'+typeof v,fields:{VALUE:String(v)}}};
   function encode(b, next) {
     const fields = {}, inputs = {};
+    if (OWN.includes(b.op)) {
+      const result = {type:'ev_'+b.op};
+      if (b.op === 'define') {
+        result.extraState = {name:b.args[0], params:names(b.args[1])};
+        next = stack(b.body)?.block;
+      } else {
+        const known = inputsOf[b.args[0]], values = known && !known.length ? [] : spread(b.args[1]);
+        result.extraState = {name:b.args[0], params:values.map((_,i) => known?.[i] || '')};
+        result.inputs = Object.fromEntries(values.map((v,i) => ['V'+i,socket(v)]));
+      }
+      if (next) result.next = {block:next};
+      return result;
+    }
     b.args.forEach((v,i) => {
       const name = 'A'+i, d = Object.values(blocks[b.op].args)[i];
       if (Array.isArray(d) || isName(d)) fields[name] = v;
@@ -89,6 +111,8 @@ function createEditor(blocks, groups) {
       return b.type === 'lit_boolean' ? v === 'true' : v;
     }
     const op = b.type.slice(3), {kind,args} = blocks[op];
+    if (op === 'define') return {op, args:[b.own.name,b.own.params.join(', ')], body:sequence(b.getNextBlock())};
+    if (OWN.includes(op)) return {op, args:[b.own.name,nest(b.own.params.map((_,i) => decode(b.getInputTargetBlock('V'+i))))]};
     const result = {op, args:Object.values(args).map((x,i) => {
       const name = 'A'+i;
       return Array.isArray(x) || isName(x) ? b.getFieldValue(name) : decode(b.getInputTargetBlock(name));
@@ -107,15 +131,69 @@ function createEditor(blocks, groups) {
       throw Error(t('blockComment'));
   }
   const restore = data => {
-    B.serialization.workspaces.load(data,workspace);
+    B.serialization.workspaces.load(upgradeOwnBlocks(data),workspace);
     workspace.clearUndo();
     workspace.scroll(0,0);
   };
+  // Stacks and values that hang under no event have no Python equivalent.
+  const attached = b => blocks[b.type.slice(3)]?.kind === 'hat';
+  const loose = () => workspace.getTopBlocks(true).filter(b => !attached(b));
+  function markLoose(on) {
+    const now = new Set(on ? loose() : []);
+    for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('loose',now.has(b));
+    return now.size;
+  }
+  // Follow a place in the program, such as [0,'body',2], to the block on screen.
+  function blockAt(path) {
+    let b = workspace.getTopBlocks(true).filter(attached)[path[0]];
+    for (let i=1; b && i<path.length; i+=2) {
+      b = blocks[b.type.slice(3)].kind === 'hat' ? b.getNextBlock() :
+        b.getInputTargetBlock(path[i] === 'body' ? 'BODY' : 'OTHER');
+      for (let n=path[i+1]; b && n; n--) b = b.getNextBlock();
+    }
+    return b;
+  }
+  // The program as a list of what each block says, for a reader without the picture.
+  function say(b) {
+    return b.inputList.flatMap(input => [...input.fieldRow.map(f => f.getText()),
+      input.type === B.inputs.inputTypes.VALUE ? (child => child ?
+        child.type.startsWith('lit_') ? say(child) : '('+say(child)+')' : '…')(input.connection.targetBlock()) : ''])
+      .filter(Boolean).join(' ').replace(/\s+/g,' ').trim();
+  }
+  function outline() {
+    const rows = [];
+    function add(b,depth) {
+      for (; b; b = b.getNextBlock()) {
+        const {kind} = blocks[b.type.slice(3)];
+        rows.push({id:b.id,depth,words:say(b)});
+        for (const name of ['BODY','OTHER']) {
+          const inner = b.getInputTargetBlock(name);
+          if (name === 'OTHER' && kind === 'branch') rows.push({id:b.id,depth,words:t('else')});
+          if (inner) add(inner,depth+1);
+        }
+      }
+    }
+    workspace.getTopBlocks(true).filter(attached).forEach(b => add(b,0));
+    return rows;
+  }
+  function mark(target) {
+    for (const b of workspace.getAllBlocks(false)) b.getSvgRoot().classList.toggle('problem',b === target);
+    if (target) workspace.centerOnBlock(target.id,true);
+  }
   return {
-    workspace, restore, checkWorkspace,
+    commands:blocks, blockAt, outline, own,
+    point(id) { mark(workspace.getBlockById(id)); },
+    markProblem(path) { mark(path && blockAt(path)); },
+    workspace, restore, checkWorkspace, loose, markLoose,
+    showLoose() {
+      const [first] = loose();
+      markLoose(true);
+      if (first) workspace.centerOnBlock(first.id);
+    },
     resize() { B.svgResize(workspace); workspace.resize(); },
     snapshot:() => B.serialization.workspaces.save(workspace),
-    load(program) {
+    load(program, keep=[]) {
+      inputsOf = Object.fromEntries(program.filter(b => b.op === 'define').map(b => [b.args[0],names(b.args[1])]));
       const saved = program.map((b,i) => ({...encode(b), x:innerWidth < 710 ? 15 : 55, y:70+i*40}));
       restore({blocks:{languageVersion:0,blocks:saved}});
       let y = 65;
@@ -123,16 +201,19 @@ function createEditor(blocks, groups) {
         b.moveBy(0, y-b.getRelativeToSurfaceXY().y);
         y += b.getHeightWidth().height+40;
       }
+      for (const state of keep) {
+        const b = B.serialization.blocks.append(state,workspace);
+        const at = b.getRelativeToSurfaceXY();
+        b.moveBy((innerWidth < 710 ? 15 : 55)-at.x, y-at.y);
+        y += b.getHeightWidth().height+40;
+      }
       workspace.scroll(0,0);
       workspace.clearUndo();
     },
-    read() {
+    read(skipLoose=false) {
       checkWorkspace();
-      return workspace.getTopBlocks(true).map(b => {
-        if (blocks[b.type.slice(3)]?.kind !== 'hat')
-          throw Error(t('loose'));
-        return decode(b);
-      });
+      if (!skipLoose && loose().length) throw Error(t('loose'));
+      return workspace.getTopBlocks(true).filter(attached).map(decode);
     }
   };
 }

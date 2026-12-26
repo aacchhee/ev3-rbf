@@ -34,18 +34,32 @@ let browser, page, file;
     if (req.method === 'guide') { guideLanguages.push(req.language); return '{}'; }
     if (req.method === 'export') { file = req.source; return '{}'; }
     if (req.method === 'open') return JSON.stringify({source:file});
-    assert.ok(['init','check','convert','compile','simulate','practice'].includes(req.method));
+    assert.ok(['init','check','problems','convert','compile','simulate','practice'].includes(req.method));
     return new Promise(resolve => {waiting.push(resolve);proc.stdin.write(raw+'\n');});
   });
   await page.addInitScript(() => { window.pywebview = {api:{request:window.nativeRequest}}; });
   await page.goto(pathToFileURL(path.resolve('dist/editor/index.html')).href);
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
+  // One row above the program at every size. What does not fit is in the menu.
+  const asOpened = page.viewportSize();
+  for (const width of [1600,1300,1100,900,600,360]) {
+    await page.setViewportSize({width,height:700});
+    await page.waitForTimeout(150);
+    assert.deepEqual(await page.evaluate(() => {
+      const bar = document.querySelector('header');
+      return [bar.scrollWidth <= bar.clientWidth, bar.offsetHeight < 64,
+        document.querySelector('main').getBoundingClientRect().top <= bar.getBoundingClientRect().bottom + 1];
+    }),[true,true,true],`one row at ${width}`);
+    assert.equal(await page.evaluate(() => $('sample').closest('header') !== null),width >= 1300);
+  }
+  await page.setViewportSize(asOpened);
   const done = () => page.waitForFunction(() => !busy);
   const reveal = async id => {
     await page.waitForFunction(() => document.documentElement.classList.contains('narrow') ===
       (innerWidth / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 1000 ||
        innerHeight / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 450));
-    if (!await page.isVisible('#'+id) && await page.isVisible('#menu')) await page.click('#menu');
+    if (await page.isVisible('#'+id)) return;
+    if (await page.isVisible('#menu')) await page.click('#menu');
   };
   const click = async id => { await reveal(id); await page.click('#'+id); await done(); };
   const status = () => page.textContent('footer');
@@ -54,7 +68,11 @@ let browser, page, file;
   await page.waitForFunction(()=>!playing);
   assert.match(await page.getAttribute('#screen','aria-label'),/523 Hz.*784 Hz/);
   assert.match(await page.textContent('#cue'),/523 Hz.*784 Hz/);
-  assert.equal(await page.locator('[data-robot]:disabled').count(),3);
+  assert.equal(await page.locator('[data-robot]:disabled').count(),2);
+  await page.click('#play');
+  assert.ok(await page.isVisible('#pair'));
+  await page.click('#pair [value=cancel]');
+  await done();
   assert.ok(await page.evaluate(()=>document.querySelector('header').scrollWidth<=innerWidth));
   await click('simulate');
   await click('simulate');
@@ -78,7 +96,7 @@ let browser, page, file;
       label:rect('.blocklyToolboxCategoryLabel').height,
       row:rect('.blocklyToolboxCategory').height,
       trash:rect('.blocklyTrash').height,
-      button:rect('#simulate').height,
+      button:rect('#play').height,
       block:rect('.blocklyBlockCanvas .blocklyDraggable').height,
       scale:editor.workspace.scale
     };
@@ -92,15 +110,17 @@ let browser, page, file;
     return bin.x < innerWidth && bin.y < innerHeight && bin.y > 0;
   }));
   await page.screenshot({path:'large.png'});
+  await page.keyboard.press('Escape');
+  assert.equal(await page.isVisible('#tools'),false);
   await page.locator('.blocklyToolboxCategory').filter({hasText:'My Blocks'}).click();
-  await page.waitForSelector('.blocklyFlyout .blocklyBlockCanvas .blocklyDraggable');
+  await page.waitForSelector('.blocklyFlyout .blocklyFlyoutButton');
   assert.ok(await page.evaluate(() => editor.workspace.getFlyout().getWorkspace().scale > 1.8));
   await click('palette');
   await click('palette');
   await page.keyboard.press('Control+Equal');
   await click('larger');
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.equal(await page.textContent('#scale'),'300%');
   await page.setViewportSize({width:820,height:600});
   await page.locator('.blocklyToolboxCategory').filter({hasText:'Movement'}).click();
@@ -115,6 +135,11 @@ let browser, page, file;
   await click('palette');
   await click('python');
   assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
+  await page.click('#fewer');
+  assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'36px');
+  // The fit button makes way on a bar this small.
+  await page.click('#more');
+  assert.equal(await page.evaluate(() => getComputedStyle($('code')).fontSize),'48px');
   await click('simulate');
   assert.match(await page.textContent('#events'),/523 Hz/);
   await click('close');
@@ -123,7 +148,7 @@ let browser, page, file;
   await page.setViewportSize({width:1250,height:800});
   await click('blocks');
   await click('palette');
-  await click('convert');
+  await click('python');
   const initial = await page.inputValue('#code');
   assert.match(initial,/from studio import classroom/);
   await page.locator('#pythonEditor .view-line').first().waitFor();
@@ -140,15 +165,29 @@ let browser, page, file;
   await page.keyboard.press('Control+z');
   assert.equal(await page.inputValue('#code'),indented);
   await require('./type-python.cjs')(page,'if robot.pressed(1):\n  robot.wait(0.1)');
-  await page.locator('#warning').filter({hasText:'four spaces'}).waitFor();
+  await page.click('#problems .bar');
+  await page.locator('#problems').filter({hasText:'four spaces'}).waitFor();
+  await page.click('#problems .bar');
   await page.locator('#pythonEditor .squiggly-warning').first().waitFor();
   assert.match(await page.inputValue('#code'),/\n  robot\.wait/);
   await require('./type-python.cjs')(page,'import os');
-  await click('convert');
+  const refused = async id => {
+    await reveal(id);
+    await page.click('#'+id);
+    await page.waitForSelector('#mismatch[open]');
+    assert.equal(await page.isVisible('#mismatchSkip'),false);
+    await page.click('#mismatchStay');
+    await done();
+  };
+  await refused('blocks');
   assert.equal(await page.inputValue('#code'),'import os');
-  assert.match(await page.textContent('#warning'),/no matching block/);
+  assert.equal(await page.textContent('#problems .count'),'1');
+  assert.equal(await page.isVisible('#problems .row'),false);
+  await page.click('#problems .bar');
+  assert.match(await page.textContent('#problems .row'),/Line 1.*The EV3 has no os/);
+  await page.click('#problems .bar');
   await require('./type-python.cjs')(page,initial.replace('523','600'));
-  await click('convert');
+  await click('blocks');
   await click('simulate');
   assert.match(await page.textContent('#events'),/600 Hz/);
   await click('save');
@@ -156,9 +195,17 @@ let browser, page, file;
   await click('open');
   assert.equal(await page.inputValue('#code'),file);
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.equal(await page.inputValue('#code'),file);
-  await page.setViewportSize({width:900,height:620});
+  // The virtual brick stands beside the code where both fit, and a simulation opens it elsewhere.
+  const brick = () => page.isVisible('#screen');
+  await page.setViewportSize({width:920,height:620});
+  await page.waitForFunction(() => !document.documentElement.classList.contains('drawer'));
+  assert.ok(await brick());
+  await page.setViewportSize({width:880,height:620});
+  await page.waitForFunction(() => document.documentElement.classList.contains('drawer'));
+  assert.ok(!await brick());
+  for (const id of ['compile','simulate']) assert.ok(await page.isVisible('#'+id));
   await reveal('sample');
   await page.selectOption('#sample','touch');
   await done();
@@ -215,12 +262,12 @@ let browser, page, file;
   await click('python');
   assert.equal(await asPython(),edited.replace('523','629').replace('    robot.volume(20)\n',''));
   const beforeError = await page.evaluate(() => editor.read());
-  const complex = '# keep\nimport math\nx = math.pi\n';
+  const complex = '# keep\nimport os\nx = os.name\n';
   await require('./type-python.cjs')(page,complex);
-  await page.waitForSelector('#warning:not([hidden])');
+  await page.waitForSelector('#problems:not([hidden])');
   await language('de');
-  await click('blocks');
-  assert.match(await page.textContent('#warning'),/nicht als Blöcke/);
+  await refused('blocks');
+  assert.match(await page.textContent('#problems'),/Probleme/);
   assert.equal(await asPython(),complex);
   assert.deepEqual(await page.evaluate(() => editor.read()),beforeError);
   await click('save');
@@ -228,6 +275,68 @@ let browser, page, file;
   await require('./type-python.cjs')(page,initial);
   await click('blocks');
   assert.equal(await page.isVisible('#warning'),false);
+  assert.equal(await page.isVisible('#problems'),false);
+  // Each program keeps its own contents, name and unsaved mark.
+  const tabs = () => page.locator('.tab button:first-child').allTextContents();
+  while (await page.locator('.tab').count() > 1) await page.locator('.closeTab').last().click();
+  assert.equal(await page.isVisible('#tabs'),false);
+  const first = await page.evaluate(() => JSON.stringify(editor.read()));
+  await page.evaluate(() => files.saved('first.py'));
+  await click('new');
+  assert.deepEqual(await tabs(),['first.py','my_lesson.py']);
+  assert.equal(await page.evaluate(() => editor.read()[0].body.length),0);
+  await reveal('sample');
+  await page.selectOption('#sample','touch');
+  await done();
+  assert.deepEqual(await tabs(),['first.py','my_lesson.py','touch.py']);
+  await page.locator('.tab button').filter({hasText:'first.py'}).click();
+  assert.equal(await page.evaluate(() => JSON.stringify(editor.read())),first);
+  await page.evaluate(() => editor.workspace.getBlocksByType('ev_beep')[0].getInputTargetBlock('A0').setFieldValue(700,'VALUE'));
+  await page.locator('.tab.current button').filter({hasText:'• first.py'}).click();
+  await page.fill('.tab input','Über/uns');
+  await page.keyboard.press('Enter');
+  assert.deepEqual(await tabs(),['• Über uns.py','my_lesson.py','touch.py']);
+  await page.reload();
+  await page.waitForSelector('#play:enabled');
+  assert.deepEqual(await tabs(),['• Über uns.py','my_lesson.py','touch.py']);
+  await page.locator('.tab button').filter({hasText:'touch.py'}).click();
+  assert.equal(await page.evaluate(() => editor.read()[0].body[0].op),'if_else');
+  await page.locator('.tab button').filter({hasText:'Über uns.py'}).click();
+  await click('save');
+  assert.match(file,/beep\(700/);
+  assert.deepEqual(await tabs(),['Über uns.py','my_lesson.py','touch.py']);
+  await page.locator('.closeTab').nth(1).click();
+  await page.locator('.closeTab').nth(1).click();
+  assert.equal(await page.isVisible('#tabs'),false);
+  await page.evaluate(() => editor.workspace.getBlocksByType('ev_beep')[0].getInputTargetBlock('A0').setFieldValue(523,'VALUE'));
+  // Loose blocks have no Python. Switching must ask, mark them, and never drop them.
+  const attached = await page.evaluate(() => {
+    const program = JSON.stringify(editor.read());
+    for (const type of ['ev_wait','lit_number']) {
+      const b = editor.workspace.newBlock(type);
+      b.initSvg(); b.render(); b.moveBy(420,type === 'ev_wait' ? 40 : 160);
+    }
+    return program;
+  });
+  await page.click('#python');
+  assert.match(await page.textContent('#mismatchText'),/: 2\./);
+  await page.click('#mismatchStay');
+  await done();
+  assert.equal(await page.locator('#canvas .loose').count(),2);
+  assert.equal(await page.getAttribute('#blocks','aria-pressed'),'true');
+  await page.click('#python');
+  await page.click('#mismatchSkip');
+  await done();
+  const typed = (await asPython()).replace('523','  611');
+  await require('./type-python.cjs')(page,typed);
+  await click('blocks');
+  assert.equal(await page.evaluate(() => editor.loose().length),2);
+  assert.equal(await page.evaluate(() => JSON.stringify(editor.read(true))),attached.replace('523','611'));
+  await page.evaluate(() => editor.loose().forEach(b => b.dispose()));
+  await click('python');
+  assert.equal(await asPython(),typed);
+  await require('./type-python.cjs')(page,initial);
+  await click('blocks');
   const sweep = () => page.evaluate(async () => {
     const {blocks} = await send('init');
     const start = body => [{op:'start', args:[], body}];
@@ -251,7 +360,7 @@ let browser, page, file;
     await language(id);
     count += await sweep();
   }
-  assert.equal(count,432);
+  assert.equal(count,472);
   assert.deepEqual(errors,[]);
   console.log(count+' blocks round-tripped. Desktop, tablet and phone passed offline.');
 })().catch(async error => {

@@ -1,13 +1,10 @@
 """Produce a static Protocol from the catalogue for IDE method completion."""
 
-from .catalog import BLOCKS
+from .catalog import BLOCKS, DEFAULTS
 from .language import OPS
 
-DEFAULTS = {("beep", "seconds"), ("pressed", "port"), ("pressed", "state"),
-            ("reflection", "port"), ("color", "port"), ("angle", "port"),
-            ("gyro_rate", "port"), ("call", "arguments")}
 STRUCTURAL = set(OPS) | {"not", "set", "change", "variable", "define", "if", "if_else",
-                         "repeat", "forever", "until"}
+                         "repeat", "forever", "until", "return"}
 
 
 def hints():

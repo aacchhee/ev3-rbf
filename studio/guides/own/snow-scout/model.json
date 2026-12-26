@@ -1,0 +1,110 @@
+{
+ "name": "Snow Scout",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "A rover on four wheels that looks ahead for obstacles.",
+  "Et kjøretøy på fire hjul som ser etter hindringer foran seg.",
+  "Четырёхколёсный вездеход, который замечает препятствия впереди.",
+  "Ein Fahrzeug auf vier Rädern, das nach Hindernissen vor sich schaut."
+ ],
+ "projects": [
+  "park",
+  "patrol",
+  "grip"
+ ],
+ "use": [
+  [
+   "The two front wheels are driven, the two rear wheels roll along. Use a positive speed on B and C to drive forward. One turn of both motors moves the robot about 17.6 cm. This is calculated, not measured.",
+   "De to forhjulene er drevet, de to bakhjulene ruller med. Bruk positiv fart på B og C for å kjøre fremover. Én runde på begge motorene flytter roboten omtrent 17,6 cm. Dette er regnet ut, ikke målt.",
+   "Два передних колеса ведущие, два задних свободно катятся. Чтобы ехать вперёд, задайте для B и C положительную скорость. Один оборот обоих моторов перемещает робота примерно на 17,6 см. Это расчёт, а не измерение.",
+   "Die zwei Vorderräder werden angetrieben, die zwei Hinterräder rollen mit. Nimm für B und C eine positive Geschwindigkeit, um vorwärtszufahren. Eine Umdrehung beider Motoren bewegt den Roboter etwa 17,6 cm. Das ist gerechnet, nicht gemessen."
+  ],
+  [
+   "To turn, run one motor slower than the other or both against each other. The rear wheels slide sideways then, so a smooth floor is best for tight turns.",
+   "For å svinge kjører du den ene motoren saktere enn den andre, eller begge mot hverandre. Da glir bakhjulene sidelengs, så et glatt gulv er best for krappe svinger.",
+   "Чтобы повернуть, вращайте один мотор медленнее другого или оба навстречу друг другу. Задние колёса при этом скользят вбок, поэтому крутые повороты лучше делать на гладком полу.",
+   "Zum Lenken lässt du einen Motor langsamer laufen als den anderen oder beide gegeneinander. Die Hinterräder rutschen dabei seitlich, deshalb gehen enge Kurven am besten auf glattem Boden."
+  ],
+  [
+   "Charge the rechargeable battery through the socket below ports 1–4. To change AA cells, pull the two yellow half bushes off the left ends of the 10L axles. Then pull the whole left side with its motor off the EV3.",
+   "Lad det oppladbare batteriet gjennom kontakten under portene 1–4. For å bytte AA-batterier trekker du de to gule halvbøssingene av de venstre endene på 10L-akslene. Trekk så hele venstre side med motoren av EV3-klossen.",
+   "Аккумулятор заряжайте через разъём под портами 1–4. Чтобы сменить батарейки AA, снимите две жёлтые полувтулки с левых концов осей 10L. Затем снимите с блока EV3 всю левую сторону вместе с мотором.",
+   "Lade den Akku über die Buchse unter den Anschlüssen 1–4. Zum Wechseln der AA-Batterien ziehst du die zwei gelben Halbbuchsen von den linken Enden der 10L-Achsen. Ziehe dann die ganze linke Seite mit dem Motor vom EV3 ab."
+  ]
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "You need sets 45544 and 45560 and three 25 cm leads. No extra parts. The rechargeable battery and the cover for six AA cells both fit. Put the battery into the EV3 now. Turn ports 1–4 to the front. Left and right always mean the robot's own left and right, seen from behind.",
+    "Du trenger settene 45544 og 45560 og tre kabler på 25 cm. Ingen ekstra deler. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Sett batteriet i EV3-klossen nå. Vend portene 1–4 fremover. Venstre og høyre betyr alltid robotens egen venstre og høyre side, sett bakfra.",
+    "Нужны наборы 45544 и 45560 и три кабеля по 25 см. Других деталей не требуется. Подходят и аккумулятор, и крышка для шести батареек AA. Вставьте батарею в блок EV3 сейчас. Поверните порты 1–4 вперёд. Левая и правая стороны всегда указаны для самого робота, если смотреть сзади.",
+    "Du brauchst die Sets 45544 und 45560 und drei Kabel mit 25 cm. Keine weiteren Teile. Der Akku und der Deckel für sechs AA-Batterien passen beide. Setze die Batterien oder den Akku jetzt in den EV3 ein. Drehe die Anschlüsse 1–4 nach vorn. Links und rechts meint immer die Seite des Roboters, von hinten gesehen."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Each side of the EV3 has two upright rows of three holes. Push a black pin into the top and the bottom hole of every row. Press a grey 11L beam onto each pair of pins. Count from the top: use holes 1 and 3. Push a black pin from outside into the lowest hole of each beam, so that half sticks out.",
+    "Hver side av EV3-klossen har to loddrette rader med tre hull. Skyv en svart pinne inn i det øverste og det nederste hullet i hver rad. Trykk en grå 11L-bjelke på hvert par pinner. Tell ovenfra: Bruk hull 1 og 3. Skyv en svart pinne utenfra inn i det nederste hullet i hver bjelke, så halvparten stikker ut.",
+    "На каждой стороне блока EV3 есть два вертикальных ряда по три отверстия. Вставьте чёрный штифт в верхнее и нижнее отверстие каждого ряда. На каждую пару штифтов наденьте серую балку 11L. Считайте сверху: используйте отверстия 1 и 3. В самое нижнее отверстие каждой балки вставьте снаружи чёрный штифт, чтобы половина торчала.",
+    "Jede Seite des EV3 hat zwei senkrechte Reihen mit drei Löchern. Stecke einen schwarzen Stift in das obere und das untere Loch jeder Reihe. Drücke auf jedes Stiftpaar einen grauen 11L-Balken. Zähle von oben: Nimm Loch 1 und 3. Stecke von außen einen schwarzen Stift in das unterste Loch jedes Balkens, sodass die Hälfte herausschaut."
+   ],
+   "parts": "2780-0:12 32525-71:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Work on the two front beams and count the holes from the top. Push a black pin into holes 7 and 8 from the inner side. Press a grey L beam onto each pair: its corner hole goes onto pin 7 and the next hole of the short arm onto pin 8. The long arms point forward.",
+    "Arbeid på de to fremre bjelkene og tell hullene ovenfra. Skyv en svart pinne inn i hull 7 og 8 fra innsiden. Trykk en grå L-bjelke på hvert par: Hjørnehullet går på pinne 7 og det neste hullet i kortarmen på pinne 8. Langarmene peker fremover.",
+    "Работайте на двух передних балках и считайте отверстия сверху. С внутренней стороны вставьте чёрные штифты в отверстия 7 и 8. На каждую пару наденьте серую угловую балку: угловое отверстие на штифт 7, соседнее отверстие короткого плеча на штифт 8. Длинные плечи смотрят вперёд.",
+    "Arbeite an den zwei vorderen Balken und zähle die Löcher von oben. Stecke von innen je einen schwarzen Stift in Loch 7 und 8. Drücke auf jedes Paar einen grauen Winkelbalken: Das Eckloch kommt auf Stift 7, das nächste Loch des kurzen Arms auf Stift 8. Die langen Arme zeigen nach vorn."
+   ],
+   "parts": "2780-0:4 32526-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold the ultrasonic sensor upside down between the long arms, eyes to the front. Push a 10L axle through the last hole of the left arm, three grey bushes, the cross hole of the sensor, three more bushes and the right arm. Push the second 10L axle through the next hole of both arms and the round hole behind the cross hole. Push a yellow half bush onto each of the four axle ends. Plug a 25 cm lead into the sensor and into port 4.",
+    "Hold ultralydsensoren opp ned mellom langarmene med øynene fremover. Skyv en 10L-aksel gjennom det siste hullet i venstre arm, tre grå bøssinger, krysshullet i sensoren, tre bøssinger til og høyre arm. Skyv den andre 10L-akselen gjennom det neste hullet i begge armene og det runde hullet bak krysshullet. Skyv en gul halvbøssing på hver av de fire akselendene. Sett en kabel på 25 cm i sensoren og i port 4.",
+    "Держите ультразвуковой датчик вверх дном между длинными плечами, глазами вперёд. Проденьте ось 10L через последнее отверстие левого плеча, три серые втулки, крестовое отверстие датчика, ещё три втулки и правое плечо. Вторую ось 10L проденьте через соседнее отверстие обоих плеч и круглое отверстие за крестовым. На все четыре конца осей наденьте по жёлтой полувтулке. Вставьте кабель 25 см в датчик и в порт 4.",
+    "Halte den Ultraschallsensor kopfüber zwischen die langen Arme, die Augen nach vorn. Schiebe eine 10L-Achse durch das letzte Loch des linken Arms, drei graue Buchsen, das Kreuzloch des Sensors, drei weitere Buchsen und den rechten Arm. Schiebe die zweite 10L-Achse durch das nächste Loch beider Arme und das runde Loch hinter dem Kreuzloch. Stecke auf jedes der vier Achsenden eine gelbe Halbbuchse. Stecke ein 25-cm-Kabel in den Sensor und in Anschluss 4."
+   ],
+   "parts": "95652-15:1 3737-0:2 3713-71:6 32123a-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build two motor units on the table, mirrored, one for each side. Close to the socket the motor has three holes in a row on its side: round, cross, round. On the outer side push a blue axle pin into the cross hole, cross end first. Press the middle hole of a red 3L beam onto it. Push a long blue pin from outside through the front hole of the red beam into the motor. 1L sticks out. Put a yellow half bush on one end of two grey 9L axles. Push one axle from the inner side through the red hub. Push the other through the round hole next to the socket and the rear hole of the red beam. Both half bushes touch the motor.",
+    "Bygg to motorenheter på bordet, speilvendt, én til hver side. Nær kabelkontakten har motoren tre hull på rad på siden: rundt, kryss, rundt. På yttersiden skyver du en blå akselpinne inn i krysshullet med kryssenden først. Trykk det midterste hullet i en rød 3L-bjelke på den. Skyv en lang blå pinne utenfra gjennom det fremre hullet i den røde bjelken og inn i motoren. 1L stikker ut. Sett en gul halvbøssing på den ene enden av to grå 9L-aksler. Skyv den ene akselen fra innsiden gjennom det røde navet. Skyv den andre gjennom det runde hullet nærmest kontakten og det bakre hullet i den røde bjelken. Begge halvbøssingene ligger mot motoren.",
+    "Соберите на столе два узла с моторами, зеркально, по одному для каждой стороны. Сбоку у разъёма на моторе три отверстия в ряд: круглое, крестовое, круглое. С наружной стороны вставьте синий осевой штифт крестовым концом в крестовое отверстие. Наденьте на него средним отверстием красную балку 3L. Вставьте снаружи длинный синий штифт через переднее отверстие красной балки в мотор. Торчит 1L. На один конец двух серых осей 9L наденьте по жёлтой полувтулке. Одну ось проденьте с внутренней стороны через красную ступицу. Другую проденьте через круглое отверстие у самого разъёма и заднее отверстие красной балки. Обе полувтулки касаются мотора.",
+    "Baue auf dem Tisch zwei Motoreinheiten, spiegelbildlich, eine für jede Seite. Nahe am Kabelanschluss hat der Motor seitlich drei Löcher in einer Reihe: rund, Kreuz, rund. Stecke außen einen blauen Achsstift mit dem Kreuzende voran in das Kreuzloch. Drücke das mittlere Loch eines roten 3L-Balkens darauf. Stecke einen langen blauen Stift von außen durch das vordere Loch des roten Balkens in den Motor. 1L schaut heraus. Stecke auf ein Ende von zwei grauen 9L-Achsen je eine gelbe Halbbuchse. Schiebe eine Achse von innen durch die rote Nabe. Schiebe die andere durch das runde Loch direkt am Kabelanschluss und das hintere Loch des roten Balkens. Beide Halbbuchsen liegen am Motor an."
+   ],
+   "parts": "95658-15:2 32523-4:2 43093-1:2 6558-1:2 60485-71:4 32123a-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn the EV3 upside down. Lay both motor units between the grey beams: red hubs to the front, sockets to the rear, long axle ends outside. Press a white 15L beam onto each side from outside. Count its holes from the front: the black pins go into holes 3 and 11, the front axle through hole 6, the long blue pin into hole 13 and the rear axle through hole 15. Push a yellow half bush onto each of the four axles, close to the white beam. Turn the robot the right way up. Plug a 25 cm lead into each motor: the left one goes to port B, the right one to port C.",
+    "Snu EV3-klossen opp ned. Legg begge motorenhetene mellom de grå bjelkene: røde nav fremover, kabelkontakter bakover, lange akselender ytterst. Trykk en hvit 15L-bjelke på hver side utenfra. Tell hullene forfra: De svarte pinnene går i hull 3 og 11, den fremre akselen gjennom hull 6, den lange blå pinnen i hull 13 og den bakre akselen gjennom hull 15. Skyv en gul halvbøssing på hver av de fire akslene, inntil den hvite bjelken. Snu roboten riktig vei. Sett en kabel på 25 cm i hver motor: den venstre til port B, den høyre til port C.",
+    "Переверните блок EV3. Положите оба узла с моторами между серыми балками: красные ступицы вперёд, разъёмы назад, длинные концы осей наружу. Наденьте снаружи на каждую сторону белую балку 15L. Считайте её отверстия спереди: чёрные штифты входят в отверстия 3 и 11, передняя ось проходит через отверстие 6, длинный синий штифт входит в отверстие 13, задняя ось проходит через отверстие 15. На каждую из четырёх осей наденьте жёлтую полувтулку до белой балки. Поставьте робота правильно. Вставьте в каждый мотор кабель 25 см: левый ведёт в порт B, правый в порт C.",
+    "Drehe den EV3 um. Lege beide Motoreinheiten zwischen die grauen Balken: rote Naben nach vorn, Kabelanschlüsse nach hinten, lange Achsenden außen. Drücke von außen auf jede Seite einen weißen 15L-Balken. Zähle seine Löcher von vorn: Die schwarzen Stifte kommen in Loch 3 und 11, die vordere Achse durch Loch 6, der lange blaue Stift in Loch 13 und die hintere Achse durch Loch 15. Schiebe auf jede der vier Achsen eine gelbe Halbbuchse bis nahe an den weißen Balken. Stelle den Roboter richtig herum hin. Stecke in jeden Motor ein 25-cm-Kabel: links in Anschluss B, rechts in Anschluss C."
+   ],
+   "parts": "32278-15:2 32123a-14:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a tyre onto each of the four rims until it sits in the groove all the way round. Push the wheels on with the cross hole towards the robot, up to the half bushes. Push another half bush onto each axle end. Lift the robot. The two rear wheels must turn freely.",
+    "Trykk et dekk på hver av de fire felgene til det sitter i sporet hele veien rundt. Skyv på hjulene med krysshullet mot roboten, inntil halvbøssingene. Skyv en halvbøssing til på hver akselende. Løft roboten. De to bakhjulene skal gå lett rundt.",
+    "Наденьте по шине на каждый из четырёх ободов, чтобы она по всей окружности села в канавку. Наденьте колёса крестовым отверстием к роботу до полувтулок. На конец каждой оси наденьте ещё одну полувтулку. Поднимите робота. Два задних колеса должны вращаться свободно.",
+    "Drücke auf jede der vier Felgen einen Reifen, bis er rundum in der Rille sitzt. Schiebe die Räder mit dem Kreuzloch zum Roboter bis an die Halbbuchsen. Stecke auf jedes Achsende noch eine Halbbuchse. Hebe den Roboter an. Die zwei Hinterräder müssen sich frei drehen."
+   ],
+   "parts": "56908-71:4 41897-0:4 32123a-14:4",
+   "detail": true
+  }
+ ]
+}

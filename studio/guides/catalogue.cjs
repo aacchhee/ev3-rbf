@@ -12,9 +12,30 @@ function translations(values) {
   }).join('');
 }
 
+// An author's building pages in building order, such as "7 3-6 8-17". A page without a note of ours
+// becomes a step of its own just before the next page that has one.
+function everyPage(order,chapters,pages,text) {
+  const rows=order.split(' ').flatMap(range=>{
+    const [from,to=from]=range.split('-').map(Number);
+    assert.ok(from>0 && from<=to && to<=pages,range);
+    return Array.from({length:to-from+1},(_,i)=>from+i);
+  });
+  assert.equal(new Set(rows).size,rows.length);
+  let at=0;
+  const filled=chapters.map(({title,steps})=>({title,steps:steps.flatMap(step=>{
+    const end=rows.indexOf(step.page,Math.max(at-1,0));
+    assert.ok(end>=0,'page '+step.page+' is out of order');
+    const before=rows.slice(at,end).map(page=>({page,text}));
+    at=end+1;
+    return [...before,step];
+  })}));
+  filled.at(-1).steps.push(...rows.slice(at).map(page=>({page,text})));
+  return filled;
+}
+
 // Quarto includes the same translated chapters in the native and browser readers.
 // Image paths stay out of the HTML until a student opens a particular drawing.
-module.exports=function catalogue(get,urls,dir,dist,excluded) {
+module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   const html=[], supplements={}, art=dist+'/illustrations';
   require('./cad/credits.cjs').check('guides/lessons/cad-tracked');
   const assemblies=yaml.parse(get('lessons/assemblies.yml'));
@@ -28,12 +49,13 @@ module.exports=function catalogue(get,urls,dir,dist,excluded) {
     }
     return name;
   }
+  const {asDrawn}=yaml.parse(get('labels.yml'));
   for (const file of ['kits','partners','ev3lessons']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
       if (excluded.has(id.split('/')[0])) continue;
       assert.ok(Object.hasOwn(urls,id) && !supplements[id] && /^[\w-]+(\/[\w-]+)?$/.test(id),id);
-      const {pages=0,credit,license,chapters,sourceOnly,finishedPose}=lesson;
+      const {pages=0,credit,license,chapters,sourceOnly}=lesson;
       assert.ok(Number.isInteger(pages) && pages>=0 && pages<=2000 && chapters.length,id);
       translations(credit);
       if (sourceOnly) {
@@ -51,7 +73,6 @@ module.exports=function catalogue(get,urls,dir,dist,excluded) {
         fs.copyFileSync(input,art+'/'+path);
       }
       supplements[id]={pages,bytes,credit,license};
-      if (finishedPose) supplements[id].finishedPose=true;
       if (lesson.cover) supplements[id].cover=plateName(lesson.cover);
       html.push('<div id="guide-'+id+'" class="course" hidden>');
       let count=0;
@@ -62,7 +83,10 @@ module.exports=function catalogue(get,urls,dir,dist,excluded) {
         assert.ok(Object.hasOwn(assemblies,chapter.include),chapter.include);
         return assemblies[chapter.include];
       });
-      for (const {title,steps} of expanded) {
+      // A shared base from another guide stays in front of the author's own pages.
+      const base=expanded.length-chapters.filter(chapter=>chapter.steps).length;
+      const course=lesson.every ? [...expanded.slice(0,base),...everyPage(lesson.every,expanded.slice(base),pages,asDrawn)] : expanded;
+      for (const {title,steps} of course) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
         for (const {page,text,plate,parts} of steps) {
@@ -78,6 +102,28 @@ module.exports=function catalogue(get,urls,dir,dist,excluded) {
       html.push('</div>');
     }
   }
+  // Our own models carry one drawing and one parts tray for every step.
+  for (const [id,{credit,steps}] of Object.entries(own)) {
+    const input='guides/own/'+id, output=art+'/own/'+id;
+    let bytes=0;
+    const files=['cover.webp',...steps.flatMap(({detail},i)=>[(i+1)+'.webp',...(detail?[(i+1)+'-d.webp']:[])])];
+    assert.deepEqual(fs.readdirSync(input).sort(),['model.json',...files].sort(),id);
+    fs.mkdirSync(output,{recursive:true});
+    for (const file of files) {
+      bytes+=fs.statSync(input+'/'+file).size;
+      fs.copyFileSync(input+'/'+file,output+'/'+file);
+    }
+    supplements[id]={pages:0,bytes,credit:Array(4).fill(credit),own:steps.map(({parts,detail})=>{
+      for (const part of parts.split(' ')) {
+        assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
+        assert.ok(fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0);
+      }
+      return [parts,Number(!!detail)];
+    })};
+    html.push('<div id="guide-'+id+'" class="course" hidden><div class="chapter"><h2>'+translations(['Build','Bygg','Сборка','Bauen'])+'</h2>',
+      ...steps.map(({text},i)=>'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');
+  }
+  fs.cpSync('guides/own/parts',art+'/own/parts',{recursive:true});
   fs.mkdirSync(dir,{recursive:true});
   fs.writeFileSync(dir+'_catalogue.qmd','```{=html}\n'+html.join('\n')+'\n```\n');
   fs.cpSync('guides/lessons/cad',art+'/cad',{recursive:true});

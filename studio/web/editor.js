@@ -4,10 +4,9 @@ const panel = document.querySelector('aside');
 const samples = {
   touch:"if robot.pressed(1):\n    robot.write('Hello!', 1)\n    robot.beep(660, 0.2)\nelse:\n    robot.write('Try touch 1', 1)",
   loops:"robot.move_speed(20)\nfor _ in range(3):\n    robot.move('forward', 1, 'seconds')\n    robot.steer(100, 0.5, 'rotations')",
-  message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)",
-  empty:"pass"
+  message:"with robot.start():\n    robot.broadcast_wait('go')\n    robot.led('green')\nwith robot.receive('go'):\n    robot.image('smile')\n    robot.beep(523, 0.15)"
 };
-let editor, python = false, busy = false, ticket = 0, connected = null;
+let editor, files, problems, python = false, busy = false, ticket = 0, connected = null;
 const requests = new Map();
 window.complete = (id, result) => {
   requests.get(id)?.(result);
@@ -19,12 +18,9 @@ async function send(method, args={}) {
     await new Promise(resolve => { requests.set(++ticket, resolve); window.mobile.request(ticket,raw); }) :
     await window.pywebview.api.request(raw);
   const data = JSON.parse(response);
-  if ((method === 'compile' || method === 'simulate') && (!data.error || data.error === 'untilFault')) {
-    warning(null,data.warnings);
-  }
   if ('error' in data) {
     const message = data.error;
-    if (Object.hasOwn(pack().ui,message)) throw Error(t(message,{limit:data.limit}));
+    if (Object.hasOwn(pack().ui,message)) throw Object.assign(Error(t(message,{limit:data.limit})),{key:message});
     const kind = /classroom runtime/.test(message) ? 'simOnly' : 'problem';
     throw Error(language === 'en' ? message : t(kind)+' · '+message);
   }
@@ -33,31 +29,61 @@ async function send(method, args={}) {
 function renderConnection() {
   const button = $('connect');
   button.classList.toggle('connected',Boolean(connected));
-  $('brickName').textContent = connected?.device || t('connect');
-  $('brickPercent').textContent = connected ? ' · '+connected.battery+'%' : '';
   if (connected) {
     const level = t('batteryLevel',{level:connected.battery});
     $('brickGauge').style.setProperty('--charge',connected.battery+'%');
     button.title = connected.device+' · '+level;
+    button.classList.toggle('low',connected.battery <= 20);
     button.setAttribute('aria-label',t('connect')+' · '+button.title);
   } else {
     button.title = t(window.browserStudio || window.mobile ? 'connect' : 'pair');
-    button.removeAttribute('aria-label');
+    button.setAttribute('aria-label',t('connect'));
   }
   for (const control of document.querySelectorAll('[data-robot]')) control.disabled = !connected;
 }
-function status(message, error=false) {
+function status(message, error=false, good=false) {
   const bar = document.querySelector('footer');
   bar.textContent = message;
   bar.classList.toggle('error',error);
+  bar.classList.toggle('good',good);
+}
+// One lamp with words: what is loading, or what went wrong and what to do.
+// Inside the website it stands in the site's own bar, beside the guides.
+let runtime = {key:'loadingPython'}, slow;
+function showRuntime() {
+  const {key,detail} = runtime, failed = Boolean(key && !/^(loading|slow|loaded)/.test(key));
+  const text = key ? t(key) : '', el = $('runtime');
+  el.textContent = text;
+  el.title = detail || '';
+  el.classList.toggle('ready',key === 'loaded');
+  el.classList.toggle('failed',failed);
+  if (window.browserStudio && window !== parent)
+    parent.postMessage({studioState:{text,failed,ready:key === 'loaded',reload:t('reloadPage')}},location.origin);
+}
+function setRuntime(key,detail) {
+  clearTimeout(slow);
+  runtime = {key,detail};
+  showRuntime();
+  if (key?.startsWith('loading')) slow = setTimeout(() => setRuntime('slowLoad'),12000);
 }
 function active() {
   if (python) editor.checkWorkspace();
   return python ? {source:$('code').value} : {program:editor.read()};
 }
+const capture = () => ({python, code:$('code').value, blocks:editor.snapshot()});
+// What the blocks say, leaving out where they stand. Moving a block is not an unsaved change.
+let known;
+function meaning() {
+  try { return JSON.stringify(editor.read(true))+editor.loose().length; } catch { return ''; }
+}
+function fill({program,source}) {
+  editor.load(program);
+  $('code').value = source;
+  switchTo(false);
+}
 function persist() {
   try {
-    localStorage.setItem('lesson-v1', JSON.stringify({python, code:$('code').value, blocks:editor.snapshot()}));
+    localStorage.setItem('lesson-v1', JSON.stringify(capture()));
     return true;
   } catch {
     status(t('local'),true);
@@ -67,6 +93,7 @@ function persist() {
 function showPanel(open) {
   if (!open) stopReplay();
   panel.classList.toggle('shown',open);
+  if (open) fields();
   $('inspect').setAttribute('aria-expanded',String(open));
 }
 function switchTo(py) {
@@ -82,11 +109,12 @@ function switchTo(py) {
   window.PythonEditor?.display(py,t('code'));
   $('python').setAttribute('aria-pressed',String(py));
   $('blocks').setAttribute('aria-pressed',String(!py));
-  $('convert').textContent = t(py ? 'toBlocks' : 'toCode');
-  warning(null);
+  problems.clear();
+  problems.show([]);
   scheduleCheck();
   if (!py) editor.resize();
   showPanel(false);
+  known = meaning();
   persist();
 }
 function action(fn) {
@@ -94,62 +122,100 @@ function action(fn) {
     if (busy || !editor) return;
     stopReplay();
     busy = true;
-    document.querySelector('nav').inert = true;
-    $('workbench').inert = true;
+    const parts = ['tools','files','view','sample','tabs','workbench'].map($);
+    for (const part of parts) part.inert = true;
     try { await fn(); }
     catch (e) { status(e.message,true); }
     finally {
       busy = false;
-      document.querySelector('nav').inert = false;
-      $('workbench').inert = false;
+      for (const part of parts) part.inert = false;
     }
   };
 }
 let pendingCheck, revision = 0;
+// Advice stands in the same list, after the problems.
+function findings({problems:found,indent}) {
+  return indent && !found.some(p => p.line === indent) ?
+    [...found,{stage:'advice',advice:t('indent'),line:indent}] : found;
+}
+// Look for problems before connecting, sending or simulating.
+async function blocked(simulating=false) {
+  if (!python && editor.loose().length) return problems.loose();
+  const {problems:found} = await send('problems',active());
+  return problems.report(found.filter(p => !simulating || p.stage === 'python'));
+}
 async function checkSource() {
   const ticket = ++revision;
   const source = $('code').value;
-  const {issue,warnings=[],indent} = await send('check',{source});
-  if (ticket === revision && python && source === $('code').value) {
-    const help=t('indent');
-    window.PythonEditor?.annotate(issue,indent,help);
-    if (indent) warnings.unshift(t('line',{number:indent})+' · '+help);
-    warning(issue,warnings);
-  }
-  return issue;
+  const result = await send('check',{source});
+  if (ticket === revision && python && source === $('code').value) problems.show(findings(result));
+  return result.issue && result.problems[0];
 }
 function scheduleCheck() {
   clearTimeout(pendingCheck);
-  const ticket = ++revision;
-  pendingCheck = setTimeout(async () => {
-    if (python) return checkSource().catch(e => status(e.message,true));
-    if (!editor.workspace.getBlocksByType('ev_until').length) return warning(null);
-    // Incomplete stacks are normal while dragging. Report errors on an
-    // explicit action, and never replace a newer lesson's advice.
-    try {
-      const {warnings} = await send('check',{program:editor.read()});
-      if (ticket === revision && !python) warning(null,warnings);
-    } catch {
-      if (ticket === revision && !python) warning(null);
-    }
-  },300);
+  ++revision;
+  // Incomplete stacks are normal while dragging, and half a line is normal while typing.
+  if (python) pendingCheck = setTimeout(() => checkSource().catch(e => status(e.message,true)),900);
 }
 function generate() {
   return send('convert',python ? active() : {...active(),previous:$('code').value});
 }
+// Ask before a switch that cannot show the lesson one to one.
+function mismatch(title,text,stay,skip) {
+  const dialog = $('mismatch');
+  $('mismatchTitle').textContent = t(title);
+  $('mismatchText').textContent = text;
+  $('mismatchStay').textContent = t(stay);
+  $('mismatchSkip').hidden = !skip;
+  if (skip) $('mismatchSkip').textContent = t(skip);
+  dialog.returnValue = 'stay';
+  return new Promise(resolve => {
+    dialog.onclose = () => resolve(dialog.returnValue === 'skip');
+    dialog.showModal();
+  });
+}
+let converted;
 async function convert() {
-  if (python && await checkSource()) return;
-  const result = await generate();
-  // Keep original Python comments and workspace positions when no structural edit was made.
   if (python) {
+    const problem = await checkSource();
+    if (problem) {
+      status(t('pythonTitle'),true);
+      await mismatch('pythonTitle',(problem.line ? t('line',{number:problem.line})+': ' : '')+
+        problems.words(problem).join(' '),'pythonStay');
+      return;
+    }
+    const source = $('code').value, result = await generate();
+    if (result.pythonOnly?.length) {
+      status(t('noBlocksTitle'),true);
+      await mismatch('noBlocksTitle',t('noBlocks',{steps:[...new Set(result.pythonOnly.map(step => step.name))].join(', ')}),'pythonStay');
+      return;
+    }
+    // Keep block positions when no structural edit was made, and always keep loose blocks.
     let same = false;
-    try { same = JSON.stringify(editor.read()) === JSON.stringify(result.program); } catch {}
-    if (!same) editor.load(result.program);
-  } else {
-    $('code').value = result.source;
+    try { same = JSON.stringify(editor.read(true)) === JSON.stringify(result.program); } catch {}
+    if (!same) editor.load(result.program,
+      editor.loose().map(b => Blockly.serialization.blocks.save(b,{addCoordinates:true})));
+    converted = {source,program:JSON.stringify(result.program)};
+    switchTo(false);
+    status(t('convertedBlocks')+(result.source === source ? '' : ' '+t('pythonOnly')));
+    return;
   }
-  switchTo(!python);
-  status(t(python ? 'converted' : 'convertedBlocks'));
+  editor.checkWorkspace();
+  const count = editor.loose().length;
+  if (count) {
+    const attached = editor.read(true).length > 0;
+    if (!await mismatch('looseTitle',t('looseText',{count}),'looseShow',attached && 'looseSkip')) {
+      editor.showLoose();
+      status(t('loose'),true);
+      return;
+    }
+  }
+  const result = await send('convert',{program:editor.read(true),previous:$('code').value});
+  // An unchanged lesson gets its own text back, spacing included.
+  $('code').value = converted?.program === JSON.stringify(result.program) && converted.source === $('code').value ?
+    converted.source : result.source;
+  switchTo(true);
+  status(t('converted'));
 }
 const inputs = {};
 const sensors = {
@@ -157,9 +223,18 @@ const sensors = {
   ambient:['Ambient %',0,100], color:['Color',['None','Black','Blue','Green','Yellow','Red','White','Brown']],
   distance:['Distance (mm)',0,2550], angle:['Gyro (°)',-32768,32767], gyro_rate:['Rate (°/s)',-440,440]
 };
+// Shown only when the lesson uses them.
+const rareSensors = {
+  proximity:['proximity',0,100], remote:['remote',0,11], beacon_heading:['beacon',-25,25], beacon_distance:['beacon',-1,100],
+  rgb_red:['rgb',0,1023], rgb_green:['rgb',0,1023], rgb_blue:['rgb',0,1023]
+};
+function uses(op) {
+  try { return (python ? $('code').value : JSON.stringify(editor.read(true))).includes(op); } catch { return false; }
+}
 function fields() {
   $('sensorFields').replaceChildren();
-  for (const [key,[title,lo,hi]] of Object.entries(sensors)) {
+  const rare = Object.entries(rareSensors).filter(([,[op]]) => uses(op));
+  for (const [key,[title,lo,hi]] of [...Object.entries(sensors),...rare]) {
     const label = document.createElement('label'), k = key+$('port').value;
     const input = document.createElement(Array.isArray(lo) ? 'select' : 'input');
     if (Array.isArray(lo)) lo.forEach((txt,i) => input.add(new Option(choice(txt.toLowerCase()),i)));
@@ -170,7 +245,7 @@ function fields() {
     $('sensorFields').append(label);
   }
 }
-let lastResult, pollAdvice;
+let lastResult;
 function display(result) {
   lastResult = result;
   const {angles,led,display,seconds} = result;
@@ -200,6 +275,16 @@ function drawScreen(display) {
   for (const [key,value] of Object.entries(display)) {
     if (key === 'image') continue;
     const [x,y] = key.split(',').map(Number), [text,font] = value;
+    if (font === 'line') {
+      const [,,toX,toY] = key.split(',').map(Number);
+      ctx.beginPath();
+      ctx.moveTo(x+.5,y+.5);
+      ctx.lineTo(toX+.5,toY+.5);
+      ctx.lineCap = 'square';
+      ctx.strokeStyle = ctx.fillStyle;
+      ctx.stroke();
+      continue;
+    }
     ctx.font = ({small:'8px',normal:'10px',large:'17px',bold:'bold 12px'})[font]+' monospace';
     ctx.fillText(text,x,y);
   }
@@ -208,11 +293,6 @@ function drawScreen(display) {
 function renderEvents(result) {
   const {events,variables,lists,complete}=result;
   $('events').replaceChildren();
-  if (result.warnings?.length) {
-    const tip = document.createElement('div');
-    tip.textContent = pollAdvice[language];
-    $('events').append(tip);
-  }
   for (const [at,what,...data] of events) {
     const row = document.createElement('div'), time = document.createElement('time');
     row.className='event';
@@ -232,7 +312,6 @@ function renderEvents(result) {
 }
 async function start() {
   const initial = await send('init');
-  pollAdvice = initial.pollAdvice;
   for (const [id,name] of Object.entries(Languages.names)) $('language').add(new Option(name,id));
   localize(language);
   let removeZoom;
@@ -241,11 +320,22 @@ async function start() {
     removeZoom = installZoom(editor);
     editor.workspace.addChangeListener(e => {
       if (e.isUiEvent) return;
-      // Leave current advice in place until the next check finishes.
-      if (!python) scheduleCheck();
+      if (!python) problems.clear();
+      if (document.querySelector('#canvas .loose')) editor.markLoose(true);
+      const now = meaning();
+      if (known !== undefined && now !== known) files.touch();
+      known = now;
       persist();
     });
   }
+  problems = installProblems();
+  files = installFiles({capture, renamed:name => status(name), show(state) {
+    editor.restore(state.blocks);
+    $('code').value = state.code;
+    switchTo(state.python);
+    welcome();
+    status(files.name);
+  }});
   create();
   // The banner and footer can both wrap without a window resize.
   new ResizeObserver(() => {
@@ -274,6 +364,7 @@ async function start() {
   $('language').onchange = changeLanguage;
   window.addEventListener('message',event=>{
     if (window===parent || event.source!==parent || event.origin!==location.origin) return;
+    if (event.data?.studioAI) return AI.settings();
     const id=event.data?.studioLanguage;
     if (typeof id!=='string' || !Object.hasOwn(Languages.names,id) || id===language) return;
     const apply=()=>{
@@ -289,76 +380,98 @@ async function start() {
     editor.restore(saved.blocks);
     $('code').value = saved.code;
     switchTo(saved.python);
-  } else editor.load(initial.program);
+    if (!localStorage.getItem('lesson-tabs')) files.restored();
+  } else {
+    editor.load(initial.program);
+    known = meaning();
+    files.starter();
+  }
+  files.render();
 
-  $('button').onchange = () => inputs.button0 = Number($('button').value);
+  // The keys on the virtual brick and the menu below it hold the same input.
+  const keys = document.querySelectorAll('.keypad button');
+  function hold(value) {
+    inputs.button0 = value;
+    $('button').value = String(value);
+    for (const key of keys) key.setAttribute('aria-pressed',String(Number(key.dataset.key) === value));
+  }
+  $('button').onchange = () => hold(Number($('button').value));
+  for (const key of keys) key.onclick = () =>
+    hold(key.getAttribute('aria-pressed') === 'true' ? 0 : Number(key.dataset.key));
   $('port').onchange = fields;
-  $('code').oninput = () => { stopReplay(); persist(); scheduleCheck(); };
+  $('code').oninput = () => { stopReplay(); files.touch(); persist(); scheduleCheck(); };
   let tabNavigates = false;
   $('code').onkeydown = e => {
     if (e.key === 'Tab' && !tabNavigates && !e.shiftKey) {
       e.preventDefault();
       e.target.setRangeText('    ',e.target.selectionStart,e.target.selectionEnd,'end');
+      files.touch();
       persist();
       scheduleCheck();
     }
     tabNavigates = e.key === 'Escape';
   };
+  $('ai').onclick = AI.settings;
   $('undo').onclick = () => editor.workspace.undo(false);
   $('redo').onclick = () => editor.workspace.undo(true);
   $('inspect').onclick = () => showPanel(!panel.classList.contains('shown'));
   $('close').onclick = () => showPanel(false);
   $('blocks').onclick = action(() => python && convert());
   $('python').onclick = action(() => !python && convert());
-  $('convert').onclick = action(convert);
   $('sample').onchange = action(async () => {
     const choice = $('sample').value;
     $('sample').value = '';
-    if (!choice || !confirm(t('replace'))) return;
+    if (!choice) return;
     const result = await send('convert',choice === 'chime' ? {program:initial.program} : {source:samples[choice]});
-    editor.load(result.program);
-    $('code').value = result.source;
-    switchTo(false);
+    files.add(choice,() => fill(result));
     status(t('example'));
+  });
+  $('new').onclick = action(async () => {
+    const result = await send('convert',{source:'pass'});
+    files.add('my_lesson.py',() => fill(result));
+    status(t('newReady'));
   });
   $('save').onclick = action(async () => {
     editor.checkWorkspace();
     const raw = python && await checkSource();
-    const source = raw ? $('code').value : (await generate()).source;
-    await send('export',{source});
+    const source = python ? $('code').value : (await generate()).source;
+    const {name} = await send('export',{source,name:files.name});
+    files.saved(name);
     status(t(raw ? 'original' : 'saved'));
   });
   $('open').onclick = action(async () => {
-    const source = (await send('open')).source.replace(/^\uFEFF/,'');
-    if (!confirm(t('replace'))) return;
-    const {issue,warnings} = await send('check',{source});
-    if (!issue) editor.load((await send('convert',{source})).program);
-    $('code').value = source;
-    switchTo(true);
-    warning(issue,warnings);
+    const file = await send('open'), source = file.source.replace(/^\uFEFF/,'');
+    const {issue} = await send('check',{source});
+    const program = issue ? [] : (await send('convert',{source})).program;
+    files.add(file.name || '',() => {
+      editor.load(program);
+      $('code').value = source;
+      switchTo(true);
+    });
     status(t(issue ? issue.kind : 'opened'));
   });
   const simulate = action(async () => {
+    if (await blocked(true)) return;
     const lesson=active();
     prepareAudio();
     showPanel(true);
     panel.scrollTop=0;
     status(t('running'));
     const result=await send('simulate',{...lesson,inputs,seconds:Number($('limit').value)});
+    // The virtual brick met a step it cannot do. Point at it.
+    if (result.problem) {
+      showPanel(false);
+      problems.report([result.problem]);
+      return;
+    }
     display(result);
     replay(result);
   });
   $('simulate').onclick = () => playing ? stopReplay() : simulate();
   $('compile').onclick = action(async () => {
+    if (await blocked()) return;
     const result = await send('compile',active());
-    const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
-    const notices = result.untilLimits.map(row => t('untilNotice',row));
-    status([summary,...result.warnings,...notices].join(' · '));
-  });
-  $('practice').onclick = action(async () => {
-    const result = await send('practice',active());
-    display(result);
-    status(t('rehearsed',result));
+    status(t('compiled',{size:result.size}),false,true);
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile && !window.browserStudio) {
@@ -372,17 +485,25 @@ async function start() {
     status(t('battery'));
   });
   for (const [method,done] of Object.entries({play:'played',upload:'uploaded',direct:'streamed'})) $(method).onclick = action(async () => {
-    if (!connected) return;
+    if (!connected || await blocked()) return;
     const lesson = active();
     const result = await send('compile',lesson);
-    if (!result.playable) throw Error(t('onlySound'));
-    status(t(method+'Hint'));
-    await send(method,lesson);
-    status(t(done));
+    if (method === 'direct' && !result.tones) throw Error(t('onlySound'));
+    status(t(method === 'play' && result.mask ? 'moving' : method+'Hint'));
+    const {running} = await send(method,lesson);
+    status(t(running ? 'onRobot' : done));
   });
-  $('runtime').classList.add('ready');
-  $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
-  $('convert').disabled = $('simulate').disabled = false;
+  // The main action also leads to the connection. Running still needs its own press.
+  const run = $('play').onclick, ready = action(async () => { clear = !await blocked(); });
+  let clear;
+  $('play').onclick = async () => {
+    if (connected) return run();
+    clear = false;
+    await ready();
+    if (clear) $('connect').click();
+  };
+  setRuntime('loaded');
+  $('compile').disabled = $('simulate').disabled = $('play').disabled = false;
   function welcome() {
     display({angles:{A:0,B:0,C:0,D:0},led:'off',display:{'18,46':['Brick Studio','large'],'18,72':[t('ready'),'normal']},
              seconds:0,events:[],variables:{},lists:{}});
@@ -393,5 +514,12 @@ async function start() {
   welcome();
   status(t(saved ? 'restored' : 'welcome'));
 }
-if (window.mobile || window.pywebview?.api) start().catch(e => status(e.message,true));
-else window.addEventListener('pywebviewready',() => start().catch(e => status(e.message,true)),{once:true});
+function begin() {
+  start().catch(e => {
+    setRuntime(['noPython','noTools'].includes(e.key) ? e.key : 'noStart',e.message);
+    status(e.message,true);
+  });
+}
+setRuntime(window.studioStage || 'loadingPython');
+if (window.mobile || window.pywebview?.api) begin();
+else window.addEventListener('pywebviewready',begin,{once:true});

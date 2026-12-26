@@ -1,0 +1,145 @@
+{
+ "name": "Twin Roller Rover",
+ "kit": "45544 + 45560",
+ "lesson": "fll-drive",
+ "ports": {
+  "B": "large",
+  "C": "large"
+ },
+ "optional": "",
+ "summary": [
+  "A quick two-motor build for drawing routes on the floor with wheel movements.",
+  "En lettbygd robot med to motorer som kan kjøre mønstre på gulvet.",
+  "Простая модель с двумя моторами рисует траектории колёсами на полу.",
+  "Ein einfacher Roboter mit zwei Motoren fährt Muster auf dem Boden."
+ ],
+ "projects": [
+  "square",
+  "initial",
+  "eight",
+  "return"
+ ],
+ "use": [],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Put the EV3 display up with A–D towards you. This end will carry the drive wheels. Repeat each side assembly as a mirror pair.",
+    "Legg EV3-en med skjermen opp og A–D mot deg. Drivhjulene skal sitte i denne enden. Bygg de to sidene speilvendt.",
+    "Положите EV3 экраном вверх, портами A–D к себе. Здесь будут ведущие колёса. Собирайте обе стороны зеркально.",
+    "Lege den EV3 mit dem Display nach oben und A–D zu dir. An dieses Ende kommen die Antriebsräder. Baue die Seiten spiegelbildlich."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Insert the short ends of two blue pins in the top and bottom of each front column. Put a black pin two pitches behind each top pin.",
+    "Sett kortendene på to blå pinner øverst og nederst i hver fremre hullrekke. Sett en svart pinne to hullavstander bak hver øvre pinne.",
+    "Вставьте короткие концы синих штифтов в верхнее и нижнее отверстия передних столбцов. Поставьте чёрные штифты на два шага позади верхних.",
+    "Setze die kurzen Enden der blauen Stifte oben und unten in die vorderen Lochspalten. Setze je einen schwarzen Stift zwei Lochabstände hinter den oberen blauen Stift."
+   ],
+   "parts": "6558-1:4 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Count from the top. Put holes 3 and 5 of the grey 5L beam over the blue pins. Hang the white double bend by hole 3 on the black pin, foot towards the back.",
+    "Tell ovenfra. Tre hull 3 og 5 på den grå bjelken på 5L over de blå pinnene. Heng den hvite dobbeltbøyde bjelken i hull 3 på den svarte pinnen med foten bakover.",
+    "Считайте сверху. Наденьте серую балку 5L отверстиями 3 и 5 на синие штифты. Подвесьте белую изогнутую балку за третье отверстие на чёрный штифт, направив лапку назад.",
+    "Zähle von oben. Schiebe Loch 3 und 5 des grauen 5L-Balkens auf die blauen Stifte. Hänge den weißen doppelt gebogenen Balken mit Loch 3 an den schwarzen Stift. Der Fuß zeigt nach hinten."
+   ],
+   "parts": "32316-71:2 32009-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Insert the short blue end in white hole 6. Fit the grey L over the three exposed blue pins with its short arm pointing back. Add a black pin at the elbow.",
+    "Sett den korte blå enden i hvitt hull 6. Tre den grå L-bjelken på de tre blå pinnene med den korte armen bakover. Sett en svart pinne i hjørnet.",
+    "Вставьте короткий синий конец в шестое отверстие белой балки. Наденьте серый уголок на три синих штифта коротким плечом назад. Вставьте в угол чёрный штифт.",
+    "Stecke das kurze blaue Ende in Loch 6 des weißen Balkens. Setze den grauen Winkel auf alle drei blauen Stifte. Der kurze Arm zeigt nach hinten. Stecke einen schwarzen Stift ins Eckloch."
+   ],
+   "parts": "6558-1:2 32526-71:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press the first and last holes of each upper motor tab onto the black and blue pins together. The red hubs point towards A–D and the sockets face back.",
+    "Trykk første og siste hull i hvert øvre motorfeste på den svarte og den blå pinnen samtidig. De røde navene skal være ved A–D og kontaktene bak.",
+    "Одновременно наденьте крайние отверстия верхнего крепления каждого мотора на чёрный и синий штифты. Красные ступицы у портов A–D, разъёмы моторов сзади.",
+    "Drücke das erste und letzte Loch jeder oberen Motorlasche gleichzeitig auf den schwarzen und blauen Stift. Die roten Naben liegen bei A–D, die Buchsen hinten."
+   ],
+   "parts": "95658-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Turn over. Push the short end of a blue pin into the last hole of each inner motor tab. Add a white L by the tip of its short arm, with the long arm below the motor pointing back.",
+    "Snu modellen. Sett kortenden av en blå pinne i bakerste hull i hvert indre motorfeste. Tre på tuppen av den korte armen på en hvit L-bjelke. Den lange armen går bakover under motoren.",
+    "Переверните модель. Вставьте короткий синий конец в заднее отверстие внутреннего крепления мотора. Наденьте край короткого плеча белого уголка. Длинное плечо идёт назад под мотором.",
+    "Drehe das Modell um. Stecke das kurze Ende eines blauen Stifts ins hinterste Loch der inneren Motorlasche. Setze die Spitze des kurzen weißen Winkelschenkels darauf. Der lange Schenkel zeigt unter dem Motor nach hinten."
+   ],
+   "parts": "6558-1:2 32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Work from inside on both sides. Push the long end of a blue pin through the white foot into the motor tab. Push another long blue end through the front hole of the first white L. Leave three short blue tips pointing inwards on each side.",
+    "Arbeid innenfra på begge sider. Skyv den lange enden av en blå pinne gjennom den hvite foten og inn i motorfestet. Skyv en annen lang blå ende gjennom det fremste hullet i den første hvite L-bjelken. Tre korte blå ender skal peke innover på hver side.",
+    "С обеих сторон работайте изнутри. Вставьте длинный конец синего штифта через белую лапку в крепление мотора. Проведите длинный конец второго штифта через переднее отверстие первого белого уголка. С каждой стороны внутрь должны выступать три коротких синих конца.",
+    "Arbeite auf beiden Seiten von innen. Drücke das lange Ende eines blauen Stifts durch den weißen Fuß in die Motorlasche. Schiebe ein zweites langes blaues Ende durch das vordere Loch des ersten weißen Winkels. Auf jeder Seite zeigen drei kurze blaue Enden nach innen."
+   ],
+   "parts": "6558-1:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "On each side, press the inner white L onto all three short blue tips at once. Its short arm points down at the back. Slide the front hole of the grey 7L rail over the long blue end outside. Finally push a red stop pin through hole 3 from outside.",
+    "Trykk den indre hvite L-bjelken på alle tre korte blå ender samtidig på hver side. Den korte armen peker ned bak. Tre det fremste hullet i den grå 7L-bjelken over den lange blå enden på utsiden. Skyv til slutt en rød stoppinne utenfra gjennom hull 3.",
+    "С каждой стороны одновременно наденьте внутренний белый уголок на все три коротких синих конца. Короткое плечо сзади направлено вниз. Наденьте серую балку 7L передним отверстием на длинный синий конец снаружи. В конце вставьте снаружи красный штифт с упором в отверстие 3.",
+    "Drücke auf jeder Seite den inneren weißen Winkel gleichzeitig auf alle drei kurzen blauen Enden. Der kurze Schenkel zeigt hinten nach unten. Schiebe das vordere Loch des grauen 7L-Balkens über das lange blaue Ende außen. Drücke zuletzt von außen einen roten Anschlagstift durch Loch 3."
+   ],
+   "parts": "32526-15:2 32524-71:2 32054-4:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put a tan frictionless pin in each last hole, round end in. Fit a bare pulley and yellow half-bush outside. Let each pulley spin independently without rubbing.",
+    "Sett en beige friksjonsfri pinne i hvert siste hull med rund ende inn. Tre på en trinse uten dekk og en gul halvbøssing. Begge trinsene skal snurre fritt og uavhengig.",
+    "Вставьте бежевые штифты без трения круглым концом в последние отверстия. Снаружи наденьте шкив без шины и жёлтую полувтулку. Оба шкива должны свободно вращаться независимо друг от друга.",
+    "Stecke je einen beigen reibungsarmen Stift mit dem runden Ende ins letzte Loch. Setze eine Rolle ohne Reifen und eine gelbe Halbbuchse auf. Beide Rollen sollen sich unabhängig frei drehen."
+   ],
+   "parts": "3749-19:2 4185b-72:2 32123b-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a grey 7L axle through each motor until flush inside. Slide on a full grey bush from outside, leaving 3L exposed.",
+    "Skyv en grå aksel på 7L gjennom hver motor til den flukter på innsiden. Skyv en hel grå bøssing inn fra utsiden. La 3L stikke ut.",
+    "Вставьте в каждый мотор серую ось 7L заподлицо с внутренней стороной. Снаружи наденьте полную серую втулку. Оставьте снаружи 3L.",
+    "Schiebe je eine graue 7L-Achse innen bündig durch den Motor. Schiebe von außen eine ganze graue Buchse auf. 3L bleiben frei."
+   ],
+   "parts": "44294-71:2 3713-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Seat the two 56 mm tyres on their rims. Turn the cross-shaped sockets inwards. Push the wheels onto the axles until the sleeves meet the bushes.",
+    "Sett de to dekkene på 56 mm på felgene. Vend de korsformede åpningene innover. Skyv hjulene på akslene til navene møter bøssingene.",
+    "Наденьте шины 56 мм на обода. Поверните крестообразные отверстия внутрь. Надвиньте колёса на оси до втулок.",
+    "Ziehe die beiden 56-mm-Reifen auf die Felgen. Die kreuzförmigen Öffnungen zeigen nach innen. Schiebe die Räder bis an die Buchsen."
+   ],
+   "parts": "56908-71:2 41897-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Fit one full grey bush outside each hub. Leave a hair of end play. Turn each wheel and check the tyre clears the motor all the way round.",
+    "Fest en hel grå bøssing utenfor hvert nav. La det være litt slark langs akselen. Drei hjulene og se at dekkene går klar av motorene hele veien.",
+    "Наденьте снаружи на каждую ось полную серую втулку. Оставьте небольшой осевой люфт. Прокрутите колёса и проверьте зазор между шинами и моторами.",
+    "Setze außen auf jede Nabe eine ganze graue Buchse. Lass etwas Axialspiel. Drehe jedes Rad und prüfe, ob der Reifen rundum frei läuft."
+   ],
+   "parts": "3713-71:2",
+   "detail": true
+  }
+ ]
+}

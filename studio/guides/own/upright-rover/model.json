@@ -1,0 +1,221 @@
+{
+ "name": "Upright Rover",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "A forward ultrasonic sensor helps this vehicle find a clear path. Use negative speeds on motors B and C to drive nose first.",
+  "En ultralydsensor foran hjelper kjøretøyet å finne fri vei. Bruk negativ fart på motorene B og C for å kjøre med nesen først.",
+  "Передний ультразвуковой датчик помогает найти свободный путь. Чтобы ехать носом вперёд, задайте моторам B и C отрицательную скорость.",
+  "Ein Ultraschallsensor vorne hilft dem Fahrzeug, freie Wege zu finden. Gib den Motoren B und C negative Geschwindigkeiten, damit er mit der Nase voran fährt."
+ ],
+ "projects": [
+  "park",
+  "patrol",
+  "radar"
+ ],
+ "use": [],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "You need one Core set 45544 and one Expansion set 45560. Take three 25 cm cables from the Core set. Fit the battery first, the motors cover it later. Stand the EV3 up with the screen towards you and ports A to D at the top. The screen side is the front.",
+    "Du trenger ett Core-sett 45544 og ett utvidelsessett 45560. Ta tre kabler på 25 cm fra Core-settet. Sett inn batteriet først, motorene dekker det senere. Sett EV3-klossen på høykant med skjermen mot deg og port A til D øverst. Skjermsiden er foran.",
+    "Нужны один набор Core 45544 и один дополнительный набор 45560. Возьмите из набора Core три кабеля по 25 см. Сначала вставьте аккумулятор, позже его закроют моторы. Поставьте блок EV3 вертикально, экраном к себе, портами A–D вверх. Сторона с экраном передняя.",
+    "Du brauchst ein Core-Set 45544 und ein Ergänzungsset 45560. Nimm drei Kabel mit 25 cm aus dem Core-Set. Setze zuerst den Akku ein, später verdecken ihn die Motoren. Stelle den EV3-Stein hochkant, das Display zu dir und die Anschlüsse A bis D nach oben. Die Seite mit dem Display ist vorn."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Each side has two rows of three holes that run from front to back, one near the top and one near the bottom. Press black pins into the first and the last hole of all four rows.",
+    "Hver side har to rader med tre hull som går forfra og bakover, en nær toppen og en nær bunnen. Trykk svarte pinner i det første og det siste hullet i alle fire radene.",
+    "На каждом боку есть два ряда по три отверстия, идущие спереди назад: один вверху, другой внизу. Вставьте чёрные штифты в первое и последнее отверстия всех четырёх рядов.",
+    "Jede Seite hat zwei Reihen mit drei Löchern, die von vorn nach hinten laufen, eine oben und eine unten. Drücke schwarze Stifte in das erste und das letzte Loch aller vier Reihen."
+   ],
+   "parts": "2780-0:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Slide a white double-bent beam onto each upper pair of pins. Its front end turns down. Three holes stick out behind the rear pin. Press a grey 11L beam onto each lower pair. Eight holes stick out to the front.",
+    "Skyv en hvit dobbeltbøyd bjelke på hvert øvre pinnepar. Den fremre enden peker ned. Tre hull stikker ut bak den bakerste pinnen. Trykk en grå 11L-bjelke på hvert nedre par. Åtte hull stikker ut foran.",
+    "На каждую верхнюю пару штифтов наденьте белую балку с двойным изгибом. Её передний конец направлен вниз. За задним штифтом выступают три отверстия. На каждую нижнюю пару наденьте серую балку 11L. Вперёд выступают восемь отверстий.",
+    "Schiebe auf jedes obere Stiftpaar einen weißen doppelt gebogenen Balken. Sein vorderes Ende zeigt nach unten. Hinter dem hinteren Stift stehen drei Löcher vor. Drücke auf jedes untere Paar einen grauen 11L-Balken. Nach vorn stehen acht Löcher vor."
+   ],
+   "parts": "32009-15:2 32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press the cross end of a blue axle pin into the bottom hole of each white beam. The round end points out. Press a black pin into the middle hole of each grey 11L beam, also pointing out. On each side press an upright grey 9L beam onto both pins with holes 1 and 5 from the top. Its bottom hole stays empty.",
+    "Trykk kryssenden av en blå akselpinne i det nederste hullet i hver hvite bjelke. Den runde enden peker ut. Trykk en svart pinne i midthullet i hver grå 11L-bjelke, også med enden ut. Trykk en stående grå 9L-bjelke på begge pinnene på hver side med hull 1 og 5 ovenfra. Det nederste hullet er tomt.",
+    "В нижнее отверстие каждой белой балки вставьте синий осевой штифт крестовым концом. Круглый конец смотрит наружу. В среднее отверстие каждой серой балки 11L вставьте чёрный штифт, тоже наружу. С каждого бока наденьте на оба штифта вертикальную серую балку 9L отверстиями 1 и 5 сверху. Её нижнее отверстие остаётся пустым.",
+    "Drücke das Kreuzende eines blauen Achsstifts in das unterste Loch jedes weißen Balkens. Das runde Ende zeigt nach außen. Drücke einen schwarzen Stift in das mittlere Loch jedes grauen 11L-Balkens, auch nach außen. Drücke auf jeder Seite einen senkrechten grauen 9L-Balken mit den Löchern 1 und 5 von oben auf beide Stifte. Sein unterstes Loch bleibt leer."
+   ],
+   "parts": "2780-0:2 40490-71:2 43093-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Stand the two large motors side by side. The cable sockets are at the top, the red hubs at the bottom on the side of the EV3. Each motor has two rows of three holes on top. Press black pins into the end holes of both rows.",
+    "Sett de to store motorene ved siden av hverandre. Kabelkontaktene er øverst, de røde navene nederst på siden mot EV3-klossen. Hver motor har to rader med tre hull på toppen. Trykk svarte pinner i endehullene i begge radene.",
+    "Поставьте два больших мотора рядом. Разъёмы для кабелей сверху, красные ступицы внизу со стороны блока EV3. Сверху на каждом моторе два ряда по три отверстия. Вставьте чёрные штифты в крайние отверстия обоих рядов.",
+    "Stelle die beiden großen Motoren nebeneinander. Die Kabelbuchsen sind oben, die roten Naben unten auf der Seite des EV3-Steins. Jeder Motor hat oben zwei Reihen mit drei Löchern. Drücke schwarze Stifte in die Endlöcher beider Reihen."
+   ],
+   "parts": "2780-0:8 95658-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press two grey 11L beams across both motors. Each beam sits on four pins with holes 1 and 3 from each end. The gap between the beams stays free for the cables.",
+    "Trykk to grå 11L-bjelker på tvers over begge motorene. Hver bjelke sitter på fire pinner med hull 1 og 3 fra hver ende. Åpningen mellom bjelkene er fri til kablene.",
+    "Наденьте поперёк обоих моторов две серые балки 11L. Каждая балка сидит на четырёх штифтах отверстиями 1 и 3 с каждого конца. Промежуток между балками остаётся свободным для кабелей.",
+    "Drücke zwei graue 11L-Balken quer auf beide Motoren. Jeder Balken sitzt mit den Löchern 1 und 3 von jedem Ende auf vier Stiften. Die Lücke zwischen den Balken bleibt für die Kabel frei."
+   ],
+   "parts": "32525-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Stand the motor pair behind the EV3. Press the cross end of a blue axle pin into the last hole of each white beam. Press a black pin into the hole before it. On the outer side of each motor press black pins into holes 1 and 3 from the top of the upper row. All pins point out.",
+    "Sett motorparet bak EV3-klossen. Trykk kryssenden av en blå akselpinne i det siste hullet i hver hvite bjelke. Trykk en svart pinne i hullet foran. På yttersiden av hver motor trykker du svarte pinner i hull 1 og 3 ovenfra i den øvre raden. Alle pinnene peker ut.",
+    "Поставьте пару моторов за блоком EV3. В последнее отверстие каждой белой балки вставьте синий осевой штифт крестовым концом. В отверстие перед ним вставьте чёрный штифт. С наружной стороны каждого мотора вставьте чёрные штифты в отверстия 1 и 3 верхнего ряда, считая сверху. Все штифты смотрят наружу.",
+    "Stelle das Motorpaar hinter den EV3-Stein. Drücke das Kreuzende eines blauen Achsstifts in das letzte Loch jedes weißen Balkens. Drücke einen schwarzen Stift in das Loch davor. Drücke an der Außenseite jedes Motors schwarze Stifte in die Löcher 1 und 3 von oben der oberen Reihe. Alle Stifte zeigen nach außen."
+   ],
+   "parts": "2780-0:6 43093-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "On each side press a grey 3×5 angle beam onto the four pins. The short arm points forward, the long arm down. Both red hubs must be at the same height. The gap between motors and battery is only about 1 mm. Check that they do not press on each other.",
+    "Trykk en grå 3×5-vinkelbjelke på de fire pinnene på hver side. Den korte armen peker fremover, den lange ned. Begge røde navene skal være like høyt. Åpningen mellom motorer og batteri er bare omtrent 1 mm. Sjekk at de ikke presser mot hverandre.",
+    "С каждого бока наденьте на четыре штифта серую угловую балку 3×5. Короткое плечо смотрит вперёд, длинное вниз. Обе красные ступицы должны быть на одной высоте. Зазор между моторами и аккумулятором всего около 1 мм. Проверьте, что они не давят друг на друга.",
+    "Drücke auf jeder Seite einen grauen 3×5-Winkelbalken auf die vier Stifte. Der kurze Schenkel zeigt nach vorn, der lange nach unten. Beide roten Naben müssen gleich hoch sein. Zwischen Motoren und Akku ist nur etwa 1 mm Platz. Prüfe, dass sie nicht aufeinander drücken."
+   ],
+   "parts": "32526-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push a grey 7L axle into each red hub from outside until it is flush on the inner side. Slide a grey bush and then a yellow half bush onto each axle up to the hub.",
+    "Skyv en grå 7L-aksel inn i hvert røde nav utenfra til den er i flukt på innsiden. Skyv en grå bøssing og så en gul halvbøssing på hver aksel helt inn til navet.",
+    "Вставьте снаружи серую ось 7L в каждую красную ступицу так, чтобы её конец был вровень с внутренней стороной. Наденьте на каждую ось до ступицы серую втулку, затем жёлтую полувтулку.",
+    "Schiebe eine graue 7L-Achse von außen in jede rote Nabe, bis sie innen bündig ist. Schiebe auf jede Achse eine graue Buchse und dann eine gelbe Halbbuchse bis an die Nabe."
+   ],
+   "parts": "32123b-14:2 3713-71:2 44294-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Pull a 56 mm tyre onto each grey six-spoke rim. Slide the wheels on with the deep side out. Lock each wheel with a yellow half bush, flush with the axle end. Turn both wheels by hand. They must turn freely. Prop up the front of the EV3 until the nose is on.",
+    "Sett et 56 mm dekk på hver grå felg med seks eiker. Skyv hjulene på med den dype siden ut. Lås hvert hjul med en gul halvbøssing i flukt med akselenden. Drei begge hjulene for hånd. De skal gå lett. Støtt EV3-klossen foran til nesen er på.",
+    "Наденьте шину 56 мм на каждый серый диск с шестью спицами. Наденьте колёса на оси глубокой стороной наружу. Закрепите каждое колесо жёлтой полувтулкой вровень с концом оси. Проверните оба колеса рукой. Они должны вращаться свободно. Подоприте блок EV3 спереди, пока не установлен нос.",
+    "Ziehe einen 56-mm-Reifen auf jede graue Felge mit sechs Speichen. Schiebe die Räder mit der tiefen Seite nach außen auf. Sichere jedes Rad mit einer gelben Halbbuchse, bündig mit dem Achsende. Drehe beide Räder von Hand. Sie müssen frei laufen. Stütze den EV3-Stein vorn ab, bis die Nase sitzt."
+   ],
+   "parts": "32123b-14:2 41897-0:2 56908-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the nose on the table. Hold a curved black panel so that the edge with five holes points down. Press black pins into holes 2 and 4 of this edge. Turn the second panel the other way up and press it on from below. The two rows of four holes face forward.",
+    "Bygg nesen på bordet. Hold et buet svart panel slik at kanten med fem hull peker ned. Trykk svarte pinner i hull 2 og 4 i denne kanten. Snu det andre panelet opp ned og trykk det på nedenfra. De to radene med fire hull vender fremover.",
+    "Соберите нос на столе. Держите изогнутую чёрную панель краем с пятью отверстиями вниз. Вставьте чёрные штифты в отверстия 2 и 4 этого края. Переверните вторую панель и наденьте её снизу. Два ряда по четыре отверстия смотрят вперёд.",
+    "Baue die Nase auf dem Tisch. Halte eine gebogene schwarze Verkleidung so, dass die Kante mit fünf Löchern nach unten zeigt. Drücke schwarze Stifte in die Löcher 2 und 4 dieser Kante. Drehe die zweite Verkleidung um und drücke sie von unten auf. Die zwei Reihen mit vier Löchern zeigen nach vorn."
+   ],
+   "parts": "11954-0:2 2780-0:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Work on the back of the nose. At each end of the upper and the lower edge, press the short ends of two long blue pins into holes 1 and 3. Slide a black 3L beam onto each upper pair and a blue 3L beam onto each lower pair. The middle hole of each beam stays empty.",
+    "Arbeid på baksiden av nesen. I hver ende av den øvre og den nedre kanten trykker du kortendene av to lange blå pinner i hull 1 og 3. Skyv en svart 3L-bjelke på hvert øvre par og en blå 3L-bjelke på hvert nedre par. Midthullet i hver bjelke er tomt.",
+    "Работайте с задней стороны носа. С каждого конца верхнего и нижнего края вставьте короткие концы двух длинных синих штифтов в отверстия 1 и 3. На каждую верхнюю пару наденьте чёрную балку 3L, на каждую нижнюю синюю балку 3L. Среднее отверстие каждой балки остаётся пустым.",
+    "Arbeite an der Rückseite der Nase. Drücke an jedem Ende der oberen und der unteren Kante die kurzen Enden zweier langer blauer Stifte in die Löcher 1 und 3. Schiebe auf jedes obere Paar einen schwarzen 3L-Balken und auf jedes untere Paar einen blauen 3L-Balken. Das mittlere Loch jedes Balkens bleibt leer."
+   ],
+   "parts": "32523-0:2 32523-1:2 6558-1:8",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a grey 9L beam onto the upper row of four pins and a second one onto the lower row. The 3L beams keep both away from the curved panels.",
+    "Trykk en grå 9L-bjelke på den øvre raden med fire pinner og en til på den nedre raden. 3L-bjelkene holder begge unna de buede panelene.",
+    "Наденьте серую балку 9L на верхний ряд из четырёх штифтов и вторую на нижний ряд. Балки 3L отделяют обе от изогнутых панелей.",
+    "Drücke einen grauen 9L-Balken auf die obere Reihe aus vier Stiften und einen zweiten auf die untere Reihe. Die 3L-Balken halten beide von den gebogenen Verkleidungen fern."
+   ],
+   "parts": "40490-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press two black pins into holes 4 and 6 of the lower 9L beam from behind. Press the ball holder onto them with its two outer holes. Its opening points down. Click the steel ball in from below. It must roll freely.",
+    "Trykk to svarte pinner i hull 4 og 6 i den nedre 9L-bjelken bakfra. Trykk kuleholderen på dem med de to ytterste hullene. Åpningen peker ned. Klikk stålkulen inn nedenfra. Den skal rulle fritt.",
+    "Сзади вставьте два чёрных штифта в отверстия 4 и 6 нижней балки 9L. Наденьте на них держатель шара двумя крайними отверстиями. Его открытая сторона смотрит вниз. Защёлкните стальной шар снизу. Он должен свободно катиться.",
+    "Drücke von hinten zwei schwarze Stifte in die Löcher 4 und 6 des unteren 9L-Balkens. Drücke den Kugelhalter mit seinen zwei äußeren Löchern darauf. Seine Öffnung zeigt nach unten. Klicke die Stahlkugel von unten ein. Sie muss frei rollen."
+   ],
+   "parts": "2780-0:2 92911-72:1 99948-494:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Look at the nose from the front and count the holes of the upper 9L beam from the left. From behind, press the short ends of two long blue pins into holes 6 and 8. Slide two grey 2L cross blocks onto each pin with the round hole. The cross holes are on top and point sideways.",
+    "Se på nesen forfra og tell hullene i den øvre 9L-bjelken fra venstre. Trykk kortendene av to lange blå pinner i hull 6 og 8 bakfra. Skyv to grå 2L-krysskoblinger på hver pinne med det runde hullet. Krysshullene er øverst og peker til siden.",
+    "Посмотрите на нос спереди и считайте отверстия верхней балки 9L слева. Сзади вставьте короткие концы двух длинных синих штифтов в отверстия 6 и 8. На каждый штифт наденьте круглым отверстием по два серых крестовых соединителя 2L. Крестовые отверстия сверху и смотрят вбок.",
+    "Sieh von vorn auf die Nase und zähle die Löcher des oberen 9L-Balkens von links. Drücke von hinten die kurzen Enden zweier langer blauer Stifte in die Löcher 6 und 8. Schiebe auf jeden Stift zwei graue 2L-Kreuzverbinder mit dem runden Loch. Die Kreuzlöcher sind oben und zeigen zur Seite."
+   ],
+   "parts": "6536-71:4 6558-1:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put the ultrasonic sensor between the two pairs of cross blocks. Its eyes look forward over the black panels. Push two grey 3L axles sideways through the blocks and through the middle and the rear hole of the sensor. The cable socket at the back stays free.",
+    "Sett ultralydsensoren mellom de to parene med krysskoblinger. Øynene ser fremover over de svarte panelene. Skyv to grå 3L-aksler fra siden gjennom koblingene og gjennom det midterste og det bakerste hullet i sensoren. Kabelkontakten bak er fri.",
+    "Поставьте ультразвуковой датчик между двумя парами крестовых соединителей. Его глаза смотрят вперёд над чёрными панелями. Сбоку проведите две серые оси 3L через соединители и через среднее и заднее отверстия датчика. Разъём для кабеля сзади остаётся свободным.",
+    "Setze den Ultraschallsensor zwischen die beiden Paare Kreuzverbinder. Seine Augen sehen über die schwarzen Verkleidungen nach vorn. Schiebe zwei graue 3L-Achsen von der Seite durch die Verbinder und durch das mittlere und das hintere Loch des Sensors. Die Kabelbuchse hinten bleibt frei."
+   ],
+   "parts": "4519-71:2 95652-15:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Hold the nose in front of the two grey 11L beams. Each end of the nose has four holes, one above the other. Press two black pins from outside into the two middle holes. Press one more black pin into the front hole of each 11L beam from outside.",
+    "Hold nesen foran de to grå 11L-bjelkene. Hver ende av nesen har fire hull over hverandre. Trykk to svarte pinner utenfra i de to midterste hullene. Trykk en svart pinne til i det fremste hullet i hver 11L-bjelke utenfra.",
+    "Держите нос перед двумя серыми балками 11L. На каждом конце носа есть четыре отверстия, одно над другим. Вставьте снаружи два чёрных штифта в два средних отверстия. Ещё по одному чёрному штифту вставьте снаружи в переднее отверстие каждой балки 11L.",
+    "Halte die Nase vor die beiden grauen 11L-Balken. Jedes Ende der Nase hat vier Löcher übereinander. Drücke von außen zwei schwarze Stifte in die beiden mittleren Löcher. Drücke von außen noch einen schwarzen Stift in das vorderste Loch jedes 11L-Balkens."
+   ],
+   "parts": "2780-0:6",
+   "detail": true
+  },
+  {
+   "text": [
+    "On each side press a grey 3×5 angle beam onto the three pins. The short arm points back, the long arm down. The nose now hangs on the two 11L beams. Check that it sits straight.",
+    "Trykk en grå 3×5-vinkelbjelke på de tre pinnene på hver side. Den korte armen peker bakover, den lange ned. Nesen henger nå på de to 11L-bjelkene. Sjekk at den sitter rett.",
+    "С каждого бока наденьте на три штифта серую угловую балку 3×5. Короткое плечо смотрит назад, длинное вниз. Теперь нос держится на двух балках 11L. Проверьте, что он стоит ровно.",
+    "Drücke auf jeder Seite einen grauen 3×5-Winkelbalken auf die drei Stifte. Der kurze Schenkel zeigt nach hinten, der lange nach unten. Die Nase hängt jetzt an den beiden 11L-Balken. Prüfe, dass sie gerade sitzt."
+   ],
+   "parts": "32526-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a black pin into the bottom hole of each 3×5 angle beam and of each upright 9L beam. These four pins point in. Press a grey 9L beam onto each pair from inside. Use holes 1 and 8, counted from the front. Hole 9 stays free. Stand the rover on the floor. Both wheels and the steel ball must touch it.",
+    "Trykk en svart pinne i det nederste hullet i hver 3×5-vinkelbjelke og i hver stående 9L-bjelke. Disse fire pinnene peker inn. Trykk en grå 9L-bjelke på hvert par fra innsiden. Bruk hull 1 og 8, telt forfra. Hull 9 er fritt. Sett roveren på gulvet. Begge hjulene og stålkulen skal stå på gulvet.",
+    "В нижнее отверстие каждой угловой балки 3×5 и каждой вертикальной балки 9L вставьте чёрный штифт. Эти четыре штифта смотрят внутрь. Изнутри наденьте на каждую пару серую балку 9L. Используйте отверстия 1 и 8, считая спереди. Отверстие 9 остаётся свободным. Поставьте ровер на пол. Пола должны касаться оба колеса и стальной шар.",
+    "Drücke einen schwarzen Stift in das unterste Loch jedes 3×5-Winkelbalkens und jedes senkrechten 9L-Balkens. Diese vier Stifte zeigen nach innen. Drücke von innen einen grauen 9L-Balken auf jedes Paar. Nimm die Löcher 1 und 8, von vorn gezählt. Loch 9 bleibt frei. Stelle den Rover auf den Boden. Beide Räder und die Stahlkugel müssen ihn berühren."
+   ],
+   "parts": "2780-0:4 40490-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Lay the rover on its motors, with ports 1 to 4 towards you. Plug a cable into port 4 and lead it flat to the nose. Push a black 12L axle through hole 9 of both lower 9L beams. The cable runs between the axle and the EV3. Lock each axle end with a yellow half bush. Lead the cable up between screen and nose to the sensor. Stand the rover up. Seen from behind, the left motor goes to port B and the right one to port C. The sensor cable must not touch the floor. Start slowly, a hard start can lift the nose.",
+    "Legg roveren på motorene med port 1 til 4 mot deg. Sett en kabel i port 4 og før den flatt mot nesen. Skyv en svart 12L-aksel gjennom hull 9 i begge de nedre 9L-bjelkene. Kabelen går mellom akselen og EV3-klossen. Lås hver akselende med en gul halvbøssing. Før kabelen opp mellom skjermen og nesen til sensoren. Reis roveren opp. Sett bakfra skal venstre motor til port B og høyre til port C. Sensorkabelen skal ikke berøre gulvet. Start sakte, en brå start kan løfte nesen.",
+    "Положите ровер на моторы, портами 1–4 к себе. Вставьте кабель в порт 4 и ведите его плоско к носу. Проведите чёрную ось 12L через отверстие 9 обеих нижних балок 9L. Кабель идёт между осью и блоком EV3. Закрепите каждый конец оси жёлтой полувтулкой. Проведите кабель вверх между экраном и носом к датчику. Поставьте ровер на колёса. Если смотреть сзади, левый мотор подключается к порту B, правый к порту C. Кабель датчика не должен касаться пола. Трогайтесь медленно, резкий старт может приподнять нос.",
+    "Lege den Rover auf die Motoren, die Anschlüsse 1 bis 4 zu dir. Stecke ein Kabel in Anschluss 4 und führe es flach zur Nase. Schiebe eine schwarze 12L-Achse durch Loch 9 der beiden unteren 9L-Balken. Das Kabel läuft zwischen Achse und EV3-Stein. Sichere jedes Achsende mit einer gelben Halbbuchse. Führe das Kabel zwischen Display und Nase nach oben zum Sensor. Stelle den Rover auf. Von hinten gesehen kommt der linke Motor an Anschluss B, der rechte an Anschluss C. Das Sensorkabel darf den Boden nicht berühren. Fahre langsam an, ein harter Start kann die Nase anheben."
+   ],
+   "parts": "32123b-14:2 3708-0:1",
+   "detail": true
+  }
+ ]
+}

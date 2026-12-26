@@ -5,7 +5,15 @@ window.browserStudio = true;
   const worker = new Worker('worker.js');
   const requests = new Map();
   let serial, id=0;
+  let loaded = false;
+  // The first message can arrive before the editor's own scripts have run.
+  function stage(key) {
+    window.studioStage = key;
+    if (typeof setRuntime==='function') setRuntime(key);
+  }
   worker.onmessage = async ({data}) => {
+    if (data.stage) return stage(data.stage);
+    loaded = true;
     const call=requests.get(data.id);
     if (!call) return;
     if (!data.bytes) {
@@ -26,7 +34,9 @@ window.browserStudio = true;
     Atomics.notify(length,0);
   };
   worker.onerror = () => {
-    for (const call of requests.values()) call.reject(Error(t('problem')));
+    const key = loaded ? 'stopped' : 'noPython';
+    for (const call of requests.values()) call.reject(Object.assign(Error(t(key)),{key}));
+    stage(key);
     requests.clear();
     release();
   };
@@ -57,7 +67,7 @@ window.browserStudio = true;
         if (file.size>160003) return resolve({error:'tooLarge'});
         try {
           const source=new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer());
-          resolve(Array.from(source).length>40000?{error:'tooLarge'}:{source});
+          resolve(Array.from(source).length>40000?{error:'tooLarge'}:{source,name:file.name});
         } catch {resolve({error:'file'});}
       };
       input.click();
@@ -120,7 +130,7 @@ window.browserStudio = true;
     const req=JSON.parse(raw);
     if (req.method==='open') return JSON.stringify(await open());
     if (req.method==='export') {
-      download(req.source,'my_lesson.py');
+      download(req.source,req.name || 'my_lesson.py');
       return '{}';
     }
     if (['connect','upload','play','direct'].includes(req.method)) {
@@ -153,14 +163,16 @@ window.browserStudio = true;
         return connectionHelp(failure);
       }
     }
-    if (!['init','check','convert','simulate','compile','practice'].includes(req.method))
+    if (!['init','check','problems','convert','simulate','compile','practice'].includes(req.method))
       return JSON.stringify({error:'problem'});
     return invoke(raw);
   }
   // The Quarto page already has the same guide as a top-level tab.
   if (parent!==window) {
+    document.documentElement.classList.add('embedded');
     document.getElementById('guides').hidden=true;
     document.getElementById('language').hidden=true;
+    document.getElementById('ai').hidden=true;
   }
   window.pywebview={api:{request}};
   window.addEventListener('pagehide',release);

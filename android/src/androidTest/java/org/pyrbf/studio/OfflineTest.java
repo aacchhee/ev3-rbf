@@ -112,13 +112,12 @@ public final class OfflineTest {
             until(app, "document.documentElement.classList.contains('android-compact')");
             eval(app, "connected={device:'LEGO1',battery:37};renderConnection()");
             assertEquals("true", eval(app, "document.getElementById('brickGauge').offsetWidth > 0 && " +
-                    "document.getElementById('brickPercent').offsetWidth === 0 && " +
                     "document.getElementById('connect').getAttribute('aria-label').includes('37%') && " +
                     "document.getElementById('brickGauge').style.getPropertyValue('--charge') === '37%'"));
             assertEquals("true", eval(app, """
                     (() => {
                         const bar = document.querySelector('header');
-                        const buttons = ['menu','connect','simulate','play'].map(id => document.getElementById(id));
+                        const buttons = ['menu','blockZoom','connect','play'].map(id => document.getElementById(id));
                         const rects = buttons.map(button => button.getBoundingClientRect());
                         return getComputedStyle(bar).flexWrap === 'nowrap' && bar.scrollWidth <= bar.clientWidth &&
                             rects.every(rect => rect.width > 0 && rect.top < rects[0].bottom &&
@@ -139,14 +138,14 @@ public final class OfflineTest {
             eval(app, "document.getElementById('scale').click();document.getElementById('larger').click()");
             until(app, "document.getElementById('scale').textContent === '125%' && " +
                     "parseFloat(getComputedStyle(document.querySelector('.blocklyToolboxCategoryLabel')).fontSize) > 18");
-            eval(app, "document.getElementById('convert').click()");
+            eval(app, "document.getElementById('python').click()");
             until(app, "document.getElementById('code').value.includes('robot.beep(523')");
             eval(app, "document.getElementById('simulate').click()");
             until(app, "document.getElementById('events').textContent.includes('784 Hz')");
             eval(app, "document.getElementById('compile').click()");
             until(app, "document.querySelector('footer').textContent.includes('84 bytes')");
-            eval(app, "document.getElementById('practice').click()");
-            until(app, "document.querySelector('footer').textContent.includes('Simulated EV3') && !busy");
+            eval(app, "send('practice',active()).then(result => window.rehearsed = result.size)");
+            until(app, "window.rehearsed === 84 && !busy");
             String python = eval(app, "document.getElementById('code').value");
             eval(app, "document.getElementById('language').value='ru';" +
                     "document.getElementById('language').dispatchEvent(new Event('change'))");

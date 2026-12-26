@@ -90,7 +90,6 @@ public final class StudioActivity extends Activity {
         settings.setDomStorageEnabled(true);
         settings.setAllowContentAccess(false);
         settings.setAllowFileAccess(false);
-        settings.setBlockNetworkLoads(true);
         view.setWebChromeClient(new WebChromeClient() {
             @Override public boolean onShowFileChooser(WebView v, ValueCallback<Uri[]> callback,
                                                        FileChooserParams params) {
@@ -108,6 +107,12 @@ public final class StudioActivity extends Activity {
         });
         view.setWebViewClient(new WebViewClient() {
             @Override public boolean shouldOverrideUrlLoading(WebView v, WebResourceRequest r) {
+                // The bridge below serves only the packaged page. Links, such as where to
+                // get an AI key, open in the browser.
+                if (r.hasGesture() && "https".equals(r.getUrl().getScheme())) {
+                    try { startActivity(new Intent(Intent.ACTION_VIEW, r.getUrl())); }
+                    catch (RuntimeException ignored) {}
+                }
                 return true;
             }
         });
@@ -168,7 +173,7 @@ public final class StudioActivity extends Activity {
                             exportText = req.getString("source");
                             startActivityForResult(new Intent(Intent.ACTION_CREATE_DOCUMENT)
                                 .addCategory(Intent.CATEGORY_OPENABLE).setType("text/plain")
-                                .putExtra(Intent.EXTRA_TITLE, "my_lesson.py"), EXPORT);
+                                .putExtra(Intent.EXTRA_TITLE, req.optString("name", "my_lesson.py")), EXPORT);
                             break;
                         default: submit(id, raw, null);
                     }
@@ -237,7 +242,8 @@ public final class StudioActivity extends Activity {
                         source.append(buffer, 0, n);
                         if (source.length() > 40000) throw new IOException();
                     }
-                    reply(id, "{\"source\":" + JSONObject.quote(source.toString()) + "}");
+                    reply(id, "{\"source\":" + JSONObject.quote(source.toString()) +
+                            ",\"name\":" + JSONObject.quote(displayName(data.getData())) + "}");
                 } catch (IOException | SecurityException e) { fail(id, "file"); }
             });
             return;
@@ -250,9 +256,18 @@ public final class StudioActivity extends Activity {
         try (var stream = getContentResolver().openOutputStream(data.getData(), "wt")) {
             if (stream == null) throw new IOException();
             stream.write(exportText.getBytes(StandardCharsets.UTF_8));
-            reply(pending, "{}");
+            reply(pending, "{\"name\":" + JSONObject.quote(displayName(data.getData())) + "}");
         } catch (IOException | SecurityException e) { fail(pending, "saveError"); }
         exportText = null;
+    }
+
+    /** The name a person sees in the file picker, or nothing if the provider keeps it to itself. */
+    private String displayName(Uri uri) {
+        String[] column = {android.provider.OpenableColumns.DISPLAY_NAME};
+        try (var row = getContentResolver().query(uri, column, null, null, null)) {
+            String name = row != null && row.moveToFirst() ? row.getString(0) : null;
+            return name == null ? "" : name;
+        } catch (RuntimeException e) { return ""; }
     }
 
     @SuppressLint("MissingPermission")

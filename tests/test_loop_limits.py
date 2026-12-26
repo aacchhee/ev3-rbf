@@ -10,7 +10,6 @@ from logic import Block
 from outcomes import Result
 from robot import Robot, brick_lesson, brick_method
 from studio import Lesson, from_python
-from studio.api import respond
 from tests.test_devices import simulate
 from tests.test_robot import fake_brick, run_both
 
@@ -205,97 +204,29 @@ robot.beep(523, .15)
 """
 
 
-class StudioLimits(TestCase):
-    def test_active_or_possibly_active_motors_on_entry(self):
-        for prefix in (
-            "robot.start_drive(0, 20)",
-            "robot.start_steer(10)",
-            "robot.start_tank(15, 10)",
-            "robot.motor_power('A', 20)",
-            "robot.motor_start('A', 'clockwise')",
-            "robot.motor_start_at('D', 10)\nrobot.motor_stop('A')",
-            "if robot.pressed(2):\n    robot.start_tank(10, 10)",
-            "robot.motor_start_at('B', 10)\nif robot.pressed(2):\n    robot.motor_stop('B')",
-        ):
-            with self.subTest(prefix=prefix):
-                self.assertEqual(respond(dict(method="simulate", source=prefix+"\n"+WAIT, seconds=6)),
-                                 {"error": "untilFault", "limit": 100})
-        for prefix in ("robot.start_drive(0, 20)\nrobot.stop_moving()",
-                       "robot.motor_start_at('A', 10)\nrobot.motor_stop('A')",
-                       "robot.move('forward', .02, 'seconds')"):
-            with self.subTest(prefix=prefix):
-                self.assertEqual(respond(dict(method="simulate", source=prefix+"\n"+WAIT, seconds=6)),
-                                 {"error": "untilFault", "limit": 500})
+UNTIL_TOUCH = "{start}\nwhile not robot.pressed(1):\n    robot.wait(.01)\nrobot.beep(523, .1)\n"
 
-    def test_hidden_movement_and_unknown_calls(self):
-        for body in (
-            "    if robot.pressed(2):\n        robot.motor_start_at('A',10)\n    robot.wait(.01)",
-            "    if robot.pressed(2):\n        robot.wait(.01)\n    else:\n        robot.move('forward',.02,'seconds')",
-            "    for _ in range(1):\n        robot.move('forward',.02,'seconds')",
-            "    if robot.pressed(2):\n        robot.call('unknown',1)\n    robot.wait(.01)",
-        ):
-            with self.subTest(body=body):
-                source = "while not robot.pressed(1):\n"+body
-                result = respond(dict(method="simulate", source=source, seconds=6))
-                self.assertEqual((result["error"], result["limit"]), ("untilFault", 100))
-        for source in ("""
-with robot.start():
-    while not robot.pressed(1):
-        robot.call('go', 10)
-def go(speed):
-    robot.call('more', speed)
-def more(speed):
-    robot.motor_start_at('D', speed)
-    robot.wait(.01)
-""", """
-with robot.start():
-    while not robot.pressed(1):
-        robot.wait(.01)
-with robot.when_touch(2,'pressed'):
-    robot.start_tank(10,10)
-""", """
-for _ in range(2):
-    while not robot.pressed(1):
-        robot.wait(.01)
-    robot.start_steer(10)
-"""):
-            with self.subTest(source=source):
-                self.assertEqual(respond(dict(method="simulate", source=source, seconds=6)),
-                                 {"error": "untilFault", "limit": 100})
 
-    @patch("runner.time.sleep")
-    def test_mixed_preview_and_actual_fault_messages(self, _):
-        source = """while not robot.pressed(1):
-    robot.move('forward', .1, 'seconds')
-    while not robot.pressed(2):
-        robot.wait(.01)
-robot.beep(523, .15)
-"""
-        lesson = Lesson(from_python(source))
-        preview = respond(dict(method="compile", source=source))
-        self.assertEqual(preview["untilLimits"], [{"step": 1, "limit": 100}, {"step": 3, "limit": 500}])
-        for inner, step, limit in ((0, 3, 500), (1, 1, 100)):
-            with self.subTest(limit=limit):
-                message = f"Loop limit hit ({limit})"
-                self.assertIn(message, preview["steps"][step-1])
-                with self.assertRaises(ValueError) as error:
-                    lesson.simulate({"touch2": inner}, seconds=12)
-                self.assertEqual(str(error.exception), message)
-                data = {1: (16, [0]*101), 2: (16, [100*inner]*501)}
-                events, status, _log = simulate(lesson.robot(), inputs=data)
-                self.assertEqual(status[1:], [step, 0, Result.LOOP_LIMIT])
-                self.assertIn(("text", message), events)
-                self.assertNotIn(("tone", 20, 523, 150), events)
-                with self.assertRaises(RuntimeError) as live:
-                    run_both(lesson.robot(), mask=6, inputs=data, busy_ticks=None)
-                self.assertEqual(str(live.exception), f"step {step}: {message}")
+class StudioLoops(TestCase):
+    """A loop in Studio ends when its condition says so, like in Python."""
 
-    def test_sensor_read_and_non_wait_body(self):
-        for body, limit in (("level = robot.reflection(3)", 500),
-                            ("robot.wait(.02)", 500), ("robot.beep(523, .02)", 500)):
-            source = "while not robot.pressed(1):\n    "+body
-            with self.subTest(body=body):
-                self.assertEqual(respond(dict(method="compile", source=source))["untilLimit"], limit)
-                result = respond(dict(method="simulate", source=source, seconds=12))
-                self.assertEqual((result["error"], result["limit"]), ("untilFault", limit))
-                self.assertEqual(bool(result.get("warnings")), body == "level = robot.reflection(3)")
+    def test_a_late_touch_still_ends_the_loop(self):
+        for start in ("robot.wait(0)", "robot.start_drive(0, 20)", "robot.motor_start_at('A', 10)"):
+            with self.subTest(start):
+                lesson = Lesson(from_python(UNTIL_TOUCH.format(start=start)))
+                run = lesson.simulate({"touch1": [[40, 1]]}, seconds=60)
+                self.assertTrue(run["complete"])
+                self.assertAlmostEqual(run["seconds"], 40.1, delta=.1)
+                self.assertNotIn(b"Loop limit", lesson.compile())
+
+    def test_a_loop_without_an_end_keeps_running(self):
+        lesson = Lesson(from_python(UNTIL_TOUCH.format(start="robot.start_drive(0, 20)")))
+        self.assertFalse(lesson.simulate(seconds=30)["complete"])
+        # The motors are known, so Run on robot can stop them when the program ends.
+        self.assertEqual(lesson.robot().motor_mask, 6)
+
+    def test_calculating_takes_no_time_and_watching_does(self):
+        count = "n = 0\nwhile n < 1500:\n    n += 1\n"
+        self.assertEqual(Lesson(from_python(count)).simulate()["seconds"], 0)
+        watch = "n = 0\nwhile robot.timer() < 1:\n    n += 1\n"
+        self.assertEqual(Lesson(from_python(watch)).simulate()["variables"]["n"], 50)

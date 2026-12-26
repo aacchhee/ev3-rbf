@@ -15,14 +15,14 @@ The two editor views share one Python lesson. VS Code uses the
    and wait for the confirmation. Switch off the EV3
    before checking the cables. The wiring table describes the classroom profile.
    Check your own model and its optional attachments.
-3. Return to **Brick Studio** and try **Examples - Two tones**. Choose **Run simulation**.
-   The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
+3. Return to **Brick Studio** and try **Try an example - Play two tones**. Choose **Simulate**
+   above the program. On a small screen this opens the virtual brick. The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
    The progress bar, light, screen, angles and log follow the simulated timeline.
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
-4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save** writes a
-   UTF-8 `.py` lesson. **Load** opens it on another device. In Preview, **Check .rbf**
-   checks compilation and **Test transfer** verifies a simulated upload in memory.
+4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save code** writes a
+   UTF-8 `.py` lesson. **Open code** opens it on another device. **Check**
+   builds the EV3 file and lists any problems.
    Both work offline without a brick.
 
 ## Connect from Windows
@@ -36,7 +36,7 @@ The two editor views share one Python lesson. VS Code uses the
 3. In desktop Chrome or Edge, open the classroom directly. If the site asks for
    browser setup, keep the tab open online until **Reload Brick Studio** appears.
    It saves the current lesson in the browser before reloading. Select
-   **Connect EV3** and choose your paired brick or its outgoing Bluetooth COM port.
+   **Connect EV3** (the brick symbol in the top bar) and choose your paired brick or its outgoing Bluetooth COM port.
    Expect a battery percentage. Stop if the selected brick or result is unexpected.
    The operating system or browser may ask for access.
 
@@ -45,14 +45,15 @@ The two editor views share one Python lesson. VS Code uses the
 1. Use Chrome 138 or later. Enable Bluetooth and Visibility on the EV3 and leave
    iPhone/iPad mode off. Pair the brick in Android's Bluetooth settings. Disconnect
    any other app or computer using the brick.
-2. Open the classroom in Chrome. **Connect EV3** stays in the top bar.
+2. Open the classroom in Chrome. **Connect EV3**, the brick symbol, stays in the top bar.
    If browser setup is still preparing, keep the tab open online. When the
    reload button appears, tap it and then choose **Connect EV3** again.
 3. Select your paired brick and allow access if Chrome asks. Check for the battery
-   percentage. Start with **Examples**, **Two tones**, then **Run on robot**.
+   percentage. Choose **Try an example**, **Play two tones**, then **Run on robot**.
 
-After connecting on either platform, each button performs its action immediately. Only a single stack
-of sound and wait commands is accepted on hardware. **Run on robot** checks the
+After connecting on either platform, each button performs its action immediately. Any program
+that **Check** accepts can run, motors included. Clear the path first, and
+press **Back** on the EV3 to stop. **Run on robot** checks the
 current program, sends it if missing or different, verifies it and starts it once.
 **Send to robot** leaves it ready to run from File Navigation, PyRBF, Lesson.
 Both use the same reserved file `PyRBF/Lesson.rbf`. Keep a copy of anything you

@@ -5,13 +5,10 @@ import json
 import re
 from hashlib import sha256
 
-from loop_timing import POLL_ADVICE
-
 from . import Lesson
-from .catalog import BLOCKS, GROUPS
-from .language import MAX_SOURCE_CHARS, from_python, node, to_python
-from .loops import polling_warnings
-from .machine import UntilLimitError
+from .catalog import BLOCKS, GROUPS, WRITTEN
+from .language import MAX_SOURCE_CHARS, from_python, node, python_only, to_python
+from .problems import find, locate, refused
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
                              node("wait", .1), node("beep", 784, .25)])]
@@ -21,6 +18,19 @@ def lesson(request):
     if "source" in request:
         return Lesson(from_python(request["source"]))
     return Lesson(request["program"])
+
+
+_latest = (None, None, None)
+
+
+def compiled(project):
+    """Reuse the last file while the program is unchanged, so Send follows Check at once."""
+    global _latest
+    key = json.dumps(project.program, sort_keys=True)
+    if key != _latest[0]:
+        robot = project.robot()
+        _latest = key, robot, robot.compile()
+    return _latest[1:]
 
 
 def indentation_hint(tree, text):
@@ -40,18 +50,22 @@ def respond(request, brick=None):
     method = request["method"]
     lang = request.get("lang", "en")
     if method == "init":
-        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS, pollAdvice=POLL_ADVICE)
+        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS)
+    if method == "problems":
+        return {"problems": find(request)}
     if method == "check":
         if "program" in request:
-            return {"issue": None, "warnings": polling_warnings(lesson(request).program, lang)}
+            return {"issue": None, "problems": lesson(request) and []}
+        # An empty lesson is where everyone starts, not a mistake.
+        problems = [p for p in find(request) if p["code"] != "Empty"]
         try:
             text = request["source"]
             if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("The editor accepts up to 40,000 characters")
             tree = ast.parse(text)
-            program = from_python(text)
+            from_python(text)
             hint = indentation_hint(tree, text)
-            return {"issue": None, "warnings": polling_warnings(program, lang),
+            return {"issue": None, "problems": problems,
                     **({"indent": hint} if hint else {})}
         except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
             syntax = isinstance(exc, SyntaxError)
@@ -59,7 +73,11 @@ def respond(request, brick=None):
             return {"issue": dict(kind="syntax" if syntax else "unsupported",
                                   line=exc.lineno if syntax else int(line[1]) if line else None,
                                   message=str(exc)),
+                    "problems": problems,
                     **({"indent": exc.lineno} if isinstance(exc, IndentationError) else {})}
+    if method == "stop":
+        from runner import stop_lesson
+        return {"stopped": stop_lesson(brick)}
     if method == "battery":
         level = brick.battery.percentage
         if not 0 <= level <= 100:
@@ -68,32 +86,45 @@ def respond(request, brick=None):
     project = lesson(request)
     if method == "convert":
         previous = request.get("previous")
+        missing = python_only(project.program)
+        if missing and "source" in request:
+            # Blocks cannot show these steps, so the lesson stays in Python.
+            lines = {}
+            for b in missing:
+                lines.setdefault(WRITTEN.get(b["op"], b["op"]), getattr(b, "line", None))
+            return dict(program=[], source=request["source"],
+                        pythonOnly=[dict(name=name, line=line) for name, line in lines.items()])
         if previous:
             from_python(previous)
         return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
         try:
-            return project.simulate(request.get("inputs"), request.get("seconds", 10), lang=lang)
-        except UntilLimitError as error:
-            return {"error": "untilFault", "limit": error.limit,
-                    **({"warnings": error.warnings} if error.warnings else {})}
+            project.program = locate(project.program)
+            return project.simulate(request.get("inputs"), request.get("seconds", 10))
+        except (ValueError, TypeError, ArithmeticError) as error:
+            if getattr(error, "block", None) is None:
+                raise
+            return {"problem": refused(error)}
     if method in ("compile", "play", "upload", "direct", "download", "practice"):
-        robot = project.robot()
-        image = robot.compile()
+        robot, image = compiled(project)
         if method == "download":
             from base64 import b64encode
             return dict(image=b64encode(image).decode("ascii"), size=len(image), mask=robot.motor_mask)
-        playable = (not robot.motor_mask and len(project.program) == 1 and
-                    all(b["op"] in ("volume", "beep", "wait", "note", "sound")
-                        for b in project.program[0]["body"]))
+        # Whatever compiles may be sent and started. Tones over Bluetooth stay sound only.
+        running = False
+        tones = (not robot.motor_mask and not getattr(robot, "native", False) and
+                 all(b["op"] in ("volume", "beep", "wait", "note", "sound")
+                     for b in project.program[0]["body"]))
         if method in ("practice", "play", "upload", "direct"):
-            if not playable:
-                raise ValueError("Only a sound and wait stack can be sent in this preview")
+            if method in ("practice", "direct") and not tones:
+                raise ValueError("onlySound")
             if method == "practice":
                 from .practice import SimulatedBrick
                 return SimulatedBrick().rehearse(image)
             if method == "play":
-                robot.run_live(brick)
+                # Run on robot is the explicit go-ahead for motion. The brick's own
+                # deadlines still apply, and its Back button stops the lesson.
+                running = _run(robot, brick, lang)
             else:
                 from runner import _check_timeout, wait_idle
                 _check_timeout(brick)
@@ -103,13 +134,22 @@ def respond(request, brick=None):
                     transfer(brick, "Lesson", image)
                 else:
                     _stream_sound(brick, image)
-        limits = robot._loop_limits()
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
-                    warnings=polling_warnings(project.program, lang),
-                    mask=robot.motor_mask, playable=playable,
-                    untilLimit=next(iter(limits.values())) if len(set(limits.values())) == 1 else None,
-                    untilLimits=[dict(step=i, limit=n) for i, n in limits.items()])
+                    mask=robot.motor_mask, tones=tones, running=running)
     raise ValueError("Unknown editor action")
+
+
+def _run(robot, brick, lang):
+    """Return True if the lesson goes on by itself."""
+    try:
+        return bool(robot.run_live(brick, allow_motion=True))
+    except RuntimeError as error:
+        # "step 3: No motor on B" means little without the step it names.
+        found = re.match(r"step (\d+): (.*)", str(error), re.S)
+        if not found:
+            raise
+        step = robot.steps(lang=lang)[int(found[1]) - 1].split(". ", 1)[1].strip()
+        raise RuntimeError(f"{found[2]} ({step})") from error
 
 
 def _stream_sound(brick, image):

@@ -1,6 +1,7 @@
 const fs = require('node:fs');
 const {execFileSync} = require('node:child_process');
 const yaml = require('yaml');
+const {createHash} = require('node:crypto');
 const assert = require('node:assert/strict');
 module.exports = function stage(dist) {
   const get = name=>fs.readFileSync('guides/'+name,'utf8');
@@ -20,11 +21,19 @@ module.exports = function stage(dist) {
     for (const [part,url] of Object.entries(item.modules||{})) urls[item.id+'/'+part]=url;
   }
   for (const url of Object.values(urls)) assert.equal(new URL(url).protocol,'https:');
+  // Our own models have no page elsewhere, so they stay out of the index of sources.
+  const own=Object.fromEntries(fs.readdirSync('guides/own').filter(id=>id!=='parts').map(id=>
+    [id,JSON.parse(get('own/'+id+'/model.json'))]));
+  for (const [id,{name,kit,lesson,ports,optional}] of Object.entries(own)) {
+    assert.ok(/^[a-z][a-z-]+$/.test(id) && !Object.hasOwn(urls,id),id);
+    items.push({id,group:'Brick Studio',author:'Brick Studio',kind:'ownModel',own:true,
+      profiles:[{id,name,kit,lesson,ports,optional}]});
+  }
   // Render the guide content once. Quarto embeds each sheet once for offline use.
   const python = ['../.venv/Scripts/python.exe','../.venv/bin/python'].find(s=>fs.existsSync(s))
     || (process.platform==='win32' ? 'python' : 'python3');
   const dir = '../build/quarto-guides/';
-  const supplements = require('./catalogue.cjs')(get,urls,dir,dist,excluded);
+  const supplements = require('./catalogue.cjs')(get,urls,dir,dist,excluded,own);
   execFileSync(python,['-I','../classroom/quarto_build.py'],{stdio:'inherit'});
   const html = fs.readFileSync(dir+'guides.html','utf8');
   const parts = html.match(/^([\s\S]*?)<\/head>\s*<body>([\s\S]*?)<\/body>\s*<\/html>\s*$/);
@@ -32,7 +41,7 @@ module.exports = function stage(dist) {
   assert.ok(! /<(?:script|link|img)\b[^>]*\s(?:src|href)="(?!data:)/i.test(html), "The guide must be self-contained");
   const courses = [...parts[2].matchAll(/<div id="guide-([\w\/-]+)" class="course"/g)].map(m=>m[1]);
   assert.ok(courses.length && new Set(courses).size===courses.length);
-  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).sort());
+  assert.deepEqual(courses.sort(),Object.keys(urls).filter(id=>!supplements[id]?.sourceOnly).concat(Object.keys(own)).sort());
   const pieces=require('./cad/step-parts.json'), details={};
   for (const id of Object.keys(pieces)) {
     for (const [n,views] of Object.entries(require('./cad/plates.json')[id].details))
@@ -57,6 +66,12 @@ module.exports = function stage(dist) {
   // Each illustrated model has either a complete CAD cover or a viewport
   // onto a licensed page. Keep the original page intact in the reader.
   const covers=require('./card-pages.json');
+  // Where the drawing sits on an author page with wide empty margins (crop.py). The page stays whole in the reader.
+  const crops=require('./crops.json');
+  for (const [id,pages] of Object.entries(crops))
+    for (const [page,{size:[w,h],boxes,tag}] of Object.entries(pages))
+      assert.ok(+page<=supplements[id].pages && boxes.length && boxes.concat(tag?[tag]:[]).every(([x,y,width,height])=>
+        x>=0 && y>=0 && width>0 && height>0 && x+width<=w+5 && y+height<=h+5),id+' '+page);
   const posters='guides/lessons/cad-covers';
   require('./cad/credits.cjs').check(posters);
   fs.cpSync(posters,dist+'/illustrations/covers',{recursive:true});
@@ -72,9 +87,9 @@ module.exports = function stage(dist) {
   const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
   const introductions={};
   const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
-  const projectFields=['setup','task','check'];
+  const projectFields=['name','setup','task','check'];
   for (const [id,project] of Object.entries(activities)) {
-    assert.deepEqual(Object.keys(project).sort(),['check','setup','task'],id);
+    assert.deepEqual(Object.keys(project).sort(),['check','name','setup','task'],id);
     for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
   }
   const used=new Set();
@@ -86,7 +101,7 @@ module.exports = function stage(dist) {
       used.add(key);
     }
     for (let lang=0;lang<4;lang++)
-      assert.equal(new Set(projects.map(k=>projectFields.map(field=>activities[k][field][lang]).join('\n'))).size,projects.length,String(models));
+      assert.equal(new Set(projects.map(k=>activities[k].name[lang])).size,projects.length,String(models));
     for (const id of models) {
       assert.ok(!introductions[id],id);
       introductions[id]={summary,projects};
@@ -98,6 +113,10 @@ module.exports = function stage(dist) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
   }
   for (const id of excluded) delete introductions[id];
+  for (const [id,{summary,projects,use}] of Object.entries(own)) {
+    assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);
+    introductions[id]={summary,projects,use};
+  }
   const publishedProjects = new Set(Object.values(introductions).flatMap(guide=>guide.projects));
   for (const key of used) {
     if (!publishedProjects.has(key)) {
@@ -107,9 +126,25 @@ module.exports = function stage(dist) {
       urls['project/'+key]=sources[key][1];
     }
   }
-  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}).replaceAll('<','\\u003c');
+  // Every guide with pictures of its own says how sure we are of it.
+  const status={}, reasons={};
+  for (const [reason,{colour,text,models}] of Object.entries(yaml.parse(get('status.yml')))) {
+    assert.ok(['green','yellow','red'].includes(colour) && translated(text),reason);
+    reasons[reason]={colour,text};
+    for (const id of models) {
+      assert.ok(!status[id],'Two colours for '+id);
+      status[id]=reason;
+    }
+  }
+  const illustrated=items.map(item=>item.id).filter(id=>
+    pieces[id] || supplements[id]?.pages || supplements[id]?.cover || supplements[id]?.own);
+  assert.deepEqual(Object.keys(status).sort(),illustrated.sort(),'Give each illustrated guide a colour');
+  // A report names the text it is about, so an old one is easy to recognise.
+  const editions=Object.fromEntries(illustrated.map(id=>[id,createHash('sha256')
+    .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
+  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

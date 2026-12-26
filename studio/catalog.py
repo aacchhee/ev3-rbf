@@ -28,9 +28,14 @@ LIGHT = ["green", "red", "orange", "green_pulse", "red_pulse", "orange_pulse",
 IMAGES = ["smile", "heart", "tick", "cross", "arrow", "surprised"]
 SOUNDS = ["chime", "click", "alert", "pop"]
 
+# What robot.color() and robot.button() return for each name.
+NUMBERS = {"color": ("none", "black", "blue", "green", "yellow", "red", "white", "brown"),
+           "button": ("none", "left", "center", "right", "up", "down")}
+
 group = "Motors"
 add("motor", ports=PORTS, direction=TURN, amount=1, unit=UNIT)
 add("motor_at", ports=PORTS, amount=1, unit=UNIT, speed=25)
+add("motor_to", port=PORT, angle=90, speed=25)
 add("motor_start", ports=PORTS, direction=TURN)
 add("motor_stop", ports=PORTS)
 add("motor_speed", ports=PORTS, speed=25)
@@ -59,6 +64,8 @@ add("image_for", image=IMAGES, seconds=1)
 add("image", image=IMAGES)
 add("write", text="Hello", line=1)
 add("draw", text="Hi", x=0, y=0, font=["normal", "small", "large", "bold"])
+add("line", x1=0, y1=0, x2=177, y2=127)
+add("pixel", x=89, y=64)
 add("clear")
 add("led", color=LIGHT)
 
@@ -114,6 +121,11 @@ add("angle_is", "bool", port=2, test=ANGLE, value=45)
 add("angle", "value", port=2)
 add("reset_angle", port=2)
 add("gyro_rate", "value", port=2)
+add("rgb", "value", part=["red", "green", "blue"], port=3)
+add("proximity", "value", port=4)
+add("remote", "value", port=4, channel=1)
+add("beacon_heading", "value", port=4)
+add("beacon_distance", "value", port=4)
 add("wait_button", button=BUTTONS, state=STATE)
 add("button_is", "bool", button=BUTTONS, state=STATE)
 add("button", "value")
@@ -151,3 +163,44 @@ group = "My Blocks"
 add("define", "hat", name="@greet", params="@value")
 add("call", name="@greet", arguments="Hi")
 add("args", "value", a=1, b=2)
+add("result", "value", name="@greet", arguments="Hi")
+add("return", value=0)
+
+# Inputs that Python may leave out. The first menu entry or the default is used.
+DEFAULTS = {("beep", "seconds"), ("note", "seconds"), ("write", "line"), ("call", "arguments"), ("result", "arguments"),
+            ("motor_to", "speed")}
+for op, spec in BLOCKS.items():
+    if spec["group"] == "Sensors":
+        # Python only allows them at the end of a call.
+        for key in reversed(spec["args"]):
+            if key not in ("port", "state", "unit", "channel"):
+                break
+            DEFAULTS.add((op, key))
+
+# Steps that Python has and blocks do not. They run on the EV3 but never appear in the palette.
+PYTHON = {op: dict(group="Python", kind=kind, args=args) for op, kind, args in (
+    ("print", "action", dict(text="")),
+    ("break", "action", {}),
+    ("continue", "action", {}),
+    ("leave", "action", {}),
+    ("choose", "value", dict(condition=True, a=1, b=0)),
+    ("power", "value", dict(a=2, b=3)),
+    ("least", "value", dict(a=1, b=2)),
+    ("most", "value", dict(a=1, b=2)),
+    ("trunc", "value", dict(value=1.5)),
+    ("decimals", "value", dict(value=1.5, spec="0.1f")),
+    ("copies", "value", dict(text="-", times=20)),
+    ("total", "value", dict(name="@scores")),
+    ("lowest", "value", dict(name="@scores")),
+    ("highest", "value", dict(name="@scores")),
+    ("contains", "bool", dict(value=1, name="@scores")),
+    ("find", "value", dict(value=1, name="@scores")),
+    ("occurs", "value", dict(value=1, name="@scores")),
+    ("sort", "action", dict(name="@scores", descending=False)),
+)}
+STEPS = {**BLOCKS, **PYTHON}
+# What a student wrote, for the message that blocks have no such step.
+WRITTEN = {"leave": "return", "choose": "if … else", "power": "**", "least": "min()",
+           "most": "max()", "trunc": "int()", "decimals": "{:.1f}", "total": "sum()", "lowest": "min()",
+           "highest": "max()", "contains": "in", "find": "index()", "occurs": "count()",
+           "sort": "sort()", "copies": "* 20", "print": "print()"}

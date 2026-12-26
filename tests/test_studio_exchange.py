@@ -81,8 +81,8 @@ robot.wait(.1)
 
     def test_malformed_and_out_of_subset_are_distinct(self):
         self.assertIsNone(exchange("check", source=LESSON)["issue"])
-        for source, kind in [("if False", "syntax"), ("import math", "unsupported"),
-                             ("robot.wait(2)\nprint('x')", "unsupported")]:
+        for source, kind in [("if False", "syntax"), ("import turtle", "unsupported"),
+                             ("robot.wait(2)\ninput('x')", "unsupported")]:
             issue = exchange("check", source=source)["issue"]
             self.assertEqual(issue["kind"], kind)
             self.assertEqual(issue["line"], source.count("\n")+1)
@@ -96,5 +96,5 @@ robot.wait(.1)
             path = Path(tmp) / "lesson.py"
             window.create_file_dialog.return_value = str(path)
             result = api.request(json.dumps(dict(method="export", source=LESSON, lang="nb")))
-            self.assertEqual(json.loads(result), {})
+            self.assertEqual(json.loads(result), {"name": "lesson.py"})
             self.assertEqual(path.read_bytes(), LESSON.encode("utf-8"))
