@@ -12,6 +12,27 @@ function translations(values) {
   }).join('');
 }
 
+// An author's building pages in building order, such as "7 3-6 8-17". A page without a note of ours
+// becomes a step of its own just before the next page that has one.
+function everyPage(order,chapters,pages,text) {
+  const rows=order.split(' ').flatMap(range=>{
+    const [from,to=from]=range.split('-').map(Number);
+    assert.ok(from>0 && from<=to && to<=pages,range);
+    return Array.from({length:to-from+1},(_,i)=>from+i);
+  });
+  assert.equal(new Set(rows).size,rows.length);
+  let at=0;
+  const filled=chapters.map(({title,steps})=>({title,steps:steps.flatMap(step=>{
+    const end=rows.indexOf(step.page,Math.max(at-1,0));
+    assert.ok(end>=0,'page '+step.page+' is out of order');
+    const before=rows.slice(at,end).map(page=>({page,text}));
+    at=end+1;
+    return [...before,step];
+  })}));
+  filled.at(-1).steps.push(...rows.slice(at).map(page=>({page,text})));
+  return filled;
+}
+
 // Quarto includes the same translated chapters in the native and browser readers.
 // Image paths stay out of the HTML until a student opens a particular drawing.
 module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
@@ -28,12 +49,13 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
     }
     return name;
   }
+  const {asDrawn}=yaml.parse(get('labels.yml'));
   for (const file of ['kits','partners','ev3lessons']) {
     const lessons=yaml.parse(get('lessons/'+file+'.yml'));
     for (const [id,lesson] of Object.entries(lessons)) {
       if (excluded.has(id.split('/')[0])) continue;
       assert.ok(Object.hasOwn(urls,id) && !supplements[id] && /^[\w-]+(\/[\w-]+)?$/.test(id),id);
-      const {pages=0,credit,license,chapters,sourceOnly,finishedPose}=lesson;
+      const {pages=0,credit,license,chapters,sourceOnly}=lesson;
       assert.ok(Number.isInteger(pages) && pages>=0 && pages<=2000 && chapters.length,id);
       translations(credit);
       if (sourceOnly) {
@@ -51,7 +73,6 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         fs.copyFileSync(input,art+'/'+path);
       }
       supplements[id]={pages,bytes,credit,license};
-      if (finishedPose) supplements[id].finishedPose=true;
       if (lesson.cover) supplements[id].cover=plateName(lesson.cover);
       html.push('<div id="guide-'+id+'" class="course" hidden>');
       let count=0;
@@ -62,7 +83,10 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         assert.ok(Object.hasOwn(assemblies,chapter.include),chapter.include);
         return assemblies[chapter.include];
       });
-      for (const {title,steps} of expanded) {
+      // A shared base from another guide stays in front of the author's own pages.
+      const base=expanded.length-chapters.filter(chapter=>chapter.steps).length;
+      const course=lesson.every ? [...expanded.slice(0,base),...everyPage(lesson.every,expanded.slice(base),pages,asDrawn)] : expanded;
+      for (const {title,steps} of course) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
         for (const {page,text,plate,parts} of steps) {

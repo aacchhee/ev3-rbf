@@ -107,9 +107,9 @@ module.exports=async book=>{
         const texts=projects.map(li=>{
           const sections=[...li.querySelectorAll('dd')].map(dd=>dd.textContent.trim());
           if (sections.length!==3 || sections.some(text=>!text)) throw Error(id+' '+locale);
-          return sections.join(' ');
+          return li.querySelector('h3').textContent.trim()||'';
         });
-        if (texts.length<3 || texts.length>5 || new Set(texts).size!==texts.length ||
+        if (texts.length<3 || texts.length>5 || new Set(texts).size!==texts.length || texts.includes('') ||
             !el('summary').textContent.trim()) throw Error(id+' '+locale);
       }
     }
@@ -198,8 +198,12 @@ module.exports=async book=>{
     assert.match(await book.locator('#link').getAttribute('href'),/^https:\/\//);
     await book.locator('#list').click();
   }
-  for (const id of ['driving-bas3','nxt-rov3r','roost3r','east3r-bunny'])
-    assert.match(await book.locator('[data-id="'+id+'"] .chip').innerText(),/Finished pose/);
+  // An author's guide shows every building page as a step, once and in building order.
+  for (const [id,pages,from,skipped] of [['homi3',64,2,[]],['quadcopter',43,2,[43]],['cor3',50,3,[37,42,48,50]],['simple-sugo',12,2,[12]],
+    ['droidbot-2',138,2,[]],['driving-bas3',132,2,[]],['nxt-rov3r',109,2,[]],['roost3r',187,2,[]],['east3r-bunny',132,2,[]],['wytch3',97,2,[]]]) {
+    const shown=await book.locator('#guide-'+id+' .step:not([data-page="0"])').evaluateAll(rows=>rows.map(row=>Number(row.dataset.page)));
+    assert.deepEqual(shown,Array.from({length:pages-from+1},(_,i)=>i+from).filter(page=>!skipped.includes(page)),id);
+  }
   await book.locator('[data-id=droidbot-jr]').click();
   await checkCredit();
   assert.equal(await book.locator('#plateSource').isVisible(),false);

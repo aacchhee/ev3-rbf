@@ -66,6 +66,12 @@ module.exports = function stage(dist) {
   // Each illustrated model has either a complete CAD cover or a viewport
   // onto a licensed page. Keep the original page intact in the reader.
   const covers=require('./card-pages.json');
+  // Where the drawing sits on an author page with wide empty margins (crop.py). The page stays whole in the reader.
+  const crops=require('./crops.json');
+  for (const [id,pages] of Object.entries(crops))
+    for (const [page,{size:[w,h],boxes,tag}] of Object.entries(pages))
+      assert.ok(+page<=supplements[id].pages && boxes.length && boxes.concat(tag?[tag]:[]).every(([x,y,width,height])=>
+        x>=0 && y>=0 && width>0 && height>0 && x+width<=w+5 && y+height<=h+5),id+' '+page);
   const posters='guides/lessons/cad-covers';
   require('./cad/credits.cjs').check(posters);
   fs.cpSync(posters,dist+'/illustrations/covers',{recursive:true});
@@ -81,9 +87,9 @@ module.exports = function stage(dist) {
   const {activities,sources,robots}=yaml.parse(get('lessons/projects.yml'));
   const introductions={};
   const translated=row=>Array.isArray(row) && row.length===4 && row.every(v=>typeof v==='string' && v.trim());
-  const projectFields=['setup','task','check'];
+  const projectFields=['name','setup','task','check'];
   for (const [id,project] of Object.entries(activities)) {
-    assert.deepEqual(Object.keys(project).sort(),['check','setup','task'],id);
+    assert.deepEqual(Object.keys(project).sort(),['check','name','setup','task'],id);
     for (const field of projectFields) assert.ok(translated(project[field]),id+' '+field);
   }
   const used=new Set();
@@ -95,7 +101,7 @@ module.exports = function stage(dist) {
       used.add(key);
     }
     for (let lang=0;lang<4;lang++)
-      assert.equal(new Set(projects.map(k=>projectFields.map(field=>activities[k][field][lang]).join('\n'))).size,projects.length,String(models));
+      assert.equal(new Set(projects.map(k=>activities[k].name[lang])).size,projects.length,String(models));
     for (const id of models) {
       assert.ok(!introductions[id],id);
       introductions[id]={summary,projects};
@@ -136,9 +142,9 @@ module.exports = function stage(dist) {
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(illustrated.map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,status,reasons,editions}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,status,reasons,editions}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

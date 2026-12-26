@@ -218,7 +218,29 @@ function companionPage(page,open) {
   thumb.className='sheetPreview';
   const picture=art(sourceFor(section,page-1),t('page')+' '+page);
   picture.onerror=()=>{picture.alt=t('unavailable');};
-  thumb.append(picture);
+  const view=crops[section]?.[page];
+  if (view) {
+    const {size:[w,h],boxes,tag,paper}=view;
+    // Empty margins make way for the drawing. A page of six small drawings becomes six windows.
+    const frame=node('span','');
+    frame.className='panes'+(boxes.length>1?' many':'');
+    frame.style.setProperty('--across',Math.min(boxes.length,3));
+    frame.style.setProperty('--down',Math.ceil(boxes.length/3));
+    frame.style.setProperty('--rows',boxes.length>3 ? Math.ceil(boxes.length/2) : boxes.length);
+    frame.append(...boxes.map((box,i)=>cutout(i ? art(picture.src) : picture,w,h,box)));
+    if (tag) {
+      // The step number and parts stand beside the drawing, and are covered where they were.
+      const [[x,y,width,height]]=boxes, cover=node('i','');
+      cover.style.cssText=`left:${100*(tag[0]-x)/width}%;top:${100*(tag[1]-y)/height}%;width:${100*tag[2]/width}%;height:${100*tag[3]/height}%;background:${paper}`;
+      frame.lastChild.append(cover);
+      const label=cutout(art(picture.src),w,h,tag);
+      label.classList.add('tag');
+      frame.prepend(label);
+      frame.classList.add('split');
+      frame.style.background=paper;
+    }
+    thumb.append(frame);
+  } else thumb.append(picture);
   thumb.onclick=open;
   return [thumb];
 }
@@ -468,6 +490,20 @@ function showCourse() {
   }
   choose(progress.get(section)||0);
 }
+// Frame a part of a page in CSS without altering the original page or its credits.
+function cutout(picture,w,h,[x,y,width,height]) {
+  const window=node('span','');
+  window.className='cutout';
+  window.style.aspectRatio=width+'/'+height;
+  window.style.setProperty('--ratio',width/height);
+  window.style.setProperty('--natural',width+'px');
+  picture.style.width=100*w/width+'%';
+  picture.style.height=100*h/height+'%';
+  picture.style.left=-100*x/width+'%';
+  picture.style.top=-100*y/height+'%';
+  window.append(picture);
+  return window;
+}
 function cataloguePicture(id) {
   const wrapper=node('span','');
   wrapper.className='portrait';
@@ -482,19 +518,9 @@ function cataloguePicture(id) {
     picture.src='illustrations/assemblies/'+supplements[id].cover+'.png';
     wrapper.append(picture);
   } else if (covers[id]) {
-    // Frame the robot in CSS without altering the original page or its credits.
-    const [page,w,h,x,y,width,height]=covers[id];
-    const window=node('span','');
-    window.className='cutout';
-    window.style.aspectRatio=width+'/'+height;
-    window.style.setProperty('--ratio',width/height);
-    picture.style.width=100*w/width+'%';
-    picture.style.height=100*h/height+'%';
-    picture.style.left=-100*x/width+'%';
-    picture.style.top=-100*y/height+'%';
+    const [page,w,h,...box]=covers[id];
     picture.src=sourceFor(id,page-1);
-    window.append(picture);
-    wrapper.append(window);
+    wrapper.append(cutout(picture,w,h,box));
   } else {
     picture.src=sheets.has(id)||bundled.has(id)?'illustrations/covers/'+id+'.png':sourceFor(id,0);
     wrapper.append(picture);
@@ -523,23 +549,20 @@ function drawCards() {
     const button = document.createElement('button');
     const ready = hasPictures(item.id);
     const course = sheets.has(item.id);
-    const chipLabel = supplements[item.id]?.finishedPose ? 'finishedPose' :
-      supplements[item.id]?.sourceOnly ? 'sourceOnly' :
+    const chipLabel = supplements[item.id]?.sourceOnly ? 'sourceOnly' :
       ready ? (course || sequences[item.id] || item.own ? 'guided' : 'pages') : item.kind;
     const chip = node('span',t(chipLabel));
     chip.className='chip'+(ready?' ready':'');
     if (course) button.classList.add('guided');
-    const prefix = item.id.startsWith('fll-') ? '#'+item.id.slice(4)+' · ' : '';
     if (ready) button.append(cataloguePicture(item.id));
     const title=node('span','');
     title.className='modelName';
-    title.append(node('b',prefix+profileName(profile)),node('small',String(profile.kit)));
+    title.append(node('b',profileName(profile)),node('small',profile.kit+(item.id.startsWith('fll-') ? ' · #'+item.id.slice(4) : '')));
     if (colourOf(item.id)) {
       const mark=node('span',t(colourOf(item.id)));
       mark.className='mark';
       mark.dataset.colour=colourOf(item.id);
       button.append(title,mark);
-      if (chipLabel==='finishedPose') button.append(chip);
     } else button.append(title,chip);
     button.dataset.id = item.id;
     button.onclick = () => {
@@ -588,7 +611,7 @@ for (const tab of [el('buildTab'),el('ideasTab')]) {
 }
 function introduction(id) {
   const {summary,projects}=introductions[id];
-  el('summary').textContent=summary[locale]+(supplements[id]?.finishedPose ? ' '+t('poseInstructions') : '');
+  el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
   el('ideas').replaceChildren(...projects.map(key=>{
@@ -597,7 +620,7 @@ function introduction(id) {
     for (const [field,label] of [['setup','projectSetup'],['task','projectTask'],['check','projectCheck']]) {
       brief.append(node('dt',t(label)),node('dd',activities[key][field][locale]));
     }
-    li.append(brief);
+    li.append(node('h3',activities[key].name[locale]),brief);
     if (sources[key]) {
       const [author,url]=sources[key];
       const link=node('a',t('inspired')+' '+author+' ↗');

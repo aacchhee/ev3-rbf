@@ -17,7 +17,7 @@ built:
 steps:
   colour: yellow
   text: ["The author shared a 3D model. The building steps are ours.", "Forfatteren har delt en 3D-modell. Byggetrinnene er våre.", "Автор опубликовал 3D-модель. Шаги сборки составили мы.", "Der Autor hat ein 3D-Modell veröffentlicht. Die Bauschritte sind von uns."]
-  models: [track3r, endeavour, compact-bot, cyberbot, nxtbot, nxt-camp-bot, four-wheel-sumo, triple-torque, flipper-sumo]
+  models: [track3r, triple-torque, flipper-sumo]
 drawn:
   colour: yellow
   text: ["There is an author's guide. Our own drawings of it still need a second check.", "Det finnes en veiledning fra forfatteren. Tegningene våre av den må kontrolleres en gang til.", "Есть инструкция автора. Наши рисунки к ней ещё нужно проверить второй раз.", "Es gibt eine Anleitung des Autors. Unsere Zeichnungen dazu brauchen noch eine zweite Prüfung."]
@@ -30,6 +30,10 @@ mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
   models: [nxt-driving-base, seesaw, enterprise, discovery]
+finished:
+  colour: red
+  text: ["The pictures show only the finished robot. Drawings of each step are coming.", "Bildene viser bare den ferdige roboten. Tegninger av hvert trinn kommer.", "На рисунках пока только готовый робот. Рисунки каждого шага появятся позже.", "Die Bilder zeigen nur den fertigen Roboter. Zeichnungen für jeden Schritt folgen."]
+  models: [endeavour, compact-bot, cyberbot, nxtbot, nxt-camp-bot, four-wheel-sumo]
 photos:
   colour: red
   text: ["Some joints are hard to see in the author's photos.", "Noen koblinger er vanskelige å se på forfatterens bilder.", "На фотографиях автора видны не все соединения.", "Einige Verbindungen sind auf den Fotos des Autors schwer zu erkennen."]

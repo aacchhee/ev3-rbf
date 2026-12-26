@@ -3,6 +3,8 @@ Build and program LEGO EV3 robots with blocks or Python, in English, Norwegian, 
 **New in this version**
 
 - One bar holds every button. **Check** is yellow and sits beside **Run on robot**.
+- Build guides show the drawing much bigger, and every building page of the author's guide is a step.
+- Every project has a name.
 - **My Blocks → Make a block** lets students make their own rainbow blocks, with a named slot for each input. They match Python functions.
 - Ordinary beginner Python works: functions with `return`, lists, `for` loops, `print`, `math` and `random`.
 - Loops with a condition run until the condition ends them.
