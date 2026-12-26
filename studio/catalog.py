@@ -28,6 +28,10 @@ LIGHT = ["green", "red", "orange", "green_pulse", "red_pulse", "orange_pulse",
 IMAGES = ["smile", "heart", "tick", "cross", "arrow", "surprised"]
 SOUNDS = ["chime", "click", "alert", "pop"]
 
+# What robot.color() and robot.button() return for each name.
+NUMBERS = {"color": ("none", "black", "blue", "green", "yellow", "red", "white", "brown"),
+           "button": ("none", "left", "center", "right", "up", "down")}
+
 group = "Motors"
 add("motor", ports=PORTS, direction=TURN, amount=1, unit=UNIT)
 add("motor_at", ports=PORTS, amount=1, unit=UNIT, speed=25)
@@ -184,14 +188,19 @@ PYTHON = {op: dict(group="Python", kind=kind, args=args) for op, kind, args in (
     ("least", "value", dict(a=1, b=2)),
     ("most", "value", dict(a=1, b=2)),
     ("trunc", "value", dict(value=1.5)),
-    ("decimals", "value", dict(value=1.5, places=1)),
+    ("decimals", "value", dict(value=1.5, spec="0.1f")),
+    ("copies", "value", dict(text="-", times=20)),
     ("total", "value", dict(name="@scores")),
     ("lowest", "value", dict(name="@scores")),
     ("highest", "value", dict(name="@scores")),
     ("contains", "bool", dict(value=1, name="@scores")),
+    ("find", "value", dict(value=1, name="@scores")),
+    ("occurs", "value", dict(value=1, name="@scores")),
+    ("sort", "action", dict(name="@scores", descending=False)),
 )}
 STEPS = {**BLOCKS, **PYTHON}
 # What a student wrote, for the message that blocks have no such step.
 WRITTEN = {"leave": "return", "choose": "if … else", "power": "**", "least": "min()",
            "most": "max()", "trunc": "int()", "decimals": "{:.1f}", "total": "sum()", "lowest": "min()",
-           "highest": "max()", "contains": "in", "print": "print()"}
+           "highest": "max()", "contains": "in", "find": "index()", "occurs": "count()",
+           "sort": "sort()", "copies": "* 20", "print": "print()"}

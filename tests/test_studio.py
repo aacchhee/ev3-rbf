@@ -31,6 +31,12 @@ def demo(op):
     kind = spec["kind"]
     body = [node("led", "green")] if kind in ("loop", "branch", "hat") else None
     block = node(op, *args, body=body, otherwise=[node("clear")] if kind == "branch" else None)
+    if op == "return":
+        return [node("start", body=[node("set", "out", node("result", "greet", ""))]),
+                node("define", "greet", "", body=[block])]
+    if op == "result":
+        return [node("start", body=[node("append", 7, "scores"), node("set", "out", block)]),
+                node("define", "greet", "value", body=[node("return", node("variable", "value"))])]
     if kind == "hat":
         if op == "receive":
             return [node("start", body=[node("broadcast", "go")]), block]
@@ -47,7 +53,7 @@ class Lessons(unittest.TestCase):
     def test_palette_round_trip_and_simulation(self):
         self.assertEqual(set(GROUPS), {"Motors", "Movement", "Events", "Control", "Sensors",
                                        "Display", "Sound", "Operators", "Variables", "My Blocks"})
-        self.assertGreaterEqual(len(BLOCKS), 108)
+        self.assertGreaterEqual(len(BLOCKS), 118)
         for op in BLOCKS:
             with self.subTest(op=op):
                 before = Lesson(demo(op))
@@ -80,10 +86,10 @@ class Lessons(unittest.TestCase):
             self.assertEqual((Path(folder)/"file.rbf").read_bytes(), lesson().compile())
 
     def test_never_execute_unrecognised_text(self):
-        for source in ("import os", "robot.__dict__.clear()", "while True:\n    print(3)",
+        for source in ("import os", "robot.__dict__.clear()", "while True:\n    input(3)",
                        "@eval\ndef lesson(robot):\n    pass", "robot.wait(__import__('time'))",
                        "x = robot.wait(0.1)", "robot.led('purple')", "robot.beep(1e309,1)",
-                       "robot.beep(100,1)\nraise RuntimeError", "if True:\n    pass\nelse:\n    print(1)"):
+                       "robot.beep(100,1)\nraise RuntimeError", "if True:\n    pass\nelse:\n    input(1)"):
             with self.subTest(source=source):
                 with self.assertRaises(ValueError):
                     project(source)

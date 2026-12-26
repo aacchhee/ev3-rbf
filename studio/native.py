@@ -24,7 +24,7 @@ from sensors import BEACON, GROUPS, SOURCES, TOUCH
 
 from .catalog import STEPS
 from .language import parameters, validate
-from .loops import CALCULATES, until_limits
+from .loops import CALCULATES, pace
 from .machine import BINARY, BUTTONS, COLORS, MATH, PRINT_LINES, PRINT_WIDTH, SOUNDS, TESTS, power
 from .wording import TEXT_LIMIT, ascii_text, number_text
 
@@ -162,7 +162,7 @@ class Kinds:
             return self.lists.get(args[1])
         if op == "args":
             raise Unsupported("Use several inputs only when calling a My Block")
-        if op in ("join", "items", "decimals"):
+        if op in ("join", "items", "decimals", "copies"):
             return "t"
         if op == "plus":
             kinds = [self.of(x, env) for x in args]
@@ -267,7 +267,7 @@ class Compiler:
     def __init__(self, program, kinds, facts=None):
         self.program, self.kinds = program, kinds
         self.known, self.facts = facts, Facts({}, {})
-        self.limits = until_limits(program)
+        self.pace = pace(program)
         self.ops = {b["op"] for b in every(program)}
         self.stacks = [s for s in program if s["op"] != "define"]
         self.hats = [s for s in self.stacks if s["op"] not in ("start", "receive")]
@@ -305,6 +305,13 @@ class Compiler:
                 self.pairs.append("".join(b["args"]))
         self.known_speeds = dict.fromkeys("ABCD", 75) | {"move": 50}
         # A function in the middle of a calculation can change a variable that was read before it.
+        # SPEED = 200 at the top is a mistake that can be named before the robot starts.
+        sets = {}
+        for b in every(program):
+            if b["op"] in ("set", "change"):
+                sets.setdefault(b["args"][0], []).append(b)
+        self.constants = {name: found[0]["args"][1] for name, found in sets.items() if len(found) == 1
+                          and found[0]["op"] == "set" and type(found[0]["args"][1]) in (int, float)}
         self.changing = any(b["op"] == "result" for b in every(program, values=True))
         self.printed = self.share(4)        # lines that print() has filled
         self.t = None
@@ -432,6 +439,8 @@ class Compiler:
             return out
         if op in ("total", "lowest", "highest"):
             return self.fold(op, a[0])
+        if op in ("find", "occurs"):
+            return self.search(op, a[0], a[1], env)
         if op in ("plus", "minus", "multiply", "divide", "mod"):
             return self.arithmetic(op, self.number(a[0], env), self.number(a[1], env))
         if op == "round":
@@ -583,27 +592,94 @@ class Compiler:
         kind = self.lists[name][0]
         if (self.kinds.of(value, env.kinds) == "t") != (kind == "t"):
             return self.goto(no)
-        x, i = self.element(name, value, env), t.take(4)
-        again, found, done = self.label(), self.label(), self.label()
-        with self.guarded(name):
-            t.emit(ev.opMove32_32, 0, i)
-            t.label(again)
-            self.jump(ev.opJr_Gteq32, done, i, self.lists[name][2])
-            with self.scratch():
-                item = self.load(name, i)
-                if kind == "t":
-                    same = t.take(1)
-                    t.emit(ev.opStrings, ev.COMPARE, item, x, same)
-                    self.jump(ev.opJr_True, found, same)
-                else:
-                    self.jump(ev.opJr_EqF, found, item, x)
-            t.emit(ev.opAdd32, i, 1, i)
-            self.goto(again)
-            t.label(found)
-            t.emit(ev.opMove32_32, -1, i)
-            t.label(done)
-        self.jump(ev.opJr_Lt32, yes, i, 0)
+        with self.scratch():
+            self.jump(ev.opJr_GtF, yes, self.search("contains", value, name, env), real(0))
         self.goto(no)
+
+    def search(self, op, value, name, env):
+        """The place of a value in a list (0 if absent), or how often it is there."""
+        t, out = self.t, self.number_slot(0)
+        kind = self.lists[name][0]
+        if (self.kinds.of(value, env.kinds) == "t") != (kind == "t"):
+            if op == "find":
+                raise Unsupported("A number never equals text")
+            return out
+        with self.scratch():
+            x, i = self.element(name, value, env), t.take(4)
+            again, after, done = self.label(), self.label(), self.label()
+            with self.guarded(name):
+                t.emit(ev.opMove32_32, 0, i)
+                t.label(again)
+                self.jump(ev.opJr_Gteq32, done, i, self.lists[name][2])
+                with self.scratch():
+                    item = self.load(name, i)
+                    if kind == "t":
+                        same = t.take(1)
+                        t.emit(ev.opStrings, ev.COMPARE, item, x, same)
+                        self.jump(ev.opJr_False, after, same)
+                    else:
+                        self.jump(ev.opJr_NeqF, after, item, x)
+                if op == "occurs":
+                    t.emit(ev.opAddF, out, real(1), out)
+                else:
+                    t.emit(ev.opMove32_F, i, out)
+                    t.emit(ev.opAddF, out, real(1), out)
+                    self.goto(done)
+                t.label(after)
+                t.emit(ev.opAdd32, i, 1, i)
+                self.goto(again)
+                t.label(done)
+        if op == "find":
+            self.jump(ev.opJr_EqF, self.fault(Result.ITEM), out, real(0))
+        return out
+
+    def copies(self, text, times):
+        """A text several times over, cut to the longest text."""
+        t = self.t
+        out, both = t.take(4, WORDS), t.take(4, WORDS * 2)
+        end = slot(0, t.top - WORDS * 8 + TEXT_LIMIT)
+        i, size, again, done = t.take(4), t.take(2), self.label(), self.label()
+        t.emit(ev.opStrings, ev.DUPLICATE, quoted(""), out)
+        t.emit(ev.opMove32_32, times, i)
+        t.label(again)
+        self.jump(ev.opJr_Lteq32, done, i, 0)
+        t.emit(ev.opStrings, ev.ADD, out, text, both)
+        t.emit(ev.opMove8_8, 0, end)
+        t.emit(ev.opStrings, ev.DUPLICATE, both, out)
+        t.emit(ev.opSub32, i, 1, i)
+        t.emit(ev.opStrings, ev.GET_SIZE, out, size)
+        self.jump(ev.opJr_Lt16, again, size, TEXT_LIMIT)
+        t.label(done)
+        return out
+
+    def sort(self, name, descending):
+        """Put each number in its place among the ones before it."""
+        t = self.t
+        kind, handle, size = self.lists[name]
+        if kind == "t":
+            raise Unsupported("Only numbers can be sorted")
+        with self.guarded(name):
+            i, j, before = t.take(4), t.take(4), t.take(4)
+            x, y = self.number_slot(), self.number_slot()
+            following, shift, place, done = (self.label() for _ in range(4))
+            t.emit(ev.opMove32_32, 1, i)
+            t.label(following)
+            self.jump(ev.opJr_Gteq32, done, i, size)
+            t.emit(ev.opArray_Read, handle, i, x)
+            t.emit(ev.opMove32_32, i, j)
+            t.label(shift)
+            self.jump(ev.opJr_Lteq32, place, j, 0)
+            t.emit(ev.opSub32, j, 1, before)
+            t.emit(ev.opArray_Read, handle, before, y)
+            self.jump(ev.opJr_GteqF if descending else ev.opJr_LteqF, place, y, x)
+            t.emit(ev.opArray_Write, handle, j, y)
+            t.emit(ev.opMove32_32, before, j)
+            self.goto(shift)
+            t.label(place)
+            t.emit(ev.opArray_Write, handle, j, x)
+            t.emit(ev.opAdd32, i, 1, i)
+            self.goto(following)
+            t.label(done)
 
     def function(self, name, x):
         if not isinstance(x, bytes):
@@ -653,6 +729,10 @@ class Compiler:
     def between(self, v, env, low, high, message=None):
         """A number in a range, checked now when it is fixed and on the brick otherwise."""
         x = self.number(v, env)
+        if isinstance(v, dict) and v["op"] == "variable" and v["args"][0] not in env.values:
+            known = self.constants.get(v["args"][0])
+            if known is not None and not low <= known <= high:
+                raise Unsupported(message or f"Choose a number from {low} to {high}")
         if not isinstance(x, bytes):
             if not low <= x <= high:
                 raise Unsupported(message or f"Choose a number from {low} to {high}")
@@ -729,13 +809,15 @@ class Compiler:
             out = t.take(4, WORDS)
             self.choose(a, env, lambda x: t.emit(ev.opStrings, ev.DUPLICATE, self.text(x, env), out))
             return out
+        if op == "copies":
+            return self.copies(self.text(a[0], env), self.integer(a[1], env, -1e9, 1e9))
         if op == "decimals":
             x = self.number(a[0], env)
             if not isinstance(x, bytes):
-                return quoted(f"{x + 0:.{a[1]}f}")
+                return quoted(f"{x + 0:{a[1]}}")
             out, plain = t.take(4, 8), self.number_slot()
             t.emit(ev.opAddF, x, real(0), plain)
-            t.emit(ev.opStrings, ev.VALUE_FORMATTED, plain, quoted(f"%.{a[1]}f"), 32, out)
+            t.emit(ev.opStrings, ev.VALUE_FORMATTED, plain, quoted("%" + a[1]), 32, out)
             return out
         if op in ("join", "plus"):
             out = t.take(4, WORDS * 2)
@@ -1629,6 +1711,8 @@ class Compiler:
             t.pause(ms) if ms != 0 else t.emit(ev.opSleep)
         elif op == "call":
             self.call(b, env, end)
+        elif op == "sort":
+            self.sort(*a)
         elif op == "print":
             self.print(a[0], env)
         elif op in ("break", "continue"):
@@ -1754,8 +1838,8 @@ class Compiler:
             self.goto(again)
             t.label(done)
             return
-        left = t.take(4)
         if op == "repeat":
+            left = t.take(4)
             t.emit(ev.opMove32_32, self.times(a[0], env), left)
             t.label(again)
             self.jump(ev.opJr_Lteq32, done, left, 0)
@@ -1765,25 +1849,20 @@ class Compiler:
             self.goto(again)
             t.label(done)
             return
-        limit, started, spent = self.limits[id(b)], t.take(4), t.take(4)
-        more = self.label()
-        if limit > 0:
-            t.emit(ev.opMove32_32, limit, left)
+        started, spent, more = t.take(4), t.take(4), self.label()
         t.label(again)
         with self.scratch():
             self.condition(a[0], env, done, more)
         t.label(more)
-        if limit > 0:
-            self.jump(ev.opJr_Eq32, self.fault(Result.LOOP_LIMIT, limit=limit), left, 0)
-        t.emit(ev.opTimer_Read, started)
-        self.nested(b["body"], env, end)
-        t.label(following)
-        if limit > 0:
-            t.emit(ev.opSub32, left, 1, left)
-        if limit == CALCULATES and b["body"]:
+        if self.pace[id(b)] == CALCULATES and b["body"]:
+            self.nested(b["body"], env, end)
+            t.label(following)
             self.goto(again)
             t.label(done)
             return
+        t.emit(ev.opTimer_Read, started)
+        self.nested(b["body"], env, end)
+        t.label(following)
         t.emit(ev.opTimer_Read, spent)
         t.emit(ev.opSub32, spent, started, spent)
         self.jump(ev.opJr_Gteq32, again, spent, ROUND_MS)
@@ -2156,8 +2235,6 @@ class NativeLesson:
         self._image = done.image_bytes()
         self._blocks = done.numbered
         self.motor_mask = facts.motors
-        self._limits = {done.numbers[id(b)]: done.limits[id(b)] for b in done.numbered
-                        if b["op"] == "until" and done.limits[id(b)] > 0}
         self.endless = bool(done.hats or done.ops & {"forever", "wait_until", *TESTS})
 
     def compile(self):
@@ -2166,17 +2243,13 @@ class NativeLesson:
     def steps(self, *, lang="en"):
         return [f"{i}. {describe(b)}" for i, b in enumerate(self._blocks, 1)]
 
-    def _loop_limits(self):
-        return dict(self._limits)
-
     def run_live(self, brick, *, allow_motion=False):
         """Start the lesson. Return True if it is still running when this stops watching."""
         from runner import run_threads
         if self.motor_mask and allow_motion is not True:
             raise PermissionError("Clear the path and set allow_motion=True to drive")
         ports = tuple(1 << i for i in range(4) if self.motor_mask >> i & 1)
-        return run_threads(brick, self._image, ports, len(self._blocks), endless=self.endless,
-                           loop_limits=self._limits)
+        return run_threads(brick, self._image, ports, len(self._blocks), endless=self.endless)
 
 
 def describe(block):

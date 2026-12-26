@@ -14,12 +14,23 @@ import re
 from .catalog import BLOCKS
 from .compiler import build
 from .language import MAX_SOURCE_CHARS, OPS, Located, stacks_of, validate
-from .reader import BUILTINS, MODULES, Refusal
+from .reader import BUILTINS, LIBRARIES, MODULES, Refusal
 
 MAX_PROBLEMS = 20
+FOLLOWING = ("Unknown", "Unset", "ListUse", "NeedCall", "NotFunction", "For", "NoReturn", "TextPart")
 METHODS = [op for op, spec in BLOCKS.items()
            if op not in OPS and op != "return" and spec["group"] != "Variables" and spec["kind"] not in ("hat", "loop", "branch")]
 HEADERS = ("if", "elif", "else", "while", "for", "def", "with")
+# What other robot libraries call the same thing.
+OTHER_NAMES = {"forward": "move", "move_forward": "move", "backward": "move", "back": "move", "go": "move",
+               "run": "start_drive", "turn": "drive", "turn_left": "steer", "turn_right": "steer", "left": "steer",
+               "right": "steer", "brake": "stop_moving", "stop_all": "stop_moving", "stop_motors": "stop_moving",
+               "stop_motor": "motor_stop", "run_motor": "motor_at", "start_motor": "motor_start_at",
+               "sleep": "wait", "delay": "wait", "pause": "wait", "touch": "pressed", "is_pressed": "pressed",
+               "light": "reflection", "gyro": "angle", "ultrasonic": "distance", "reset_gyro": "reset_angle",
+               "show": "write", "print": "write", "log": "write", "display": "write", "text": "write",
+               "speak": "sound", "say": "sound", "play_tone": "beep", "tone": "beep", "play_sound": "sound",
+               "set_speed": "move_speed", "clear_display": "clear", "time": "timer"}
 CONSTANTS = {"true": "True", "false": "False", "none": "None"}
 
 # First match wins. Python words these the same way from version 3.10 on.
@@ -36,7 +47,9 @@ SYNTAX = [(re.compile(pattern), code) for pattern, code in (
 )]
 ROBOT = [(re.compile(pattern), code) for pattern, code in (
     (r"(?P<op>\w+) is not on the virtual brick", "Virtual"),
-    (r"from 1 to 0$", "ListItem"),
+    (r"The list has (?P<count>\d+) items", "ListItem"),
+    (r"not in the list", "NotInList"),
+    (r"Only numbers can be sorted", "SortText"),
     (r"Simulation step limit|Too many active stacks|Too many nested calls", "Endless"),
     (r"Too many inputs for (?P<name>\w+)|(?P<name2>\w+) needs \w+$|Check the (?P<name3>\w+) inputs|"
      r"Check the inputs for (?P<name4>\w+)|Use one duration, speed and turn|"
@@ -61,7 +74,7 @@ ROBOT = [(re.compile(pattern), code) for pattern, code in (
     (r"choose a sensor port", "Port"),
     (r"speed must be|nonzero speed|turn must be", "Speed"),
     (r"Choose a number from (?P<low>\S+) to (?P<high>\S+)", "Range"),
-    (r"at most 400 blocks|too large", "Long"),
+    (r"at most \d+ blocks|too large", "Long"),
     (r"different left and right", "Wheels"),
 )]
 
@@ -89,8 +102,11 @@ def syntax(error, text):
         return "Comment", {}
     if first.lower() in HEADERS and first not in HEADERS:
         return "KeywordCase", {"name": first, "right": first.lower()}
-    if re.match(r"else\s+if\b", line):
+    if re.match(r"else\s+(?:if\b|[^:\s])", line):
         return "ElseIf", {}
+    arrow = re.search(r"=>|=<|<>|=!", line)
+    if arrow:
+        return "Compare", {"name": arrow[0], "right": {"=>": ">=", "=<": "<="}.get(arrow[0], "!=")}
     if re.search(r"&&|\|\||!(?!=)", line):
         return "Symbols", {}
     if re.search(r"\bthen\b", line):
@@ -104,6 +120,8 @@ def syntax(error, text):
     for pattern, code in SYNTAX:
         if pattern.search(message):
             return code, {}
+    if re.match(r"elif\s*:", line):
+        return "Unfinished", {}
     if first in ("else", "elif"):
         return "ElseAlone", {"name": first}
     taken = re.match(r"(\w+)\s*=(?!=)", line)
@@ -126,7 +144,13 @@ def meant(error):
     code, params = error.code, dict(error.params)
     name, owner = params.get("name"), params.pop("owner", None)
     if code == "Method":
-        right = closest(name, METHODS)
+        right = OTHER_NAMES.get(name) or closest(name, METHODS)
+    elif code == "NoFunction" and "." in name:
+        module, word = name.split(".", 1)
+        right = closest(word, LIBRARIES[module])
+        right = right and f"{module}.{right}"
+    elif code == "Import":
+        right = closest(name, [m for m in MODULES if m != "studio"])
     elif code == "Unknown":
         if name.lower() in CONSTANTS:
             return "KeywordCase", {"name": name, "right": CONSTANTS[name.lower()]}
@@ -291,17 +315,27 @@ def find(request):
     try:
         program = locate(stacks_of(text, issues))
     except (ValueError, TypeError, RecursionError) as error:
-        line = re.match(r"Line (\d+)", str(error))
-        line = int(line[1]) if line else None
+        line = getattr(error, "line", None)
         return [entry(describe(error, None, statements.get(line)), str(error), line=line)]
     found = []
     for error, n in issues:
-        found.append(entry(describe(error, None, n), str(error), line=n.lineno))
+        # One mistake often makes later lines fail too. Name the first one only.
+        used = {x.id for x in ast.walk(n) if isinstance(x, ast.Name)}
+        if not (getattr(error, "code", None) in FOLLOWING and used & gone):
+            found.append(entry(describe(error, None, n), str(error), line=getattr(error, "line", n.lineno)))
         gone.update(x.id for x in ast.walk(n) if isinstance(x, ast.Name) and isinstance(x.ctx, ast.Store))
-        if isinstance(n, ast.FunctionDef):
+        if isinstance(n, (ast.FunctionDef, ast.ClassDef)):
             gone.add(n.name)
+        if isinstance(n, (ast.Import, ast.ImportFrom)):
+            gone.update(a.asname or a.name for a in n.names)
+    # A function that mixes kinds is refused at each return and call. Its first return is enough.
+    mixed = {p["params"]["name"]: p for p in reversed(in_order(found)) if p["code"] == "ReturnOne"}
+    found = [p for p in found if p["code"] not in ("ReturnOne", "ReturnMany")
+             or mixed.get(p["params"]["name"], p) is p]
     if not any(s["body"] for s in program) and found:
         return in_order(found)
+    if not found and program and all(s["op"] == "define" for s in program):
+        return [entry(("NeverCalled", {"name": program[0]["args"][0]}), "", line=program[0].line)]
     found += peel(program, validate, "python", statements, gone)
     robot = robot_problems(program, statements, gone)
     return in_order(found + [p for p in robot if p["code"] != "Empty" or not found])

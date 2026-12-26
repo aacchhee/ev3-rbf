@@ -8,7 +8,6 @@ from outcomes import SENSOR_LIMIT
 from robot import Robot
 
 from .language import render, validate
-from .loops import until_limits
 from .machine import SOUNDS, COLORS
 from .native import EV3_KEYS, NativeLesson
 
@@ -38,8 +37,6 @@ def record(program):
     wheels, speed, volume = "BC", 50, 100
     motor = dict.fromkeys("ABCD", 75)
     used = False
-    limits = until_limits(program)
-    ordered = []
 
     def lower(blocks, depth=0):
         lines = []
@@ -56,13 +53,8 @@ def record(program):
         nonlocal wheels, speed, volume, used
         lines = []
         op, a = block["op"], block["args"]
-        if op in ("repeat", "if", "if_else", "until"):
+        if op in ("repeat", "if", "if_else"):
             header = render(block).splitlines()[0]
-            if op == "until":
-                if limits[id(block)] <= 0:
-                    raise NeedsHost("A loop without a limit needs the classroom runtime")
-                ordered.append(limits[id(block)])
-                header = f"while not ({render(a[0])}):"
             lines.append(header)
             lines.extend(("    " + x, b) for x, b in lower(block["body"], depth + 1))
             if op == "if_else":
@@ -133,10 +125,6 @@ def record(program):
     source = "\n".join(line for line, _ in lines)
     # Only generated statements go to the existing validator. Never eval student code.
     tree = ast.parse(source)
-    # lower() emits headers in source order, including both arms of each if.
-    loops = sorted((n for n in ast.walk(tree) if isinstance(n, ast.While)), key=lambda n: n.lineno)
-    for loop, limit in zip(loops, ordered, strict=True):
-        loop.brick_limit = limit
     tree = ast.fix_missing_locations(Reports().visit(tree))
     out = Robot(wheels)
     try:

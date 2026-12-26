@@ -5,13 +5,9 @@ import json
 import re
 from hashlib import sha256
 
-from loop_timing import POLL_ADVICE
-
 from . import Lesson
-from .catalog import BLOCKS, GROUPS
-from .language import MAX_SOURCE_CHARS, from_python, node, to_python
-from .loops import polling_warnings
-from .machine import UntilLimitError
+from .catalog import BLOCKS, GROUPS, WRITTEN
+from .language import MAX_SOURCE_CHARS, from_python, node, python_only, to_python
 from .problems import find, locate, refused
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
@@ -54,12 +50,12 @@ def respond(request, brick=None):
     method = request["method"]
     lang = request.get("lang", "en")
     if method == "init":
-        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS, pollAdvice=POLL_ADVICE)
+        return dict(program=CHIME, blocks=BLOCKS, groups=GROUPS)
     if method == "problems":
         return {"problems": find(request)}
     if method == "check":
         if "program" in request:
-            return {"issue": None, "warnings": polling_warnings(lesson(request).program, lang)}
+            return {"issue": None, "problems": lesson(request) and []}
         # An empty lesson is where everyone starts, not a mistake.
         problems = [p for p in find(request) if p["code"] != "Empty"]
         try:
@@ -67,9 +63,9 @@ def respond(request, brick=None):
             if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("The editor accepts up to 40,000 characters")
             tree = ast.parse(text)
-            program = from_python(text)
+            from_python(text)
             hint = indentation_hint(tree, text)
-            return {"issue": None, "problems": problems, "warnings": polling_warnings(program, lang),
+            return {"issue": None, "problems": problems,
                     **({"indent": hint} if hint else {})}
         except (SyntaxError, ValueError, RecursionError, TypeError) as exc:
             syntax = isinstance(exc, SyntaxError)
@@ -90,16 +86,21 @@ def respond(request, brick=None):
     project = lesson(request)
     if method == "convert":
         previous = request.get("previous")
+        missing = python_only(project.program)
+        if missing and "source" in request:
+            # Blocks cannot show these steps, so the lesson stays in Python.
+            lines = {}
+            for b in missing:
+                lines.setdefault(WRITTEN.get(b["op"], b["op"]), getattr(b, "line", None))
+            return dict(program=[], source=request["source"],
+                        pythonOnly=[dict(name=name, line=line) for name, line in lines.items()])
         if previous:
             from_python(previous)
         return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
         try:
             project.program = locate(project.program)
-            return project.simulate(request.get("inputs"), request.get("seconds", 10), lang=lang)
-        except UntilLimitError as error:
-            return {"error": "untilFault", "limit": error.limit,
-                    **({"warnings": error.warnings} if error.warnings else {})}
+            return project.simulate(request.get("inputs"), request.get("seconds", 10))
         except (ValueError, TypeError, ArithmeticError) as error:
             if getattr(error, "block", None) is None:
                 raise
@@ -133,12 +134,9 @@ def respond(request, brick=None):
                     transfer(brick, "Lesson", image)
                 else:
                     _stream_sound(brick, image)
-        limits = robot._loop_limits()
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
-                    warnings=polling_warnings(project.program, lang),
                     mask=robot.motor_mask, tones=tones, running=running,
-                    untilLimit=next(iter(limits.values())) if len(set(limits.values())) == 1 else None,
-                    untilLimits=[dict(step=i, limit=n) for i, n in limits.items()])
+                    warnings=[], untilLimits=[])    # always empty, until the editor stops reading them
     raise ValueError("Unknown editor action")
 
 

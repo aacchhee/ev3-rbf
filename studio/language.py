@@ -10,6 +10,7 @@ from .comments import preserve
 from .reader import BUILTINS, VALUES, Located, Reader, node
 
 MAX_SOURCE_CHARS = 40000
+MAX_BLOCKS = 2000
 
 OPS = {"plus": "+", "minus": "-", "multiply": "*", "divide": "/", "mod": "%",
        "less": "<", "equal": "==", "greater": ">", "and": "and", "or": "or"}
@@ -17,13 +18,13 @@ HEAD = "from studio import classroom, ClassroomRobot\n\n\n@classroom\ndef lesson
 DEFAULT_INPUT = BLOCKS["call"]["args"]["arguments"]
 WORDS = {"print": "print({0})", "break": "break", "continue": "continue", "leave": "return",
          "return": "return {0}", "power": "({0} ** {1})", "least": "min({0}, {1})", "most": "max({0}, {1})",
-         "trunc": "int({0})", "choose": "({1} if {0} else {2})", "total": "sum({1})", "lowest": "min({1})",
+         "trunc": "int({0})", "choose": "({1} if {0} else {2})", "copies": "({0} * {1})", "total": "sum({1})", "lowest": "min({1})",
          "highest": "max({1})"}
 TAIL = '\n\n\nif __name__ == "__main__":\n    lesson.run()\n'
 
 
 def identifier(text):
-    if (not isinstance(text, str) or len(text) > 32 or not text.isidentifier()
+    if (not isinstance(text, str) or len(text) > 40 or not text.isidentifier()
             or keyword.iskeyword(text) or text in ("robot", "range", "_")):
         raise ValueError(f"Choose a Python name instead of {text!r}")
     return text
@@ -51,8 +52,8 @@ def validate(program):
     def check(block, kinds, depth):
         nonlocal count
         count += 1
-        if count > 400 or depth > 24:
-            raise ValueError("Use at most 400 blocks and 24 levels")
+        if count > MAX_BLOCKS or depth > 24:
+            raise ValueError(f"Use at most {MAX_BLOCKS} blocks and 24 levels")
         if not isinstance(block, dict) or block.get("op") not in STEPS:
             raise ValueError("Expected a supported block")
         op = block["op"]
@@ -90,8 +91,10 @@ def validate(program):
         for field in expected & {"body", "otherwise"}:
             if not isinstance(block[field], list):
                 raise ValueError("Expected a stack")
+            # A chain of elif is one level, however long it is.
+            chain = field == "otherwise" and len(block[field]) == 1
             for child in block[field]:
-                visit(child, {"action", "loop", "branch"}, depth + 1)
+                visit(child, {"action", "loop", "branch"}, depth + (not chain))
 
     if not isinstance(program, list) or not program:
         raise ValueError("Add an event and snap your blocks below it")
@@ -112,6 +115,9 @@ def render(b):
         return repr(b)
     op = b["op"]
     a = [render(v) for v in b["args"]]
+    if op == "minus" and b["args"][1] == 1 and isinstance(b["args"][0], dict) and b["args"][0]["op"] == "find":
+        value, items = b["args"][0]["args"]     # x.index(v) counts from 0, the step from 1
+        return f"{items}.index({render(value)})"
     if op in OPS:
         return f"({a[0]} {OPS[op]} {a[1]})"
     if op == "not":
@@ -132,7 +138,11 @@ def render(b):
     if op == "global":
         return "global " + ", ".join(b["names"])
     if op == "decimals":
-        return f"f'{{{a[0]}:.{a[1]}f}}'"
+        return f"f'{{{a[0]}:{b['args'][1]}}}'"
+    if op in ("find", "occurs"):
+        return f"({b['args'][1]}.index({a[0]}) + 1)" if op == "find" else f"{b['args'][1]}.count({a[0]})"
+    if op == "sort":
+        return f"{b['args'][0]}.sort({'reverse=True' if b['args'][1] else ''})"
     if op == "contains":
         return f"({a[0]} in {b['args'][1]})"
     if op == "define":

@@ -170,7 +170,7 @@ let browser, page, file;
   assert.equal(await page.textContent('#problems .count'),'1');
   assert.equal(await page.isVisible('#problems .row'),false);
   await page.click('#problems .bar');
-  assert.match(await page.textContent('#problems .row'),/Line 1.*has no os/);
+  assert.match(await page.textContent('#problems .row'),/Line 1.*The EV3 has no os/);
   await page.click('#problems .bar');
   await require('./type-python.cjs')(page,initial.replace('523','600'));
   await click('blocks');

@@ -4,14 +4,12 @@ import math
 import operator
 import random
 
-from outcomes import MOTION_LIMIT, loop_message
-
+from .catalog import NUMBERS, STEPS
 from .language import parameters, validate
-from .loops import CALCULATES, until_limits
+from .loops import CALCULATES, pace
 from .wording import TEXT_LIMIT, ascii_text, number_text
 
-BUTTONS = ("none", "left", "center", "right", "up", "down")
-COLORS = ("none", "black", "blue", "green", "yellow", "red", "white", "brown")
+BUTTONS, COLORS = NUMBERS["button"], NUMBERS["color"]
 COMPARE = {"<": operator.lt, ">": operator.gt, "=": operator.eq,
            "<=": operator.le, ">=": operator.ge}
 MATH = {"abs": abs, "floor": math.floor, "ceil": math.ceil, "sqrt": math.sqrt,
@@ -183,19 +181,10 @@ class Simulator:
         self.audio = None
 
 
-class UntilLimitError(ValueError):
-    """The repeat-until condition was still false after the final allowed round."""
-
-    def __init__(self, limit):
-        self.limit = limit
-        self.warnings = []
-        super().__init__(loop_message(limit))
-
-
 class Machine:
     def __init__(self, program, device, seed=None):
         self.program = validate(program)
-        self.limits = until_limits(self.program)
+        self.pace = pace(self.program)
         self.device, self.rng = device, random.Random(seed)
         self.variables, self.lists, self.zeros, self.levels = {}, {}, {}, {}
         self.motor_speed = dict.fromkeys("ABCD", 75)
@@ -289,15 +278,22 @@ class Machine:
         if op == "trunc":
             return math.trunc(number(a[0]))
         if op == "decimals":
-            return f"{number(a[0]) + 0:.{a[1]}f}"
+            return f"{number(a[0]) + 0:{a[1]}}"
+        if op == "copies":
+            return (text(a[0]) * max(0, integer(a[1], -1e9, 1e9)))[:TEXT_LIMIT] if isinstance(a[0], str) else (
+                number(a[0] * a[1]))
         if op in ("total", "lowest", "highest"):
             items = list(map(number, self.lists.get(a[0], [])))
             if not items and op != "total":
-                raise ValueError("Choose a number from 1 to 0")
+                raise ValueError("The list has 0 items")
             return number(sum(items)) if op == "total" else (min if op == "lowest" else max)(items)
-        if op == "contains":
-            return any(isinstance(x, str) == isinstance(a[0], str) and x == (
-                text(a[0]) if isinstance(x, str) else a[0]) for x in self.lists.get(a[1], []))
+        if op in ("contains", "find", "occurs"):
+            wanted = text(a[0]) if isinstance(a[0], str) else a[0]
+            items = [text(x) if isinstance(x, str) else x for x in self.lists.get(a[1], [])]
+            if op == "find" and wanted not in items:
+                raise ValueError("This value is not in the list")
+            return wanted in items if op == "contains" else items.count(wanted) if op == "occurs" else (
+                items.index(wanted) + 1)
         if op == "round":
             return math.floor(number(a[0]) + .5)
         if op == "math":
@@ -312,7 +308,7 @@ class Machine:
         if op in ("size", "items", "item"):
             items = self.lists.get(a[-1], [])
             if op == "item":
-                return items[integer(a[0], 1, len(items)) - 1]
+                return items[self.position(a[0], len(items)) - 1]
             return len(items) if op == "size" else spelled(items)
         if op == "timer":
             return round(self.device.now - self.timer, 6)
@@ -364,6 +360,14 @@ class Machine:
         if op in TESTS:
             return self.value(self.tests[id(b)], env)
         return self.value(args[0], env)
+
+    @staticmethod
+    def position(value, size, extra=0):
+        """The number of an item, counted from 1."""
+        value = integer(value, -1e9, 1e9)
+        if not 1 <= value <= size + extra:
+            raise ValueError(f"The list has {size} items")
+        return value
 
     def motion(self, op, a):
         d = self.device
@@ -438,7 +442,6 @@ class Machine:
         return duration or 0
 
     def effect(self, op, a, env):
-        from .catalog import STEPS
         d = self.device
         if STEPS[op]["group"] in ("Motors", "Movement"):
             return self.motion(op, a)
@@ -448,6 +451,11 @@ class Machine:
             if op == "change" and type(dst.get(name, 0)) in (int, float):
                 val = number(dst.get(name, 0) + number(val))
             dst[name] = val
+        elif op == "sort":
+            items = self.lists.setdefault(a[0], [])
+            for x in items:
+                number(x)
+            items.sort(reverse=a[1])
         elif op in ("append", "delete", "delete_all", "insert", "replace"):
             name = a[1] if op == "replace" else a[-1]
             items = self.lists.setdefault(name, [])
@@ -456,13 +464,13 @@ class Machine:
             if op == "append":
                 items.append(a[0])
             elif op == "insert":
-                items.insert(integer(a[1], 1, len(items) + 1) - 1, a[0])
+                items.insert(self.position(a[1], len(items), 1) - 1, a[0])
             elif op == "delete_all":
                 items.clear()
             elif op == "delete":
-                items.pop(integer(a[0], 1, len(items)) - 1)
+                items.pop(self.position(a[0], len(items)) - 1)
             else:
-                items[integer(a[0], 1, len(items)) - 1] = a[2]
+                items[self.position(a[0], len(items)) - 1] = a[2]
             if len(items) > 1000:
                 raise ValueError("List is full")
         elif op == "wait":
@@ -520,7 +528,7 @@ class Machine:
 
     def execute(self, body, env, depth):
         """Run a body. Return "break", "continue", (return, value) or None at its end."""
-        if depth > 24:
+        if depth > 100:
             raise ValueError("Too many nested calls")
         for b in body:
             op, self.at = b["op"], b
@@ -546,21 +554,11 @@ class Machine:
                     return end
             elif op in ("repeat", "forever", "until"):
                 count = integer(a[0], -1e9, 100000) if op == "repeat" else None
-                if op == "until":
-                    limit = self.limits[id(b)]
-                    if limit > 0 and self.device.running:
-                        limit = MOTION_LIMIT
-                    remaining = limit
                 while count is None or count > 0:
                     self.at = b
                     if op == "until":
-                        # The VM still tests the condition after the last permitted iteration.
                         if (yield from self.evaluate(b["args"][0], env, depth)):
                             break
-                        if limit > 0:
-                            if remaining == 0:
-                                raise UntilLimitError(limit)
-                            remaining -= 1
                     started = self.device.now
                     end = yield from self.execute(b["body"], env, depth + 1)
                     if end == "break":
@@ -569,9 +567,10 @@ class Machine:
                         return end
                     if count is not None:
                         count -= 1
-                    # Keep a scheduler tick for tight loops, without adding it to timed waits.
-                    quick = op == "repeat" or op == "until" and (limit == CALCULATES or self.device.now != started)
-                    yield 0 if quick else .02
+                    # A loop that watches the robot leaves time in every round, as on the EV3.
+                    spent = self.device.now - started
+                    quick = op == "repeat" or self.pace[id(b)] == CALCULATES
+                    yield 0 if quick else max(0, .02 - spent) if op == "until" or not spent else 0
             elif op == "call":
                 yield from self.function(a, depth)
             elif op in ("broadcast", "broadcast_wait"):
@@ -628,8 +627,10 @@ class Machine:
                     self.current = task
                     while task in self.tasks and due <= device.now + 1e-8:
                         self.operations += 1
-                        if self.operations > 200000:
-                            raise ValueError("Simulation step limit reached")
+                        if self.operations > 1_000_000:
+                            error = ValueError("Simulation step limit reached")
+                            error.block = self.at
+                            raise error
                         try:
                             due = device.now + next(gen)
                         except (ValueError, TypeError, ArithmeticError) as error:
