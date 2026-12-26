@@ -2,5 +2,6 @@
 CA*.txt -text
 *.md text eol=lf
 *.json text eol=lf
+*.ldr text eol=lf
 *.py text eol=lf
 *.cjs text eol=lf
