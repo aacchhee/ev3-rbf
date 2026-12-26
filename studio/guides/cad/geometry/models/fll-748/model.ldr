@@ -1,0 +1,190 @@
+0 Laboratory · 748
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors (challenge by FLLCasts) - https://www.fllcasts.com/materials/748-laboratory-a-lego-mindstorms-ev3-experiment-robot
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Lay out seven crossbars with holes up. From the motor end leave centre distances of 4, 6, 2, 2, 4 and 5 modules. The long right ends carry the valve.
+1 15 -40 0 -200 0 0 1 0 1 0 -1 0 0 32278.dat
+1 15 -40 0 -120 0 0 1 0 1 0 -1 0 0 32278.dat
+1 15 -40 0 0 0 0 1 0 1 0 -1 0 0 32278.dat
+1 15 -40 0 40 0 0 1 0 1 0 -1 0 0 32278.dat
+1 71 80 0 80 0 0 1 0 1 0 -1 0 0 41239.dat
+1 71 80 0 160 0 0 1 0 1 0 -1 0 0 41239.dat
+1 71 0 0 260 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // On the first four beams put upright pins in holes 7 and 15 from the EV3 side. The pins make two parallel rows.
+1 0 -60 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Fit two white 15L rails onto those rows. Use holes 3, 7, 13 and 15 from the motor end.
+1 15 -60 -20 -100 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 100 -20 -100 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Start the bed on the third crossbar. Add three pins per crossbar, one on the centreline and one two modules to either side. Centre the bed on holes 8, 10 and 12 on bars 3 and 4. Use 1, 3 and 5 on bars 5 and 6.
+1 0 -40 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -10 260 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 0 -10 260 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -10 0 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -10 260 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Press the three white bed rails down from above. One hole overhangs the last crossbar on each rail.
+1 15 -40 -20 140 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 0 -20 140 1 0 0 0 1 0 0 0 1 32278.dat
+1 15 40 -20 140 1 0 0 0 1 0 0 0 1 32278.dat
+0 STEP
+0 // Stand one 5 × 7 frame over each of the first two crossbars, holes 9 and 11. Place each frame centre one module toward the valve. Leave the gap clear for the motor casing.
+1 0 -20 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -10 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 20 -60 -200 0 0 1 1 0 0 0 1 0 64179.dat
+1 71 20 -60 -120 0 0 1 1 0 0 0 1 0 64179.dat
+0 STEP
+0 // Repeat those four positions on the top edges. Keep all four pins vertical before adding the motor.
+1 0 -20 -110 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -20 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -110 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 20 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Seat the motor with the hub high and the fork facing the bed. Match the outside holes of both socket rows. Keep the motor lead clear of the paddle.
+1 15 0 -320 -100 1 0 0 0 0 -1 0 1 0 95658.dat
+0 STEP
+0 // Seat the short ends of the blue pins in the two horizontal holes on each hub face. Slide a red 3L spacer over each pair. The central cross remains visible.
+1 1 -40 -320 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -40 -320 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -320 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 -320 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 -40 -320 -100 0 1 0 -1 0 0 0 0 1 32523.dat
+1 4 40 -320 -100 0 1 0 -1 0 0 0 0 1 32523.dat
+0 STEP
+0 // Set a 5 × 7 frame flat as the paddle. Insert two black pins outwards per long edge, one module in from each end. Keep the opening clear for the sensor.
+1 71 0 -320 100 1 0 0 0 1 0 0 0 1 64179.dat
+1 0 -50 -320 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -320 140 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -320 60 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -320 140 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Attach each white arm from outside. Holes 1 and 3 catch the blue pins. Holes 10 and 14 catch the paddle pins. Keep both arms level.
+1 15 -60 -320 20 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 60 -320 20 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Centre an 8L axle in hole 2 through the hub. Add a yellow half bush on each side. Leave the paddle unloaded.
+1 0 0 -320 -100 1 0 0 0 1 0 0 0 1 3707.dat
+1 14 -75 -320 -100 0 0 1 0 1 0 -1 0 0 32123a.dat
+1 14 75 -320 -100 0 0 1 0 1 0 -1 0 0 32123a.dat
+0 STEP
+0 // In hole 7 of each outer white rail put the round end down. Press a grey block onto each blue cross. Point both free holes toward the motor.
+1 1 -40 -30 120 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 -30 120 0 1 0 -1 0 0 0 0 1 43093.dat
+1 72 -40 -40 100 0 0 -1 1 0 0 0 -1 0 42003.dat
+1 72 40 -40 100 0 0 -1 1 0 0 0 -1 0 42003.dat
+0 STEP
+0 // Fit the two grey angles inside the blocks. Pin the elbow and adjacent foot hole on each side. Leave one module between the upright legs.
+1 0 -30 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -40 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -40 100 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -20 -120 80 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 20 -120 80 0 1 0 0 0 1 1 0 0 32526.dat
+0 STEP
+0 // Lower the touch sensor between the angles, red button up. Put the 3L axle through the second hole from the top and the blue pin through the third.
+1 15 0 -100 80 1 0 0 0 0 1 0 -1 0 95648.dat
+1 71 0 -100 80 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -80 80 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Fit the two valve bearers across bars 5 and 6. Use holes 2 and 6 from their outer ends. Leave the three inner holes of each bearer clear.
+1 0 100 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 180 -10 80 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 180 -10 160 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 100 -20 120 1 0 0 0 1 0 0 0 1 32316.dat
+1 71 180 -20 120 1 0 0 0 1 0 0 0 1 32316.dat
+0 STEP
+0 // Pin the fixed 7L jaw through holes 1 and 5 on the motor side. Leave the third pin in the inner bearer for the lever pivot.
+1 0 100 -30 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 180 -30 100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 100 -30 140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 160 -40 100 0 0 1 0 1 0 -1 0 0 32524.dat
+0 STEP
+0 // Set the 9L lever on the free pin. Lock the red grip under its outer tip with the red collar on top. Keep the slot open and the balloon empty.
+1 71 180 -40 140 0 0 1 0 1 0 -1 0 0 40490.dat
+1 4 260 -20 140 1 0 0 0 1 0 0 0 1 32523.dat
+1 4 260 -40 140 0 -1 0 1 0 0 0 0 1 32054.dat
+0 STEP
+0 // Stand the last two 5 × 7 frames on the outer white rails. Use holes 11 and 13 from the motor. Put the taller edges upright.
+1 0 -40 -30 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -40 -30 240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -30 200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 40 -30 240 0 -1 0 1 0 0 0 0 1 2780.dat
+1 71 -40 -100 220 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 40 -100 220 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Inside the outer edges mount two white 15L uprights. Use holes 2 and 4 from the lower end of each upright. Keep a one-module gap between them.
+1 0 -30 -120 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -160 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -120 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -160 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -20 -240 260 0 1 0 0 0 1 1 0 0 32278.dat
+1 15 20 -240 260 0 1 0 0 0 1 1 0 0 32278.dat
+0 STEP
+0 // On each 7L splice use holes 2, 4, 5 and 7 from below. Attach the bottom pair to the white post. Point both upper pins inwards.
+1 0 -30 -340 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -380 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -400 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -440 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -340 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -380 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -400 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -440 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -40 -380 260 0 1 0 0 0 1 1 0 0 32524.dat
+1 71 40 -380 260 0 1 0 0 0 1 1 0 0 32524.dat
+0 STEP
+0 // Continue both uprights with grey 11L beams. Press holes 1 and 3 onto the exposed pins. Check the top ends are level.
+1 71 -20 -500 260 0 1 0 0 0 1 1 0 0 32525.dat
+1 71 20 -500 260 0 1 0 0 0 1 1 0 0 32525.dat
+0 STEP
+0 // Attach two white elbows outside the tower at holes 3 and 5 from the top. Point their long arms toward the motor. Keep the two brackets at the same height.
+1 0 -30 -560 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -520 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -560 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -520 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 15 -40 -560 180 0 -1 0 1 0 0 0 0 1 32526.dat
+1 15 40 -560 180 0 -1 0 1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Build the head separately with both eyes down. Put a 3L axle through both elbows and the sensor cross. Add a blue pin one hole above. Point the long arms toward the tower.
+1 15 0 -560 160 1 0 0 0 0 -1 0 1 0 95652.dat
+1 15 -20 -560 240 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 15 20 -560 240 0 -1 0 -1 0 0 0 0 -1 32526.dat
+1 71 0 -560 160 1 0 0 0 1 0 0 0 1 4519.dat
+1 1 0 -580 160 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide the head between the outer arms. Insert two pins per side through holes 1 and 3 from the free tips of the outside brackets. Sight down through the paddle window.
+1 0 -30 -560 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -560 220 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -560 180 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -560 220 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // On bars 1 and 4 fit upright pins in holes 2 and 4 from the EV3 end. Keep the space beside the motor sockets clear.
+1 0 -160 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -160 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 -10 -200 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -120 -10 40 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Lower the EV3 onto the pins with the display up and A–D toward the tower. Check the valve remains accessible. Leave the balloon empty and the EV3 off.
+1 15 -180 -100 -80 1 0 0 0 1 0 0 0 1 95646.dat
