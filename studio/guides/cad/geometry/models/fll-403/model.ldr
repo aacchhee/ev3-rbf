@@ -1,0 +1,118 @@
+0 Twin Deck · Boomer 403 · workshop variant
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors · concept credit FLLCasts - https://www.fllcasts.com/materials/403-boomer-car-with-two-driving-large-motors-built-with-lego-mindstorms-ev3
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Lay the two large motors parallel, eight holes apart at the centres. Aim the sockets towards the nose.
+1 15 -80 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 15 80 0 0 -1 0 0 0 1 0 0 0 -1 95658.dat
+0 STEP
+0 // Slide a separate 7L axle through each hub, flush on the inside. Add a full bush against each outer face.
+1 71 -120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 120 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -120 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 120 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Seat the tyres on their rims. Face both recesses out and fit the outer bushes. Keep the centre gap free of any shaft.
+1 71 -150 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -150 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 150 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 150 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+1 71 -180 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Insert two black pins in each inner tab, leaving its centre hole free. Keep both cables above the gearboxes.
+1 0 -70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 70 -60 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press a 5×7 frame onto each pair. Use holes 5 and 7 of the lower edge, counted from the rear. The rectangles resist folding.
+1 71 -60 -100 20 0 1 0 1 0 0 0 0 -1 64179.dat
+1 71 60 -100 20 0 1 0 1 0 0 0 0 -1 64179.dat
+0 STEP
+0 // Insert the four top pins directly above the lower ones, towards the rails. Check a four-module gap between the left and right rail centres.
+1 0 -50 -140 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -140 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -140 80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Seat the two white 15L rails on holes 1 and 3 counted from the rear. Their free ends extend towards the front.
+1 15 -40 -140 180 0 1 0 -1 0 0 0 0 1 32278.dat
+1 15 40 -140 180 0 1 0 -1 0 0 0 0 1 32278.dat
+0 STEP
+0 // Pin four grey blocks inside the rails at holes 5 and 15. Turn the crosses upright, one hole beyond each pin towards the nearest end.
+1 0 -30 -140 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 -140 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -140 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -140 320 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -20 -140 100 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -20 -140 340 0 0 1 -1 0 0 0 -1 0 6536.dat
+1 71 20 -140 100 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 20 -140 340 0 0 1 -1 0 0 0 -1 0 6536.dat
+0 STEP
+0 // Press the blue cross ends down. Check twelve modules between front and rear pairs. Leave the round ends exposed.
+1 1 -20 -150 100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -20 -150 340 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 20 -150 100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 20 -150 340 0 -1 0 1 0 0 0 0 1 43093.dat
+0 STEP
+0 // Overlap each rail with a grey 9L beam outside. Join holes 1 and 3 of each extension before fitting the nose.
+1 0 -50 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -50 -140 300 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -140 260 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -140 300 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -60 -140 340 0 1 0 -1 0 0 0 0 1 40490.dat
+1 71 60 -140 340 0 1 0 -1 0 0 0 0 1 40490.dat
+0 STEP
+0 // Prepare the medium motor separately. Point its shaft down and its mounting feet back towards the brick.
+1 15 0 -70 440 -1 0 0 0 0 -1 0 -1 0 99455.dat
+0 STEP
+0 // Fit a red L to each foot, short arm back. Pin hole 2 from the lower tip near the output.
+1 0 -30 -100 400 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 -100 400 1 0 0 0 1 0 0 0 1 2780.dat
+1 4 -40 -80 400 0 1 0 0 0 -1 -1 0 0 32140.dat
+1 4 40 -80 400 0 1 0 0 0 -1 -1 0 0 32140.dat
+0 STEP
+0 // Pin each short arm at hole 7. Push a long pin from each side through extension hole 8, the post and the motor foot. Check the cable exits upwards.
+1 0 -50 -140 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 50 -140 380 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -40 -140 400 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -140 400 -1 0 0 0 1 0 0 0 -1 6558.dat
+0 STEP
+0 // Line up the three black blocks. The round bores face the wheels and the cross bores stand upright.
+1 0 -40 0 460 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 0 0 460 0 0 1 1 0 0 0 1 0 32184.dat
+1 0 40 0 460 0 0 1 1 0 0 0 1 0 32184.dat
+0 STEP
+0 // Press five blue axle pins upwards through the two 5L ties into the crosses. Leave the rear centre hole for steering.
+1 1 -40 10 440 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 -40 10 480 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 0 10 480 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 10 440 0 1 0 -1 0 0 0 0 1 43093.dat
+1 1 40 10 480 0 1 0 -1 0 0 0 0 1 43093.dat
+1 71 0 20 440 0 0 1 0 1 0 -1 0 0 32316.dat
+1 71 0 20 480 0 0 1 0 1 0 -1 0 0 32316.dat
+0 STEP
+0 // Pass the vertical 7L axle through the empty hole and the central cross. Fit the spacers shown, then insert the top into the output. Centre the crosshead.
+1 71 0 -20 440 0 -1 0 1 0 0 0 0 1 44294.dat
+1 71 0 -60 440 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -40 440 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 -20 440 1 0 0 0 0 -1 0 1 0 3713.dat
+1 71 0 40 440 1 0 0 0 0 -1 0 1 0 3713.dat
+0 STEP
+0 // Run the 12L axle through all three round holes. Add a full bush outside each bearing. Check that the axle can rotate.
+1 0 0 0 460 1 0 0 0 1 0 0 0 1 3708.dat
+1 71 -60 0 460 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 60 0 460 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Fit both front tyres and rims, recesses out. Use a yellow half bush outside each rim sleeve. Allow slight end play. Both wheels turn together on this axle.
+1 71 -90 0 460 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -90 0 460 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 90 0 460 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 90 0 460 0 0 1 0 1 0 -1 0 0 41897.dat
+1 14 -115 0 460 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 14 115 0 460 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Route the leads above the frame. Lower the EV3 onto all four pins with the display clear. Leave slack at every plug.
+1 15 0 -240 220 1 0 0 0 1 0 0 0 1 95646.dat
