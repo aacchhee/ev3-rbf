@@ -105,7 +105,7 @@ DEMOS = {
     "wytch3": Demo(el.wytch3, EV3L, "Twirl on the beacon key", ir((9,))),
     "seesaw": Demo(el.seesaw, EV3L, "Alternate two riders", buttons=(2,)),
     "porter": Demo(el.porter, EV3L, "Step or steer the empty barrow", ir((5,))),
-    "im-possible-too": Demo(el.im_possible_too, EV3L, "One quarter turn of the motor", buttons=(2,)),
+    "im-possible-too": Demo(el.im_possible_too, EV3L, "One step with each foot", buttons=(2,)),
     "roost3r": Demo(el.roost3r, EV3L, "Advance the linkage on proximity", ir((20,))),
     "east3r-bunny": Demo(el.east3r_bunny, EV3L, "Twitch and flex on Enter", buttons=(2,)),
     "driving-base": Demo(core.driving_base, "45544", "Drive 20 cm, turn left, drive 10 cm"),
