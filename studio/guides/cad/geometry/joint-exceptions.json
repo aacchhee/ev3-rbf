@@ -250,5 +250,119 @@
     "finding": "solid-plastic",
     "placements": [820, 821],
     "reason": "PDF pp. 120–124. The 3705 connector passes 19.5 LDU along Z through the round eye of 15100 at (2, -220, 140). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [53, 54],
+    "reason": "PDF pp. 11. The 43093 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (60, -40, -170). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [56, 57],
+    "reason": "PDF pp. 11. The 43093 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (-60, -40, -170). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [75, 76],
+    "reason": "PDF pp. 13-14. The 2780 pin passes 20 LDU along Z through the round eye of 15100 at (0, -60, 150). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [125, 126],
+    "reason": "PDF pp. 19. The 43093 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (60, -40, 170). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [128, 129],
+    "reason": "PDF pp. 19. The 43093 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (-60, -40, 170). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [141, 140],
+    "reason": "PDF pp. 21-22. The 32073 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (180, -100, -100). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [146, 296],
+    "reason": "PDF pp. 21, 27-29. The 2780 pin passes 20 LDU along X through the round eye of 15100 at (280, -100, -120). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [158, 157],
+    "reason": "PDF pp. 21-22. The 32073 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (-180, -100, -100). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [163, 320],
+    "reason": "PDF pp. 21, 27-29. The 2780 pin passes 20 LDU along X through the round eye of 15100 at (-280, -100, -120). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [246, 245],
+    "reason": "PDF pp. 21, 26. The 32073 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (180, -100, 100). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [251, 298],
+    "reason": "PDF pp. 21, 27-29. The 2780 pin passes 20 LDU along X through the round eye of 15100 at (280, -100, 120). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [263, 262],
+    "reason": "PDF pp. 21, 26. The 32073 axle end seats 19.5 LDU along Z in the open 32054 stop bush at (-180, -100, 100). The pin core test extends through its axle socket."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [268, 322],
+    "reason": "PDF pp. 21, 27-29. The 2780 pin passes 20 LDU along X through the round eye of 15100 at (-280, -100, 120). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [479, 477],
+    "reason": "PDF pp. 51. The 32556a pin passes 20 LDU along X through the round eye of 15100 at (-80, -200, -210). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [480, 477],
+    "reason": "PDF pp. 51. The 32556a pin passes 20 LDU along X through the round eye of 15100 at (-120, -200, -210). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [488, 489],
+    "reason": "PDF pp. 51. The 3673 pin passes 20 LDU along X through the round eye of 22961 at (-100, -210, -250). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [490, 489],
+    "reason": "PDF pp. 51. The 3673 pin passes 20 LDU along X through the round eye of 22961 at (-80, -210, -250). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [514, 520],
+    "reason": "PDF pp. 54-55. The 4274 pin passes 20 LDU along Y through the round eye of 15100 at (-80, -140, -72). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "jander-pattern-board-scanner/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [518, 522],
+    "reason": "PDF pp. 54-55. The 4274 pin passes 20 LDU along Y through the round eye of 15100 at (-120, -140, -72). Only the extended stem axis crosses the inserted pin."
   }
 ]
