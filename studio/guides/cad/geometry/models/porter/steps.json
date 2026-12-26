@@ -75,15 +75,48 @@
     ],
     "placements": [
       20,
+      223
+    ],
+    "text": [
+      "Insert the blue axle pin in the centre of the red hub. Put the black drive pin in the adjacent hole towards the rear.",
+      "Sett den blå akselpinnen i midten av det røde navet. Sett den svarte drivpinnen i nabohullet mot baksiden.",
+      "Вставьте синий штифт с полуосью в центр красной ступицы. Вставьте чёрный приводной штифт в соседнее отверстие со стороны задней части робота.",
+      "Stecke den blauen Achsstift in die Mitte der roten Nabe. Setze den schwarzen Antriebsstift in das direkt dahinterliegende Loch ein."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      1.0,
+      -0.2,
+      0.48
+    ],
+    "placements": [
       21,
-      22,
+      22
+    ],
+    "text": [
+      "Fit the three-hole crank over both pins. Put the grey pivot pin in the free hole.",
+      "Tre sveiven med tre hull på begge pinnene. Sett den grå leddpinnen i det ledige hullet.",
+      "Наденьте кривошип с тремя отверстиями на оба штифта. Вставьте серый шарнирный штифт в свободное отверстие.",
+      "Stecke die Kurbel mit drei Löchern auf beide Stifte. Setze den grauen Gelenkstift in das freie Loch ein."
+    ]
+  },
+  {
+    "page": 7,
+    "eye": [
+      1.0,
+      -0.2,
+      0.48
+    ],
+    "placements": [
       23
     ],
     "text": [
-      "Fit the short crank to the orange hub. Pin the first connecting rod to its free end.",
-      "Fest den korte sveiven til det oransje navet. Fest den første veivstangen med en pinne i den frie enden av sveiven.",
-      "Установите короткий кривошип на оранжевую ступицу. Штифтом закрепите первый шатун на свободном конце кривошипа.",
-      "Setze die kurze Kurbel auf die orangefarbene Nabe. Befestige die erste Schubstange mit einem Stift am freien Ende der Kurbel."
+      "Attach the nine-hole connecting rod to the grey pivot.",
+      "Fest veivstangen med ni hull til den grå leddpinnen.",
+      "Закрепите шатун с девятью отверстиями на сером шарнирном штифте.",
+      "Befestige die Schubstange mit neun Löchern am grauen Gelenkstift."
     ]
   },
   {
@@ -213,7 +246,7 @@
       "Соедините две изогнутые балки по диагонали. Скрытое место их перекрытия показано предположительно.",
       "Verbinde die beiden gebogenen Balken diagonal. Die verdeckte Überlappung ist geschätzt."
     ],
-    "first": 10
+    "first": 12
   },
   {
     "page": 5,
@@ -243,15 +276,48 @@
     ],
     "placements": [
       60,
+      224
+    ],
+    "text": [
+      "Turn the walker. Insert the blue axle pin in the other red hub. Fit the black drive pin towards the handles, opposite the first one.",
+      "Snu gangroboten. Sett den blå akselpinnen i det andre røde navet. Sett den svarte drivpinnen på siden mot håndtakene, rett overfor den første drivpinnen.",
+      "Разверните шагающего робота. Вставьте синий штифт с полуосью во вторую красную ступицу. Установите чёрный приводной штифт со стороны ручек, в положении, противоположном первому приводному штифту.",
+      "Drehe den Laufroboter um. Stecke den blauen Achsstift in die andere rote Nabe. Setze den schwarzen Antriebsstift auf der Seite der Griffe ein, dem ersten Antriebsstift genau gegenüber."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      -1.0,
+      -0.23,
+      -0.4
+    ],
+    "placements": [
       61,
-      62,
+      62
+    ],
+    "text": [
+      "Press the second crank onto both pins. Insert the grey pivot at its free end.",
+      "Trykk den andre sveiven på begge pinnene. Sett den grå leddpinnen i den frie enden.",
+      "Наденьте второй кривошип на оба штифта. Вставьте серый шарнирный штифт в его свободный конец.",
+      "Drücke die zweite Kurbel auf beide Stifte. Setze den grauen Gelenkstift am freien Ende ein."
+    ]
+  },
+  {
+    "page": 5,
+    "eye": [
+      -1.0,
+      -0.23,
+      -0.4
+    ],
+    "placements": [
       63
     ],
     "text": [
-      "Turn the walker. Set the opposite crank half a turn away and add its rod.",
-      "Snu gangroboten. Sett sveiven på motsatt side en halv omdreining forskjøvet fra den første og fest veivstangen.",
-      "Разверните шагающего робота. Установите противоположный кривошип со сдвигом на пол-оборота относительно первого и присоедините его шатун.",
-      "Drehe den Laufroboter um. Montiere die gegenüberliegende Kurbel um eine halbe Umdrehung zur ersten versetzt und bringe ihre Schubstange an."
+      "Fit the second connecting rod to the grey pivot. Keep the two cranks half a turn apart.",
+      "Fest den andre veivstangen til den grå leddpinnen. Pass på at sveivene er forskjøvet en halv omdreining i forhold til hverandre.",
+      "Закрепите второй шатун на сером шарнирном штифте. Убедитесь, что кривошипы смещены друг относительно друга на пол-оборота.",
+      "Befestige die zweite Schubstange am grauen Gelenkstift. Achte darauf, dass die beiden Kurbeln um eine halbe Umdrehung gegeneinander versetzt sind."
     ]
   },
   {
@@ -367,7 +433,7 @@
       "Соберите голову с инфракрасным датчиком так, чтобы глаза смотрели вперёд. Расположите датчик посередине оси.",
       "Baue den Kopf mit dem Infrarotsensor so, dass die Augen nach vorn zeigen. Richte den Sensor mittig auf seiner Achse aus."
     ],
-    "first": 17
+    "first": 21
   },
   {
     "page": 8,
@@ -409,7 +475,7 @@
       "Подготовьте вторую диагональную распорку. Повторите перекрытие первой распорки зеркально.",
       "Bereite die zweite Diagonalstrebe vor. Übernimm die Überlappung der ersten Strebe spiegelverkehrt."
     ],
-    "first": 19
+    "first": 23
   },
   {
     "page": 8,
@@ -454,7 +520,7 @@
       "Начните собирать тележку отдельно. Вставьте по четыре штифта с каждой стороны блока EV3.",
       "Beginne mit dem separaten Bau des Wagens. Stecke auf jeder Seite des EV3-Steins vier Stifte ein."
     ],
-    "first": 21
+    "first": 25
   },
   {
     "page": 9,
@@ -481,7 +547,7 @@
       "Закрепите первую изогнутую продольную балку. Соберите нижнюю стяжку из серых муфт и красных соединителей.",
       "Befestige die erste gebogene Schiene. Baue die untere Querverbindung mit grauen Hülsen und roten Verbindern."
     ],
-    "first": 22
+    "first": 26
   },
   {
     "page": 10,
@@ -499,7 +565,7 @@
       "Замкните стяжку второй изогнутой продольной балкой.",
       "Schließe die Querverbindung mit der anderen gebogenen Schiene."
     ],
-    "first": 21
+    "first": 25
   },
   {
     "page": 10,
@@ -523,7 +589,7 @@
       "Установите сверху поперёк тележки три отдельные оси. Поверните красные концы вниз.",
       "Setze oben drei einzelne Achsen quer ein. Drehe die roten Enden nach unten."
     ],
-    "first": 21
+    "first": 25
   },
   {
     "page": 10,
@@ -544,7 +610,7 @@
       "Переверните тележку. Вставьте четыре штифта в отверстия под пронумерованными входами.",
       "Drehe den Wagen um. Stecke vier Stifte in die Löcher unter den nummerierten Eingängen."
     ],
-    "first": 21
+    "first": 25
   },
   {
     "page": 11,
@@ -568,7 +634,7 @@
       "Установите шесть опорных штифтов в первую балку с 13 отверстиями. Поверните внутреннюю пару поперёк остальных.",
       "Bestücke den ersten Balken mit 13 Löchern mit sechs Lagerstiften. Drehe das innere Paar quer zu den übrigen."
     ],
-    "first": 26
+    "first": 30
   },
   {
     "page": 11,
@@ -589,7 +655,7 @@
       "Проденьте каждую ось с упором через её опоры, поместив между ними красную втулку.",
       "Führe jede Achse mit Anschlag durch ihre Lager. Setze dazwischen jeweils eine rote Buchse."
     ],
-    "first": 26
+    "first": 30
   },
   {
     "page": 11,
@@ -609,7 +675,7 @@
       "Закройте узел второй балкой. Вставьте два чёрных штифта в направлении мотора.",
       "Schließe die Baugruppe mit dem zweiten Balken. Setze zwei schwarze Stifte so ein, dass sie zum Motor zeigen."
     ],
-    "first": 26
+    "first": 30
   },
   {
     "page": 12,
@@ -633,7 +699,7 @@
       "Направьте крепёжные проушины в сторону от блока EV3. Установите штифты с полуосью и вертикальные красные блоки.",
       "Richte die Befestigungsösen vom EV3-Stein weg aus. Bringe die Achsstifte und die aufrechten roten Blöcke an."
     ],
-    "first": 29
+    "first": 33
   },
   {
     "page": 12,
@@ -657,10 +723,10 @@
       "Установите мотор за колёсной балкой. Проденьте чёрную ось через нижние звенья.",
       "Montiere den Motor hinter dem Radträger. Schiebe die schwarze Achse durch die unteren Laschen."
     ],
-    "first": 26
+    "first": 30
   },
   {
-    "page": 12,
+    "page": 13,
     "eye": [
       -0.76,
       0.7,
@@ -671,12 +737,30 @@
       167
     ],
     "text": [
-      "Fit the motor and wheel beam under the brick. Insert the drive axle and red sleeve.",
-      "Fest motoren og hjulbjelken under EV3-klossen. Sett inn drivakselen og den røde hylsen.",
-      "Закрепите мотор и колёсную балку под блоком EV3. Вставьте ведущую ось и красную муфту.",
-      "Befestige Motor und Radträger unter dem EV3-Stein. Setze die Antriebsachse und die rote Hülse ein."
+      "Fit the motor and wheel beam under the brick. Insert the black 4L axle and slide the red joiner over its end.",
+      "Fest motoren og hjulbjelken under EV3-klossen. Sett inn den svarte 4L-akselen og tre det røde koblingsstykket på enden.",
+      "Закрепите мотор и колёсную балку под блоком EV3. Вставьте чёрную ось 4L и наденьте на её конец красный соединитель.",
+      "Befestige Motor und Radträger unter dem EV3-Stein. Setze die schwarze 4L-Achse ein und schiebe den roten Verbinder auf ihr Ende."
     ],
-    "first": 21
+    "first": 25
+  },
+  {
+    "page": 13,
+    "eye": [
+      0.86,
+      -0.45,
+      1.0
+    ],
+    "placements": [
+      225
+    ],
+    "text": [
+      "Insert the red 2L axle from the other side of the joiner.",
+      "Sett den røde 2L-akselen inn fra den andre siden av koblingsstykket.",
+      "Вставьте красную ось 2L с другой стороны соединителя.",
+      "Stecke die rote 2L-Achse von der anderen Seite in den Verbinder."
+    ],
+    "first": 35
   },
   {
     "page": 13,
@@ -695,12 +779,12 @@
       174
     ],
     "text": [
-      "Build the small roller assembly. Fit it to the drive axle in the raised position.",
-      "Bygg den lille rulleenheten. Fest den på drivakselen i løftet stilling.",
-      "Соберите небольшой узел с роликом. Установите его на ведущую ось в поднятом положении.",
-      "Baue die kleine Rolleneinheit zusammen. Befestige sie in angehobener Stellung an der Antriebsachse."
+      "Fit the roller arm and its two small wheels in the raised position.",
+      "Monter rullearmen med de to små hjulene i løftet stilling.",
+      "Установите рычаг с двумя маленькими колёсами в поднятом положении.",
+      "Montiere den Rollenarm mit seinen beiden kleinen Rädern in angehobener Stellung."
     ],
-    "first": 32
+    "first": 37
   },
   {
     "page": 13,
@@ -725,7 +809,7 @@
       "Закрепите обе верхние боковые оси. Наденьте заострённые красные наконечники.",
       "Befestige die beiden oberen Seitenachsen. Setze die spitzen roten Endstücke auf."
     ],
-    "first": 21
+    "first": 25
   },
   {
     "page": 14,
@@ -792,7 +876,7 @@
       "Начните сборку лотка. Соедините первые две белые панели широкими концами и вставьте четыре штифта для рам.",
       "Beginne mit der Ladefläche. Verbinde die ersten beiden weißen Paneele an den breiten Enden und setze vier Stifte für die Rahmen ein."
     ],
-    "first": 36
+    "first": 41
   },
   {
     "page": 14,
@@ -817,7 +901,7 @@
       "Соберите вторую пару панелей зеркально, направив короткое остриё к шагающему роботу.",
       "Baue das zweite Paneelpaar spiegelverkehrt. Die kürzere Spitze zeigt zum Laufroboter."
     ],
-    "first": 37
+    "first": 42
   },
   {
     "page": 15,
@@ -836,7 +920,7 @@
       "Вставьте две серые рамы между парами панелей. Убедитесь, что их короткие стороны соприкасаются.",
       "Drücke die beiden grauen Rahmen zwischen die Paneelpaare. Prüfe, ob ihre kurzen Enden aneinanderliegen."
     ],
-    "first": 36
+    "first": 41
   },
   {
     "page": 15,
@@ -857,7 +941,7 @@
       "Переверните лоток и установите два серых шарнирных блока в задних углах.",
       "Drehe die Ladefläche um und befestige die beiden grauen Scharnierblöcke an den hinteren Ecken."
     ],
-    "first": 36
+    "first": 41
   },
   {
     "page": 15,

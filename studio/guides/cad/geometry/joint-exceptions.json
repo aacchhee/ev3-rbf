@@ -255,19 +255,10 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      141,
-      147
+      143,
+      149
     ],
     "reason": "Porter p. 11, printed steps 49-51. The left inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
-  },
-  {
-    "model": "porter/model.ldr",
-    "finding": "solid-plastic",
-    "placements": [
-      142,
-      147
-    ],
-    "reason": "Porter p. 11, printed steps 49-51. The left outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
   {
     "model": "porter/model.ldr",
@@ -276,14 +267,23 @@
       144,
       149
     ],
+    "reason": "Porter p. 11, printed steps 49-51. The left outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
+  },
+  {
+    "model": "porter/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [
+      146,
+      151
+    ],
     "reason": "Porter p. 11, printed steps 49-51. The right inner 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
   {
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      145,
-      149
+      147,
+      151
     ],
     "reason": "Porter p. 11, printed steps 49-51. The right outer 87082 has a transverse bore for stopped wheel axle 32209. Its centre is open across local y=-10..10."
   },
@@ -291,8 +291,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      143,
-      152
+      145,
+      154
     ],
     "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the left motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
   },
@@ -300,8 +300,8 @@
     "model": "porter/model.ldr",
     "finding": "solid-plastic",
     "placements": [
-      146,
-      153
+      148,
+      155
     ],
     "reason": "Porter pp. 11-12, printed steps 52-56. Pin 2780 joins the right motor bracket through the transverse bore of 87082. Its centre is open across local y=-10..10."
   }

@@ -12,7 +12,7 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 ![Porter Robot](porter-reference.png)
 
-## 1 / 42
+## 1 / 47
 
 **EN** · Start with print 1 on page 7. Stand the large motor socket up and insert the pins.
 
@@ -28,7 +28,7 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 [Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 2 / 42
+## 2 / 47
 
 **EN** · Attach both L-brackets. Add the axle pins and black pins.
 
@@ -44,7 +44,7 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 [Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 3 / 42
+## 3 / 47
 
 **EN** · Fit the long rails with two blue pins at each free end.
 
@@ -60,23 +60,55 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 [Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 4 / 42
+## 4 / 47
 
-**EN** · Fit the short crank to the orange hub. Pin the first connecting rod to its free end.
+**EN** · Insert the blue axle pin in the centre of the red hub. Put the black drive pin in the adjacent hole towards the rear.
 
-**NB** · Fest den korte sveiven til det oransje navet. Fest den første veivstangen med en pinne i den frie enden av sveiven.
+**NB** · Sett den blå akselpinnen i midten av det røde navet. Sett den svarte drivpinnen i nabohullet mot baksiden.
 
-**RU** · Установите короткий кривошип на оранжевую ступицу. Штифтом закрепите первый шатун на свободном конце кривошипа.
+**RU** · Вставьте синий штифт с полуосью в центр красной ступицы. Вставьте чёрный приводной штифт в соседнее отверстие со стороны задней части робота.
 
-**DE** · Setze die kurze Kurbel auf die orangefarbene Nabe. Befestige die erste Schubstange mit einem Stift am freien Ende der Kurbel.
+**DE** · Stecke den blauen Achsstift in die Mitte der roten Nabe. Setze den schwarzen Antriebsstift in das direkt dahinterliegende Loch ein.
 
-1 × `43093` · 1 × `32523` · 1 × `3673` · 1 × `40490`
+1 × `43093` · 1 × `2780`
 
 ![Porter Robot · 4](steps/porter-reference-04.png)
 
 [Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
 
-## 5 / 42
+## 5 / 47
+
+**EN** · Fit the three-hole crank over both pins. Put the grey pivot pin in the free hole.
+
+**NB** · Tre sveiven med tre hull på begge pinnene. Sett den grå leddpinnen i det ledige hullet.
+
+**RU** · Наденьте кривошип с тремя отверстиями на оба штифта. Вставьте серый шарнирный штифт в свободное отверстие.
+
+**DE** · Stecke die Kurbel mit drei Löchern auf beide Stifte. Setze den grauen Gelenkstift in das freie Loch ein.
+
+1 × `32523` · 1 × `3673`
+
+![Porter Robot · 5](steps/porter-reference-05.png)
+
+[Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
+
+## 6 / 47
+
+**EN** · Attach the nine-hole connecting rod to the grey pivot.
+
+**NB** · Fest veivstangen med ni hull til den grå leddpinnen.
+
+**RU** · Закрепите шатун с девятью отверстиями на сером шарнирном штифте.
+
+**DE** · Befestige die Schubstange mit neun Löchern am grauen Gelenkstift.
+
+1 × `40490`
+
+![Porter Robot · 6](steps/porter-reference-06.png)
+
+[Porter Robot · 7](../../../../lessons/ev3lessons/porter/7.webp) · [PDF 7](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=7)
+
+## 7 / 47
 
 **EN** · Continue at print 7. Hang the first thigh beam and connect the rod.
 
@@ -88,11 +120,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
 
-![Porter Robot · 5](steps/porter-reference-05.png)
+![Porter Robot · 7](steps/porter-reference-07.png)
 
 [Porter Robot · 3](../../../../lessons/ev3lessons/porter/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=3)
 
-## 6 / 42
+## 8 / 47
 
 **EN** · Hang the parallel link. Close both short braces outside the leg.
 
@@ -104,11 +136,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
 
-![Porter Robot · 6](steps/porter-reference-06.png)
+![Porter Robot · 8](steps/porter-reference-08.png)
 
 [Porter Robot · 3](../../../../lessons/ev3lessons/porter/3.webp) · [PDF 3](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=3)
 
-## 7 / 42
+## 9 / 47
 
 **EN** · Join the two shin beams at the knee axles. Retain both ends with yellow spacers.
 
@@ -120,11 +152,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32524` · 2 × `4519` · 4 × `32123b`
 
-![Porter Robot · 7](steps/porter-reference-07.png)
+![Porter Robot · 9](steps/porter-reference-09.png)
 
 [Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 8 / 42
+## 10 / 47
 
 **EN** · Join the two L-shaped feet with three long pins through the shins.
 
@@ -136,11 +168,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32140` · 3 × `6558`
 
-![Porter Robot · 8](steps/porter-reference-08.png)
+![Porter Robot · 10](steps/porter-reference-10.png)
 
 [Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 9 / 42
+## 11 / 47
 
 **EN** · Build up the first shoulder with the two offset bends.
 
@@ -152,11 +184,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32009` · 1 × `43093` · 2 × `2780`
 
-![Porter Robot · 9](steps/porter-reference-09.png)
+![Porter Robot · 11](steps/porter-reference-11.png)
 
 [Porter Robot · 4](../../../../lessons/ev3lessons/porter/4.webp) · [PDF 4](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=4)
 
-## 10 / 42
+## 12 / 47
 
 **EN** · Join the two bent beams on the diagonal. The concealed overlap is inferred.
 
@@ -168,11 +200,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32271` · 2 × `32062`
 
-![Porter Robot · 10](steps/porter-reference-10.png)
+![Porter Robot · 12](steps/porter-reference-12.png)
 
 [Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 11 / 42
+## 13 / 47
 
 **EN** · Pin the brace at both ends and add the first red handle.
 
@@ -184,27 +216,59 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `43093` · 1 × `32525`
 
-![Porter Robot · 11](steps/porter-reference-11.png)
+![Porter Robot · 13](steps/porter-reference-13.png)
 
 [Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 12 / 42
+## 14 / 47
 
-**EN** · Turn the walker. Set the opposite crank half a turn away and add its rod.
+**EN** · Turn the walker. Insert the blue axle pin in the other red hub. Fit the black drive pin towards the handles, opposite the first one.
 
-**NB** · Snu gangroboten. Sett sveiven på motsatt side en halv omdreining forskjøvet fra den første og fest veivstangen.
+**NB** · Snu gangroboten. Sett den blå akselpinnen i det andre røde navet. Sett den svarte drivpinnen på siden mot håndtakene, rett overfor den første drivpinnen.
 
-**RU** · Разверните шагающего робота. Установите противоположный кривошип со сдвигом на пол-оборота относительно первого и присоедините его шатун.
+**RU** · Разверните шагающего робота. Вставьте синий штифт с полуосью во вторую красную ступицу. Установите чёрный приводной штифт со стороны ручек, в положении, противоположном первому приводному штифту.
 
-**DE** · Drehe den Laufroboter um. Montiere die gegenüberliegende Kurbel um eine halbe Umdrehung zur ersten versetzt und bringe ihre Schubstange an.
+**DE** · Drehe den Laufroboter um. Stecke den blauen Achsstift in die andere rote Nabe. Setze den schwarzen Antriebsstift auf der Seite der Griffe ein, dem ersten Antriebsstift genau gegenüber.
 
-1 × `43093` · 1 × `32523` · 1 × `3673` · 1 × `40490`
+1 × `43093` · 1 × `2780`
 
-![Porter Robot · 12](steps/porter-reference-12.png)
+![Porter Robot · 14](steps/porter-reference-14.png)
 
 [Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 13 / 42
+## 15 / 47
+
+**EN** · Press the second crank onto both pins. Insert the grey pivot at its free end.
+
+**NB** · Trykk den andre sveiven på begge pinnene. Sett den grå leddpinnen i den frie enden.
+
+**RU** · Наденьте второй кривошип на оба штифта. Вставьте серый шарнирный штифт в его свободный конец.
+
+**DE** · Drücke die zweite Kurbel auf beide Stifte. Setze den grauen Gelenkstift am freien Ende ein.
+
+1 × `32523` · 1 × `3673`
+
+![Porter Robot · 15](steps/porter-reference-15.png)
+
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
+
+## 16 / 47
+
+**EN** · Fit the second connecting rod to the grey pivot. Keep the two cranks half a turn apart.
+
+**NB** · Fest den andre veivstangen til den grå leddpinnen. Pass på at sveivene er forskjøvet en halv omdreining i forhold til hverandre.
+
+**RU** · Закрепите второй шатун на сером шарнирном штифте. Убедитесь, что кривошипы смещены друг относительно друга на пол-оборота.
+
+**DE** · Befestige die zweite Schubstange am grauen Gelenkstift. Achte darauf, dass die beiden Kurbeln um eine halbe Umdrehung gegeneinander versetzt sind.
+
+1 × `40490`
+
+![Porter Robot · 16](steps/porter-reference-16.png)
+
+[Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
+
+## 17 / 47
 
 **EN** · Pivot the next thigh beam forward to meet the rod.
 
@@ -216,11 +280,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32556` · 1 × `43093`
 
-![Porter Robot · 13](steps/porter-reference-13.png)
+![Porter Robot · 17](steps/porter-reference-17.png)
 
 [Porter Robot · 5](../../../../lessons/ev3lessons/porter/5.webp) · [PDF 5](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=5)
 
-## 14 / 42
+## 18 / 47
 
 **EN** · Add the matching parallel link and the outside braces.
 
@@ -232,11 +296,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `40490` · 1 × `6587` · 1 × `2780` · 1 × `32523` · 1 × `60483`
 
-![Porter Robot · 14](steps/porter-reference-14.png)
+![Porter Robot · 18](steps/porter-reference-18.png)
 
 [Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
 
-## 15 / 42
+## 19 / 47
 
 **EN** · Attach both shins to the bent leg. Check the four yellow spacers.
 
@@ -248,11 +312,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32524` · 2 × `4519` · 4 × `32123b`
 
-![Porter Robot · 15](steps/porter-reference-15.png)
+![Porter Robot · 19](steps/porter-reference-19.png)
 
 [Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
 
-## 16 / 42
+## 20 / 47
 
 **EN** · Repeat the foot with three long blue pins.
 
@@ -264,11 +328,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32140` · 3 × `6558`
 
-![Porter Robot · 16](steps/porter-reference-16.png)
+![Porter Robot · 20](steps/porter-reference-20.png)
 
 [Porter Robot · 6](../../../../lessons/ev3lessons/porter/6.webp) · [PDF 6](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=6)
 
-## 17 / 42
+## 21 / 47
 
 **EN** · Build the infrared head with the eyes forward. Centre the sensor on its axle.
 
@@ -280,11 +344,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `44294` · 2 × `32523` · 2 × `32316` · 2 × `2780` · 1 × `95654` · 1 × `32073` · 2 × `3713`
 
-![Porter Robot · 17](steps/porter-reference-17.png)
+![Porter Robot · 21](steps/porter-reference-21.png)
 
 [Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
 
-## 18 / 42
+## 22 / 47
 
 **EN** · Close the shoulder around the head support.
 
@@ -296,11 +360,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32009` · 1 × `43093` · 2 × `2780`
 
-![Porter Robot · 18](steps/porter-reference-18.png)
+![Porter Robot · 22](steps/porter-reference-22.png)
 
 [Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
 
-## 19 / 42
+## 23 / 47
 
 **EN** · Prepare the other diagonal brace. Mirror the first overlap.
 
@@ -312,11 +376,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32271` · 2 × `32062`
 
-![Porter Robot · 19](steps/porter-reference-19.png)
+![Porter Robot · 23](steps/porter-reference-23.png)
 
 [Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
 
-## 20 / 42
+## 24 / 47
 
 **EN** · Seat the brace and second red handle. Leave the walker aside.
 
@@ -328,11 +392,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `43093` · 1 × `32525`
 
-![Porter Robot · 20](steps/porter-reference-20.png)
+![Porter Robot · 24](steps/porter-reference-24.png)
 
 [Porter Robot · 8](../../../../lessons/ev3lessons/porter/8.webp) · [PDF 8](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=8)
 
-## 21 / 42
+## 25 / 47
 
 **EN** · Start the cart separately. Insert four pins on each side of the EV3.
 
@@ -344,11 +408,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `95646` · 6 × `2780` · 2 × `43093`
 
-![Porter Robot · 21](steps/porter-reference-21.png)
+![Porter Robot · 25](steps/porter-reference-25.png)
 
 [Porter Robot · 9](../../../../lessons/ev3lessons/porter/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=9)
 
-## 22 / 42
+## 26 / 47
 
 **EN** · Attach the first bent rail. Build the lower tie with grey sleeves and red joiners.
 
@@ -360,11 +424,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `32009` · 2 × `62462` · 2 × `6538b` · 2 × `43093` · 2 × `2780` · 1 × `4519`
 
-![Porter Robot · 22](steps/porter-reference-22.png)
+![Porter Robot · 26](steps/porter-reference-26.png)
 
 [Porter Robot · 9](../../../../lessons/ev3lessons/porter/9.webp) · [PDF 9](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=9)
 
-## 23 / 42
+## 27 / 47
 
 **EN** · Close the tie with the other bent rail.
 
@@ -376,11 +440,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `32009`
 
-![Porter Robot · 23](steps/porter-reference-23.png)
+![Porter Robot · 27](steps/porter-reference-27.png)
 
 [Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
 
-## 24 / 42
+## 28 / 47
 
 **EN** · Use three separate axles across the top. Turn the red ends down.
 
@@ -392,11 +456,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32034` · 2 × `6536` · 1 × `32073` · 2 × `4519`
 
-![Porter Robot · 24](steps/porter-reference-24.png)
+![Porter Robot · 28](steps/porter-reference-28.png)
 
 [Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
 
-## 25 / 42
+## 29 / 47
 
 **EN** · Turn the cart over. Insert four pins in the holes below the numbered inputs.
 
@@ -408,11 +472,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 4 × `2780`
 
-![Porter Robot · 25](steps/porter-reference-25.png)
+![Porter Robot · 29](steps/porter-reference-29.png)
 
 [Porter Robot · 10](../../../../lessons/ev3lessons/porter/10.webp) · [PDF 10](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=10)
 
-## 26 / 42
+## 30 / 47
 
 **EN** · Prepare the first thirteen-hole beam with six bearing pins. Turn the inner pair across the others.
 
@@ -424,11 +488,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `41239` · 6 × `87082`
 
-![Porter Robot · 26](steps/porter-reference-26.png)
+![Porter Robot · 30](steps/porter-reference-30.png)
 
 [Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
 
-## 27 / 42
+## 31 / 47
 
 **EN** · Pass each stopped axle through its bearings with a red bush between them.
 
@@ -440,11 +504,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32209` · 2 × `3713`
 
-![Porter Robot · 27](steps/porter-reference-27.png)
+![Porter Robot · 31](steps/porter-reference-31.png)
 
 [Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
 
-## 28 / 42
+## 32 / 47
 
 **EN** · Close the assembly with the other beam. Add two black pins towards the motor.
 
@@ -456,11 +520,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `41239` · 2 × `2780`
 
-![Porter Robot · 28](steps/porter-reference-28.png)
+![Porter Robot · 32](steps/porter-reference-32.png)
 
 [Porter Robot · 11](../../../../lessons/ev3lessons/porter/11.webp) · [PDF 11](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=11)
 
-## 29 / 42
+## 33 / 47
 
 **EN** · Point the mounting lugs away from the EV3. Fit the axle pins and red upright blocks.
 
@@ -472,11 +536,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `99455` · 4 × `43093` · 2 × `32184`
 
-![Porter Robot · 29](steps/porter-reference-29.png)
+![Porter Robot · 33](steps/porter-reference-33.png)
 
 [Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
 
-## 30 / 42
+## 34 / 47
 
 **EN** · Mount the motor behind the wheel beam. Pass the black axle through the lower links.
 
@@ -488,43 +552,59 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 3 × `43093` · 2 × `32184` · 1 × `42003` · 1 × `3706`
 
-![Porter Robot · 30](steps/porter-reference-30.png)
+![Porter Robot · 34](steps/porter-reference-34.png)
 
 [Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
 
-## 31 / 42
+## 35 / 47
 
-**EN** · Fit the motor and wheel beam under the brick. Insert the drive axle and red sleeve.
+**EN** · Fit the motor and wheel beam under the brick. Insert the black 4L axle and slide the red joiner over its end.
 
-**NB** · Fest motoren og hjulbjelken under EV3-klossen. Sett inn drivakselen og den røde hylsen.
+**NB** · Fest motoren og hjulbjelken under EV3-klossen. Sett inn den svarte 4L-akselen og tre det røde koblingsstykket på enden.
 
-**RU** · Закрепите мотор и колёсную балку под блоком EV3. Вставьте ведущую ось и красную муфту.
+**RU** · Закрепите мотор и колёсную балку под блоком EV3. Вставьте чёрную ось 4L и наденьте на её конец красный соединитель.
 
-**DE** · Befestige Motor und Radträger unter dem EV3-Stein. Setze die Antriebsachse und die rote Hülse ein.
+**DE** · Befestige Motor und Radträger unter dem EV3-Stein. Setze die schwarze 4L-Achse ein und schiebe den roten Verbinder auf ihr Ende.
 
-1 × `3706` · 1 × `6538b`
+1 × `3705` · 1 × `6538b`
 
-![Porter Robot · 31](steps/porter-reference-31.png)
-
-[Porter Robot · 12](../../../../lessons/ev3lessons/porter/12.webp) · [PDF 12](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=12)
-
-## 32 / 42
-
-**EN** · Build the small roller assembly. Fit it to the drive axle in the raised position.
-
-**NB** · Bygg den lille rulleenheten. Fest den på drivakselen i løftet stilling.
-
-**RU** · Соберите небольшой узел с роликом. Установите его на ведущую ось в поднятом положении.
-
-**DE** · Baue die kleine Rolleneinheit zusammen. Befestige sie in angehobener Stellung an der Antriebsachse.
-
-1 × `42003` · 2 × `3749` · 2 × `42610` · 2 × `3641`
-
-![Porter Robot · 32](steps/porter-reference-32.png)
+![Porter Robot · 35](steps/porter-reference-35.png)
 
 [Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
 
-## 33 / 42
+## 36 / 47
+
+**EN** · Insert the red 2L axle from the other side of the joiner.
+
+**NB** · Sett den røde 2L-akselen inn fra den andre siden av koblingsstykket.
+
+**RU** · Вставьте красную ось 2L с другой стороны соединителя.
+
+**DE** · Stecke die rote 2L-Achse von der anderen Seite in den Verbinder.
+
+1 × `32062`
+
+![Porter Robot · 36](steps/porter-reference-36.png)
+
+[Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
+
+## 37 / 47
+
+**EN** · Fit the roller arm and its two small wheels in the raised position.
+
+**NB** · Monter rullearmen med de to små hjulene i løftet stilling.
+
+**RU** · Установите рычаг с двумя маленькими колёсами в поднятом положении.
+
+**DE** · Montiere den Rollenarm mit seinen beiden kleinen Rädern in angehobener Stellung.
+
+1 × `42003` · 2 × `3749` · 2 × `42610` · 2 × `3641`
+
+![Porter Robot · 37](steps/porter-reference-37.png)
+
+[Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
+
+## 38 / 47
 
 **EN** · Attach both upper side shafts. Fit the pointed red ends.
 
@@ -536,11 +616,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `3708` · 2 × `32034` · 2 × `4519` · 2 × `41669`
 
-![Porter Robot · 33](steps/porter-reference-33.png)
+![Porter Robot · 38](steps/porter-reference-38.png)
 
 [Porter Robot · 13](../../../../lessons/ev3lessons/porter/13.webp) · [PDF 13](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=13)
 
-## 34 / 42
+## 39 / 47
 
 **EN** · Slide the cart onto the two handles. Pin the upright brackets beside them.
 
@@ -552,11 +632,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32140` · 4 × `2780`
 
-![Porter Robot · 34](steps/porter-reference-34.png)
+![Porter Robot · 39](steps/porter-reference-39.png)
 
 [Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
 
-## 35 / 42
+## 40 / 47
 
 **EN** · Seat the upper shafts in the grey connectors. Prepare both red stops at the tray pivots.
 
@@ -568,11 +648,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32013` · 2 × `3713`
 
-![Porter Robot · 35](steps/porter-reference-35.png)
+![Porter Robot · 40](steps/porter-reference-40.png)
 
 [Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
 
-## 36 / 42
+## 41 / 47
 
 **EN** · Start the tray. Join the first two white panels at their broad ends and add four frame pins.
 
@@ -584,11 +664,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `64681` · 1 × `64391` · 6 × `2780`
 
-![Porter Robot · 36](steps/porter-reference-36.png)
+![Porter Robot · 41](steps/porter-reference-41.png)
 
 [Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
 
-## 37 / 42
+## 42 / 47
 
 **EN** · Mirror the second panel pair with the shorter point towards the walker.
 
@@ -600,11 +680,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `64393` · 1 × `64683` · 6 × `2780`
 
-![Porter Robot · 37](steps/porter-reference-37.png)
+![Porter Robot · 42](steps/porter-reference-42.png)
 
 [Porter Robot · 14](../../../../lessons/ev3lessons/porter/14.webp) · [PDF 14](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=14)
 
-## 38 / 42
+## 43 / 47
 
 **EN** · Press the two grey frames between the panel pairs. Check that their short ends meet.
 
@@ -616,11 +696,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `64179`
 
-![Porter Robot · 38](steps/porter-reference-38.png)
+![Porter Robot · 43](steps/porter-reference-43.png)
 
 [Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
 
-## 39 / 42
+## 44 / 47
 
 **EN** · Turn the tray over and fit the two grey hinge blocks at the rear corners.
 
@@ -632,11 +712,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `63869` · 2 × `43093`
 
-![Porter Robot · 39](steps/porter-reference-39.png)
+![Porter Robot · 44](steps/porter-reference-44.png)
 
 [Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
 
-## 40 / 42
+## 45 / 47
 
 **EN** · Fit both pivot axles before lowering the tray. The hidden stops are inferred.
 
@@ -648,11 +728,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 2 × `32073`
 
-![Porter Robot · 40](steps/porter-reference-40.png)
+![Porter Robot · 45](steps/porter-reference-45.png)
 
 [Porter Robot · 15](../../../../lessons/ev3lessons/porter/15.webp) · [PDF 15](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=15)
 
-## 41 / 42
+## 46 / 47
 
 **EN** · Fit a tyre to the first rim and slide it onto its axle.
 
@@ -664,11 +744,11 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `56145` · 1 × `44309`
 
-![Porter Robot · 41](steps/porter-reference-41.png)
+![Porter Robot · 46](steps/porter-reference-46.png)
 
 [Porter Robot · 16](../../../../lessons/ev3lessons/porter/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=16)
 
-## 42 / 42
+## 47 / 47
 
 **EN** · Attach the other wheel. Compare the raised roller and the unpowered side view on page 17.
 
@@ -680,7 +760,7 @@ Young-jun Yi, Funers · [PDF](https://ev3lessons.com/RobotDesigns/instructions/P
 
 1 × `56145` · 1 × `44309`
 
-![Porter Robot · 42](steps/porter-reference-42.png)
+![Porter Robot · 47](steps/porter-reference-47.png)
 
 [Porter Robot · 16](../../../../lessons/ev3lessons/porter/16.webp) · [PDF 16](https://ev3lessons.com/RobotDesigns/instructions/Porter.pdf#page=16)
 

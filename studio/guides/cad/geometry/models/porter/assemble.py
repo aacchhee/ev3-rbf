@@ -33,7 +33,7 @@ def part(number, color, x, y, z, orientation='xyz'):
     placements.append(line)
 
 
-black, blue, green, red, yellow, white, tan, grey, dark = 0, 1, 2, 4, 14, 15, 19, 71, 72
+black, blue, green, red, yellow, white, tan, dark_tan, grey, dark = 0, 1, 2, 4, 14, 15, 19, 28, 71, 72
 rows = ['0 Porter - reconstructed reference assembly',
         '0 Name: model.ldr', '0 Author: Brick Studio, after Young-jun Yi, Funers / JUNA Studio',
         '0 Original design (c) 2020 EV3Lessons.com. Adaptation CC BY-NC-SA 4.0.',
@@ -77,7 +77,7 @@ def leg(s):
     run = 160*cos(radians(angle))
     for start in (60, 100):
         beam(9, black, 80*s, -100, start, angle)
-        pin(6587, tan, 80*s, -100, start)
+        pin(6587, dark_tan, 80*s, -100, start)
         pin(2780, black, 90*s, -100 + rise/8, start + run/8)
     beam(3, black, 100*s, -100 + rise/8, 60 + run/8)
     pin(32556, tan, s*80, -100 + rise*.625, 60 + run*.625)
@@ -190,8 +190,8 @@ part(43093, blue, 0, 50, 580, 'yxZ')
 part(3706, black, 0, 60, 540)
 
 # Geometry from page 13. Small steering roller and upper axle rails.
-part(3706, black, 0, 20, 610, 'Zyx')
-part('6538b', red, 0, 20, 620)
+part(3705, black, 0, 20, 590, 'Zyx')
+part('6538b', red, 0, 20, 630)
 part(42003, red, 0, 0, 660, 'zYx')
 for s, y in ((-1,-20),(1,0)):
     pin(3749, tan, s*10, y, 660)
@@ -236,11 +236,20 @@ for s in (-1, 1):
 for s in (-1, 1):
     part(41669, red, s*120, -160, 600, 'YzX' if s>0 else 'yzx')
 
+# Printed steps 5 and 22. Pins 223 and 224 drive the crank middle holes
+# one pitch off the hub axis. Keep the existing geometry IDs unchanged.
+for s in (1, -1):
+    pin(2780, black, 30*s, 0, -20*s)
+
+# Printed step 62. The red joiner has a central divider. A separate 2L
+# axle enters the exposed half and carries the roller arm.
+part(32062, red, 0, 20, 650, 'Zyx')
+
 # Keep the ordered placement numbers independent of the viewpoint and caption.
 # They refer to the parts emitted above, starting with the large motor at number 1.
 steps = json.loads(Path(__file__).with_name("steps.json").read_text(encoding="utf8"))
-assert len(placements) == 222 and len(steps) == 42
-assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 223))
+assert len(placements) == 225 and len(steps) == 47
+assert sorted(i for step in steps for i in step["placements"]) == list(range(1, 226))
 for stage, step in enumerate(steps, 1):
     assert len(step["text"]) == 4 and all(s.strip() for s in step["text"])
     if stage > 1:

@@ -37,31 +37,31 @@ def check(library):
     base = model(library, HERE / "model.ldr")
     steps = json.loads((HERE / 'steps.json').read_text(encoding="utf8"))
     order = [i for s in steps for i in s["placements"]]
-    assert len(base) == len(order) == 222 and base[-1][0] == len(steps) == 42
-    assert sorted(order) == list(range(1, 223))
+    assert len(base) == len(order) == 225 and base[-1][0] == len(steps) == 47
+    assert sorted(order) == list(range(1, 226))
 
-    for pin, brace in ((54, 52), (55, 53), (104, 102), (105, 103)):
+    for pin, brace in ((55, 53), (56, 54), (106, 104), (107, 105)):
         cross_bore(library, base[pin-1], base[brace-1])
-    assert np.allclose(base[66][2][:3, 1], base[71][2][:3, 0], atol=1e-5)
-    for position in (94, 95, 96):
+    assert np.allclose(base[68][2][:3, 1], base[73][2][:3, 0], atol=1e-5)
+    for position in (96, 97, 98):
         assert np.allclose(base[position-1][2][:3, 1], [0, 1, 0])
 
     # Printed steps 49-52. LDraw 87082 has a central round through hole.
     # The stock checker models the full length as a solid pin. These IDs
     # refer to the final placement order, counting from one in model.ldr.
     expected = {
-        (141, 147): "left inner bearing on stopped axle",
-        (142, 147): "left outer bearing on stopped axle",
-        (143, 152): "left motor attachment",
-        (144, 149): "right inner bearing on stopped axle",
-        (145, 149): "right outer bearing on stopped axle",
-        (146, 153): "right motor attachment",
+        (143, 149): "left inner bearing on stopped axle",
+        (144, 149): "left outer bearing on stopped axle",
+        (145, 154): "left motor attachment",
+        (146, 151): "right inner bearing on stopped axle",
+        (147, 151): "right outer bearing on stopped axle",
+        (148, 155): "right motor attachment",
     }
     for i, j in expected:
         _, name, a = base[i-1]
         _, member, b = base[j-1]
         assert name == "87082.dat"
-        assert member == ("2780.dat" if j in (152, 153) else "32209.dat")
+        assert member == ("2780.dat" if j in (154, 155) else "32209.dat")
         (bore,) = library.holes(name)
         assert np.allclose(bore, [[0., -10., 0.], [0., 10., 0.]])
         segment = placed(library.pin_axis(member), b)
@@ -120,7 +120,7 @@ def check_fasteners(library, by_id):
         mask = (owners != i) & (d < 1) & (np.abs(axes @ u) > .99985) & (span > 3)
         attached[i] = set(owners[mask])
         assert len(attached[i]) >= 2, (i, part, attached[i])
-    assert len(attached) == 123
+    assert len(attached) == 126
     # Both ends of the steering bar and the two red mounting brackets.
     assert {140, 141, 143, 217} <= attached[142]
     assert {146, 147, 149, 219} <= attached[148]
@@ -132,6 +132,43 @@ def check_fasteners(library, by_id):
     assert {127, 132, 133} <= attached[194]
     assert {181, 182, 184, 205} <= attached[183]
     assert {188, 189, 191, 215} <= attached[190]
+    # Printed steps 5 and 22. The round end of the centre pin alone
+    # would let the crank slip. Check the offset drive pin in both the
+    # rotor and the crank, then check the free pivot and connecting rod.
+    for side, centre, drive in ((1, 20, 223), (-1, 60, 224)):
+        crank, pivot, rod = centre + 1, centre + 2, centre + 3
+        assert [by_id[i][1] for i in (centre, drive, crank, pivot, rod)] == [
+            '43093.dat', '2780.dat', '32523.dat', '3673.dat', '40490.dat']
+        assert attached[centre] == attached[drive] == {1, crank}
+        assert attached[pivot] == {crank, rod}
+        for index, x, z in ((centre, 30, 0), (drive, 30, -20), (pivot, 50, -40)):
+            local = rotation(15) @ by_id[index][2][:3, 3]
+            assert np.allclose(local, [side*x, 0., side*z], atol=.001)
+        stage = by_id[centre][0]
+        assert by_id[drive][0] == stage
+        assert by_id[crank][0] == by_id[pivot][0] == stage + 1
+        assert by_id[rod][0] == stage + 2
+    # The divided sleeves receive separate shafts on opposite sides.
+    assert attached[166] == {152, 167}
+    assert attached[225] == {167, 168}
+    assert attached[137] == {116, 129}
+    assert {115, 116} == attached[117]
+    assert {128, 129} == attached[130]
+    assert {182, 176} <= attached[175]
+    assert {189, 179} <= attached[178]
+    # The 6538b end bores terminate at the two faces of a 0.5 LDU
+    # divider. Check the actual projected shaft ends, even when the
+    # checker treats both halves as a single open hole.
+    for sleeve, lower, upper in ((116, 117, 137), (129, 137, 130), (167, 166, 225)):
+        _, name, pose = by_id[sleeve]
+        assert name == "6538b.dat"
+        for fastener, sign in ((lower, -1), (upper, 1)):
+            _, part, matrix = by_id[fastener]
+            segment = placed(library.pin_axis(part), matrix)
+            local = (segment - pose[:3, 3]) @ pose[:3, :3]
+            assert np.max(np.abs(local[:, :2])) < .001
+            reach = sign * local[:, 2]
+            assert abs(reach.min() - .5) < .001 and reach.max() > 20
     # Both moving links engage their respective crank rods.
     assert {23, 24, 33} <= attached[31]
     assert {63, 64, 73} <= attached[71]
