@@ -15,13 +15,13 @@ The two editor views share one Python lesson. VS Code uses the
    and wait for the confirmation. Switch off the EV3
    before checking the cables. The wiring table describes the classroom profile.
    Check your own model and its optional attachments.
-3. Return to **Brick Studio** and try **Try an example - Play two tones**. Choose **Run simulation** beside
-   the virtual brick, or under **Preview** on a small screen. The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
+3. Return to **Brick Studio** and try **Try an example - Play two tones**. Choose **Run simulation**
+   above the program. On a small screen this opens the virtual brick. The virtual brick shows 523 Hz followed by 784 Hz. Listen on an unmuted device.
    The progress bar, light, screen, angles and log follow the simulated timeline.
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
 4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save code** writes a
-   UTF-8 `.py` lesson. **Open code** opens it on another device. In Preview, **Check program**
+   UTF-8 `.py` lesson. **Open code** opens it on another device. **Check program**
    builds the EV3 file and lists any problems.
    Both work offline without a brick.
 

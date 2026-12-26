@@ -20,7 +20,7 @@ async function send(method, args={}) {
   const data = JSON.parse(response);
   if ('error' in data) {
     const message = data.error;
-    if (Object.hasOwn(pack().ui,message)) throw Error(t(message,{limit:data.limit}));
+    if (Object.hasOwn(pack().ui,message)) throw Object.assign(Error(t(message,{limit:data.limit})),{key:message});
     const kind = /classroom runtime/.test(message) ? 'simOnly' : 'problem';
     throw Error(language === 'en' ? message : t(kind)+' · '+message);
   }
@@ -41,10 +41,32 @@ function renderConnection() {
   }
   for (const control of document.querySelectorAll('[data-robot]')) control.disabled = !connected;
 }
-function status(message, error=false) {
+function status(message, error=false, good=false) {
   const bar = document.querySelector('footer');
   bar.textContent = message;
   bar.classList.toggle('error',error);
+  bar.classList.toggle('good',good);
+}
+// One lamp with words: what is loading, or what went wrong and what to do.
+// Inside the website it stands in the site's own bar, beside the guides.
+let runtime = {key:'loadingPython'}, slow, leave;
+function showRuntime() {
+  const {key,detail} = runtime, failed = Boolean(key && !/^(loading|slow|loaded)/.test(key));
+  const text = key ? t(key) : '', el = $('runtime');
+  el.textContent = text;
+  el.title = detail || '';
+  el.classList.toggle('ready',key === 'loaded');
+  el.classList.toggle('failed',failed);
+  if (window.browserStudio && window !== parent)
+    parent.postMessage({studioState:{text,failed,ready:key === 'loaded',reload:t('reloadPage')}},location.origin);
+}
+function setRuntime(key,detail) {
+  clearTimeout(slow);
+  clearTimeout(leave);
+  runtime = {key,detail};
+  showRuntime();
+  if (key?.startsWith('loading')) slow = setTimeout(() => setRuntime('slowLoad'),12000);
+  if (key === 'loaded') leave = setTimeout(() => setRuntime(null),2500);
 }
 function active() {
   if (python) editor.checkWorkspace();
@@ -440,6 +462,12 @@ async function start() {
     panel.scrollTop=0;
     status(t('running'));
     const result=await send('simulate',{...lesson,inputs,seconds:Number($('limit').value)});
+    // The virtual brick met a step it cannot do. Point at it.
+    if (result.problem) {
+      showPanel(false);
+      problems.report([result.problem]);
+      return;
+    }
     display(result);
     replay(result);
   });
@@ -447,9 +475,9 @@ async function start() {
   $('compile').onclick = action(async () => {
     if (await blocked()) return;
     const result = await send('compile',active());
-    const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
+    const summary = t('compiled',{size:result.size});
     const notices = result.untilLimits.map(row => t('untilNotice',row));
-    status([summary,...result.warnings,...notices].join(' · '));
+    status([summary,...result.warnings,...notices].join(' '),false,true);
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile && !window.browserStudio) {
@@ -480,9 +508,8 @@ async function start() {
     await ready();
     if (clear) $('connect').click();
   };
-  $('runtime').classList.add('ready');
-  $('runtime').title=$('runtime').ariaLabel='Python · '+t('ready');
-  $('simulate').disabled = $('play').disabled = false;
+  setRuntime('loaded');
+  $('compile').disabled = $('simulate').disabled = $('play').disabled = false;
   function welcome() {
     display({angles:{A:0,B:0,C:0,D:0},led:'off',display:{'18,46':['Brick Studio','large'],'18,72':[t('ready'),'normal']},
              seconds:0,events:[],variables:{},lists:{}});
@@ -493,5 +520,12 @@ async function start() {
   welcome();
   status(t(saved ? 'restored' : 'welcome'));
 }
-if (window.mobile || window.pywebview?.api) start().catch(e => status(e.message,true));
-else window.addEventListener('pywebviewready',() => start().catch(e => status(e.message,true)),{once:true});
+function begin() {
+  start().catch(e => {
+    setRuntime(['noPython','noTools'].includes(e.key) ? e.key : 'noStart',e.message);
+    status(e.message,true);
+  });
+}
+setRuntime(window.studioStage || 'loadingPython');
+if (window.mobile || window.pywebview?.api) begin();
+else window.addEventListener('pywebviewready',begin,{once:true});

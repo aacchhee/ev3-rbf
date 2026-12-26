@@ -5,7 +5,15 @@ window.browserStudio = true;
   const worker = new Worker('worker.js');
   const requests = new Map();
   let serial, id=0;
+  let loaded = false;
+  // The first message can arrive before the editor's own scripts have run.
+  function stage(key) {
+    window.studioStage = key;
+    if (typeof setRuntime==='function') setRuntime(key);
+  }
   worker.onmessage = async ({data}) => {
+    if (data.stage) return stage(data.stage);
+    loaded = true;
     const call=requests.get(data.id);
     if (!call) return;
     if (!data.bytes) {
@@ -26,7 +34,9 @@ window.browserStudio = true;
     Atomics.notify(length,0);
   };
   worker.onerror = () => {
-    for (const call of requests.values()) call.reject(Error(t('problem')));
+    const key = loaded ? 'stopped' : 'noPython';
+    for (const call of requests.values()) call.reject(Object.assign(Error(t(key)),{key}));
+    stage(key);
     requests.clear();
     release();
   };

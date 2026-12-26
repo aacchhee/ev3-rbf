@@ -1,13 +1,25 @@
 'use strict';
 // The editor worker never evaluates lesson text. Only the fixed Python API runs here.
+let failure='noPython';
+postMessage({stage:'loadingPython'});
 importScripts('../runtime/full/pyodide.js');
 const api = (async()=>{
   const base = new URL('../runtime/full/',location.href).href;
+  // Pyodide waits forever for a file that never arrives. Ask for the large ones first.
+  await Promise.all(['pyodide.asm.wasm','python_stdlib.zip'].map(async name=>{
+    const file = await fetch(base+name);
+    if (!file.ok) throw Error(name);
+    await file.arrayBuffer();
+  }));
   const py = await loadPyodide({indexURL:base});
+  failure='noTools';
+  postMessage({stage:'loadingTools'});
   const response = await fetch('compiler.zip');
   if (!response.ok) throw Error('compiler.zip');
   py.unpackArchive(await response.arrayBuffer(),'zip');
-  return py.runPython('from studio.api import request_json\nrequest_json');
+  const request = py.runPython('from studio.api import request_json\nrequest_json');
+  failure=null;
+  return request;
 })();
 class Channel {
   constructor(id,shared) {
@@ -33,6 +45,6 @@ self.onmessage = async ({data:{id,raw,shared}})=>{
     postMessage({id,result});
   } catch(error) {
     console.error(error);
-    postMessage({id,result:JSON.stringify({error:'problem'})});
+    postMessage({id,result:JSON.stringify({error:failure || 'problem'})});
   }
 };

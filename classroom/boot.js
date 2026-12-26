@@ -3,6 +3,8 @@ const entry = new URL(location.href);
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
   if (tabs) tabs.after(siteLanguage,siteAI);
+  // What is loading, or what went wrong, stands right after the guides.
+  tabs?.append(siteState);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
@@ -20,6 +22,26 @@ const labels={
   ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
   de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
 };
+const loading={
+  en:['Loading the editor…','The editor could not load. Check the internet connection.','Reload Brick Studio'],
+  nb:['Laster redigeringen …','Redigeringen kunne ikke lastes. Sjekk nettforbindelsen.','Last Brick Studio på nytt'],
+  ru:['Загружается редактор…','Редактор не загрузился. Проверьте подключение к интернету.','Перезагрузить Brick Studio'],
+  de:['Editor wird geladen …','Der Editor konnte nicht geladen werden. Prüfe die Internetverbindung.','Brick Studio neu laden']
+};
+const siteState=document.getElementById('siteState');
+siteState.lastChild.onclick=()=>location.reload();
+let heard=false;
+function showState({text,failed,ready,reload}) {
+  siteState.firstChild.textContent=text;
+  siteState.className=failed ? 'failed' : ready ? 'ready' : '';
+  siteState.hidden=!text;
+  siteState.lastChild.hidden=!failed;
+  siteState.lastChild.textContent=reload;
+}
+// An editor that arrives without its scripts can't explain itself.
+document.getElementById('studioFrame').addEventListener('load',()=>setTimeout(()=>{
+  if (!heard) showState({text:loading[current][1],failed:true,reload:loading[current][2]});
+},1500));
 const siteLanguage=document.getElementById('siteLanguage');
 siteLanguage.onchange=()=>{
   setLanguage(siteLanguage.value);
@@ -57,9 +79,15 @@ try {
     history.replaceState(history.state,'',entry);
   }
 } catch {}
+if (!heard) showState({text:loading[current][0]});
 window.addEventListener('message',event=>{
   if (event.origin!==location.origin) return;
   const fromEditor=event.source===editorFrame.contentWindow;
+  if (fromEditor && event.data?.studioState) {
+    heard=true;
+    showState(event.data.studioState);
+    return;
+  }
   if (!fromEditor && event.source!==guideFrame.contentWindow) return;
   if (!fromEditor && event.data?.guide==='compact') {
     document.documentElement.classList.toggle('compact-guide',event.data.active===true);

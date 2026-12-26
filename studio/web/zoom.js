@@ -8,7 +8,7 @@ function installZoom(editor) {
   const android = Boolean(window.mobile);
   root.classList.toggle('android-app',android);
   const tools = $('tools'), appZoom = $('scale').parentElement;
-  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample');
+  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample'), tryout = $('tryout');
   let codeZoom = 1;
   const listeners = new AbortController();
   function menu(open) {
@@ -59,7 +59,8 @@ function installZoom(editor) {
     }
   }
   function layout() {
-    const drawer = innerWidth/scale <= 1120;
+    // The virtual brick stands beside the code wherever both fit. Elsewhere a simulation opens it.
+    const drawer = innerWidth/scale < 900;
     if (drawer && !root.classList.contains('drawer')) showPanel(false);
     root.classList.toggle('drawer',drawer);
     const narrow = innerWidth/scale < (android ? 1100 : 1000) || innerHeight/scale < 450;
@@ -77,6 +78,13 @@ function installZoom(editor) {
       lesson.append(sample);
       menu(false);
     }
+    // Checking and simulating stay in view on every screen. A low one has no height for a second row.
+    const low = narrow && innerHeight/scale < 450 && innerWidth/scale >= 600;
+    if (low) $('robot').before(tryout);
+    else if (tryout.parentNode !== lesson) lesson.querySelector('.spacer').after(tryout);
+    lesson.hidden = low;
+    root.classList.toggle('low',low);
+    root.classList.add('laid');
     root.classList.toggle('tiny',tiny);
     if (!$('canvas').hidden) {
       editor.resize();

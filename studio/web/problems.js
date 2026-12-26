@@ -106,8 +106,8 @@ function installProblems() {
         open = true;
         show(problems);
         choose(0);
-        status(t('problemsFound',{count:problems.length}),true);
       } else tell(problems[0]);
+      status(t('problemsFound',{count:problems.length}),true);
       return true;
     },
     loose() {

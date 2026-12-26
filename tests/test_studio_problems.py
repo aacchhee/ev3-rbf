@@ -3,7 +3,9 @@
 import re
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
+from studio import Lesson
 from studio.api import respond
 from studio.catalog import BLOCKS
 from studio.language import from_python, node
@@ -111,6 +113,27 @@ class ProblemTest(unittest.TestCase):
                 for problem in found:
                     self.assertNotEqual(problem["code"], "Step", problem)
                     self.assertIn(problem["code"], TEXTS["en"])
+
+    def test_a_step_that_stops_the_simulation_is_named(self):
+        for source, line, code in [
+                ("robot.wait(1)\nrobot.delete(1, 'a')", 2, "ListItem"),
+                ("x = 0\nrobot.write(1 / x, 1)", 2, "NoAnswer"),
+                ("for _ in range(2):\n    robot.beep(100, 1)", 2, "Range")]:
+            with self.subTest(source):
+                problem = respond({"method": "simulate", "source": source})["problem"]
+                self.assertEqual((problem["line"], problem["code"]), (line, code))
+        # A block the virtual brick has not learned yet is refused by name.
+        with patch("studio.machine.SENSORS", set()):
+            problem = respond({"method": "simulate", "source": "x = robot.distance(4, 'cm')"})["problem"]
+        self.assertEqual((problem["code"], problem["params"]["op"]), ("Virtual", "distance"))
+        for texts in TEXTS.values():
+            self.assertLessEqual({"Virtual", "ListItem", "Endless"}, texts)
+
+    def test_an_unchanged_program_is_compiled_once(self):
+        with patch("studio.Lesson.robot", autospec=True, side_effect=Lesson.robot) as build:
+            for tone in (611, 611, 612):
+                respond({"method": "compile", "source": f"robot.beep({tone}, 1)"})
+        self.assertEqual(build.call_count, 2)
 
     def test_an_empty_lesson_is_no_mistake_until_it_is_sent(self):
         self.assertEqual(respond({"method": "check", "source": "pass"})["problems"], [])

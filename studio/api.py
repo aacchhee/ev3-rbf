@@ -12,7 +12,7 @@ from .catalog import BLOCKS, GROUPS
 from .language import MAX_SOURCE_CHARS, from_python, node, to_python
 from .loops import polling_warnings
 from .machine import UntilLimitError
-from .problems import find
+from .problems import find, locate, refused
 
 CHIME = [node("start", body=[node("volume", 20), node("beep", 523, .15),
                              node("wait", .1), node("beep", 784, .25)])]
@@ -22,6 +22,19 @@ def lesson(request):
     if "source" in request:
         return Lesson(from_python(request["source"]))
     return Lesson(request["program"])
+
+
+_latest = (None, None, None)
+
+
+def compiled(project):
+    """Reuse the last file while the program is unchanged, so Send follows Check at once."""
+    global _latest
+    key = json.dumps(project.program, sort_keys=True)
+    if key != _latest[0]:
+        robot = project.robot()
+        _latest = key, robot, robot.compile()
+    return _latest[1:]
 
 
 def indentation_hint(tree, text):
@@ -82,13 +95,17 @@ def respond(request, brick=None):
         return dict(program=project.program, source=to_python(project.program, previous))
     if method == "simulate":
         try:
+            project.program = locate(project.program)
             return project.simulate(request.get("inputs"), request.get("seconds", 10), lang=lang)
         except UntilLimitError as error:
             return {"error": "untilFault", "limit": error.limit,
                     **({"warnings": error.warnings} if error.warnings else {})}
+        except (ValueError, TypeError, ArithmeticError) as error:
+            if getattr(error, "block", None) is None:
+                raise
+            return {"problem": refused(error)}
     if method in ("compile", "play", "upload", "direct", "download", "practice"):
-        robot = project.robot()
-        image = robot.compile()
+        robot, image = compiled(project)
         if method == "download":
             from base64 import b64encode
             return dict(image=b64encode(image).decode("ascii"), size=len(image), mask=robot.motor_mask)

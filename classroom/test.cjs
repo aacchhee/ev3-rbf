@@ -21,7 +21,8 @@ function fakeBluetooth() {
         if (start) {state.starts++;state.poll=0;}
         body=[2,start||state.busySlot?16:64];
       } else if (size===8) {
-        body=state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
+        // A program that isn't ours has no Studio mark in its memory.
+        body=state.busySlot?[2,16,1,0,0,0,0,0,0]:state.poll++?[2,64,0,0,0,0,0,0,0]:[2,16,1,0,0,73,3,0,1];
       } else throw Error('unexpected direct command');
     } else {
       const code=frame[5];
@@ -168,7 +169,10 @@ async function checkFirstMobileConnection(browser,root) {
     await page.waitForFunction(()=>navigator.serviceWorker.controller!==null,null,{timeout:60000});
     await page.waitForFunction(()=>crossOriginIsolated,null,{timeout:60000});
     const editor=page.frameLocator('#studioFrame');
+    // One lamp beside the guides names what is loading, then leaves.
+    const lamp=page.locator('.nav-tabs #siteState');
     await editor.locator('#play:enabled').waitFor();
+    await lamp.waitFor({state:'hidden'});
     const app=page.frames().find(f=>f.url().includes('editor/index.html'));
     const click=async id=>{
       if (!await editor.locator('#'+id).isVisible()) await editor.locator('#menu').click();

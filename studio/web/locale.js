@@ -25,27 +25,28 @@ function localize(id) {
   for (const [selector,key] of Object.entries({
     '#menu span':'menu','#codeGroup h2':'groupCode','#modeGroup h2':'groupMode','#robotGroup h2':'groupRobot',
     '#guideGroup h2':'groupGuides','#viewGroup h2':'groupView','#blocks':'blocks','#new':'newFile','#open':'open','#save':'save',
-    '#inspect':'inspect','#compile':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
+    '#inspect':'brick','#compile span':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
     '#connectionTitle':'connect','#stepsToConnect':'portHelp','#connectionReload':'reloadPage',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
-    '#checks h2':'checks','#compileHelp':'compileHelp','#pair h2':'pair','#pair p':'addressHint',
+    '#pair h2':'pair','#pair p':'addressHint',
     '#ai':'aiSettings','#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
   })) {
     q(selector).textContent = t(key);
   }
   for (const method of ['upload','play','direct']) $(method).title=t(method+'Hint');
+  $('compile').title=t('compileHelp');
   $('play').setAttribute('aria-label',t('play'));
   $('menu').title=$('menu').ariaLabel=t('menu');
   $('lesson').setAttribute('aria-label',t('tools'));
   $('tools').setAttribute('aria-label',t('menu'));
-  $('runtime').title=$('runtime').ariaLabel='Python · '+t(editor?'ready':'start');
+  showRuntime();
   $('language').value = language;
   $('guides').textContent = t('guides');
   if (window.browserStudio && window!==parent) parent.postMessage({studioLanguage:id},location.origin);
   renderConnection();
   files?.render();
   problems?.render();
-  q('#simulate span').textContent = '  '+t('simulate');
+  q('#simulate span').textContent = $('simulate').title = t('simulate');
   ['examples','chime','touchDemo','loops','message'].forEach((key,i) =>
     $('sample').options[i].text = t(key));
   q('#sample optgroup').label = t('readyMade');

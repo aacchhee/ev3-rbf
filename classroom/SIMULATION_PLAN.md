@@ -1,6 +1,22 @@
-# Future simulation field
+# Virtual EV3 plan
 
-This is a separate project. The current virtual brick replays a lesson with supplied inputs.
+The virtual brick replays a lesson with supplied inputs. It knows every block in the palette and
+explains any step it cannot do. It is a preview, not proof that the robot behaves the same way.
+
+## After the hardware tests
+
+Expanding the virtual EV3 waits for the first tests on a real EV3. The measurements decide what to build.
+
+1. Run the same lessons on the EV3 and on the virtual brick. Note every difference in timing,
+   motor angle, stopping, sensor readings, sound and screen.
+2. Correct the virtual brick where it differs. Start with motor speed and ramps, **hold** and
+   **brake**, sensor delay and the time a loop takes. Keep each recorded run as a test.
+3. Explain what still differs in the simulation itself, in all four languages.
+4. Then build the simulation field below.
+
+## Simulation field
+
+This is a separate project.
 
 The first exercise should work entirely on one tablet. Place an Endeavour or Discovery
 on a field, add a wall and a strip of dark tape, and program the robot to follow the line

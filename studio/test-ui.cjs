@@ -46,8 +46,6 @@ let browser, page, file;
       (innerWidth / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 1000 ||
        innerHeight / Number(getComputedStyle(document.documentElement).getPropertyValue('--size')) < 450));
     if (await page.isVisible('#'+id)) return;
-    // The simulation lives beside the virtual brick, which is a drawer on small screens.
-    if (await page.evaluate(id => Boolean(document.querySelector('aside #'+id)),id)) return click('inspect');
     if (await page.isVisible('#menu')) await page.click('#menu');
   };
   const click = async id => { await reveal(id); await page.click('#'+id); await done(); };
@@ -185,7 +183,15 @@ let browser, page, file;
   await page.reload();
   await page.waitForSelector('#play:enabled');
   assert.equal(await page.inputValue('#code'),file);
-  await page.setViewportSize({width:900,height:620});
+  // The virtual brick stands beside the code where both fit, and a simulation opens it elsewhere.
+  const brick = () => page.isVisible('#screen');
+  await page.setViewportSize({width:920,height:620});
+  await page.waitForFunction(() => !document.documentElement.classList.contains('drawer'));
+  assert.ok(await brick());
+  await page.setViewportSize({width:880,height:620});
+  await page.waitForFunction(() => document.documentElement.classList.contains('drawer'));
+  assert.ok(!await brick());
+  for (const id of ['compile','simulate']) assert.ok(await page.isVisible('#'+id));
   await reveal('sample');
   await page.selectOption('#sample','touch');
   await done();

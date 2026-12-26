@@ -26,6 +26,9 @@ TESTS = {"when_color": "color_is", "when_touch": "pressed", "when_distance": "di
          "when_angle": "angle_is", "when_button": "button_is", "wait_color": "color_is",
          "wait_touch": "pressed", "wait_distance": "distance_is", "wait_angle": "angle_is",
          "wait_button": "button_is"}
+SENSORS = {"pressed", "color", "color_is", "reflection", "light_is", "ambient", "ambient_is",
+           "distance", "distance_is", "angle", "angle_is", "gyro_rate", "proximity", "remote",
+           "beacon_heading", "beacon_distance"}
 SOUNDS = {"chime": (660, .35), "click": (900, .06), "alert": (330, .45), "pop": (520, .12)}
 
 
@@ -175,6 +178,7 @@ class Machine:
         self.active = {}    # stack -> its latest task
         self.seq, self.current = 0, 0
         self.operations = 0
+        self.at = None      # the statement being worked on
         self.functions = {s["args"][0]: s for s in program if s["op"] == "define"}
         self.finished = False
 
@@ -228,6 +232,8 @@ class Machine:
             return button if op == "button" else (BUTTONS[button] == a[0]) == (a[1] == "pressed")
         if op == "rgb":
             return self.device.read(f"rgb_{a[0]}", integer(a[1], 1, 4))
+        if op not in SENSORS:
+            raise ValueError(f"{op} is not on the virtual brick")
         p = integer(a[0], 1, 4)
         if op == "remote":
             channel = integer(a[1], 1, 4)
@@ -405,7 +411,7 @@ class Machine:
             d.display(op, a)
             return a[1] if op == "image_for" else 0
         else:
-            raise ValueError(f"Unknown action {op}")
+            raise ValueError(f"{op} is not on the virtual brick")
         return 0
 
     def busy(self, stack):
@@ -423,12 +429,13 @@ class Machine:
         if depth > 24:
             raise ValueError("Too many nested calls")
         for b in body:
-            op = b["op"]
+            op, self.at = b["op"], b
             if op == "wait_until" or op in TESTS:
                 if op in TESTS:
                     self.tests[id(b)] = dict(b, op=TESTS[op])
                 while not self.condition(b, env):
                     yield .02
+                    self.at = b
                 continue
             a = [] if op == "until" else [self.value(x, env) for x in b["args"]]
             if op in ("if", "if_else"):
@@ -439,6 +446,7 @@ class Machine:
                     limit = MOTION_LIMIT if self.device.running else self.limits[id(b)]
                     remaining = limit
                 while count is None or count > 0:
+                    self.at = b
                     if op == "until":
                         # The VM still tests the condition after the last permitted iteration.
                         if self.condition(b, env):
@@ -500,6 +508,7 @@ class Machine:
             while not self.finished and device.now <= seconds:
                 self.current = 0
                 for s in hats:
+                    self.at = s
                     hit = bool(self.condition(s, {}))
                     if hit and not self.edge.get(id(s), False) and not self.busy(s):
                         self.spawn(s)
@@ -518,6 +527,9 @@ class Machine:
                             raise ValueError("Simulation step limit reached")
                         try:
                             due = device.now + next(gen)
+                        except (ValueError, TypeError, ArithmeticError) as error:
+                            error.block = self.at
+                            raise
                         except StopIteration:
                             self.tasks.pop(task, None)
                             break

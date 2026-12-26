@@ -95,10 +95,12 @@ header svg { flex-shrink:0 }
 .drawer aside { display:none; position:absolute; top:0; right:0; height:100%; z-index:120; box-shadow:-12px 0 40px #22305622 }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
-.narrow header #runtime,.narrow header strong,.narrow header>svg,.narrow header .spacer { display:none }
-.narrow header { padding:5px 8px; flex-wrap:wrap; max-height:50dvh }
+.narrow header strong,.narrow header>svg,.narrow header .spacer { display:none }
+.narrow header { position:relative; padding:5px 8px; flex-wrap:wrap; max-height:50dvh }
 .narrow :is(header,#robot)>button { flex:none; max-width:100%; white-space:normal }
-.narrow #lesson { display:none }
+#lesson[hidden],.narrow #lesson .spacer { display:none }
+.narrow #lesson { padding:5px 8px }
+@media(max-width:899px) { :root:not(.laid) :is(aside,#lesson) { display:none } }
 #blockZoom { display:flex; gap:3px }
 #fit svg { display:block; margin:auto }
 .narrow .history { top:4px; right:24px }
@@ -117,13 +119,18 @@ header svg { flex-shrink:0 }
 .tiny footer { max-height:calc(16vh / var(--size)) }
 dialog { max-width:calc(94vw / var(--size)) }
 footer { max-height:calc(20vh / var(--size)) }
-#runtime { flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
-#runtime.ready { background:#8be6cf }
+/* Says what is loading or what went wrong, then leaves. */
+#runtime { display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#ffdf9e }
+#runtime::before { content:''; flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
+#runtime.ready { color:#8be6cf } #runtime.ready::before { background:#8be6cf }
+#runtime.failed { color:#ffcfbf } #runtime.failed::before { background:#ff8d6b }
+#runtime:empty,.embedded #runtime { display:none }
+.narrow #runtime { position:absolute; top:100%; left:0; right:0; z-index:130; padding:8px 14px; background:#22345a }
 #play,#connect { min-height:46px; font-size:15px; font-weight:650; padding:6px 13px }
 #play { padding-inline:20px; font-size:16px; font-weight:700 }
 .tiny #play span { display:none }
 .tiny #play::after { content:' EV3' }
-#robotGroup span,#simulate span { margin-left:4px }
+#robotGroup span { margin-left:4px }
 #connecting { width:29rem; max-height:calc(92dvh / var(--size)); color:var(--ink); line-height:1.5; overflow:auto }
 #connecting h2 { margin:0 }
 #connecting .actions { flex-wrap:wrap; justify-content:flex-end }
@@ -134,7 +141,6 @@ footer { max-height:calc(20vh / var(--size)) }
 #cue { max-width:100%; font-size:14px; font-weight:600; text-align:center; color:#163a42; overflow-wrap:anywhere }
 #timeline { accent-color:#147565; height:8px; width:100% }
 aside.running .device { box-shadow:inset 0 0 0 3px #23ac8f; background:#e2f6f3 }
-#simulate.stop { background:#ffcfbf; color:#711e14 }
 #events .current { background:#daf6f0; color:#164c43 }
 @media(max-width:1460px) {
   header strong { font-size:18px }
@@ -192,7 +198,6 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 
 /* The bar holds the three things used all the time: zoom, the robot with its battery, and running on it.
    Mint marks the main action. Violet marks where you are. Everything else is in the lesson row or the menu. */
-#runtime.ready { display:none }
 #menu { background:#22345a; border-color:transparent }
 #menu:hover,.expanded #menu { background:#33486f }
 #menu b { font-size:18px; line-height:1 }
@@ -236,9 +241,6 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #lesson #files { padding-right:11px; margin-right:4px; border-right:1px solid var(--line) }
 #canvas .blocklyTrash { cursor:pointer }
 .dragging #canvas .blocklyTrash { opacity:1!important; filter:sepia(1) saturate(9) hue-rotate(-45deg) }
-#checks { margin:14px 0 10px }
-#checks button { display:block; width:100%; margin-top:9px; white-space:normal }
-#checks small { display:block; margin:3px 2px 0 }
 /* Tabs appear with the second open program. */
 #tabs { display:flex; gap:4px; padding:5px 12px 0; overflow-x:auto; flex-shrink:0; background:#eef1f8; border-bottom:1px solid var(--line); zoom:var(--size) }
 #tabs[hidden] { display:none }
@@ -253,7 +255,16 @@ html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
 #mismatch button { white-space:normal; min-height:44px }
 #mismatch #mismatchStay { background:var(--accent); border-color:var(--accent); color:white }
 #canvas .loose>.blocklyPath { stroke:#c8321f; stroke-width:4px; stroke-dasharray:8 5 }
-#simulate { width:100%; margin-bottom:12px; color:var(--accent); border-color:#dad5fa }
+/* Checking and simulating stay in view, but quieter than the robot. */
+#tryout { display:flex; flex:none; gap:7px }
+#tryout button { color:var(--accent); border-color:#dad5fa }
+header #tryout button { min-height:46px; color:#e9edf6; background:#22345a; border-color:#5270a8 }
+header #tryout button:hover { background:#33486f }
+#lesson #sample { width:13.5rem }
+#tryout #simulate.stop { background:#ffcfbf; color:#711e14 }
+.tiny #tryout { flex:1 } .tiny #tryout button { flex:1 1 auto; padding-inline:6px }
+@media(max-width:899px) { .low #tryout span { display:none } .low #tryout button { min-width:46px; padding:0 } }
+footer.good { color:#0d5a48; background:#e0f6ef }
 /* The site has its own title bar. Keep a single brand above the editor. */
 .embedded header>svg,.embedded header strong { display:none }
 .embedded header { border-top:1px solid #31415c }

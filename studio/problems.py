@@ -34,6 +34,9 @@ SYNTAX = [(re.compile(pattern), code) for pattern, code in (
     (r"expected ':'", "Colon"),
 )]
 ROBOT = [(re.compile(pattern), code) for pattern, code in (
+    (r"(?P<op>\w+) is not on the virtual brick", "Virtual"),
+    (r"from 1 to 0$", "ListItem"),
+    (r"Simulation step limit|Too many active stacks|Too many nested calls", "Endless"),
     (r"Too many inputs for (?P<name>\w+)|(?P<name2>\w+) needs \w+$|Check the (?P<name3>\w+) inputs|"
      r"Check the inputs for (?P<name4>\w+)|Use one duration, speed and turn|"
      r"Use seconds, degrees or rotations|(?P<name5>\w+) expects \d+ inputs|simple inputs|several inputs", "Inputs"),
@@ -47,7 +50,7 @@ ROBOT = [(re.compile(pattern), code) for pattern, code in (
     (r"Keep numbers and text apart in (?P<name>\w+)", "Mixed"),
     (r"Use a number here|Compare a number", "NotNumber"),
     (r"Text can only be compared", "TextCompare"),
-    (r"has no answer", "NoAnswer"),
+    (r"has no answer|(?:division|modulo) by zero|math domain|expected a positive", "NoAnswer"),
     (r"Put the smaller number first", "Order"),
     (r"Use a whole number|must be an integer", "Whole"),
     (r"choose a sensor port", "Port"),
@@ -226,6 +229,11 @@ def entry(found, message, *, line=None, block=None, stage="python"):
     return dict(code=code, params=params, stage=stage, detail=message,
                 line=line if line is not None else getattr(block, "line", None),
                 path=getattr(block, "path", None), op=block["op"] if block else None)
+
+
+def refused(error):
+    """Explain a step that stopped the simulation."""
+    return entry(describe(str(error), error.block), str(error), block=error.block, stage="robot")
 
 
 def locate(program):

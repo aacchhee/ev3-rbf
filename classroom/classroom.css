@@ -35,6 +35,12 @@ body { margin:0; overflow:hidden; }
 #quarto-document-content .nav-tabs .nav-link.active { color:white; border-bottom-color:#8be6cf; }
 #quarto-document-content .nav-tabs .nav-link:focus-visible,#credits summary:focus-visible,#siteLanguage:focus-visible,#siteAI:focus-visible {
   outline:3px solid #ffb454; outline-offset:-3px; box-shadow:none; }
+#siteState { display:flex; align-items:center; gap:9px; padding:3px 12px 0; font-size:.94rem; font-weight:600; color:#ffdf9e; min-width:0; }
+#siteState[hidden],#siteState [hidden] { display:none; }
+#siteState::before { content:''; flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67; }
+#siteState.ready { color:#8be6cf; } #siteState.ready::before { background:#8be6cf; }
+#siteState.failed { color:#ffcfbf; } #siteState.failed::before { background:#ff8d6b; }
+#siteState button { flex:none; min-height:32px; padding:0 12px; font:inherit; color:#172541; background:#ffcfbf; border:0; border-radius:8px; cursor:pointer; }
 /* Language is chosen once, so it is a globe here. Opening it lists the languages. */
 #siteLanguage { appearance:none; width:42px; padding:0; color:transparent; border-color:transparent; cursor:pointer;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9e3fa' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9'/%3E%3Cpath d='M3.5 9h17M3.5 15h17'/%3E%3C/svg%3E") center/23px no-repeat; }
@@ -44,6 +50,9 @@ body { margin:0; overflow:hidden; }
 #siteLanguage option { color:#192846; background:white; }
 #credits summary { color:#d9e3fa; }
 @media(max-width:570px) {
-  #quarto-document-content .nav-tabs { padding-left:3px; background-image:none; }
+  #quarto-document-content .nav-tabs { padding:0 132px 0 3px; background-image:none; }
   #quarto-document-content .nav-link { display:flex; align-items:center; text-align:left; padding:3px .4rem 0; }
+  /* No room beside the guides on a phone, so it takes the line below. */
+  #siteState { flex-wrap:wrap; position:absolute; top:var(--tabs,46px); left:0; right:0; z-index:10; padding:8px 14px; background:#22345a; }
+  #siteState span { flex:1 1 70%; }
 }

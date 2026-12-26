@@ -26,7 +26,7 @@
       <path fill="#8be6cf" d="M2 8h6V4h8v4h4V4h8v4h6v12H23v4h-9v-4H2z"/>
       <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
     </svg>
-    <strong>Brick Studio</strong><span id="runtime" role="status" aria-label="Python" title="Python"></span>
+    <strong>Brick Studio</strong><span id="runtime" role="status"></span>
     <div id="blockZoom" role="group" aria-label="Workspace zoom">
       <button id="fewer" aria-label="Zoom out blocks">−</button>
       <button id="fit" aria-label="Fit" title="Fit">
@@ -60,7 +60,7 @@
       <section id="viewGroup">
         <h2>View</h2>
         <button id="palette">Hide block list</button>
-        <button id="inspect" aria-expanded="false">Preview</button>
+        <button id="inspect" aria-expanded="false">Virtual brick</button>
         <div class="scale" role="group" aria-label="App zoom">
           <b aria-hidden="true">Aa</b>
           <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
@@ -83,6 +83,10 @@
       </div>
     </div>
     <div class="spacer"></div>
+    <div id="tryout">
+      <button id="compile" disabled><b aria-hidden="true">✓</b> <span>Check program</span></button>
+      <button id="simulate" aria-label="Run simulation" disabled><b aria-hidden="true">▷</b> <span>Run simulation</span></button>
+    </div>
     <select id="sample" aria-label="Try an example">
       <option value="">Try an example</option>
       <optgroup label="Ready-made programs">
@@ -105,7 +109,6 @@
     </section>
     <aside>
       <div class="title"><h2>Virtual brick</h2><span class="badge">OFFLINE</span><button id="close" aria-label="Close preview">×</button></div>
-      <button id="simulate" aria-label="Run simulation" disabled><b>▷</b><span> Run simulation</span></button>
       <div class="device">
         <canvas id="screen" width="178" height="128" aria-label="Simulated EV3 screen"></canvas>
         <output id="cue" hidden></output>
@@ -114,7 +117,7 @@
       </div>
       <div id="angles"></div>
       <div class="title"><h2 id="logHeading">Run log</h2><span id="elapsed"></span></div>
-      <div id="events">Press Simulate to try your lesson.</div>
+      <div id="events">Run a simulation to see the lesson here.</div>
       <details>
         <summary>Sensor inputs</summary>
         <label>Port <select id="port"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
@@ -122,10 +125,6 @@
         <label>Brick button <select id="button"></select></label>
         <label>Preview length (s) <input id="limit" type="number" value="10" min="1" max="60"></label>
       </details>
-      <div id="checks">
-        <h2>Check without a robot</h2>
-        <button id="compile" aria-describedby="compileHelp">Check program</button><small id="compileHelp"></small>
-      </div>
     </aside>
   </main>
   <section id="problems" hidden></section>

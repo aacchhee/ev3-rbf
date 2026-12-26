@@ -68,15 +68,15 @@ let browser, answer;
   // An answer stays while its problem does, and goes with it.
   await python('robot.led("red")\nrobot.beep(120, 0.2)\nrobot.wait(2)');
   assert.equal(await page.locator('#problems .answer .place').count(),1);
-  await python('robot.led("red")\nrobot.beep(320, 0.2)\nrobot.wait(20)');
+  await python('robot.led("red")\nrobot.beep(320, 0.2)\nrobot.wait(4000)');
   assert.equal(await page.locator('#problems .answer .place').count(),0);
 
   // Block users read about blocks, in their language, whatever the provider writes.
-  for (const [language,words] of [['en','write Hi on line 1'],['de','Hi in Zeile 1 schreiben'],['ru','Hi'],['nb','Hi']]) {
+  for (const [language,words] of [['en','write Hi on line 13'],['de','Hi in Zeile 13 schreiben'],['ru','Hi'],['nb','Hi']]) {
     await page.evaluate(async language => {
       $('language').value = language;
       await $('language').onchange();
-      editor.load((await send('convert',{source:'robot.led("red")\nfor _ in range(2):\n    robot.write("Hi", 1)'})).program);
+      editor.load((await send('convert',{source:'robot.led("red")\nfor _ in range(2):\n    robot.write("Hi", 13)'})).program);
       switchTo(false);
       // Blockly reports the new blocks a moment later.
       await new Promise(resolve => setTimeout(resolve,300));
