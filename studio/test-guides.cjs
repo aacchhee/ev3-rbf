@@ -1,5 +1,7 @@
 const assert=require('node:assert/strict');
 const own=require('node:fs').readdirSync(require('node:path').join(__dirname,'guides/own')).filter(id=>id!=='parts');
+const tracked=require('node:fs').readdirSync(require('node:path').join(__dirname,'guides/lessons/cad-tracked'));
+const stepDrawings=id=>tracked.filter(name=>name.startsWith(id+'-step-')).length;
 
 // Colours come with words, and a report leaves nothing to type.
 async function checkReports(book) {
@@ -331,7 +333,23 @@ module.exports=async book=>{
     assert.equal(await book.locator('#workshop select').count(),1);
     assert.equal(await steps.locator('option').count(),path.length?path.length+handset:await book.locator('.course:visible .step').count());
     const img=book.locator('#drawings .plate').last();
-    if(!path.length||handset){
+    const drawn=stepDrawings(id);
+    if(drawn){
+      // Our order for a model that its author published without steps: a drawing and its parts on every step.
+      assert.equal(await steps.locator('option').count(),drawn);
+      for(let i=0;i<drawn;i++){
+        if(i) await book.locator('#stepNext').click();
+        assert.ok((await img.getAttribute('src')).endsWith('/'+id+'-step-'+String(i+1).padStart(2,'0')+'.png'));
+        assert.ok(await book.locator('#drawings img').evaluateAll(async pics=>{
+          await Promise.all(pics.map(p=>p.decode()));
+          return pics.every(p=>p.naturalWidth>0);
+        }));
+        // The author's finished robot stands beside our last drawing.
+        assert.equal(await book.locator('#drawings img[src$="/'+id+'/1.webp"]').count(),Number(i===drawn-1));
+      }
+      assert.equal(await book.locator('#stepNext').isDisabled(),true);
+      assert.ok(await book.locator('body').evaluate(b=>b.scrollWidth<=b.clientWidth+1));
+    } else if(!path.length||handset){
       assert.ok((await img.getAttribute('src')).endsWith('/'+id+'.png'));
       assert.equal(await img.evaluate(async i=>{await i.decode();return Math.max(i.naturalWidth,i.naturalHeight);}),1440);
     }

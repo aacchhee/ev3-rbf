@@ -94,7 +94,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
         for (const {page,text,plate,parts,tray} of steps) {
           const sourcePage=page ?? lesson.pageForPlate?.[plate];
           if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
-          const ref=sourcePage || (pages===1?1:0);
+          const ref=sourcePage || (pages===1 && !plate?1:0);
           for (const part of tray?.split(' ')||[]) {
             assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
             assert.ok(plate && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);

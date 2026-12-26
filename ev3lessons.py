@@ -222,6 +222,10 @@ def _configurations(model):
                 {**model.wiring, "1": "color"}, "A24")
 
 
+# EV3 large motors do not fit the mounts of these NXT chassis, so the NXT motors stay.
+NXT = {"B": "motor", "C": "motor"}
+
+
 # The key is also the offline example name. NXT+EV3 means a conversion, never an NXT target.
 def _builds():
     yield from MODULAR.values()
@@ -243,8 +247,8 @@ def _builds():
     bumpers = {**BASE, "1": "touch", "2": "touch"}
     yield Model("NXT+EV3", "NXT Rov3r", NxtRov3r, "nxt-rov3r", {**bumpers, "A": "large"}, "A")
     yield Model("NXT+EV3", "NXTBot", NxtBot, "nxtbot", {**bumpers, "3": "color"}, "3")
-    yield Model("NXT+EV3", "NXT Driving Base", NxtDrivingBase, "nxt-driving-base", BASE)
-    yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", BASE)
+    yield Model("NXT+EV3", "NXT Driving Base", NxtDrivingBase, "nxt-driving-base", NXT)
+    yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", NXT)
     yield Model("NXT+EV3", "DomaBot", DomaBot, "domabot", {**BASE, "1": "touch"})
 
     edges = {"1": "color", "3": "color"}
@@ -254,7 +258,7 @@ def _builds():
                 {"A": "large", "D": "large", "1": "color", "4": "color"})
     yield Model("EV3", "SamBot", SamBot, "sambot", {**BASE, "2": "ultrasonic", "4": "ultrasonic"})
     yield Model("NXT+EV3", "4WD Sumo Bot", FourWheelSumo, "four-wheel-sumo",
-                {**BASE, "3": "color", "4": "ultrasonic"})
+                {**NXT, "3": "color", "4": "ultrasonic"})
     yield Model(31313, "Flipper SumoBot", FlipperSumo, "flipper-sumo",
                 {**tool, "3": "color", "4": "infrared"})
 

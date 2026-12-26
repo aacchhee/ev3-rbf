@@ -510,7 +510,7 @@ robots:
     summary: ["Steer this Home set rover with two motors. Add a colour sensor to read road markings or an infrared sensor for remote control.","Styr bilen fra hjemmesettet med to motorer. Legg til en fargesensor for veimerker eller en infrarød sensor for fjernstyring.","Два мотора управляют вездеходом из домашнего набора. Добавь датчик цвета для разметки или ИК-датчик для пульта.","Zwei Motoren lenken den Rover aus dem Heimset. Ergänze einen Farbsensor für Fahrbahnmarkierungen oder einen Infrarotsensor für die Fernsteuerung."]
     projects: ["eight","stripe","warehouse","ir"]
   - models: ["endeavour"]
-    summary: ["This rover can sense a wall from a distance and detect contact with its bumper.","Roboten kan oppdage en vegg på avstand og kjenne når støtfangeren treffer den.","Вездеход замечает стену на расстоянии и чувствует касание бампером.","Dieser Rover erkennt Wände aus der Ferne und spürt Berührungen mit seinem Stoßfänger."]
+    summary: ["This rover can sense a wall from a distance and feel when the button at its front touches it.","Roboten kan oppdage en vegg på avstand og merke når knappen foran treffer den.","Вездеход замечает стену на расстоянии и чувствует касание передней кнопкой.","Dieser Rover erkennt Wände aus der Ferne und spürt Berührungen mit dem Knopf vorn."]
     projects: ["park","radar","bump","patrol"]
   - models: ["driving-bas3"]
     summary: ["A moving fork turns this little driving base into a warehouse vehicle.","En bevegelig gaffel gjør denne lille bilen til en lagertruck.","Подвижные вилы превращают маленькую платформу в складской погрузчик.","Eine bewegliche Gabel macht aus der kleinen Fahrbasis einen Lagerstapler."]

@@ -49,11 +49,15 @@ The extra color sensor can come from your other set.
 ## NXT designs converted for the EV3
 
 **All seven conversions require an EV3 brick.** They target the chassis
-and sensor roles. An NXT brick cannot start these files. Adapt the mounts
-and use EV3 large drive motors, EV3 color in place of NXT light/color,
-and EV3 ultrasonic in place of NXT ultrasonic. Touch inputs accept EV3
-or NXT touch sensors. The inspector marks these rows `NXT+EV3`.
-Recheck gearing and direction after changing motors.
+and sensor roles. An NXT brick cannot start these files. Use EV3 color in
+place of NXT light/color and EV3 ultrasonic in place of NXT ultrasonic.
+Touch inputs accept EV3 or NXT touch sensors. The inspector marks these
+rows `NXT+EV3`.
+
+Keep the NXT motors in NXT Driving Base, NXT Camp Bot and the Four-Wheel
+Drive Sumo Bot. By calculation, EV3 large motors do not fit their mounts.
+In other designs, adapt the mounts and recheck gearing and direction after
+changing motors.
 
 | Design and instructions | Lesson | EV3 exercise |
 |---|---|---|
