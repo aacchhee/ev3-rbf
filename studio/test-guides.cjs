@@ -210,8 +210,8 @@ module.exports=async book=>{
   await book.locator('[data-id=droidbot-jr]').click();
   await checkCredit();
   assert.equal(await book.locator('#plateSource').isVisible(),false);
-  assert.equal(await book.locator('#stepNumber option').count(),61);
-  await book.locator('#stepNumber').selectOption('19');
+  assert.equal(await book.locator('#stepNumber option').count(),64);
+  await book.locator('#stepNumber').selectOption('21');
   assert.match(await book.locator('.step:visible').innerText(),/hollow end/);
   // Our drawing stands beside the author's page, never instead of it.
   await book.locator('#stepNumber').selectOption('25');

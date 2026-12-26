@@ -90,6 +90,7 @@ class Designs(TestCase):
             events, _, _ = simulate(e.endeavour(), inputs={1: (16, [contact]), 4: (30, [mm])})
             self.assertFalse(moves(events))
         self.assertFalse(moves(simulate(e.droidbot_jr(), inputs={4: (33, [25])})[0]))
+        self.assertEqual([m[1] for m in moves(replay("droidbot-jr").events)], [-15, -15])  # the sensor looks backwards
         self.assertFalse(moves(simulate(e.roost3r(), inputs={4: (33, [26])})[0]))
 
     def test_ring_edge_precedes_tool_and_motion(self):

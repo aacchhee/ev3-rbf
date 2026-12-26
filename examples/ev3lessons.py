@@ -19,13 +19,14 @@ def cor3(robot):
 
 @brick_lesson(robot=build.DroidBotJr)
 def droidbot_jr(robot):
+    # The infrared sensor sits at the rear, so the robot reverses towards what it sees.
     for _ in range(4):
         proximity = robot.proximity(4)
         robot.log(proximity)
         if proximity <= 25:
             robot.show("Blocked", proximity)
             break
-        robot.drive(0.15, speed=15)
+        robot.drive(0.15, speed=-15)
 
 
 @brick_lesson(robot=build.Homi3)

@@ -41,7 +41,7 @@ class Cor3(Robot):
 
 
 class DroidBotJr(_ModularBase):
-    """A single color sensor and an infrared module on the Home version."""
+    """Home version with one color sensor. The infrared sensor on 4 looks backwards."""
 
 
 class Homi3(_ModularBase):
@@ -240,7 +240,7 @@ def _builds():
                 {**tool, "1": "color", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A24")
     yield Model(45544, "COR3", Cor3, "cor3", tool)
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
-                {**tool, "1": "touch", "2": "gyro", "3": "color", "4": "infrared"}, "A123")
+                {**tool, "1": "touch", "3": "color", "4": "infrared"}, "A13")
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
     yield Model(45544, "Endeavour", Endeavour, "endeavour",
                 {**tool, "1": "touch", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A23")
