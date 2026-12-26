@@ -17,35 +17,35 @@
 
 ## [Build the motor frame]{lang="en"} [Bygg motorrammen]{lang="nb"} [Соберите раму с моторами]{lang="ru"} [Motorrahmen bauen]{lang="de"} {#enterprise-frame}
 
-[[Pin the two large motors to the rectangular frame. The red hubs face out and the cable sockets face the same end. On each side, push the round end of a blue axle pin into the hollow end of the red pin shown in the close-up. The blue axle end sticks out.]{lang="en"}
-[Fest de to store motorene til den rektangulære rammen med pinner. De røde navene skal vende utover og kabelkontaktene mot samme ende. På hver side stikker du den runde enden av en blå akselpinne inn i den hule enden av den røde pinnen som vist på detaljbildet. Den blå akselenden skal stikke ut.]{lang="nb"}
-[Закрепите два больших мотора на прямоугольной раме штифтами. Красные ступицы должны смотреть наружу, а разъёмы для кабелей — в одну сторону. С каждой стороны вставьте круглый конец синего штифта с осью в полый конец красного штифта, как на крупном плане. Синий конец с осью должен выступать наружу.]{lang="ru"}
-[Befestige die beiden großen Motoren mit Stiften am rechteckigen Rahmen. Die roten Naben zeigen nach außen, die Kabelbuchsen zum selben Ende. Stecke auf jeder Seite das runde Ende eines blauen Achsstifts in das hohle Ende des roten Stifts wie in der Detailansicht. Das blaue Achsende steht heraus.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="110 87 406 177" data-build="465 54 612 200"}
+[[Pin the two large motors to the rectangular frame with four red stop pins. The red hubs face out and the cable sockets face the same end. On each side, find the red pin nearest the cable sockets. Push the cross-shaped end of a blue pin into its hollow end. The round blue end sticks out, as in the close-up.]{lang="en"}
+[Fest de to store motorene til den rektangulære rammen med fire røde stoppinner. De røde navene skal vende utover og kabelkontaktene mot samme ende. Finn den røde pinnen nærmest kabelkontaktene på hver side. Stikk den kryssformede enden av en blå pinne inn i den hule enden. Den runde blå enden skal stikke ut, som på detaljbildet.]{lang="nb"}
+[Закрепите два больших мотора на прямоугольной раме четырьмя красными штифтами с упором. Красные ступицы должны смотреть наружу, а разъёмы для кабелей в одну сторону. С каждой стороны найдите красный штифт, который ближе к разъёмам. Вставьте в его полый конец крестообразный конец синего штифта. Круглый синий конец должен выступать наружу, как на крупном плане.]{lang="ru"}
+[Befestige die beiden großen Motoren mit vier roten Stoppstiften am rechteckigen Rahmen. Die roten Naben zeigen nach außen, die Kabelbuchsen zum selben Ende. Suche auf jeder Seite den roten Stift, der näher an den Kabelbuchsen sitzt. Stecke das kreuzförmige Ende eines blauen Stifts in sein hohles Ende. Das runde blaue Ende steht heraus wie in der Detailansicht.]{lang="de"}]{.step data-step="1" data-page="3" data-parts="110 87 406 177" data-build="465 54 612 200"}
 
-[[Fix the short black beam to the frame with two black pins. Leave the two blue pins pointing out.]{lang="en"}
-[Fest den korte svarte bjelken til rammen med to svarte pinner. La de to blå pinnene peke utover.]{lang="nb"}
-[Прикрепите короткую чёрную балку к раме двумя чёрными штифтами. Два синих штифта должны выступать наружу.]{lang="ru"}
-[Befestige den kurzen schwarzen Balken mit zwei schwarzen Stiften am Rahmen. Die beiden blauen Stifte zeigen nach außen.]{lang="de"}]{.step data-step="2" data-page="3" data-parts="110 197 167 286" data-build="465 201 612 342"}
+[[Pin the black five-hole beam to the rear of the frame with two black pins, one in each end hole. Push two blue pins into the holes next to them. The cross-shaped blue ends point out to the rear.]{lang="en"}
+[Fest den svarte bjelken med fem hull bak på rammen med to svarte pinner, én i hvert endehull. Sett to blå pinner i hullene ved siden av. De kryssformede blå endene skal peke bakover.]{lang="nb"}
+[Прикрепите чёрную балку с пятью отверстиями к раме сзади двумя чёрными штифтами, по одному в каждое крайнее отверстие. В соседние отверстия вставьте два синих штифта. Их крестообразные концы должны смотреть назад.]{lang="ru"}
+[Befestige den schwarzen Balken mit fünf Löchern mit zwei schwarzen Stiften hinten am Rahmen, je einen in jedem Endloch. Stecke zwei blaue Stifte in die Löcher daneben. Ihre kreuzförmigen Enden zeigen nach hinten.]{lang="de"}]{.step data-step="2" data-page="3" data-parts="110 197 167 286" data-build="465 201 612 342"}
 
-[[Join the long and angled beams as shown in the inset. Pin this upright to the motor frame.]{lang="en"}
-[Sett sammen den lange og den vinklede bjelken som vist i detaljbildet. Fest støtten stående på motorrammen.]{lang="nb"}
-[Соедините длинную и угловую балки, как на маленьком рисунке. Закрепите получившуюся стойку на раме штифтами.]{lang="ru"}
-[Verbinde den langen und den abgewinkelten Balken wie im Detailbild. Befestige die Stütze aufrecht am Motorrahmen.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="110 338 217 452" data-build="453 342 663 470"}
+[[Join the L-shaped beam to the long black beam with two black pins. Put two more black pins in the short arm, as in the small picture. Now look at the motors from behind, with the red hubs pointing away from you. Push the bottom hole of the long beam onto the round blue pin on the left.]{lang="en"}
+[Fest den L-formede bjelken til den lange svarte bjelken med to svarte pinner. Sett to svarte pinner til i den korte armen, som på det lille bildet. Se på motorene bakfra, med de røde navene vendt bort fra deg. Skyv det nederste hullet i den lange bjelken inn på den runde blå pinnen til venstre.]{lang="nb"}
+[Соедините Г-образную балку с длинной чёрной балкой двумя чёрными штифтами. Ещё два чёрных штифта вставьте в короткое плечо, как на маленьком рисунке. Посмотрите на моторы сзади: красные ступицы направлены от вас. Наденьте нижнее отверстие длинной балки на круглый синий штифт слева.]{lang="ru"}
+[Verbinde den L-förmigen Balken mit zwei schwarzen Stiften mit dem langen schwarzen Balken. Stecke zwei weitere schwarze Stifte in den kurzen Schenkel wie im kleinen Bild. Schau nun von hinten auf die Motoren, die roten Naben zeigen von dir weg. Schiebe das unterste Loch des langen Balkens auf den runden blauen Stift links.]{lang="de"}]{.step data-step="3" data-page="3" data-parts="110 338 217 452" data-build="453 342 663 470"}
 
-[[Fit the bent support to the side of the EV3. Lower the brick onto the motor frame with the display facing up.]{lang="en"}
-[Fest den bøyde støtten på siden av EV3-klossen. Senk klossen ned på motorrammen med skjermen opp.]{lang="nb"}
-[Установите изогнутую опору сбоку блока EV3. Опустите блок на раму экраном вверх.]{lang="ru"}
-[Bringe die gebogene Stütze seitlich am EV3-Stein an. Setze den Stein mit dem Bildschirm nach oben auf den Motorrahmen.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="110 466 358 658" data-build="446 470 689 663"}
+[[Hold the EV3 brick over the motors. The display faces up and ports 1 to 4 are above the red hubs. Push the brick sideways onto the two black pins at the top of the upright. Then build the bent support from the small pictures. Push its four pin ends into the brick and the motor from the same side as the upright. The last small picture shows that side.]{lang="en"}
+[Hold EV3-klossen over motorene. Skjermen skal vende opp, og port 1 til 4 skal være over de røde navene. Skyv klossen sidelengs inn på de to svarte pinnene øverst på støtten. Bygg så den bøyde støtten etter de små bildene. Skyv de fire pinneendene inn i klossen og motoren fra samme side som støtten. Det siste lille bildet viser denne siden.]{lang="nb"}
+[Держите блок EV3 над моторами. Экран смотрит вверх, а порты 1–4 находятся над красными ступицами. Сдвиньте блок вбок на два чёрных штифта в верхней части стойки. Затем соберите изогнутую опору по маленьким рисункам. Вставьте четыре конца её штифтов в блок и мотор с той же стороны, где стоит стойка. Эта сторона показана на последнем маленьком рисунке.]{lang="ru"}
+[Halte den EV3-Stein über die Motoren. Der Bildschirm zeigt nach oben, die Anschlüsse 1 bis 4 liegen über den roten Naben. Schiebe den Stein seitlich auf die beiden schwarzen Stifte oben an der Stütze. Baue dann die gebogene Stütze nach den kleinen Bildern. Stecke ihre vier Stiftenden von derselben Seite in den Stein und den Motor. Das letzte kleine Bild zeigt diese Seite.]{lang="de"}]{.step data-step="4" data-page="3" data-parts="110 466 358 658" data-build="446 470 689 663"}
 
-[[Make the second upright. Attach it on the other side, next to the motor sockets.]{lang="en"}
-[Bygg den andre loddrette støtten. Fest den på motsatt side, ved motorenes kabelkontakter.]{lang="nb"}
-[Соберите вторую стойку. Установите её с другой стороны рядом с разъёмами моторов.]{lang="ru"}
-[Baue die zweite senkrechte Stütze. Befestige sie auf der anderen Seite neben den Motorbuchsen.]{lang="de"}]{.step data-step="5" data-page="3" data-parts="110 658 197 807" data-build="449 663 669 850"}
+[[Build the second upright as a mirror image of the first. Push it on from the other side. The bottom hole goes onto the round blue pin and the two black pins at the top go into the brick.]{lang="en"}
+[Bygg den andre loddrette støtten som et speilbilde av den første. Skyv den på fra den andre siden. Det nederste hullet skal inn på den runde blå pinnen, og de to svarte pinnene øverst skal inn i klossen.]{lang="nb"}
+[Соберите вторую стойку как зеркальное отражение первой. Установите её с другой стороны. Нижнее отверстие надевается на круглый синий штифт, а два чёрных штифта сверху входят в блок.]{lang="ru"}
+[Baue die zweite senkrechte Stütze spiegelbildlich zur ersten. Stecke sie von der anderen Seite auf. Das unterste Loch kommt auf den runden blauen Stift, die beiden schwarzen Stifte oben kommen in den Stein.]{lang="de"}]{.step data-step="5" data-page="3" data-parts="110 658 197 807" data-build="449 663 669 850"}
 
-[[Add the second bent support. Check both sides against the drawing before pressing the pins home.]{lang="en"}
-[Sett på den andre bøyde støtten. Sammenlign begge sider med tegningen før du trykker pinnene helt inn.]{lang="nb"}
-[Установите вторую изогнутую опору. Сверьте обе стороны с рисунком, затем вдавите штифты до конца.]{lang="ru"}
-[Setze die zweite gebogene Stütze ein. Vergleiche beide Seiten mit der Zeichnung, bevor du die Stifte ganz hineindrückst.]{lang="de"}]{.step data-step="6" data-page="3" data-parts="110 847 197 1041" data-build="450 850 697 1044"}
+[[Build the second bent support as a mirror image of the first. Push its four pin ends into the brick and the motor on this side.]{lang="en"}
+[Bygg den andre bøyde støtten som et speilbilde av den første. Skyv de fire pinneendene inn i klossen og motoren på denne siden.]{lang="nb"}
+[Соберите вторую изогнутую опору как зеркальное отражение первой. Вставьте четыре конца её штифтов в блок и мотор с этой стороны.]{lang="ru"}
+[Baue die zweite gebogene Stütze spiegelbildlich zur ersten. Stecke ihre vier Stiftenden auf dieser Seite in den Stein und den Motor.]{lang="de"}]{.step data-step="6" data-page="3" data-parts="110 847 197 1041" data-build="450 850 697 1044"}
 
 ::::
 
@@ -53,50 +53,50 @@
 
 ## [Fit the wheels]{lang="en"} [Monter hjulene]{lang="nb"} [Установите колёса]{lang="ru"} [Räder montieren]{lang="de"} {#enterprise-wheels}
 
-[[Attach an L-shaped beam beside one motor socket. Point its long arm towards the rear.]{lang="en"}
-[Fest en L-formet bjelke ved den ene motorkontakten. Den lange armen skal peke bakover.]{lang="nb"}
-[Закрепите Г-образную балку рядом с разъёмом одного мотора. Длинное плечо направьте назад.]{lang="ru"}
-[Befestige einen L-förmigen Balken neben einer Motorbuchse. Der lange Schenkel zeigt nach hinten.]{lang="de"}]{.step data-step="7" data-page="4" data-parts="166 62 225 148" data-build="411 51 590 262"}
+[[Push two black pins into the short arm of an L-shaped beam, as in the small picture. Pin it to the outside of the upright on the USB side. Its lower edge is level with the bottom of the upright and its long arm points to the rear.]{lang="en"}
+[Sett to svarte pinner i den korte armen på en L-formet bjelke, som på det lille bildet. Fest den på utsiden av støtten på USB-siden. Underkanten skal være like langt nede som støtten, og den lange armen skal peke bakover.]{lang="nb"}
+[Вставьте два чёрных штифта в короткое плечо Г-образной балки, как на маленьком рисунке. Закрепите её снаружи на стойке со стороны USB. Нижние края балки и стойки должны быть на одном уровне, а длинное плечо должно смотреть назад.]{lang="ru"}
+[Stecke zwei schwarze Stifte in den kurzen Schenkel eines L-förmigen Balkens wie im kleinen Bild. Befestige ihn außen an der Stütze auf der USB-Seite. Seine Unterkante liegt auf einer Höhe mit dem unteren Ende der Stütze, der lange Schenkel zeigt nach hinten.]{lang="de"}]{.step data-step="7" data-page="4" data-parts="166 62 225 148" data-build="411 51 590 262"}
 
-[[Turn the chassis around. Attach the matching L-shaped beam so the two ends line up.]{lang="en"}
-[Snu understellet. Fest en tilsvarende L-formet bjelke slik at endene står på linje.]{lang="nb"}
-[Разверните шасси. Установите такую же Г-образную балку так, чтобы концы обеих балок были на одной линии.]{lang="ru"}
-[Drehe das Fahrgestell. Befestige den zweiten L-förmigen Balken so, dass beide Enden auf einer Linie liegen.]{lang="de"}]{.step data-step="8" data-page="4" data-parts="166 269 225 355" data-build="394 262 604 453"}
+[[Turn the robot around. Pin the second L-shaped beam to the other upright in the same way. Both long arms point to the rear and are level.]{lang="en"}
+[Snu roboten rundt. Fest den andre L-formede bjelken på den andre støtten på samme måte. Begge de lange armene skal peke bakover og være i samme høyde.]{lang="nb"}
+[Поверните робота другой стороной. Так же закрепите вторую Г-образную балку на другой стойке. Оба длинных плеча смотрят назад и находятся на одной высоте.]{lang="ru"}
+[Drehe den Roboter herum. Befestige den zweiten L-förmigen Balken genauso an der anderen Stütze. Beide langen Schenkel zeigen nach hinten und liegen auf gleicher Höhe.]{lang="de"}]{.step data-step="8" data-page="4" data-parts="166 269 225 355" data-build="394 262 604 453"}
 
-[[Make two matching rails. Fit one beside each red hub with the blue pins facing out.]{lang="en"}
-[Lag to like sideskinner. Fest én ved hvert røde nav med de blå pinnene vendt utover.]{lang="nb"}
-[Соберите две одинаковые боковые планки. Установите по одной рядом с каждой красной ступицей синими штифтами наружу.]{lang="ru"}
-[Baue zwei gleiche Seitenschienen. Befestige je eine neben jeder roten Nabe. Die blauen Stifte zeigen nach außen.]{lang="de"}]{.step data-step="9" data-page="4" data-parts="166 460 254 565" data-detail="604 450 722 519" data-build="394 453 602 645"}
+[[Make two identical rails from the long black beams. Put a blue pin in the second hole from the rear and a black pin in the third hole from the front. The cross-shaped blue end sticks out. Slide the rails in from the front, between the two motors, with the pins pointing outwards. Push each blue end into the cross-shaped hole in the raised part on top of the motor beside it.]{lang="en"}
+[Lag to like skinner av de lange svarte bjelkene. Sett en blå pinne i det andre hullet bakfra og en svart pinne i det tredje hullet forfra. Den kryssformede blå enden skal stikke ut. Skyv skinnene inn forfra mellom de to motorene, med pinnene vendt utover. Trykk hver blå ende inn i det kryssformede hullet i den opphøyde delen oppå motoren ved siden av.]{lang="nb"}
+[Соберите две одинаковые планки из длинных чёрных балок. Во второе отверстие сзади вставьте синий штифт, а в третье отверстие спереди чёрный. Крестообразный синий конец должен выступать. Задвиньте планки спереди между двумя моторами, штифтами наружу. Вставьте каждый синий конец в крестообразное отверстие в выступе сверху на соседнем моторе.]{lang="ru"}
+[Baue aus den langen schwarzen Balken zwei gleiche Schienen. Stecke einen blauen Stift in das zweite Loch von hinten und einen schwarzen Stift in das dritte Loch von vorne. Das kreuzförmige blaue Ende steht heraus. Schiebe die Schienen von vorne zwischen die beiden Motoren, die Stifte zeigen nach außen. Drücke jedes blaue Ende in das Kreuzloch im erhöhten Teil oben auf dem Motor daneben.]{lang="de"}]{.step data-step="9" data-page="4" data-parts="166 460 254 565" data-detail="604 450 722 519" data-build="394 453 602 645"}
 
-[[Slide a short dark grey axle through each rear support. Fit a yellow half bush inside each support, next to the rim.]{lang="en"}
-[Skyv en kort mørkegrå aksling gjennom hver av de bakre støttene. Sett en gul halvhylse på innsiden av hver støtte, ved felgen.]{lang="nb"}
-[Вставьте короткую тёмно-серую ось в каждую заднюю опору. Поставьте по жёлтой полувтулке с внутренней стороны каждой опоры рядом с ободом.]{lang="ru"}
-[Schiebe je eine kurze dunkelgraue Achse durch die hinteren Stützen. Setze innen an jeder Stütze eine gelbe Halbbuchse neben die Felge.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="166 652 215 713" data-build="394 645 608 852"}
+[[Push a short dark grey axle from the outside through the last hole of each long arm. The wide end of the axle stays outside. Slide a yellow half bush onto each axle on the inside.]{lang="en"}
+[Skyv en kort mørkegrå aksling utenfra gjennom det siste hullet i hver av de lange armene. Den brede enden av akslingen skal være på utsiden. Sett en gul halvhylse på hver aksling fra innsiden.]{lang="nb"}
+[Вставьте короткую тёмно-серую ось снаружи в последнее отверстие каждого длинного плеча. Широкий конец оси остаётся снаружи. С внутренней стороны наденьте на каждую ось жёлтую полувтулку.]{lang="ru"}
+[Schiebe je eine kurze dunkelgraue Achse von außen durch das letzte Loch jedes langen Schenkels. Das breite Ende der Achse bleibt außen. Stecke innen auf jede Achse eine gelbe Halbbuchse.]{lang="de"}]{.step data-step="10" data-page="4" data-parts="166 652 215 713" data-build="394 645 608 852"}
 
-[[Fit the two small rims on the rear axles. Point the red connectors towards the middle.]{lang="en"}
-[Sett de to små felgene på bakakslene. De røde koblingene skal peke inn mot midten.]{lang="nb"}
-[Наденьте два маленьких обода на задние оси. Направьте красные соединители к центру.]{lang="ru"}
-[Setze die beiden kleinen Felgen auf die hinteren Achsen. Die roten Verbinder zeigen zur Mitte.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="166 859 227 975" data-build="417 852 583 1060"}
+[[Slide a black rim onto each rear axle. These two rims stay without tyres. Push a long red connector onto the end of each axle, then a short red axle into the other end of each connector. The short axles point towards the middle.]{lang="en"}
+[Skyv en svart felg inn på hver bakaksling. Disse to felgene skal ikke ha dekk. Sett en lang rød kobling på enden av hver aksling, og så en kort rød aksling i den andre enden av hver kobling. De korte akslingene skal peke inn mot midten.]{lang="nb"}
+[Наденьте чёрный обод на каждую заднюю ось. На эти два обода шины не надевают. На конец каждой оси наденьте длинный красный соединитель, а в другой его конец вставьте короткую красную ось. Короткие оси смотрят к середине.]{lang="ru"}
+[Schiebe auf jede hintere Achse eine schwarze Felge. Diese beiden Felgen bleiben ohne Reifen. Stecke auf das Ende jeder Achse einen langen roten Verbinder und in dessen anderes Ende eine kurze rote Achse. Die kurzen Achsen zeigen zur Mitte.]{lang="de"}]{.step data-step="11" data-page="4" data-parts="166 859 227 975" data-build="417 852 583 1060"}
 
-[[Add the red connectors and secure the rear supports to the two blue pins.]{lang="en"}
-[Sett på de røde koblingene og fest de bakre støttene til de to blå pinnene.]{lang="nb"}
-[Добавьте красные соединители и закрепите задние опоры на двух синих штифтах.]{lang="ru"}
-[Setze die roten Verbinder ein und befestige die hinteren Stützen an den beiden blauen Stiften.]{lang="de"}]{.step data-step="12" data-page="5" data-parts="177 91 211 129" data-build="437 91 603 305"}
+[[Take one L-shaped beam off again together with its wheel. Push a red angle connector onto the blue pin at the rear. Put the L-shaped beam back so that the short red axle slides into the round hole of the connector. Do the same on the other side. The small pictures show the finished joint.]{lang="en"}
+[Ta av den ene L-formede bjelken igjen sammen med hjulet. Skyv en rød vinkelkobling inn på den blå pinnen bak. Sett den L-formede bjelken tilbake slik at den korte røde akslingen glir inn i det runde hullet i koblingen. Gjør det samme på den andre siden. De små bildene viser hvordan delene sitter sammen.]{lang="nb"}
+[Снова снимите одну Г-образную балку вместе с колесом. Наденьте красный угловой соединитель на синий штифт сзади. Верните Г-образную балку на место так, чтобы короткая красная ось вошла в круглое отверстие соединителя. Повторите с другой стороны. На маленьких рисунках показано готовое соединение.]{lang="ru"}
+[Nimm einen L-förmigen Balken mit seinem Rad noch einmal ab. Stecke einen roten Winkelverbinder auf den blauen Stift hinten. Setze den L-förmigen Balken wieder an, sodass die kurze rote Achse in das runde Loch des Verbinders gleitet. Mache dasselbe auf der anderen Seite. Die kleinen Bilder zeigen die fertige Verbindung.]{lang="de"}]{.step data-step="12" data-page="5" data-parts="177 91 211 129" data-build="437 91 603 305"}
 
-[[Fit one long axle and a yellow bush in each drive hub. Leave equal lengths sticking out.]{lang="en"}
-[Sett en lang aksling og en gul hylse i hvert drivnav. La akslingene stikke like langt ut.]{lang="nb"}
-[Вставьте в каждую ведущую ступицу длинную ось и жёлтую втулку. Обе оси должны выступать на одинаковую длину.]{lang="ru"}
-[Setze in jede Antriebsnabe eine lange Achse mit einer gelben Buchse ein. Beide Achsen sollen gleich weit herausragen.]{lang="de"}]{.step data-step="13" data-page="5" data-parts="177 323 234 387" data-build="437 322 603 511"}
+[[Push a light grey axle into each red hub from the outside. The axle is as long as five holes. Slide a yellow half bush onto each axle, close to the hub. Both axles stick out by the same length.]{lang="en"}
+[Skyv en lysegrå aksling inn i hvert røde nav utenfra. Akslingen er like lang som fem hull. Sett en gul halvhylse på hver aksling, inntil navet. Begge akslingene skal stikke like langt ut.]{lang="nb"}
+[Вставьте снаружи в каждую красную ступицу светло-серую ось. Её длина равна пяти отверстиям. Наденьте на каждую ось жёлтую полувтулку вплотную к ступице. Обе оси должны выступать одинаково.]{lang="ru"}
+[Schiebe von außen eine hellgraue Achse in jede rote Nabe. Die Achse ist fünf Löcher lang. Stecke auf jede Achse eine gelbe Halbbuchse bis nahe an die Nabe. Beide Achsen stehen gleich weit heraus.]{lang="de"}]{.step data-step="13" data-page="5" data-parts="177 323 234 387" data-build="437 322 603 511"}
 
-[[Push a tyre onto a rim. Slide the wheel onto the first drive axle and secure it with a yellow bush.]{lang="en"}
-[Tre dekket på felgen. Skyv hjulet inn på den første drivakselen og fest det med en gul hylse.]{lang="nb"}
-[Наденьте шину на обод. Установите колесо на первую ведущую ось и закрепите жёлтой втулкой.]{lang="ru"}
-[Ziehe den Reifen auf die Felge. Schiebe das Rad auf die erste Antriebsachse und sichere es mit einer gelben Buchse.]{lang="de"}]{.step data-step="14" data-page="5" data-parts="177 526 249 680" data-build="401 525 638 752"}
+[[Push a tyre onto a rim. Slide the wheel onto the axle on the USB side and lock it with a yellow half bush.]{lang="en"}
+[Tre et dekk på en felg. Skyv hjulet inn på akslingen på USB-siden og lås det med en gul halvhylse.]{lang="nb"}
+[Наденьте шину на обод. Установите колесо на ось со стороны USB и закрепите жёлтой полувтулкой.]{lang="ru"}
+[Ziehe einen Reifen auf eine Felge. Schiebe das Rad auf der USB-Seite auf die Achse und sichere es mit einer gelben Halbbuchse.]{lang="de"}]{.step data-step="14" data-page="5" data-parts="177 526 249 680" data-build="401 525 638 752"}
 
-[[Fit the second drive wheel. Leave a small gap so neither tyre rubs against the chassis.]{lang="en"}
-[Monter det andre drivhjulet. La det være en liten klaring så ingen av dekkene gnisser mot understellet.]{lang="nb"}
-[Установите второе ведущее колесо. Оставьте небольшой зазор, чтобы шины не тёрлись о шасси.]{lang="ru"}
-[Montiere das zweite Antriebsrad. Lass etwas Platz, damit kein Reifen am Fahrgestell schleift.]{lang="de"}]{.step data-step="15" data-page="5" data-parts="174 773 247 926" data-build="401 772 638 998"}
+[[Fit the second wheel on the other side in the same way. Leave a small gap so that neither tyre rubs against the robot.]{lang="en"}
+[Monter det andre hjulet på den andre siden på samme måte. La det være litt klaring, så ingen av dekkene gnisser mot roboten.]{lang="nb"}
+[Так же установите второе колесо с другой стороны. Оставьте небольшой зазор, чтобы шины не тёрлись о робота.]{lang="ru"}
+[Montiere das zweite Rad genauso auf der anderen Seite. Lass etwas Platz, damit kein Reifen am Roboter schleift.]{lang="de"}]{.step data-step="15" data-page="5" data-parts="174 773 247 926" data-build="401 772 638 998"}
 
 ::::
 
@@ -104,20 +104,20 @@
 
 ## [Finish the base]{lang="en"} [Gjør understellet ferdig]{lang="nb"} [Завершите сборку шасси]{lang="ru"} [Fahrgestell fertigstellen]{lang="de"} {#enterprise-front}
 
-[[Turn the robot over. Pin the rectangular frame across the two rails underneath the front.]{lang="en"}
-[Snu roboten opp ned. Fest den rektangulære rammen på tvers av de to skinnene under fronten.]{lang="nb"}
-[Переверните робота. Снизу спереди закрепите прямоугольную раму поперёк двух планок.]{lang="ru"}
-[Drehe den Roboter auf den Rücken. Befestige den rechteckigen Rahmen vorne an der Unterseite quer über den beiden Schienen.]{lang="de"}]{.step data-step="16" data-page="6" data-parts="182 106 280 199" data-build="422 109 642 360"}
+[[Turn the robot over. Put two black pins in the outer holes on one long edge of the rectangular frame, as in the first small picture. Pull both black rails a little towards the middle until their blue pins come out of the motors. Slide the frame over the front ends of the rails. Press its two pins into the underside of the EV3 brick. Now push the rails outwards again. Their black pins go into the sides of the frame and their blue pins back into the motors.]{lang="en"}
+[Snu roboten opp ned. Sett to svarte pinner i de ytterste hullene på den ene langsiden av den rektangulære rammen, som på det første lille bildet. Trekk begge de svarte skinnene litt inn mot midten til de blå pinnene kommer ut av motorene. Skyv rammen over de fremre endene av skinnene. Trykk de to pinnene inn i undersiden av EV3-klossen. Skyv så skinnene utover igjen. De svarte pinnene skal inn i sidene på rammen, og de blå pinnene tilbake i motorene.]{lang="nb"}
+[Переверните робота. Вставьте два чёрных штифта в крайние отверстия на длинной грани прямоугольной рамы, как на первом маленьком рисунке. Немного сдвиньте обе чёрные планки к середине, чтобы их синие штифты вышли из моторов. Наденьте раму на передние концы планок. Вставьте два её штифта в нижнюю сторону блока EV3. Теперь снова раздвиньте планки наружу. Их чёрные штифты входят в боковые стороны рамы, а синие возвращаются в моторы.]{lang="ru"}
+[Drehe den Roboter um. Stecke zwei schwarze Stifte in die äußeren Löcher an einer langen Kante des rechteckigen Rahmens wie im ersten kleinen Bild. Ziehe beide schwarzen Schienen etwas zur Mitte, bis ihre blauen Stifte aus den Motoren kommen. Schiebe den Rahmen über die vorderen Enden der Schienen. Drücke seine beiden Stifte in die Unterseite des EV3-Steins. Schiebe die Schienen dann wieder nach außen. Ihre schwarzen Stifte kommen in die Seiten des Rahmens und ihre blauen Stifte zurück in die Motoren.]{lang="de"}]{.step data-step="16" data-page="6" data-parts="182 106 280 199" data-build="422 109 642 360"}
 
-[[Set the robot upright. Add the two angled brackets at the front, with their ends pointing down.]{lang="en"}
-[Sett roboten på hjulene. Monter de to vinkelbrakettene foran med endene ned.]{lang="nb"}
-[Поставьте робота на колёса. Установите два угловых кронштейна спереди концами вниз.]{lang="ru"}
-[Stelle den Roboter auf die Räder. Bringe die beiden Winkel vorne so an, dass ihre Enden nach unten zeigen.]{lang="de"}]{.step data-step="17" data-page="6" data-parts="185 382 237 457" data-build="394 385 629 608"}
+[[Set the robot on its wheels. Pin a small L-shaped beam to the outside of each rail with two black pins. Use the two front holes of the rail. The long arms point down.]{lang="en"}
+[Sett roboten på hjulene. Fest en liten L-formet bjelke på utsiden av hver skinne med to svarte pinner. Bruk de to fremste hullene i skinnen. De lange armene skal peke ned.]{lang="nb"}
+[Поставьте робота на колёса. Закрепите снаружи каждой планки маленькую Г-образную балку двумя чёрными штифтами. Используйте два передних отверстия планки. Длинные плечи смотрят вниз.]{lang="ru"}
+[Stelle den Roboter auf die Räder. Befestige außen an jeder Schiene einen kleinen L-förmigen Balken mit zwei schwarzen Stiften. Nimm dafür die beiden vorderen Löcher der Schiene. Die langen Schenkel zeigen nach unten.]{lang="de"}]{.step data-step="17" data-page="6" data-parts="185 382 237 457" data-build="394 385 629 608"}
 
-[[Compare the rear of your base with this view. No new parts are needed. The base is ready for attachments.]{lang="en"}
-[Sammenlign baksiden av understellet med tegningen. Du trenger ingen nye deler. Nå kan du montere tilleggsutstyr.]{lang="nb"}
-[Сравните вид шасси сзади с рисунком. Новые детали не нужны. Теперь можно устанавливать дополнительные модули.]{lang="ru"}
-[Vergleiche die Rückseite des Fahrgestells mit der Abbildung. Du brauchst keine neuen Teile. Jetzt kannst du die Anbauten montieren.]{lang="de"}]{.step data-step="18" data-page="6" data-build="267 685 506 911"}
+[[Compare the rear of your robot with this picture. You need no new parts. The base is ready for the sensors.]{lang="en"}
+[Sammenlign baksiden av roboten med tegningen. Du trenger ingen nye deler. Nå er understellet klart for sensorene.]{lang="nb"}
+[Сравните робота сзади с рисунком. Новые детали не нужны. Теперь на шасси можно устанавливать датчики.]{lang="ru"}
+[Vergleiche die Rückseite deines Roboters mit dem Bild. Du brauchst keine neuen Teile. Das Fahrgestell ist bereit für die Sensoren.]{lang="de"}]{.step data-step="18" data-page="6" data-build="267 685 506 911"}
 
 ::::
 
@@ -125,25 +125,25 @@
 
 ## [Add the sensors]{lang="en"} [Monter sensorene]{lang="nb"} [Установите датчики]{lang="ru"} [Sensoren anbringen]{lang="de"} {#enterprise-sensors}
 
-[[Attach the touch sensor on its bracket. The red button should face forward and spring back freely.]{lang="en"}
-[Fest trykksensoren på braketten. Den røde knappen skal peke fremover og fjære fritt tilbake.]{lang="nb"}
-[Закрепите датчик касания на кронштейне. Красная кнопка должна смотреть вперёд и свободно возвращаться после нажатия.]{lang="ru"}
-[Befestige den Berührungssensor an seiner Halterung. Der rote Knopf zeigt nach vorne und muss frei zurückfedern.]{lang="de"}]{.step data-step="19" data-page="7" data-parts="172 86 243 291" data-detail="628 84 716 151" data-build="369 84 628 305"}
+[[Build the touch sensor and its small L-shaped beam as in the small picture. Pin it to the bent support on the USB side. The red button faces forward and must spring back freely.]{lang="en"}
+[Bygg trykksensoren med den lille L-formede bjelken som på det lille bildet. Fest den på den bøyde støtten på USB-siden. Den røde knappen skal peke fremover og fjære fritt tilbake.]{lang="nb"}
+[Соберите датчик касания с маленькой Г-образной балкой, как на маленьком рисунке. Закрепите его на изогнутой опоре со стороны USB. Красная кнопка должна смотреть вперёд и свободно возвращаться после нажатия.]{lang="ru"}
+[Baue den Berührungssensor mit dem kleinen L-förmigen Balken wie im kleinen Bild. Befestige ihn an der gebogenen Stütze auf der USB-Seite. Der rote Knopf zeigt nach vorne und muss frei zurückfedern.]{lang="de"}]{.step data-step="19" data-page="7" data-parts="172 86 243 291" data-detail="628 84 716 151" data-build="369 84 628 305"}
 
-[[Fit the infrared sensor on the other side. Keep its dark window clear.]{lang="en"}
-[Monter den infrarøde sensoren på motsatt side. La det mørke vinduet være fritt.]{lang="nb"}
-[Установите инфракрасный датчик с другой стороны. Оставьте тёмное окошко открытым.]{lang="ru"}
-[Befestige den Infrarotsensor auf der anderen Seite. Lass das dunkle Fenster frei.]{lang="de"}]{.step data-step="20" data-page="7" data-parts="172 302 262 471" data-detail="637 301 729 387" data-build="359 305 638 528"}
+[[Build the infrared sensor in the same way. Pin it to the bent support on the other side. The dark window faces forward and stays clear.]{lang="en"}
+[Bygg den infrarøde sensoren på samme måte. Fest den på den bøyde støtten på den andre siden. Det mørke vinduet skal vende fremover og være fritt.]{lang="nb"}
+[Так же соберите инфракрасный датчик. Закрепите его на изогнутой опоре с другой стороны. Тёмное окошко должно смотреть вперёд и оставаться открытым.]{lang="ru"}
+[Baue den Infrarotsensor genauso. Befestige ihn an der gebogenen Stütze auf der anderen Seite. Das dunkle Fenster zeigt nach vorne und bleibt frei.]{lang="de"}]{.step data-step="20" data-page="7" data-parts="172 302 262 471" data-detail="637 301 729 387" data-build="359 305 638 528"}
 
-[[Pin the first colour sensor to the front rail with the lens facing the floor.]{lang="en"}
-[Fest den første fargesensoren på den fremre skinnen med linsen mot gulvet.]{lang="nb"}
-[Закрепите первый датчик цвета на передней планке линзой к полу.]{lang="ru"}
-[Befestige den ersten Farbsensor mit der Linse zum Boden an der vorderen Schiene.]{lang="de"}]{.step data-step="21" data-page="7" data-parts="172 526 243 648" data-detail="637 525 704 599" data-build="359 528 638 749"}
+[[Pin the first colour sensor to the outside of the small L-shaped beam at the front, on the same side as the touch sensor. Use the two middle holes. The lens points at the floor.]{lang="en"}
+[Fest den første fargesensoren på utsiden av den lille L-formede bjelken foran, på samme side som trykksensoren. Bruk de to midterste hullene. Linsen skal peke mot gulvet.]{lang="nb"}
+[Закрепите первый датчик цвета снаружи на маленькой Г-образной балке спереди, с той же стороны, что и датчик касания. Используйте два средних отверстия. Линза должна смотреть в пол.]{lang="ru"}
+[Befestige den ersten Farbsensor außen am kleinen L-förmigen Balken vorne, auf derselben Seite wie den Berührungssensor. Nimm die beiden mittleren Löcher. Die Linse zeigt zum Boden.]{lang="de"}]{.step data-step="21" data-page="7" data-parts="172 526 243 648" data-detail="637 525 704 599" data-build="359 528 638 749"}
 
-[[For the optional gyro, turn the robot over. Build the mount and fit the sensor as shown.]{lang="en"}
-[Vil du bruke gyrosensor, snur du roboten opp ned. Bygg festet og monter sensoren som vist.]{lang="nb"}
-[Если нужен гироскоп, переверните робота. Соберите крепление и установите датчик по рисунку.]{lang="ru"}
-[Wenn du den Gyrosensor verwenden möchtest, drehe den Roboter um. Baue die Halterung und montiere den Sensor wie abgebildet.]{lang="de"}]{.step data-step="22" data-page="7" data-parts="172 746 243 899" data-detail="606 745 680 815" data-build="391 749 607 1016"}
+[[The gyro sensor is an extra part. It is not in set 31313. To use one, turn the robot over and build the mount from the small picture. Bring the sensor in behind the front frame. Push its two round blue ends forward into the frame bar that is farthest from the brick.]{lang="en"}
+[Gyrosensoren er en ekstra del. Den følger ikke med sett 31313. Vil du bruke den, snur du roboten opp ned og bygger festet etter det lille bildet. Før sensoren inn bak frontrammen. Skyv de to runde blå endene fremover inn i den delen av rammen som er lengst fra klossen.]{lang="nb"}
+[Гироскопа нет в наборе 31313. Это дополнительная деталь. Если он нужен, переверните робота и соберите крепление по маленькому рисунку. Заведите датчик за переднюю раму. Вставьте два круглых синих конца вперёд в ту сторону рамы, которая дальше всего от блока.]{lang="ru"}
+[Der Gyrosensor ist ein Zusatzteil. Er ist nicht im Set 31313. Wenn du einen verwenden möchtest, drehe den Roboter um und baue die Halterung nach dem kleinen Bild. Führe den Sensor hinter den vorderen Rahmen. Schiebe seine beiden runden blauen Enden nach vorne in die Rahmenseite, die am weitesten vom Stein entfernt ist.]{lang="de"}]{.step data-step="22" data-page="7" data-parts="172 746 243 899" data-detail="606 745 680 815" data-build="391 749 607 1016"}
 
 ::::
 
@@ -151,15 +151,15 @@
 
 ## [Fit the optional modules]{lang="en"} [Monter valgfrie moduler]{lang="nb"} [Установите дополнительные модули]{lang="ru"} [Zusatzmodule anbringen]{lang="de"} {#enterprise-extras}
 
-[[For a powered attachment, fit the pins and red connectors to the medium motor. Mount it between the rails.]{lang="en"}
-[Til et motordrevet verktøy setter du pinnene og de røde koblingene på den mellomstore motoren. Fest motoren mellom skinnene.]{lang="nb"}
-[Для модуля с приводом установите на средний мотор штифты и красные соединители. Закрепите мотор между планками.]{lang="ru"}
-[Für einen motorisierten Anbau steckst du die Stifte und roten Verbinder in den mittleren Motor. Befestige ihn zwischen den Schienen.]{lang="de"}]{.step data-step="23" data-page="8" data-parts="207 143 305 319" data-detail="607 142 709 230" data-build="405 142 607 395"}
+[[For a powered attachment, fit the pins and the two red connectors to the medium motor as in the small picture. Keep the robot upside down. Press the two round blue ends into the bar of the front frame that is farthest from the brick. The red part that the motor turns faces the front.]{lang="en"}
+[Til et motordrevet verktøy setter du pinnene og de to røde koblingene på den mellomstore motoren som på det lille bildet. La roboten ligge opp ned. Trykk de to runde blå endene inn i den delen av frontrammen som er lengst fra klossen. Den røde delen som motoren dreier, skal vende fremover.]{lang="nb"}
+[Для модуля с приводом установите на средний мотор штифты и два красных соединителя, как на маленьком рисунке. Робот остаётся перевёрнутым. Вставьте два круглых синих конца в ту сторону передней рамы, которая дальше всего от блока. Красная вращающаяся часть мотора должна смотреть вперёд.]{lang="ru"}
+[Für einen motorisierten Anbau steckst du die Stifte und die beiden roten Verbinder wie im kleinen Bild an den mittleren Motor. Der Roboter bleibt auf dem Kopf liegen. Drücke die beiden runden blauen Enden in die Seite des vorderen Rahmens, die am weitesten vom Stein entfernt ist. Das rote Teil, das der Motor dreht, zeigt nach vorne.]{lang="de"}]{.step data-step="23" data-page="8" data-parts="207 143 305 319" data-detail="607 142 709 230" data-build="405 142 607 395"}
 
-[[For the dual version, fit a second colour sensor at the same height. Use ports 1 and 3 for colour instead of using 1 for touch.]{lang="en"}
-[På modellen med to fargesensorer monterer du den andre i samme høyde som den første. Bruk port 1 og 3 til farge. Da er port 1 opptatt og kan ikke brukes til trykksensoren.]{lang="nb"}
-[В версии с двумя датчиками цвета установите второй на той же высоте. Подключите их к портам 1 и 3. Датчик касания к порту 1 в этой версии не подключают.]{lang="ru"}
-[Montiere bei der Variante mit zwei Farbsensoren den zweiten auf gleicher Höhe. Verwende die Anschlüsse 1 und 3 für die Farbsensoren. Der Berührungssensor entfällt an Anschluss 1.]{lang="de"}]{.step data-step="24" data-page="8" data-parts="204 505 275 627" data-detail="634 503 694 579" data-build="374 504 635 734"}
+[[The version with two colour sensors needs one extra sensor. Pin it to the small L-shaped beam on the infrared side, at the same height as the first one. In Brick Studio, connect this sensor to port 1 and the one beside the touch sensor to port 3. The touch sensor is then not connected.]{lang="en"}
+[Modellen med to fargesensorer trenger én ekstra sensor. Fest den på den lille L-formede bjelken på samme side som den infrarøde sensoren, i samme høyde som den første. I Brick Studio kobler du denne sensoren til port 1 og den ved siden av trykksensoren til port 3. Da er trykksensoren ikke tilkoblet.]{lang="nb"}
+[Для версии с двумя датчиками цвета нужен ещё один датчик. Закрепите его на маленькой Г-образной балке со стороны инфракрасного датчика, на той же высоте, что и первый. Для Brick Studio подключите этот датчик к порту 1, а датчик рядом с датчиком касания к порту 3. Датчик касания в этой версии не подключают.]{lang="ru"}
+[Die Variante mit zwei Farbsensoren braucht einen zusätzlichen Sensor. Befestige ihn am kleinen L-förmigen Balken auf der Infrarotseite, auf gleicher Höhe wie den ersten. Schließe ihn für Brick Studio an Anschluss 1 an und den Sensor neben dem Berührungssensor an Anschluss 3. Der Berührungssensor ist dann nicht angeschlossen.]{lang="de"}]{.step data-step="24" data-page="8" data-parts="204 505 275 627" data-detail="634 503 694 579" data-build="374 504 635 734"}
 
 ::::
 
