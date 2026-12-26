@@ -22,3 +22,7 @@ Open [guide.qmd](guide.qmd) with Quarto or read [the illustrated sequence](BUILD
 ## Mast alignment
 
 Connect the motor cable before seating the mast. Prepare the mounting blocks loose. Slide the two red brackets between the rails with the short arms forward. Two black pins below the transverse axle fix the head angle. Check their position before connecting the head cable.
+
+## Assembly order
+
+The pictures show the position of each part in the finished joint. Where a caption asks you to keep a layer loose, set the parts aside in the illustrated orientation. Press the sides together only at the step specified. Seat a collared pin in one layer before adding the next. Never force the stop ring through a hole. This sequence still needs a physical fit check.

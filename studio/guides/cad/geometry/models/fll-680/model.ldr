@@ -114,7 +114,7 @@
 1 0 -70 -100 -80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 10 -100 -80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Plug in the motor. Fit the 15L rails onto its side pins at holes 4 and 6 from below. Fit the loose blocks to the bottom holes. Lower the whole mast onto the 6L shaft and holes 1 and 5 of the second tie, counting from the 6L side.
+0 // Connect the motor cable. Set the black side pins at holes 4 and 6 from the bottom of each 15L. Keep both rails separate from the motor. Leave the two blocks loose and the mast off the chassis.
 1 15 -20 -130 -120 1 0 0 0 0 -1 0 1 0 99455.dat
 1 0 -50 -160 -80 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -50 -200 -80 1 0 0 0 1 0 0 0 1 2780.dat
@@ -123,7 +123,7 @@
 1 15 -60 -240 -80 0 1 0 0 0 1 1 0 0 32278.dat
 1 15 20 -240 -80 0 1 0 0 0 1 1 0 0 32278.dat
 0 STEP
-0 // Pin both short red tips to the front hole of the sensor with one blue pin. Slide this unit down between the rails. Fit the 6L axle through hole 2 from each mast top and secure both ends with half bushes. Lock both red legs with black pins through hole 4 from the top.
+0 // Pin both red tips to the front sensor hole in blue. Fit black pins facing out. Seat each rail on the sensor pin at hole 4 from the top and the motor pins together. Fit the 6L axle at hole 2 from the top and cap both ends. Fit the blocks at the bottom. Lower the mast onto the shaft and holes 1 and 5 of the second tie from the 6L side.
 1 15 -20 -360 -80 1 0 0 0 1 0 0 0 1 95652.dat
 1 4 -40 -300 -80 0 1 0 0 0 -1 -1 0 0 32140.dat
 1 4 0 -300 -80 0 1 0 0 0 -1 -1 0 0 32140.dat

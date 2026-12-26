@@ -227,13 +227,13 @@ Original design by ev3-rbf contributors · inspired by FLLCasts 680
 
 ## 12 / 15
 
-**EN** · Plug in the motor. Fit the 15L rails onto its side pins at holes 4 and 6 from below. Fit the loose blocks to the bottom holes. Lower the whole mast onto the 6L shaft and holes 1 and 5 of the second tie, counting from the 6L side.
+**EN** · Connect the motor cable. Set the black side pins at holes 4 and 6 from the bottom of each 15L. Keep both rails separate from the motor. Leave the two blocks loose and the mast off the chassis.
 
-**NB** · Koble til motoren. Fest 15L-stolpene til motorpinnene i hull 4 og 6 nedenfra. Sett de løse festene i nederste hull. Senk masten på 6L-akselen og i hull 1 og 5 på andre bjelke fra 6L-siden.
+**NB** · Koble til motorledningen. Rett inn de svarte sidepinnene ved hull 4 og 6 nedenfra på hver 15L. Hold begge skinnene adskilt fra motoren. La blokkene ligge løst og masten stå av understellet.
 
-**RU** · Подключите мотор. Наденьте стойки 15L на его штифты через отверстия 4 и 6 снизу. Закрепите опоры в нижних отверстиях. Опустите мачту на ось 6L и вставьте штифты во вторую балку в отверстия 1 и 5 со стороны оси 6L.
+**RU** · Подключите кабель мотора. Совместите боковые чёрные штифты с отверстиями 4 и 6 снизу на каждой балке 15L. Пока не крепите балки к мотору, блоки к балкам или мачту к раме.
 
-**DE** · Stecke das Motorkabel ein. Setze die 15L-Stützen mit Loch 4 und 6 von unten auf die Motorstifte. Befestige die losen Halter im untersten Loch. Senke den Mast auf die 6L-Achse und in Loch 1 und 5 des zweiten Trägers von der 6L-Seite aus.
+**DE** · Schließe das Motorkabel an. Richte die schwarzen Seitenstifte an Loch 4 und 6 von unten jeder 15L-Schiene aus. Halte die Schienen vom Motor getrennt. Lass die Blöcke lose und den Mast vom Fahrgestell getrennt.
 
 - **1 ×** Electric Mindstorms EV3 Medium Motor · White · `99455`
 - **4 ×** Technic Pin with Friction and Slots · Black · `2780`
@@ -247,13 +247,13 @@ Original design by ev3-rbf contributors · inspired by FLLCasts 680
 
 ## 13 / 15
 
-**EN** · Pin both short red tips to the front hole of the sensor with one blue pin. Slide this unit down between the rails. Fit the 6L axle through hole 2 from each mast top and secure both ends with half bushes. Lock both red legs with black pins through hole 4 from the top.
+**EN** · Pin both red tips to the front sensor hole in blue. Fit black pins facing out. Seat each rail on the sensor pin at hole 4 from the top and the motor pins together. Fit the 6L axle at hole 2 from the top and cap both ends. Fit the blocks at the bottom. Lower the mast onto the shaft and holes 1 and 5 of the second tie from the 6L side.
 
-**NB** · Fest begge korte røde ender i det fremre sensorhullet med én blå pinne. Senk enheten mellom stolpene. Før 6L-akselen gjennom hull 2 ovenfra på begge sider og lås hver ende med en halv bøssing. Fest de røde bena med svarte pinner i hull 4 ovenfra.
+**NB** · Fest begge røde spisser i fremre sensorhull med blå pinne. Sett svarte pinner utover. Press hver skinne på sensorpinnen i hull 4 ovenfra og motorpinnene samtidig. Sett 6L-akselen i hull 2 ovenfra og lås endene. Fest blokkene nederst. Senk masten på akselen og i hull 1 og 5 på andre tverrbjelke fra 6L-siden.
 
-**RU** · Одним синим штифтом соедините короткие красные концы с передним отверстием датчика. Опустите узел между стойками. Вставьте ось 6L во вторые отверстия сверху и закрепите полувтулками с обеих сторон. Зафиксируйте красные рычаги чёрными штифтами в четвёртых отверстиях сверху.
+**RU** · Соедините красные уголки через переднее отверстие датчика синим штифтом. Вставьте чёрные штифты наружу. Наденьте каждую балку сразу на штифт датчика отверстием 4 сверху и на штифты мотора. Вставьте ось 6L во вторые сверху отверстия и закрепите концы. Добавьте нижние блоки. Опустите мачту на вал и в отверстия 1 и 5 второй поперечины со стороны оси 6L.
 
-**DE** · Verbinde die kurzen roten Enden am vorderen Sensorloch mit einem blauen Stift. Schiebe die Einheit zwischen die Stützen. Stecke die 6L-Achse durch Loch 2 von oben und sichere sie an beiden Enden mit Halbbuchsen. Fixiere die roten Schenkel mit schwarzen Stiften in Loch 4 von oben.
+**DE** · Verbinde beide roten Spitzen mit dem blauen Stift im vorderen Sensorloch. Setze die schwarzen Stifte nach außen. Drücke jede Schiene zugleich auf den Sensorstift in Loch 4 von oben und die Motorstifte. Sichere die 6L-Achse in Loch 2 von oben beidseitig. Setze die Blöcke unten an. Senke den Mast auf die Welle und in Loch 1 und 5 des zweiten Querträgers von der 6L-Seite.
 
 - **1 ×** Electric Mindstorms EV3 Ultrasonic Sensor · White · `95652`
 - **2 ×** Technic Beam 2 x 4 Liftarm Bent 90 · Red · `32140`
