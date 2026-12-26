@@ -92,9 +92,9 @@ Prepare the first large motor separately. Fit the tan pin in the hub and two blu
 
 ### 11 · [LEGO pp. 40-41](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=40)
 
-Hook the upright onto the blue rail pin. Secure the grey bearing with a tan studded axle and a bush. Check the estimated mount. The red stops must enter holes two spaces apart.
+Hook the upright onto the blue rail pin. Secure the grey bearing with a dark tan studded axle and a bush. Check the estimated mount. The red stops must enter holes two spaces apart.
 
-1 × tan `6587` · 1 × light grey `6590`
+1 × dark tan `6587` · 1 × light grey `6590`
 
 ![Step 11](steps/puppy-11.png)
 
@@ -124,9 +124,9 @@ Build the other motor with its hub toward the tail. Reverse the tan and blue pin
 
 ### 15 · [LEGO pp. 50-53](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=50)
 
-Fit the second motor against the floor and pin it to the rail. Add the tan axle with bush. Press two short black links and their pins onto the switch bar.
+Fit the second motor against the floor and pin it to the rail. Add the dark tan axle with bush. Point both black links up towards the head. Align their cross holes with the 5L axle and add the pins.
 
-1 × tan `6587` · 1 × light grey `6590` · 2 × black `60483` · 2 × black `2780`
+1 × dark tan `6587` · 1 × light grey `6590` · 2 × black `60483` · 2 × black `2780`
 
 ![Step 15](steps/puppy-15.png)
 
@@ -242,9 +242,9 @@ Mount and lock the other hip with its axle and gear. Plug a 25 cm lead into the 
 
 ### 29 · [LEGO pp. 99-103](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=99)
 
-Start the head with a 3L axle, blue pin and black pin in the white bend. Add the 13-hole rail, two pairs of pins, a red elbow and the dark end blocks. Join two red stop pins to short red axles and insert at the ends.
+Build the white bend with a 3L axle, blue pin and black pin. Add the 13-hole rail, both pin pairs, red elbow and end blocks. Our version replaces the red stops. Insert a blue axle pin into each end block, axle end first. Put a 3-hole beam on each pin, blue by the black pair and green by the blue pair. Add two black pins per beam.
 
-1 × white `32348` · 1 × light grey `4519` · 3 × blue `6558` · 3 × black `2780` · 1 × light grey `41239` · 2 × dark grey `42003` · 2 × red `32062` · 2 × red `32054` · 1 × red `32140`
+1 × white `32348` · 1 × light grey `4519` · 3 × blue `6558` · 7 × black `2780` · 1 × light grey `41239` · 2 × dark grey `42003` · 2 × blue `43093` · 1 × blue `32523` · 1 × green `32523` · 1 × red `32140`
 
 ![Step 29](steps/puppy-29.png)
 
@@ -266,9 +266,9 @@ Fit the white bend over the neck axle. Cover its short arm with a thin black fou
 
 ### 32 · [LEGO pp. 109-113](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=109)
 
-Mirror the white bend on the second 13-hole rail. Fit the same blue and black pin pairs and two dark blocks. Insert the other red axle and stop pin pairs.
+Mirror the white bend, 13-hole rail, pin pairs and end blocks. Repeat our short mounts. Press each blue axle pin into the block, fit the blue and green 3-hole beams and leave two black pins pointing out of each.
 
-1 × white `32348` · 1 × light grey `4519` · 3 × blue `6558` · 3 × black `2780` · 1 × light grey `41239` · 2 × dark grey `42003` · 2 × red `32062` · 2 × red `32054`
+1 × white `32348` · 1 × light grey `4519` · 3 × blue `6558` · 7 × black `2780` · 1 × light grey `41239` · 2 × dark grey `42003` · 2 × blue `43093` · 1 × blue `32523` · 1 × green `32523`
 
 ![Step 32](steps/puppy-32.png)
 
@@ -284,7 +284,7 @@ Join the second rail to the neck and the free red elbow. Add the thin black beam
 
 ### 34 · [LEGO pp. 118-120](https://assets.education.lego.com/v3/assets/blt293eea581807678a/blt074d025a1a1eccd9/5f8801e41189001a2dc76d4d/ev3-model-core-set-puppy.pdf?locale=en-us#page=118)
 
-Seat the rechargeable battery in the EV3. Fit the brick to the four red pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4. Seat all four bush shoulders against the rear mounting lugs. Check the battery clears the side rails.
+Seat the rechargeable battery in the EV3. Fit the brick to the eight short black pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4. Use the two outer holes of each coloured beam. Check that the battery clears both rails.
 
 1 × white `95646c01`
 

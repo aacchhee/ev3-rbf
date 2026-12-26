@@ -124,5 +124,41 @@
     "finding": "solid-plastic",
     "placements": [262, 264],
     "reason": "LEGO PDF page 56, printed step 28, substep 2, repeats the through-eye 43093 seating on the fourth outer leg. The flagged 87082 axis spans the hollow eye."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [291, 293],
+    "reason": "Puppy p. 124, step 118, inset 3. The 3673 peg crosses the open transverse eye at the centre of 87082. Its enclosing axial line spans the empty eye."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [299, 301],
+    "reason": "Puppy p. 131, step 124, inset 3. The opposite 3673 passes through the open eye in 87082. Its enclosing axial line spans the empty eye."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "overlap",
+    "placements": [55, 62],
+    "reason": "Puppy p. 23, step 19. The 45590 mesh ends at X = 10 LDU where the 32316 side begins. Its bore primitive extends another 20 LDU along the shared shafts."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "overlap",
+    "placements": [100, 109],
+    "reason": "Puppy p. 45, step 41. The outer rubber link ends at X = -30 LDU against the inside of the 64179 frame. Its bore primitive extends a pitch beyond its faces."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "overlap",
+    "placements": [107, 108],
+    "reason": "Puppy p. 45, step 41, first and middle 45590. The meshes meet at X = 10 LDU on the same two axles. The nominal bores continue beyond those faces."
+  },
+  {
+    "model": "puppy/model.ldr",
+    "finding": "overlap",
+    "placements": [108, 109],
+    "reason": "Puppy p. 45, step 41, middle and last 45590. The meshes meet at X = -10 LDU on the same two axles. The nominal bores continue beyond those faces."
   }
 ]

@@ -99,11 +99,16 @@ def neck():
         near(point(small)[1:], idler[1:], "7L axis")
         near(point(large)[1:], pivot[1:], "10L axis")
     near(point(one(4716), 0, -40), idler, "worm offset")
-    stops = parts(32054, 29, 32)
-    for depth, y in ((-10, 90), (30, 50)):
-        matches([point(r, depth) for r in stops],
-                [point(brick, x, y, z) for x in (-40, 40) for z in (-120, 120)],
-                "stop shoulder or tip")
+    for depth, y in ((0, 90), (20, 70)):
+        # Pins were added in pairs at either end of each head rail.
+        pins = [r for r in parts(2780, 29, 32) if abs(r[3][0]) < .01]
+        matches([point(r, depth) for r in pins],
+                [point(brick, x, y, z) for x in (-60, -20, 20, 60) for z in (-120, 120)],
+                "EV3 back plate pin")
+    matches([point(r, -10) for r in parts(43093, 29, 32)],
+            centres(32523, 29, 32), "3L support centres")
+    matches([point(r, 10) for r in parts(43093, 29, 32)],
+            [point(r, 0, -20) for r in parts(42003, 29, 32)], "mount axle ends")
     for pid, offset in ((3673, 0), (2780, 40)):
         matches(centres(pid, 35, 36, 37, 38),
                 [point(brick, x, offset, 80) for x in (-90, 90)], "ear hole")
@@ -112,17 +117,20 @@ def neck():
         near(point(r, 0, 20)[1:], point(r)[1:], "knuckle bore axis")
     for r in parts(32348, 29, 32):
         near(point(r, 48, 0, 96)[1:], pivot[1:], "neck bend")
-    print("Neck, worm, 12T/36T phase, four stop shoulders and ear pivots agree")
+    print("Neck, worm, 12T/36T phase, eight EV3 pins and ear pivots agree")
 
 
 def hinges():
     sock = one(92911)
     near(point(sock), point(one(99948)), "ball")
-    near(point(sock, 0, 0, 40), point(one(6558, 8)), "socket pin")
+    near(point(sock, 20, 0, 40), point(one(6558, 8)), "socket pin")
     near(point(sock, -20, 0, 40), point(one(4519, 8)), "socket shaft")
     for r in parts(32348, 8):
         near(point(r, 48, 0, 96)[1:], point(one(4519, 8))[1:], "tail elbow")
-        near(point(r, 32, 0, 84)[1:], point(one(6558, 8))[1:], "tail elbow pin")
+        near(point(r, 16, 0, 72)[1:], point(one(6558, 8))[1:], "tail elbow pin")
+    cross = one(32184, 7)
+    near(point(cross, 0, -20), point(one(32073, 7)), "upper rocker")
+    near(point(cross, 0, 20), point(one(44294, 7)), "lower rocker")
     near(point(one(95648), 0, 0, 20), point(one(32073, 5)), "sensor hinge")
     near(point(one(95648)), point(one(60485, 6)), "sensor shaft")
     for key in (87080, 87086):
@@ -131,6 +139,60 @@ def hinges():
         for link in parts(60483, 15):
             near(point(r, 0, 0, 40)[1:], point(link, 0, 0, 20)[1:], "paddle link")
     print("Tail socket, two sensor holes and both paddle pivots agree")
+
+
+def legs():
+    motors = parts(95658)
+    matches([point(r, 20) for r in parts(32054, 10, 14)],
+            [point(m, 0, -60, z) for m in motors for z in (-40, -80)],
+            "motor upright red pin")
+    matches(centres(6558, 10, 14),
+            [point(m, s*20, 0, z) for m, s in zip(motors, (1,-1), strict=True)
+             for z in (-140,-180)], "floor to motor")
+    matches(centres(3705, 25, 28),
+            [point(m, s*30) for m, s in zip(motors, (-1,1), strict=True)],
+            "rear axle to motor")
+    matches(centres(94925),
+            [point(m, s*60) for m, s in zip(motors, (-1,1), strict=True)],
+            "rear axle to gear")
+    crossbar = one(32525, 20)
+    corners = parts(55615, 20)
+    matches([point(r, 0, 20, z) for r in corners for z in (0,40)],
+            [point(crossbar, 0, 0, z) for z in (-100,-60,60,100)], "crossbar")
+    matches([point(r, 0, y, -20) for r in corners for y in (0,-40)],
+            [point(r, 0, 0, z) for r in parts(40490, 19, 22) for z in (-80,-40)],
+            "crossbar to front leg")
+    for step in (19,22):
+        pulley = one("4185a", step)
+        near(point(pulley, 0, -20)[1:], point(parts(2780, step)[-1])[1:], "upper pin")
+        near(point(pulley, 0, 20)[1:], point(one(6558, step))[1:], "lower pin")
+    print("Both motor brackets, rear axles, crossbar corner pegs and front pulley holes agree")
+
+
+def axle_keys():
+    # Work in the pitched frame of the exported part. At the bent
+    # supports the cross holes follow the short end of each beam.
+    rocker = one(32184, 7)[3][1::3]
+    for shaft in (one(32073, 7), one(44294, 7)):
+        near(shaft[3][1::3], rocker, "tail rocker key")
+    for link in parts(60483, 15):
+        near(tuple(-v for v in link[3][0::3]), rocker, "switch link key")
+    for beam in parts(32348, 8):
+        toe = tuple(-.8*x-.6*z for x,z in zip(beam[3][0::3], beam[3][2::3]))
+        near(one(4519, 8)[3][1::3], toe, "tail elbow key")
+    for stage in (29, 32):
+        near(one(4519, stage)[3][1::3], tuple(-v for v in one(32348,stage)[3][2::3]),
+             "head rail key")
+    near(one(32073, 30)[3][1::3], tuple(-v for v in one(95650)[3][2::3]),
+         "colour sensor key")
+    for shaft in parts(32062, 19, 21):
+        beam = one(32271,18)[3]
+        toe = tuple(.8*x+.6*z for x,z in zip(beam[0::3], beam[2::3]))
+        near(shaft[3][1::3], toe, "knee key")
+    for pin in parts(43093, 19, 21, 22):
+        near(tuple(-v for v in pin[3][1::3]), one("4185a",19)[3][1::3],
+             "front leg and pulley key")
+    print("Tail rocker, knee, front pulley and head shaft flats agree")
 
 
 def leads():
@@ -178,7 +240,9 @@ def head():
 
 if __name__ == "__main__":
     ground()
+    axle_keys()
     neck()
     hinges()
+    legs()
     head()
     leads()

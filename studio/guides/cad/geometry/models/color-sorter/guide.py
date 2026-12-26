@@ -75,7 +75,7 @@ class Guide:
     def close(self):
         if self.bag:
             colours = {0:'black', 1:'blue', 2:'green', 4:'red', 14:'yellow', 15:'white', 19:'tan',
-                       71:'light grey', 72:'dark grey', 80:'metallic silver', 383:'chrome silver'}
+                       28:'dark tan', 71:'light grey', 72:'dark grey', 80:'metallic silver', 383:'chrome silver'}
             self.md += [' · '.join(f"{n} × {colours[c]} `{pid}`" for (pid,c), n in self.bag.items()), "",
                         f"![Step {self.n}](steps/{self.slug}-{self.n:02}.png)", ""]
             self.bag.clear()

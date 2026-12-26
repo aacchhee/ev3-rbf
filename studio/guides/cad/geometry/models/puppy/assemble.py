@@ -33,7 +33,7 @@ back = (1,-.5,-.5)
 checks = {
     "13-16": "With the large spokes upright, aim a gap between two small teeth at each large gear. Both small gears share one axle.|Med eikene loddrette skal en åpning mellom to tenner på hvert lite hjul vende mot det store. Begge små hjul sitter på samme aksling.|При вертикальных спицах направьте впадины между зубьями малых шестерён к большим. Обе малые шестерни сидят на одной оси.|Bei senkrechten Speichen zeigt je eine Zahnlücke der kleinen Räder zum großen Rad. Beide kleinen Räder sitzen auf derselben Achse.",
     "17-18": "Use the round hole by the cable socket. Fold the sensor level to line up its centre hole with the 9L axle in the next step.|Bruk det runde hullet ved kabelkontakten. Legg sensoren vannrett slik at midthullet passer til 9L-akslingen i neste trinn.|Используйте круглое отверстие рядом с разъёмом. Поверните датчик горизонтально, чтобы в следующем шаге вставить ось 9L в центральное отверстие.|Nutze das runde Loch an der Kabelbuchse. Schwenke den Sensor waagerecht, damit im nächsten Schritt die 9L-Achse durch die Mitte passt.",
-    "118-120": "Seat all four bush shoulders against the rear mounting lugs. Check the battery clears the side rails.|Legg alle fire bøssinger mot festene på baksiden. Sjekk at batteriet går klar av sidebjelkene.|Вставьте все четыре штифта до упора втулок в задние крепления. Проверьте зазор между батареей и боковыми балками.|Schiebe alle vier Stifte bis zum Anschlag der Buchsen an die hinteren Aufnahmen. Prüfe den Abstand zwischen Akku und Seitenholmen.",
+    "118-120": "Use the two outer holes of each coloured beam. Check that the battery clears both rails.|Bruk de to ytterhullene på hver fargede bjelke. Sjekk at batteriet går klar av begge skinnene.|Используйте оба крайних отверстия каждой цветной балки. Проверьте зазор между аккумулятором и рейками.|Benutze die beiden äußeren Löcher jedes farbigen Balkens. Prüfe den Abstand zwischen Akku und Schienen.",
     "95-98": "Set all four tyres on one flat surface with the toes clear. The body tips up slightly at the front.|Sett alle fire dekk på et flatt underlag med tærne over gulvet. Kroppen heller litt opp foran.|Поставьте все четыре шины на ровную поверхность так, чтобы носки лап не касались её. Корпус слегка приподнят спереди.|Setze alle vier Reifen auf eine ebene Fläche. Die Zehen bleiben frei und der Körper steigt vorn leicht an.",
     "124-125": "Use the highest side hole by the display, two holes forward of the black support pin.|Bruk det øverste sidehullet ved skjermen, to hull foran den svarte støttepinnen.|Используйте верхнее боковое отверстие у экрана, на два шага впереди чёрного штифта опоры.|Wähle das oberste Seitenloch am Display, zwei Löcher vor dem schwarzen Stützstift.",
     "32-37": "The tail angle is approximate. Check the socket clears both long white beams.|Halevinkelen er anslått. Sjekk at kuleholderen går klar av begge lange hvite bjelker.|Наклон хвоста приблизительный. Проверьте зазор между держателем шара и обеими длинными белыми балками.|Der Schwanzwinkel ist geschätzt. Prüfe den Abstand der Kugelpfanne zu beiden langen weißen Balken.",
@@ -115,30 +115,32 @@ def rail(s):
         rod(2780,B,(s*3.5 if z!=4 else s*2.5,-6,z),X)
     # Long arm runs from the front of the motor to the bent tail support.
     face(32009,W,(s*2,-6,-2),-Z,X)
-    beam(5,(s,-6,3),Z,X)
+    beam(5,(s,-6,2),Z,X)
     rod(6558,U,(s*2,-6,3),-s*X)
-    for z in (1,6):
-        face(41669,W,(s*3,-6,z),Z if z==1 else -Z,X)
+    for z in (0,6):
+        face(41669,W,(s*3,-6,z),Z if z==0 else -Z,X)
 
 
 step("19-24", "Pin the 11-hole rail to the long white elbow. Add the short inner beam, two white teeth and cross axles. Link the 5L and 7L axles with the flexible black connector. Seat the rail on the gear shaft.|Fest 11-hullsbjelken til den lange hvite vinkelen. Monter kort innerbjelke, to hvite tenner og tverrakslinger. Koble 5L og 7L med den svarte fleksible koblingen. Sett skinnen på girakslingen.|Прикрепите балку на 11 отверстий к длинному белому уголку. Добавьте короткую балку, два белых зуба и поперечные оси. Соедините оси 5L и 7L гибким чёрным соединителем. Установите рейку на вал шестерни.|Befestige den Elferbalken am langen weißen Winkel. Ergänze kurze Innenschiene, zwei weiße Zähne und Querachsen. Kopple die 5L- und 7L-Achsen mit dem schwarzen flexiblen Verbinder. Setze die Schiene auf die Getriebeachse.",body,left)
 rail(-1)
 axle(9,(0,-6,6),X)
-axle(5,(0,-6,2),X)
-axle(7,(0,-6,1),X)
-part(45590,B,(0,-6,2),Z,Y)
+axle(5,(0,-6,1),X)
+axle(7,(0,-6,0),X)
+part(45590,B,(0,-6,1),Z,Y)
 
 step("25-26", "Fit the black cross block over a 5L and a 7L axle with a bush. Plug the 35 cm lead into the medium motor before fitting the tail.|Sett den svarte kryssblokken på en 5L- og en 7L-aksling med en bøssing. Koble 35 cm-ledningen til den mellomstore motoren før halen monteres.|Поставьте чёрный соединительный блок на оси 5L и 7L со втулкой. До установки хвоста подключите провод 35 см к среднему мотору.|Setze den schwarzen Querblock auf eine 5L- und eine 7L-Achse mit Buchse. Stecke vor der Schwanzmontage das 35-cm-Kabel an den mittleren Motor.",body,back)
-axle(5,(0,-8,0),X)
-axle(7,(0,-6,0),X)
-part(32184,B,(0,-7,0),X,Y)
-face(6590,G,(-3,-6,0),X)
+rocker = .8*Y+.6*Z
+bar = V(0,-6,2)-2*rocker
+part(32073,G,bar,X,rocker)
+part(44294,G,(0,-6,2),X,rocker)
+part(32184,B,bar+rocker,X,rocker)
+face(6590,G,(-3,-6,2),X,rocker)
 
 tail = step("27-31", "Clamp the ball socket between the short white elbows with a 3L axle and a blue pin. Bridge the other ends with a cross block and two axles. Press the steel ball into the socket.|Klem kuleholderen mellom de korte hvite vinklene med 3L-aksling og blå pinne. Koble de andre endene med en kryssblokk og to akslinger. Trykk inn stålkulen.|Зажмите гнездо шара между белыми уголками осью 3L и синим штифтом. Соедините концы блоком с двумя осями. Вставьте стальной шар.|Klemme die Kugelpfanne mit 3L-Achse und blauem Stift zwischen die weißen Winkel. Verbinde die anderen Enden mit einem Querblock und zwei Achsen. Drücke die Stahlkugel ein.",8,back)
 for s in sides:
     face(32348,W,(s,-2,-2),-Y,X)
-axle(3,(0,-6.8,-4.4),X)
-rod(6558,U,(0,-6.2,-3.6),X)
+part(4519,G,(0,-6.8,-4.4),X,.6*Y+.8*Z)
+rod(6558,U,(0,-5.6,-2.8),X)
 part(32184,B,(0,-3,-2),X,Y)
 axle(5,(0,-4,-2),X)
 axle(7,(0,-2,-2),X)
@@ -148,31 +150,31 @@ part(99948,383,socket)
 
 step("32-37", "Fit the tail between the rails. Mirror the short grey and long white beams on the second side. Add the second 11-hole rail and pin a grey bearing block under each rail at the front.|Monter halen mellom skinnene. Speil den korte grå og den lange hvite bjelken på den andre siden. Fest den andre 11-hullsbjelken og sett en grå lagerblokk under hver skinne foran.|Установите хвост между рейками. Зеркально закрепите короткую серую и длинную белую балки с другой стороны. Добавьте вторую рейку на 11 отверстий и по серому блоку под передним концом каждой рейки.|Setze den Schwanz zwischen die Schienen. Spiegle den kurzen grauen und den langen weißen Balken auf der Gegenseite. Ergänze die zweite Elferschiene und vorn unter jeder Schiene einen grauen Lagerblock.",body,back)
 rail(1)
-face(6590,G,(3,-6,0),X)
+face(6590,G,(3,-6,2),X,rocker)
 for s in sides:
     part(63869,G,(4*s,-5,11),Z,-Y)
 
 chapter("Hip motors and floor|Hoftemotorer og bunn|Моторы бёдер и основание|Hüftmotoren und Boden")
 def hip(s):
-    part(95658,W,(s*5,0,0),-X,Y)
-    rod(3749,T,(s*3.5,0,0),s*X)
+    part(95658,W,(s*4,0,0),-X,Y)
+    rod(3749,T,(s*2.5,0,0),s*X)
     for z in (7,9):
         rod(6558,U,(s*3,0,z),-s*X)
-    axle(3,(s*4,-4,3))
-    part(42003,D,(s*4,-5,3),Z,-Y)
+    axle(3,(s*3,-4,3))
+    part(42003,D,(s*3,-5,3),Z,-Y)
     for z in (2,4):
-        part(6536,G,(s*4,-4,z),Z,Y)
-        rod(32054,R,(s*4,-3,z),s*X)
+        part(6536,G,(s*3,-4,z),Z,Y)
+        rod(32054,R,(s*3,-3,z),s*X)
 
 
 def seat(s):
-    rod(6587,T,(4*s,-5,11),Z)
+    rod(6587,28,(4*s,-5,11),Z)
     face(6590,G,(s*4,-5,12),Z)
 
 
 step("38-39", "Prepare the first large motor separately. Fit the tan pin in the hub and two blue pins below the case. Lock the upright connector and 3L axle to the top with two red stop pins.|Klargjør den første store motoren separat. Sett beige pinne i navet og to blå under huset. Fest den stående koblingen og 3L-akslingen med to røde stoppinner.|Подготовьте первый большой мотор отдельно. Вставьте бежевый штифт в ступицу и два синих под корпус. Закрепите стойку с осью 3L сверху двумя красными штифтами.|Bereite den ersten großen Motor separat vor. Stecke den beigen Stift in die Nabe und zwei blaue unter das Gehäuse. Sichere den aufrechten Verbinder und die 3L-Achse oben mit zwei roten Anschlagstiften.",10,left)
 hip(-1)
-step("40-41", "Hook the upright onto the blue rail pin. Secure the grey bearing with a tan studded axle and a bush.|Hekt stolpen på den blå skinnepinnen. Fest det grå lageret med en beige aksling med knott og en bøssing.|Наденьте стойку на синий штифт рейки. Закрепите опору бежевой осью с выступом и втулкой.|Hänge die Stütze an den blauen Schienenstift. Sichere das Lager mit einer beigen Noppenachse und einer Buchse.",body,left)
+step("40-41", "Hook the upright onto the blue rail pin. Secure the grey bearing with a dark tan studded axle and a bush.|Hekt stolpen på den blå skinnepinnen. Fest det grå lageret med en mørk beige aksling med knott og en bøssing.|Наденьте стойку на синий штифт рейки. Закрепите опору тёмно-бежевой осью с выступом и втулкой.|Hänge die Stütze an den blauen Schienenstift. Sichere das Lager mit einer dunkelbeigen Noppenachse und einer Buchse.",body,left)
 seat(-1)
 step("42-45", "Join two small frames end to end with blue pins and cap them with a red beam. Thread three black flexible links onto the 3L and 7L axles at the rear.|Koble to små rammer ende mot ende med blå pinner og lås med en rød bjelke. Tre tre svarte fleksible ledd på 3L- og 7L-akslingene bak.|Состыкуйте две малые рамки синими штифтами и закрепите красной балкой. Сзади наденьте три гибких звена на оси 3L и 7L.|Verbinde zwei kleine Rahmen hintereinander mit blauen Stiften und sichere sie mit einem roten Balken. Fädle hinten drei flexible schwarze Verbinder auf die 3L- und 7L-Achse.",12,under)
 for z in (0,7):
@@ -191,19 +193,20 @@ for s in sides:
 
 step("48-49", "Build the other motor with its hub toward the tail. Reverse the tan and blue pin directions. Repeat the top bracket with the two red stops facing in.|Bygg den andre motoren med navet mot halen. Snu de beige og blå pinnene. Gjenta toppfestet med de røde stopperne innover.|Подготовьте второй мотор ступицей к хвосту. Разверните бежевый и синие штифты. Повторите верхнюю опору красными упорами внутрь.|Baue den anderen Motor mit der Nabe zum Schwanz. Kehre beige und blaue Stifte um. Wiederhole die obere Halterung mit den roten Anschlägen innen.",14,right)
 hip(1)
-step("50-53", "Fit the second motor against the floor and pin it to the rail. Add the tan axle with bush. Press two short black links and their pins onto the switch bar.|Fest den andre motoren mot bunnen og til skinnen. Sett inn beige aksling med bøssing. Trykk to korte svarte ledd og pinnene på bryterstangen.|Прикрепите второй мотор к основанию и рейке. Установите бежевую ось со втулкой. Наденьте два чёрных коротких рычага со штифтами на планку датчика.|Stecke den zweiten Motor an Boden und Schiene. Ergänze die beige Achse mit Buchse. Drücke zwei kurze schwarze Laschen mit Stiften auf die Schalterstange.",body,back)
+step("50-53", "Fit the second motor against the floor and pin it to the rail. Add the dark tan axle with bush. Point both black links up towards the head. Align their cross holes with the 5L axle and add the pins.|Fest den andre motoren mot bunnen og til skinnen. Sett inn mørk beige aksling med bøssing. Pek begge svarte ledd opp mot hodet. Rett krysshullene inn etter 5L-akslingen og sett i pinnene.|Прикрепите второй мотор к основанию и рейке. Установите тёмно-бежевую ось со втулкой. Направьте оба чёрных рычага вверх к голове. Совместите крестовые отверстия с осью 5L и вставьте штифты.|Stecke den zweiten Motor an Boden und Schiene. Ergänze die dunkelbeige Achse mit Buchse. Richte beide schwarzen Laschen nach oben zum Kopf. Drehe die Kreuzlöcher passend zur 5L-Achse und setze die Stifte ein.",body,back)
 seat(1)
-up = .96*Y+.28*Z
-along = -.28*Y+.96*Z
+# The short links and the cross block key onto the same 5L axle.
+up = rocker
+along = X.cross(rocker)
 for s in sides:
-    face(60483,B,(s,-8,0),along,X)
-    rod(2780,B,V(1.5*s,-8,0)+along,X)
+    face(60483,B,bar+s*X,along,X)
+    rod(2780,B,bar+1.5*s*X+along,X)
 
 def flap(s):
     panel = 87086 if s<0 else 87080
 
     def lever(x, d, h=0):
-        return V(s*x,-8,0)+d*along+h*up
+        return bar+s*x*X+d*along+h*up
 
     # The panel's transverse holes at 40 and 60 LDU share the black
     # pin and pivot axle. Tan pins point their axle ends into the links.
@@ -215,7 +218,7 @@ def flap(s):
     part(32014,B,lever(4,8,-1),-X,-up)
     part(32013,B,lever(2,8),X,up)
     rod(3673,G,lever(3.5,8,-1),X)
-    rod(43093,U,lever(2.5,8),s*X)
+    part(43093,U,lever(2.5,8),s*X,up)
     face(60483,B,lever(3,8),-up,X)
 
 
@@ -250,8 +253,8 @@ def shoulder(s):
 
 def elbow(s):
     face(32271,G,fore(s,7,6),-down,-X)
-    axle(2,(s*6.5,-1.6,13.2),X)
-    rod(43093,U,fore(s,6.5,6),s*X)
+    part(32062,R,(s*6.5,-1.6,13.2),X,-.8*Y+.6*Z)
+    part(43093,U,fore(s,6.5,6),s*X,down)
 
 
 def forepaw(s):
@@ -260,12 +263,12 @@ def forepaw(s):
         rod(2780,B,fore(s,6.5 if n==2 else 5.5,n),X)
     rod(6558,U,fore(s,6,9),s*X)
     beam(3,fore(s,7,9,-1),Z,X,B)
-    rod(43093,U,fore(s,5.5,8),-s*X)
-    wheel(s,fore(s,5,8))
+    part(43093,U,fore(s,5.5,8),-s*X,down)
+    wheel(s,fore(s,5,8),down)
 
 
-def wheel(s, centre):
-    face("4185a",D,centre,s*X)
+def wheel(s, centre, diameter=Y):
+    face("4185a",D,centre,s*X,diameter)
     # A vertex of the faceted tread meets the floor on all four tyres.
     face(2815,B,centre,s*X,cos(pitch)*Y-sin(pitch)*Z)
 
@@ -276,9 +279,9 @@ step("66-69", "Lock the two bends together with a short red axle. Add the second
 elbow(1)
 forepaw(1)
 step("70-71", "Mount the leg under the motor case. Put a grey corner block under each end of the 11-hole crossbar and join its first end to the leg.|Monter beinet under motorhuset. Fest en grå hjørneblokk under hver ende av tverrbjelken med 11 hull og koble den ene enden til beinet.|Установите лапу под корпусом мотора. Поставьте по угловому блоку снизу на концах поперечины на 11 отверстий и присоедините её к лапе.|Befestige das Bein unter dem Motorgehäuse. Stecke je einen grauen Eckblock unter beide Enden des Elferquerbalkens und verbinde ein Ende mit dem Bein.",body,under)
-beam(11,(0,1,11),X,Y)
+beam(11,(0,0,12),X,down)
 for s in sides:
-    part(55615,G,(5*s,2,11),-s*Z,-Y)
+    part(55615,G,fore(s,5,1),-s*across,-down)
 
 step("72-74", "Reverse the shoulder and pin pattern for the opposite leg. Join the seven- and nine-hole beams and secure the second bend with a red axle and blue axle pin.|Speil skulder og pinner for det andre beinet. Koble sammen sju- og nihullsbjelkene. Lås den andre vinkelen med rød aksling og blå akselpinne.|Зеркально установите плечо и штифты второй лапы. Соедините балки на семь и девять отверстий. Закрепите изгиб красной осью и синей полуосью.|Spiegle Schulter und Stiftmuster für das andere Bein. Verbinde Siebener- und Neunerbalken. Sichere den zweiten Winkel mit roter Achse und blauem Achsstift.",21,left)
 shoulder(-1)
@@ -288,32 +291,32 @@ forepaw(-1)
 
 chapter("Rear legs|Bakbein|Задние лапы|Hinterbeine")
 def shin(s):
-    beam(5,(s*7,6,2),Y,X)
+    beam(5,(s*6,6,2),Y,X)
     for y in (5,6,8):
-        rod(2780,B,(s*7.5,y,2),X)
-    face(60484,B,(s*8,6,2),Y,X)
+        rod(2780,B,(s*6.5,y,2),X)
+    face(60484,B,(s*7,6,2),Y,X)
     for z in (1,3):
-        rod(43093,U,(s*7.5,8,z),-s*X)
-    face(32009,W,(s*7,0,3),-Y,X)
-    face(6629,B,(s*7,8,1),-Y,X)
+        rod(43093,U,(s*6.5,8,z),-s*X)
+    face(32009,W,(s*6,0,3),-Y,X)
+    face(6629,B,(s*6,8,1),-Y,X)
 
 
 def bridge(s):
     for z in (1,3):
-        rod(2780,B,(s*7.5,3,z),X)
-    face(60484,B,(s*8,5,2),-Y,X)
+        rod(2780,B,(s*6.5,3,z),X)
+    face(60484,B,(s*7,5,2),-Y,X)
 
 
 def hindpaw(s):
-    rod(2780,B,(s*6.5,0,1),X)
-    rod(43093,U,(s*6.5,0,-1),s*X)
-    wheel(s,(s*6,7,2))
-    rod(3749,T,(s*6.5,7,2),-s*X)
+    rod(2780,B,(s*5.5,0,1),X)
+    rod(43093,U,(s*5.5,0,-1),s*X)
+    wheel(s,(s*5,7,2))
+    rod(3749,T,(s*5.5,7,2),-s*X)
 
 
 def lock(s):
-    axle(4,(s*6.5,0,0),X)
-    face(94925,G,(s*8,0,0),X)
+    axle(4,(s*5.5,0,0),X)
+    face(94925,G,(s*7,0,0),X)
 
 
 step("79-81", "Put three pins in the five-hole beam. Use a black T with two blue axle pins to join the white double bend and the shorter black bend.|Sett tre pinner i femhullsbjelken. Bruk en svart T med to blå akselpinner for å koble den hvite doble vinkelen og den korte svarte vinkelen.|Вставьте три штифта в балку на пять отверстий. Соедините двойную белую и короткую чёрную изогнутые балки чёрной Т-балкой с двумя синими полуосями.|Setze drei Stifte in den Fünferbalken. Verbinde weißen Doppelwinkel und kürzeren schwarzen Winkel mit einem schwarzen T und zwei blauen Achsstiften.",23,right)
@@ -346,7 +349,7 @@ def neck(x, d, h=0):
 
 def headrail(s):
     face(32348,W,neck(s*4,3),-long,X)
-    axle(3,neck(s*3,3),X)
+    part(4519,G,neck(s*3,3),X,long)
     rod(6558,U,neck(s*3,2),-s*X)
     rod(2780,B,neck(s*3.5,0),X)
     beam(13,neck(s*3,0),long,X)
@@ -356,8 +359,12 @@ def headrail(s):
         rod(2780,B,neck(s*2.5,d),X)
     for t in sides:
         part(42003,D,neck(s*2,t*5),out,-t*long)
-        axle(2,neck(s*2,t*6,.5),out)
-        rod(32054,R,neck(s*2,t*6,2),out)
+        # This version uses two short pin ends in the shallow EV3 sockets.
+        # The axle half of the centre pin goes into the 42003 cross hole.
+        rod(43093,U,neck(s*2,t*6,.5),-out)
+        beam(3,neck(s*2,t*6,1),X,out,U if t < 0 else 2)
+        for x in (1,3):
+            rod(2780,B,neck(s*x,t*6,1.5),out)
 
 
 def yoke(s):
@@ -368,18 +375,18 @@ def strap(s):
     face(32449,B,neck(4.75*s,-.9,-1.2),.6*long+.8*out,X)
 
 
-step("99-103", "Start the head with a 3L axle, blue pin and black pin in the white bend. Add the 13-hole rail, two pairs of pins, a red elbow and the dark end blocks. Join two red stop pins to short red axles and insert at the ends.|Start hodet med en 3L-aksling, blå pinne og svart pinne i den hvite vinkelen. Monter skinnen med 13 hull, to pinnepar, rød vinkel og mørke endeblokker. Sett to røde stoppinner på korte røde akslinger i endene.|Вставьте ось 3L, синий и чёрный штифты в белую изогнутую балку. Добавьте рейку на 13 отверстий, две пары штифтов, красный уголок и тёмные блоки по краям. Соедините красные упоры с короткими красными осями и вставьте по краям.|Setze eine 3L-Achse, einen blauen und einen schwarzen Stift in den weißen Winkel. Ergänze Dreizehnerschiene, zwei Stiftpaare, roten Winkel und dunkle Endblöcke. Verbinde zwei rote Anschlagstifte mit kurzen roten Achsen und setze sie an den Enden ein.",29,left)
+step("99-103", "Build the white bend with a 3L axle, blue pin and black pin. Add the 13-hole rail, both pin pairs, red elbow and end blocks. Our version replaces the red stops. Insert a blue axle pin into each end block, axle end first. Put a 3-hole beam on each pin, blue by the black pair and green by the blue pair. Add two black pins per beam.|Sett en 3L-aksling, en blå og en svart pinne i den hvite vinkelen. Monter skinnen med 13 hull, begge pinneparene, rød vinkel og endeblokker. Vi erstatter de røde stoppinnene. Sett en blå akselpinne med akselenden først i hver endeblokk. Fest en trehullsbjelke på hver pinne, blå ved det svarte paret og grønn ved det blå. Sett to svarte pinner i hver bjelke.|Вставьте ось 3L, синий и чёрный штифты в белый уголок. Добавьте рейку на 13 отверстий, обе пары штифтов, красный уголок и концевые блоки. Вместо красных упоров вставьте в каждый блок синий штифт осевой частью вперёд. На каждый штифт наденьте балку на три отверстия, синюю у чёрной пары и зелёную у синей. Добавьте по два чёрных штифта.|Stecke eine 3L-Achse, einen blauen und einen schwarzen Stift in den weißen Winkel. Ergänze Dreizehnerschiene, beide Stiftpaare, roten Winkel und Endblöcke. Wir ersetzen die roten Anschläge. Stecke je einen blauen Achsstift mit dem Achsende voran in die Endblöcke. Setze einen Dreierbalken auf jeden Stift, blau am schwarzen Paar und grün am blauen. Ergänze je zwei schwarze Stifte.",29,left)
 headrail(1)
 yoke(1)
 step("104-105", "Slide a bush, the colour sensor and another bush onto a 5L axle between the two red elbows. Aim the lens toward the end nearest the blue pins.|Tre en bøssing, fargesensoren og en bøssing til på en 5L-aksling mellom de røde vinklene. Vend linsen mot enden med blå pinner.|Между красными уголками на ось 5L наденьте втулку, датчик цвета и ещё одну втулку. Направьте линзу к концу с синими штифтами.|Schiebe eine Buchse, den Farbsensor und eine zweite Buchse auf eine 5L-Achse zwischen den roten Winkeln. Richte die Linse zum Ende mit den blauen Stiften.",29,(-.36,1,.8))
 yoke(-1)
-axle(5,neck(0,3,-3),X)
+part(32073,G,neck(0,3,-3),X,long)
 for s in sides:
-    face(6590,G,neck(s,3,-3),X)
+    face(6590,G,neck(s,3,-3),X,long)
 part(95650,G,neck(0,3,-3),-X,-out)
 step("106-108", "Fit the white bend over the neck axle. Cover its short arm with a thin black four-hole beam. Plug a second 25 cm lead into the other large motor.|Tre den hvite vinkelen på nakkeakslingen. Dekk kortarmen med en tynn svart firehullsbjelke. Sett en ny 25 cm-ledning i den andre store motoren.|Установите белую изогнутую балку на ось шеи. Накройте короткое плечо тонкой чёрной балкой на четыре отверстия. Подключите второй кабель 25 см к другому большому мотору.|Setze den weißen Winkel auf die Halsachse. Decke den kurzen Arm mit einem dünnen schwarzen Viererbalken ab. Stecke ein zweites 25-cm-Kabel in den anderen großen Motor.",body,right)
 strap(1)
-step("109-113", "Mirror the white bend on the second 13-hole rail. Fit the same blue and black pin pairs and two dark blocks. Insert the other red axle and stop pin pairs.|Speil den hvite vinkelen på den andre skinnen med 13 hull. Gjenta de blå og svarte pinneparene og de to mørke blokkene. Sett inn de to siste røde akslingene med stoppinner.|Зеркально установите белую балку на вторую рейку на 13 отверстий. Повторите пары синих и чёрных штифтов и два тёмных блока. Вставьте две оставшиеся красные оси с упорами.|Spiegle den weißen Winkel an der zweiten Dreizehnerschiene. Wiederhole die blauen und schwarzen Stiftpaare und die beiden dunklen Blöcke. Setze die übrigen roten Achsen mit Anschlagstiften ein.",32,right)
+step("109-113", "Mirror the white bend, 13-hole rail, pin pairs and end blocks. Repeat our short mounts. Press each blue axle pin into the block, fit the blue and green 3-hole beams and leave two black pins pointing out of each.|Speil den hvite vinkelen, skinnen med 13 hull, pinneparene og endeblokkene. Gjenta de korte festene våre. Trykk de blå akselpinnene inn i blokkene, sett på blå og grønn trehullsbjelke og la to svarte pinner peke ut fra hver.|Зеркально соберите уголок, рейку на 13 отверстий, пары штифтов и концевые блоки. Повторите наши короткие крепления. Вставьте синие осевые штифты в блоки, добавьте синюю и зелёную балки на три отверстия и выведите по два чёрных штифта наружу.|Spiegle weißen Winkel, Dreizehnerschiene, Stiftpaare und Endblöcke. Wiederhole unsere kurzen Halter. Setze die blauen Achsstifte in die Blöcke, stecke den blauen und grünen Dreierbalken auf und lasse jeweils zwei schwarze Stifte herausragen.",32,right)
 headrail(-1)
 step("114-117", "Join the second rail to the neck and the free red elbow. Add the thin black beam, then two blue pins per side pointing out. Run a 25 cm lead from the colour sensor up between the rails.|Koble den andre skinnen til nakken og den frie røde vinkelen. Monter tynn svart bjelke og to blå pinner utover på hver side. Før 25 cm-ledningen fra fargesensoren opp mellom skinnene.|Соедините вторую рейку с шеей и свободным красным уголком. Добавьте тонкую чёрную балку и по два синих штифта наружу с каждой стороны. Поднимите кабель 25 см от датчика цвета между рейками.|Verbinde die zweite Schiene mit Hals und freiem roten Winkel. Ergänze den dünnen schwarzen Balken und je zwei blaue Stifte nach außen. Führe ein 25-cm-Kabel vom Farbsensor zwischen den Schienen hoch.",body,(-.5,-1,1))
 strap(-1)
@@ -388,7 +395,7 @@ for s in sides:
         rod(6558,U,neck(4*s,d),s*X)
 
 chapter("EV3 and ears|EV3 og ører|EV3 и уши|EV3 und Ohren")
-step("118-120", "Seat the rechargeable battery in the EV3. Fit the brick to the four red pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4.|Sett det oppladbare batteriet i EV3. Fest klossen på de fire røde pinnene med skjermen over tastene. Koble den mellomstore motoren til C og fargesensoren til 4.|Установите аккумулятор в EV3. Закрепите блок на четырёх красных штифтах экраном выше клавиш. Подключите средний мотор к C, датчик цвета к 4.|Setze den Akku in den EV3 ein. Befestige den Stein an den vier roten Stiften, mit der Anzeige über den Tasten. Verbinde den mittleren Motor mit C und den Farbsensor mit 4.",body,left)
+step("118-120", "Seat the rechargeable battery in the EV3. Fit the brick to the eight short black pins with the display above the keypad. Connect the medium motor to C and the colour sensor to 4.|Sett det oppladbare batteriet i EV3. Fest klossen på de åtte korte svarte pinnene med skjermen over tastene. Koble den mellomstore motoren til C og fargesensoren til 4.|Установите аккумулятор в EV3. Закрепите блок на восьми коротких чёрных штифтах экраном выше клавиш. Подключите средний мотор к C, датчик цвета к 4.|Setze den Akku in den EV3 ein. Befestige den Stein an den acht kurzen schwarzen Stiften, mit der Anzeige über den Tasten. Verbinde den mittleren Motor mit C und den Farbsensor mit 4.",body,left)
 part("95646c01",W,neck(0,0,6),-X,-out)
 
 
@@ -418,3 +425,6 @@ step("131-134", "Build the matching ear with panel 18, centre-hole pin, sleeve a
 ear(-1)
 
 book.save()
+# Both Education models have their own manual. Load this one locally.
+from runpy import run_path
+run_path(str(book.root / "manual.py"))["write"](book)
