@@ -364,5 +364,23 @@
     "finding": "solid-plastic",
     "placements": [518, 522],
     "reason": "PDF pp. 54-55. The 4274 pin passes 20 LDU along Y through the round eye of 15100 at (-120, -140, -72). Only the extended stem axis crosses the inserted pin."
+  },
+  {
+    "model": "ev3ram-candy-machine/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [23, 24],
+    "reason": "PDF p. 8, MPD lines 302–303. Black pin 24 passes through the open transverse eye of 87082 at 23. Its axis coincides with the eye to under 0.001 LDU. The checker tests the nominal stem core across the empty eye."
+  },
+  {
+    "model": "ev3ram-candy-machine/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [25, 24],
+    "reason": "PDF p. 8, MPD lines 303 and 305. The same black pin 24 bridges the transverse eye of the second 87082 at 25. Its axis coincides with this open bore to under 0.001 LDU. The nominal stem core crosses that bore."
+  },
+  {
+    "model": "ev3ram-candy-machine/model.ldr",
+    "finding": "solid-plastic",
+    "placements": [265, 5],
+    "reason": "PDF pp. 2 and 96–107, MPD lines 36 and 885. The 43093 cross axle at 5 enters the hollow 32054 stop bush at 265. The local axle segment maps to the bush range −30 to −10 LDU on X. The checker extends the core of the pin through this coaxial open socket."
   }
 ]

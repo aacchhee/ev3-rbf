@@ -1,0 +1,1387 @@
+[
+ {
+  "page": 2,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "attach": []
+ },
+ {
+  "page": 3,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   5,
+   6,
+   7
+  ],
+  "attach": []
+ },
+ {
+  "page": 4,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   8,
+   9
+  ],
+  "attach": []
+ },
+ {
+  "page": 5,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   10,
+   11
+  ],
+  "attach": []
+ },
+ {
+  "page": 6,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   12,
+   13
+  ],
+  "attach": []
+ },
+ {
+  "page": 7,
+  "module": "unten1.ldr",
+  "inst": [
+   70
+  ],
+  "steps": [
+   14,
+   15,
+   16,
+   17
+  ],
+  "attach": []
+ },
+ {
+  "page": 8,
+  "module": "unten1.ldr",
+  "inst": [
+   70
+  ],
+  "steps": [
+   18,
+   19
+  ],
+  "attach": [
+   [
+    70,
+    262
+   ]
+  ]
+ },
+ {
+  "page": 9,
+  "module": "unten1.ldr",
+  "inst": [
+   70
+  ],
+  "steps": [
+   20,
+   21
+  ],
+  "attach": []
+ },
+ {
+  "page": 10,
+  "module": "unten1.ldr",
+  "inst": [
+   70
+  ],
+  "steps": [
+   22
+  ],
+  "attach": []
+ },
+ {
+  "page": 11,
+  "module": "unten1.ldr",
+  "inst": [
+   70
+  ],
+  "steps": [
+   23,
+   24,
+   25
+  ],
+  "attach": [
+   [
+    70,
+    277
+   ]
+  ]
+ },
+ {
+  "page": 12,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    70
+   ]
+  ]
+ },
+ {
+  "page": 13,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   26,
+   27,
+   28
+  ],
+  "attach": [
+   [
+    74
+   ]
+  ]
+ },
+ {
+  "page": 14,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   29
+  ],
+  "attach": []
+ },
+ {
+  "page": 15,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   30,
+   31
+  ],
+  "attach": []
+ },
+ {
+  "page": 16,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   32,
+   33
+  ],
+  "attach": []
+ },
+ {
+  "page": 17,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   34,
+   35
+  ],
+  "attach": []
+ },
+ {
+  "page": 18,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   36,
+   37
+  ],
+  "attach": []
+ },
+ {
+  "page": 19,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   38,
+   39
+  ],
+  "attach": []
+ },
+ {
+  "page": 20,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   40,
+   41
+  ],
+  "attach": []
+ },
+ {
+  "page": 21,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   42,
+   43
+  ],
+  "attach": []
+ },
+ {
+  "page": 22,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   44,
+   45
+  ],
+  "attach": []
+ },
+ {
+  "page": 23,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "attach": []
+ },
+ {
+  "page": 24,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   51
+  ],
+  "attach": []
+ },
+ {
+  "page": 25,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   52,
+   53
+  ],
+  "attach": []
+ },
+ {
+  "page": 26,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   54,
+   55
+  ],
+  "attach": []
+ },
+ {
+  "page": 27,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   56,
+   57
+  ],
+  "attach": []
+ },
+ {
+  "page": 28,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   58,
+   59
+  ],
+  "attach": []
+ },
+ {
+  "page": 29,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   60,
+   61
+  ],
+  "attach": []
+ },
+ {
+  "page": 30,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   62,
+   63
+  ],
+  "attach": []
+ },
+ {
+  "page": 31,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   64,
+   65
+  ],
+  "attach": []
+ },
+ {
+  "page": 32,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   66,
+   67
+  ],
+  "attach": []
+ },
+ {
+  "page": 33,
+  "module": "unten_extra1_extra.ldr",
+  "inst": [
+   150,
+   398
+  ],
+  "steps": [
+   68,
+   69,
+   70,
+   71
+  ],
+  "attach": []
+ },
+ {
+  "page": 34,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [],
+  "attach": [
+   [
+    150,
+    398
+   ]
+  ]
+ },
+ {
+  "page": 35,
+  "module": "unten_extra1.ldr",
+  "inst": [
+   150
+  ],
+  "steps": [
+   72
+  ],
+  "attach": []
+ },
+ {
+  "page": 36,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    150
+   ]
+  ]
+ },
+ {
+  "page": 37,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   73
+  ],
+  "attach": []
+ },
+ {
+  "page": 38,
+  "module": "unten_extra2.ldr",
+  "inst": [
+   154
+  ],
+  "steps": [
+   74,
+   75,
+   76
+  ],
+  "attach": []
+ },
+ {
+  "page": 39,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    154
+   ]
+  ]
+ },
+ {
+  "page": 40,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   77
+  ],
+  "attach": []
+ },
+ {
+  "page": 41,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   78
+  ],
+  "attach": []
+ },
+ {
+  "page": 42,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   79
+  ],
+  "attach": []
+ },
+ {
+  "page": 43,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   80
+  ],
+  "attach": []
+ },
+ {
+  "page": 44,
+  "module": "unten_extra2a.ldr",
+  "inst": [
+   169
+  ],
+  "steps": [
+   81,
+   82,
+   83
+  ],
+  "attach": []
+ },
+ {
+  "page": 45,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    169
+   ]
+  ]
+ },
+ {
+  "page": 46,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   84
+  ],
+  "attach": []
+ },
+ {
+  "page": 47,
+  "module": "schieber.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91
+  ],
+  "attach": []
+ },
+ {
+  "page": 48,
+  "module": "schieber.ldr",
+  "inst": [
+   174
+  ],
+  "steps": [
+   92,
+   93,
+   94,
+   95,
+   96
+  ],
+  "attach": []
+ },
+ {
+  "page": 49,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    174
+   ]
+  ]
+ },
+ {
+  "page": 50,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   97
+  ],
+  "attach": []
+ },
+ {
+  "page": 51,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   98
+  ],
+  "attach": []
+ },
+ {
+  "page": 52,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   99,
+   100,
+   101
+  ],
+  "attach": []
+ },
+ {
+  "page": 53,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   102,
+   103
+  ],
+  "attach": []
+ },
+ {
+  "page": 54,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   104,
+   105
+  ],
+  "attach": []
+ },
+ {
+  "page": 55,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   106
+  ],
+  "attach": []
+ },
+ {
+  "page": 56,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   107,
+   108,
+   109
+  ],
+  "attach": [
+   [
+    184,
+    524
+   ]
+  ]
+ },
+ {
+  "page": 57,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   110
+  ],
+  "attach": [
+   [
+    184,
+    533
+   ]
+  ]
+ },
+ {
+  "page": 58,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   111,
+   112
+  ],
+  "attach": []
+ },
+ {
+  "page": 59,
+  "module": "oben1_extra2.ldr",
+  "inst": [
+   184,
+   551
+  ],
+  "steps": [
+   113,
+   114,
+   115,
+   116,
+   117,
+   118
+  ],
+  "attach": []
+ },
+ {
+  "page": 60,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [
+   119
+  ],
+  "attach": [
+   [
+    184,
+    551
+   ]
+  ]
+ },
+ {
+  "page": 61,
+  "module": "oben1_extra3.ldr",
+  "inst": [
+   184,
+   558
+  ],
+  "steps": [
+   120,
+   121,
+   122
+  ],
+  "attach": []
+ },
+ {
+  "page": 62,
+  "module": "oben1_extra3.ldr",
+  "inst": [
+   184,
+   558
+  ],
+  "steps": [
+   123
+  ],
+  "attach": []
+ },
+ {
+  "page": 63,
+  "module": "oben1.ldr",
+  "inst": [
+   184
+  ],
+  "steps": [],
+  "attach": [
+   [
+    184,
+    558
+   ]
+  ]
+ },
+ {
+  "page": 64,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    184
+   ]
+  ]
+ },
+ {
+  "page": 65,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   124
+  ],
+  "attach": []
+ },
+ {
+  "page": 66,
+  "module": "halter_a_extra.ldr",
+  "inst": [
+   191,
+   620
+  ],
+  "steps": [
+   125,
+   126,
+   127,
+   128,
+   129
+  ],
+  "attach": []
+ },
+ {
+  "page": 67,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   130,
+   131
+  ],
+  "attach": [
+   [
+    191,
+    620
+   ]
+  ]
+ },
+ {
+  "page": 68,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   132,
+   133
+  ],
+  "attach": []
+ },
+ {
+  "page": 69,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   134,
+   135
+  ],
+  "attach": []
+ },
+ {
+  "page": 70,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   136,
+   137
+  ],
+  "attach": []
+ },
+ {
+  "page": 71,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   138,
+   139
+  ],
+  "attach": []
+ },
+ {
+  "page": 72,
+  "module": "halter_a.ldr",
+  "inst": [
+   191
+  ],
+  "steps": [
+   140
+  ],
+  "attach": []
+ },
+ {
+  "page": 73,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    191
+   ]
+  ]
+ },
+ {
+  "page": 74,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   141
+  ],
+  "attach": []
+ },
+ {
+  "page": 75,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   142
+  ],
+  "attach": []
+ },
+ {
+  "page": 76,
+  "module": "halter_b_extra.ldr",
+  "inst": [
+   200,
+   690
+  ],
+  "steps": [
+   143,
+   144,
+   145,
+   146,
+   147
+  ],
+  "attach": []
+ },
+ {
+  "page": 77,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   148,
+   149
+  ],
+  "attach": [
+   [
+    200,
+    690
+   ]
+  ]
+ },
+ {
+  "page": 78,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   150,
+   151
+  ],
+  "attach": []
+ },
+ {
+  "page": 79,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   152,
+   153
+  ],
+  "attach": []
+ },
+ {
+  "page": 80,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   154,
+   155
+  ],
+  "attach": []
+ },
+ {
+  "page": 81,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   156,
+   157
+  ],
+  "attach": []
+ },
+ {
+  "page": 82,
+  "module": "halter_b.ldr",
+  "inst": [
+   200
+  ],
+  "steps": [
+   158
+  ],
+  "attach": []
+ },
+ {
+  "page": 83,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    200
+   ]
+  ]
+ },
+ {
+  "page": 84,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   159
+  ],
+  "attach": []
+ },
+ {
+  "page": 85,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   160
+  ],
+  "attach": []
+ },
+ {
+  "page": 86,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   161,
+   162,
+   163,
+   164,
+   165,
+   166
+  ],
+  "attach": [
+   [
+    207,
+    765
+   ]
+  ]
+ },
+ {
+  "page": 87,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   167,
+   168
+  ],
+  "attach": []
+ },
+ {
+  "page": 88,
+  "module": "halter_extra2.ldr",
+  "inst": [
+   207,
+   783
+  ],
+  "steps": [
+   169,
+   170,
+   171
+  ],
+  "attach": []
+ },
+ {
+  "page": 89,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   172,
+   173,
+   174
+  ],
+  "attach": [
+   [
+    207,
+    783
+   ],
+   [
+    207,
+    787
+   ]
+  ]
+ },
+ {
+  "page": 90,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   175,
+   176,
+   177,
+   178,
+   179,
+   180
+  ],
+  "attach": [
+   [
+    207,
+    795
+   ]
+  ]
+ },
+ {
+  "page": 91,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   181,
+   182
+  ],
+  "attach": []
+ },
+ {
+  "page": 92,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   183,
+   184
+  ],
+  "attach": []
+ },
+ {
+  "page": 93,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   185
+  ],
+  "attach": []
+ },
+ {
+  "page": 94,
+  "module": "halter.ldr",
+  "inst": [
+   207
+  ],
+  "steps": [
+   186,
+   187
+  ],
+  "attach": []
+ },
+ {
+  "page": 95,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    207
+   ]
+  ]
+ },
+ {
+  "page": 96,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [
+   188,
+   189,
+   190,
+   191,
+   192,
+   193,
+   194
+  ],
+  "attach": []
+ },
+ {
+  "page": 97,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [
+   195,
+   196,
+   197
+  ],
+  "attach": [
+   [
+    211,
+    900
+   ]
+  ]
+ },
+ {
+  "page": 98,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [
+   198,
+   199,
+   200,
+   201,
+   202,
+   203
+  ],
+  "attach": []
+ },
+ {
+  "page": 99,
+  "module": "geldeinwurf_extra1.ldr",
+  "inst": [
+   211,
+   927
+  ],
+  "steps": [
+   204,
+   205,
+   206,
+   207
+  ],
+  "attach": []
+ },
+ {
+  "page": 100,
+  "module": "geldeinwurf_extra1.ldr",
+  "inst": [
+   211,
+   927
+  ],
+  "steps": [
+   208,
+   209,
+   210,
+   211
+  ],
+  "attach": []
+ },
+ {
+  "page": 101,
+  "module": "geldeinwurf_extra1.ldr",
+  "inst": [
+   211,
+   927
+  ],
+  "steps": [
+   212,
+   213
+  ],
+  "attach": []
+ },
+ {
+  "page": 102,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [],
+  "attach": [
+   [
+    211,
+    927
+   ]
+  ]
+ },
+ {
+  "page": 103,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [
+   214,
+   215
+  ],
+  "attach": []
+ },
+ {
+  "page": 104,
+  "module": "geldeinwurf_extra2.ldr",
+  "inst": [
+   211,
+   937
+  ],
+  "steps": [
+   216,
+   217
+  ],
+  "attach": []
+ },
+ {
+  "page": 105,
+  "module": "geldeinwurf_extra2.ldr",
+  "inst": [
+   211,
+   937
+  ],
+  "steps": [
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224
+  ],
+  "attach": [
+   [
+    211,
+    937,
+    1009
+   ],
+   [
+    211,
+    937,
+    1014
+   ]
+  ]
+ },
+ {
+  "page": 106,
+  "module": "geldeinwurf.ldr",
+  "inst": [
+   211
+  ],
+  "steps": [],
+  "attach": [
+   [
+    211,
+    937
+   ]
+  ]
+ },
+ {
+  "page": 107,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [],
+  "attach": [
+   [
+    211
+   ]
+  ]
+ },
+ {
+  "page": 108,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   225
+  ],
+  "attach": []
+ },
+ {
+  "page": 109,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   226
+  ],
+  "attach": []
+ },
+ {
+  "page": 110,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   227
+  ],
+  "attach": []
+ },
+ {
+  "page": 111,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   228
+  ],
+  "attach": []
+ },
+ {
+  "page": 112,
+  "module": "automat.ldr",
+  "inst": [],
+  "steps": [
+   229
+  ],
+  "attach": []
+ }
+]
