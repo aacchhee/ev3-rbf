@@ -1,0 +1,152 @@
+0 Elephant with a lifting trunk
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: ev3-rbf contributors - Inspiration: https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Build a standing elephant. Space two 15L rails six modules apart. Pin holes 1, 3, 5, 11 and 15 underneath, counting from the head.
+1 71 -60 -100 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 71 60 -100 0 1 0 0 0 1 0 0 0 1 32278.dat
+1 0 -60 -90 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -90 -100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -90 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -90 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -90 140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -90 -140 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -90 -100 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -90 -60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -90 60 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -90 140 0 -1 0 1 0 0 0 0 1 2780.dat
+0 STEP
+0 // Fit the five 11L bars through the third holes from the ends. The three close bars are at the head.
+1 71 0 -80 -140 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -80 -100 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -80 -60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -80 60 0 0 1 0 1 0 -1 0 0 32525.dat
+1 71 0 -80 140 0 0 1 0 1 0 -1 0 0 32525.dat
+0 STEP
+0 // Seat the blue round ends in the second holes from the outside. Fit grey blocks to the crosses. Turn all eight eyes towards the middle of the body.
+1 1 -80 -70 -140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -80 -70 -60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -80 -70 60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -80 -70 140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 80 -70 -140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 80 -70 -60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 80 -70 60 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 80 -70 140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 -80 -60 -140 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -80 -60 -60 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 -80 -60 60 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 -80 -60 140 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 80 -60 -140 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 80 -60 -60 0 0 1 1 0 0 0 1 0 6536.dat
+1 71 80 -60 60 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 80 -60 140 0 0 -1 1 0 0 0 -1 0 6536.dat
+0 STEP
+0 // Hang four 5 × 7 frames from their upper corners. Use short black pins at the rear and long blue pins at the front. Leave one module out for each ear.
+1 0 -90 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -90 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 40 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 90 -60 120 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 -100 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 -100 -60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -60 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 -100 0 -80 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 -100 0 80 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 100 0 -80 0 1 0 0 0 1 1 0 0 64179.dat
+1 71 100 0 80 0 1 0 0 0 1 1 0 0 64179.dat
+0 STEP
+0 // Pass one 6L axle vertically through the middle of each lower bar. Place a bush on either side of the bar. Leave two and a half modules projecting below the lower bush.
+1 0 -100 80 -80 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 -100 80 80 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 100 80 -80 0 -1 0 1 0 0 0 0 1 3706.dat
+1 0 100 80 80 0 -1 0 1 0 0 0 0 1 3706.dat
+1 71 -100 40 -80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -100 80 -80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -100 40 80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 -100 80 80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 100 40 -80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 100 80 -80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 100 40 80 1 0 0 0 0 1 0 -1 0 3713.dat
+1 71 100 80 80 1 0 0 0 0 1 0 -1 0 3713.dat
+0 STEP
+0 // Press the four bare rims onto the shafts with matching profiles. Level all four lower edges. These feet stay fixed.
+1 71 -100 124 -80 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 -100 124 80 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 100 124 -80 1 0 0 0 0 1 0 -1 0 56908.dat
+1 71 100 124 80 1 0 0 0 0 1 0 -1 0 56908.dat
+0 STEP
+0 // Put four blue axle pins in holes 4 and 8 of the first two bars, crosses down. Prepare four loose blocks with the long pins centred in the forward holes. Keep the blocks off the chassis until step 8.
+1 1 -40 -70 -140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 -40 -70 -100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 40 -70 -140 0 -1 0 1 0 0 0 0 1 43093.dat
+1 1 40 -70 -100 0 -1 0 1 0 0 0 0 1 43093.dat
+1 71 -40 -60 -140 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 -40 -60 -100 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 40 -60 -140 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 71 40 -60 -100 0 0 -1 1 0 0 0 -1 0 6536.dat
+1 1 -40 -60 -160 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 -60 -120 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 -60 -160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 -60 -120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Work off the chassis. Face the large hub forward. Pin both pairs of 5L beams through the motor rib at hole 4 from the top. Press each loose block onto a beam top from outside. Support the inverted chassis and press all four blocks onto the axle ends together.
+1 15 0 60 -200 -1 0 0 0 1 0 0 0 -1 95658.dat
+1 71 -20 -20 -160 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 -20 -20 -120 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 20 -20 -160 0 1 0 0 0 1 1 0 0 32316.dat
+1 71 20 -20 -120 0 1 0 0 0 1 1 0 0 32316.dat
+1 1 0 0 -160 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 0 -120 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Attach the 9L cheeks to the outer ends using holes 1 and 3 from the rear. Put the ultrasonic sensor between them, eyes forward. Allow space for its plug.
+1 72 -60 -60 -200 0 1 0 -1 0 0 0 0 1 40490.dat
+1 72 60 -60 -200 0 1 0 -1 0 0 0 0 1 40490.dat
+1 15 0 -60 -240 1 0 0 0 1 0 0 0 1 95652.dat
+0 STEP
+0 // Align two 7L shafts with cheek holes 7 and 8 from the rear. Thread two bushes on each side of the sensor as you insert each shaft.
+1 71 0 -60 -240 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 0 -60 -260 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -40 -60 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -20 -60 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 20 -60 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 -60 -240 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -40 -60 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 -20 -60 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 20 -60 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+1 71 40 -60 -260 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Centre a 7L shaft in the red hub. Put long blue pins through the front and rear holes of both hub faces. The top and bottom holes stay free.
+1 71 0 60 -200 1 0 0 0 1 0 0 0 1 44294.dat
+1 1 -40 60 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -40 60 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 40 60 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 40 60 -220 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Slide grey 11L beams over the hub fasteners. Fit white bent tusks outside, leaving each rear cross free and both tips up. In this design the tusks rise with the trunk.
+1 71 -40 60 -280 0 1 0 -1 0 0 0 0 1 32525.dat
+1 71 40 60 -280 0 1 0 -1 0 0 0 0 1 32525.dat
+1 15 -60 60 -160 0 -1 0 -1 0 0 0 0 -1 32271.dat
+1 15 60 60 -160 0 -1 0 -1 0 0 0 0 -1 32271.dat
+0 STEP
+0 // Pin the short legs of the L beams inside the trunk at the first and third holes from the tip. Join the upturned ends through a dark 3L beam.
+1 0 -30 60 -380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 -30 60 -340 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 60 -380 1 0 0 0 1 0 0 0 1 2780.dat
+1 0 30 60 -340 1 0 0 0 1 0 0 0 1 2780.dat
+1 71 -20 -20 -380 0 1 0 0 0 1 1 0 0 32526.dat
+1 71 20 -20 -380 0 1 0 0 0 1 1 0 0 32526.dat
+1 72 0 0 -380 0 1 0 0 0 1 1 0 0 32523.dat
+1 1 0 -20 -380 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 0 20 -380 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Before fitting the ears, lead the sensor cable towards input 4 and the motor cable towards A at the tail. Pin each black panel through its two lower corner holes.
+1 0 -120 -140 -80 0 1 0 1 0 0 0 0 -1 64782.dat
+1 0 120 -140 -80 0 1 0 1 0 0 0 0 -1 64782.dat
+0 STEP
+0 // Lower the EV3 onto four pins, one hole from the rail ends. Inputs face the eyes. Leave the trunk level and unloaded. Powered travel and balance have not been tested.
+1 0 -60 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 -60 -110 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -110 -120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 0 60 -110 120 0 -1 0 1 0 0 0 0 1 2780.dat
+1 15 0 -200 0 1 0 0 0 1 0 0 0 1 95646.dat

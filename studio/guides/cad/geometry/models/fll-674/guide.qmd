@@ -1,0 +1,170 @@
+---
+title: "Elephant with a lifting trunk"
+format:
+  html:
+    theme: none
+    toc: false
+    minimal: true
+---
+
+```{=html}
+<style>
+body>header,#title-block-header,h1.title{display:none}body{margin:0;color:#173243;font:17px/1.45 system-ui;background:#f2f6f6}
+#manual{max-width:1180px;margin:auto;padding:0 3vw 18px}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.65rem 0;flex-wrap:wrap}
+header b{font-size:clamp(19px,3.5vw,31px);letter-spacing:-.04em}
+nav{position:sticky;top:0;background:#f2f6f6;z-index:1;border-top:1px solid #cad9dd}
+button,select{background:white;border:1px solid #99adb5;border-radius:9px;font:inherit;min-height:46px;padding:6px 13px;color:inherit}
+button{background:#08545d;color:white;font-size:21px;cursor:pointer;min-width:65px}button:disabled{opacity:.4}
+article{border:1px solid #d7e2e5;background:white;border-radius:16px;padding:16px}
+.grid{display:grid;grid-template-columns:1.35fr 1fr;gap:20px}
+aside{min-width:0}strong{color:#075865}h3,p,ul{margin:8px 0}ul{list-style:none;padding:0;font-size:14px}
+li{border-top:1px solid #e0e7e8;padding:6px 0}li b{color:#066567}code{font-size:14px}
+img{cursor:zoom-in;display:block;width:100%;object-fit:contain;max-height:68vh}
+figure{margin:0}figcaption{font-size:13px;text-align:center}
+.portraits{display:flex;gap:.7em}.portraits figure{width:32%}
+.close img{max-height:26vh}footer{display:block;font-size:14px;color:#43606a}a{color:#075965}
+dialog{width:94vw;border:0;border-radius:14px}dialog button{position:absolute;top:8px;right:8px}dialog img{max-height:84vh;cursor:zoom-out}
+dialog::backdrop{background:#102b39bf}#manual span[lang]{display:none}
+#manual[data-l=en] span[lang=en],#manual[data-l=nb] span[lang=nb],#manual[data-l=ru] span[lang=ru],#manual[data-l=de] span[lang=de]{display:inline}
+@media(max-aspect-ratio:1/1),(max-width:720px){.grid{grid-template-columns:1fr;gap:12px}img{max-height:42vh}.close{float:right;max-width:46%;margin-left:.8rem}ul{clear:both}}
+</style>
+<main id="manual" data-l="en">
+<header><b>Elephant with a lifting trunk</b><select aria-label="Language"><option value="en">English</option><option value="nb">Bokmål</option><option value="ru">Русский</option><option value="de">Deutsch</option></select></header>
+<nav><button id="prev" aria-label="Previous">←</button><select id="jump" aria-label="Step"></select><button id="next" aria-label="Next">→</button></nav>
+<article id="s0"><div class="grid"><div><img src="cover.png" alt="Elephant with a lifting trunk" tabindex="0" role="button"></div><aside><strong><span lang="en">CAD study · no physical test</span><span lang="nb">CAD-modell · ikke fysisk testet</span><span lang="ru">Модель САПР · без физических испытаний</span><span lang="de">CAD-Modell · kein Praxistest</span></strong><p><span lang="en">Earlier parts are pale. Open any drawing to enlarge it.</span><span lang="nb">Tidligere deler er lyse. Trykk på en tegning for å forstørre den.</span><span lang="ru">Ранее установленные детали бледнее. Нажмите на рисунок для увеличения.</span><span lang="de">Bereits montierte Teile sind blass. Tippe zum Vergrößern auf ein Bild.</span></p><div class="portraits">
+<figure><img src="front.png" alt="front" tabindex="0" role="button"><figcaption><span lang="en">Front</span><span lang="nb">Foran</span><span lang="ru">Спереди</span><span lang="de">Vorne</span></figcaption></figure>
+<figure><img src="back.png" alt="back" tabindex="0" role="button"><figcaption><span lang="en">Back</span><span lang="nb">Bak</span><span lang="ru">Сзади</span><span lang="de">Hinten</span></figcaption></figure>
+<figure><img src="underside.png" alt="underside" tabindex="0" role="button"><figcaption><span lang="en">Underneath</span><span lang="nb">Underside</span><span lang="ru">Снизу</span><span lang="de">Unterseite</span></figcaption></figure>
+</div></aside></div></article>
+<article id="s1" hidden><div class="grid"><div><img src="steps/01.png" alt="1" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 1 / 15</strong><p><span lang="en">Build a standing elephant. Space two 15L rails six modules apart. Pin holes 1, 3, 5, 11 and 15 underneath, counting from the head.</span><span lang="nb">Bygg en stående elefant. Legg to 15L-bjelker med seks modulers avstand. Sett pinner under i hull 1, 3, 5, 11 og 15 fra hodet.</span><span lang="ru">Соберите стоящего слона. Разнесите балки 15L на шесть шагов. Снизу вставьте штифты в отверстия 1, 3, 5, 11 и 15 от головы.</span><span lang="de">Baue einen stehenden Elefanten. Lege zwei 15L-Träger sechs Module auseinander. Setze unten vom Kopf aus Stifte in Loch 1, 3, 5, 11 und 15.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>32278</code> · Light Bluish Grey · Technic Beam 15</li>
+<li><b>10 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+</ul></aside></div></article>
+<article id="s2" hidden><div class="grid"><div><img src="steps/02.png" alt="2" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 2 / 15</strong><p><span lang="en">Fit the five 11L bars through the third holes from the ends. The three close bars are at the head.</span><span lang="nb">Fest fem 11L-bjelker i tredje hull fra hver ende. De tre som ligger tett, er ved hodet.</span><span lang="ru">Закрепите пять балок 11L за третьи отверстия от краёв. Три близкие балки находятся у головы.</span><span lang="de">Setze fünf 11L-Träger jeweils mit den dritten Löchern von außen auf. Die drei dicht beieinander liegen am Kopf.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>5 ×</b> <code>32525</code> · Light Bluish Grey · Technic Beam 11</li>
+</ul></aside></div></article>
+<article id="s3" hidden><div class="grid"><div><img src="steps/03.png" alt="3" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 3 / 15</strong><p><span lang="en">Seat the blue round ends in the second holes from the outside. Fit grey blocks to the crosses. Turn all eight eyes towards the middle of the body.</span><span lang="nb">Sett de runde blå endene i nest ytterste hull. Trykk grå klosser på kryssene. Vend alle åtte hull inn mot midten av kroppen.</span><span lang="ru">Вставьте круглые синие концы во вторые отверстия от краёв. Наденьте серые блоки на кресты. Все восемь проушин разверните к середине корпуса.</span><span lang="de">Stecke die runden blauen Enden in die zweiten Löcher von außen. Drücke die grauen Verbinder auf die Kreuze. Richte alle acht Ösen zur Körpermitte.</span></p>
+<figure class="close"><img src="steps/03-detail.png" alt="3 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>8 ×</b> <code>43093</code> · Blue · Technic Axle Pin with Friction</li>
+<li><b>8 ×</b> <code>6536</code> · Light Bluish Grey · Technic Cross Block 1 x 2 (Axle/Pin)</li>
+</ul></aside></div></article>
+<article id="s4" hidden><div class="grid"><div><img src="steps/04.png" alt="4" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 4 / 15</strong><p><span lang="en">Hang four 5 × 7 frames from their upper corners. Use short black pins at the rear and long blue pins at the front. Leave one module out for each ear.</span><span lang="nb">Heng fire 5 × 7-rammer i de øvre hjørnene. Bruk korte svarte pinner bak og lange blå foran. La én modul stikke ut til ørene.</span><span lang="ru">Подвесьте четыре рамы 5 × 7 за верхние углы. Сзади используйте короткие чёрные штифты, спереди длинные синие. Оставьте по одному шагу для ушей.</span><span lang="de">Hänge vier 5 × 7-Rahmen an den oberen Ecken auf. Nutze hinten kurze schwarze und vorn lange blaue Stifte. Lasse je ein Modul für die Ohren frei.</span></p>
+<figure class="close"><img src="steps/04-detail.png" alt="4 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+<li><b>4 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+<li><b>4 ×</b> <code>64179</code> · Light Bluish Grey · Technic Beam 7 x 5 with Open Center 5 x 3</li>
+</ul></aside></div></article>
+<article id="s5" hidden><div class="grid"><div><img src="steps/05.png" alt="5" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 5 / 15</strong><p><span lang="en">Pass one 6L axle vertically through the middle of each lower bar. Place a bush on either side of the bar. Leave two and a half modules projecting below the lower bush.</span><span lang="nb">Tre en 6L-aksel loddrett gjennom midten av hver nedre bjelke. Sett en bøssing på hver side av bjelken. La to og en halv modul stikke ut under den nederste bøssingen.</span><span lang="ru">Пропустите ось 6L вертикально через середину каждой нижней перекладины. Поставьте по втулке с обеих сторон перекладины. Под нижней втулкой оставьте два с половиной шага оси.</span><span lang="de">Stecke je eine 6L-Achse senkrecht durch die Mitte des unteren Stegs. Setze beidseits des Stegs eine Buchse auf. Lass unter der unteren Buchse zweieinhalb Module herausragen.</span></p>
+<figure class="close"><img src="steps/05-detail.png" alt="5 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>3706</code> · Black · Technic Axle 6</li>
+<li><b>8 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+</ul></aside></div></article>
+<article id="s6" hidden><div class="grid"><div><img src="steps/06.png" alt="6" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 6 / 15</strong><p><span lang="en">Press the four bare rims onto the shafts with matching profiles. Level all four lower edges. These feet stay fixed.</span><span lang="nb">Trykk fire felger uten dekk på akslene, med samme side ned. Rett inn underkantene. Føttene står stille.</span><span lang="ru">Наденьте четыре обода без шин одинаковыми сторонами вниз. Выровняйте нижние кромки. Стопы неподвижны.</span><span lang="de">Stecke die vier Felgen ohne Reifen mit derselben Seite nach unten auf. Richte alle vier Unterkanten aus. Die Füße bleiben fest.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>56908</code> · Light Bluish Grey · Wheel Rim 26 x 43 with 6 Spokes and 6 Pegholes</li>
+</ul></aside></div></article>
+<article id="s7" hidden><div class="grid"><div><img src="steps/07.png" alt="7" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 7 / 15</strong><p><span lang="en">Put four blue axle pins in holes 4 and 8 of the first two bars, crosses down. Prepare four loose blocks with the long pins centred in the forward holes. Keep the blocks off the chassis until step 8.</span><span lang="nb">Sett fire blå akselpinner i hull 4 og 8 i de to første bjelkene med akselendene ned. Sentrer de lange pinnene i de fremre hullene på fire løse klosser. Vent til trinn 8 med å feste klossene.</span><span lang="ru">Установите четыре синих штифта в отверстия 4 и 8 первых двух перекладин полуосями вниз. Отдельно вставьте длинные штифты по центру передних отверстий четырёх блоков. Не крепите блоки до шага 8.</span><span lang="de">Stecke vier blaue Achsstifte in Loch 4 und 8 der ersten beiden Träger, Achsenden nach unten. Zentriere die langen Stifte in den vorderen Ösen der vier losen Verbinder. Befestige die Verbinder erst in Schritt 8.</span></p>
+<figure class="close"><img src="steps/07-detail.png" alt="7 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>43093</code> · Blue · Technic Axle Pin with Friction</li>
+<li><b>4 ×</b> <code>6536</code> · Light Bluish Grey · Technic Cross Block 1 x 2 (Axle/Pin)</li>
+<li><b>4 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+</ul></aside></div></article>
+<article id="s8" hidden><div class="grid"><div><img src="steps/08.png" alt="8" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 8 / 15</strong><p><span lang="en">Work off the chassis. Face the large hub forward. Pin both pairs of 5L beams through the motor rib at hole 4 from the top. Press each loose block onto a beam top from outside. Support the inverted chassis and press all four blocks onto the axle ends together.</span><span lang="nb">Bygg separat med det store navet frem. Fest begge par 5L-bjelker gjennom motorribben i hull 4 ovenfra. Trykk de løse klossene inn utenfra øverst på bjelkene. Støtt understellet opp ned og press alle fire klossene inn på akselendene samtidig.</span><span lang="ru">Соберите узел отдельно, ступицей вперёд. Соедините обе пары балок 5L через ребро мотора в отверстиях 4 сверху. Снаружи установите блоки на верхушки балок. Придерживая перевёрнутое шасси, одновременно наденьте все четыре блока на полуоси.</span><span lang="de">Baue die Einheit separat mit der Nabe nach vorne. Verstifte beide Paare 5L-Träger in Loch 4 von oben durch den Motorsteg. Drücke die losen Verbinder von außen in die oberen Löcher. Stütze das umgedrehte Chassis ab und drücke alle vier Verbinder zugleich auf die Achsenden.</span></p>
+<figure class="close"><img src="steps/08-detail.png" alt="8 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>1 ×</b> <code>95658</code> · White · Electric Mindstorms EV3 Large Motor</li>
+<li><b>4 ×</b> <code>32316</code> · Light Bluish Grey · Technic Beam 5</li>
+<li><b>2 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+</ul></aside></div></article>
+<article id="s9" hidden><div class="grid"><div><img src="steps/09.png" alt="9" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 9 / 15</strong><p><span lang="en">Attach the 9L cheeks to the outer ends using holes 1 and 3 from the rear. Put the ultrasonic sensor between them, eyes forward. Allow space for its plug.</span><span lang="nb">Sett 9L-kinnene utenpå i hull 1 og 3 bakfra. Plasser ultralydsensoren mellom dem med øynene frem. La det være plass til kontakten.</span><span lang="ru">Поставьте наружные балки 9L на отверстия 1 и 3 сзади. Установите между ними ультразвуковой датчик глазами вперёд. Оставьте место для штекера.</span><span lang="de">Stecke die 9L-Wangen außen mit Loch 1 und 3 von hinten auf. Setze den Ultraschallsensor mit den Augen nach vorn dazwischen. Lasse Platz für den Stecker.</span></p>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>40490</code> · Dark Bluish Grey · Technic Beam 9</li>
+<li><b>1 ×</b> <code>95652</code> · White · Electric Mindstorms EV3 Ultrasonic Sensor</li>
+</ul></aside></div></article>
+<article id="s10" hidden><div class="grid"><div><img src="steps/10.png" alt="10" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 10 / 15</strong><p><span lang="en">Align two 7L shafts with cheek holes 7 and 8 from the rear. Thread two bushes on each side of the sensor as you insert each shaft.</span><span lang="nb">Legg to 7L-aksler ved hull 7 og 8 bakfra. Tre to hylser på hver side av sensoren mens du skyver inn hver aksel.</span><span lang="ru">Вставьте две оси 7L в отверстия 7 и 8 от заднего края. При установке каждой оси наденьте по две втулки с обеих сторон датчика.</span><span lang="de">Schiebe zwei 7L-Achsen durch Loch 7 und 8 von hinten. Fädle dabei auf jeder Seite des Sensors je zwei Buchsen auf.</span></p>
+<figure class="close"><img src="steps/10-detail.png" alt="10 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>44294</code> · Light Bluish Grey · Technic Axle 7</li>
+<li><b>8 ×</b> <code>3713</code> · Light Bluish Grey · Technic Bush with Two Flanges</li>
+</ul></aside></div></article>
+<article id="s11" hidden><div class="grid"><div><img src="steps/11.png" alt="11" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 11 / 15</strong><p><span lang="en">Centre a 7L shaft in the red hub. Put long blue pins through the front and rear holes of both hub faces. The top and bottom holes stay free.</span><span lang="nb">Sentrer en 7L-aksel i det røde navet. Sett lange blå pinner i fremre og bakre hull på begge sider. La hullene oppe og nede stå åpne.</span><span lang="ru">Отцентрируйте ось 7L в красной ступице. Вставьте длинные синие штифты спереди и сзади с обеих сторон. Верхние и нижние отверстия оставьте пустыми.</span><span lang="de">Zentriere eine 7L-Achse in der roten Nabe. Stecke auf beiden Seiten lange blaue Stifte in die vorderen und hinteren Löcher. Oben und unten bleiben die Löcher frei.</span></p>
+<figure class="close"><img src="steps/11-detail.png" alt="11 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>1 ×</b> <code>44294</code> · Light Bluish Grey · Technic Axle 7</li>
+<li><b>4 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+</ul></aside></div></article>
+<article id="s12" hidden><div class="grid"><div><img src="steps/12.png" alt="12" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 12 / 15</strong><p><span lang="en">Slide grey 11L beams over the hub fasteners. Fit white bent tusks outside, leaving each rear cross free and both tips up. In this design the tusks rise with the trunk.</span><span lang="nb">Skyv grå 11L-bjelker på navfestene. Sett hvite støttenner ytterst med bakre kryss frie og tuppene opp. Her løftes støttennene sammen med snabelen.</span><span lang="ru">Наденьте серые балки 11L на крепления ступицы. Снаружи поставьте белые изогнутые бивни концами вверх. Оставьте задние кресты свободными. Здесь бивни поднимаются вместе с хоботом.</span><span lang="de">Schiebe graue 11L-Träger über die Nabenbefestigungen. Setze außen weiße Stoßzähne mit den Spitzen nach oben auf und halte die hinteren Kreuze frei. Beide bewegen sich mit dem Rüssel.</span></p>
+<figure class="close"><img src="steps/12-detail.png" alt="12 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>32525</code> · Light Bluish Grey · Technic Beam 11</li>
+<li><b>2 ×</b> <code>32271</code> · White · Technic Beam 3 x 7 Liftarm Bent 53.13</li>
+</ul></aside></div></article>
+<article id="s13" hidden><div class="grid"><div><img src="steps/13.png" alt="13" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 13 / 15</strong><p><span lang="en">Pin the short legs of the L beams inside the trunk at the first and third holes from the tip. Join the upturned ends through a dark 3L beam.</span><span lang="nb">Fest de korte armene på L-bjelkene på innsiden i hull 1 og 3 fra spissen. Koble endene som peker opp, gjennom en mørk 3L-bjelke.</span><span lang="ru">Закрепите короткие плечи уголков внутри хобота в первом и третьем отверстиях от кончика. Соедините поднятые концы через тёмную балку 3L.</span><span lang="de">Befestige die kurzen Arme der Winkel innen im ersten und dritten Loch ab der Spitze. Verbinde die hochstehenden Enden durch einen dunklen 3L-Träger.</span></p>
+<figure class="close"><img src="steps/13-detail.png" alt="13 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+<li><b>2 ×</b> <code>32526</code> · Light Bluish Grey · Technic Beam 3 x 5 Bent 90</li>
+<li><b>1 ×</b> <code>32523</code> · Dark Bluish Grey · Technic Beam 3</li>
+<li><b>2 ×</b> <code>6558</code> · Blue · Technic Pin Long with Friction and Slot</li>
+</ul></aside></div></article>
+<article id="s14" hidden><div class="grid"><div><img src="steps/14.png" alt="14" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 14 / 15</strong><p><span lang="en">Before fitting the ears, lead the sensor cable towards input 4 and the motor cable towards A at the tail. Pin each black panel through its two lower corner holes.</span><span lang="nb">Legg sensorkabelen mot inngang 4 og motorkabelen mot A ved halen før ørene monteres. Fest hvert svart panel i de to nedre hjørnehullene.</span><span lang="ru">Перед установкой ушей выведите кабель датчика к входу 4, а кабель мотора к A у хвоста. Закрепите каждую чёрную панель за два нижних угловых отверстия.</span><span lang="de">Führe vor den Ohren das Sensorkabel zu Eingang 4 und das Motorkabel zu A am Schwanz. Stecke jedes schwarze Element an den beiden unteren Ecklöchern auf.</span></p>
+<figure class="close"><img src="steps/14-detail.png" alt="14 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>2 ×</b> <code>64782</code> · Black · Technic Panel 5 x 11</li>
+</ul></aside></div></article>
+<article id="s15" hidden><div class="grid"><div><img src="steps/15.png" alt="15" tabindex="0" role="button"></div>
+<aside><strong><span lang="en">Step</span><span lang="nb">Trinn</span><span lang="ru">Шаг</span><span lang="de">Schritt</span> 15 / 15</strong><p><span lang="en">Lower the EV3 onto four pins, one hole from the rail ends. Inputs face the eyes. Leave the trunk level and unloaded. Powered travel and balance have not been tested.</span><span lang="nb">Senk EV3 ned på fire pinner ett hull fra bjelkeendene. Inngangene vender mot øynene. La snabelen ligge vannrett uten last. Motorbevegelse og balanse er uprøvd.</span><span lang="ru">Поставьте EV3 на четыре штифта во вторых отверстиях от краёв. Входы направьте к глазам. Оставьте хобот горизонтально без груза. Движение и устойчивость не испытаны.</span><span lang="de">Senke den EV3 auf vier Stifte in den zweiten Löchern von außen. Eingänge zu den Augen. Lasse den Rüssel waagerecht und unbelastet. Antrieb und Balance sind ungetestet.</span></p>
+<figure class="close"><img src="steps/15-detail.png" alt="15 detail" tabindex="0" role="button"><figcaption><span lang="en">Detail</span><span lang="nb">Detalj</span><span lang="ru">Крупный план</span><span lang="de">Detail</span></figcaption></figure>
+<h3><span lang="en">New parts</span><span lang="nb">Nye deler</span><span lang="ru">Новые детали</span><span lang="de">Neue Teile</span></h3><ul>
+<li><b>4 ×</b> <code>2780</code> · Black · Technic Pin with Friction and Slots</li>
+<li><b>1 ×</b> <code>95646</code> · White · Electric Mindstorms EV3</li>
+</ul></aside></div></article>
+<footer><a href="kit.md"><span lang="en">Kit check</span><span lang="nb">Deler i settene</span><span lang="ru">Сверка с наборами</span><span lang="de">Teilevergleich</span></a> · <a href="model.ldr">LDraw</a> · <a href="SOURCES.md"><span lang="en">Source and credits</span><span lang="nb">Kilde og kreditering</span><span lang="ru">Источник и авторы</span><span lang="de">Quelle und Urheber</span></a> · <a href="https://www.fllcasts.com/materials/674-elephant-lego-mindstorms-ev3-robot-that-looks-like-an-elephant">FLLCasts 674</a><br>Design &amp; drawings © ev3-rbf contributors · <a href="credits.json">LDraw.org authors</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> / <a href="https://creativecommons.org/licenses/by/4.0/">4.0</a></footer>
+<dialog><button aria-label="Close">×</button><img alt=""></dialog></main>
+<script>
+(()=>{
+ const root=document.getElementById('manual'), get=s=>root.querySelector(s), pages=[...root.querySelectorAll('article')];
+ const language=get('header select'), jump=get('#jump'), modal=get('dialog');
+ const names={en:['Overview','Step'],nb:['Oversikt','Trinn'],ru:['Обзор','Шаг'],de:['Übersicht','Schritt']};
+ function show(n){
+   n=Math.max(0,Math.min(pages.length-1,n||0));
+   pages.forEach((a,i)=>a.hidden=n!==i);
+   jump.selectedIndex=n; get('#prev').disabled=!n; get('#next').disabled=n===pages.length-1;
+   history.replaceState(null,'','#s'+n); window.scrollTo(0,0);
+ }
+ function setLanguage(){
+   const lang=language.value, labels=names[lang], n=Number(location.hash.slice(2));
+   root.dataset.l=lang; document.documentElement.lang=lang;
+   jump.replaceChildren(...pages.map((a,i)=>new Option(i?labels[1]+' '+i+' / '+(pages.length-1):labels[0],i)));
+   show(n);
+ }
+ language.onchange=setLanguage; jump.onchange=()=>show(jump.selectedIndex);
+ get('#prev').onclick=()=>show(jump.selectedIndex-1);get('#next').onclick=()=>show(jump.selectedIndex+1);
+ root.querySelectorAll('article img').forEach(img=>{
+   img.onclick=()=>{get('dialog img').src=img.src;modal.showModal()};
+   img.onkeydown=e=>{if(e.key==='Enter')img.click()};
+ });
+ modal.onclick=()=>modal.close();setLanguage();
+})();
+</script>
+```
