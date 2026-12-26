@@ -6,19 +6,19 @@
 0 // Place the four numbered ports toward the head.
 1 15 0 -200 -40 1 0 0 0 1 0 0 0 1 95646.dat
 0 STEP
-0 // Insert two neck sockets underneath. Their cross holes face sideways.
+0 // Keep both neck blocks off the EV3. Put the black pins in the blocks, pointing up. The cross holes face sideways.
 1 71 -40 -100 -180 1 0 0 0 0 -1 0 1 0 6536.dat
 1 71 40 -100 -180 1 0 0 0 0 -1 0 1 0 6536.dat
 1 0 -40 -110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
 1 0 40 -110 -160 0 -1 0 1 0 0 0 0 1 2780.dat
 0 STEP
-0 // Face the blue cross ends outward. Extend two white rails toward the nose.
+0 // Fit each block to its white rail with the blue cross end out. Point the rails forward. Keep these two halves apart.
 1 15 -20 -100 -160 0 1 0 -1 0 0 0 0 1 32278.dat
 1 15 20 -100 -160 0 1 0 -1 0 0 0 0 1 32278.dat
 1 1 -30 -100 -180 -1 0 0 0 1 0 0 0 -1 43093.dat
 1 1 30 -100 -180 1 0 0 0 1 0 0 0 1 43093.dat
 0 STEP
-0 // Capture the sensor rib between the rails. Fit both blue pins before routing the lead to port 4.
+0 // Seat both long blue pins in the sensor rib first. Press the rails on from opposite sides. Lift the neck onto the EV3. Route the lead to port 4.
 1 15 0 -100 -280 1 0 0 0 1 0 0 0 1 95652.dat
 1 1 0 -100 -300 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 0 -100 -260 1 0 0 0 1 0 0 0 1 6558.dat
@@ -79,7 +79,7 @@
 1 71 100 0 -100 0 0 1 1 0 0 0 1 0 3713.dat
 1 71 100 0 100 0 0 1 1 0 0 0 1 0 3713.dat
 0 STEP
-0 // Seat the middle gears. Turn them half a tooth from vertical to mesh with the end gears.
+0 // Turn each free centre shaft with its gear, half a tooth from vertical. Align the crosses and mesh both neighbours. Keep the end cranks in phase.
 1 71 -140 0 0 0 0 1 0.996917334 -0.078459096 0 0.078459096 0.996917334 0 3649.dat
 1 71 140 0 0 0 0 1 0.996917334 -0.078459096 0 0.078459096 0.996917334 0 3649.dat
 0 STEP

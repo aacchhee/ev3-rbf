@@ -44,22 +44,22 @@ brick = step(front, [p(95646, 15, 0, -200, -40)],
      "Поверните четыре нумерованных порта к голове.", "Drehe die vier nummerierten Buchsen zum Kopf.")
 neck = step(low, [p(6536, 71, d*40, -100, -180, 'xzY') for d in sides] +
             [p(2780, 0, d*40, -110, -160, 'yXz') for d in sides],
-            "Insert two neck sockets underneath. Their cross holes face sideways.",
-            "Sett to halsfester under klossen med krysshullene på tvers.",
-            "Снизу установите две опоры шеи крестовыми отверстиями вбок.",
-            "Setze unten zwei Halslager mit seitlichen Kreuzlöchern ein.", (.25, 1, -.6), brick)
+            "Keep both neck blocks off the EV3. Put the black pins in the blocks, pointing up. The cross holes face sideways.",
+            "Hold begge nakkeblokkene av EV3. Sett de svarte pinnene opp i blokkene. Krysshullene peker til sidene.",
+            "Пока не крепите блоки шеи к EV3. Вставьте чёрные штифты в блоки концами вверх. Крестовые отверстия смотрят в стороны.",
+            "Lass beide Halsblöcke vom EV3 getrennt. Setze die schwarzen Stifte nach oben in die Blöcke. Die Kreuzlöcher zeigen zur Seite.", (.25, 1, -.6), brick)
 jaws = step(side, [p(32278, 15, d*20, -100, -160, XZ) for d in sides] +
             [p(43093, 1, d*30, -100, -180, 'xyz' if d > 0 else 'XyZ') for d in sides],
-            "Face the blue cross ends outward. Extend two white rails toward the nose.",
-            "Vend de blå kryssendene ut. Legg to hvite bjelker frem mot snuten.",
-            "Синие крестовые концы смотрят наружу. Две белые балки направьте к носу.",
-            "Drehe die blauen Kreuzenden nach außen. Lege zwei weiße Balken zur Nase hin.", low, neck)
+            "Fit each block to its white rail with the blue cross end out. Point the rails forward. Keep these two halves apart.",
+            "Fest hver blokk til sin hvite skinne med den blå korsenden ut. Rett skinnene frem. Hold halvdelene fra hverandre.",
+            "Закрепите каждый блок на белой балке синим крестовым концом наружу. Направьте балки вперёд. Пока не соединяйте половины.",
+            "Verbinde jeden Block mit einer weißen Schiene. Das blaue Kreuzende zeigt nach außen. Richte die Schienen nach vorn und lass sie getrennt.", low, neck)
 step(front, [p(95652, 15, 0, -100, -280)] +
      [p(6558, 1, 0, -100, z) for z in (-300,-260)],
-     "Capture the sensor rib between the rails. Fit both blue pins before routing the lead to port 4.",
-     "Fest sensorribben mellom bjelkene med begge blå pinner før du legger kabelen til port 4.",
-     "Зажмите ребро датчика между балками. Вставьте два синих штифта до прокладки кабеля к порту 4.",
-     "Setze die Sensorrippe zwischen die Balken. Stecke beide blauen Stifte vor dem Verlegen des Kabels zu Anschluss 4 ein.",
+     "Seat both long blue pins in the sensor rib first. Press the rails on from opposite sides. Lift the neck onto the EV3. Route the lead to port 4.",
+     "Sett først begge lange blå pinner i sensorribben. Trykk skinnene på fra hver side. Løft halsen opp mot EV3. Før ledningen til port 4.",
+     "Сначала вставьте оба длинных синих штифта в ребро датчика. Наденьте балки с двух сторон. Закрепите шею снизу на EV3. Проведите кабель к порту 4.",
+     "Setze zuerst beide langen blauen Stifte in den Sensorsteg. Drücke die Schienen von beiden Seiten an. Setze den Hals von unten an den EV3. Führe das Kabel zu Anschluss 4.",
      (-1, .4, -.3), jaws[:2])
 uprights = step(rear, [p(32525, 71, d*100, -100, z, XY) for d in sides for z in (-120,40)] +
                 [p(2780, 0, d*90, y, z) for d in sides for z in (-120,40) for y in (-200,-160)],
@@ -104,10 +104,10 @@ shafts = step(front, [p(3706, 0, d*90, 0, 0) for d in sides] +
               "Schiebe die langen Achsen in die Motoren. Sichere die vier kurzen Achsen innen mit Buchsen.",
               (-1, .24, -.25), frame[:2])
 hub = step(side, [p(3649, 71, d*140, 0, 0, tilt('yzx',4.5)) for d in sides],
-           "Seat the middle gears. Turn them half a tooth from vertical to mesh with the end gears.",
-           "Sett på midthjulene. Drei dem en halv tann fra loddrett for å treffe endehjulene.",
-           "Установите средние шестерни. Для зацепления поверните их на половину шага зубьев от вертикали.",
-           "Setze die Mittelräder auf. Verdrehe sie um einen halben Zahn aus der Senkrechten.",
+           "Turn each free centre shaft with its gear, half a tooth from vertical. Align the crosses and mesh both neighbours. Keep the end cranks in phase.",
+           "Vri hver frie midtaksel sammen med tannhjulet en halv tann fra loddrett. Rett inn korsene og få inngrep på begge sider. Behold samme fase på endesveivene.",
+           "Поверните каждую свободную среднюю ось вместе с шестернёй на ползуба от вертикали. Совместите кресты и зацепите обе соседние шестерни. Сохраните фазу крайних кривошипов.",
+           "Drehe jede freie Mittelachse mit ihrem Zahnrad einen halben Zahn aus der Senkrechten. Richte die Kreuze aus und bringe beide Nachbarräder in Eingriff. Lass die äußeren Kurbeln gleichphasig.",
            rear, shafts[:2])
 outer = step(front, [p(3649, 71, d*140, 0, e*100, 'yzx') for d in sides for e in sides] +
              [p(3749, 19, d*150, d*20, e*100, 'XyZ' if d>0 else 'xyz') for d in sides for e in sides],

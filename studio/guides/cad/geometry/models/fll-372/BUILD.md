@@ -32,13 +32,13 @@ Inspiration · FLLCasts 372 · independent design
 
 ## 2 / 15
 
-**EN** · Insert two neck sockets underneath. Their cross holes face sideways.
+**EN** · Keep both neck blocks off the EV3. Put the black pins in the blocks, pointing up. The cross holes face sideways.
 
-**NB** · Sett to halsfester under klossen med krysshullene på tvers.
+**NB** · Hold begge nakkeblokkene av EV3. Sett de svarte pinnene opp i blokkene. Krysshullene peker til sidene.
 
-**RU** · Снизу установите две опоры шеи крестовыми отверстиями вбок.
+**RU** · Пока не крепите блоки шеи к EV3. Вставьте чёрные штифты в блоки концами вверх. Крестовые отверстия смотрят в стороны.
 
-**DE** · Setze unten zwei Halslager mit seitlichen Kreuzlöchern ein.
+**DE** · Lass beide Halsblöcke vom EV3 getrennt. Setze die schwarzen Stifte nach oben in die Blöcke. Die Kreuzlöcher zeigen zur Seite.
 
 - **2 ×** Technic Cross Block 1 x 2 (Axle/Pin) · Light Bluish Grey · `6536`
 - **2 ×** Technic Pin with Friction and Slots · Black · `2780`
@@ -51,13 +51,13 @@ Inspiration · FLLCasts 372 · independent design
 
 ## 3 / 15
 
-**EN** · Face the blue cross ends outward. Extend two white rails toward the nose.
+**EN** · Fit each block to its white rail with the blue cross end out. Point the rails forward. Keep these two halves apart.
 
-**NB** · Vend de blå kryssendene ut. Legg to hvite bjelker frem mot snuten.
+**NB** · Fest hver blokk til sin hvite skinne med den blå korsenden ut. Rett skinnene frem. Hold halvdelene fra hverandre.
 
-**RU** · Синие крестовые концы смотрят наружу. Две белые балки направьте к носу.
+**RU** · Закрепите каждый блок на белой балке синим крестовым концом наружу. Направьте балки вперёд. Пока не соединяйте половины.
 
-**DE** · Drehe die blauen Kreuzenden nach außen. Lege zwei weiße Balken zur Nase hin.
+**DE** · Verbinde jeden Block mit einer weißen Schiene. Das blaue Kreuzende zeigt nach außen. Richte die Schienen nach vorn und lass sie getrennt.
 
 - **2 ×** Technic Beam 15 · White · `32278`
 - **2 ×** Technic Axle Pin with Friction · Blue · `43093`
@@ -70,13 +70,13 @@ Inspiration · FLLCasts 372 · independent design
 
 ## 4 / 15
 
-**EN** · Capture the sensor rib between the rails. Fit both blue pins before routing the lead to port 4.
+**EN** · Seat both long blue pins in the sensor rib first. Press the rails on from opposite sides. Lift the neck onto the EV3. Route the lead to port 4.
 
-**NB** · Fest sensorribben mellom bjelkene med begge blå pinner før du legger kabelen til port 4.
+**NB** · Sett først begge lange blå pinner i sensorribben. Trykk skinnene på fra hver side. Løft halsen opp mot EV3. Før ledningen til port 4.
 
-**RU** · Зажмите ребро датчика между балками. Вставьте два синих штифта до прокладки кабеля к порту 4.
+**RU** · Сначала вставьте оба длинных синих штифта в ребро датчика. Наденьте балки с двух сторон. Закрепите шею снизу на EV3. Проведите кабель к порту 4.
 
-**DE** · Setze die Sensorrippe zwischen die Balken. Stecke beide blauen Stifte vor dem Verlegen des Kabels zu Anschluss 4 ein.
+**DE** · Setze zuerst beide langen blauen Stifte in den Sensorsteg. Drücke die Schienen von beiden Seiten an. Setze den Hals von unten an den EV3. Führe das Kabel zu Anschluss 4.
 
 - **1 ×** Electric Mindstorms EV3 Ultrasonic Sensor · White · `95652`
 - **2 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
@@ -205,13 +205,13 @@ Inspiration · FLLCasts 372 · independent design
 
 ## 11 / 15
 
-**EN** · Seat the middle gears. Turn them half a tooth from vertical to mesh with the end gears.
+**EN** · Turn each free centre shaft with its gear, half a tooth from vertical. Align the crosses and mesh both neighbours. Keep the end cranks in phase.
 
-**NB** · Sett på midthjulene. Drei dem en halv tann fra loddrett for å treffe endehjulene.
+**NB** · Vri hver frie midtaksel sammen med tannhjulet en halv tann fra loddrett. Rett inn korsene og få inngrep på begge sider. Behold samme fase på endesveivene.
 
-**RU** · Установите средние шестерни. Для зацепления поверните их на половину шага зубьев от вертикали.
+**RU** · Поверните каждую свободную среднюю ось вместе с шестернёй на ползуба от вертикали. Совместите кресты и зацепите обе соседние шестерни. Сохраните фазу крайних кривошипов.
 
-**DE** · Setze die Mittelräder auf. Verdrehe sie um einen halben Zahn aus der Senkrechten.
+**DE** · Drehe jede freie Mittelachse mit ihrem Zahnrad einen halben Zahn aus der Senkrechten. Richte die Kreuze aus und bringe beide Nachbarräder in Eingriff. Lass die äußeren Kurbeln gleichphasig.
 
 - **2 ×** Technic Gear 40 Tooth · Light Bluish Grey · `3649`
 
