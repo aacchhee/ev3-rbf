@@ -18,55 +18,79 @@
 </head>
 <body>
   <header>
+    <button id="menu" aria-expanded="false" aria-controls="tools"><b aria-hidden="true">☰</b> <span>Menu</span></button>
     <svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true">
       <path fill="#8be6cf" d="M2 8h6V4h8v4h4V4h8v4h6v12H23v4h-9v-4H2z"/>
       <path fill="#b6abff" d="M2 23h9v4h15v-4h8v11H2z"/>
     </svg>
     <strong>Brick Studio</strong><span id="runtime" role="status" aria-label="Python" title="Python"></span>
-    <button id="menu" aria-expanded="false" aria-controls="tools">Menu</button>
-    <button id="guides">Build guides</button>
-    <div id="view">
-      <select id="language" aria-label="Language"></select>
-      <div class="scale" role="group" aria-label="App zoom">
-        <b aria-hidden="true">Aa</b>
-        <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
-        <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
-        <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
-      </div>
+    <div id="blockZoom" role="group" aria-label="Workspace zoom">
+      <button id="fewer" aria-label="Zoom out blocks">−</button>
+      <button id="fit" aria-label="Fit" title="Fit">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M12 2h4v4M16 12v4h-4M6 16H2v-4"/><path fill="currentColor" stroke="none" d="M6 7h6v4H6z"/></svg>
+      </button>
+      <button id="more" aria-label="Zoom in blocks">+</button>
     </div>
     <span class="spacer"></span>
     <div id="robot">
-      <button id="connect"><i aria-hidden="true"></i><span id="brickLabel"><span id="brickName">Connect EV3</span><span id="brickPercent"></span></span><span id="brickGauge" aria-hidden="true"></span></button>
-      <div id="robotCommands">
-        <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
-        <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
-      </div>
+      <button id="connect" aria-label="Connect EV3" title="Connect EV3">
+        <svg width="24" height="26" viewBox="0 0 24 26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="2" width="16" height="22" rx="3"/><path d="M6.5 6h9v6h-9z"/>
+          <path stroke-width="2.6" stroke-linecap="round" d="M11 16v4M9 18h4"/>
+          <g id="unlinked"><circle cx="18.5" cy="20.5" r="5.5" fill="currentColor" stroke="none"/><path stroke="#223a68" d="M18.5 17.5v6M15.5 20.5h6"/></g>
+        </svg>
+        <span id="brickGauge"></span>
+      </button>
       <button id="play" class="go" disabled>▶ <span>Run on robot</span></button>
     </div>
   </header>
-  <nav id="tools" aria-label="Lesson tools">
+  <div id="dock">
+    <nav id="tools" aria-label="Menu">
+      <section id="codeGroup"><h2>Your code</h2></section>
+      <section id="modeGroup"><h2>Blocks or Python</h2></section>
+      <section id="robotGroup">
+        <h2>EV3 robot</h2>
+        <button id="upload" data-robot disabled>⇧ <span>Send to robot</span></button>
+        <button id="direct" data-robot disabled>▷ <span>Run from PC</span></button>
+      </section>
+      <section id="guideGroup"><h2>Build a robot</h2><button id="guides">Build guides</button></section>
+      <section id="viewGroup">
+        <h2>View</h2>
+        <button id="palette">Hide block list</button>
+        <button id="inspect" aria-expanded="false">Preview</button>
+        <div class="scale" role="group" aria-label="App zoom">
+          <b aria-hidden="true">Aa</b>
+          <button id="smaller" aria-label="Zoom out everywhere" title="Zoom out (Ctrl −)">−</button>
+          <button id="scale" aria-label="Reset app zoom to 100 percent" title="Reset zoom (Ctrl 0)">100%</button>
+          <button id="larger" aria-label="Zoom in everywhere" title="Zoom in (Ctrl +)">+</button>
+        </div>
+        <select id="language" aria-label="Language"></select>
+      </section>
+    </nav>
+  </div>
+  <div id="lesson" role="toolbar" aria-label="Lesson tools">
     <div id="files">
       <button id="open" title=".py">Open code</button><button id="save" title=".py">Save code</button>
-      <select id="sample" aria-label="Try an example">
-        <option value="">Try an example</option>
-        <optgroup label="Ready-made programs">
-        <option value="chime">Play two tones</option>
-        <option value="touch">React to a touch sensor</option>
-        <option value="loops">Drive and turn three times</option>
-        <option value="message">Send a message between scripts</option>
-        </optgroup>
-        <option value="empty">Empty program</option>
-      </select>
     </div>
-    <div class="mode">
-      <button id="blocks" aria-pressed="true">Blocks</button>
-      <button id="python" aria-pressed="false">Python</button>
+    <div id="view">
+      <div class="mode">
+        <button id="blocks" aria-pressed="true">Blocks</button>
+        <button id="python" aria-pressed="false">Python</button>
+      </div>
+      <button id="convert" disabled>Convert to Python →</button>
     </div>
-    <button id="convert" disabled>Convert to Python →</button>
     <div class="spacer"></div>
-    <button id="palette" aria-pressed="true" title="Show or hide block categories">Categories</button>
-    <button id="inspect" aria-expanded="false">Preview</button>
-  </nav>
+    <select id="sample" aria-label="Try an example">
+      <option value="">Try an example</option>
+      <optgroup label="Ready-made programs">
+      <option value="chime">Play two tones</option>
+      <option value="touch">React to a touch sensor</option>
+      <option value="loops">Drive and turn three times</option>
+      <option value="message">Send a message between scripts</option>
+      </optgroup>
+      <option value="empty">Empty program</option>
+    </select>
+  </div>
   <div id="warning" role="alert" hidden></div>
   <main>
     <section id="workbench">
@@ -74,13 +98,7 @@
       <input id="pan" type="range" min="0" value="0" hidden aria-label="Scroll the block drawer sideways">
       <div id="pythonEditor" hidden></div>
       <textarea id="code" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" wrap="off" aria-label="Lesson Python" hidden></textarea>
-      <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button>
-        <div id="blockZoom" role="group" aria-label="Workspace zoom">
-          <button id="fewer" aria-label="Zoom out blocks">−</button>
-          <button id="fit" title="Fit blocks in view">Fit</button>
-          <button id="more" aria-label="Zoom in blocks">+</button>
-        </div>
-      </div>
+      <div class="history"><button id="undo" aria-label="Undo">↶</button><button id="redo" aria-label="Redo">↷</button></div>
     </section>
     <aside>
       <div class="title"><h2>Virtual brick</h2><span class="badge">OFFLINE</span><button id="close" aria-label="Close preview">×</button></div>
@@ -101,11 +119,11 @@
         <label>Brick button <select id="button"></select></label>
         <label>Preview length (s) <input id="limit" type="number" value="10" min="1" max="60"></label>
       </details>
-      <div class="actions">
-        <button id="compile">Check .rbf</button>
-        <button id="practice">Test transfer</button>
+      <div id="checks">
+        <h2>Check without a robot</h2>
+        <button id="compile" aria-describedby="compileHelp">Check program</button><small id="compileHelp"></small>
       </div>
-      <small>EV3 playback accepts sound and wait blocks only.</small>
+      <small id="playable">EV3 playback accepts sound and wait blocks only.</small>
     </aside>
   </main>
   <footer role="status">Starting the offline editor…</footer>

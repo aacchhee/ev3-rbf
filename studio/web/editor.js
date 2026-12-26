@@ -33,16 +33,15 @@ async function send(method, args={}) {
 function renderConnection() {
   const button = $('connect');
   button.classList.toggle('connected',Boolean(connected));
-  $('brickName').textContent = connected?.device || t('connect');
-  $('brickPercent').textContent = connected ? ' · '+connected.battery+'%' : '';
   if (connected) {
     const level = t('batteryLevel',{level:connected.battery});
     $('brickGauge').style.setProperty('--charge',connected.battery+'%');
     button.title = connected.device+' · '+level;
+    button.classList.toggle('low',connected.battery <= 20);
     button.setAttribute('aria-label',t('connect')+' · '+button.title);
   } else {
     button.title = t(window.browserStudio || window.mobile ? 'connect' : 'pair');
-    button.removeAttribute('aria-label');
+    button.setAttribute('aria-label',t('connect'));
   }
   for (const control of document.querySelectorAll('[data-robot]')) control.disabled = !connected;
 }
@@ -400,11 +399,6 @@ async function start() {
     const summary = t('compiled',{size:result.size,motors:t(result.mask ? 'motors':'noMotors')});
     const notices = result.untilLimits.map(row => t('untilNotice',row));
     status([summary,...result.warnings,...notices].join(' · '));
-  });
-  $('practice').onclick = action(async () => {
-    const result = await send('practice',active());
-    display(result);
-    status(t('rehearsed',result));
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile && !window.browserStudio) {

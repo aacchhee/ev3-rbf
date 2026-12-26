@@ -2,12 +2,12 @@
 
 A student can start with blocks on an Android tablet, convert the lesson to Python and carry the same file into VS Code. Windows and Android bundle the editor and Python locally. The Python library also works on its own.
 
-**This draft is for offline evaluation.** Use **Run simulation** and **Check .rbf**. Leave **Connect EV3** and the physical robot buttons alone during offline tests. Neither app has been tested with a real brick.
+**This draft is for offline evaluation.** Use **Run simulation** and **Check program**. Leave **Connect EV3** and the physical robot buttons alone during offline tests. Neither app has been tested with a real brick.
 
 ## First lesson
 
 1. [Open the classroom](https://aacchhee.github.io/ev3-rbf/) in Chrome or Edge. **Build guides** includes the interactive Enterprise and Discovery lessons. For native apps, use the [Windows or Android build](https://github.com/aacchhee/ev3-rbf/actions/workflows/studio.yml). On Windows keep the folder together and start `BrickStudio.exe` with WebView2 installed. The Android build is a debug APK for a test tablet. Use a current Android System WebView. A tablet needs no PC service.
-2. The first lesson plays two tones. Tap **Run simulation** beside the virtual brick. On a small screen it is under **Preview**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check .rbf** should report 84 bytes without using the brick.
+2. The first lesson plays two tones. Tap **Run simulation** beside the virtual brick. On a small screen it is under **Preview**. The log shows 523 Hz at 0.00 s and 784 Hz at 0.25 s. The virtual brick shows the tones and plays them if audio is available. **Check program** should report 84 bytes without using the brick.
 3. Tap **Convert to Python**, change 523 to 600, then **Convert to Blocks**. The first frequency changes to 600. If a line has no block equivalent, the editor reports the problem and keeps the text.
 4. Pick **Try an example → React to a touch sensor**. Under **Preview → Sensor inputs** choose port 1 and set Touch to Pressed. Simulate again. The screen should show Hello! and the log should show a tone. Try Released.
 5. Use **Save code** before switching lessons. **Open code** accepts the exported lesson or supported statements. The last workspace is also saved locally when the device permits it. Clear the local lesson or start fresh between students sharing a tablet.
@@ -31,7 +31,7 @@ Try writing `import math`. A warning appears as you type, and conversion leaves 
 Use the **− 100% +** control for the whole editor. Tap the percentage to reset. The app remembers 100, 125, 150, 175, 200, 250 or 300 percent on this device. On a keyboard use **Ctrl +**, **Ctrl −**, or **Ctrl 0**. System file pickers and Bluetooth dialogs follow device accessibility settings.
 
 - The left category labels, their tap areas, block drawer, program, code, simulator, buttons and log all enlarge. Scroll the category column to reach My Blocks. Use the slider below a wide block drawer to scroll sideways.
-- At high zoom or on small screens use **Menu** to reach lesson tools. **Categories** hides or restores the left column. Close the preview with **×** or **Esc**.
+- At high zoom or on small screens use **Menu** to reach lesson tools. **Hide block list** hides the left column, and **Show block list** brings it back. Close the preview with **×** or **Esc**.
 - Pinch the workspace, or use the separate **− Fit +** buttons to adjust only the block view. **Fit** brings a large program back into view.
 - In Python, Tab indents. Press Esc then Tab to leave the editor or Shift+Tab to go back. The status bar announces errors and results. Complete screen reader and keyboard-only block editing have not been established.
 
@@ -108,24 +108,24 @@ The classroom steering block uses −100 for a left spin and +100 for a right sp
 | Target | What it does |
 | --- | --- |
 | **Run simulation** | Runs all categories with virtual time. Estimates motor angle at 10 degrees per second per speed point. Power and speed share this model. No inertia, traction, resistance or real timing guarantee. The default 10 s preview can be extended to 60 s. |
-| **Check .rbf** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
+| **Check program** | Builds a finite single start stack through the existing EV3 compiler. Includes fixed tones, waits, LEDs, clear, checked movements, selected sensors, integer variables, branches and bounded loops. Unsupported operations report an error. |
 | **Run on robot** | Checks the current sound lesson, uploads if missing or different, verifies the copy and starts it once. |
 | **Send to robot** | Checks or replaces the same file without starting it. |
 | **Run from PC** | Sends finite tones directly over Bluetooth. On Android this is **Run from tablet**. No file transfer. |
 
-After **Connect EV3**, the physical buttons act immediately. The first two use
+After **Connect EV3** (the brick symbol, which then shows the battery level), the physical buttons act immediately. The first two use
 `../prjs/PyRBF/Lesson.rbf` and can overwrite it. Only one sound and wait stack
 is accepted. None of the three can send motor lessons. See the
 [connection guide](classroom/README.md#connect-from-windows).
 
 ### How long can Repeat until run?
 
-**Check .rbf** shows a limit for each **Repeat until** step. The count starts over each time the lesson enters that loop.
+**Check program** shows a limit for each **Repeat until** step. The count starts over each time the lesson enters that loop.
 
 - **500 rounds** for a loop with no possible motor movement. You can read a sensor, count rounds, change the light or play a beep and still get 500 rounds.
 - **100 rounds** when a motor could move. A motor command inside a branch, another loop or a My Block counts even if you expect to skip it. A motor that might still be running when the loop starts also gives it the shorter limit. Studio keeps the shorter limit for broadcasts and calls whose effects it cannot establish.
 
-**Give the sensor time on every pass.** The brick can read a sensor much faster than the simulator. A loop that only checks the button can use all 500 rounds before anyone presses it. A move or a beep that finishes before the next block already gives the sensor time. Starting a motor or a sound in the background lets the loop continue immediately. Studio warns in both editors, in **Check .rbf** and in the simulation. The warning leaves your code and the timing unchanged.
+**Give the sensor time on every pass.** The brick can read a sensor much faster than the simulator. A loop that only checks the button can use all 500 rounds before anyone presses it. A move or a beep that finishes before the next block already gives the sensor time. Starting a motor or a sound in the background lets the loop continue immediately. Studio warns in both editors, in **Check program** and in the simulation. The warning leaves your code and the timing unchanged.
 
 ```python
 while not robot.pressed(1):

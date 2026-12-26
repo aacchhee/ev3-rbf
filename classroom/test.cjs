@@ -140,7 +140,7 @@ async function checkFirstMobileConnection(browser,root) {
       await reloadedApp.evaluate(key=>{link[key]=false;},flag);
     }
     await editor.locator('header #connect').click();
-    await editor.locator('#connect').filter({hasText:'93%'}).waitFor();
+    await editor.locator('#connect[aria-label*="93%"]').waitFor();
     assert.equal(await editor.locator('header #play').isEnabled(),true);
     assert.equal(await editor.locator('#connecting').isVisible(),false);
   } finally {
@@ -171,6 +171,7 @@ async function checkFirstMobileConnection(browser,root) {
     await editor.locator('#play:enabled').waitFor();
     const app=page.frames().find(f=>f.url().includes('editor/index.html'));
     const click=async id=>{
+      if (!await editor.locator('#'+id).isVisible()) await editor.locator('#menu').click();
       await editor.locator('#'+id).click();
       await app.waitForFunction(()=>!busy);
     };
@@ -181,8 +182,7 @@ async function checkFirstMobileConnection(browser,root) {
     assert.equal(await editor.locator('#save').innerText(),'Save code');
     await click('compile');
     assert.match(await status(),/84 bytes/);
-    await click('practice');
-    assert.match(await status(),/Simulated EV3.*84 bytes/);
+    assert.equal(await app.evaluate(async()=>(await send('practice',active())).size),84);
     await click('simulate');
     assert.match(await editor.locator('#events').textContent(),/523 Hz.*784 Hz/);
     await editor.locator('#cue').filter({hasText:/523 Hz.*784 Hz/}).waitFor();
@@ -202,7 +202,7 @@ async function checkFirstMobileConnection(browser,root) {
     assert.deepEqual(await app.evaluate(()=>link.commands),[]);
     await click('connect');
     console.log('connection',await status());
-    assert.match(await editor.locator('#connect').textContent(),/93%/);
+    assert.match(await editor.locator('#connect').getAttribute('aria-label'),/93%/);
     await app.evaluate(()=>{link.busySlot=true;});
     await click('play');
     assert.match(await status(),/user program already active/);
@@ -241,7 +241,7 @@ async function checkFirstMobileConnection(browser,root) {
     await click('play');
     assert.equal(await app.evaluate(()=>link.starts),3);
     assert.match(await status(),/read-back mismatch/i);
-    assert.match(await editor.locator('#connect').textContent(),/93%/);
+    assert.match(await editor.locator('#connect').getAttribute('aria-label'),/93%/);
     assert.deepEqual(dialogs,[]);
     await click('convert');
     const lesson=await editor.locator('#code').inputValue();

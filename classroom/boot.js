@@ -31,7 +31,8 @@ let current='en';
 function setLanguage(id) {
   if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
   siteLanguage.value=current=document.documentElement.lang=id;
-  siteLanguage.setAttribute('aria-label',{en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id]);
+  siteLanguage.title={en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id];
+  siteLanguage.setAttribute('aria-label',siteLanguage.title);
   const [guides,about,...links]=labels[id];
   document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
   document.querySelector('#credits summary').setAttribute('aria-label',about);

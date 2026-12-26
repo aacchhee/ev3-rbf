@@ -59,6 +59,7 @@ module.exports = async function review({page, click, methods}) {
   await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    robot.wait(0.1)\nrobot.beep(523, 0.1)');
   await page.evaluate(() => { $('limit').value = 60; });
   for (const language of ['nb','de','ru','en']) {
+    if (!await page.isVisible('#language')) await page.click('#menu');
     await page.selectOption('#language',language);
     await page.waitForFunction(() => !busy);
     for (const [body,limit] of [['robot.wait(0.1)',500],['robot.move("forward",0.02,"seconds")',100]]) {

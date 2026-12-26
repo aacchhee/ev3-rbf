@@ -7,21 +7,32 @@ function installZoom(editor) {
   const root = document.documentElement;
   const android = Boolean(window.mobile);
   root.classList.toggle('android-app',android);
-  const tools = $('tools'), language = $('language'), appZoom = $('scale').parentElement;
+  const tools = $('tools'), appZoom = $('scale').parentElement;
+  const lesson = $('lesson'), files = $('files'), view = $('view'), sample = $('sample');
+  let codeZoom = 1;
   const listeners = new AbortController();
   function menu(open) {
     root.classList.toggle('expanded',open);
     $('menu').setAttribute('aria-expanded',String(open));
-    if (!open) editor.resize();
   }
   $('menu').onclick = () => menu(!root.classList.contains('expanded'));
   tools.addEventListener('click', e => {
     if (e.target.closest('button') && !appZoom.contains(e.target)) menu(false);
   }, listeners);
   tools.addEventListener('change', () => menu(false), listeners);
-  $('fewer').onclick = () => workspace.zoomCenter(-1);
-  $('more').onclick = () => workspace.zoomCenter(1);
-  $('fit').onclick = () => workspace.zoomToFit();
+  window.addEventListener('pointerdown', e => {
+    if (!tools.contains(e.target) && !$('menu').contains(e.target)) menu(false);
+  }, {capture:true, signal:listeners.signal});
+  // The zoom in the bar follows what is on screen: blocks, or the size of the Python text.
+  function zoomCode(next) {
+    codeZoom = Math.min(3,Math.max(.75,next));
+    root.style.setProperty('--code-size',String(scale*codeZoom));
+    window.PythonEditor?.size(scale*codeZoom);
+  }
+  const zoomBy = direction => $('canvas').hidden ? zoomCode(codeZoom+direction/4) : workspace.zoomCenter(direction);
+  $('fewer').onclick = () => zoomBy(-1);
+  $('more').onclick = () => zoomBy(1);
+  $('fit').onclick = () => $('canvas').hidden ? zoomCode(1) : workspace.zoomToFit();
   const pan = $('pan'), surface = $('surface');
   // Moving focus to our horizontal slider is still part of browsing the
   // open drawer. Blockly normally closes it on the toolbox's focusout.
@@ -57,18 +68,14 @@ function installZoom(editor) {
     const compact = narrow && (android || tiny);
     root.classList.toggle('narrow',narrow);
     root.classList.toggle('android-compact',compact);
-    if (narrow && $('robotCommands').parentNode !== tools) tools.append($('robotCommands'));
-    if (!narrow && $('robotCommands').parentNode === tools) $('play').before($('robotCommands'));
-    const guides = $('guides');
-    if (narrow && guides.parentNode !== tools) tools.prepend(guides);
-    if (!narrow) {
-      if (guides.parentNode === tools) $('view').before(guides);
+    // Large windows keep the lesson tools in a row. Smaller ones group them in the menu.
+    if (narrow && files.parentNode === lesson) {
+      $('codeGroup').append(files,sample);
+      $('modeGroup').append(view);
+    } else if (!narrow && files.parentNode !== lesson) {
+      lesson.prepend(files,view);
+      lesson.append(sample);
       menu(false);
-    }
-    if (compact && language.parentNode !== tools) {
-      guides.after(language,appZoom);
-    } else if (!compact && language.parentNode === tools) {
-      $('view').append(language,appZoom);
     }
     root.classList.toggle('tiny',tiny);
     if (!$('canvas').hidden) {
@@ -80,8 +87,8 @@ function installZoom(editor) {
     if (!levels.includes(next)) return;
     const factor = next/scale;
     scale = next;
-    window.PythonEditor?.size(scale);
     document.documentElement.style.setProperty('--size',String(scale));
+    zoomCode(codeZoom);
     $('smaller').disabled = scale === levels[0];
     $('larger').disabled = scale === levels.at(-1);
     $('scale').textContent = Math.round(scale*100)+'%';
@@ -103,7 +110,8 @@ function installZoom(editor) {
     toolbox.clearSelection();
     visible = !visible;
     toolbox.setVisible(visible);
-    $('palette').setAttribute('aria-pressed',String(visible));
+    $('palette').value = visible ? '' : 'hidden';
+    $('palette').textContent = t(visible ? 'hideList' : 'showList');
     layout();
   };
   window.addEventListener('keydown',event => {
@@ -117,6 +125,10 @@ function installZoom(editor) {
   }, listeners);
   window.addEventListener('resize',layout,listeners);
   workspace.addChangeListener(event => {
+    if (event.type === Blockly.Events.BLOCK_DRAG) {
+      root.classList.toggle('dragging',event.isStart);
+      if (event.isStart) status(t('bin'));
+    }
     if (event.type === Blockly.Events.TOOLBOX_ITEM_SELECT || event.type === Blockly.Events.VIEWPORT_CHANGE)
       requestAnimationFrame(sizeDrawer);
   });

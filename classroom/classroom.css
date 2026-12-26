@@ -35,7 +35,11 @@ body { margin:0; overflow:hidden; }
 #quarto-document-content .nav-tabs .nav-link.active { color:white; border-bottom-color:#8be6cf; }
 #quarto-document-content .nav-tabs .nav-link:focus-visible,#credits summary:focus-visible,#siteLanguage:focus-visible {
   outline:3px solid #ffb454; outline-offset:-3px; box-shadow:none; }
-#siteLanguage { color:white; background:#31415c; border-color:#52627b; }
+/* Language is chosen once, so it is a globe here. Opening it lists the languages. */
+#siteLanguage { appearance:none; width:42px; padding:0; color:transparent; border-color:transparent; cursor:pointer;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d9e3fa' stroke-width='1.8'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cellipse cx='12' cy='12' rx='4' ry='9'/%3E%3Cpath d='M3.5 9h17M3.5 15h17'/%3E%3C/svg%3E") center/23px no-repeat; }
+#siteLanguage:hover { background-color:#31415c; }
+#siteLanguage option { color:#192846; background:white; }
 #credits summary { color:#d9e3fa; }
 @media(max-width:570px) {
   #quarto-document-content .nav-tabs { padding-left:3px; background-image:none; }

@@ -8,6 +8,14 @@ const pack = () => Languages.packs[language];
 const t = (key,params={}) => pack().ui[key].replace(/\{(\w+)\}/g,(_,name) => params[name]);
 const choice = key => pack().choices[key];
 
+// Blockly draws the bin without a name or a hint.
+function labelBin() {
+  const bin = document.querySelector('.blocklyTrash');
+  if (!bin) return;
+  const hint = bin.querySelector('title') || document.createElementNS('http://www.w3.org/2000/svg','title');
+  hint.textContent = t('bin');
+  bin.prepend(hint);
+}
 function localize(id) {
   language = id;
   document.documentElement.lang = id;
@@ -15,17 +23,21 @@ function localize(id) {
   Object.assign(Blockly.Msg,Languages.messages.en,Languages.messages[id]);
   const q = selector => document.querySelector(selector);
   for (const [selector,key] of Object.entries({
-    '#menu':'menu','#blocks':'blocks','#palette':'palette','#open':'open','#save':'save',
-    '#practice':'practice','#inspect':'inspect','#fit':'fit','#compile':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
+    '#menu span':'menu','#codeGroup h2':'groupCode','#modeGroup h2':'groupMode','#robotGroup h2':'groupRobot',
+    '#guideGroup h2':'groupGuides','#viewGroup h2':'groupView','#blocks':'blocks','#open':'open','#save':'save',
+    '#inspect':'inspect','#compile':'compile','#play span':'play','#upload span':'upload','#direct span':window.mobile?'fromTablet':'direct',
     '#connectionTitle':'connect','#stepsToConnect':'portHelp','#connectionReload':'reloadPage',
     'aside h2':'brick','aside .badge':'offline','summary':'sensors','#logHeading':'log',
-    'aside small':'onlySound','#pair h2':'pair','#pair p':'addressHint',
+    '#playable':'onlySound','#checks h2':'checks','#compileHelp':'compileHelp','#pair h2':'pair','#pair p':'addressHint',
     '#pair [value=cancel]':'cancel','#pair [value=ok]':'confirm'
   })) {
     q(selector).textContent = t(key);
   }
   for (const method of ['upload','play','direct']) $(method).title=t(method+'Hint');
   $('play').setAttribute('aria-label',t('play'));
+  $('menu').title=$('menu').ariaLabel=t('menu');
+  $('lesson').setAttribute('aria-label',t('tools'));
+  $('tools').setAttribute('aria-label',t('menu'));
   $('runtime').title=$('runtime').ariaLabel='Python · '+t(editor?'ready':'start');
   $('language').value = language;
   $('guides').textContent = t('guides');
@@ -37,8 +49,8 @@ function localize(id) {
     $('sample').options[i].text = t(key));
   q('#sample optgroup').label = t('readyMade');
   for (const key of ['port','button','limit']) $(key).parentNode.firstChild.nodeValue = t(key)+' ';
-  for (const key of ['language','simulate','tools','pan','code','undo','redo','close','screen',
-                     'address','smaller','larger','fewer','more','blockZoom']) {
+  for (const key of ['language','simulate','pan','code','undo','redo','close','screen',
+                     'address','smaller','larger','fewer','more','fit','blockZoom']) {
     $(key).setAttribute('aria-label',t(key));
   }
   $('sample').setAttribute('aria-label',t('examples'));
@@ -46,8 +58,9 @@ function localize(id) {
   $('smaller').title = t('smaller')+' (Ctrl −)';
   $('larger').title = t('larger')+' (Ctrl +)';
   $('scale').title = t('resetZoom')+' (Ctrl 0)';
-  $('palette').title = t('hide');
+  $('palette').textContent = t($('palette').value === 'hidden' ? 'showList' : 'hideList');
   $('fit').title = t('fit');
+  labelBin();
   $('button').replaceChildren();
   ['none','left','center','right','up','down'].forEach((v,i) =>
     $('button').add(new Option(choice(v),i)));

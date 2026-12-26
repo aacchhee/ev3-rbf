@@ -52,7 +52,7 @@ export function display(active,label){
   host.hidden=!active || !view;
   if (!active || !view) return;
   view.updateOptions({ariaLabel:label});
-  size(Number(getComputedStyle(document.documentElement).getPropertyValue('--size'))||1);
+  size(Number(getComputedStyle(document.documentElement).getPropertyValue('--code-size'))||1);
   if (view.getValue()!==input.value) {
     setting=true;
     try {

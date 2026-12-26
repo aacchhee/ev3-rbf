@@ -21,8 +21,8 @@ The two editor views share one Python lesson. VS Code uses the
    Press the same button to stop a long preview. Sensor inputs are set manually.
    See the [plan for a later simulation field](SIMULATION_PLAN.md).
 4. Switch between **Blocks** and **Python** inside Brick Studio. Python highlights syntax, suggests indentation and marks spacing problems without rewriting the lesson. **Save code** writes a
-   UTF-8 `.py` lesson. **Open code** opens it on another device. In Preview, **Check .rbf**
-   checks compilation and **Test transfer** verifies a simulated upload in memory.
+   UTF-8 `.py` lesson. **Open code** opens it on another device. In Preview, **Check program**
+   builds the EV3 file and lists any problems.
    Both work offline without a brick.
 
 ## Connect from Windows
@@ -36,7 +36,7 @@ The two editor views share one Python lesson. VS Code uses the
 3. In desktop Chrome or Edge, open the classroom directly. If the site asks for
    browser setup, keep the tab open online until **Reload Brick Studio** appears.
    It saves the current lesson in the browser before reloading. Select
-   **Connect EV3** and choose your paired brick or its outgoing Bluetooth COM port.
+   **Connect EV3** (the brick symbol in the top bar) and choose your paired brick or its outgoing Bluetooth COM port.
    Expect a battery percentage. Stop if the selected brick or result is unexpected.
    The operating system or browser may ask for access.
 
@@ -45,7 +45,7 @@ The two editor views share one Python lesson. VS Code uses the
 1. Use Chrome 138 or later. Enable Bluetooth and Visibility on the EV3 and leave
    iPhone/iPad mode off. Pair the brick in Android's Bluetooth settings. Disconnect
    any other app or computer using the brick.
-2. Open the classroom in Chrome. **Connect EV3** stays in the top bar.
+2. Open the classroom in Chrome. **Connect EV3**, the brick symbol, stays in the top bar.
    If browser setup is still preparing, keep the tab open online. When the
    reload button appears, tap it and then choose **Connect EV3** again.
 3. Select your paired brick and allow access if Chrome asks. Check for the battery
