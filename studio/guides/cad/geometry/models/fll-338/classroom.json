@@ -1,0 +1,14 @@
+{
+  "variant": [
+    "This 45544 version adds rear motor braces, retained wheels and free-running rollers.",
+    "Denne 45544-varianten har ekstra motorstøtter bak, hjullåser og frittgående trinser.",
+    "Вариант для 45544 с задними распорками моторов, фиксаторами колёс и свободно вращающимися шкивами.",
+    "Diese 45544-Variante ergänzt hintere Motorstützen, Radsicherungen und frei laufende Rollen."
+  ],
+  "check": [
+    "Hold the controller. Neither motor should pivot. Both rear rollers must spin independently. On a tight turn the narrow pulleys slide sideways a little.",
+    "Hold i styreenheten. Ingen av motorene skal vippe. Begge trinsene bak skal rotere uavhengig. I en krapp sving glir de smale trinsene litt sidelengs.",
+    "Удерживая блок, проверьте, что моторы не качаются. Задние шкивы должны вращаться независимо. В крутом повороте узкие шкивы немного скользят вбок.",
+    "Halte den EV3 fest. Die Motoren dürfen nicht kippen. Beide hinteren Rollen müssen sich unabhängig drehen. In engen Kurven rutschen die schmalen Rollen etwas seitwärts."
+  ]
+}

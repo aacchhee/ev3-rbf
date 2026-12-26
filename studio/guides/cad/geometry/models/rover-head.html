@@ -1,0 +1,55 @@
+<style>
+:root { color-scheme: light; background:#eef1f3; color:#15324a; font: 17px/1.45 system-ui,sans-serif }
+body { margin:0; padding:0; }
+#rover { max-width:1120px; margin:auto; background:white; min-height:100vh }
+#rover * { box-sizing:border-box }
+#rover header, #rover nav, #rover .row { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap }
+#rover header { padding:.55rem 1rem; color:#fff; background:#13334b }
+#rover nav { padding:.4rem 1rem; position:sticky; top:0; z-index:1; background:#e8f0f2; border-bottom:1px solid #dae4ea }
+#rover button, #rover select { font:inherit; font-weight:600; min-height:44px; color:#15324a; background:white; border:1px solid #b5c9d3; border-radius:8px; padding:.27rem .7rem; cursor:pointer }
+#rover button:disabled { opacity:.48; cursor:default }
+#rover #langs { display:flex; gap:6px }
+#rover button[aria-pressed="true"] { background:#ffda54; border-color:#ffda54 }
+#rover h1 { font-size:1.45rem; margin:0 0 .35rem; color:#086858 }
+#rover article { padding:.85rem 1.2rem 2rem }
+#rover p { margin:0 0 .65rem }
+#rover .lead, #rover .views { display:flex; align-items:center; gap:1rem }
+#rover .lead img { width:38%; max-height:32vh }
+#rover img { object-fit:contain; cursor:zoom-in; max-width:100%; display:block }
+#rover .row { justify-content:start }
+#rover ul.tiles { margin:.4rem 0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(114px,1fr)); gap:8px; flex:1 }
+#rover .tiles li { padding:7px; border:1px solid #d6e3e8; border-radius:8px; font-size:.94rem; text-align:center; background:#f5f8fa }
+#rover .tiles img { width:100%; height:88px }
+#rover .row .tiles img { height:64px }
+#rover .row .tiles { max-width:780px; min-width:min(260px,100%); display:flex; flex-wrap:wrap }
+#rover .row .tiles li { min-width:115px }
+#rover .views { margin:.6rem auto; gap:.5rem; justify-content:center }
+#rover figure { margin:0; flex:1; text-align:center; color:#436077; min-width:0; font-size:.94rem }
+#rover .views figure:first-child { flex:1.4 }
+#rover .views.end figure { flex:1 }
+#rover figure img { width:100%; max-height:48vh }
+#rover summary { color:#1e5469; cursor:pointer; padding:.7rem 0 }
+#rover details { font-size:.9rem; overflow-wrap:anywhere }
+#rover dialog { max-width:95vw; max-height:95vh; padding:0; border:0; border-radius:8px }
+#rover dialog::backdrop { background:#0e2130b8 }
+#rover dialog img { width:90vw; height:90vh; cursor:zoom-out }
+#rover #close { position:absolute; right:8px; top:8px; width:48px; height:48px; font-size:1.5rem }
+#rover [hidden] { display:none!important }
+@media (max-width:800px) {
+  #rover .views:not(.end) { flex-direction:column }
+  #rover .views:not(.end) figure { width:100%; flex:none }
+  #rover .views:not(.end) img { max-height:28vh }
+  #rover .views:not(.end) figure:only-child img { max-height:46vh }
+}
+@media (max-width:540px) {
+  #rover .lead, #rover .views.end { flex-direction:column }
+  #rover .lead img { width:90% }
+  #rover button, #rover select { padding:.2rem .4rem; font-size:15px }
+  #rover nav { padding:.35rem; gap:4px }
+}
+@media print {
+  #rover header, #rover nav { display:none!important }
+  #rover article[hidden] { display:block!important }
+  #rover article { break-after:page }
+}
+</style>

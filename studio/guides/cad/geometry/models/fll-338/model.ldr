@@ -1,0 +1,77 @@
+0 EasyBotEV3 · 338 · 45544 variant
+0 Name: model.ldr
+0 Author: ev3-rbf contributors
+0 // Design: FLLCasts - https://www.fllcasts.com/materials/338-easybotev3-simplest
+0 // Static reconstruction. See SOURCES.md and credits.json.
+0 // Put the EV3 display up with A–D towards you. This end will carry the drive wheels. Repeat each side assembly as a mirror pair.
+1 15 0 -120 -120 1 0 0 0 1 0 0 0 1 95646.dat
+0 STEP
+0 // Insert the short ends of two blue pins in the top and bottom of each front column. Put a black pin two pitches behind each top pin.
+1 1 -100 -120 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 1 -100 -80 -40 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 0 -90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 100 -120 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 1 100 -80 -40 1 0 0 0 1 0 0 0 1 6558.dat
+1 0 90 -120 -80 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Count from the top. Put holes 3 and 5 of the grey 5L beam over the blue pins. Hang the white double bend by hole 3 on the black pin, foot towards the back.
+1 71 -100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 15 -100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+1 71 100 -120 -40 0 -1 0 0 0 1 -1 0 0 32316.dat
+1 15 100 0 -80 0 -1 0 0 0 1 -1 0 0 32009.dat
+0 STEP
+0 // Insert the short blue end in white hole 6. Fit the grey L over the three exposed blue pins with its short arm pointing back. Add a black pin at the elbow.
+1 1 -120 -60 -80 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 71 -120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 -130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+1 1 120 -60 -80 1 0 0 0 1 0 0 0 1 6558.dat
+1 71 120 -140 -40 0 -1 0 0 0 1 -1 0 0 32526.dat
+1 0 130 -60 -40 1 0 0 0 1 0 0 0 1 2780.dat
+0 STEP
+0 // Press the first and last holes of each upper motor tab onto the black and blue pins together. The red hubs point towards A–D and the sockets face back.
+1 15 -140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+1 15 140 0 0 1 0 0 0 1 0 0 0 1 95658.dat
+0 STEP
+0 // Turn over. Push the short end of a blue pin into the last hole of each inner motor tab. Add a white L by the tip of its short arm, with the long arm below the motor pointing back.
+1 1 -100 0 -180 1 0 0 0 1 0 0 0 1 6558.dat
+1 15 -100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+1 1 100 0 -180 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 100 40 -260 0 1 0 -1 0 0 0 0 1 32526.dat
+0 STEP
+0 // Fit hole 3 of the inner white L over the free blue tip. Its short arm points down at the back. From inside, push a long blue end through hole 1, the white foot and the motor tab.
+1 15 -80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+1 1 -100 0 -140 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 15 80 0 -140 0 1 0 1 0 0 0 0 -1 32526.dat
+1 1 100 0 -140 1 0 0 0 1 0 0 0 1 6558.dat
+0 STEP
+0 // Lay a grey 7L rail outside the two white angles. At the front hole, push a long blue end through both angles from inside. Lock hole 3 with a red stop from outside.
+1 71 -120 40 -280 0 -1 0 -1 0 0 0 0 -1 32524.dat
+1 1 -100 40 -220 -1 0 0 0 1 0 0 0 -1 6558.dat
+1 4 -120 40 -260 1 0 0 0 1 0 0 0 1 32054.dat
+1 71 120 40 -280 0 -1 0 -1 0 0 0 0 -1 32524.dat
+1 1 100 40 -220 1 0 0 0 1 0 0 0 1 6558.dat
+1 4 120 40 -260 -1 0 0 0 1 0 0 0 -1 32054.dat
+0 STEP
+0 // Put a tan frictionless pin in each last hole, round end in. Fit a bare pulley and yellow half-bush outside. Let each pulley spin independently without rubbing.
+1 19 -130 40 -340 -1 0 0 0 1 0 0 0 -1 3749.dat
+1 72 -135 40 -340 0 0 -1 0 1 0 1 0 0 4185b.dat
+1 14 -145 40 -340 0 0 -1 0 1 0 1 0 0 32123b.dat
+1 19 130 40 -340 1 0 0 0 1 0 0 0 1 3749.dat
+1 72 135 40 -340 0 0 1 0 1 0 -1 0 0 4185b.dat
+1 14 145 40 -340 0 0 1 0 1 0 -1 0 0 32123b.dat
+0 STEP
+0 // Slide a grey 7L axle through each motor until flush inside. Slide on a full grey bush from outside, leaving 3L exposed.
+1 71 -180 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 -180 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 180 0 0 1 0 0 0 1 0 0 0 1 44294.dat
+1 71 180 0 0 0 0 1 0 1 0 -1 0 0 3713.dat
+0 STEP
+0 // Seat the two 56 mm tyres on their rims. Turn the cross-shaped sockets inwards. Push the wheels onto the axles until the sleeves meet the bushes.
+1 71 -210 0 0 0 0 -1 0 1 0 1 0 0 56908.dat
+1 0 -210 0 0 0 0 -1 0 1 0 1 0 0 41897.dat
+1 71 210 0 0 0 0 1 0 1 0 -1 0 0 56908.dat
+1 0 210 0 0 0 0 1 0 1 0 -1 0 0 41897.dat
+0 STEP
+0 // Fit one full grey bush outside each hub. Leave a hair of end play. Turn each wheel and check the tyre clears the motor all the way round.
+1 71 -240 0 0 0 0 -1 0 1 0 1 0 0 3713.dat
+1 71 240 0 0 0 0 1 0 1 0 -1 0 0 3713.dat

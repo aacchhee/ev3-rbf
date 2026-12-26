@@ -1,0 +1,54 @@
+<script>
+(() => {
+  const guide = document.querySelector("#rover");
+  const pages = [...guide.querySelectorAll("article")];
+  const jump = guide.querySelector("#jump");
+  const langs = [...guide.querySelectorAll("[data-lang]")];
+  const prev = guide.querySelector("#prev"), next = guide.querySelector("#next");
+  const zoom = guide.querySelector("dialog");
+  const [initialLang, initialPage] = location.hash.slice(1).split("-");
+  let lang = Math.max(0, langs.findIndex(b => b.dataset.lang === initialLang));
+  let current = Number.parseInt(initialPage, 10) || 0;
+  function show(index) {
+    current = Math.max(0, Math.min(index, pages.length - 1));
+    pages.forEach((page, i) => page.hidden = i !== current);
+    prev.disabled = current === 0;
+    next.disabled = current === pages.length - 1;
+    jump.value = String(current);
+    const hash = "#" + langs[lang].dataset.lang + "-" + current;
+    if (location.hash !== hash) history.replaceState(null,"",hash);
+    window.scrollTo(0,0);
+  }
+  function language(i) {
+    lang = i;
+    document.documentElement.lang = langs[lang].dataset.lang;
+    langs.forEach((button, n) => button.setAttribute("aria-pressed", String(n === i)));
+    guide.querySelectorAll("span[lang]").forEach(el => el.hidden = el.lang !== document.documentElement.lang);
+    const [start, step, end] = jump.dataset.labels.split("~").map(s => s.split("|")[i]);
+    jump.replaceChildren(...pages.map((page, n) => new Option(
+      n === 0 ? start : n === pages.length - 1 ? end : step + " " + n, n)));
+    show(current);
+  }
+  prev.onclick = () => show(current - 1);
+  next.onclick = () => show(current + 1);
+  jump.onchange = () => show(Number(jump.value));
+  langs.forEach((button, i) => button.onclick = () => language(i));
+  guide.querySelectorAll("article img").forEach(img => {
+    img.tabIndex = 0;
+    img.onclick = () => {
+      const large = zoom.querySelector("img");
+      large.src = img.src;
+      large.alt = img.alt;
+      zoom.showModal();
+    };
+    img.onkeydown = e => { if (e.key === "Enter") img.click(); };
+  });
+  zoom.onclick = () => zoom.close();
+  document.addEventListener("keydown", e => {
+    if (zoom.open || e.target === jump || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.key === "ArrowRight") show(current + 1);
+    if (e.key === "ArrowLeft") show(current - 1);
+  });
+  language(lang);
+})();
+</script>
