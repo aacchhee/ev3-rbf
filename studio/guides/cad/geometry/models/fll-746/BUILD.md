@@ -262,13 +262,13 @@ Six-legged rocker · original design inspired by FLLCasts 746
 
 ## 14 / 20
 
-**EN** · Trap each pair of pivots between two white 15L beams. Count from the top and use holes 1 and 6. Make six separate forks.
+**EN** · Lay out two white 15L cheeks per leg. Fit one cheek over the tan pivots at holes 1 and 6 from the top. Leave the second cheek off until step 16.
 
-**NB** · Legg hvert pinnepar mellom to hvite 15L-bjelker. Bruk hull 1 og 6 ovenfra. Lag seks separate gafler.
+**NB** · Legg frem to hvite 15L-sider per bein. Sett én side på de beige leddpinnene i hull 1 og 6 ovenfra. Vent med den andre til trinn 16.
 
-**RU** · Зажмите каждую пару шарниров между двумя белыми балками 15L. Считайте сверху, используйте отверстия 1 и 6. Всего шесть вилок.
+**RU** · Разложите по две белые балки 15L на каждую ногу. Установите одну на бежевые шарниры через отверстия 1 и 6 сверху. Вторую отложите до шага 16.
 
-**DE** · Fasse je zwei Drehstifte zwischen zwei weißen 15L-Trägern. Nutze Loch 1 und 6 von oben. Baue sechs einzelne Gabeln.
+**DE** · Lege zwei weiße 15L-Wangen je Bein bereit. Stecke eine mit Loch 1 und 6 von oben auf die beigen Gelenkstifte. Lass die zweite bis Schritt 16 weg.
 
 - **12 ×** Technic Beam 15 · White · `32278`
 
@@ -278,13 +278,13 @@ Six-legged rocker · original design inspired by FLLCasts 746
 
 ## 15 / 20
 
-**EN** · Lock the elbow with a 5L brace on the outer face. Use hole 5 on the grey beam and the white fork, counting their common top pivot as hole 1. Add a 3L shaft at the grey beam and a stopped 4L shaft at the fork. Space each with a bush.
+**EN** · Prepare six loose 5L braces. For each, set aside a 3L shaft for the grey link, a stopped 4L shaft for the fork and two bushes. Keep hole 5 of each link clear until the fork closes.
 
-**NB** · Lås vinkelen med en 5L-bjelke på utsiden. Bruk hull 5 på den grå bjelken og den hvite gaffelen. Tell det felles øvre leddet som hull 1. Sett en 3L-aksel ved det grå staget og en 4L-aksel med stopp i gaffelen. Bruk en hylse på hver.
+**NB** · Klargjør seks løse 5L-støtter. Legg frem en 3L-aksel til det grå staget, en 4L-aksel med stopp til gaffelen og to foringer til hver. Hold hull 5 i begge stag åpne til gaffelen lukkes.
 
-**RU** · Закрепите угол наружной распоркой 5L. Используйте пятые отверстия серой балки и белой вилки, считая общий верхний шарнир первым отверстием. Вставьте ось 3L со стороны серой тяги и ось 4L с упором в вилку. Поставьте по втулке на обе оси.
+**RU** · Подготовьте шесть отдельных распорок 5L. Для каждой отложите ось 3L для серой тяги, ось 4L с упором для вилки и две втулки. Оставьте пятые отверстия тяг свободными до сборки вилки.
 
-**DE** · Sichere die Ecke außen mit einer 5L-Strebe. Nutze Loch 5 am grauen Träger und an der weißen Gabel. Zähle das gemeinsame obere Gelenk als Loch 1. Setze eine 3L-Achse am grauen Träger und eine 4L-Achse mit Anschlag an der Gabel ein. Setze auf beide eine Buchse.
+**DE** · Lege sechs lose 5L-Stützen bereit. Dazu je eine 3L-Achse für die graue Strebe, eine 4L-Achse mit Anschlag für die Gabel und zwei Buchsen. Lass Loch 5 beider Streben bis zum Schließen der Gabel frei.
 
 - **6 ×** Technic Beam 5 · Light Bluish Grey · `32316`
 - **6 ×** Technic Axle 3 · Light Bluish Grey · `4519`
@@ -299,13 +299,13 @@ Six-legged rocker · original design inspired by FLLCasts 746
 
 ## 16 / 20
 
-**EN** · Slide one grey 11L beam between the white cheeks from below. Match its first hole to hole 9. Insert long blue pins through white holes 13 and 15.
+**EN** · Centre two blue pins in holes 5 and 7 of each grey 11L. Seat them in holes 13 and 15 of the first cheek. Close the second cheek over all four pins. Brace outside at hole 5 on both links, counting from the top pivot. Fit the saved shafts and bushes.
 
-**NB** · Skyv en grå 11L-bjelke inn nedenfra mellom de hvite sidene. Første hull skal møte hull 9. Sett lange blå pinner i de hvite hullene 13 og 15.
+**NB** · Sentrer to blå pinner i hull 5 og 7 på hver grå 11L. Sett dem i hull 13 og 15 i første side. Press den andre siden over alle fire pinner. Fest støtten utvendig i hull 5 på begge stag, regnet fra øverste ledd. Bruk akslene og foringene.
 
-**RU** · Снизу вставьте серую балку 11L между белыми. Её первое отверстие должно совпасть с девятым. Проведите длинные синие штифты через отверстия 13 и 15 белых балок.
+**RU** · Вставьте синие штифты по центру в отверстия 5 и 7 каждой серой балки 11L. Соедините с отверстиями 13 и 15 первой боковины. Наденьте вторую сразу на четыре штифта. Закрепите распорку снаружи через пятые отверстия обеих тяг от верхнего шарнира. Используйте отложенные оси и втулки.
 
-**DE** · Schiebe einen grauen 11L-Träger von unten zwischen die weißen Wangen. Sein erstes Loch trifft Loch 9. Drücke lange blaue Stifte durch die weißen Löcher 13 und 15.
+**DE** · Zentriere zwei blaue Stifte in Loch 5 und 7 jedes grauen 11L-Trägers. Setze sie in Loch 13 und 15 der ersten Wange. Drücke die zweite Wange auf alle vier Stifte. Stütze außen an Loch 5 beider Streben ab, vom oberen Gelenk aus gezählt. Verwende die bereitgelegten Achsen und Buchsen.
 
 - **6 ×** Technic Beam 11 · Light Bluish Grey · `32525`
 - **12 ×** Technic Pin Long with Friction and Slot · Blue · `6558`
@@ -318,13 +318,13 @@ Six-legged rocker · original design inspired by FLLCasts 746
 
 ## 17 / 20
 
-**EN** · Fit the three feet on the right as seen from A–D. Both short arms face in. Pin the elbows and the holes above the crosses. Keep a bush between each pair of crosses on a 3L axle.
+**EN** · Fit the three right feet as seen from A–D. Point the short arms inward. Turn each free 3L shaft and bush to line up both crosses. Place the bush between the crosses. Pin the elbows and holes above the crosses.
 
-**NB** · Fest tre føtter til høyre sett fra A–D. Begge korte armer vender inn. Fest vinklene og hullene over kryssene. Sett en hylse mellom hvert krysspar på en 3L-aksel.
+**NB** · Sett på de tre høyre føttene sett fra A–D. Vend de korte armene inn. Vri hver løs 3L-aksel med foring til krysshullene passer. Ha foringen mellom kryssene. Fest albuene og hullene over kryssene.
 
-**RU** · Поставьте три правые стопы, глядя от A–D. Короткие плечи направьте внутрь. Закрепите углы и отверстия над крестами. Вставьте между крестами втулку на оси 3L.
+**RU** · Если смотреть от A–D, установите три правые стопы короткими плечами внутрь. Поверните каждую свободную ось 3L со втулкой по крестам. Втулка между крестами. Соедините штифтами углы и отверстия над крестами.
 
-**DE** · Montiere von A–D aus gesehen die drei rechten Füße. Die kurzen Arme zeigen nach innen. Verstifte die Ecken und die Löcher über den Kreuzen. Setze eine Buchse auf jeder 3L-Achse zwischen die Kreuze.
+**DE** · Montiere von A–D aus die drei rechten Füße mit den kurzen Armen nach innen. Drehe jede lose 3L-Achse mit der Buchse passend zu beiden Kreuzlöchern. Die Buchse liegt dazwischen. Verbinde die Ecken und die Löcher über den Kreuzen mit Stiften.
 
 - **6 ×** Technic Beam 2 x 4 Liftarm Bent 90 · Red · `32140`
 - **6 ×** Technic Pin Long with Friction and Slot · Blue · `6558`

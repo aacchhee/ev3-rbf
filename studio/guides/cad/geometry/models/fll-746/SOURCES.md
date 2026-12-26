@@ -22,3 +22,7 @@ Open [guide.qmd](guide.qmd) with Quarto or read [the illustrated sequence](BUILD
 ## Shaft support and timing
 
 At each of the six stations, fit the second block and inner black pin to stop the L hanger rotating around the tan pivot. Start both middle 24T gears before coupling the axles. With A–D towards you, fit the right feet first. The single grey foot angle belongs on the left bank at the near end.
+
+## Assembly order
+
+The pictures show the position of each part in the finished joint. Where a caption asks you to keep a layer loose, set the parts aside in the illustrated orientation. Press the sides together only at the step specified. Seat a collared pin in one layer before adding the next. Never force the stop ring through a hole. This sequence still needs a physical fit check.

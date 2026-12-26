@@ -153,7 +153,7 @@
 1 19 330.719573277 -66.094466538 -160 0 1 0 0 0 1 1 0 0 32556a.dat
 1 19 306.502781791 30.928968827 -160 0 1 0 0 0 1 1 0 0 32556a.dat
 0 STEP
-0 // Trap each pair of pivots between two white 15L beams. Count from the top and use holes 1 and 6. Make six separate forks.
+0 // Lay out two white 15L cheeks per leg. Fit one cheek over the tan pivots at holes 1 and 6 from the top. Leave the second cheek off until step 16.
 1 15 -296.816065196 69.738342973 140 0.970234354 0 0.242167915 -0.242167915 0 0.970234354 0 -1 0 32278.dat
 1 15 -296.816065196 69.738342973 180 0.970234354 0 0.242167915 -0.242167915 0 0.970234354 0 -1 0 32278.dat
 1 15 -305.752469305 35.579788855 -20 0.997166134 0 0.075230983 -0.075230983 0 0.997166134 0 -1 0 32278.dat
@@ -167,7 +167,7 @@
 1 15 296.816065196 69.738342973 -180 0.970234354 0 -0.242167915 0.242167915 0 0.970234354 0 -1 0 32278.dat
 1 15 296.816065196 69.738342973 -140 0.970234354 0 -0.242167915 0.242167915 0 0.970234354 0 -1 0 32278.dat
 0 STEP
-0 // Lock the elbow with a 5L brace on the outer face. Use hole 5 on the grey beam and the white fork, counting their common top pivot as hole 1. Add a 3L shaft at the grey beam and a stopped 4L shaft at the fork. Space each with a bush.
+0 // Prepare six loose 5L braces. For each, set aside a 3L shaft for the grey link, a stopped 4L shaft for the fork and two bushes. Keep hole 5 of each link clear until the fork closes.
 1 71 -282.57959447 -16.269347969 200 0.694840743 0 -0.71916364 0.71916364 0 0.694840743 0 -1 0 32316.dat
 1 71 -277.228099779 -46.799579577 40 0.563735009 0 -0.825955713 0.825955713 0 0.563735009 0 -1 0 32316.dat
 1 71 -282.57959447 -16.269347969 -200 0.694840743 0 -0.71916364 0.71916364 0 0.694840743 0 -1 0 32316.dat
@@ -199,7 +199,7 @@
 1 72 311.346140088 11.524281754 -170 0 1 0 0 0 -1 -1 0 0 87083.dat
 1 71 311.346140088 11.524281754 -160 1 0 0 0 1 0 0 0 1 3713.dat
 0 STEP
-0 // Slide one grey 11L beam between the white cheeks from below. Match its first hole to hole 9. Insert long blue pins through white holes 13 and 15.
+0 // Centre two blue pins in holes 5 and 7 of each grey 11L. Seat them in holes 13 and 15 of the first cheek. Close the second cheek over all four pins. Brace outside at hole 5 on both links, counting from the top pivot. Fit the saved shafts and bushes.
 1 71 -267.755915413 186.166465412 160 0.970234354 0 0.242167915 -0.242167915 0 0.970234354 0 -1 0 32525.dat
 1 71 -296.724751352 155.239724959 0 0.997166134 0 0.075230983 -0.075230983 0 0.997166134 0 -1 0 32525.dat
 1 71 -267.755915413 186.166465412 -160 0.970234354 0 0.242167915 -0.242167915 0 0.970234354 0 -1 0 32525.dat
@@ -219,7 +219,7 @@
 1 1 272.59927371 166.761778339 -160 0 1 0 0 0 1 1 0 0 6558.dat
 1 1 262.912557116 205.571152485 -160 0 1 0 0 0 1 1 0 0 6558.dat
 0 STEP
-0 // Fit the three feet on the right as seen from A–D. Both short arms face in. Pin the elbows and the holes above the crosses. Keep a bush between each pair of crosses on a 3L axle.
+0 // Fit the three right feet as seen from A–D. Point the short arms inward. Turn each free 3L shaft and bush to line up both crosses. Place the bush between the crosses. Pin the elbows and holes above the crosses.
 1 4 -238.69576563 302.594587851 140 0.970234354 0 -0.242167915 -0.242167915 0 -0.970234354 0 1 0 32140.dat
 1 4 -238.69576563 302.594587851 180 0.970234354 0 -0.242167915 -0.242167915 0 -0.970234354 0 1 0 32140.dat
 1 1 -253.225840521 244.380526631 160 0 1 0 0 0 1 1 0 0 6558.dat
