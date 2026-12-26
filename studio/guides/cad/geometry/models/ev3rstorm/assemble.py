@@ -62,10 +62,10 @@ def build(wrist_angle=0, shoulder_angles=(0, 0)):
         b.part(2780, BLACK, BAR-.5*X+offset*Z, X, Y)
 
     step(
-        'Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.|'
-        'Legg den svarte 7L-bjelken på tvers over toppen av stolpene. Sett de lange blå pinnene inn bakfra slik at én del stikker ut foran.|'
-        'Положите чёрную поперечину 7L поперёк верхних концов стоек. Вставьте синие штифты сзади так, чтобы спереди осталась одна секция.|'
-        'Setze den schwarzen 7L-Querbalken auf die oberen Enden der beiden Stützen. Stecke die langen blauen Stifte von hinten ein. Je ein Abschnitt ragt vorn heraus.'
+        'Place the black 7L crossbar across the high tips of the uprights. Feed the long ends of the blue pins from the front through the crossbar and then the uprights. The short ends project forward for the arms.|'
+        'Legg den svarte 7L-bjelken over toppen av stolpene. Før de lange endene på de blå pinnene inn forfra gjennom tverrbjelken og inn i stolpene. De korte endene stikker ut foran til armene.|'
+        'Положите чёрную поперечину 7L на верхние концы стоек. Вставьте длинные концы синих штифтов спереди через поперечину в стойки. Короткие концы останутся спереди для рычагов.|'
+        'Setze den schwarzen 7L-Querbalken auf die Spitzen der Stützen. Führe die langen Enden der blauen Stifte von vorn durch den Querbalken und in die Stützen. Die kurzen Enden stehen vorn für die Arme heraus.'
     )
     b.part(32524, BLACK, SHOULDER, -Y, X)
     for side in (-1, 1):
@@ -84,14 +84,20 @@ def build(wrist_angle=0, shoulder_angles=(0, 0)):
         b.part(32316, BLACK, pivot+2*direction, X.cross(direction), X)
 
     step(
-        'Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.|'
-        'Sett svarte pinner i hull 3 og 5 på tverrbjelken, telt fra en av endene. Trykk på den infrarøde sensoren med linsene fremover.|'
-        'Поставьте чёрные штифты в отверстия 3 и 5 поперечины. Наденьте ИК-датчик линзами вперёд.|'
-        'Setze schwarze Stifte in die Löcher 3 und 5 des Querbalkens. Drücke den Infrarotsensor so auf, dass die Linsen nach vorn zeigen.'
+        'Pin the red angle connectors at holes 3 and 5 of the crossbar through their lower round holes. Set the IR sensor between the connectors with the lenses forward. Feed a grey 5L axle sideways through both upper cross holes and the sensor’s middle cross hole. Fit a red bush at each end.|'
+        'Fest de røde vinkelkoblingene i hull 3 og 5 på tverrbjelken gjennom de nedre runde hullene. Sett den infrarøde sensoren mellom koblingene med linsene fremover. Før en grå 5L-aksling på tvers gjennom de to øvre krysshullene og sensorens midtre krysshull. Sett på en rød bøssing i hver ende.|'
+        'Закрепите красные угловые соединители в отверстиях 3 и 5 поперечины через нижние круглые отверстия. Поставьте ИК-датчик между соединителями линзами вперёд. Проденьте серую ось 5L сбоку через верхние крестовые отверстия и среднее крестовое отверстие датчика. Установите по красной втулке на каждый конец.|'
+        'Stecke die roten Winkelverbinder durch ihre unteren Rundlöcher an die Löcher 3 und 5 des Querbalkens. Setze den Infrarotsensor mit den Linsen nach vorn zwischen die Verbinder. Führe eine graue 5L-Achse seitlich durch beide oberen Kreuzlöcher und das mittlere Kreuzloch des Sensors. Sichere jedes Ende mit einer roten Buchse.'
     )
     for side in (-1, 1):
         b.part(2780, BLACK, SHOULDER-.5*X+side*Z, X, Y)
-    b.part(95654, WHITE, SHOULDER-X, -X, Y)
+    head = SHOULDER-X-Y
+    for side in (-1, 1):
+        b.part(6536, RED, head+side*Z, -Z, Y)
+    b.part(95654, WHITE, head, -Z, Y)
+    b.part(32073, 71, head, -Z, Y)
+    for side in (-1, 1):
+        b.part(3713, RED, head+side*2*Z)
 
     b.chapter('Wrist crank|Sveiv|Кривошип|Handkurbel')
     step(
@@ -118,12 +124,15 @@ def build(wrist_angle=0, shoulder_angles=(0, 0)):
         [190, 191, 192, 197, 198, 199], [-.56, -.66, .8],
     )]
     b.details[27] = [(
-        'Place the sensor pins before the sensor covers them.|Sett inn sensorpinnene før sensoren dekker dem.|Вставьте штифты, пока датчик их не закрывает.|Stecke die Sensorstifte ein, bevor der Sensor sie verdeckt.',
-        [197, 198, 199, 202, 203], [-.7, -.35, .85],
+        'Pin the red blocks first. Their upper cross holes face sideways.|Fest de røde klossene først. De øvre krysshullene vender sidelengs.|Сначала установите красные блоки. Их верхние крестовые отверстия направлены в стороны.|Stecke zuerst die roten Blöcke ein. Ihre oberen Kreuzlöcher zeigen zur Seite.',
+        [197, 198, 199, 202, 203, 204, 205], [-.7, -.35, .85],
+    ), (
+        'The grey axle links the red blocks and the middle cross hole under the sensor.|Den grå akslingen går gjennom de røde klossene og det midterste krysshullet under sensoren.|Серая ось соединяет красные блоки со средним крестовым отверстием под датчиком.|Die graue Achse verbindet die roten Blöcke mit dem mittleren Kreuzloch unter dem Sensor.',
+        [204, 205, 207, 208, 209], [-.7, -.45, .85],
     )]
     b.details[28] = [(
         'The axle enters the motor through the middle hole of the guide.|Akslingen går inn i motoren gjennom styrebjelkens midthull.|Ось проходит в мотор через среднее отверстие направляющей.|Die Achse führt durch das Mittelloch des Führungsbalkens zum Motor.',
-        [190, 205, 206, 207], [-.8, -.4, .9],
+        [190, 210, 211, 212], [-.8, -.4, .9],
     )]
     return b
 

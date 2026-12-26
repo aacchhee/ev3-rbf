@@ -4,7 +4,7 @@ Build a tracked EV3RSTORM with an infrared head, two poseable shoulders and a mo
 
 Start with loose pieces from one 31313 set. Fit each dark part to the pale assembly. A single belt is one piece.
 
-137 physical pieces · [LDraw](model.ldr) · [Guide](guide.qmd) · [Checks](AUDIT.md)
+142 physical pieces · [LDraw](model.ldr) · [Guide](guide.qmd) · [Checks](AUDIT.md)
 
 [LEGO EV3RSTORM](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_EV3RSTORM.pdf) · [LEGO TRACK3R](https://www.lego.com/cdn/product-assets/product.bi.additional.extra.pdf/31313_X_TRACK3R.pdf) · [31313, p. 47](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6124045.pdf#page=47)
 
@@ -336,7 +336,7 @@ Pin the short foot of each black T-beam to the front of the 9L beam. Put two pin
 
 ### 25
 
-Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.
+Place the black 7L crossbar across the high tips of the uprights. Feed the long ends of the blue pins from the front through the crossbar and then the uprights. The short ends project forward for the arms.
 
 1 × 32524 · 2 × 6558
 
@@ -346,7 +346,7 @@ The long pins span the tip and crossbar, leaving one section for each arm.
 
 ![Detail](details/25-1.png)
 
-![Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.](steps/ev3rstorm-25.png)
+![Place the black 7L crossbar across the high tips of the uprights. Feed the long ends of the blue pins from the front through the crossbar and then the uprights. The short ends project forward for the arms.](steps/ev3rstorm-25.png)
 
 ### 26
 
@@ -360,17 +360,21 @@ Press the end hole of each 5L arm onto its blue pin. Set the arms symmetrically,
 
 ### 27
 
-Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.
+Pin the red angle connectors at holes 3 and 5 of the crossbar through their lower round holes. Set the IR sensor between the connectors with the lenses forward. Feed a grey 5L axle sideways through both upper cross holes and the sensor’s middle cross hole. Fit a red bush at each end.
 
-2 × 2780 · 1 × 95654
+2 × 2780 · 2 × 6536 · 1 × 95654 · 1 × 32073 · 2 × 3713
 
 ![Loose parts](parts/27.png)
 
-Place the sensor pins before the sensor covers them.
+Pin the red blocks first. Their upper cross holes face sideways.
 
 ![Detail](details/27-1.png)
 
-![Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.](steps/ev3rstorm-27.png)
+The grey axle links the red blocks and the middle cross hole under the sensor.
+
+![Detail](details/27-2.png)
+
+![Pin the red angle connectors at holes 3 and 5 of the crossbar through their lower round holes. Set the IR sensor between the connectors with the lenses forward. Feed a grey 5L axle sideways through both upper cross holes and the sensor’s middle cross hole. Fit a red bush at each end.](steps/ev3rstorm-27.png)
 
 ## Wrist crank
 

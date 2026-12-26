@@ -248,7 +248,7 @@
 1 0 -286 -148 40 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -286 -148 80 1 0 0 0 1 0 0 0 1 2780.dat
 0 STEP
-0 // Stage 25. Place the black 7L crossbar across the high tips of the uprights. Insert the long blue pins from the back, with one section exposed at the front.
+0 // Stage 25. Place the black 7L crossbar across the high tips of the uprights. Feed the long ends of the blue pins from the front through the crossbar and then the uprights. The short ends project forward for the arms.
 1 0 -316 -188 0 0 1 0 -1 0 0 0 0 1 32524.dat
 1 1 -316 -188 -60 1 0 0 0 1 0 0 0 1 6558.dat
 1 1 -316 -188 60 1 0 0 0 1 0 0 0 1 6558.dat
@@ -257,10 +257,15 @@
 1 0 -336 -164 -92 0 1 0 0.8 0 0.6 0.6 0 -0.8 32316.dat
 1 0 -336 -164 92 0 1 0 -0.8 0 0.6 0.6 0 0.8 32316.dat
 0 STEP
-0 // Stage 27. Put black pins in holes 3 and 5 of the crossbar, counting from either end. Press the IR sensor on with its lenses facing forward.
+0 // Stage 27. Pin the red angle connectors at holes 3 and 5 of the crossbar through their lower round holes. Set the IR sensor between the connectors with the lenses forward. Feed a grey 5L axle sideways through both upper cross holes and the sensor’s middle cross hole. Fit a red bush at each end.
 1 0 -326 -188 -20 1 0 0 0 1 0 0 0 1 2780.dat
 1 0 -326 -188 20 1 0 0 0 1 0 0 0 1 2780.dat
-1 15 -336 -188 0 -1 0 0 0 1 0 0 0 -1 95654.dat
+1 4 -336 -208 -20 0 0 1 0 1 0 -1 0 0 6536.dat
+1 4 -336 -208 20 0 0 1 0 1 0 -1 0 0 6536.dat
+1 15 -336 -208 0 0 0 1 0 1 0 -1 0 0 95654.dat
+1 71 -336 -208 0 0 0 1 0 1 0 -1 0 0 32073.dat
+1 4 -336 -208 -40 1 0 0 0 1 0 0 0 1 3713.dat
+1 4 -336 -208 40 1 0 0 0 1 0 0 0 1 3713.dat
 0 STEP
 0 // Stage 28. Feed the longer keyed end of the tan stop axle through the central guide into motor A. Seat the upper cross hole of the red crank on the short exposed end. Insert the ball pin sideways in the middle round hole.
 1 19 -286 -148 0 -1 0 0 0 1 0 0 0 -1 99008.dat

@@ -38,12 +38,28 @@ def attachment(pose, wrist, shoulders):
         same(arm-2*direction, joint-X)
         pose.seat(202+i, 2780, 2, SHOULDER+side*Z, X)
         pose.seat(202+i, 2780, 2, SHOULDER-X+side*Z, X)
-    ir, face, _, _ = pose.part(204, 95654)
-    same(ir, SHOULDER-X)
-    same(face, -X)
-    shaft, axis, key, _ = pose.part(205, 99008)
-    crank, bore, hand, side = pose.part(206, 32184)
-    ball, pin_axis, _, _ = pose.part(207, 6628)
+    ir, keyed_hole, vertical, lens_back = pose.part(206, 95654)
+    same(ir, SHOULDER-X-Y)
+    same(keyed_hole, -Z)
+    same(vertical, Y)
+    # The 95654 eyes face local -Z and the jack faces local +Z.
+    same(lens_back, X)
+    head_axle, head_axis, key, _ = pose.part(207, 32073)
+    same(head_axle, ir)
+    parallel(head_axis, keyed_hole)
+    same(key, vertical)
+    pose.seat(207, 32073, 5, ir, Z)
+    for i, side in enumerate((-1, 1)):
+        bracket, keyed, upright, pin_hole = pose.part(204+i, 6536)
+        nearby = ir+side*Z
+        same(bracket, nearby)
+        parallel(keyed, Z)
+        pose.seat(202+i, 2780, 2, bracket+upright, pin_hole)
+        pose.seat(207, 32073, 5, nearby, keyed)
+        pose.bush(208+i, ir+side*2*Z, Z, half=False)
+    shaft, axis, key, _ = pose.part(210, 99008)
+    crank, bore, hand, side = pose.part(211, 32184)
+    ball, pin_axis, _, _ = pose.part(212, 6628)
     same(crank-hand, WRIST)
     same(axis, -X)
     same(bore, X)
@@ -68,7 +84,7 @@ def check(library):
         raise ValueError('Regenerate model.ldr')
     p = Pose(path)
     check_base(p, 21)
-    if len(p.groups)!=28 or len(p.rows)!=207 or quantities(p.rows).total()!=137:
+    if len(p.groups)!=28 or len(p.rows)!=212 or quantities(p.rows).total()!=142:
         raise ValueError('Unexpected inventory or stage total')
     faults = list(issues(library, model(library, path)))
     if faults:
@@ -98,7 +114,7 @@ def check(library):
                 problems = list(issues(library,rows))
                 if problems:
                     raise ValueError((wrist,shoulders,problems))
-    print(f'28 stages, 207 placements, 137 pieces, 0 neutral faults. {len(poses)} operating poses passed.')
+    print(f'28 stages, 212 placements, 142 pieces, 0 neutral faults. {len(poses)} operating poses passed.')
 
 
 if __name__ == '__main__':
