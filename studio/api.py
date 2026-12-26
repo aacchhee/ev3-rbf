@@ -135,8 +135,7 @@ def respond(request, brick=None):
                 else:
                     _stream_sound(brick, image)
         return dict(size=len(image), digest=sha256(image).hexdigest(), steps=robot.steps(lang=lang),
-                    mask=robot.motor_mask, tones=tones, running=running,
-                    warnings=[], untilLimits=[])    # always empty, until the editor stops reading them
+                    mask=robot.motor_mask, tones=tones, running=running)
     raise ValueError("Unknown editor action")
 
 

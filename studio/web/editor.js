@@ -136,10 +136,9 @@ function action(fn) {
 }
 let pendingCheck, revision = 0;
 // Advice stands in the same list, after the problems.
-function findings({problems:found,warnings=[],indent}) {
-  const advice = warnings.map(text => ({stage:'advice',advice:text,line:null}));
-  if (indent && !found.some(p => p.line === indent)) advice.unshift({stage:'advice',advice:t('indent'),line:indent});
-  return [...found,...advice];
+function findings({problems:found,indent}) {
+  return indent && !found.some(p => p.line === indent) ?
+    [...found,{stage:'advice',advice:t('indent'),line:indent}] : found;
 }
 // Look for problems before connecting, sending or simulating.
 async function blocked(simulating=false) {
@@ -248,7 +247,7 @@ function fields() {
     $('sensorFields').append(label);
   }
 }
-let lastResult, pollAdvice;
+let lastResult;
 function display(result) {
   lastResult = result;
   const {angles,led,display,seconds} = result;
@@ -296,11 +295,6 @@ function drawScreen(display) {
 function renderEvents(result) {
   const {events,variables,lists,complete}=result;
   $('events').replaceChildren();
-  if (result.warnings?.length) {
-    const tip = document.createElement('div');
-    tip.textContent = pollAdvice[language];
-    $('events').append(tip);
-  }
   for (const [at,what,...data] of events) {
     const row = document.createElement('div'), time = document.createElement('time');
     row.className='event';
@@ -320,7 +314,6 @@ function renderEvents(result) {
 }
 async function start() {
   const initial = await send('init');
-  pollAdvice = initial.pollAdvice;
   for (const [id,name] of Object.entries(Languages.names)) $('language').add(new Option(name,id));
   localize(language);
   let removeZoom;
@@ -480,9 +473,7 @@ async function start() {
   $('compile').onclick = action(async () => {
     if (await blocked()) return;
     const result = await send('compile',active());
-    const summary = t('compiled',{size:result.size});
-    const notices = result.untilLimits.map(row => t('untilNotice',row));
-    status([summary,...result.warnings,...notices].join(' '),false,true);
+    status(t('compiled',{size:result.size}),false,true);
   });
   $('connect').onclick = action(async () => {
     if (!window.mobile && !window.browserStudio) {

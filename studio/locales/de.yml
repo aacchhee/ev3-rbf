@@ -377,8 +377,6 @@ ui:
   langChanged: "Sprache geändert. Der Python-Code bleibt gleich."
   disabledBlock: "Der Arbeitsbereich enthält einen deaktivierten Block. Nichts wurde ausgeführt oder exportiert. Prüfe die grauen Blöcke, bevor du sie entfernst."
   blockComment: "Blockkommentare können nicht exportiert werden. Kopiere deine Notizen, bevor du sie entfernst. Der Arbeitsbereich bleibt unverändert."
-  untilNotice: "Schritt {step} · „Wiederholen bis“ stoppt die Lektion, wenn die Bedingung nach {limit} Durchläufen noch falsch ist."
-  untilFault: "Schleifenlimit erreicht ({limit})"
   upload: "An Roboter senden"
   direct: "Vom PC starten"
   fromTablet: "Vom Tablet starten"
