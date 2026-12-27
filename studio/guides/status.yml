@@ -10,6 +10,10 @@ redrawn:
   colour: green
   text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
   models: []
+lego-pages:
+  colour: green
+  text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
+  models: [rac3r]
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
@@ -53,7 +57,7 @@ picture:
 lego:
   colour: red
   text: ["We redrew LEGO's guide and are still checking our drawings. If a step does not fit, follow LEGO's own guide.", "Vi har tegnet LEGOs veiledning på nytt og kontrollerer fortsatt tegningene. Hvis et trinn ikke passer, følger du LEGOs egen veiledning.", "Мы перерисовали инструкцию LEGO и ещё проверяем рисунки. Если шаг не сходится, собирайте по инструкции LEGO.", "Wir haben die Anleitung von LEGO neu gezeichnet und prüfen die Bilder noch. Wenn ein Schritt nicht passt, folge der Anleitung von LEGO."]
-  models: [rac3r]
+  models: []
 checking:
   colour: red
   text: ["We designed this version and are still checking it. Some steps may not fit.", "Vi har laget denne versjonen og kontrollerer den fortsatt. Noen trinn passer kanskje ikke.", "Эту версию придумали мы и ещё проверяем её. Некоторые шаги могут не сойтись.", "Diese Version haben wir entworfen und prüfen sie noch. Manche Schritte passen vielleicht nicht."]

@@ -49,9 +49,9 @@ async function checkReports(book) {
     for (let i=0;i<model.steps.length;i++) {
       await steps.selectOption(String(i));
       assert.equal(await book.locator('.step:visible span[lang]:visible').textContent(),model.steps[i].text[0].replaceAll('\n',' '));
-      assert.equal(await book.locator('.drawing').count(),(model.steps[i].detail?3:2)-(model.boxed?1:0));
+      assert.equal(await book.locator('.drawing').count(),(model.steps[i].detail?3:2)-(model.boxed || !model.steps[i].parts?1:0));
       if (model.steps[i].detail>1) assert.equal(await book.locator('#drawings .insets img').count(),model.steps[i].detail);
-      assert.equal(await book.locator('.inventory strong').count(),model.boxed ? 0 : model.steps[i].parts.split(' ').length);
+      assert.equal(await book.locator('.inventory strong').count(),model.boxed ? 0 : model.steps[i].parts.split(' ').filter(Boolean).length);
       await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
     }
     assert.deepEqual(await book.locator('#use p').allTextContents(),(model.use||[]).map(text=>text[0]),id);
@@ -82,9 +82,9 @@ async function checkLines(book) {
   await book.locator('[data-id=rac3r]').dispatchEvent('click');
   await book.locator('#stepNumber').selectOption('2');
   const step=book.locator('.step:visible');
-  assert.equal(await step.locator('.numbered .line:visible').count(),10);
-  assert.match(await step.locator('.line:visible').first().innerText(),/^Slide the fork and then the 12T bevel/);
-  assert.deepEqual(await step.locator('span[lang]').evaluateAll(all=>all.map(span=>span.querySelectorAll('.line').length)),[10,10,10,10]);
+  assert.equal(await step.locator('.numbered .line:visible').count(),3);
+  assert.match(await step.locator('.line:visible').first().innerText(),/^Build this part on the table/);
+  assert.deepEqual(await step.locator('span[lang]').evaluateAll(all=>all.map(span=>span.querySelectorAll('.line').length)),[3,3,3,3]);
   await book.locator('#list').click();
 }
 

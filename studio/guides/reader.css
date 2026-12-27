@@ -13,6 +13,8 @@ button,select,a,label{cursor:pointer;touch-action:manipulation}
 button:disabled{opacity:.45}
 button:hover,a:hover{border-color:#6256c7;background:#f8f7ff}
 :focus-visible{outline:3px solid #ed9a30;outline-offset:2px}
+/* The title only takes focus so that a screen reader starts there. */
+#title:focus{outline:none}
 #guideZoom{display:grid;grid-template-columns:1fr 1.55fr 1fr;width:9.9rem;max-width:100%;margin-left:auto}
 #guideZoom button{white-space:nowrap;padding-inline:0;font-weight:600;font-variant-numeric:tabular-nums}
 #guideZoom button+button{margin-left:-1px}
