@@ -37,7 +37,7 @@ own-order:
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]
-  models: [simple-sugo-standard, upright-rover-core, twin-track-sled-core, compact-maze-rover-home, frame-clock-home]
+  models: [simple-sugo-standard, upright-rover-core, twin-track-sled-core, compact-maze-rover-home, frame-clock-home, raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier]
 mistakes:
   colour: red
   text: ["Our check found mistakes in our drawings or texts. Follow the author's own pages until the next version.", "Kontrollen vår fant feil i tegningene eller tekstene våre. Følg forfatterens egne sider til neste versjon.", "При проверке нашлись ошибки в наших рисунках или текстах. До следующей версии собирайте по страницам автора.", "Unsere Kontrolle fand Fehler in unseren Zeichnungen oder Texten. Folge bis zur nächsten Version den Seiten des Autors."]
@@ -65,7 +65,7 @@ checking:
 repaired:
   colour: red
   text: ["We repaired this design after our first check. The second check is still running.", "Vi har rettet denne konstruksjonen etter første kontroll. Den andre kontrollen pågår ennå.", "После первой проверки мы исправили эту конструкцию. Вторая проверка ещё идёт.", "Wir haben diese Konstruktion nach der ersten Kontrolle verbessert. Die zweite Kontrolle läuft noch."]
-  models: [raised-load-cart, passive-scoop, upright-rover, compact-maze-rover, open-frame-drive, three-finger-collector, twin-track-sled, relay-rover, perimeter-chassis, locking-frame-carrier, open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge, open-axle, twin-deck, through-shaft, open-differential, long-frame]
+  models: [open-bed, three-arm, twin-trail, paddle-skiff, curve-gauge, open-axle, twin-deck, through-shaft, open-differential, long-frame]
 repair:
   colour: red
   text: ["Our check found a part of this design that has to change. Wait for the next version before you build it.", "Kontrollen vår fant noe i konstruksjonen som må endres. Vent på neste versjon før du bygger.", "При проверке нашлась деталь конструкции, которую надо изменить. Подождите новую версию, прежде чем собирать.", "Bei der Prüfung fanden wir eine Stelle, die geändert werden muss. Warte mit dem Bauen auf die nächste Version."]

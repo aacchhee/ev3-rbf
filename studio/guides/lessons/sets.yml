@@ -4,7 +4,7 @@ ball-caster-rover: core
 ball-ramp-carrier: two
 bevel-wing-bird: two
 compact-bot: two
-compact-maze-rover: more
+compact-maze-rover: more two
 cor3: core
 curve-gauge: core
 cyberbot: more
@@ -34,7 +34,7 @@ nxtbot: more
 open-axle: two
 open-bed: two
 open-differential: two
-open-frame-drive: two
+open-frame-drive: two core
 open-rocker: core home
 paddle-skiff: core
 passive-scoop: core
