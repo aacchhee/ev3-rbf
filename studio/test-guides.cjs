@@ -387,7 +387,7 @@ module.exports=async book=>{
     const drawn=stepDrawings(id);
     if(drawn){
       // Our order for a model that its author published without steps: a drawing and its parts on every step.
-      const finished=({cyberbot:59,nxtbot:65,'four-wheel-sumo':59,endeavour:55,'compact-bot':57}[id]||drawn)-1;
+      const finished=({cyberbot:59,nxtbot:65,'nxt-camp-bot':30,'four-wheel-sumo':59,endeavour:55,'compact-bot':57}[id]||drawn)-1;
       assert.equal(await steps.locator('option').count(),drawn);
       for(let i=0;i<drawn;i++){
         if(i) await book.locator('#stepNext').click();
