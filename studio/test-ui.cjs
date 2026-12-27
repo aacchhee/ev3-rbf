@@ -279,6 +279,30 @@ let browser, page, file;
   await click('blocks');
   assert.equal(await page.isVisible('#warning'),false);
   assert.equal(await page.isVisible('#problems'),false);
+  // A new language keeps the zoom and shows the start of the program beside the palette.
+  const placed = () => page.evaluate(() => {
+    const [start] = editor.workspace.getTopBlocks(true), box = start.getSvgRoot().querySelector('.blocklyPath').getBoundingClientRect();
+    const canvas = document.getElementById('canvas').getBoundingClientRect();
+    const gap = box.left-document.querySelector('.blocklyToolbox').getBoundingClientRect().right;
+    // One cell of the grid.
+    return {scale:editor.workspace.scale, inside:Math.abs(gap-22*editor.workspace.scale) < 2 &&
+      box.top >= canvas.top && box.right <= canvas.right && box.bottom <= canvas.bottom};
+  });
+  const shift = by => page.evaluate(by => editor.workspace.getTopBlocks(true)[0].moveBy(by,by),by);
+  for (const [scale,away] of [[1.6,0],[.6,0],[1.3,-900],[1,1800]]) {
+    await shift(away);
+    for (const id of ['nb','ru','en','de']) {
+      const inPython = id === 'ru' || id === 'de';
+      await page.evaluate(scale => { editor.workspace.setScale(scale); editor.workspace.scroll(-300,-200); },scale);
+      if (inPython) await click('python');
+      await language(id);
+      if (inPython) await click('blocks');
+      await page.waitForTimeout(150);
+      assert.deepEqual(await placed(),{scale,inside:true},[id,scale,away].join(' '));
+    }
+    await shift(-away);
+  }
+  await page.evaluate(() => { editor.workspace.setScale(.95); editor.home(); });
   // Each program keeps its own contents, name and unsaved mark.
   const tabs = () => page.locator('.tab button:first-child').allTextContents();
   while (await page.locator('.tab').count() > 1) await page.locator('.closeTab').last().click();

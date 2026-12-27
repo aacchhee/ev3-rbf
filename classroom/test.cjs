@@ -111,9 +111,9 @@ async function checkBlockWidths(browser,root) {
     const settled = async () => { await page.waitForTimeout(700); return tight(); };
     await page.click('#tabset-1-1-tab');
     assert.deepEqual(await settled(),[]);
-    // The program stands a little away from the palette, as when the editor opens in view.
+    // The program stands one cell of the grid away from the palette, as when the editor opens in view.
     assert.ok(await app.evaluate(()=>document.querySelector('.blocklyBlockCanvas .blocklyPath').getBoundingClientRect().left-
-      document.querySelector('.blocklyToolbox').getBoundingClientRect().right)>20);
+      document.querySelector('.blocklyToolbox').getBoundingClientRect().right)>19);
     for (const [width,height] of [[1920,1080],[820,1180],[390,844]]) {
       await page.setViewportSize({width,height});
       assert.deepEqual(await settled(),[],String(width));

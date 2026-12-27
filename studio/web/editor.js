@@ -364,6 +364,7 @@ async function start() {
     create();
     editor.restore(snapshot);
     editor.workspace.setScale(zoom);
+    editor.home();
     switchTo(python);
     if (lastResult) display(lastResult);
     else welcome();

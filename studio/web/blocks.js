@@ -53,20 +53,27 @@ function createEditor(blocks, groups) {
   for (const d of definitions) delete B.Blocks[d.type];
   B.defineBlocksWithJsonArray(definitions);
   defineOwnBlocks(blocks);
+  const CELL = 22;
   // A frame that has not been seen yet has no width of its own.
   const small = () => (innerWidth || screen.width) < 710;
   const workspace = B.inject('canvas', {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
     comments:false, disable:false,
     toolbox:{kind:'categoryToolbox', contents:categories},
-    grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
+    grid:{spacing:CELL, length:2, colour:'#c6cede', snap:false},
     zoom:{controls:false, wheel:false, pinch:true, startScale:small() ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
   // A hidden page has no size, and some browsers measure its texts in the wrong font.
   let away = false;
   const seen = () => document.getElementById('canvas').getClientRects().length>0;
-  const home = () => { away = !seen(); workspace.scroll(0,0); };
+  // The start of the program stands one cell of the grid beside the palette, wherever the student has moved it.
+  const home = () => {
+    away = !seen();
+    const [first] = workspace.getTopBlocks(true), {viewHeight} = workspace.getMetrics(), {scale} = workspace;
+    const {x,y} = first?.getRelativeToSurfaceXY() ?? {x:CELL,y:0}, top = y*scale;
+    workspace.scroll((CELL-x)*scale,top >= 0 && top < viewHeight/3 ? 0 : CELL*scale-top);
+  };
   let inputsOf = {};
   const own = installOwnBlocks(workspace,blocks);
   function stack(body) {
@@ -197,6 +204,7 @@ function createEditor(blocks, groups) {
       markLoose(true);
       if (first) workspace.centerOnBlock(first.id);
     },
+    home,
     resize() { B.svgResize(workspace); workspace.resize(); },
     // Measure and draw every block again once the page can be seen.
     away:() => away,
