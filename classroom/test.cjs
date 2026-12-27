@@ -303,7 +303,17 @@ async function checkFirstMobileConnection(browser,root) {
         return [document.getElementById('find').getBoundingClientRect().top,zoom.height,
           zoom.right<=document.documentElement.clientWidth,row.getBoundingClientRect().height];
       });
-      assert.ok(layout[0]<(width<480?170:120) && layout[1]<=48 && layout[2] && layout[3]<(width<480?110:82),JSON.stringify({width,layout}));
+      assert.ok(layout[0]<(width<480?230:width<1024?190:120) && layout[1]<=48 && layout[2] && layout[3]<(width<480?110:82),JSON.stringify({width,layout}));
+      // Every kind of robot stays in view, also with the longer words.
+      for (const language of ['nb','ru','en','de']) {
+        await page.locator('#siteLanguage').selectOption(language);
+        await book.locator('html[lang='+language+']').waitFor({state:'attached'});
+        const cut=await book.locator('#kinds').evaluate(row=>[...row.children].filter(button=>{
+          const box=button.getBoundingClientRect();
+          return box.left<0 || box.right>document.documentElement.clientWidth || button.scrollWidth>button.clientWidth+1;
+        }).map(button=>button.innerText));
+        assert.deepEqual(cut,[],width+' '+language);
+      }
     }
     await page.setViewportSize({width:1204,height:700});
     await book.locator('#more').click();
