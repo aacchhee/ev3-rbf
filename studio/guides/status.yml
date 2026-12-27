@@ -5,7 +5,7 @@
 author:
   colour: green
   text: ["These are the author's own pages, with our short notes.", "Dette er forfatterens egne sider med korte notater fra oss.", "Это страницы самого автора с нашими короткими подсказками.", "Das sind die Seiten des Autors mit kurzen Hinweisen von uns."]
-  models: [cor3, homi3, simple-sugo, quadcopter, porter, nxt-driving-base, sambot]
+  models: [cor3, homi3, simple-sugo, quadcopter, porter]
 redrawn:
   colour: green
   text: ["Our drawings follow the author's guide and 3D model.", "Tegningene våre følger forfatterens veiledning og 3D-modell.", "Наши рисунки повторяют инструкцию и 3D-модель автора.", "Unsere Zeichnungen folgen der Anleitung und dem 3D-Modell des Autors."]
@@ -14,6 +14,10 @@ lego-pages:
   colour: green
   text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
   models: [rac3r, bobb3e, robodoz3r, plott3r]
+author-pages:
+  colour: green
+  text: ["We drew the author's guide again in small steps. A second check found no errors.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию автора маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
+  models: [sambot]
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]
@@ -28,12 +32,20 @@ drawn:
   models: []
 own-fix:
   colour: yellow
-  text: ["These are the author's own pages. One part is a little too short, so we added our own fix. Nobody has tried it yet.", "Dette er forfatterens egne sider. Én del er litt for kort, så vi har lagt til vår egen løsning. Ingen har prøvd den ennå.", "Это страницы самого автора. Одна деталь чуть коротка, поэтому мы добавили своё решение. Его ещё никто не пробовал.", "Das sind die Seiten des Autors. Ein Teil ist etwas zu kurz, deshalb haben wir eine eigene Lösung ergänzt. Noch niemand hat sie ausprobiert."]
+  text: ["We drew the author's guide again in small steps. The arms would be a little too short, so one pin on each side goes into the next hole. Nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. Armene ville blitt litt for korte, så én pinne på hver side går i hullet ved siden av. Ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Руки были бы чуть коротки, поэтому с каждой стороны один штифт стоит в соседнем отверстии. Этого ещё никто не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Die Arme wären etwas zu kurz, darum steckt auf jeder Seite ein Stift im Loch daneben. Das hat noch niemand ausprobiert."]
   models: [seesaw]
+own-option:
+  colour: yellow
+  text: ["We drew the author's guide again in small steps. The last two steps are our own: they show where an EV3 brick goes. We calculated it, nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. De to siste trinnene er våre egne: De viser hvor en EV3-kloss skal sitte. Vi har regnet på det, men ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Последние два шага наши: они показывают, куда ставить блок EV3. Мы это рассчитали, но никто ещё не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Die letzten zwei Schritte sind von uns: Sie zeigen, wo ein EV3-Stein hinkommt. Wir haben es berechnet, ausprobiert hat es noch niemand."]
+  models: [nxt-driving-base]
 own-order:
   colour: yellow
   text: ["These are the author's own pages. In a few steps we put the parts together in another order, because the printed order does not work. Nobody has tried it yet.", "Dette er forfatterens egne sider. I noen få trinn setter vi delene sammen i en annen rekkefølge, for den trykte rekkefølgen går ikke. Ingen har prøvd det ennå.", "Это страницы самого автора. В нескольких шагах мы собираем детали в другом порядке, потому что напечатанный порядок не подходит. Этого ещё никто не пробовал.", "Das sind die Seiten des Autors. In wenigen Schritten setzen wir die Teile in einer anderen Reihenfolge zusammen, weil die gedruckte nicht geht. Noch hat das niemand ausprobiert."]
-  models: [enterprise, discovery, droidbot-jr, im-possible-too]
+  models: [enterprise, discovery]
+redrawn-order:
+  colour: yellow
+  text: ["We drew the author's guide again in small steps. Some steps come in another order, because the printed one is blocked or hard to do. Nobody has tried it yet.", "Vi har tegnet forfatterens veiledning på nytt i små trinn. Noen trinn kommer i en annen rekkefølge, fordi den trykte er sperret eller vanskelig. Ingen har prøvd det ennå.", "Мы перерисовали инструкцию автора маленькими шагами. Некоторые шаги идут в другом порядке, потому что напечатанный порядок не проходит или неудобен. Этого ещё никто не пробовал.", "Wir haben die Anleitung des Autors in kleinen Schritten neu gezeichnet. Einige Schritte kommen in einer anderen Reihenfolge, weil die gedruckte blockiert oder schwierig ist. Noch hat das niemand ausprobiert."]
+  models: [droidbot-jr, im-possible-too]
 design:
   colour: yellow
   text: ["We designed this version. We found no errors, but nobody has built it yet.", "Vi har laget denne versjonen. Vi fant ingen feil, men ingen har bygd den ennå.", "Эту версию придумали мы. Ошибок не нашли, но её ещё никто не собирал.", "Diese Version haben wir entworfen. Wir fanden keine Fehler, aber noch niemand hat sie gebaut."]

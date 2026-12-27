@@ -322,9 +322,14 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 /* In a narrow window the drawing comes first, then the words. */
 html:not(.side) #workshop{display:flex;flex-direction:column}
 html:not(.side) #workshop>*{flex:none;width:100%}
-html:not(.side) #workshop>:is(#guideContent,#frameHint){order:1;margin-top:.8rem}
-html:not(.side) #workshop>.stepBar{order:2}
-html:not(.side) #workshop>#references{order:3}
+/* First the build, then the words, the parts and last the author's page. */
+html:not(.side) #drawings,html:not(.side) #drawings:has(>:nth-child(3)),html:not(.side) #drawings:has(.sheetPreview.drawing){display:contents}
+html:not(.side) #drawings>*{order:4;margin-top:.6rem;flex:none;width:100%}
+html:not(.side) #drawings>.lead{order:1}
+html:not(.side) #workshop>:is(#guideContent,#frameHint){order:2;margin-top:.6rem}
+html:not(.side) #drawings>.drawing:is([data-kind=parts],[data-kind=detail]){order:3}
+html:not(.side) #workshop>.stepBar{order:5}
+html:not(.side) #workshop>#references{order:6}
 html:not(.side) #drawings .drawing[data-kind=parts]{grid-template:auto/auto minmax(0,1fr);align-items:center;padding-block:.3rem}
 html:not(.side) #drawings .drawing[data-kind=parts] b{flex-direction:column;align-items:flex-start}
 html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
@@ -372,9 +377,9 @@ html:not(.side) #drawings .drawing[data-kind=parts] b::after{margin:0}
 
 /* The drawing is what people build from, so it gets every bit of height that the buttons leave. */
 :root{--lead:clamp(15rem,calc(var(--screen) - 27rem),46rem)}
-:root.side{--lead:clamp(11rem,calc(var(--screen) - 14.6rem),80rem)}
+:root.side{--lead:clamp(11rem,calc(var(--screen) - 16.8rem),80rem)}
 /* A row of chapters stands above the drawing in longer guides. */
-.side #detail:has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 16.6rem),80rem)}
+.side #detail:has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 20.6rem),80rem)}
 #drawings .lead .plate{height:var(--lead)}
 #drawings .lead.sheetPreview img{max-height:var(--lead)}
 /* A small drawing grows, but not until it blurs. */
@@ -416,8 +421,8 @@ html:not(.side) #drawings .lead{order:-1}
 .side #detail:not(.stepping):has(#projects[hidden]) #intro h1{font-size:1.25rem}
 .side #detail:not(.stepping):has(#projects[hidden]) #summary{font-size:1rem;margin:0;max-width:none}
 .side #detail:not(.stepping):has(#projects[hidden]) #sure{margin:.2rem 0;padding:0;border:0;background:none}
-.side #detail:not(.stepping){--lead:clamp(11rem,calc(var(--screen) - 17.2rem),80rem)}
-.side #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 19.2rem),80rem)}
+.side #detail:not(.stepping){--lead:clamp(11rem,calc(var(--screen) - 18.2rem),80rem)}
+.side #detail:not(.stepping):has(#chapters:not([hidden]) button){--lead:clamp(11rem,calc(var(--screen) - 24.4rem),80rem)}
 #drawings .lead{position:relative;grid-template-rows:1fr}
 #drawings .lead>b{position:absolute;inset:.35rem .5rem auto;z-index:1}
 .side #drawings>.lead{align-self:start}
