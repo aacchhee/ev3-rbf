@@ -13,7 +13,7 @@ redrawn:
 lego-pages:
   colour: green
   text: ["We redrew LEGO's guide page by page in small steps, and a second check found no errors.", "Vi har tegnet LEGOs veiledning på nytt, side for side i små trinn. En ny kontroll fant ingen feil.", "Мы перерисовали инструкцию LEGO страница за страницей, маленькими шагами. Повторная проверка ошибок не нашла.", "Wir haben die Anleitung von LEGO Seite für Seite in kleinen Schritten neu gezeichnet. Eine zweite Prüfung fand keine Fehler."]
-  models: [rac3r]
+  models: [rac3r, bobb3e, robodoz3r, plott3r]
 built:
   colour: green
   text: ["Somebody has built this model with these steps.", "Noen har bygd denne modellen med disse trinnene.", "Эту модель уже собрали по этим шагам.", "Dieses Modell wurde mit diesen Schritten schon gebaut."]

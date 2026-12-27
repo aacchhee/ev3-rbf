@@ -55,6 +55,7 @@ and the [complete method implementations](behaviors.py).
 | `sambot`, `triple-torque` | `face_nearer(60)`, `at_edge()` | Compare two ranges or check either side of the ring |
 | `rac3r`, `robodoz3r` | `bend(10, 45)`, `blade(20)` | Recenter a linkage or move the blade |
 | `wack3m`, `mr-b3am` | `try_paddle(2)`, `feed_until_mark()` | Check clearance or index until a dark mark |
+| `plott3r` | `pen(180)`, `move_x(20)`, `move_y(20)` | Lift the pen with half a turn, move the carriage or feed the paper |
 | `fll-554`, `fll-354` | `drive_until_intersection()`, `path_clear()` | Check two outside sensors or all three echoes |
 | `fll-1059`, `fll-404` | `move_x(10)`, `bend(10, 45)` | Index a plate or steer and return |
 | `fll-788`, `fll-748` | `scan_strip()`, `count_marks()` | Read a color sequence or count button edges |
@@ -121,7 +122,8 @@ The [catalog tests](tests/test_profiles.py) compare original and reusable
 mission bytes, replay all input and output ports in reverse order, exercise
 the public methods and try invalid bindings. The fixtures cannot establish
 actual wire routing, home positions, clearances, calibration or stopping
-distances. The PLOTT3R pen/X/Y convention uses A/B/C as an exercise layout.
+distances. The PLOTT3R guide wires the carriage (X) to A, the pen lift to B and the
+paper feed (Y) to C.
 Confirm axis assignments before use. See [standard sets](MODELS.md),
 [EV3Lessons](EV3LESSONS.md), [Robotsquare](ROBOTSQUARE.md) and
 [FLLCasts](FLLCASTS.md) for the original assumptions and design credits.

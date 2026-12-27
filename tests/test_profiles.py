@@ -195,6 +195,15 @@ class Mechanics(TestCase):
             else:
                 self.assertEqual([s[4] for s in steps[1:]], [-200, 200])
 
+    def test_plotter_pen_turns_at_most_half_way(self):
+        # The rod under the carriage lifts the pen at 180 degrees. See check_fit.py of the model.
+        cls = robot_for("plott3r")
+        events, _, _ = simulate(snippet(cls, ["r.pen()", "r.pen(-180)", "r.move_x()", "r.move_y(-30)"]))
+        self.assertEqual(moves(events), [(2, 15, 180), (2, -15, 180), (1, 15, 20), (4, -15, 30)])
+        for line in ("r.pen(181)", "r.pen(-181)", "r.pen(0)", "r.move_x(26)", "r.move_y(31)"):
+            with self.subTest(line=line), self.assertRaises(ValueError):
+                snippet(cls, [line])
+
     def test_feedback_with_remapped_sensors_and_tools(self):
         events, status, log = simulate(examples.crossing(), buttons=[2], inputs={
             1: (29, [60, 20]), 3: (29, [60, 20]), 2: (32, [25, 22])})

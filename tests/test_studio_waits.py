@@ -43,9 +43,9 @@ class RoundTiming(TestCase):
             lesson = demo.lesson()
             digest.update(name.encode() + b"\0" + sha256(lesson.compile()).digest())
             warned.extend(name for step in lesson.steps() if "Add a wait" in step)
-        # All 142 images at the reviewed commit 39e9aea, including motor loops. 139 of them are still the same.
-        # DroidBot Jr, I'm Possible Too and NXTBot have new lessons.
-        self.assertEqual(digest.hexdigest(), "d474a0b8480fd18bc0bb88dc002d063ed922e5bf66a84783fdf6be756af8fac6")
+        # All 142 images at the reviewed commit 39e9aea, including motor loops. 136 of them are still the same.
+        # DroidBot Jr, I'm Possible Too and NXTBot have new lessons. MR. B3AM, ROBODOZ3R and WACK3M turn by other angles.
+        self.assertEqual(digest.hexdigest(), "e798bb55fe3b7e15a56d64eb1b51e81aac132ee3536ffab4f08ae09257b89b70")
         # key 4 in dinosaur can just display a prompt. A new key 9 in
         # the remaining three can just change the LED. These really can poll.
         self.assertEqual(warned, ["dinosaur", "droid", "tracker", "web"])

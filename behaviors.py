@@ -268,12 +268,14 @@ class Feeder:
 
 class Plotter:
     @command
-    def pen(self, degrees=10):
-        _axis(self, "A", degrees, 15)
+    def pen(self, degrees=180):
+        # Start with the grey rod at its lowest. By calculation it meets the carriage at about
+        # 85 degrees. Half a turn lifts the pen, the next half turn either way lowers it.
+        _axis(self, "B", degrees, 180)
 
     @command
     def move_x(self, degrees=20):
-        _axis(self, "B", degrees, 25)
+        _axis(self, "A", degrees, 25)
 
     @command
     def move_y(self, degrees=20):
