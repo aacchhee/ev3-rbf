@@ -78,6 +78,12 @@
    "Ekstra: et seiersflagg",
    "Дополнительно: победный флаг",
    "Extra: eine Siegesflagge"
+  ],
+  [
+   "Extra: second support for the motor",
+   "Ekstra: en støtte til for motoren",
+   "Дополнительно: вторая опора мотора",
+   "Extra: zweite Stütze für den Motor"
   ]
  ],
  "steps": [
@@ -403,6 +409,36 @@
    ],
    "parts": "",
    "optional": 2
+  },
+  {
+   "text": [
+    "Optional: a second support for the medium motor. Push a black pin into the free hole at the back of the yellow beam on the side of port A.\nPress the round hole of a black 2-hole beam onto the pin. Its cross-shaped hole points to the motor.",
+    "Valgfritt: en ekstra støtte for den mellomstore motoren. Skyv en svart pinne inn i det ledige hullet bakerst i den gule bjelken på siden ved port A.\nTrykk det runde hullet på en svart bjelke med 2 hull på pinnen. Det kryssformede hullet peker mot motoren.",
+    "По желанию: вторая опора для среднего мотора. Вставьте чёрный штифт в свободное заднее отверстие жёлтой балки со стороны порта A.\nНаденьте на штифт чёрную балку на 2 отверстия круглым отверстием. Крестовое отверстие смотрит на мотор.",
+    "Optional: eine zweite Stütze für den mittleren Motor. Stecke einen schwarzen Stift in das freie hintere Loch des gelben Balkens auf der Seite von Anschluss A.\nDrücke einen schwarzen 2-Loch-Balken mit dem runden Loch auf den Stift. Das Kreuzloch zeigt zum Motor."
+   ],
+   "parts": "2780-0:1 60483-0:1",
+   "optional": 3
+  },
+  {
+   "text": [
+    "The EV3 is left out of this drawing. Push a black pin into the medium motor, in the round hole under it that is nearest the long beam.\nPress the round hole of a grey cross block onto the pin. Its cross-shaped hole sits right above the one in the black beam.",
+    "EV3-en er utelatt på denne tegningen. Skyv en svart pinne inn i den mellomstore motoren, i det runde hullet på undersiden som er nærmest den lange bjelken.\nTrykk det runde hullet på en grå kryssblokk på pinnen. Det kryssformede hullet sitter rett over det i den svarte bjelken.",
+    "EV3 на этом рисунке не показан. Вставьте чёрный штифт в средний мотор, в нижнее круглое отверстие, ближайшее к длинной балке.\nНаденьте на штифт серый крестовой блок круглым отверстием. Его крестовое отверстие окажется прямо над отверстием чёрной балки.",
+    "Der EV3 ist in dieser Zeichnung weggelassen. Stecke einen schwarzen Stift in den mittleren Motor, in das runde Loch an der Unterseite, das dem langen Balken am nächsten ist.\nDrücke einen grauen Kreuzblock mit dem runden Loch auf den Stift. Sein Kreuzloch sitzt genau über dem des schwarzen Balkens."
+   ],
+   "parts": "2780-0:1 6536-71:1",
+   "optional": 3
+  },
+  {
+   "text": [
+    "Push an axle of length 3 from above through the grey block and into the black beam.\nThe cables must not touch the ball or press on the new parts.",
+    "Skyv en aksel med lengde 3 ovenfra gjennom den grå blokken og inn i den svarte bjelken.\nKablene skal ikke berøre kulen eller presse mot de nye delene.",
+    "Вставьте сверху ось длиной 3 через серый блок в чёрную балку.\nКабели не должны касаться шарика и давить на новые детали.",
+    "Schiebe eine Achse der Länge 3 von oben durch den grauen Block in den schwarzen Balken.\nDie Kabel dürfen die Kugel nicht berühren und nicht auf die neuen Teile drücken."
+   ],
+   "parts": "4519-71:1",
+   "optional": 3
   }
  ]
 }
