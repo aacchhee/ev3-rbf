@@ -509,10 +509,10 @@ function showCourse() {
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
       const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector('span:not([hidden])').textContent);
       view.className='plate';
-      // An empty hint: nothing is fitted here. The robot is only looked at, or a cable is led.
+      // The hint says from which side the robot is seen and what the full colours mean. Empty: a cable is led on a loose part.
       const hint=step.dataset.hint ?? 'added';
       el('frameHint').hidden=!hint;
-      if (hint) el('frameHint').textContent=t(hint);
+      if (hint) el('frameHint').textContent=hint.split(' ').map(t).join(' ');
       el('drawings').append(drawing(view,'build',index+1));
     } else if (pieces[section]) {
       el('seePage').textContent=t('fullPage')+' '+page;

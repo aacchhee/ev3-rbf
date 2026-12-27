@@ -566,7 +566,7 @@ robots:
     summary: ["A witch on tracks can glide and twirl under remote control.","En heks på belter kan gli og snurre med fjernstyring.","Ведьма на гусеницах ездит и кружится по командам с пульта.","Eine ferngesteuerte Hexe auf Ketten gleitet und wirbelt herum."]
     projects: ["ir","spin","dance"]
   - models: ["seesaw"]
-    summary: ["Two motorised riders take turns rocking a seesaw.","To motoriserte figurer veksler på å vippe en dumphuske.","Две фигурки с моторами по очереди раскачивают качели.","Zwei motorisierte Figuren bewegen abwechselnd eine Wippe."]
+    summary: ["Two motorised riders take turns rocking a seesaw.","To motoriserte figurer vipper opp og ned etter tur.","Две фигурки с моторами по очереди раскачивают качели.","Zwei motorisierte Figuren bewegen abwechselnd eine Wippe."]
     projects: ["cycle","swing","story"]
   - models: ["porter"]
     summary: ["A leg crank moves this walking porter while a second motor steers.","En sveiv driver beina til bæreren mens en annen motor styrer.","Кривошип двигает ноги носильщика, а второй мотор задаёт направление.","Eine Kurbel bewegt die Beine des Trägers. Ein zweiter Motor lenkt."]

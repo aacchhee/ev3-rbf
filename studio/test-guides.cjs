@@ -256,22 +256,34 @@ module.exports=async book=>{
   }
   // An author's guide shows every building page as a step, once and in building order.
   for (const [id,pages,from,skipped] of [['homi3',64,2,[]],['quadcopter',43,2,[43]],['cor3',50,3,[37,42,48,50]],['simple-sugo',12,2,[12]],
-    ['droidbot-2',138,2,[]],['driving-bas3',132,2,[]],['nxt-rov3r',109,2,[]],['roost3r',187,2,[]],['east3r-bunny',132,2,[]],['wytch3',97,2,[]],
-    ['droidbot-jr',62,3,[]],['sambot',50,2,[]],['im-possible-too',59,2,[]],['seesaw',16,2,[]],['nxt-driving-base',24,1,[]]]) {
+    ['droidbot-2',138,2,[]],['driving-bas3',132,2,[]],['nxt-rov3r',109,2,[]],['roost3r',187,2,[]],['east3r-bunny',132,2,[]],['wytch3',97,2,[]]]) {
     const shown=await book.locator('#guide-'+id+' .step:not([data-page="0"])').evaluateAll(rows=>rows.map(row=>Number(row.dataset.page)));
+    assert.deepEqual(shown,Array.from({length:pages-from+1},(_,i)=>i+from).filter(page=>!skipped.includes(page)),id);
+  }
+  // Guides drawn again in small steps: every step has our own drawing, and every building page of the author stands beside at least one of them.
+  // The skipped DroidBot Jr pages show one loose part, or a turn that the step before already shows.
+  for (const [id,count,pages,from,skipped,plain=0] of [['droidbot-jr',66,62,3,[3,19,23,29,36,37,39,42,45,56,60]],['sambot',67,50,2,[]],
+    ['im-possible-too',85,59,2,[]],['seesaw',43,16,2,[],1],['nxt-driving-base',35,24,1,[]]]) {
+    const rows=await book.locator('#guide-'+id+' .step').evaluateAll(rows=>rows.map(row=>[row.dataset.step,row.dataset.plate||'',Number(row.dataset.page)]));
+    assert.equal(rows.length,count,id);
+    const drawn=rows.filter(([n,plate])=>new RegExp(id+'-step-0*'+n+'\\b').test(plate)).length;
+    assert.equal(drawn,count-plain,id);
+    const shown=[...new Set(rows.map(row=>row[2]))].filter(Boolean).sort((a,b)=>a-b);
     assert.deepEqual(shown,Array.from({length:pages-from+1},(_,i)=>i+from).filter(page=>!skipped.includes(page)),id);
   }
   await book.locator('[data-id=droidbot-jr]').dispatchEvent('click');
   await checkCredit();
   assert.equal(await book.locator('#plateSource').isVisible(),false);
-  assert.equal(await book.locator('#stepNumber option').count(),64);
-  await book.locator('#stepNumber').selectOption('21');
+  assert.equal(await book.locator('#stepNumber option').count(),66);
+  await book.locator('#stepNumber').selectOption('19');
   assert.match(await book.locator('.step:visible').innerText(),/hollow end/);
+  // The grey line beside our drawing says from which side the robot is seen.
+  assert.match(await book.locator('#frameHint').innerText(),/^Seen from the front\. The robot's left side is on the right in the picture\.$/);
   // Our drawing stands beside the author's page, never instead of it.
   await book.locator('#stepNumber').selectOption('25');
   assert.equal(await book.locator('#drawings .sheetPreview').count(),1);
   const droidbotPlate=book.locator('#drawings .plate');
-  assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-reference-05\.png$/);
+  assert.match(await droidbotPlate.getAttribute('src'),/droidbot-jr-step-26\.png$/);
   await droidbotPlate.evaluate(img=>img.decode());
   await book.locator('#list').click();
   await book.locator('[data-id=robot-arm]').dispatchEvent('click');
