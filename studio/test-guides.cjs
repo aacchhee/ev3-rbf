@@ -52,6 +52,9 @@ async function checkReports(book) {
       assert.equal(await book.locator('.drawing').count(),(model.steps[i].detail?3:2)-(model.boxed || !model.steps[i].parts?1:0));
       if (model.steps[i].detail>1) assert.equal(await book.locator('#drawings .insets img').count(),model.steps[i].detail);
       assert.equal(await book.locator('.inventory strong').count(),model.boxed ? 0 : model.steps[i].parts.split(' ').filter(Boolean).length);
+      // Longer beams and axles show their length.
+      assert.deepEqual(await book.locator('.inventory .length').allTextContents(),model.boxed ? [] :
+        model.steps[i].parts.split(' ').map(part=>require('./guides/lengths.json')[part.split('-')[0]]).filter(Boolean));
       await book.locator('#drawings').evaluate(area=>Promise.all([...area.querySelectorAll('img')].map(img=>img.decode())));
     }
     assert.deepEqual(await book.locator('#use p').allTextContents(),(model.use||[]).map(text=>text[0]),id);

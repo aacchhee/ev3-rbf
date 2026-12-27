@@ -182,12 +182,14 @@ module.exports = function stage(dist) {
     const drawings=Object.values(crops[id]||{}).reduce((n,page)=>n+page.boxes.length-1,0);
     levels[id]=require('./levels.cjs')({id,own:own[id],pieces:pieces[id],steps,pages:steps+drawings});
   }
+  // Beams and axles that show their length in the parts box (lengths.py).
+  const lengths=Object.fromEntries(Object.entries(require('./lengths.json')).filter(([,size])=>size));
   // A report names the text it is about, so an old one is easy to recognise.
   const editions=Object.fromEntries(illustrated.map(id=>[id,createHash('sha256')
     .update(html.slice(html.indexOf('<div id="guide-'+id+'"')).split('<div id="guide-')[1]).digest('hex').slice(0,7)]));
-  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels}).replaceAll('<','\\u003c');
+  const data = JSON.stringify({items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}).replaceAll('<','\\u003c');
   const shell = get('reader.html').replace('<!--QUARTO-->',()=>parts[2])
-    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels}='+data+';')
+    .replace('/*DATA*/',()=>'const {items,labels,introductions,needs,sets,variants,activities,sources,supplements,pieces,details,models,related,pageViews,sequences,trays,covers,crops,status,reasons,editions,kinds,kindOf,levels,lengths}='+data+';')
     .replace('/*JS*/',()=>get('reader.js'));
   const page = parts[1]+'<style>'+get('reader.css')+'</style></head><body>'+shell+'</body></html>';
   fs.writeFileSync(dist+'/build.html',page);

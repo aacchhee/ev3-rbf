@@ -26,6 +26,7 @@ enterprise-dual: [Enterprise dual, Enterprise med to fargesensorer, Enterprise �
 discovery-range: [Discovery range, Discovery med avstandssensor, Discovery с датчиком расстояния, Discovery mit Abstandssensor]
 discovery-dual: [Discovery dual, Discovery med to fargesensorer, Discovery с двумя датчиками цвета, Discovery mit zwei Farbsensoren]
 wiringAdvice: ["The drawing shows cable ends. Use the port map below for the lesson.", "Tegningen viser kabelpluggene. Følg portoversikten nedenfor når du bruker programmet.", "На рисунке показаны штекеры. Для урока подключите кабели по схеме портов ниже.", "Die Zeichnung zeigt die Kabelstecker. Verwende für das Programm die Anschlussübersicht unten."]
+length: [Length, Lengde, Длина, Länge]
 plug: [Cable end, Kabelplugg, Штекер, Kabelstecker]
 summaryView: [View this stage, Vis hele byggetrinnet, Весь этап, Bauabschnitt ansehen]
 stepBack: [Back, Tilbake, Назад, Zurück]

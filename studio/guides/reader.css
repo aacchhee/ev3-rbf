@@ -221,6 +221,7 @@ h2{font-size:1.2rem;margin:0}
 .inventory img,.insets img,.plate,.sheetPreview img{display:block;width:100%;object-fit:contain;margin:auto}
 .inventory img{height:5.6rem;margin-bottom:.25rem}
 .inventory small{font-variant-numeric:tabular-nums;color:#435b79}
+.inventory .length{display:inline-block;min-width:1.6em;padding:0 .2em;border:2px solid #17202c;background:#fff;color:#0059b8;font-weight:700;line-height:1.35;text-align:center;vertical-align:baseline}
 .inventory>span,.insets>span{min-width:0}
 .insets>span{position:relative}
 .insets strong{position:absolute;left:0;top:0;background:#eef2fb;padding:.1rem .35rem;border-radius:.4rem}

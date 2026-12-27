@@ -108,6 +108,8 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       html.push('</div>');
     }
   }
+  for (const file of fs.readdirSync('guides/own/parts'))
+    assert.ok(file.split('-')[0].replace('.webp','') in require('./lengths.json'),'Run lengths.py: '+file);
   // Our own drawings: one picture, a parts tray and any close-ups for every step.
   const closeUps=(n,count=0)=>Array.from({length:Number(count)},(_,i)=>n+'-d'+(i ? i+1 : '')+'.webp');
   for (const [id,{credit,license,designer,boxed,extra,steps}] of Object.entries(own)) {

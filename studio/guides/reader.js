@@ -125,6 +125,13 @@ function partTray(inventory,folder='cad',type='.png') {
     const part=id.startsWith('933c01_')?t('plug'):{55804:'20 cm',11145:'25 cm',11146:'35 cm',11147:'50 cm'}[number]||number;
     const item=node('span','');
     item.append(art('illustrations/'+folder+'/'+id+type),node('strong',count+'× '),node('small',part));
+    // As in LEGO's parts overview: how long a beam or axle is stands in a small square.
+    if (lengths[number]) {
+      const size=node('span',lengths[number]);
+      size.className='length';
+      size.title=t('length');
+      item.append(' ',size);
+    }
     list.append(item);
   }
   return list;
