@@ -346,7 +346,9 @@ async function start() {
   new ResizeObserver(([{contentRect}]) => {
     if (!contentRect.width) { unseen = true; return; }
     if (!python) editor.resize();
-    if (unseen) { unseen = false; editor.redraw(); }
+    // The observer is silent while the whole page is hidden, so ask the editor too.
+    if (unseen || editor.away()) editor.redraw();
+    unseen = false;
   }).observe($('canvas'));
   document.fonts?.ready.then(() => editor.redraw());
   const changeLanguage=action(async () => {

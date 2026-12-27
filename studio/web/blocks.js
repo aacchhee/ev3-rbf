@@ -197,7 +197,10 @@ function createEditor(blocks, groups) {
     },
     resize() { B.svgResize(workspace); workspace.resize(); },
     // Measure and draw every block again once the page can be seen.
+    away:() => away,
     redraw() {
+      if (!seen()) return;
+      this.resize();
       workspace.refreshTheme();
       for (const block of workspace.getAllBlocks(false)) for (const field of block.getFields()) field.forceRerender();
       if (away) home();
