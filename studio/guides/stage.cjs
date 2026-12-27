@@ -119,6 +119,8 @@ module.exports = function stage(dist) {
     }
   }
   assert.deepEqual(Object.keys(introductions).sort(),inventory.map(i=>i.id).sort());
+  // A version of a robot can add projects of its own.
+  for (const {variantOf,projects} of Object.values(own)) if (variantOf && projects) projects.forEach(key=>used.add(key));
   assert.deepEqual([...used].sort(),Object.keys(activities).sort());
   for (const [key,[author,url]] of Object.entries(sources)) {
     assert.ok(used.has(key) && author && new URL(url).protocol==='https:',key);
@@ -128,7 +130,7 @@ module.exports = function stage(dist) {
     if (designer) continue;
     if (variantOf) {
       assert.ok(use.every(translated),id);
-      introductions[id]={projects:introductions[variantOf].projects,use};
+      introductions[id]={projects:[...introductions[variantOf].projects,...projects||[]],use};
       continue;
     }
     assert.ok(translated(summary) && use.every(translated) && projects.every(key=>Object.hasOwn(activities,key)),id);

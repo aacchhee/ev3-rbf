@@ -3,7 +3,7 @@
     python studio/guides/lengths.py LDRAW.zip
 
 Run it after a new part picture is added. The lengths come from the LDraw part
-descriptions: straight beams from 5 holes, axles from 4 studs, as in LEGO's parts
+descriptions: straight beams from 5 holes, axles from 3 studs, as in LEGO's parts
 overview. A part without a length is listed as null, so the build notices a part
 that nobody has looked up.
 """
@@ -18,9 +18,9 @@ HERE = Path(__file__).parent
 
 def length(description):
     """The number LEGO prints beside a longer straight beam or axle, otherwise None."""
-    if found := re.match(r'Technic (Beam|Axle) +([\d.]+)(?: +x +0?\.5)?(?= +[^\s\dx]|$)', description):
+    if found := re.match(r'Technic (Beam|Axle) +([\d.]+)(?= +[^\s\dx]|$)', description):
         size = float(found[2])
-        if size >= (5 if found[1] == 'Beam' else 4):
+        if size >= (5 if found[1] == 'Beam' else 3):
             return f'{size:g}'.replace('.5', '½')
 
 

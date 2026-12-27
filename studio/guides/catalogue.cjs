@@ -110,6 +110,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
   }
   for (const file of fs.readdirSync('guides/own/parts'))
     assert.ok(file.split('-')[0].replace('.webp','') in require('./lengths.json'),'Run lengths.py: '+file);
+  // Optional steps come last: 1, 2 … choose their heading in `extra`.
   // Our own drawings: one picture, a parts tray and any close-ups for every step.
   const closeUps=(n,count=0)=>Array.from({length:Number(count)},(_,i)=>n+'-d'+(i ? i+1 : '')+'.webp');
   for (const [id,{credit,license,designer,boxed,extra,steps}] of Object.entries(own)) {
@@ -131,7 +132,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       return [boxed ? '' : parts,Number(detail||0)];
     })};
     html.push('<div id="guide-'+id+'" class="course" hidden><div class="chapter"><h2>'+translations(['Build','Bygg','Сборка','Bauen'])+'</h2>',
-      ...steps.map(({text,optional},i)=>(optional && !steps[i-1].optional ? '</div><div class="chapter"><h2>'+translations(extra)+'</h2>' : '')+'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');
+      ...steps.map(({text,optional},i)=>(optional && steps[i-1].optional!==optional ? '</div><div class="chapter"><h2>'+translations(extra[optional-1])+'</h2>' : '')+'<p><span class="step" data-step="'+(i+1)+'" data-page="0">'+translations(text)+'</span></p>'),'</div></div>');
   }
   fs.cpSync('guides/own/parts',art+'/own/parts',{recursive:true});
   fs.mkdirSync(dir,{recursive:true});

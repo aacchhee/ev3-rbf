@@ -768,7 +768,7 @@ function showVersions() {
   }));
 }
 function introduction(id) {
-  const {summary,projects}=introductions[id], use=(introductions[guide] || introductions[id]).use || [];
+  const {summary}=introductions[id], {projects,use=[]}=introductions[guide] || introductions[id];
   el('summary').textContent=summary[locale];
   el('buildTab').textContent=t('buildTab');
   el('ideasTab').textContent=t('ideasTab');
