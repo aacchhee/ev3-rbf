@@ -4,6 +4,14 @@ engine: markdown
 include-in-header:
   text: |
     <link rel="icon" href="data:,">
+    <script>
+      // Keep bookmarked lessons, guide links and the offline classroom available.
+      if (location.origin === 'https://aacchhee.github.io' &&
+          (location.pathname === '/ev3-rbf/' || location.pathname === '/ev3-rbf/index.html') &&
+          !location.search && !location.hash && window.top === window && navigator.onLine) {
+        location.replace('/brickstudio/');
+      }
+    </script>
 ---
 
 ::: {.panel-tabset}
