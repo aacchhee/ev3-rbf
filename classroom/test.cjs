@@ -87,6 +87,9 @@ async function checkBlockWidths(browser,root) {
       Object.defineProperty(CanvasRenderingContext2D.prototype,'font',{get,set(value) {
         set.call(this,document.documentElement.getClientRects().length ? value : '10px sans-serif');
       }});
+      // A frame that starts hidden reports no width.
+      const width = Object.getOwnPropertyDescriptor(window,'innerWidth').get;
+      Object.defineProperty(window,'innerWidth',{get:()=>document.documentElement?.getClientRects().length ? width.call(window) : 0});
     });
     await page.goto(root+'?view=guides');
     // The first visit loads the page a second time.

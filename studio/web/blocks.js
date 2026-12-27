@@ -53,12 +53,14 @@ function createEditor(blocks, groups) {
   for (const d of definitions) delete B.Blocks[d.type];
   B.defineBlocksWithJsonArray(definitions);
   defineOwnBlocks(blocks);
+  // A frame that has not been seen yet has no width of its own.
+  const small = () => (innerWidth || screen.width) < 710;
   const workspace = B.inject('canvas', {
     renderer:'zelos', media:'media/', sounds:false, trashcan:true,
     comments:false, disable:false,
     toolbox:{kind:'categoryToolbox', contents:categories},
     grid:{spacing:22, length:2, colour:'#c6cede', snap:false},
-    zoom:{controls:false, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
+    zoom:{controls:false, wheel:false, pinch:true, startScale:small() ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
   // A hidden page has no size, and some browsers measure its texts in the wrong font.
@@ -208,7 +210,7 @@ function createEditor(blocks, groups) {
     snapshot:() => B.serialization.workspaces.save(workspace),
     load(program, keep=[]) {
       inputsOf = Object.fromEntries(program.filter(b => b.op === 'define').map(b => [b.args[0],names(b.args[1])]));
-      const saved = program.map((b,i) => ({...encode(b), x:innerWidth < 710 ? 15 : 55, y:70+i*40}));
+      const saved = program.map((b,i) => ({...encode(b), x:small() ? 15 : 55, y:70+i*40}));
       restore({blocks:{languageVersion:0,blocks:saved}});
       let y = 65;
       for (const b of workspace.getTopBlocks(true)) {
@@ -218,7 +220,7 @@ function createEditor(blocks, groups) {
       for (const state of keep) {
         const b = B.serialization.blocks.append(state,workspace);
         const at = b.getRelativeToSurfaceXY();
-        b.moveBy((innerWidth < 710 ? 15 : 55)-at.x, y-at.y);
+        b.moveBy((small() ? 15 : 55)-at.x, y-at.y);
         y += b.getHeightWidth().height+40;
       }
       home();
