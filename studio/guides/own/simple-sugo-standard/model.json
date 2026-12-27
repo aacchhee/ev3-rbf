@@ -46,10 +46,10 @@
    "Der mittlere Motor hinten ist auch ein Gegengewicht. Ohne ihn neigt sich der Roboter nach vorn."
   ],
   [
-   "With a second colour sensor from another set you can watch both edges, as the author's robot does. It is an extra, steps 28 to 30.",
-   "Med en ekstra fargesensor fra et annet sett kan du følge med på begge kantene, slik forfatterens robot gjør. Den er valgfri, trinn 28 til 30.",
-   "Со вторым датчиком цвета из другого набора можно следить за обоими краями, как робот автора. Это дополнение, шаги 28–30.",
-   "Mit einem zweiten Farbsensor aus einem anderen Set kannst du beide Ränder überwachen, wie der Roboter des Autors. Das ist ein Zusatz, Schritte 28 bis 30."
+   "With a second colour sensor from another set you can watch both edges, as the author's robot does. It is an extra, steps 31 to 33.",
+   "Med en ekstra fargesensor fra et annet sett kan du følge med på begge kantene, slik forfatterens robot gjør. Den er valgfri, trinn 31 til 33.",
+   "Со вторым датчиком цвета из другого набора можно следить за обоими краями, как робот автора. Это дополнение, шаги 31–33.",
+   "Mit einem zweiten Farbsensor aus einem anderen Set kannst du beide Ränder überwachen, wie der Roboter des Autors. Das ist ein Zusatz, Schritte 31 bis 33."
   ],
   [
    "The flag motor is on port D. Start with the flag lowered behind the robot. Before the first test, lift it halfway up by hand, then try a slow 20° turn to see which direction lifts it. Do not swing it more than 30° forwards past upright.",
@@ -323,6 +323,33 @@
   },
   {
    "text": [
+    "Give the medium motor a second support. Push a black pin into the free hole at the back of the yellow beam on the side of port A.\nPress the round hole of a black 2-hole beam onto the pin. Its cross-shaped hole points to the motor.",
+    "Gi den mellomstore motoren en ekstra støtte. Skyv en svart pinne inn i det ledige hullet bakerst i den gule bjelken på siden ved port A.\nTrykk det runde hullet på en svart bjelke med 2 hull på pinnen. Det kryssformede hullet peker mot motoren.",
+    "Сделайте вторую опору для среднего мотора. Вставьте чёрный штифт в свободное заднее отверстие жёлтой балки со стороны порта A.\nНаденьте на штифт чёрную балку на 2 отверстия круглым отверстием. Крестовое отверстие смотрит на мотор.",
+    "Gib dem mittleren Motor eine zweite Stütze. Stecke einen schwarzen Stift in das freie hintere Loch des gelben Balkens auf der Seite von Anschluss A.\nDrücke einen schwarzen 2-Loch-Balken mit dem runden Loch auf den Stift. Das Kreuzloch zeigt zum Motor."
+   ],
+   "parts": "2780-0:1 60483-0:1"
+  },
+  {
+   "text": [
+    "The EV3 is left out of this drawing. Push a black pin into the medium motor, in the round hole under it that is furthest from the long beam.\nPress the round hole of a grey cross block onto the pin. Its cross-shaped hole sits right above the one in the black beam.",
+    "EV3-en er utelatt på denne tegningen. Skyv en svart pinne inn i den mellomstore motoren, i det runde hullet på undersiden som er lengst fra den lange bjelken.\nTrykk det runde hullet på en grå kryssblokk på pinnen. Det kryssformede hullet sitter rett over det i den svarte bjelken.",
+    "EV3 на этом рисунке не показан. Вставьте чёрный штифт в средний мотор, в нижнее круглое отверстие, самое дальнее от длинной балки.\nНаденьте на штифт серый крестовой блок круглым отверстием. Его крестовое отверстие окажется прямо над отверстием чёрной балки.",
+    "Der EV3 ist in dieser Zeichnung weggelassen. Stecke einen schwarzen Stift in den mittleren Motor, in das runde Loch an der Unterseite, das am weitesten vom langen Balken entfernt ist.\nDrücke einen grauen Kreuzblock mit dem runden Loch auf den Stift. Sein Kreuzloch sitzt genau über dem des schwarzen Balkens."
+   ],
+   "parts": "2780-0:1 6536-71:1"
+  },
+  {
+   "text": [
+    "Push an axle of length 3 from above through the grey block and into the black beam.\nThe cables must not touch the ball or press on the new parts.",
+    "Skyv en aksel med lengde 3 ovenfra gjennom den grå blokken og inn i den svarte bjelken.\nKablene skal ikke berøre kulen eller presse mot de nye delene.",
+    "Вставьте сверху ось длиной 3 через серый блок в чёрную балку.\nКабели не должны касаться шарика и давить на новые детали.",
+    "Schiebe eine Achse der Länge 3 von oben durch den grauen Block in den schwarzen Balken.\nDie Kabel dürfen die Kugel nicht berühren und nicht auf die neuen Teile drücken."
+   ],
+   "parts": "4519-71:1"
+  },
+  {
+   "text": [
     "Connect the sensors with 25 cm cables. The colour sensor goes to port 3 and the distance sensor to port 4. The socket of the distance sensor is on its back.\nKeep the cables away from the wheels and the lenses.\nCheck that the steel ball still rests on the table.",
     "Koble til sensorene med kabler på 25 cm. Fargesensoren skal til port 3 og avstandssensoren til port 4. Kontakten på avstandssensoren er på baksiden.\nHold kablene unna hjulene og linsene.\nSjekk at stålkulen fortsatt hviler på bordet.",
     "Подключите датчики кабелями длиной 25 см. Датчик цвета — к порту 3, датчик расстояния — к порту 4. Разъём датчика расстояния находится сзади.\nКабели не должны касаться колёс и закрывать датчики.\nПроверьте, что стальной шарик по-прежнему стоит на столе.",
@@ -338,7 +365,7 @@
     "Optional, nur wenn du einen zweiten Farbsensor aus einem anderen Set hast.\nBefestige auf der Seite von Anschluss 1 einen roten L-Balken am weißen Balken, wie in Schritt 17."
    ],
    "parts": "6558-1:1 2780-0:1 32140-4:1",
-   "optional": 1
+   "optional": 2
   },
   {
    "text": [
@@ -348,7 +375,7 @@
     "Stecke den schwarzen Stift und die kurze rote Achse hinein und drücke dann den Sensor an, wie in Schritt 18."
    ],
    "parts": "2780-0:1 32062-4:1 95650-15:1",
-   "optional": 1
+   "optional": 2
   },
   {
    "text": [
@@ -358,7 +385,7 @@
     "Schließe den zweiten Sensor mit einem 25-cm-Kabel an Anschluss 1 an.\nPrüfe, ob die Stahlkugel noch auf dem Tisch steht."
    ],
    "parts": "",
-   "optional": 1
+   "optional": 2
   },
   {
    "text": [
@@ -388,7 +415,7 @@
     "Schiebe die Achse der Länge 5 durch das freie Loch des langen Balkens bis zum Anschlag in die rote Nabe des mittleren Motors.\nSchiebe den schwarzen 2-Loch-Balken mit dem Kreuzloch auf die Achse.\nStecke einen schwarzen Stift in sein rundes Loch. Zeigt dieses Loch nicht nach oben, drehe die Achse von Hand."
    ],
    "parts": "32073-71:1 60483-0:1 2780-0:1",
-   "optional": 2
+   "optional": 3
   },
   {
    "text": [
@@ -398,7 +425,7 @@
     "Schiebe die Flagge mit den beiden untersten Löchern des weißen Balkens auf die Achse und den schwarzen Stift. Die farbigen Balken zeigen nach außen und nach hinten.\nSchiebe eine graue Buchse auf das Achsende."
    ],
    "parts": "3713-71:1",
-   "optional": 2
+   "optional": 3
   },
   {
    "text": [
@@ -408,36 +435,6 @@
     "Schließe den mittleren Motor mit einem 25-cm-Kabel an Anschluss D an.\nDrehe die Flagge langsam von Hand hinter dem Roboter nach unten und wieder nach oben. Sie darf nichts berühren."
    ],
    "parts": "",
-   "optional": 2
-  },
-  {
-   "text": [
-    "Optional: a second support for the medium motor. Push a black pin into the free hole at the back of the yellow beam on the side of port A.\nPress the round hole of a black 2-hole beam onto the pin. Its cross-shaped hole points to the motor.",
-    "Valgfritt: en ekstra støtte for den mellomstore motoren. Skyv en svart pinne inn i det ledige hullet bakerst i den gule bjelken på siden ved port A.\nTrykk det runde hullet på en svart bjelke med 2 hull på pinnen. Det kryssformede hullet peker mot motoren.",
-    "По желанию: вторая опора для среднего мотора. Вставьте чёрный штифт в свободное заднее отверстие жёлтой балки со стороны порта A.\nНаденьте на штифт чёрную балку на 2 отверстия круглым отверстием. Крестовое отверстие смотрит на мотор.",
-    "Optional: eine zweite Stütze für den mittleren Motor. Stecke einen schwarzen Stift in das freie hintere Loch des gelben Balkens auf der Seite von Anschluss A.\nDrücke einen schwarzen 2-Loch-Balken mit dem runden Loch auf den Stift. Das Kreuzloch zeigt zum Motor."
-   ],
-   "parts": "2780-0:1 60483-0:1",
-   "optional": 3
-  },
-  {
-   "text": [
-    "The EV3 is left out of this drawing. Push a black pin into the medium motor, in the round hole under it that is nearest the long beam.\nPress the round hole of a grey cross block onto the pin. Its cross-shaped hole sits right above the one in the black beam.",
-    "EV3-en er utelatt på denne tegningen. Skyv en svart pinne inn i den mellomstore motoren, i det runde hullet på undersiden som er nærmest den lange bjelken.\nTrykk det runde hullet på en grå kryssblokk på pinnen. Det kryssformede hullet sitter rett over det i den svarte bjelken.",
-    "EV3 на этом рисунке не показан. Вставьте чёрный штифт в средний мотор, в нижнее круглое отверстие, ближайшее к длинной балке.\nНаденьте на штифт серый крестовой блок круглым отверстием. Его крестовое отверстие окажется прямо над отверстием чёрной балки.",
-    "Der EV3 ist in dieser Zeichnung weggelassen. Stecke einen schwarzen Stift in den mittleren Motor, in das runde Loch an der Unterseite, das dem langen Balken am nächsten ist.\nDrücke einen grauen Kreuzblock mit dem runden Loch auf den Stift. Sein Kreuzloch sitzt genau über dem des schwarzen Balkens."
-   ],
-   "parts": "2780-0:1 6536-71:1",
-   "optional": 3
-  },
-  {
-   "text": [
-    "Push an axle of length 3 from above through the grey block and into the black beam.\nThe cables must not touch the ball or press on the new parts.",
-    "Skyv en aksel med lengde 3 ovenfra gjennom den grå blokken og inn i den svarte bjelken.\nKablene skal ikke berøre kulen eller presse mot de nye delene.",
-    "Вставьте сверху ось длиной 3 через серый блок в чёрную балку.\nКабели не должны касаться шарика и давить на новые детали.",
-    "Schiebe eine Achse der Länge 3 von oben durch den grauen Block in den schwarzen Balken.\nDie Kabel dürfen die Kugel nicht berühren und nicht auf die neuen Teile drücken."
-   ],
-   "parts": "4519-71:1",
    "optional": 3
   }
  ]
