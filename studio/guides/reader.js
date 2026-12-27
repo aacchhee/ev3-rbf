@@ -87,6 +87,7 @@ const pagesFor = key=>sheets.get(key) || bundled.get(key) || book?.sections.get(
 const hasPictures = key=>book?.keys.has(key) || sheets.has(key) || bundled.has(key) || !!supplements[key]?.cover || !!supplements[key]?.own;
 // The surest guides come first.
 const colourOf=id=>reasons[status[id]]?.colour;
+const markOf=id=>t(status[id]==='built' ? 'realBuild' : colourOf(id));
 // The surest guides come first, and among them the easiest.
 const catalogue = items.slice().sort((a,b)=>['red','yellow','green'].indexOf(colourOf(b.id))-['red','yellow','green'].indexOf(colourOf(a.id))
   || (levels[a.id]?.work||0)-(levels[b.id]?.work||0));
@@ -618,9 +619,9 @@ function card(item,fitting) {
       const mark=node('span','');
       mark.className='mark';
       mark.dataset.colour=colour;
-      mark.title=t(colour);
+      mark.title=markOf(shown);
       mark.setAttribute('role','img');
-      mark.setAttribute('aria-label',t(colour));
+      mark.setAttribute('aria-label',markOf(shown));
       title.append(mark);
     }
     const set=(fitting ? sets[fitting.id] : sets[item.id])?.map(set=>t('short-'+set)).join(' / ');
@@ -814,7 +815,7 @@ function sure() {
   const reason=reasons[status[guide]];
   el('sure').hidden=!reason;
   if (!reason) return;
-  el('mark').textContent=t(reason.colour);
+  el('mark').textContent=markOf(guide);
   el('mark').dataset.colour=reason.colour;
   el('why').textContent=reason.text[locale];
   el('builtIt').textContent='✓ '+t('builtIt');
