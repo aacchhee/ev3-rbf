@@ -31,6 +31,7 @@ summaryView: [View this stage, Vis hele byggetrinnet, Весь этап, Bauabsc
 stepBack: [Back, Tilbake, Назад, Zurück]
 stepForward: [Next, Neste, Далее, Weiter]
 added: ["Earlier pieces are pale. Fit the pieces shown in full colour.", "Delene du allerede har montert, er lyse. Fest delene som vises i full farge.", "Уже установленные детали показаны бледнее. Добавьте детали, выделенные цветом.", "Bereits verbaute Teile sind blass dargestellt. Setze die kräftig gezeichneten Teile ein."]
+takeOff: ["Take off the pieces shown in full colour.", "Ta av delene som vises i full farge.", "Снимите детали, выделенные цветом.", "Nimm die kräftig gezeichneten Teile ab."]
 moduleView: ["Build this part separately.", "Bygg denne delen for seg.", "Соберите этот узел отдельно.", "Baue diese Baugruppe separat."]
 fitModule: ["Attach the completed part.", "Fest den ferdige delen.", "Установите собранный узел.", "Bringe die fertige Baugruppe an."]
 redraw: ["Redrawn views by Brick Studio with LDraw.org parts", "Nye tegninger fra Brick Studio med deler fra LDraw.org", "Новые иллюстрации Brick Studio с деталями LDraw.org", "Neue Zeichnungen von Brick Studio mit Teilen von LDraw.org"]

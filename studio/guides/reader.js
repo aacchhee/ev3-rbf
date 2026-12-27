@@ -502,8 +502,10 @@ function showCourse() {
       if (step.dataset.tray) el('drawings').append(drawing(partTray(step.dataset.tray,'own/parts','.webp'),'parts',index+1));
       const view=art('illustrations/assemblies/'+plate+'.png',step.querySelector('span:not([hidden])').textContent);
       view.className='plate';
-      el('frameHint').hidden=false;
-      el('frameHint').textContent=t('added');
+      // An empty hint: nothing is fitted here. The robot is only looked at, or a cable is led.
+      const hint=step.dataset.hint ?? 'added';
+      el('frameHint').hidden=!hint;
+      if (hint) el('frameHint').textContent=t(hint);
       el('drawings').append(drawing(view,'build',index+1));
     } else if (pieces[section]) {
       el('seePage').textContent=t('fullPage')+' '+page;
@@ -769,7 +771,15 @@ function introduction(id) {
   el('use').replaceChildren(el('useTitle'),...use.map(text=>node('p',text[locale])));
   // Which set to have ready belongs beside the first step. choose() hides it once building starts.
   el('needs').firstChild.textContent=t('useTitle');
-  el('needs').lastChild.textContent=needs[guide]?.[locale] || '';
+  // One fact per line, like the actions of a step.
+  const facts=(needs[guide]?.[locale] || '').split('\n');
+  if (facts.length===1 && facts[0].length>200) facts.splice(0,1,...sentences(facts[0]));
+  el('needs').lastChild.className=facts.length>1 ? 'lines' : '';
+  el('needs').lastChild.replaceChildren(...(facts.length>1 ? facts.map(fact=>{
+    const row=node('span',fact);
+    row.className='line';
+    return row;
+  }) : facts));
   el('ideas').replaceChildren(...projects.map(key=>{
     const li=node('li','');
     const brief=node('dl','');

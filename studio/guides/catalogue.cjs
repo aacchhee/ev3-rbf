@@ -91,7 +91,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
       for (const {title,steps} of course) {
         assert.ok(steps.length,id);
         html.push('<div class="chapter"><h2>'+translations(title)+'</h2>');
-        for (const {page,text,plate,parts,tray} of steps) {
+        for (const {page,text,plate,parts,tray,hint} of steps) {
           const sourcePage=page ?? lesson.pageForPlate?.[plate];
           if (sourcePage!=null) assert.ok(Number.isInteger(sourcePage) && sourcePage>0 && (!pages||sourcePage<=pages),id);
           const ref=sourcePage || (pages===1 && !plate?1:0);
@@ -99,7 +99,7 @@ module.exports=function catalogue(get,urls,dir,dist,excluded,own) {
             assert.match(part,/^[\da-z]+-\d+:[1-9]\d*$/,id);
             assert.ok(plate && fs.statSync('guides/own/parts/'+part.split(':')[0]+'.webp').size>0,id);
           }
-          const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'');
+          const figure=(plate?' data-plate="'+plateName(plate)+'"':'')+(tray?' data-tray="'+tray+'"':'')+(hint==null?'':' data-hint="'+hint+'"');
           const inventory=parts?'<small class="stepParts">'+escapeText(parts)+'</small>':'';
           html.push('<p><span class="step" data-step="'+(++count)+'" data-page="'+ref+'"'+figure+'>'+translations(text)+inventory+'</span></p>');
         }
