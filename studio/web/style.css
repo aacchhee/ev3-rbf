@@ -1,7 +1,7 @@
 * { box-sizing:border-box }
 :root { font:15px "Segoe UI",Roboto,Arial,sans-serif; color:#192846; --ink:#172541; --line:#dbe1ed; --accent:#5142be }
 body { margin:0; height:100vh; height:100dvh; overflow:hidden; display:flex; flex-direction:column }
-header,nav,.title,.actions { display:flex; align-items:center; gap:10px }
+header,.title,.actions { display:flex; align-items:center; gap:10px }
 header { color:white; background:var(--ink); padding:12px 20px }
 strong { font-size:21px; letter-spacing:-.7px; font-weight:680 }
 .badge { background:#31415c; color:#d9e3fa; font-weight:700; font-size:11px; letter-spacing:1px; padding:5px 8px; border-radius:6px }
@@ -10,24 +10,23 @@ button,select,input { font:inherit; color:inherit; padding:0 13px; min-height:39
 button,select,summary { font-size:14px; font-weight:600; cursor:pointer; white-space:nowrap; touch-action:manipulation }
 button:hover,select:hover { border-color:#8379dc; background-color:#f6f5fc }
 button:disabled { cursor:default; opacity:.54 }
-#connect { display:flex; align-items:center; gap:8px; background:#273858; border-color:#425372 }
-#connect i,#led { width:9px; height:9px; border-radius:50%; background:#b2bdd1 }
-#connect.connected i { background:#8be6cf }
-#brickGauge { display:none; position:relative; flex:none; width:21px; height:12px; margin-right:3px;
-  border:1.5px solid currentColor; border-radius:3px; color:#e9edf6 }
+#led { width:9px; height:9px; border-radius:50%; background:#b2bdd1 }
+/* The brick shows a plus until it is connected, then how much battery is left. */
+#connect { display:flex; align-items:center; justify-content:center; gap:7px; flex:none; min-width:46px }
+#connect svg { flex:none }
+#connect.connected #unlinked,#connect:not(.connected) #brickGauge { display:none }
+#brickGauge { position:relative; flex:none; width:32px; height:17px; margin-right:3px;
+  border:2px solid currentColor; border-radius:4px; color:#e9edf6; --level:#8be6cf }
 #brickGauge::before { content:''; position:absolute; inset:2px; border-radius:1px;
-  background:linear-gradient(to right,#8be6cf var(--charge,0%),transparent var(--charge,0%)) }
-#brickGauge::after { content:''; position:absolute; right:-3.5px; top:2px; bottom:2px;
-  width:2px; border-radius:0 1px 1px 0; background:currentColor }
-.android-app #connect.connected #brickGauge { display:block }
-.android-app #connect.connected i,.android-app #brickPercent { display:none }
+  background:linear-gradient(to right,var(--level) var(--charge,0%),transparent var(--charge,0%)) }
+#brickGauge::after { content:''; position:absolute; right:-5px; top:3px; bottom:3px;
+  width:3px; border-radius:0 2px 2px 0; background:currentColor }
+#connect.low #brickGauge { --level:#ff9d7a }
 .go { background:#8be6cf; color:#103a33; border:none; padding:0 20px }
 .go:hover { background:#b3ffed }
-nav { padding:10px 18px; border-bottom:1px solid var(--line); overflow:auto; flex-shrink:0 }
 .mode { display:flex; padding:4px; background:#eff1f8; border-radius:12px }
 .mode button { background:none; color:#505f7b; border:none; min-height:35px }
 .mode button[aria-pressed=true] { color:white; background:var(--accent); box-shadow:0 1px 3px #2a205436 }
-#convert { color:var(--accent); border-color:#dad5fa; background:#f6f4ff }
 main { position:relative; display:flex; flex:1; min-height:0 }
 #workbench { flex:1; min-width:0; position:relative; background:#f6f8fc }
 #canvas,#code,#pythonEditor { position:absolute; inset:0; height:100%; width:100% }
@@ -70,21 +69,20 @@ dialog::backdrop { background:#15223880 }
 /* Zoom also covers the category column, secondary panes and keyboard controls. */
 :root { --size:1 }
 :focus-visible { outline:3px solid #ce7200; outline-offset:-3px }
-header,nav,aside,footer,dialog,.history { zoom:var(--size) }
+header,#dock,aside,footer,dialog,.history { zoom:var(--size) }
 header { flex-shrink:0; overflow:auto; gap:8px; padding:9px 14px }
 header strong { white-space:nowrap }
 header svg { flex-shrink:0 }
-.scale { display:flex; align-items:center; border:1px solid #52627b; border-radius:9px; background:#273858 }
+.scale { display:flex; align-items:center; border:1px solid var(--line); border-radius:9px; background:white }
 .scale button { border:0; background:none; min-width:40px; font:600 20px "Segoe UI",sans-serif; padding:0 8px }
-.scale button:hover { background:#354b70 }
 .scale #scale { font-size:14px; min-width:55px; padding:0 5px }
-#palette[aria-pressed=false] { color:var(--accent); background:#efeaff }
+#palette[value=hidden] { color:var(--accent); background:#efeaff }
 #surface { position:absolute; inset:0; overflow:auto }
 #pan { position:absolute; bottom:0; left:2%; width:96%; margin:0; accent-color:var(--accent); height:calc(21px * var(--size)); z-index:3 }
 #pan::-webkit-slider-thumb { transform:scale(var(--size)) }
 #pan:not([hidden]) ~ .history { display:none }
 #surface:has(+ #pan:not([hidden])) { bottom:max(40px, calc(21px * var(--size))) }
-#code { font-size:calc(16px * var(--size)); padding:calc(18px * var(--size)) }
+#code { font-size:calc(16px * var(--code-size,1)); padding:calc(18px * var(--size)) }
 #canvas .blocklyToolbox { overflow:auto; max-width:92% }
 #canvas .blocklyToolboxCategory { height:calc(42px * var(--size)); line-height:calc(42px * var(--size)); margin-block:calc(3px * var(--size)); display:flex; align-items:center }
 #canvas .blocklyToolboxCategoryLabel { font-size:calc(15px * var(--size)) }
@@ -93,64 +91,43 @@ header svg { flex-shrink:0 }
 #canvas .blocklyTrash > image { transform-origin:47px 60px; scale:var(--size) }
 .blocklyMenuItem,.blocklyTooltipDiv,.blocklyDropDownDiv .blocklyMenuItemContent { font-size:calc(15px * var(--size)) !important }
 #screen { max-width:100%; height:auto }
-nav { flex-wrap:wrap; max-height:calc(24vh / var(--size)); padding:7px 12px; gap:7px }
-nav button,nav select { padding-inline:10px }
 .drawer aside { display:none; position:absolute; top:0; right:0; height:100%; z-index:120; box-shadow:-12px 0 40px #22305622 }
 .drawer aside.shown { display:block }
 .drawer #close,.drawer #inspect { display:block }
-.narrow header #runtime,.narrow header strong,.narrow header svg,.narrow header .spacer { display:none }
-.narrow header { padding:5px 8px; justify-content:space-between; flex-wrap:wrap; max-height:50dvh }
-.narrow header>button { flex:none; max-width:100%; white-space:normal }
-.narrow nav { display:none; padding:8px; max-height:calc(56vh / var(--size)) }
-.narrow.expanded nav { display:flex; flex-wrap:wrap; border-bottom:2px solid #7d769f }
-.narrow.expanded nav .mode { flex-wrap:wrap }
-.narrow #menu { display:block; background:#31415c; border-color:#52627b }
-.narrow nav select { max-width:100% }
-.tiny #simulate span { display:none }
-.tiny #simulate { min-width:40px }
-.tiny #simulate::after { content:' Sim' }
-#menu { display:none }
+.narrow header strong,.narrow header>svg,.narrow header .spacer { display:none }
+.narrow header { position:relative; padding:6px 8px; gap:7px }
+.narrow :is(header,#robot)>button { flex:none }
+@media(max-width:899px) { :root:not(.laid) :is(aside,#files,#view,#sample) { display:none } }
+@media(max-width:700px) { :root:not(.laid) header button span:not(#brickGauge) { display:none } }
 #blockZoom { display:flex; gap:3px }
-#blockZoom button { min-width:38px; font-size:17px }
-#blockZoom #fit { font-size:14px }
-nav:has(#blocks[aria-pressed=false]) #blockZoom { display:none }
-.narrow nav .spacer { display:none }
-.narrow nav button,.narrow nav select,.narrow header button { padding-inline:8px }
+#fit svg { display:block; margin:auto }
 .narrow .history { top:4px; right:24px }
 .narrow footer { padding:5px 8px }
 .tiny aside { width:100%; padding:10px; min-width:0 }
 .tiny aside .title,.tiny aside label,.tiny .actions { flex-wrap:wrap }
 .tiny aside .title .badge { display:none }
 .tiny aside #close { position:sticky; top:0; margin-left:auto }
-.tiny .history { top:auto; bottom:24px }
-.tiny header { gap:4px }
-.android-compact header { flex-wrap:nowrap; max-height:none }
-.android-compact header>button { white-space:nowrap }
-.android-compact header #connect { flex:1 0 6rem; min-width:0 }
-.android-compact.tiny header>button { padding-inline:7px }
-.android-compact #connect i { flex:none }
-.android-compact #brickLabel { min-width:0; overflow:hidden; text-overflow:ellipsis }
-.android-compact nav .scale { color:white }
-.tiny nav,.tiny header { scrollbar-width:thin }
+.tiny .history { top:auto; bottom:24px; right:88px }
+.tiny header { gap:5px; padding-inline:6px }
+.android-compact.tiny :is(header,#robot)>button { padding-inline:7px }
+.tiny header { scrollbar-width:thin }
 .tiny #code { white-space:pre-wrap; overflow-wrap:anywhere; padding:10px }
 .tiny footer { max-height:calc(16vh / var(--size)) }
 dialog { max-width:calc(94vw / var(--size)) }
 footer { max-height:calc(20vh / var(--size)) }
-#language { max-width:140px; min-width:78px; color:white; background:#31415c; border:1px solid #52627b }
-.narrow #language { width:6rem; padding-inline:4px }
-#runtime { flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
-#runtime.ready { background:#8be6cf }
-#robotCommands { display:flex; gap:6px }
-#robotCommands button,#play,#simulate,#connect { min-height:46px; font-size:15px; font-weight:650; padding:6px 13px }
-#robotCommands button,#simulate { background:#283a59; color:#e9edf6; border:1px solid #536481 }
-#play { padding-inline:20px; font-size:16px; font-weight:700 }
-#play:disabled { opacity:1; background:#52766f; color:#edf5f5 }
-.tiny #play span { display:none }
-.tiny #play::after { content:' EV3' }
-#robotCommands button:disabled { opacity:1; color:#b7c4dc; background:#243450; border-color:#3e5070 }
-#robotCommands button:enabled:hover,#simulate:hover,#connect:hover { background:#465f88 }
-#robotCommands span,#simulate span { margin-left:4px }
-.narrow #robotCommands { flex-wrap:wrap }
+/* Says what is loading or what went wrong, then leaves. */
+#runtime { display:flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#ffdf9e }
+#runtime::before { content:''; flex:none; width:9px; height:9px; border-radius:50%; background:#ffca67 }
+#runtime.ready { color:#8be6cf } #runtime.ready::before { background:#8be6cf }
+#runtime.failed { color:#ffcfbf } #runtime.failed::before { background:#ff8d6b }
+#runtime:empty,.embedded #runtime { display:none }
+#runtime { flex:none; white-space:nowrap }
+/* The light keeps its place. Without room for words it stands alone, and only a failure spells itself out. */
+.quiet #runtime { font-size:0; gap:0 }
+.narrow #runtime.failed { position:absolute; top:100%; left:0; right:0; z-index:130; padding:8px 14px; font-size:14px; gap:8px; white-space:normal; background:#22345a }
+#play,#connect { font-size:15px; font-weight:650; padding:4px 13px }
+#play { padding-inline:18px; font-size:16px; font-weight:700 }
+#robotGroup span { margin-left:4px }
 #connecting { width:29rem; max-height:calc(92dvh / var(--size)); color:var(--ink); line-height:1.5; overflow:auto }
 #connecting h2 { margin:0 }
 #connecting .actions { flex-wrap:wrap; justify-content:flex-end }
@@ -161,20 +138,210 @@ footer { max-height:calc(20vh / var(--size)) }
 #cue { max-width:100%; font-size:14px; font-weight:600; text-align:center; color:#163a42; overflow-wrap:anywhere }
 #timeline { accent-color:#147565; height:8px; width:100% }
 aside.running .device { box-shadow:inset 0 0 0 3px #23ac8f; background:#e2f6f3 }
-#simulate.stop { background:#ffcfbf; color:#711e14 }
 #events .current { background:#daf6f0; color:#164c43 }
 @media(max-width:1460px) {
   header strong { font-size:18px }
 }
 @media(max-width:1340px) {
   header strong { display:none }
-  #robotCommands button,#play,#simulate,#connect { padding:5px 9px; font-size:14px }
 }
-header #guides { background:#31415c; color:white; border-color:#516181 }
-#warning { padding:9px 16px; background:#fff3d8; color:#6c3508; border-bottom:1px solid #deb668; font-size:calc(15px * var(--size)); overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
-#warning details { margin:0; padding:3px 0; border:0 }
-#warning summary { font-size:inherit; color:inherit }
+/* One sentence about one block. */
+#warning { display:flex; align-items:flex-start; gap:12px; padding:10px 16px; background:#fdeeec; color:#5d1712; border-bottom:1px solid #e9b3ad; font-size:calc(15px * var(--size)); line-height:1.45; overflow:auto; max-height:33vh; overflow-wrap:anywhere; flex-shrink:0 }
+#warning[hidden] { display:none }
+#warning p { flex:1; margin:4px 0 }
+#warning .close { flex:none; min-width:36px; border:0; background:none; color:inherit; font-size:20px; padding:2px 8px }
+#canvas .problem>.blocklyPath { stroke:#e0301e; stroke-width:5px; filter:drop-shadow(0 0 5px #e0301e) }
+/* Problems in Python code sit under it, out of the way until opened. */
+#problems { flex-shrink:0; background:white; border-top:1px solid var(--line); font-size:calc(15px * var(--size)) }
+#problems button { border:0; background:none; color:inherit; font:inherit; border-radius:0 }
+#problems .bar { display:flex; align-items:center; gap:9px; width:100%; min-height:42px; padding:6px 16px }
+#problems .bar b { font-weight:680 }
+#problems .count { background:#b3261e; color:white; border-radius:99px; padding:1px 9px; font-weight:700; font-size:.9em }
+#problems .toggle { color:#52617c }
+#problems .rows { overflow:auto; max-height:min(34vh,300px) }
+#problems .row { display:flex; align-items:center; gap:8px; border-top:1px solid #edf0f6; padding-right:12px }
+#problems .row.chosen { background:#f4f6fb }
+#problems .go { flex:1; display:flex; align-items:flex-start; gap:12px; padding:9px 0 9px 16px; text-align:left; white-space:normal; line-height:1.45; min-width:0 }
+#problems .line { flex:none; min-width:74px; font-weight:650; color:#b3261e; background:#fdecea; border-radius:7px; padding:2px 8px; text-align:center }
+#problems .robot .line,#problems .advice .line { color:#7a4300; background:#fdf0d6 }
+#problems .text { min-width:0; overflow-wrap:anywhere }
+#problems .text b { font-weight:620 }
+#problems .text small { display:block; font-size:.95em; color:#47556f }
+#problems .exact { font-style:italic }
+#problems .ask,#warning .ask { flex:none; min-height:36px; padding:4px 12px; border:1px solid #d5cffa; border-radius:9px; background:#f6f4ff; color:var(--accent); font-weight:620 }
+#warning { flex-wrap:wrap }
+#warning p { min-width:60% }
+.tiny #warning p { min-width:calc(100% - 60px) }
+.tiny #warning .ask { order:1 }
+.tiny #warning .answer { order:2 }
+.answer:not(:empty) { margin:0 16px 12px; padding:10px 14px; border:0; border-radius:11px; background:#f3f0ff; color:var(--ink); line-height:1.5; overflow-wrap:anywhere }
+#warning .answer:not(:empty) { flex:1 0 100%; margin:0 }
+.answer p { margin:0 0 6px }
+.answer button { border:1px solid #d5cffa!important; border-radius:8px!important; background:white!important; color:var(--accent)!important; padding:3px 10px; margin:2px 0; min-height:32px }
+.answer pre { white-space:pre-wrap; max-height:24vh; overflow:auto; font-size:13px }
+/* The shared settings dialog, in this app's colours. Nothing here generates problems. */
+#ai-feedback-settings { font-size:15px; background:white; color:var(--ink); border:0; border-radius:16px; padding:22px }
+#ai-feedback-settings .ai-feedback-settings-grid label { align-items:stretch; font-weight:600; margin:0 }
+#ai-feedback-settings .ai-feedback-url:has(#ai-feedback-generatorModel) { display:none }
+#ai-feedback-settings .ai-feedback-button { min-height:40px; margin:4px 0; color:var(--accent); background:white; border-color:#cfc8f8 }
+#ai-feedback-settings  .ai-feedback-settings-grid>.ai-feedback-button:last-of-type { color:white; background:var(--accent) }
+#ai-feedback-settings>h2+.ai-feedback-button { position:absolute; top:18px; right:22px; color:var(--ink); background:white; border-color:var(--line) }
+#ai-feedback-settings .ai-feedback-info,#ai-feedback-settings .ai-feedback-combo-toggle { min-height:0 }
+#ai-feedback-settings p[role=status]:empty { display:none }
 aside .title,.actions,aside label { flex-wrap:wrap }
 aside label select { width:auto; max-width:100% }
 aside .actions button { white-space:normal; padding:6px; min-width:95px }
 html:not([lang=en]) #canvas .blocklyToolboxCategory { padding-right:8px }
+
+/* The bar holds the three things used all the time: zoom, the robot with its battery, and running on it.
+   Mint marks the main action. Violet marks where you are. Everything else is in the lesson row or the menu. */
+#menu { background:#22345a; border-color:transparent }
+#menu:hover,.expanded #menu { background:#33486f }
+#menu b { font-size:18px; line-height:1 }
+/* Every button in the top bar has the height of the menu. */
+:root { --bar:40px }
+@media(pointer:coarse) { :root { --bar:44px } }
+header button { min-height:var(--bar) }
+#robot { display:flex; align-items:center; gap:6px }
+#connect { background:#223a68; border-color:#5270a8 }
+#connect:hover { background:#1a2d52 }
+#dock { position:relative; z-index:130; height:0; flex-shrink:0 }
+#tools { display:none; position:absolute; top:0; left:0; width:23rem; max-width:100%; max-height:calc((100dvh - 80px*var(--size)) / var(--size));
+  overflow:auto; padding:10px; gap:8px; flex-direction:column; background:white; border-radius:0 0 14px 0; box-shadow:0 14px 40px #15223855 }
+.expanded #tools { display:flex }
+/* Each group has its own colour, so a tool is found by place and colour before reading. */
+#tools section { display:flex; flex-wrap:wrap; align-items:center; gap:6px; flex-shrink:0; padding:9px 10px 10px 13px;
+  border-radius:10px; border-left:6px solid var(--group); background:var(--tint) }
+#tools section:not(:has(:is(button,select):not([hidden]))) { display:none }
+#tools section h2 { flex:0 0 100%; font-size:13px; font-weight:650; color:var(--group) }
+#tools section :is(button,select) { min-height:44px; padding-inline:11px }
+#codeGroup { --group:#1d5fae; --tint:#e9f2fd }
+#modeGroup { --group:#5142be; --tint:#f1effd }
+#robotGroup { --group:#0f6b59; --tint:#e4f6f1 }
+#guideGroup { --group:#8a4b00; --tint:#fdf1dd }
+#viewGroup { --group:#4c5a74; --tint:#eff2f7 }
+#files,#view { display:flex; flex-wrap:wrap; align-items:center; gap:6px }
+#tools #modeGroup .mode { background:white }
+#tools .scale button { min-height:42px }
+#tools #sample,#tools #language { flex:1 1 9rem; min-width:0; max-width:100% }
+.tiny #tools { width:100%; border-radius:0 0 14px 14px }
+.narrow #robot { flex:none; margin-left:auto }
+.tiny #robot { gap:4px }
+.tiny #connect { padding-inline:6px }
+.tiny #connect.connected svg { display:none }
+.short #menu { width:var(--bar); padding:0 }
+.short #menu span { display:none }
+.short #menu b { font-size:21px }
+#blockZoom { gap:0; flex:none; border-radius:9px; background:#22345a }
+#blockZoom button { min-width:40px; padding:0; border:0; background:none; font-size:20px }
+#blockZoom button:hover { background:#33486f }
+.tiny #blockZoom button { min-width:34px }
+.scale b { padding-left:11px; font-size:15px }
+/* Files come first, as in other apps. */
+header :is(#files,#view,#sample) { flex:none }
+header #files { flex-wrap:nowrap }
+header #files button,header #sample { min-height:var(--bar); color:#e9edf6; background:#22345a; border-color:transparent }
+header #files button:hover,header #sample:hover { background-color:#33486f }
+header #sample :is(option,optgroup) { color:var(--ink); background:white }
+header .mode { padding:0; background:#22345a; border-radius:9px }
+header .mode button { min-height:var(--bar); color:#d9e3fa }
+header .mode button[aria-pressed=true] { color:white; background:#6a57d8 }
+.snug header { gap:6px; padding-inline:8px }
+.snug :is(#files,#robot) { gap:5px }
+.snug header :is(#files button,.mode button,#sample,#menu,#simulate,#compile,#play) { padding-inline:9px }
+.snug #blockZoom button { min-width:32px }
+#canvas .blocklyTrash { cursor:pointer }
+.dragging #canvas .blocklyTrash { opacity:1!important; filter:sepia(1) saturate(9) hue-rotate(-45deg) }
+/* Tabs appear with the second open program. */
+#tabs { display:flex; gap:4px; padding:5px 12px 0; overflow-x:auto; flex-shrink:0; background:#eef1f8; border-bottom:1px solid var(--line); zoom:var(--size) }
+#tabs[hidden] { display:none }
+.tab { display:flex; flex:none; align-items:center; border:1px solid transparent; border-bottom:0; border-radius:9px 9px 0 0 }
+.tab.current { background:white; border-color:var(--line); box-shadow:inset 0 3px var(--accent) }
+.tab button { border:0; background:none; font-weight:500; padding:0 4px 0 12px; max-width:15rem; overflow:hidden; text-overflow:ellipsis }
+.tab.current button:first-child { font-weight:650 }
+.tab .closeTab { padding:0; width:32px; font-size:17px; color:#52617c }
+.tab button:hover { background:#dfe5f2 }
+.tab input { width:11rem; min-height:32px; margin:3px }
+#mismatch { width:30rem; color:var(--ink); line-height:1.5 }
+#mismatch button { white-space:normal; min-height:44px }
+#mismatch #mismatchStay { background:var(--accent); border-color:var(--accent); color:white }
+#canvas .loose>.blocklyPath { stroke:#c8321f; stroke-width:4px; stroke-dasharray:8 5 }
+/* Yellow checks, mint runs on the robot. Simulating is the usual blue. */
+#compile { color:#3d2c00; background:#ffd97a; border-color:transparent }
+#compile:hover { background:#ffe6a6 }
+#simulate { color:#e9edf6; background:#223a68; border-color:#5270a8 }
+#simulate:hover { background:#33486f }
+header #sample { field-sizing:content; max-width:13rem }
+#simulate.stop { background:#ffcfbf; color:#711e14 }
+.short #play span,.symbols #simulate span,.symbols #compile span { display:none }
+.short #play::after { content:attr(data-short) }
+.short :is(#simulate,#compile,#play) { padding-inline:11px }
+.symbols :is(#simulate,#compile) { width:var(--bar); padding:0; font-size:17px }
+.tight #fit { display:none }
+.tight :is(header,#robot) { gap:3px }
+.tight header { padding-inline:4px }
+.tight :is(#menu,#simulate,#compile) { width:40px }
+.tight #blockZoom button { min-width:32px }
+.tight #connect { min-width:40px; padding-inline:5px }
+.tight #play { padding-inline:8px; font-size:15px }
+footer.good { color:#0d5a48; background:#e0f6ef }
+/* The site has its own title bar. Keep a single brand above the editor. */
+.embedded header>svg,.embedded header strong { display:none }
+.embedded header { border-top:1px solid #31415c }
+/* An EV3 brick: pale case, dark screen frame, and keys inside the status light. */
+.device { background:linear-gradient(#f3f5f8,#e1e6ed); border:1px solid #cbd3df; border-radius:14px 14px 22px 22px;
+  box-shadow:inset 0 -5px #c5cedb; padding:12px 12px 16px; gap:8px }
+#screen { outline-width:9px; outline-color:#38445a; border-radius:0; margin:9px 0 }
+.keypad { position:relative; display:grid; grid-template:repeat(3,30px)/repeat(3,48px); gap:4px; padding:7px;
+  background:none; box-shadow:none; border-radius:30px }
+.keypad #led { position:absolute; inset:0; width:auto; height:auto; margin:0; border-radius:30px; background:#c2cbd7;
+  transition:background .15s }
+.keypad button { position:relative; min-height:0; padding:0; border:1px solid #8b97a9; border-radius:10px; background:#6d7a8f }
+.keypad button:hover { background:#58657a }
+.keypad button::before { content:''; display:block; width:0; height:0; margin:auto; border:6px solid transparent }
+.keypad [data-key="4"] { grid-area:1/2 } .keypad [data-key="1"] { grid-area:2/1 }
+.keypad [data-key="2"] { grid-area:2/2; background:#38445a } .keypad [data-key="3"] { grid-area:2/3 }
+.keypad [data-key="5"] { grid-area:3/2 }
+.keypad [data-key="4"]::before { border-bottom-color:white; translate:0 -3px }
+.keypad [data-key="1"]::before { border-right-color:white; translate:-3px 0 }
+.keypad [data-key="3"]::before { border-left-color:white; translate:3px 0 }
+.keypad [data-key="5"]::before { border-top-color:white; translate:0 3px }
+.keypad button[aria-pressed=true] { background:var(--accent); border-color:var(--accent) }
+aside.running .device { box-shadow:inset 0 -5px #c5cedb,0 0 0 3px #23ac8f; background:linear-gradient(#f3f5f8,#e1e6ed) }
+#canvas .blocklyScrollbarHandle { fill:#b4bfd0 }
+#angles { margin-top:8px } #angles div { padding:2px 0 } #angles span { margin-top:0 }
+#logHeading { margin-top:14px }
+/* Fingers need more than a mouse pointer does. */
+@media(pointer:coarse) {
+  .history button,aside button:not(.keypad button),aside select,aside input,summary { min-height:44px }
+  .history button,#close { min-width:44px }
+  summary { display:list-item; line-height:44px }
+  details { padding-block:4px }
+  .keypad { grid-template:repeat(3,38px)/repeat(3,54px) }
+}
+@media(prefers-reduced-motion:reduce) { * { transition:none!important } }
+/* Blocks that students make themselves. */
+.paint { position:absolute }
+#canvas .rainbow>.blocklyPath { fill:url(#rainbow) }
+#canvas .rainbow .ownInput { font-weight:700 }
+#own { width:27rem; color:var(--ink) }
+#own h2 { margin-top:0 }
+#own label { display:grid; justify-content:stretch; gap:5px; font-weight:600 }
+#own input { width:100%; min-height:44px; font-size:16px; font-weight:400; padding:0 13px }
+#ownInputs { display:grid; gap:7px; margin:12px 0 7px }
+#ownInputs div { display:flex; gap:7px }
+#ownInputs button { flex:none; width:44px; font-size:18px }
+#ownNote { min-height:1.4em; margin:9px 0; color:#9d2231 }
+#ownPython { display:block; padding:9px 11px; border-radius:8px; background:#eef1f8; overflow-wrap:anywhere }
+#own .actions { display:flex }
+#own .actions button { min-height:44px }
+#own #ownDone { background:var(--accent); border-color:var(--accent); color:white }
+#own #ownDone:disabled { opacity:.45 }
+#canvas .ownCategory { --rainbow:#c4304a,#b05300,#2a7a3b,#1f66c4,#7a3fb0; border-image:linear-gradient(var(--rainbow)) 1 }
+#canvas .ownCategory.blocklyToolboxSelected { border-image:linear-gradient(#c4304a,#c4304a) 1; background-image:linear-gradient(90deg,var(--rainbow)) }
+#canvas .blocklyFlyoutButton { cursor:pointer }
+#canvas .blocklyFlyoutButtonBackground { fill:white; stroke:var(--accent); stroke-width:1.5px }
+#canvas .blocklyFlyoutButtonShadow { fill:none }
+#canvas .blocklyFlyoutButton .blocklyText { fill:var(--accent); font-weight:600 }
+#canvas .blocklyFlyoutButton:hover .blocklyFlyoutButtonBackground { fill:#efeaff }
+#canvas .blocklyFlyoutLabelText { fill:#48597a }

@@ -33,7 +33,8 @@ function runState(on,badge) {
   const button=$('simulate'),label=t(on?'stopSim':'simulate');
   button.classList.toggle('stop',on);
   button.querySelector('b').textContent=on?'■':'▷';
-  button.querySelector('span').textContent=' '+label;
+  button.querySelector('span').textContent=label;
+  button.title=label;
   button.setAttribute('aria-label',label);
 }
 function stopReplay() {
@@ -79,6 +80,8 @@ function replay(result) {
       if (kind==='tone') tone(value,Math.min(a??seconds,seconds-at),b);
       if (kind==='led') led=value;
       if (kind==='clear') screen={};
+      if (kind==='line') screen[args.join(',')]=['','line'];
+      if (kind==='pixel') screen[[value,a,value,a].join(',')]=['','line'];
       if (kind==='write'||kind==='draw') screen[a+','+b]=[String(value),c];
       if (kind==='image'||kind==='image_for') screen={image:value};
       if (kind==='move'||kind==='power') Array.from(value).forEach((port,index)=>speeds[port]=a[index]);

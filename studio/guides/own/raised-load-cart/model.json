@@ -1,0 +1,345 @@
+{
+ "name": "Raised-load Cart",
+ "kit": "45544",
+ "lesson": "fll-drive",
+ "ports": {
+  "B": "large",
+  "C": "large"
+ },
+ "optional": "",
+ "summary": [
+  "A moving load makes starts and stops an experiment in inertia.",
+  "En last gjør start og stopp til et forsøk med treghet.",
+  "Груз позволяет исследовать инерцию при старте и остановке.",
+  "Mit einer Ladung werden Anfahren und Bremsen zum Versuch über Trägheit."
+ ],
+ "projects": [
+  "tyres",
+  "sprint",
+  "cargo"
+ ],
+ "use": [
+  [
+   "Fit the battery before you build. It is hard to reach later. You can charge a battery pack in the finished robot.",
+   "Sett i batteriet før du bygger. Det er vanskelig å nå senere. En batteripakke kan lades i den ferdige roboten.",
+   "Вставьте аккумулятор или батарейки до начала сборки. Позже к батарейному отсеку трудно добраться. Аккумулятор можно заряжать в готовом роботе.",
+   "Setze den Akku oder die Batterien vor dem Bauen ein. Später ist das Batteriefach schwer zu erreichen. Ein Akku lässt sich im fertigen Roboter laden."
+  ],
+  [
+   "Motors, seen from behind: left on port B, right on port C.",
+   "Motorer, sett bakfra: venstre på port B, høyre på port C.",
+   "Моторы, если смотреть сзади: левый в порту B, правый в порту C.",
+   "Motoren, von hinten gesehen: links an Anschluss B, rechts an Anschluss C."
+  ],
+  [
+   "A positive speed drives forward, with ports 1 to 4 in front.",
+   "Positiv fart kjører forover, med port 1 til 4 først.",
+   "При положительной скорости тележка едет портами 1–4 вперёд.",
+   "Bei positiver Geschwindigkeit fährt der Wagen vorwärts, die Anschlüsse 1 bis 4 voran."
+  ],
+  [
+   "Begin with a low speed. In a hard stop the cart dips onto the front rollers. That is normal.",
+   "Begynn med lav fart. Ved brå stopp dupper vognen ned på frontrullene. Det er normalt.",
+   "Начинайте с малой скорости. При резкой остановке тележка опускается на передние ролики. Это нормально.",
+   "Beginne mit niedriger Geschwindigkeit. Bei einem harten Halt senkt sich der Wagen auf die Frontrollen. Das ist normal."
+  ]
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "Fit the battery first, it is hard to reach later.\nPlace the EV3 with the screen up.\nThe end with ports 1 to 4 is the front.",
+    "Sett inn batteriet først, det er vanskelig å nå senere.\nLegg EV3-klossen med skjermen opp.\nEnden med port 1 til 4 er foran.",
+    "Сначала вставьте аккумулятор, позже до него трудно добраться.\nПоложите блок EV3 экраном вверх.\nСторона с портами 1–4 будет передней.",
+    "Setze zuerst den Akku ein, später ist er schwer zu erreichen.\nLege den EV3-Stein mit dem Display nach oben hin.\nDie Seite mit den Anschlüssen 1 bis 4 ist vorn."
+   ],
+   "parts": "95646-15:1"
+  },
+  {
+   "text": [
+    "Press a black pin into the top side hole nearest ports A to D on each side.\nPress hole 2 of a grey 13L beam, counted from the front, onto each pin.",
+    "Trykk en svart pinne i det øverste sidehullet nærmest port A til D på hver side.\nTrykk hull 2 i en grå 13L-bjelke, telt forfra, på hver pinne.",
+    "С каждого бока вставьте чёрный штифт в верхнее отверстие, ближайшее к портам A–D.\nНаденьте на каждый штифт серую балку 13L отверстием 2, считая спереди.",
+    "Drücke auf jeder Seite einen schwarzen Stift in das obere Seitenloch, das den Anschlüssen A bis D am nächsten ist.\nDrücke auf jeden Stift einen grauen 13L-Balken mit Loch 2, von vorn gezählt."
+   ],
+   "parts": "2780-0:2 41239-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "On each side push a red stop pin through hole 1 of the beam into the EV3.",
+    "Skyv en rød stoppepinne gjennom hull 1 på bjelken og inn i EV3-klossen på hver side.",
+    "С каждого бока вставьте красный штифт с упором через отверстие 1 балки в блок EV3.",
+    "Drücke auf jeder Seite einen roten Stoppstift durch Loch 1 des Balkens in den EV3-Stein."
+   ],
+   "parts": "32054-4:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press two black pins into the outer side of each grey beam, in the last two holes at the rear.\nPress a red 2×4 angle onto each pair of pins.\nIts long leg hangs down at the very back.",
+    "Trykk to svarte pinner inn på yttersiden av hver grå bjelke, i de to bakerste hullene.\nTrykk en rød 2×4-vinkel på hvert pinnepar.\nDen lange armen henger ned helt bakerst.",
+    "Вставьте по два чёрных штифта с наружной стороны каждой серой балки в два последних отверстия сзади.\nНа каждую пару штифтов наденьте красный уголок 2×4.\nЕго длинное плечо свисает у самого заднего края.",
+    "Drücke außen an jedem grauen Balken zwei schwarze Stifte in die letzten beiden Löcher hinten.\nDrücke auf jedes Stiftpaar einen roten 2×4-Winkel.\nSein langer Schenkel hängt ganz hinten nach unten."
+   ],
+   "parts": "2780-0:4 32140-4:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push the cross end of a blue axle pin into the lowest hole of each red angle.\nThe round end points out.",
+    "Skyv kryssenden av en blå akselpinne inn i det nederste hullet i hver røde vinkel.\nDen runde enden peker ut.",
+    "В нижнее отверстие каждого красного уголка вставьте синий осевой штифт крестовым концом.\nКруглый конец смотрит наружу.",
+    "Schiebe das Kreuzende eines blauen Achsstifts in das unterste Loch jedes roten Winkels.\nDas runde Ende zeigt nach außen."
+   ],
+   "parts": "43093-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the EV3 over.\nUnder ports A to D there are two groups of three holes.\nPress a black pin into the outermost hole of each group.\nPress the short end of a long blue pin into the middle hole of each group.",
+    "Snu EV3-klossen.\nUnder port A til D er det to grupper med tre hull.\nTrykk en svart pinne i det ytterste hullet i hver gruppe.\nTrykk kortenden av en lang blå pinne i midthullet i hver gruppe.",
+    "Переверните блок EV3.\nПод портами A–D есть две группы по три отверстия.\nВ самое крайнее отверстие каждой группы вставьте чёрный штифт.\nВ среднее отверстие каждой группы вставьте коротким концом длинный синий штифт.",
+    "Drehe den EV3-Stein um.\nUnter den Anschlüssen A bis D gibt es zwei Gruppen mit drei Löchern.\nDrücke einen schwarzen Stift in das äußerste Loch jeder Gruppe.\nDrücke das kurze Ende eines langen blauen Stifts in das mittlere Loch jeder Gruppe."
+   ],
+   "parts": "2780-0:2 6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press a grey 7L beam onto all four pins.\nThe two blue pins stick out by one hole length.",
+    "Trykk en grå 7L-bjelke på alle fire pinnene.\nDe to blå pinnene stikker ut én hullengde.",
+    "Наденьте серую балку 7L на все четыре штифта.\nДва синих штифта выступают из неё на длину одного отверстия.",
+    "Drücke einen grauen 7L-Balken auf alle vier Stifte.\nDie beiden blauen Stifte stehen eine Lochlänge vor."
+   ],
+   "parts": "32524-71:1"
+  },
+  {
+   "text": [
+    "Push the rear hole of a grey four-pin block onto each blue pin.\nThe block points forward and its pins point to the sides.",
+    "Skyv det bakerste hullet i en grå firepinnekobling på hver blå pinne.\nKoblingen peker fremover, og pinnene peker til sidene.",
+    "На каждый синий штифт наденьте серый соединитель с четырьмя штифтами задним отверстием.\nСоединитель направлен вперёд, его штифты смотрят в стороны.",
+    "Schiebe einen grauen Vierstiftverbinder mit seinem hinteren Loch auf jeden blauen Stift.\nDer Verbinder zeigt nach vorn, seine Stifte zeigen zu den Seiten."
+   ],
+   "parts": "48989-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Slide a grey 5L beam onto the two outer pins of each block.\nUse holes 3 and 5, counted from the rear.\nThe inner pins stay empty.",
+    "Skyv en grå 5L-bjelke på de to ytre pinnene på hver kobling.\nBruk hull 3 og 5, telt bakfra.\nDe indre pinnene er tomme.",
+    "На два наружных штифта каждого соединителя наденьте серую балку 5L.\nИспользуйте отверстия 3 и 5, считая сзади.\nВнутренние штифты остаются пустыми.",
+    "Schiebe auf die zwei äußeren Stifte jedes Verbinders einen grauen 5L-Balken.\nNimm die Löcher 3 und 5, von hinten gezählt.\nDie inneren Stifte bleiben frei."
+   ],
+   "parts": "32316-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Start the left and the right motor unit on the table.\nPress the short ends of two long blue pins into the two end holes of the short leg of each grey 3×5 angle.\nThe long ends point inwards.",
+    "Begynn på venstre og høyre motorenhet på bordet.\nTrykk kortendene av to lange blå pinner inn i de to endehullene på den korte armen av hver grå 3×5-vinkel.\nLangendene peker innover.",
+    "Начните на столе левый и правый моторные узлы.\nВставьте короткие концы двух длинных синих штифтов в два крайних отверстия короткого плеча каждого серого уголка 3×5.\nДлинные концы смотрят внутрь.",
+    "Beginne auf dem Tisch die linke und die rechte Motoreinheit.\nDrücke die kurzen Enden zweier langer blauer Stifte in die beiden Endlöcher des kurzen Schenkels jedes grauen 3×5-Winkels.\nDie langen Enden zeigen nach innen."
+   ],
+   "parts": "32526-71:2 6558-1:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Hold each angle on the outer side of an upper motor tab, with its long leg standing up at the hub end.\nPress the long blue ends through the motor tab.",
+    "Hold hver vinkel mot yttersiden av en øvre motorflik, med den lange armen opp ved navet.\nTrykk de lange blå endene gjennom motorfliken.",
+    "Приложите каждый уголок к верхнему ушку мотора снаружи, длинное плечо вверх со стороны ступицы.\nПроденьте длинные синие концы через ушко мотора.",
+    "Halte jeden Winkel außen an eine obere Motorlasche, der lange Schenkel steht am Nabenende nach oben.\nDrücke die langen blauen Enden durch die Motorlasche."
+   ],
+   "parts": "95658-15:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Turn the robot back, screen up.\nSlide the motor units in from the sides.\nThe blue pin ends go into holes 2 and 4 of the inner grey 5L beams, counted from the rear.",
+    "Snu roboten tilbake, skjermen opp.\nSkyv motorenhetene inn fra sidene.\nDe blå pinneendene går inn i hull 2 og 4 på de indre grå 5L-bjelkene, telt bakfra.",
+    "Переверните робота обратно, экраном вверх.\nВставьте моторные узлы с боков.\nКонцы синих штифтов входят в отверстия 2 и 4 внутренних серых балок 5L, считая сзади.",
+    "Drehe den Roboter wieder um, Display nach oben.\nSchiebe die Motoreinheiten von den Seiten ein.\nDie blauen Stiftenden greifen in die Löcher 2 und 4 der inneren grauen 5L-Balken, von hinten gezählt."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press three black pins into the inner side of each black T beam.\nUse the rear and the middle hole of the crossbar and the lowest hole of the stem.",
+    "Trykk tre svarte pinner inn på innsiden av hver svarte T-bjelke.\nBruk det bakre og det midterste hullet i tverrstykket og det nederste hullet i stammen.",
+    "С внутренней стороны каждой чёрной Т-образной балки вставьте три чёрных штифта.\nИспользуйте заднее и среднее отверстия перекладины и нижнее отверстие ножки.",
+    "Drücke drei schwarze Stifte in die Innenseite jedes schwarzen T-Balkens.\nNimm das hintere und das mittlere Loch des Querarms und das unterste Loch des Stegs."
+   ],
+   "parts": "2780-0:6 60484-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push the T beams on from outside.\nThe two upper pins go into holes 3 and 4 of the grey 13L beam, counted from the front.\nThe lower pin goes into the top hole of the grey angle.",
+    "Skyv T-bjelkene på utenfra.\nDe to øvre pinnene går i hull 3 og 4 på den grå 13L-bjelken, telt forfra.\nDen nedre pinnen går i det øverste hullet på den grå vinkelen.",
+    "Наденьте Т-образные балки снаружи.\nДва верхних штифта входят в отверстия 3 и 4 серой балки 13L, считая спереди.\nНижний штифт входит в верхнее отверстие серого уголка.",
+    "Schiebe die T-Balken von außen auf.\nDie zwei oberen Stifte greifen in die Löcher 3 und 4 des grauen 13L-Balkens, von vorn gezählt.\nDer untere Stift greift in das oberste Loch des grauen Winkels."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press a black pin into the front hole of each black 3L beam, from the inner side.\nPress the beams with these pins onto the outer side of the lower motor tabs.\nThe three holes of beam and tab line up.",
+    "Trykk en svart pinne i det fremre hullet i hver svarte 3L-bjelke, fra innsiden.\nTrykk bjelkene med disse pinnene på yttersiden av de nedre motorflikene.\nDe tre hullene i bjelke og flik ligger rett overfor hverandre.",
+    "Вставьте чёрный штифт в переднее отверстие каждой чёрной балки 3L с внутренней стороны.\nЭтими штифтами закрепите балки снаружи на нижних ушках моторов.\nТри отверстия балки и ушка совпадают.",
+    "Drücke von der Innenseite einen schwarzen Stift in das vordere Loch jedes schwarzen 3L-Balkens.\nDrücke die Balken mit diesen Stiften außen auf die unteren Motorlaschen.\nDie drei Löcher von Balken und Lasche liegen übereinander."
+   ],
+   "parts": "2780-0:2 32523-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Put the short end of a long blue pin into the middle hole of each white foot.\nThe foot is the short straight end.",
+    "Sett kortenden av en lang blå pinne i midthullet på hver hvite fot.\nFoten er den korte, rette enden.",
+    "Вставьте короткий конец длинного синего штифта в среднее отверстие каждой белой лапки.\nЛапка это короткий прямой конец балки.",
+    "Stecke das kurze Ende eines langen blauen Stifts in das mittlere Loch jedes weißen Fußes.\nDer Fuß ist das kurze gerade Ende."
+   ],
+   "parts": "32009-15:2 6558-1:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Hold each white beam outside the robot with the foot low and pointing forward.\nHole 3 from the top goes onto the blue axle pin.\nThe foot pin goes through the rear hole of the black beam into the motor.",
+    "Hold hver hvite bjelke utenfor roboten med foten nede og pekende fremover.\nHull 3 ovenfra går på den blå akselpinnen.\nPinnen i foten går gjennom det bakre hullet i den svarte bjelken og inn i motoren.",
+    "Держите каждую белую балку сбоку от робота, лапкой вниз и вперёд.\nТретье отверстие сверху садится на синий осевой штифт.\nШтифт лапки проходит через заднее отверстие чёрной балки в мотор.",
+    "Halte jeden weißen Balken außen neben den Roboter, der Fuß liegt unten und zeigt nach vorn.\nDas dritte Loch, von oben gezählt, kommt auf den blauen Achsstift.\nDer Stift im Fuß geht durch das hintere Loch des schwarzen Balkens in den Motor."
+   ],
+   "parts": "",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Look at the robot from behind.\nPress a black pin into the inner hole above and below each motor socket.\nPress a grey 11L beam onto the two upper pins and another onto the two lower pins, using holes 3 and 9.",
+    "Se på roboten bakfra.\nTrykk en svart pinne i det indre hullet over og under hver motorkontakt.\nTrykk en grå 11L-bjelke på de to øvre pinnene og en til på de to nedre, gjennom hull 3 og 9.",
+    "Посмотрите на робота сзади.\nВставьте по чёрному штифту во внутреннее отверстие над каждым разъёмом мотора и под ним.\nНаденьте одну серую балку 11L на два верхних штифта, другую на два нижних, отверстиями 3 и 9.",
+    "Schau von hinten auf den Roboter.\nDrücke je einen schwarzen Stift in das innere Loch über und unter jeder Motorbuchse.\nDrücke einen grauen 11L-Balken auf die beiden oberen Stifte und einen auf die beiden unteren, mit den Löchern 3 und 9."
+   ],
+   "parts": "2780-0:4 32525-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Push a red stop pin through each end hole of the two grey beams into the motor.\nKeep the motor sockets open between the beams.",
+    "Trykk en rød stoppepinne gjennom hvert endehull i de to grå bjelkene og inn i motoren.\nMotorkontaktene skal være åpne mellom bjelkene.",
+    "Через каждое крайнее отверстие обеих серых балок вставьте в мотор красный штифт с упором.\nРазъёмы моторов между балками остаются открытыми.",
+    "Drücke durch jedes Endloch der beiden grauen Balken einen roten Stoppstift in den Motor.\nDie Motorbuchsen bleiben zwischen den Balken frei."
+   ],
+   "parts": "32054-4:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Work on the lower grey 11L beam from behind.\nCount from each end.\nPress a blue axle pin into hole 2 with the cross end towards you.\nPress a black pin into hole 4.",
+    "Arbeid bakfra på den nedre grå 11L-bjelken.\nTell fra hver ende.\nTrykk en blå akselpinne i hull 2 med kryssenden mot deg.\nTrykk en svart pinne i hull 4.",
+    "Работайте сзади с нижней серой балкой 11L.\nСчитайте от каждого её конца.\nВ отверстие 2 вставьте синий осевой штифт крестовым концом к себе.\nВ отверстие 4 вставьте чёрный штифт.",
+    "Arbeite von hinten am unteren grauen 11L-Balken.\nZähle von jedem Ende.\nDrücke einen blauen Achsstift in Loch 2, das Kreuzende zeigt zu dir.\nDrücke einen schwarzen Stift in Loch 4."
+   ],
+   "parts": "43093-1:2 2780-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press a red 2×4 angle onto each pair of pins.\nThe cross end goes into the cross hole at the end of the long leg.\nThe short legs point down beside the middle.",
+    "Trykk en rød 2×4-vinkel på hvert pinnepar.\nKryssenden går i krysshullet ytterst på den lange armen.\nDe korte armene peker ned ved siden av midten.",
+    "На каждую пару штифтов наденьте красный уголок 2×4.\nКрестовый конец входит в крестовое отверстие на конце длинного плеча.\nКороткие плечи смотрят вниз рядом с серединой.",
+    "Drücke auf jedes Stiftpaar einen roten 2×4-Winkel.\nDas Kreuzende greift in das Kreuzloch am Ende des langen Schenkels.\nDie kurzen Schenkel zeigen neben der Mitte nach unten."
+   ],
+   "parts": "32140-4:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press two black pins from behind into the lowest holes of the red angles.\nPress the ball holder onto them with the opening down.",
+    "Trykk to svarte pinner bakfra inn i de nederste hullene i de røde vinklene.\nTrykk kuleholderen på dem med åpningen ned.",
+    "Вставьте сзади два чёрных штифта в самые нижние отверстия красных уголков.\nНаденьте на них держатель шара отверстием вниз.",
+    "Drücke von hinten zwei schwarze Stifte in die untersten Löcher der roten Winkel.\nDrücke den Kugelhalter mit der Öffnung nach unten darauf."
+   ],
+   "parts": "2780-0:2 92911-72:1",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Press the steel ball in from below until it clicks.\nIt must roll freely.",
+    "Trykk stålkulen inn nedenfra til den klikker på plass.\nDen skal rulle fritt.",
+    "Вставьте стальной шарик снизу до щелчка.\nОн должен свободно катиться.",
+    "Drücke die Stahlkugel von unten ein, bis sie einrastet.\nSie muss frei rollen."
+   ],
+   "parts": "99948-494:1"
+  },
+  {
+   "text": [
+    "Push a grey 7L axle into each red hub from outside until it is flush on the inner side.\nSlide a grey bush onto each axle up to the hub.",
+    "Skyv en grå 7L-aksel inn i hvert røde nav utenfra til den er i flukt på innsiden.\nSkyv en grå bøssing på hver aksel helt inn til navet.",
+    "Вставьте снаружи серую ось 7L в каждую красную ступицу так, чтобы её конец был вровень с внутренней стороной.\nНаденьте на каждую ось серую втулку до ступицы.",
+    "Schiebe eine graue 7L-Achse von außen in jede rote Nabe, bis sie innen bündig ist.\nSchiebe auf jede Achse eine graue Buchse bis an die Nabe."
+   ],
+   "parts": "44294-71:2 3713-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Pull a 56 mm tyre onto each grey six-spoke rim.\nSlide the wheels on with the deep side out.\nProp up the front of the EV3 until the front rollers are on.",
+    "Sett et 56 mm dekk på hver grå felg med seks eiker.\nSkyv hjulene på med den dype siden ut.\nStøtt EV3-klossen foran til frontrullene sitter på.",
+    "Наденьте шину 56 мм на каждый серый обод с шестью спицами.\nНаденьте колёса на оси глубокой стороной наружу.\nПодоприте переднюю часть блока EV3, пока не поставите передние ролики.",
+    "Ziehe einen 56-mm-Reifen auf jede graue Felge mit sechs Speichen.\nSchiebe die Räder mit der tiefen Seite nach außen auf.\nStütze den EV3-Stein vorn ab, bis die Frontrollen sitzen."
+   ],
+   "parts": "56908-71:2 41897-0:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Lock each wheel with a grey bush, flush with the axle end.\nTurn both wheels by hand.\nThey must not touch the grey angles.",
+    "Lås hvert hjul med en grå bøssing i flukt med akselenden.\nDrei begge hjulene for hånd.\nDe skal ikke berøre de grå vinklene.",
+    "Закрепите каждое колесо серой втулкой вровень с концом оси.\nПроверните оба колеса рукой.\nОни не должны задевать серые уголки.",
+    "Sichere jedes Rad mit einer grauen Buchse, bündig mit dem Achsende.\nDrehe beide Räder von Hand.\nSie dürfen die grauen Winkel nicht berühren."
+   ],
+   "parts": "3713-71:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Build two front rollers.\nPress the round end of a tan axle pin into the last hole of each grey 11L beam.\nAdd a thin grey pulley wheel and a yellow half bush.",
+    "Bygg to frontruller.\nTrykk den runde enden av en beige akselpinne inn i det siste hullet i hver grå 11L-bjelke.\nSett på en tynn grå remskive og en gul halvbøssing.",
+    "Соберите два передних ролика.\nВставьте круглый конец бежевого осевого штифта в последнее отверстие каждой серой балки 11L.\nНаденьте тонкий серый шкив и жёлтую полувтулку.",
+    "Baue zwei Frontrollen.\nDrücke das runde Ende eines beigen Achsstifts in das letzte Loch jedes grauen 11L-Balkens.\nStecke eine schmale graue Riemenscheibe und eine gelbe Halbbuchse auf."
+   ],
+   "parts": "32525-71:2 3749-19:2 4185b-72:2 32123b-14:2",
+   "detail": 1
+  },
+  {
+   "text": [
+    "On each side of the EV3, press two black pins into the middle and lower hole of the upright row near ports 1 to 4.\nPress the top two holes of a roller beam onto each pair of pins, rollers outside.",
+    "Trykk to svarte pinner på hver side av EV3 i midterste og nederste hull i den loddrette raden ved port 1 til 4.\nTrykk de to øverste hullene i en rullebjelke på hvert pinnepar, med rullene utvendig.",
+    "С каждой стороны блока EV3 вставьте два чёрных штифта в среднее и нижнее отверстия вертикального ряда у портов 1–4.\nНа каждую пару штифтов наденьте балку с роликами двумя верхними отверстиями, ролики снаружи.",
+    "Drücke an jeder Seite des EV3-Steins zwei schwarze Stifte in das mittlere und das untere Loch der senkrechten Reihe bei den Anschlüssen 1 bis 4.\nDrücke auf jedes Stiftpaar einen Rollenbalken mit seinen oberen zwei Löchern, die Rollen liegen außen."
+   ],
+   "parts": "2780-0:4",
+   "detail": 1
+  },
+  {
+   "text": [
+    "Look from behind.\nConnect the left motor to port B and the right motor to port C with the 25 cm cables.",
+    "Se bakfra.\nKoble venstre motor til port B og høyre motor til port C med kablene på 25 cm.",
+    "Посмотрите сзади.\nКабелями 25 см подключите левый мотор к порту B, правый к порту C.",
+    "Schau von hinten.\nVerbinde mit den 25-cm-Kabeln den linken Motor mit Anschluss B und den rechten Motor mit Anschluss C."
+   ],
+   "parts": ""
+  },
+  {
+   "text": [
+    "Stand the cart on the floor.\nBoth wheels and the steel ball must touch it.\nThe rollers hang 1 to 2 mm above it and must turn freely.",
+    "Sett vognen på gulvet.\nBegge hjulene og stålkulen skal stå på gulvet.\nRullene henger 1 til 2 mm over det og skal gå lett rundt.",
+    "Поставьте тележку на пол.\nПола должны касаться оба колеса и стальной шар.\nРолики висят в 1–2 мм над полом и должны легко вращаться.",
+    "Stelle den Wagen auf den Boden.\nBeide Räder und die Stahlkugel müssen ihn berühren.\nDie Rollen hängen 1 bis 2 mm darüber und müssen sich leicht drehen."
+   ],
+   "parts": ""
+  }
+ ]
+}

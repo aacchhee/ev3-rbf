@@ -9,6 +9,11 @@ import 'monaco-editor/esm/vs/editor/contrib/hover/browser/hover.js';
 monaco.languages.register({id:'python'});
 monaco.languages.setLanguageConfiguration('python',conf);
 monaco.languages.setMonarchTokensProvider('python',language);
+// The code sits on the same ink as the command bar.
+monaco.editor.defineTheme('brick',{base:'vs-dark',inherit:true,
+  rules:[{token:'comment',foreground:'9fc7a8'}],
+  colors:{'editor.background':'#172541','editorLineNumber.foreground':'#8494b3',
+    'editorLineNumber.activeForeground':'#e9edf6','editor.lineHighlightBorder':'#2b3d61'}});
 let view, setting=false;
 const input=document.getElementById('code'), host=document.getElementById('pythonEditor');
 
@@ -21,7 +26,7 @@ export function display(active,label){
     try {
       host.hidden=false;
       view=monaco.editor.create(host,{
-        value:input.value, language:'python', theme:'vs-dark', ariaLabel:label,
+        value:input.value, language:'python', theme:'brick', ariaLabel:label,
         automaticLayout:true, minimap:{enabled:false}, contextmenu:false,
         fontFamily:'Consolas, "Cascadia Mono", monospace', lineNumbersMinChars:2,
         detectIndentation:false,insertSpaces:true,tabSize:4,indentSize:4,autoIndent:'full',
@@ -47,7 +52,7 @@ export function display(active,label){
   host.hidden=!active || !view;
   if (!active || !view) return;
   view.updateOptions({ariaLabel:label});
-  size(Number(getComputedStyle(document.documentElement).getPropertyValue('--size'))||1);
+  size(Number(getComputedStyle(document.documentElement).getPropertyValue('--code-size'))||1);
   if (view.getValue()!==input.value) {
     setting=true;
     try {
@@ -58,15 +63,17 @@ export function display(active,label){
   }
   view.layout();
 }
-export function annotate(issue,hint,help) {
+export function annotate(notes) {
   if (!view) return;
-  const model=view.getModel(),markers=[];
-  function mark(line,message,severity,end){
-    if(!line||line>model.getLineCount()) return;
-    markers.push({startLineNumber:line,endLineNumber:line,startColumn:1,
-      endColumn:end||model.getLineMaxColumn(line),severity,message});
-  }
-  if(issue) mark(issue.line,issue.message,monaco.MarkerSeverity.Error);
-  if(hint) mark(hint,help,monaco.MarkerSeverity.Warning,model.getLineFirstNonWhitespaceColumn(hint));
-  monaco.editor.setModelMarkers(model,'brick-studio',markers);
+  const model=view.getModel();
+  monaco.editor.setModelMarkers(model,'brick-studio',notes
+    .filter(({line})=>line && line<=model.getLineCount())
+    .map(({line,text,soft})=>({startLineNumber:line,endLineNumber:line,
+      startColumn:model.getLineFirstNonWhitespaceColumn(line)||1,endColumn:model.getLineMaxColumn(line),
+      severity:soft ? monaco.MarkerSeverity.Warning : monaco.MarkerSeverity.Error,message:text})));
+}
+export function reveal(line) {
+  if (!view || line>view.getModel().getLineCount()) return;
+  view.revealLineInCenterIfOutsideViewport(line);
+  view.setPosition({lineNumber:line,column:view.getModel().getLineMaxColumn(line)});
 }

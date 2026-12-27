@@ -41,7 +41,7 @@ class Cor3(Robot):
 
 
 class DroidBotJr(_ModularBase):
-    """A single color sensor and an infrared module on the Home version."""
+    """Home version with one color sensor. The infrared sensor on 4 looks backwards."""
 
 
 class Homi3(_ModularBase):
@@ -77,17 +77,19 @@ class NxtRov3r(Robot):
 
 
 class NxtBot(Robot):
-    @command
-    def left_escape(self):
-        self._drive_wheels(0.2, speed=-15, turn=-70)
+    """One touch sensor in front on 1 and one at the back on 2. Drive away from the end that was hit."""
 
     @command
-    def right_escape(self):
+    def back_out(self):
         self._drive_wheels(0.2, speed=-15, turn=70)
+
+    @command
+    def pull_away(self):
+        self._drive_wheels(0.2, speed=15, turn=70)
 
 
 class NxtDrivingBase(TwoWheelVehicle):
-    """Use measured geometry for a converted NXT chassis."""
+    """Use measured geometry for an NXT chassis with an EV3 brick."""
 
 
 class NxtCampBot(Robot):
@@ -162,6 +164,11 @@ class Wytch3(Robot):
 
 
 class Seesaw(Mechanism):
+    """The legs reach about 10° to 65° below level, by calculation. Raise both by hand before a run.
+
+    Positive power is meant to push a leg down, as in the author's own program.
+    """
+
     @command
     def rock_once(self):
         rock(self, "B", 20)
@@ -179,9 +186,11 @@ class Porter(Mechanism):
 
 
 class ImPossibleToo(Mechanism):
+    """The first 120 degrees each way only lean the robot over. The rest swings the lifted foot."""
+
     @command
     def advance_crank(self):
-        self.motor("A", degrees=90, speed=15)
+        rock(self, "A", 240)
 
 
 class Roost3r(Mechanism):
@@ -222,6 +231,10 @@ def _configurations(model):
                 {**model.wiring, "1": "color"}, "A24")
 
 
+# EV3 large motors do not fit the mounts of these NXT chassis, so the NXT motors stay.
+NXT = {"B": "motor", "C": "motor"}
+
+
 # The key is also the offline example name. NXT+EV3 means a conversion, never an NXT target.
 def _builds():
     yield from MODULAR.values()
@@ -231,7 +244,7 @@ def _builds():
                 {**tool, "1": "color", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A24")
     yield Model(45544, "COR3", Cor3, "cor3", tool)
     yield Model(31313, "DroidBot Jr", DroidBotJr, "droidbot-jr",
-                {**tool, "1": "touch", "2": "gyro", "3": "color", "4": "infrared"}, "A123")
+                {**tool, "1": "touch", "3": "color", "4": "infrared"}, "A13")
     yield Model(31313, "HOMI3", Homi3, "homi3", {**tool, "1": "color"}, "A")
     yield Model(45544, "Endeavour", Endeavour, "endeavour",
                 {**tool, "1": "touch", "2": "gyro", "3": "color", "4": "ultrasonic"}, "A23")
@@ -239,12 +252,12 @@ def _builds():
     yield Model(45544, "Compact Bot", CompactBot, "compact-bot", {**large_tool, "2": "gyro"}, "2")
 
     yield Model("NXT+EV3", "Cyberbot", Cyberbot, "cyberbot",
-                {**tool, "1": "touch", "3": "color", "4": "ultrasonic"}, "A4")
+                {**NXT, "A": "motor", "1": "touch", "3": "color", "4": "ultrasonic"}, "A34")
     bumpers = {**BASE, "1": "touch", "2": "touch"}
     yield Model("NXT+EV3", "NXT Rov3r", NxtRov3r, "nxt-rov3r", {**bumpers, "A": "large"}, "A")
-    yield Model("NXT+EV3", "NXTBot", NxtBot, "nxtbot", {**bumpers, "3": "color"}, "3")
-    yield Model("NXT+EV3", "NXT Driving Base", NxtDrivingBase, "nxt-driving-base", BASE)
-    yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", BASE)
+    yield Model("NXT+EV3", "NXTBot", NxtBot, "nxtbot", {**bumpers, **NXT, "3": "color"}, "3")
+    yield Model("NXT+EV3", "NXT Driving Base", NxtDrivingBase, "nxt-driving-base", NXT)
+    yield Model("NXT+EV3", "NXT Camp Bot", NxtCampBot, "nxt-camp-bot", NXT)
     yield Model("NXT+EV3", "DomaBot", DomaBot, "domabot", {**BASE, "1": "touch"})
 
     edges = {"1": "color", "3": "color"}
@@ -254,15 +267,15 @@ def _builds():
                 {"A": "large", "D": "large", "1": "color", "4": "color"})
     yield Model("EV3", "SamBot", SamBot, "sambot", {**BASE, "2": "ultrasonic", "4": "ultrasonic"})
     yield Model("NXT+EV3", "4WD Sumo Bot", FourWheelSumo, "four-wheel-sumo",
-                {**BASE, "3": "color", "4": "ultrasonic"})
+                {**NXT, "3": "color", "4": "ultrasonic"})
     yield Model(31313, "Flipper SumoBot", FlipperSumo, "flipper-sumo",
                 {**tool, "3": "color", "4": "infrared"})
 
     yield Model(45544, "Quadcopter", Quadcopter, "quadcopter", {p: "large" for p in "ABCD"})
     yield Model(31313, "Wytch3", Wytch3, "wytch3", {**tool, "4": "infrared"}, "A")
-    yield Model(45544, "Seesaw", Seesaw, "seesaw", BASE)
+    yield Model("45544 + 45560", "Seesaw", Seesaw, "seesaw", BASE)
     yield Model(31313, "Porter Robot", Porter, "porter", {"A": "medium", "D": "large", "4": "infrared"})
-    yield Model(31313, "I'm Possible Too", ImPossibleToo, "im-possible-too", {"A": "medium"})
+    yield Model("EV3", "I'm Possible Too", ImPossibleToo, "im-possible-too", {"A": "medium"})
     yield Model(31313, "Roost3r", Roost3r, "roost3r", {"B": "large", "4": "infrared"})
     yield Model(31313, "East3r Bunny", East3rBunny, "east3r-bunny", tool)
 

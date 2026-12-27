@@ -57,23 +57,6 @@ class BrickParity(unittest.TestCase):
                         self.assertEqual((bool(preview["events"]), bool(tones(saved)), bool(tones(live))),
                                          (expected, expected, expected))
 
-    def test_until_limit_and_last_condition_check(self):
-        lesson = Lesson(from_python(UNTIL))
-        robot = lesson.robot()
-        for count in (0, 99, 100, 101, 127, 128, 150, 256, 499, 500):
-            with self.subTest(success_after=count):
-                events, status, _ = simulate(robot, samples=[0]*count + [100])
-                self.assertNotEqual(status[-1], Result.LOOP_LIMIT)
-                self.assertEqual(tones(events)[-1][2], 523)
-                preview = lesson.simulate({"touch1": [[count/10, 1]]}, seconds=60)
-                self.assertEqual(preview["events"], [[count/10, "tone", 523, .1, 100]])
-        _, status, _ = simulate(robot, samples=[0]*501)
-        self.assertEqual(status[-1], Result.LOOP_LIMIT)
-        for press in (50.1, 55, 60):
-            with self.subTest(too_late=press):
-                with self.assertRaisesRegex(ValueError, "500"):
-                    lesson.simulate({"touch1": [[press, 1]]}, seconds=60)
-
 
 class StudentFiles(unittest.TestCase):
     def test_windows_rejects_long_files_without_returning_a_prefix(self):

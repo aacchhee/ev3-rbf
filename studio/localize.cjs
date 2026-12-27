@@ -43,3 +43,4 @@ module.exports = function stage(dist) {
   fs.writeFileSync(dist+'/ui.json',JSON.stringify(ui));
   console.log(keys(names).length+' languages checked against '+keys(blocks).length+' block signatures');
 };
+module.exports.python = python;

@@ -45,7 +45,7 @@ All guide sections have English, Norwegian Bokmål, Russian and German text. Tra
 | [Enterprise](https://ev3lessons.com/RobotDesigns/instructions/Enterprise.pdf) | Illustrated steps | 8 | 24 steps and details | `enterprise` (46)<br>`enterprise-range` (46)<br>`enterprise-dual` (46) |
 | [Endeavour](https://ev3lessons.com/RobotDesigns/instructions/Endeavour.lxf) | Model views | 1 | Final view | `endeavour` (43) |
 | [Driving Bas3](https://ev3lessons.com/RobotDesigns/instructions/DrivingBas3.pdf) | Manual with milestones | 132 | 5 details | `driving-bas3` (23) |
-| [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | Illustrated steps | 8 | 20 steps and details | `discovery` (43)<br>`discovery-range` (43)<br>`discovery-dual` (43) |
+| [Discovery](https://ev3lessons.com/RobotDesigns/instructions/discovery.pdf) | Illustrated steps | 8 | 27 steps and details | `discovery` (43)<br>`discovery-range` (43)<br>`discovery-dual` (43) |
 | [Compact Bot](https://ev3lessons.com/RobotDesigns/instructions/compact-bot_ball-caster.lxf) | Model views | 1 | Final view | `compact-bot` (27) |
 | [Cyberbot](https://ev3lessons.com/RobotDesigns/instructions/cyberbot.lxf) | Model views | 1 | Robot and sensor module | `cyberbot` (38) |
 | [NXT Rov3r](https://ev3lessons.com/RobotDesigns/instructions/NXTRov3r.pdf) | Manual with milestones | 109 | 7 details | `nxt-rov3r` (26) |

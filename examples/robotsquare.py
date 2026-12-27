@@ -65,11 +65,11 @@ def kraz3(robot):
         robot.drive(0.2, speed=15)
 
 
-@brick_lesson(robot=MrB3am)
+@brick_lesson(robot=MrB3am, max_iterations=17)
 def mr_b3am(robot):
-    """Count fixed feed increments under a light beam. No calibrated length claim."""
+    """Feed a bright beam hole by hole past the sensor. The count is close to its holes."""
     count = 0
-    for _ in range(8):
+    while count < 17:  # The longest beam has 15 holes.
         light = robot.reflection(3)
         robot.log(light, count)
         if light < 40:
@@ -80,7 +80,7 @@ def mr_b3am(robot):
             break
         robot.feed()
         count += 1
-    if count == 8:
+    if count == 17:
         robot.show("Check feed")
 
 
@@ -95,7 +95,10 @@ def plott3r(robot):
 
 @brick_lesson(robot=Wack3m)
 def wack3m(robot):
-    """Use an empty target bank. A simulated touch after the stroke counts as a hit."""
+    """Use an empty target bank with every crank back at its stop.
+
+    A simulated touch after the stroke counts as a hit.
+    """
     proximity = robot.proximity(4)
     held = robot.pressed(1)
     robot.log(proximity, held)

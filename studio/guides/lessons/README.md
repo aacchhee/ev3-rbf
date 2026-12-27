@@ -15,6 +15,7 @@ on an 850 × 1100 reference grid. Each heading and step contains four Quarto
 spans marked with the language codes `en`, `nb`, `ru` and `de`. Translations share
 the same step number, page and image coordinates. The complete pages remain available alongside the steps.
 Enterprise skips the printed number 18, so the rear view serves as a check with no new pieces.
+Discovery shows the motor module of the printed step 14 as steps 14 to 21, one joint at a time, so the printed steps 15 to 20 are our steps 22 to 27.
 
 Original PDF SHA-256 digests
 

@@ -5,7 +5,7 @@ Each family uses the logical wiring in its original lesson.
 """
 
 from methods import wheel_method
-from model_base import travel
+from model_base import rock, travel
 from robot import brick_method, command
 
 
@@ -182,8 +182,8 @@ class Spin:
 class BalanceBeam:
     @command
     def tilt(self, degrees=15):
-        _axis(self, "B", degrees, 20)
-        _axis(self, "C", -degrees, 20)
+        """One leg pushes down and comes back up. Positive uses the rider on B, negative the one on C."""
+        rock(self, "B" if degrees > 0 else "C", travel(degrees, 20))
 
 
 class Barrow:
@@ -268,12 +268,14 @@ class Feeder:
 
 class Plotter:
     @command
-    def pen(self, degrees=10):
-        _axis(self, "A", degrees, 15)
+    def pen(self, degrees=180):
+        # Start with the grey rod at its lowest. By calculation it meets the carriage at about
+        # 85 degrees. Half a turn lifts the pen, the next half turn either way lowers it.
+        _axis(self, "B", degrees, 180)
 
     @command
     def move_x(self, degrees=20):
-        _axis(self, "B", degrees, 25)
+        _axis(self, "A", degrees, 25)
 
     @command
     def move_y(self, degrees=20):

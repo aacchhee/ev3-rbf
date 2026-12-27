@@ -2,7 +2,9 @@
 const entry = new URL(location.href);
 window.addEventListener('DOMContentLoaded', () => {
   const tabs = document.querySelector('.panel-tabset .nav-tabs');
-  if (tabs) tabs.after(siteLanguage);
+  if (tabs) tabs.after(siteLanguage,siteAI);
+  // What is loading, or what went wrong, stands right after the guides.
+  tabs?.append(siteState);
   if (tabs) new ResizeObserver(() => {
     document.documentElement.style.setProperty('--tabs', tabs.getBoundingClientRect().bottom+window.scrollY+'px');
   }).observe(tabs);
@@ -17,9 +19,29 @@ const editorFrame=document.getElementById('studioFrame'),guideFrame=document.get
 const labels={
   en:['Build guides','About Brick Studio','Brick Studio source','changes','Isolation worker','Manuals and redraws based on'],
   nb:['Byggeveiledninger','Om Brick Studio','Kildekode for Brick Studio','endringer','Isolasjonsmodul','Byggeveiledninger og nye tegninger basert på'],
-  ru:['Инструкции по сборке','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
-  de:['Bauanleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
+  ru:['Инструкции','О Brick Studio','Исходный код Brick Studio','изменения','Модуль изоляции','Инструкции и новые иллюстрации по материалам'],
+  de:['Anleitungen','Über Brick Studio','Quellcode von Brick Studio','Änderungen','Isolationsmodul','Anleitungen und neue Zeichnungen nach Vorlagen von']
 };
+const loading={
+  en:['Loading the editor…','The editor could not load. Check the internet connection.','Reload Brick Studio'],
+  nb:['Laster redigeringen …','Redigeringen kunne ikke lastes. Sjekk nettforbindelsen.','Last Brick Studio på nytt'],
+  ru:['Загружается редактор…','Редактор не загрузился. Проверьте подключение к интернету.','Перезагрузить Brick Studio'],
+  de:['Editor wird geladen …','Der Editor konnte nicht geladen werden. Prüfe die Internetverbindung.','Brick Studio neu laden']
+};
+const siteState=document.getElementById('siteState');
+siteState.lastChild.onclick=()=>location.reload();
+let heard=false;
+function showState({text,failed,ready,reload}) {
+  siteState.firstChild.textContent=siteState.title=text;
+  siteState.className=failed ? 'failed' : ready ? 'ready' : '';
+  siteState.hidden=!text;
+  siteState.lastChild.hidden=!failed;
+  siteState.lastChild.textContent=reload;
+}
+// An editor that arrives without its scripts can't explain itself.
+document.getElementById('studioFrame').addEventListener('load',()=>setTimeout(()=>{
+  if (!heard) showState({text:loading[current][1],failed:true,reload:loading[current][2]});
+},1500));
 const siteLanguage=document.getElementById('siteLanguage');
 siteLanguage.onchange=()=>{
   setLanguage(siteLanguage.value);
@@ -27,11 +49,19 @@ siteLanguage.onchange=()=>{
   for (const frame of [editorFrame,guideFrame])
     frame.contentWindow.postMessage({studioLanguage:current},location.origin);
 };
+// The settings belong to the editor, where the questions are asked.
+const siteAI=document.getElementById('siteAI');
+siteAI.onclick=()=>{
+  document.querySelector('.nav-tabs .nav-link').click();
+  editorFrame.contentWindow.postMessage({studioAI:true},location.origin);
+};
 let current='en';
 function setLanguage(id) {
   if (typeof id!=='string' || !Object.hasOwn(labels,id)) return;
   siteLanguage.value=current=document.documentElement.lang=id;
-  siteLanguage.setAttribute('aria-label',{en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id]);
+  siteLanguage.title={en:'Language',nb:'Språk',ru:'Язык',de:'Sprache'}[id];
+  siteLanguage.setAttribute('aria-label',siteLanguage.title);
+  siteAI.title=siteAI.ariaLabel={en:'AI settings',nb:'KI-innstillinger',ru:'Настройки ИИ',de:'KI-Einstellungen'}[id];
   const [guides,about,...links]=labels[id];
   document.querySelector('.nav-tabs .nav-item:nth-child(2) .nav-link').textContent=guides;
   document.querySelector('#credits summary').setAttribute('aria-label',about);
@@ -49,9 +79,15 @@ try {
     history.replaceState(history.state,'',entry);
   }
 } catch {}
+if (!heard) showState({text:loading[current][0]});
 window.addEventListener('message',event=>{
   if (event.origin!==location.origin) return;
   const fromEditor=event.source===editorFrame.contentWindow;
+  if (fromEditor && event.data?.studioState) {
+    heard=true;
+    showState(event.data.studioState);
+    return;
+  }
   if (!fromEditor && event.source!==guideFrame.contentWindow) return;
   if (!fromEditor && event.data?.guide==='compact') {
     document.documentElement.classList.toggle('compact-guide',event.data.active===true);

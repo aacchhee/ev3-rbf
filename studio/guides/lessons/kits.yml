@@ -420,72 +420,6 @@ spik3r:
         - page: 71
           text: ["Build the two front pincers. Mount the infrared eyes between them and build the separate beacon holder last.", "Bygg begge klørne foran. Fest IR-øynene mellom dem og bygg den løse holderen til IR-senderen til slutt.", "Соберите передние клешни. Между ними поставьте ИК-датчик. В конце соберите отдельную подставку для маяка.", "Baue beide Scheren vorn. Setze die Infrarotaugen dazwischen und baue zuletzt den separaten Halter für die Fernsteuerung."]
 
-rac3r:
-  credit: ["Laurens Valk · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Laurens Valk · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Laurens Valk · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Laurens Valk · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
-  chapters:
-    - title: ["Front steering", "Styring foran", "Рулевой механизм", "Vorderradlenkung"]
-      steps:
-        - page: 2
-          text: ["Use the parts picture to match axle lengths. Set aside the four tyres and find the medium motor.", "Finn riktige aksellengder på delebildet. Legg de fire dekkene til side og finn den mellomstore motoren.", "Сверьте длины осей со списком деталей. Отложите четыре шины и найдите средний мотор.", "Vergleiche die Achslängen mit der Teileübersicht. Lege die vier Reifen beiseite und suche den mittleren Motor."]
-        - page: 3
-          text: ["Fit the two long black beams to the steering motor. Build the red and black linkage across the front.", "Fest de to lange svarte bjelkene til styremotoren. Bygg den røde og svarte styrestangen på tvers foran.", "Прикрепите две длинные чёрные балки к рулевому мотору. Спереди соберите красно-чёрную поперечную тягу.", "Stecke die beiden langen schwarzen Balken an den Lenkmotor. Baue die rot-schwarze Lenkstange quer vor den Motor."]
-        - page: 9
-          text: ["Fit a large motor on each side. Join the motors with the rectangular frame and leave the rear hubs clear.", "Fest en stor motor på hver side. Koble dem sammen med den rektangulære rammen og hold navene bak frie.", "Установите по большому мотору с обеих сторон. Соедините их прямоугольной рамой, оставив задние ступицы открытыми.", "Setze an jede Seite einen großen Motor. Verbinde beide mit dem rechteckigen Rahmen und lass die hinteren Naben frei."]
-        - page: 12
-          text: ["Assemble the front axle with two wheels. Attach it under the steering links with the wheels parallel.", "Bygg forakslingen med to hjul. Fest den under styrestagene med hjulene parallelle.", "Соберите переднюю ось с двумя колёсами. Закрепите её под рулевыми тягами, поставив колёса параллельно.", "Baue die Vorderachse mit zwei Rädern. Befestige sie mit parallelen Rädern unter den Lenkstangen."]
-    - title: ["Truck cab", "Førerhus", "Кабина", "Fahrerhaus"]
-      steps:
-        - page: 14
-          text: ["Make one side panel for each side and fit the rear wheels. Build the white bumper across the front.", "Lag ett sidepanel til hver side og monter bakhjulene. Bygg den hvite støtfangeren foran.", "Соберите боковые панели и установите задние колёса. Спереди поставьте белый бампер.", "Baue beide Seitenteile und bringe die Hinterräder an. Setze die weiße Stoßstange vorn an."]
-        - page: 20
-          text: ["Point the infrared eyes forward. Fit the cab panels around the sensor and the roof support above it.", "Rett IR-øynene frem. Monter førerhusplatene rundt sensoren og takstøtten over den.", "Направьте ИК-датчик вперёд. Установите вокруг него панели кабины, а сверху — опору крыши.", "Richte die Infrarotaugen nach vorn. Montiere die Fahrerhausteile um den Sensor und die Dachstütze darüber."]
-        - page: 28
-          text: ["Stand the EV3 on its side behind the cab. Follow the final photographs to route the cables between the motors.", "Sett EV3-klossen på høykant bak førerhuset. Følg de siste bildene for å legge kablene mellom motorene.", "Поставьте EV3 на ребро за кабиной. По последним фотографиям проложите кабели между моторами.", "Stelle den EV3 hochkant hinter das Fahrerhaus. Verlege die Kabel wie auf den letzten Fotos zwischen den Motoren."]
-
-robodoz3r:
-  credit: ["Mark Crosbie · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Mark Crosbie · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Mark Crosbie · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Mark Crosbie · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
-  chapters:
-    - title: ["Wide blade", "Bredt skjær", "Широкий отвал", "Breites Schild"]
-      steps:
-        - page: 2
-          text: ["Turn the EV3 face down. Build the two black rails on its back and lay in the first cables.", "Legg EV3-klossen med skjermen ned. Fest de to svarte skinnene på baksiden og legg inn de første kablene.", "Положите EV3 экраном вниз. Закрепите сзади две чёрные планки и проложите первые кабели.", "Lege den EV3 mit dem Display nach unten. Setze hinten die beiden schwarzen Leisten auf und lege die ersten Kabel ein."]
-        - page: 6
-          text: ["Attach the medium motor to the rails. Keep its red drive end towards the blade.", "Fest den mellomstore motoren på skinnene. Vend den røde drivenden mot skjæret.", "Закрепите средний мотор на планках красным приводным концом к отвалу.", "Stecke den mittleren Motor mit dem roten Antrieb zum Schild auf die Leisten."]
-        - page: 11
-          text: ["Add the curved black pieces side by side to make a wide scoop. Pin the blade to the two lifting arms.", "Sett de buede svarte delene ved siden av hverandre til et bredt skjær. Fest skjæret til de to løftearmene.", "Соедините изогнутые чёрные детали в широкий отвал. Закрепите его на двух подъёмных рычагах.", "Stecke die gebogenen schwarzen Teile nebeneinander zu einem breiten Schild. Befestige es an den beiden Hubarmen."]
-    - title: ["Cab and tracks", "Førerhus og belter", "Кабина и гусеницы", "Fahrerhaus und Ketten"]
-      steps:
-        - page: 19
-          text: ["Fit the infrared sensor to the curved cab frame. Add the black cover and the red rear rail.", "Fest IR-sensoren på den buede førerhusrammen. Monter det svarte dekselet og den røde listen bak.", "Установите ИК-датчик на изогнутую раму кабины. Добавьте чёрную крышку и красную заднюю перекладину.", "Stecke den Infrarotsensor an den gebogenen Fahrerhausrahmen. Ergänze die schwarze Abdeckung und die rote Strebe hinten."]
-        - page: 36
-          text: ["Build the rear motor pair around the grey frame. Use the coloured lines to route the cables before joining the sections.", "Monter de to bakre motorene rundt den grå rammen. Følg fargelinjene og legg kablene før du setter delene sammen.", "Соберите заднюю пару моторов вокруг серой рамы. Перед стыковкой проложите кабели по цветным линиям.", "Baue das hintere Motorpaar um den grauen Rahmen. Verlege die Kabel vor dem Verbinden entlang der farbigen Linien."]
-        - page: 44
-          text: ["Build one track frame at a time. Loop a tread over each pair of wheels with the teeth inside.", "Bygg én belteramme om gangen. Legg et belte rundt hvert hjulpar med tennene inn.", "Соберите рамы гусениц по очереди. Наденьте ленты на пары колёс зубцами внутрь.", "Baue die Kettenrahmen nacheinander. Lege je eine Kette mit den Zähnen nach innen um jedes Radpaar."]
-        - page: 63
-          text: ["Compare the side view with your cables. Check the loops beside the blade and under the rear motors.", "Sammenlign kablene med sidebildet. Sjekk buene ved skjæret og under motorene bak.", "Сверьте кабели с видом сбоку. Проверьте петли у отвала и под задними моторами.", "Vergleiche die Kabelführung mit der Seitenansicht. Prüfe die Schlaufen am Schild und unter den hinteren Motoren."]
-
-bobb3e:
-  credit: ["Kenneth Madsen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Kenneth Madsen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Kenneth Madsen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Kenneth Madsen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
-  chapters:
-    - title: ["Low tracked base", "Lavt belteunderstell", "Низкое шасси", "Flaches Fahrwerk"]
-      steps:
-        - page: 2
-          text: ["Place the large motors side by side. Fit the blue pins and the rear connectors before turning them over.", "Legg de store motorene ved siden av hverandre. Fest de blå pinnene og koblingene bak før du snur dem.", "Положите большие моторы рядом. Перед переворотом вставьте синие штифты и задние соединители.", "Lege die großen Motoren nebeneinander. Bringe vor dem Umdrehen die blauen Stifte und die hinteren Verbinder an."]
-        - page: 5
-          text: ["Build the first track frame with its curved side rail. Fit the small wheels and attach it beside the motor.", "Bygg den første belterammen med buet sidelist. Sett på de små hjulene og fest rammen ved motoren.", "Соберите первую раму гусеницы с изогнутой боковой планкой. Добавьте маленькие колёса и закрепите раму рядом с мотором.", "Baue den ersten Kettenrahmen mit gebogener Seitenleiste. Montiere die kleinen Räder und setze den Rahmen neben den Motor."]
-        - page: 13
-          text: ["Mirror the frame on the other side. Stretch both treads over the wheels and check they sit in the grooves.", "Speilvend rammen på den andre siden. Tre begge beltene rundt hjulene og sjekk at de ligger i sporene.", "Соберите вторую раму зеркально. Наденьте обе гусеницы и проверьте, что они попали в пазы колёс.", "Baue den zweiten Rahmen spiegelbildlich. Lege beide Ketten um die Räder und prüfe, ob sie in den Rillen sitzen."]
-        - page: 23
-          text: ["Add the two uprights. Plug in the drive leads before standing the brick against the back of the forklift.", "Sett på de to loddrette støttene. Koble til motorkablene før du setter klossen opp bakerst på trucken.", "Установите две стойки. Подключите кабели моторов перед установкой блока вертикально сзади погрузчика.", "Bringe die beiden Stützen an. Schließe die Antriebskabel an, bevor du den Stein hinten am Stapler aufstellst."]
-    - title: ["Mast and fork", "Mast og gaffel", "Мачта и вилы", "Mast und Gabel"]
-      steps:
-        - page: 41
-          text: ["Build the geared mast on the table. Add the red links and white panels along both sides.", "Bygg masten med tannhjul på bordet. Fest de røde stagene og de hvite platene langs begge sider.", "Соберите мачту с шестернями на столе. Поставьте по бокам красные тяги и белые панели.", "Baue den Mast mit Zahnrädern auf dem Tisch. Befestige an beiden Seiten die roten Streben und weißen Platten."]
-        - page: 57
-          text: ["Put the infrared eyes on their post. Attach the mast to the base and run the sensor wire back to the EV3.", "Sett IR-øynene på stolpen. Fest masten på understellet og før sensorkabelen tilbake til EV3.", "Установите ИК-датчик на стойку. Закрепите мачту на шасси и проведите кабель датчика назад к EV3.", "Setze die Infrarotaugen auf ihre Stütze. Verbinde den Mast mit dem Fahrwerk und führe das Sensorkabel zurück zum EV3."]
-        - page: 67
-          text: ["Fit the two black fork arms to the grey rectangle at equal heights. Pin the empty fork to the lifting links.", "Fest begge svarte gaffelarmene i samme høyde på den grå rammen. Fest den tomme gaffelen til løftestagene.", "Установите чёрные вилы на серой раме на одной высоте. Прикрепите пустые вилы к подъёмным тягам.", "Montiere beide schwarzen Zinken gleich hoch am grauen Rahmen. Befestige die leere Gabel an den Hubstreben."]
-
 dinor3x:
   credit: ["Lasse Lauesen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Lasse Lauesen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Lasse Lauesen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Lasse Lauesen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:
@@ -577,7 +511,7 @@ kraz3:
           text: ["Add the long side arms. Build the separate beacon frame last, with two red blades pointing up.", "Fest de lange armene på sidene. Bygg den løse rammen til senderen til slutt med to røde blader opp.", "Добавьте длинные боковые рычаги. Напоследок соберите отдельную рамку маяка с двумя красными лопастями вверх.", "Bringe die langen Seitenarme an. Baue zuletzt den separaten Rahmen der Fernsteuerung mit zwei roten Blättern nach oben."]
 
 mr-b3am:
-  credit: ["Kenneth Madsen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Kenneth Madsen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Kenneth Madsen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Kenneth Madsen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Kenneth R. Madsen · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Kenneth R. Madsen · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Kenneth R. Madsen · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Kenneth R. Madsen · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:
     - title: ["Feed rollers", "Matevalser", "Подающие ролики", "Einzugsrollen"]
       steps:
@@ -594,34 +528,12 @@ mr-b3am:
         - page: 45
           text: ["Mount the medium motor at the top of the tall side frame. Check the spacing of the red crosspieces.", "Monter den mellomstore motoren øverst på den høye siderammen. Sjekk avstanden mellom de røde tverrstykkene.", "Закрепите средний мотор вверху высокой боковой рамы. Сверьте расстояния между красными перекладинами.", "Setze den mittleren Motor oben an den hohen Seitenrahmen. Prüfe die Abstände der roten Querstücke."]
         - page: 57
-          text: ["Fit the white panels and lower the motor frame onto the roller assembly. Align the openings before pressing the pins in.", "Fest de hvite platene og senk motorrammen på valsene. Rett inn åpningene før du trykker pinnene inn.", "Поставьте белые панели и опустите раму мотора на узел роликов. Совместите отверстия до установки штифтов.", "Setze die weißen Platten auf und senke den Motorrahmen auf die Rollen. Richte die Löcher vor dem Eindrücken der Stifte aus."]
+          text: ["Fit the white panels. Push the motor frame onto the roller assembly from the gear side. Align the openings before pressing the pins in.", "Fest de hvite platene. Skyv motorrammen på valsene fra tannhjulssiden. Rett inn åpningene før du trykker pinnene inn.", "Поставьте белые панели. Надвиньте раму мотора на узел роликов со стороны шестерён. Совместите отверстия до установки штифтов.", "Setze die weißen Platten auf. Schiebe den Motorrahmen von der Zahnradseite auf die Rollen. Richte die Löcher vor dem Eindrücken der Stifte aus."]
         - page: 77
           text: ["Extend the two rails to support the EV3. Attach the brick at an angle and follow the blue and green cable paths.", "Forleng de to skinnene til støtte for EV3. Fest klossen på skrå og følg de blå og grønne kabellinjene.", "Удлините две опорные рейки для EV3. Установите блок под углом и проведите кабели по синей и зелёной линиям.", "Verlängere beide Schienen als Stütze für den EV3. Bringe ihn schräg an und folge den blauen und grünen Kabelwegen."]
 
-plott3r:
-  credit: ["Ralph Hempel · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Ralph Hempel · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Ralph Hempel · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Ralph Hempel · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
-  chapters:
-    - title: ["Paper rollers", "Papirvalser", "Ролики подачи бумаги", "Papierrollen"]
-      steps:
-        - page: 2
-          text: ["Build both sets of black rollers on their axles. Match the gaps in the top view before closing the sides.", "Bygg begge settene med svarte valser på akslingene. Sjekk mellomrommene på bildet ovenfra før du lukker sidene.", "Соберите оба ряда чёрных роликов на осях. Сверьте зазоры с видом сверху перед установкой боковин.", "Baue beide Sätze schwarzer Rollen auf ihren Achsen. Vergleiche vor dem Schließen der Seiten die Abstände mit der Draufsicht."]
-        - page: 8
-          text: ["Attach the grey end frames. Fit the splayed black legs and stand the frame on all four feet.", "Fest de grå enderammene. Monter de skrå svarte beina og sett rammen på alle fire føttene.", "Закрепите серые торцевые рамы. Поставьте наклонные чёрные ножки и установите раму на все четыре опоры.", "Befestige die grauen Endrahmen. Montiere die schrägen schwarzen Beine und stelle den Rahmen auf alle vier Füße."]
-        - page: 19
-          text: ["Turn the frame over as shown to secure the underside. Add the parallel red bars across the top.", "Snu rammen som vist og fest undersiden. Monter de parallelle røde stengene på toppen.", "Переверните раму по рисунку и закрепите нижнюю часть. Сверху поставьте параллельные красные перекладины.", "Drehe den Rahmen wie gezeigt um und sichere die Unterseite. Montiere oben die parallelen roten Stangen."]
-    - title: ["Carriage and pen holder", "Vogn og pennholder", "Каретка и держатель пера", "Schlitten und Stifthalter"]
-      steps:
-        - page: 28
-          text: ["Build the two large motor mounts in turn. Fit one to each side and add the lower braces.", "Bygg de store motorfestene etter tur. Fest ett på hver side og sett på de nedre støttene.", "По очереди соберите крепления больших моторов. Установите по одному с каждой стороны и добавьте нижние распорки.", "Baue die beiden Halter der großen Motoren nacheinander. Setze je einen an jede Seite und montiere die unteren Streben."]
-        - page: 38
-          text: ["Fit the medium motor in its small frame. Attach it along the front and add the curved guides.", "Fest den mellomstore motoren i den lille rammen. Monter den foran og sett på de buede føringene.", "Установите средний мотор в маленькую раму. Прикрепите её спереди и добавьте изогнутые направляющие.", "Setze den mittleren Motor in seinen kleinen Rahmen. Befestige ihn vorn und ergänze die gebogenen Führungen."]
-        - page: 49
-          text: ["Build the pen holder on the black beam. Centre it over the rollers and leave the pen out while checking clearance.", "Bygg pennholderen på den svarte bjelken. Sentrer den over valsene og sjekk klaringen uten penn.", "Соберите держатель пера на чёрной балке. Установите по центру над роликами и проверьте зазоры без пера.", "Baue den Stifthalter auf dem schwarzen Balken. Setze ihn mittig über die Rollen und prüfe den Freiraum ohne Stift."]
-        - page: 53
-          text: ["Place the EV3 beside the printer. Follow the three cable drawings and keep the paper path free.", "Sett EV3 ved siden av skriveren. Følg de tre kabeltegningene og hold papirbanen fri.", "Поставьте EV3 рядом с принтером. По трём рисункам подключите кабели, оставив путь бумаги свободным.", "Stelle den EV3 neben den Drucker. Folge den drei Kabelbildern und lass den Papierweg frei."]
-
 wack3m:
-  credit: ["Martijn Boogaarts · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Martijn Boogaarts · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Martijn Boogaarts · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Martijn Boogaarts · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
+  credit: ["Martyn Boogaarts · LEGO. Follow the original drawings alongside these notes. Open the source if the pictures are missing.", "Martyn Boogaarts · LEGO. Følg originaltegningene sammen med disse tipsene. Åpne kilden hvis bildene mangler.", "Martyn Boogaarts · LEGO. Собирайте по оригинальным рисункам с этими подсказками. Если рисунков нет, откройте источник.", "Martyn Boogaarts · LEGO. Folge den Originalzeichnungen mit diesen Tipps. Öffne die Quelle, falls die Bilder fehlen."]
   chapters:
     - title: ["Three targets", "Tre mål", "Три мишени", "Drei Ziele"]
       steps:

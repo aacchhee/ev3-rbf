@@ -36,6 +36,11 @@ class Result(IntEnum):
     INVALID_SAMPLE = 15
     TARGET = 16
     SCREEN = 17
+    # Only programs with several threads or decimals report these.
+    VALUE = 18
+    SPEED = 19
+    ITEM = 20
+    FULL = 21
 
     def valid_port(self, port: int) -> bool:
         """Device faults name a port. All other results carry zero."""
@@ -58,6 +63,10 @@ class Result(IntEnum):
             Result.LOOP_LIMIT: loop_message(limit) if limit is not None else "Loop limit reached",
             Result.TARGET: "Target not reached",
             Result.SCREEN: "Outside screen",
+            Result.VALUE: "Number out of range",
+            Result.SPEED: "Speed is zero",
+            Result.ITEM: "No such list item",
+            Result.FULL: "List is full",
             Result.MATH: "Arithmetic error",
             Result.PARAMETERS: "Invalid drive",
             Result.WRONG_SENSOR: f"Check sensor on {port}",

@@ -1,0 +1,208 @@
+{
+ "name": "Sample Lab",
+ "kit": "45544 + 45560",
+ "lesson": "",
+ "ports": {},
+ "optional": "",
+ "summary": [
+  "A motor arm presses a soft sample and the sensors show how thick it is.",
+  "En motorarm trykker på en myk prøve, og sensorene viser hvor tykk den er.",
+  "Рычаг с мотором нажимает на мягкий образец, а датчики показывают его толщину.",
+  "Ein Motorarm drückt auf eine weiche Probe, und die Sensoren zeigen, wie dick sie ist."
+ ],
+ "projects": [
+  "measure",
+  "repeat",
+  "bins"
+ ],
+ "use": [
+  [
+   "A small bench for measuring soft things such as a sponge, a foam ball or a balloon. The motor arm presses on the sample from above. The button below tells when the sample is pressed. The ultrasonic sensor looks down through the window in the arm. The clip on the right pinches the neck of a balloon.",
+   "En liten benk for å måle myke ting som en svamp, en skumball eller en ballong. Motorarmen trykker på prøven ovenfra. Knappen under sier fra når prøven blir trykket. Ultralydsensoren ser ned gjennom åpningen i armen. Klemmen til høyre klemmer sammen halsen på en ballong.",
+   "Маленький стенд для измерения мягких вещей: губки, поролонового мячика или воздушного шарика. Рычаг мотора давит на образец сверху. Кнопка внизу сообщает, что образец прижат. Ультразвуковой датчик смотрит вниз через окно рычага. Зажим справа сжимает горлышко шарика.",
+   "Ein kleiner Messtisch für weiche Dinge wie einen Schwamm, einen Schaumstoffball oder einen Luftballon. Der Motorarm drückt von oben auf die Probe. Der Knopf darunter meldet, wenn die Probe gedrückt wird. Der Ultraschallsensor schaut durch das Fenster im Arm nach unten. Die Klemme rechts drückt den Hals eines Luftballons zu."
+  ],
+  [
+   "Program: a positive speed on motor A lowers the arm. First without a sample: hold the arm level by hand, start, lower it with speed 5 until the button on port 1 is pressed and set the angle to 0. Then raise it by 45°. Never raise it by more than 50°, or it hits the upper sensor. Lay a sample up to 6 cm high on the button and lower the arm again until the button is pressed. Each degree less than the first time means about 1.7 mm of height. With a balloon, let air out with the clip and watch the ultrasonic sensor on port 4.",
+   "Program: Positiv fart på motor A senker armen. Først uten prøve: Hold armen vannrett for hånd, start, senk den med fart 5 til knappen på port 1 er trykket, og sett vinkelen til 0. Løft den så 45°. Løft den aldri mer enn 50°, ellers treffer den den øverste sensoren. Legg en prøve på opptil 6 cm på knappen, og senk armen igjen til knappen er trykket. Hver grad mindre enn første gang betyr omtrent 1,7 mm høyde. Med en ballong slipper du ut luft med klemmen og følger med på ultralydsensoren på port 4.",
+   "Программа: положительная скорость мотора A опускает рычаг. Сначала без образца: держите рычаг рукой горизонтально, запустите программу, опускайте его со скоростью 5, пока не нажмётся кнопка на порту 1, и обнулите угол. Затем поднимите рычаг на 45°. Никогда не поднимайте больше чем на 50°, иначе он заденет верхний датчик. Положите на кнопку образец высотой до 6 см и снова опустите рычаг, пока не нажмётся кнопка. Каждый градус меньше, чем в первый раз, — это примерно 1,7 мм высоты. С шариком выпускайте воздух зажимом и следите за ультразвуковым датчиком на порту 4.",
+   "Programm: Eine positive Geschwindigkeit an Motor A senkt den Arm. Zuerst ohne Probe: Halte den Arm von Hand waagerecht, starte, senke ihn mit Geschwindigkeit 5, bis der Knopf an Anschluss 1 gedrückt ist, und setze den Winkel auf 0. Hebe ihn dann um 45°. Hebe ihn nie mehr als 50°, sonst stößt er an den oberen Sensor. Lege eine bis zu 6 cm hohe Probe auf den Knopf und senke den Arm wieder, bis der Knopf gedrückt ist. Jedes Grad weniger als beim ersten Mal bedeutet etwa 1,7 mm Höhe. Bei einem Luftballon lässt du mit der Klemme Luft heraus und beobachtest den Ultraschallsensor an Anschluss 4."
+  ]
+ ],
+ "credit": "Model inspired by Fllcasts",
+ "steps": [
+  {
+   "text": [
+    "You need the sets 45544 and 45560. Leads: two of 25 cm and one of 50 cm. The rechargeable battery and the cover for six AA cells both fit. Front is the end where the tower will stand. Left and right are seen from the rear, looking to the front. Lay a white 15L beam across at the rear and one across in the middle. Lay a grey 11L beam between them, 4L in front of the rear beam and 8L behind the middle one. Its right end lines up with the white ends. Push black pins from above into holes 2, 4, 7 and 15 of the white beams and into holes 3 and 11 of the grey beam. Count from the left.",
+    "Du trenger settene 45544 og 45560. Kabler: to på 25 cm og én på 50 cm. Både det oppladbare batteriet og lokket for seks AA-batterier passer. Foran er enden der tårnet skal stå. Venstre og høyre er sett bakfra, med blikket fremover. Legg en hvit 15L-bjelke på tvers bakerst og en på tvers i midten. Legg en grå 11L-bjelke mellom dem, 4L foran den bakerste og 8L bak den midterste. Den høyre enden er på linje med de hvite endene. Skyv svarte pinner ovenfra inn i hull 2, 4, 7 og 15 i de hvite bjelkene og i hull 3 og 11 i den grå. Tell fra venstre.",
+    "Нужны наборы 45544 и 45560. Кабели: два по 25 см и один 50 см. Подходят и аккумулятор, и крышка для шести батареек AA. Спереди — конец, где будет стоять башня. Лево и право — если смотреть сзади вперёд. Положите поперёк белую балку 15L сзади и ещё одну посередине. Между ними положите серую балку 11L: на 4L впереди задней и на 8L позади средней. Её правый конец на одной линии с белыми концами. Сверху вставьте чёрные штифты в отверстия 2, 4, 7 и 15 белых балок и в отверстия 3 и 11 серой. Считайте слева.",
+    "Du brauchst die Sets 45544 und 45560. Kabel: zwei mit 25 cm und eins mit 50 cm. Der Akku und der Deckel für sechs AA-Batterien passen beide. Vorn ist das Ende, an dem der Turm stehen wird. Links und rechts gelten von hinten nach vorn gesehen. Lege einen weißen 15L-Balken quer nach hinten und einen quer in die Mitte. Lege einen grauen 11L-Balken dazwischen, 4L vor den hinteren und 8L hinter den mittleren. Sein rechtes Ende liegt auf einer Linie mit den weißen Enden. Stecke von oben schwarze Stifte in Loch 2, 4, 7 und 15 der weißen Balken und in Loch 3 und 11 des grauen. Zähle von links."
+   ],
+   "parts": "32278-15:2 32525-71:1 2780-0:10"
+  },
+  {
+   "text": [
+    "Press two white 15L beams lengthwise onto the three crossbars, one on the left row of pins and one on the right row. Count from the rear: holes 3 and 7 and the front end hole go onto the pins. Then push four black pins between them for the motor stand: holes 9 and 11 of the rear white crossbar, holes 5 and 7 of the grey one.",
+    "Trykk to hvite 15L-bjelker på langs på de tre tverrbjelkene, én på den venstre pinnerekken og én på den høyre. Tell bakfra: Hull 3 og 7 og det fremste endehullet går på pinnene. Skyv så inn fire svarte pinner mellom dem til motorstativet: hull 9 og 11 i den bakerste hvite tverrbjelken, hull 5 og 7 i den grå.",
+    "Наденьте вдоль на три поперечины две белые балки 15L: одну на левый ряд штифтов, другую на правый. Считайте сзади: на штифты идут отверстия 3 и 7 и переднее крайнее. Затем вставьте между ними четыре чёрных штифта для подставки мотора: отверстия 9 и 11 задней белой поперечины, отверстия 5 и 7 серой.",
+    "Drücke zwei weiße 15L-Balken längs auf die drei Querbalken, einen auf die linke Stiftreihe und einen auf die rechte. Zähle von hinten: Loch 3 und 7 und das vordere Endloch kommen auf die Stifte. Stecke dann dazwischen vier schwarze Stifte für den Motorständer: Loch 9 und 11 des hinteren weißen Querbalkens, Loch 5 und 7 des grauen."
+   ],
+   "parts": "32278-15:2 2780-0:4"
+  },
+  {
+   "text": [
+    "Lay three more crossbars in front of the middle one: a grey 13L beam 2L in front of it, a second 13L beam 4L further on and a grey 11L beam another 4L further on. The 13L beams stick out to the right. Push black pins into holes 8 and 12 of the middle white crossbar, holes 1 and 5 of both 13L beams and holes 4 and 8 of the 11L beam. All eight pins stand in two straight rows.",
+    "Legg tre tverrbjelker til foran den midterste: en grå 13L-bjelke 2L foran den, en 13L-bjelke til 4L lenger fram og en grå 11L-bjelke enda 4L lenger fram. 13L-bjelkene stikker ut mot høyre. Skyv svarte pinner inn i hull 8 og 12 i den midterste hvite tverrbjelken, hull 1 og 5 i begge 13L-bjelkene og hull 4 og 8 i 11L-bjelken. Alle åtte pinnene står i to rette rekker.",
+    "Положите впереди средней поперечины ещё три: серую балку 13L на 2L впереди, вторую балку 13L ещё на 4L дальше и серую балку 11L ещё на 4L дальше. Балки 13L выступают вправо. Вставьте чёрные штифты в отверстия 8 и 12 средней белой поперечины, в отверстия 1 и 5 обеих балок 13L и в отверстия 4 и 8 балки 11L. Все восемь штифтов стоят двумя прямыми рядами.",
+    "Lege vor den mittleren Querbalken noch drei: einen grauen 13L-Balken 2L davor, einen zweiten 13L-Balken 4L weiter und einen grauen 11L-Balken noch einmal 4L weiter. Die 13L-Balken ragen nach rechts hinaus. Stecke schwarze Stifte in Loch 8 und 12 des mittleren weißen Querbalkens, in Loch 1 und 5 beider 13L-Balken und in Loch 4 und 8 des 11L-Balkens. Alle acht Stifte stehen in zwei geraden Reihen."
+   ],
+   "parts": "41239-71:2 32525-71:1 2780-0:8"
+  },
+  {
+   "text": [
+    "Press two white 15L beams onto the two rows of pins. Count from the rear: holes 4, 6, 10 and 14 go onto the pins. Push black pins from above into holes 11 and 13 of both beams. The tower will stand on them.",
+    "Trykk to hvite 15L-bjelker på de to pinnerekkene. Tell bakfra: Hull 4, 6, 10 og 14 går på pinnene. Skyv svarte pinner ovenfra inn i hull 11 og 13 i begge bjelkene. På dem skal tårnet stå.",
+    "Наденьте на два ряда штифтов две белые балки 15L. Считайте сзади: на штифты идут отверстия 4, 6, 10 и 14. Сверху вставьте чёрные штифты в отверстия 11 и 13 обеих балок. На них будет стоять башня.",
+    "Drücke zwei weiße 15L-Balken auf die zwei Stiftreihen. Zähle von hinten: Loch 4, 6, 10 und 14 kommen auf die Stifte. Stecke von oben schwarze Stifte in Loch 11 und 13 beider Balken. Darauf steht später der Turm."
+   ],
+   "parts": "32278-15:2 2780-0:4"
+  },
+  {
+   "text": [
+    "Stand two grey 5 × 7 frames across on the four pins between the rear beams, long side down. The lower edge has three holes. Use the left one and the middle one. Push black pins into the same two holes of the upper edge.",
+    "Sett to grå 5 × 7-rammer på tvers på de fire pinnene mellom de bakre bjelkene, med langsiden ned. Den nederste kanten har tre hull. Bruk det venstre og det midterste. Skyv svarte pinner inn i de samme to hullene i den øverste kanten.",
+    "Поставьте поперёк на четыре штифта между задними балками две серые рамки 5 × 7 длинной стороной вниз. В нижнем крае три отверстия. Используйте левое и среднее. В такие же два отверстия верхнего края вставьте чёрные штифты.",
+    "Stelle zwei graue 5 × 7-Rahmen quer auf die vier Stifte zwischen den hinteren Balken, lange Seite unten. Die untere Kante hat drei Löcher. Nimm das linke und das mittlere. Stecke schwarze Stifte in die gleichen zwei Löcher der oberen Kante."
+   ],
+   "parts": "64179-71:2 2780-0:4"
+  },
+  {
+   "text": [
+    "Plug a 25 cm lead into the large motor. Stand the motor up with the red hub at the top and the socket at the bottom. The side with two forks points to the front. Under the motor there are two rows of three holes. Press it onto the four pins with the outer holes of both rows. Lead the cable out to the rear between the frames.",
+    "Sett en kabel på 25 cm i den store motoren. Still motoren opp med det røde navet øverst og kontakten nederst. Siden med to gafler peker fremover. Under motoren er det to rader med tre hull. Trykk den på de fire pinnene med de ytterste hullene i begge radene. Før kabelen ut bak mellom rammene.",
+    "Подключите к большому мотору кабель 25 см. Поставьте мотор красной ступицей вверх, разъёмом вниз. Сторона с двумя вилками смотрит вперёд. Снизу у мотора два ряда по три отверстия. Наденьте его на четыре штифта крайними отверстиями обоих рядов. Выведите кабель назад между рамками.",
+    "Stecke ein 25-cm-Kabel in den großen Motor. Stelle den Motor mit der roten Nabe nach oben und der Buchse nach unten auf. Die Seite mit zwei Gabeln zeigt nach vorn. Unter dem Motor sind zwei Reihen mit drei Löchern. Drücke ihn mit den äußeren Löchern beider Reihen auf die vier Stifte. Führe das Kabel zwischen den Rahmen nach hinten hinaus."
+   ],
+   "parts": "95658-15:1"
+  },
+  {
+   "text": [
+    "Turn the hub until two of its round holes lie at the same height. Push the short ends of two long blue pins into them on each side. Slide a red 3L beam onto each pair with its end holes. 1L of each pin sticks out.",
+    "Drei navet til to av de runde hullene ligger i samme høyde. Skyv kortendene av to lange blå pinner inn i dem på hver side. Skyv en rød 3L-bjelke på hvert par med endehullene. 1L av hver pinne stikker ut.",
+    "Поверните ступицу так, чтобы два её круглых отверстия были на одной высоте. С каждой стороны вставьте в них короткие концы двух длинных синих штифтов. На каждую пару наденьте крайними отверстиями красную балку 3L. Торчит по 1L каждого штифта.",
+    "Drehe die Nabe, bis zwei ihrer runden Löcher auf gleicher Höhe liegen. Stecke auf jeder Seite die kurzen Enden zweier langer blauer Stifte hinein. Schiebe auf jedes Paar einen roten 3L-Balken mit den Endlöchern. Von jedem Stift steht 1L heraus."
+   ],
+   "parts": "6558-1:4 32523-4:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Take a grey 5 × 7 frame. Each long side has four holes in a row. Push black pins from outside into the first and the last but keep the frame loose for now. The picture shows its place at the end.",
+    "Ta en grå 5 × 7-ramme. Hver langside har fire hull på rad. Skyv svarte pinner utenfra inn i det første og det siste. La rammen ligge løs så lenge. Bildet viser hvor den skal til slutt.",
+    "Возьмите серую рамку 5 × 7. На каждой длинной стороне четыре отверстия в ряд. Снаружи вставьте чёрные штифты в первое и последнее. Рамка пока лежит отдельно. На рисунке показано её конечное место.",
+    "Nimm einen grauen 5 × 7-Rahmen. Jede lange Seite hat vier Löcher in einer Reihe. Stecke von außen schwarze Stifte in das erste und das letzte. Der Rahmen bleibt noch lose. Das Bild zeigt seinen Platz am Ende."
+   ],
+   "parts": "64179-71:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Press a white 15L beam onto each side: holes 1 and 3 from the rear go onto the blue pins, holes 10 and 14 onto the pins of the frame. This is the arm. The hole in its frame lets the upper sensor see the sample. Push a black 8L axle through hole 2 of both beams and through the hub. Slide a yellow half bush onto each end.",
+    "Trykk en hvit 15L-bjelke på hver side: Hull 1 og 3 bakfra går på de blå pinnene, hull 10 og 14 på pinnene i rammen. Dette er armen. Gjennom åpningen i rammen kan den øverste sensoren se prøven. Skyv en svart 8L-aksel gjennom hull 2 i begge bjelkene og gjennom navet. Skyv en gul halvbøssing på hver ende.",
+    "Наденьте с каждой стороны белую балку 15L: отверстия 1 и 3 сзади идут на синие штифты, отверстия 10 и 14 — на штифты рамки. Это рычаг. Через окно рамки верхний датчик видит образец. Вставьте чёрную ось 8L через отверстие 2 обеих балок и через ступицу. На каждый конец наденьте жёлтую полувтулку.",
+    "Drücke auf jede Seite einen weißen 15L-Balken: Loch 1 und 3 von hinten kommen auf die blauen Stifte, Loch 10 und 14 auf die Stifte des Rahmens. Das ist der Arm. Durch das Fenster im Rahmen sieht der obere Sensor die Probe. Schiebe eine schwarze 8L-Achse durch Loch 2 beider Balken und durch die Nabe. Schiebe auf jedes Ende eine gelbe Halbbuchse."
+   ],
+   "parts": "32278-15:2 3707-0:1 32123a-14:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build this part on the table. Plug a 25 cm lead into the touch sensor. Hold the sensor upright, red button up. Lay a grey 7L beam on each side of its rib with three holes. Push a grey 3L axle through the middle hole of both beams and the cross hole of the rib. Push a long blue pin through the hole below it. Push black pins from outside into the end holes of both beams.",
+    "Bygg denne delen på bordet. Sett en kabel på 25 cm i berøringssensoren. Hold sensoren loddrett med den røde knappen opp. Legg en grå 7L-bjelke på hver side av ribben med tre hull. Skyv en grå 3L-aksel gjennom det midterste hullet i begge bjelkene og krysshullet i ribben. Skyv en lang blå pinne gjennom hullet under. Skyv svarte pinner utenfra inn i endehullene i begge bjelkene.",
+    "Соберите эту часть на столе. Подключите к датчику касания кабель 25 см. Держите датчик вертикально, красной кнопкой вверх. С каждой стороны его ребра с тремя отверстиями приложите серую балку 7L. Вставьте серую ось 3L через средние отверстия обеих балок и крестовое отверстие ребра. В отверстие ниже вставьте длинный синий штифт. В крайние отверстия обеих балок снаружи вставьте чёрные штифты.",
+    "Baue diesen Teil auf dem Tisch. Stecke ein 25-cm-Kabel in den Berührungssensor. Halte den Sensor senkrecht, der rote Knopf zeigt nach oben. Lege auf jede Seite seines Stegs mit drei Löchern einen grauen 7L-Balken. Schiebe eine graue 3L-Achse durch das mittlere Loch beider Balken und das Kreuzloch des Stegs. Stecke einen langen blauen Stift durch das Loch darunter. Stecke von außen schwarze Stifte in die Endlöcher beider Balken."
+   ],
+   "parts": "95648-15:1 32524-71:2 4519-71:1 6558-1:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Take two white 15L beams. Push black pins from outside into holes 2 and 4 from the bottom. Hold the beams upright in front of the touch sensor. Press an upright grey 5 × 7 frame on from each side. On its rear long side the first and the last hole go onto the sensor pins. On its front long side the two upper holes go onto the pins of the white beams. Set the finished foot onto the four free pins of the base, with the two outer holes under each frame. The button now lies under the arm.",
+    "Ta to hvite 15L-bjelker. Skyv svarte pinner utenfra inn i hull 2 og 4 nedenfra. Hold bjelkene loddrett foran berøringssensoren. Trykk på en stående grå 5 × 7-ramme fra hver side. På den bakre langsiden går det første og det siste hullet på sensorpinnene. På den fremre langsiden går de to øverste hullene på pinnene i de hvite bjelkene. Sett den ferdige foten på de fire ledige pinnene i bunnen, med de to ytterste hullene under hver ramme. Knappen ligger nå under armen.",
+    "Возьмите две белые балки 15L. Снаружи вставьте чёрные штифты в отверстия 2 и 4 снизу. Держите балки вертикально перед датчиком касания. С каждой стороны наденьте вертикально серую рамку 5 × 7. На её задней длинной стороне первое и последнее отверстия идут на штифты датчика. На передней длинной стороне два верхних отверстия идут на штифты белых балок. Поставьте готовое основание на четыре свободных штифта двумя крайними отверстиями снизу каждой рамки. Кнопка теперь находится под рычагом.",
+    "Nimm zwei weiße 15L-Balken. Stecke von außen schwarze Stifte in Loch 2 und 4 von unten. Halte die Balken senkrecht vor den Berührungssensor. Drücke von jeder Seite einen stehenden grauen 5 × 7-Rahmen auf. An seiner hinteren langen Seite kommen das erste und das letzte Loch auf die Sensorstifte. An seiner vorderen langen Seite kommen die zwei oberen Löcher auf die Stifte der weißen Balken. Setze den fertigen Fuß mit den zwei äußeren Löchern unter jedem Rahmen auf die vier freien Stifte der Grundplatte. Der Knopf liegt jetzt unter dem Arm."
+   ],
+   "parts": "32278-15:2 2780-0:4 64179-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Make the tower taller. Push black pins into holes 2, 4, 5 and 7 of two grey 7L beams, counted from the bottom. Press a grey 9L beam onto the upper two pins of each with holes 1 and 3. Press both parts from outside onto the white beams, into holes 1 and 3 from the top. The 9L beams stand exactly on top of the white ones.",
+    "Gjør tårnet høyere. Skyv svarte pinner inn i hull 2, 4, 5 og 7 i to grå 7L-bjelker, talt nedenfra. Trykk en grå 9L-bjelke på de to øverste pinnene på hver med hull 1 og 3. Trykk begge delene utenfra på de hvite bjelkene, i hull 1 og 3 ovenfra. 9L-bjelkene står rett oppå de hvite.",
+    "Сделайте башню выше. Вставьте чёрные штифты в отверстия 2, 4, 5 и 7 двух серых балок 7L, считая снизу. На два верхних штифта каждой наденьте серую балку 9L отверстиями 1 и 3. Прижмите обе части снаружи к белым балкам, в отверстия 1 и 3 сверху. Балки 9L стоят точно на белых.",
+    "Mache den Turm höher. Stecke schwarze Stifte in Loch 2, 4, 5 und 7 von zwei grauen 7L-Balken, von unten gezählt. Drücke auf die oberen zwei Stifte jedes Balkens einen grauen 9L-Balken mit Loch 1 und 3. Drücke beide Teile von außen an die weißen Balken, in Loch 1 und 3 von oben. Die 9L-Balken stehen genau auf den weißen."
+   ],
+   "parts": "40490-71:2 2780-0:8 32524-71:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Build the sensor head on the table. Hold the ultrasonic sensor with both eyes down. Lay a white L beam on each side of its rib. The long arms point to the front, the short arms point up. Push a grey 3L axle through both corner holes and the cross hole of the rib. Push a long blue pin through the hole above it. Push black pins from outside into holes 2 and 4 of both long arms, counted from the corner.",
+    "Bygg sensorhodet på bordet. Hold ultralydsensoren med begge øynene ned. Legg en hvit L-bjelke på hver side av ribben. Langarmene peker fremover, kortarmene opp. Skyv en grå 3L-aksel gjennom begge hjørnehullene og krysshullet i ribben. Skyv en lang blå pinne gjennom hullet over. Skyv svarte pinner utenfra inn i hull 2 og 4 i begge langarmene, talt fra hjørnet.",
+    "Соберите головку датчика на столе. Держите ультразвуковой датчик обоими глазами вниз. С каждой стороны ребра приложите белую угловую балку. Длинные плечи смотрят вперёд, короткие вверх. Вставьте серую ось 3L через оба угловых отверстия и крестовое отверстие ребра. В отверстие выше вставьте длинный синий штифт. Снаружи вставьте чёрные штифты в отверстия 2 и 4 обоих длинных плеч, считая от угла.",
+    "Baue den Sensorkopf auf dem Tisch. Halte den Ultraschallsensor mit beiden Augen nach unten. Lege auf jede Seite seines Stegs einen weißen Winkelbalken. Die langen Arme zeigen nach vorn, die kurzen nach oben. Schiebe eine graue 3L-Achse durch beide Ecklöcher und das Kreuzloch des Stegs. Stecke einen langen blauen Stift durch das Loch darüber. Stecke von außen schwarze Stifte in Loch 2 und 4 beider langer Arme, von der Ecke gezählt."
+   ],
+   "parts": "95652-15:1 32526-15:2 4519-71:1 6558-1:1 2780-0:4",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push black pins from outside into holes 3 and 5 of the tower beams, counted from the top. Hold the head behind the tower. Press a white L beam on from each side: the corner hole and the end of the short arm go onto the tower pins, holes 3 and 5 of the long arm go onto the pins of the head. The short arm points down.",
+    "Skyv svarte pinner utenfra inn i hull 3 og 5 i tårnbjelkene, talt ovenfra. Hold hodet bak tårnet. Trykk på en hvit L-bjelke fra hver side: Hjørnehullet og enden av kortarmen går på tårnpinnene, hull 3 og 5 i langarmen går på pinnene i hodet. Kortarmen peker ned.",
+    "Снаружи вставьте чёрные штифты в отверстия 3 и 5 балок башни, считая сверху. Держите головку позади башни. С каждой стороны наденьте белую угловую балку: отверстие в углу и конец короткого плеча идут на штифты башни, отверстия 3 и 5 длинного плеча — на штифты головки. Короткое плечо смотрит вниз.",
+    "Stecke von außen schwarze Stifte in Loch 3 und 5 der Turmbalken, von oben gezählt. Halte den Kopf hinter den Turm. Drücke von jeder Seite einen weißen Winkelbalken auf: Das Eckloch und das Ende des kurzen Arms kommen auf die Turmstifte, Loch 3 und 5 des langen Arms auf die Stifte des Kopfs. Der kurze Arm zeigt nach unten."
+   ],
+   "parts": "2780-0:4 32526-15:2",
+   "detail": true
+  },
+  {
+   "text": [
+    "Now build the clip on the right. On the two 13L beams put black pins into hole 6 from the right on both and into hole 2 from the right on the rear one. Press on two grey 5L beams lengthwise. Push a long blue pin from above through the front end hole of the right 5L beam and into the 13L beam, long end first. 1L stays above the beam. This pin is a stop.",
+    "Nå bygger du klemmen til høyre. På de to 13L-bjelkene setter du svarte pinner i hull 6 fra høyre på begge og i hull 2 fra høyre på den bakre. Trykk på to grå 5L-bjelker på langs. Skyv en lang blå pinne ovenfra gjennom det fremste endehullet i den høyre 5L-bjelken og inn i 13L-bjelken, med langenden først. 1L blir stående over bjelken. Denne pinnen er en stopper.",
+    "Теперь соберите зажим справа. На двух балках 13L вставьте чёрные штифты в шестое отверстие справа на обеих и во второе отверстие справа на задней. Наденьте вдоль две серые балки 5L. Сверху через переднее крайнее отверстие правой балки 5L вставьте в балку 13L длинный синий штифт длинным концом вперёд. Над балкой остаётся 1L. Этот штифт — упор.",
+    "Jetzt baust du die Klemme auf der rechten Seite. Stecke an den zwei 13L-Balken schwarze Stifte in Loch 6 von rechts an beiden und in Loch 2 von rechts am hinteren. Drücke zwei graue 5L-Balken längs auf. Stecke einen langen blauen Stift mit dem langen Ende voran von oben durch das vordere Endloch des rechten 5L-Balkens in den 13L-Balken. 1L bleibt über dem Balken stehen. Dieser Stift ist ein Anschlag."
+   ],
+   "parts": "2780-0:3 32316-71:2 6558-1:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Count the holes of both 5L beams from the rear. Push black pins into hole 2 of both and into hole 4 of the left one. Press a grey 7L beam across onto the two pins in holes 2, with its left end hole and hole 5. This beam does not move.",
+    "Tell hullene i begge 5L-bjelkene bakfra. Skyv svarte pinner inn i hull 2 i begge og i hull 4 i den venstre. Trykk en grå 7L-bjelke på tvers på de to pinnene i hull 2, med det venstre endehullet og hull 5. Denne bjelken står stille.",
+    "Считайте отверстия обеих балок 5L сзади. Вставьте чёрные штифты в отверстие 2 обеих и в отверстие 4 левой. Наденьте поперёк на два штифта в отверстиях 2 серую балку 7L левым крайним отверстием и отверстием 5. Эта балка неподвижна.",
+    "Zähle die Löcher beider 5L-Balken von hinten. Stecke schwarze Stifte in Loch 2 von beiden und in Loch 4 des linken. Drücke einen grauen 7L-Balken quer auf die zwei Stifte in Loch 2, mit dem linken Endloch und Loch 5. Dieser Balken bewegt sich nicht."
+   ],
+   "parts": "2780-0:3 32524-71:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Push black pins from above into the right end hole and hole 7 from the left of a grey 9L beam. Press a red 3L beam onto them. This is the grip. Press the left end hole of the 9L beam onto the free pin. The lever turns on this pin. Push the red grip to the rear: the two grey beams close. Pull it back: the blue pin stops it.",
+    "Skyv svarte pinner ovenfra inn i det høyre endehullet og i hull 7 fra venstre i en grå 9L-bjelke. Trykk en rød 3L-bjelke på dem. Dette er håndtaket. Trykk det venstre endehullet i 9L-bjelken på den ledige pinnen. Spaken dreier om denne pinnen. Skyv det røde håndtaket bakover: De to grå bjelkene lukker seg. Trekk det tilbake: Den blå pinnen stopper det.",
+    "Сверху вставьте чёрные штифты в правое крайнее отверстие и в седьмое слева отверстие серой балки 9L. Наденьте на них красную балку 3L. Это ручка. Наденьте балку 9L левым крайним отверстием на свободный штифт. Рычажок вращается на этом штифте. Нажмите красную ручку назад: две серые балки сомкнутся. Потяните обратно: синий штифт её остановит.",
+    "Stecke von oben schwarze Stifte in das rechte Endloch und in Loch 7 von links eines grauen 9L-Balkens. Drücke einen roten 3L-Balken darauf. Das ist der Griff. Drücke den 9L-Balken mit dem linken Endloch auf den freien Stift. Der Hebel dreht sich um diesen Stift. Schiebe den roten Griff nach hinten: Die zwei grauen Balken schließen sich. Ziehe ihn zurück: Der blaue Stift hält ihn an."
+   ],
+   "parts": "40490-71:1 2780-0:2 32523-4:1",
+   "detail": true
+  },
+  {
+   "text": [
+    "Put the battery into the EV3. Ports 1–4 point to the front. Press the EV3 onto the four free pins on the left, at both ends with the outermost hole and the third hole from its right side. Plug the leads in: motor into port A, touch sensor into port 1, ultrasonic sensor with the 50 cm lead into port 4. Tie the long lead loosely to the tower. No lead may hang in the way of the arm. To change the battery, lift the EV3 off.",
+    "Sett batteriet i EV3-klossen. Porter 1–4 peker fremover. Trykk klossen på de fire ledige pinnene til venstre, i begge ender med det ytterste hullet og det tredje hullet fra høyre side. Sett i kablene: motoren i port A, berøringssensoren i port 1, ultralydsensoren med kabelen på 50 cm i port 4. Fest den lange kabelen løst til tårnet. Ingen kabel må henge i veien for armen. Når du skal bytte batteri, løfter du klossen av.",
+    "Вставьте батарею в блок EV3. Порты 1–4 смотрят вперёд. Наденьте блок на четыре свободных штифта слева: с обоих концов крайним и третьим отверстием от правого бока. Подключите кабели: мотор к порту A, датчик касания к порту 1, ультразвуковой датчик кабелем 50 см к порту 4. Длинный кабель свободно закрепите на башне. Кабели не должны мешать рычагу. Чтобы сменить батарею, снимите блок вверх.",
+    "Setze die Batterien oder den Akku in den EV3 ein. Die Anschlüsse 1–4 zeigen nach vorn. Drücke den EV3 links auf die vier freien Stifte, an beiden Enden mit dem äußersten und dem dritten Loch von seiner rechten Seite. Stecke die Kabel ein: Motor in Anschluss A, Berührungssensor in Anschluss 1, Ultraschallsensor mit dem 50-cm-Kabel in Anschluss 4. Binde das lange Kabel locker an den Turm. Kein Kabel darf dem Arm im Weg hängen. Zum Batteriewechsel hebst du den EV3 ab."
+   ],
+   "parts": "95646c01-15:1"
+  }
+ ]
+}

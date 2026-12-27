@@ -6,28 +6,27 @@
 </header>
 <main>
 <section id="library">
-  <div class="filters">
+  <div id="kinds" role="group"></div>
+  <div class="filters" id="results">
     <input id="find" type="search">
     <select id="kit"></select>
-    <select id="group"></select>
+    <select id="level"></select>
+    <select id="colour"></select>
+    <button id="clear" type="button" hidden></button>
   </div>
-  <div class="bar" id="results">
-    <div><label><input type="checkbox" id="local"> <span id="only"></span></label>
-      <output id="count"></output>
-      <button id="downloadGuides" type="button" aria-live="polite" hidden></button></div>
-  </div>
-  <div id="cards"></div>
+  <div id="cards" aria-live="polite"></div>
+  <button id="downloadGuides" type="button" aria-live="polite" hidden></button>
 </section>
 <section id="detail" hidden>
   <nav id="guideNav" aria-labelledby="title">
     <div class="guideChoice">
       <button id="list">←</button>
-      <select id="variant"></select>
       <select id="module"></select>
     </div>
     <div role="tablist" aria-labelledby="title">
       <button id="buildTab" role="tab" aria-controls="instructions" aria-selected="true"></button>
       <button id="ideasTab" role="tab" aria-controls="projects" aria-selected="false" tabindex="-1"></button>
+      <button id="variantsTab" role="tab" aria-controls="variants" aria-selected="false" tabindex="-1" hidden></button>
     </div>
   </nav>
   <div id="intro">
@@ -37,13 +36,29 @@
       <p id="summary"></p>
     </div>
   </div>
+  <div id="sure" hidden>
+    <p><b id="mark" class="mark"></b> <span id="why"></span></p>
+    <div class="bar"><button id="builtIt" aria-haspopup="dialog"></button><button id="problem" aria-haspopup="dialog"></button></div>
+  </div>
+  <dialog id="report" aria-labelledby="reportTitle">
+    <div class="bar"><h2 id="reportTitle"></h2><button id="closeReport">×</button></div>
+    <label id="reportStep"><span></span> <select></select></label>
+    <div id="reportTicks"></div>
+    <p id="reportHelp"></p>
+    <a id="reportOpen" target="_blank" rel="noopener noreferrer"></a>
+  </dialog>
   <div id="projects" role="tabpanel" aria-labelledby="ideasTab" tabindex="0" hidden>
+    <section id="use" hidden><h2 id="useTitle"></h2></section>
     <ol id="ideas"></ol>
   </div>
+  <div id="variants" role="tabpanel" aria-labelledby="variantsTab" tabindex="0" hidden>
+    <p id="variantsHint"></p>
+    <div id="versions"></div>
+  </div>
   <div id="instructions" role="tabpanel" aria-labelledby="buildTab">
-  <button id="savePictures" hidden></button>
   <section id="workshop" hidden>
     <nav id="chapters"></nav>
+    <section id="needs" hidden><h2></h2><p></p></section>
     <div id="guideContent"><!--QUARTO--></div>
     <p id="frameHint" hidden></p>
     <div id="drawings"></div>
@@ -55,6 +70,7 @@
     <div class="bar" id="references">
       <button id="summaryView" hidden></button>
       <button id="seePage"></button>
+      <button id="savePictures" hidden></button>
     </div>
   </section>
   <dialog id="largeDrawing" aria-labelledby="drawingTitle">

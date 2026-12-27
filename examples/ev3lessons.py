@@ -19,13 +19,14 @@ def cor3(robot):
 
 @brick_lesson(robot=build.DroidBotJr)
 def droidbot_jr(robot):
+    # The infrared sensor sits at the rear, so the robot reverses towards what it sees.
     for _ in range(4):
         proximity = robot.proximity(4)
         robot.log(proximity)
         if proximity <= 25:
             robot.show("Blocked", proximity)
             break
-        robot.drive(0.15, speed=15)
+        robot.drive(0.15, speed=-15)
 
 
 @brick_lesson(robot=build.Homi3)
@@ -66,6 +67,7 @@ def compact_bot(robot):
 
 @brick_lesson(robot=build.Cyberbot)
 def cyberbot(robot):
+    # Needs the color sensor on 3, which takes the place of the front motor.
     hit = robot.pressed(1)
     light = robot.reflection(3)
     robot.log(hit, light)
@@ -91,15 +93,15 @@ def nxt_rov3r(robot):
 
 @brick_lesson(robot=build.NxtBot)
 def nxtbot(robot):
-    left = robot.pressed(1)
-    right = robot.pressed(2)
-    robot.log(left, right)
-    if left and right:
-        robot.show("Both bumpers")
-    elif left:
-        robot.right_escape()
-    elif right:
-        robot.left_escape()
+    front = robot.pressed(1)
+    rear = robot.pressed(2)
+    robot.log(front, rear)
+    if front and rear:
+        robot.show("Both ends")
+    elif front:
+        robot.back_out()
+    elif rear:
+        robot.pull_away()
 
 
 @brick_lesson(robot=build.NxtCampBot)

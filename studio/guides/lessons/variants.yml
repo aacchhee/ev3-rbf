@@ -1,0 +1,80 @@
+# Versions of one robot, by profile id in catalogue.json. English, Norwegian Bokmål, Russian, German.
+track3r:
+  name: ["Tracks only", "Bare belter", "Только гусеницы", "Nur Ketten"]
+  about: ["The tracked robot without a tool in front.", "Belteroboten uten verktøy foran.", "Гусеничный робот без инструмента спереди.", "Der Kettenroboter ohne Werkzeug vorne."]
+track3r-ball:
+  name: ["Ball shooter", "Ballskyter", "Пушка для шариков", "Ballschleuder"]
+  about: ["The medium motor shoots balls. See part 5 of the guide.", "Den mellomstore motoren skyter baller. Se del 5 i veiledningen.", "Средний мотор стреляет шариками. Смотрите часть 5 инструкции.", "Der mittlere Motor schießt Bälle ab. Siehe Teil 5 der Anleitung."]
+track3r-claw:
+  name: ["Claw", "Klo", "Клешня", "Greifer"]
+  about: ["The medium motor opens and closes a claw. See part 5 of the guide.", "Den mellomstore motoren åpner og lukker en klo. Se del 5 i veiledningen.", "Средний мотор раскрывает и сжимает клешню. Смотрите часть 5 инструкции.", "Der mittlere Motor öffnet und schließt einen Greifer. Siehe Teil 5 der Anleitung."]
+track3r-hammer:
+  name: ["Hammer", "Hammer", "Молот", "Hammer"]
+  about: ["The medium motor swings a hammer. See part 5 of the guide.", "Den mellomstore motoren svinger en hammer. Se del 5 i veiledningen.", "Средний мотор машет молотом. Смотрите часть 5 инструкции.", "Der mittlere Motor schwingt einen Hammer. Siehe Teil 5 der Anleitung."]
+track3r-spinner:
+  name: ["Spinner", "Spinner", "Вертушка", "Kreisel"]
+  about: ["The medium motor turns two blades. See part 4 of the guide.", "Den mellomstore motoren snurrer to blader. Se del 4 i veiledningen.", "Средний мотор вращает две лопасти. Смотрите часть 4 инструкции.", "Der mittlere Motor dreht zwei Flügel. Siehe Teil 4 der Anleitung."]
+enterprise:
+  name: ["Basic", "Enkel", "Простая", "Einfach"]
+  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+enterprise-range:
+  name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
+  about: ["For projects with the infrared sensor in port 4.", "For prosjekter med infrarød sensor i port 4.", "Для проектов с инфракрасным датчиком в порту 4.", "Für Projekte mit dem Infrarotsensor an Port 4."]
+enterprise-dual:
+  name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
+  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+discovery:
+  name: ["Basic", "Enkel", "Простая", "Einfach"]
+  about: ["Two driving motors. Add the sensors you have.", "To drivmotorer. Sett på de sensorene du har.", "Два ходовых мотора. Добавьте датчики, которые у вас есть.", "Zwei Fahrmotoren. Baue die Sensoren an, die du hast."]
+discovery-range:
+  name: ["Measures distance", "Måler avstand", "Измеряет расстояние", "Misst Abstand"]
+  about: ["For projects with the ultrasonic sensor in port 4.", "For prosjekter med ultralydsensor i port 4.", "Для проектов с ультразвуковым датчиком в порту 4.", "Für Projekte mit dem Ultraschallsensor an Port 4."]
+discovery-dual:
+  name: ["Two colour sensors", "To fargesensorer", "Два датчика цвета", "Zwei Farbsensoren"]
+  about: ["Compares both sides of a line. The second colour sensor takes port 1 from the touch sensor.", "Sammenligner begge sider av en linje. Den andre fargesensoren tar port 1 fra trykksensoren.", "Сравнивает обе стороны линии. Второй датчик цвета занимает порт 1 вместо датчика касания.", "Vergleicht beide Seiten einer Linie. Der zweite Farbsensor nimmt dem Berührungssensor Port 1 weg."]
+explor3r:
+  name: ["On its own", "På egen hånd", "Сам по себе", "Selbstständig"]
+  about: ["A program drives the robot.", "Et program kjører roboten.", "Роботом управляет программа.", "Ein Programm fährt den Roboter."]
+explor3r-remote:
+  name: ["Remote control", "Fjernstyring", "С пультом", "Fernsteuerung"]
+  about: ["You drive the robot with the infrared remote.", "Du kjører roboten med den infrarøde fjernkontrollen.", "Вы ведёте робота инфракрасным пультом.", "Du steuerst den Roboter mit der Infrarot-Fernsteuerung."]
+balanc3r:
+  name: ["On its own", "På egen hånd", "Сам по себе", "Selbstständig"]
+  about: ["A program drives the robot.", "Et program kjører roboten.", "Роботом управляет программа.", "Ein Programm fährt den Roboter."]
+balanc3r-remote:
+  name: ["Remote control", "Fjernstyring", "С пультом", "Fernsteuerung"]
+  about: ["You drive the robot with the infrared remote.", "Du kjører roboten med den infrarøde fjernkontrollen.", "Вы ведёте робота инфракрасным пультом.", "Du steuerst den Roboter mit der Infrarot-Fernsteuerung."]
+mindcub3r:
+  name: ["Standard", "Standard", "Обычная", "Standard"]
+mindcub3r-white:
+  name: ["White", "Hvit", "Белая", "Weiß"]
+simple-sugo:
+  name: ["The author's robot", "Forfatterens robot", "Робот автора", "Der Roboter des Autors"]
+  about: ["Needs a second colour sensor and a yellow wheel rim that no EV3 set has.", "Trenger en ekstra fargesensor og en gul felg som ikke finnes i noe EV3-sett.", "Нужны второй датчик цвета и жёлтый обод, которого нет ни в одном наборе EV3.", "Braucht einen zweiten Farbsensor und eine gelbe Felge, die in keinem EV3-Set liegt."]
+simple-sugo-standard:
+  name: ["Standard parts", "Vanlige deler", "Обычные детали", "Standardteile"]
+  about: ["One core set is enough. The steel ball replaces the roller at the back.", "Ett grunnsett er nok. Stålkulen erstatter rullen bak.", "Хватит одного базового набора. Сзади вместо ролика стоит стальной шарик.", "Ein Basis-Set reicht. Die Stahlkugel ersetzt die Rolle hinten."]
+upright-rover:
+  name: ["Core and expansion sets", "Grunnsett og utvidelsessett", "Базовый и ресурсный наборы", "Basis- und Ergänzungsset"]
+  about: ["The nose has two curved black panels from the expansion set.", "Nesen har to buede svarte paneler fra utvidelsessettet.", "В носу стоят две изогнутые чёрные панели из ресурсного набора.", "Die Nase hat zwei gebogene schwarze Paneele aus dem Ergänzungsset."]
+upright-rover-core:
+  name: ["One core set", "Ett grunnsett", "Один базовый набор", "Ein Basis-Set"]
+  about: ["The nose is built from grey beams, so no expansion set is needed.", "Nesen er bygd av grå bjelker, så du trenger ikke utvidelsessettet.", "Нос собран из серых балок, поэтому ресурсный набор не нужен.", "Die Nase besteht aus grauen Balken, daher brauchst du kein Ergänzungsset."]
+twin-track-sled:
+  name: ["Core and expansion sets", "Grunnsett og utvidelsessett", "Базовый и ресурсный наборы", "Basis- und Ergänzungsset"]
+  about: ["Red rubber pads give the tracks more grip.", "Røde gummiputer gir beltene bedre grep.", "Красные резиновые накладки улучшают сцепление гусениц.", "Rote Gummipolster geben den Ketten mehr Halt."]
+twin-track-sled-core:
+  name: ["One core set", "Ett grunnsett", "Один базовый набор", "Ein Basis-Set"]
+  about: ["The tracks have no rubber pads, so they grip less on a smooth floor.", "Beltene har ingen gummiputer og får mindre grep på glatt gulv.", "На гусеницах нет резиновых накладок, на гладком полу они держат хуже.", "Die Ketten haben keine Gummipolster und greifen auf glattem Boden weniger."]
+compact-maze-rover:
+  name: ["Original", "Original", "Исходная", "Original"]
+  about: ["Needs two narrow wheels that are in no EV3 set.", "Trenger to smale hjul som ikke finnes i noe EV3-sett.", "Нужны два узких колеса, которых нет ни в одном наборе EV3.", "Braucht zwei schmale Räder, die in keinem EV3-Set liegen."]
+compact-maze-rover-home:
+  name: ["Core and Home sets", "Grunnsett og hjemmesett", "Базовый и домашний наборы", "Basis- und Home-Set"]
+  about: ["Black wheels with 43 mm tyres from the Home set replace the narrow wheels.", "Svarte hjul med 43 mm dekk fra hjemmesettet erstatter de smale hjulene.", "Вместо узких колёс стоят чёрные колёса с шинами 43 мм из домашнего набора.", "Schwarze Räder mit 43-mm-Reifen aus dem Home-Set ersetzen die schmalen Räder."]
+frame-clock:
+  name: ["Original", "Original", "Исходная", "Original"]
+  about: ["Also needs four thin links from the expansion set.", "Trenger også fire tynne lenker fra utvidelsessettet.", "Нужны ещё четыре тонкие тяги из ресурсного набора.", "Braucht auch vier dünne Verbinder aus dem Ergänzungsset."]
+frame-clock-home:
+  name: ["Core and Home sets", "Grunnsett og hjemmesett", "Базовый и домашний наборы", "Basis- und Home-Set"]
+  about: ["Needs only a second grey frame besides one core set.", "Trenger bare en ekstra grå ramme i tillegg til ett grunnsett.", "Кроме базового набора нужна только вторая серая рамка.", "Braucht außer einem Basis-Set nur einen zweiten grauen Rahmen."]

@@ -49,7 +49,7 @@ class BonusBuilds(TestCase):
         self.assertFalse(data.complete)
 
     def test_vehicle_keys(self):
-        for name, angle in (("robodoz3r", 25), ("bobb3e", 40)):
+        for name, angle in (("robodoz3r", 15), ("bobb3e", 40)):
             self.assertEqual(moves(replay(name, keys=[9]).events), [(1, 15, angle), (1, -15, angle)])
             self.assertEqual(moves(replay(name, keys=[8]).events), [(6, -15, 200)])
         for name in ("robodoz3r", "bobb3e", "rac3r", "kraz3"):
@@ -71,9 +71,9 @@ class BonusBuilds(TestCase):
         for values, buttons, count, label in (([39], [2], 0, "Feed steps"),
                                                ([40], [0], 0, "Paused"),
                                                ([50, 50, 10], [2, 2], 2, "Feed steps"),
-                                               ([60] * 8, [2] * 8, 8, "Check feed")):
+                                               ([60] * 17, [2] * 17, 17, "Check feed")):
             events, _, data = simulate(sq.mr_b3am(), inputs={3: (29, values)}, buttons=buttons)
-            self.assertEqual(moves(events), [(1, 15, 15)] * count)
+            self.assertEqual(moves(events), [(1, 15, 106)] * count)
             self.assertEqual([e[1] for e in events if e[0] == "show"], [label])
             self.assertEqual([row[-1] for row in data.rows], list(range(len(values))))
 
@@ -82,11 +82,14 @@ class BonusBuilds(TestCase):
             inputs = {4: (33, [near]), 1: (16, [held])}
             events, _, _ = simulate(sq.wack3m(), inputs=inputs, buttons=[2])
             self.assertFalse(moves(events))
-        self.assertIn(("show", "Hit", 0), replay("wack3m").events)
-        for slot, mask in enumerate((4, 1, 2), 1):
+        run = replay("wack3m")
+        self.assertIn(("show", "Hit", 0), run.events)
+        self.assertEqual(moves(run.events), [(1, 15, 90), (1, -15, 90)])
+        for slot, (mask, angle) in enumerate(((4, 25), (1, 90), (2, 25)), 1):
             bank = Wack3m()
             bank.paddle(slot)
             self.assertEqual(bank.motor_mask, mask)
+            self.assertIn(f"for {angle} motor deg", bank.steps()[0])
         with self.assertRaises(ValueError):
             Wack3m().paddle(0)
 

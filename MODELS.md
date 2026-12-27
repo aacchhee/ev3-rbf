@@ -107,7 +107,8 @@ are original exercises for those builds.
 
 **Project wiring.** The guides show the attachments and leave the cable
 routing open. We use large motors on B (left) and C (right), looking
-forward from the driver's position. Optional connections are A for a
+forward from the driver's position. On Enterprise the ports A to D face
+the rear with C to the left of B, so these two cables cross. Optional connections are A for a
 medium tool motor, 1 for touch, 2 for gyro, 3 for color and 4 for range.
 The dual setup replaces touch on 1 with the **left** color sensor and
 uses 3 for the **right** one. Each set supplies one color sensor, so

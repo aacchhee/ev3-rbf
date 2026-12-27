@@ -29,7 +29,7 @@ module.exports = async function review({page, click, methods}) {
     },{original,kind});
     // Reopen the same saved data through the normal boot path.
     await page.reload();
-    await page.waitForSelector('#simulate:enabled');
+    await page.waitForSelector('#play:enabled');
     const verify = () => page.evaluate(() => {
       const beep = editor.workspace.getTopBlocks()[0].getNextBlock().getNextBlock();
       return {disabled:!beep.isEnabled(),note:beep.getCommentText()};
@@ -38,7 +38,7 @@ module.exports = async function review({page, click, methods}) {
     if (kind === 'disabled') assert.ok(restored.disabled);
     else assert.equal(restored.note,'Behold dette! ü');
     assert.ok(JSON.stringify(snapshot).includes(kind === 'disabled' ? 'MANUALLY_DISABLED' : 'Behold dette!'));
-    for (const id of ['simulate','compile','save','convert']) {
+    for (const id of ['simulate','compile','save','python']) {
       const index = methods.length;
       await click(id);
       const invoked = methods.slice(index);
@@ -52,60 +52,18 @@ module.exports = async function review({page, click, methods}) {
       localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
     },original);
     await page.reload();
-    await page.waitForSelector('#simulate:enabled');
+    await page.waitForSelector('#play:enabled');
   }
 
   await click('python');
   await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    robot.wait(0.1)\nrobot.beep(523, 0.1)');
-  await page.evaluate(() => { $('limit').value = 60; });
-  for (const language of ['nb','de','ru','en']) {
-    await page.selectOption('#language',language);
-    await page.waitForFunction(() => !busy);
-    for (const [body,limit] of [['robot.wait(0.1)',500],['robot.move("forward",0.02,"seconds")',100]]) {
-      await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    '+body+'\nrobot.beep(523, 0.1)');
-      await click('compile');
-      const compiled = await page.textContent('footer');
-      assert.ok(compiled.includes(await page.evaluate(limit => t('untilNotice',{step:1,limit}),limit)),compiled);
-      assert.ok(compiled.includes(String(limit)));
-      await click('simulate');
-      assert.ok(await page.isVisible('footer.error'));
-      const result = await page.textContent('footer');
-      assert.equal(result,await page.evaluate(limit => t('untilFault',{limit}),limit));
-      assert.ok(result.includes(String(limit)));
-      if (language === 'en') assert.equal(result,'Loop limit hit ('+limit+')');
-    }
-    await require('./type-python.cjs')(page,'while not robot.pressed(1):\n    robot.wait(.01)\n'+
-      'while not robot.pressed(2):\n    robot.move("forward",.05,"seconds")');
-    await click('compile');
-    const preview = await page.textContent('footer');
-    for (const row of [{step:1,limit:500},{step:4,limit:100}]) {
-      assert.ok(preview.includes(await page.evaluate(r => t('untilNotice',r),row)));
-    }
-    const keyword = {en:'Add a wait', nb:'vent', de:'Warte', ru:'ожид'}[language];
-    const fast = 'while not robot.pressed(1):\n    level = robot.reflection(3)\nrobot.beep(523,.1)';
-    await require('./type-python.cjs')(page,fast);
-    await page.waitForFunction(word => !$('warning').hidden &&
-      $('warning').textContent.toLowerCase().includes(word.toLowerCase()),keyword);
-    const advice = await page.textContent('#warning');
-    // A warning must allow conversion, simulation and compilation in either view.
-    await click('blocks');
-    await click('compile');
-    assert.ok((await page.textContent('footer')).includes(advice));
-    await page.evaluate(() => { $('limit').value = 1; });
-    await click('simulate');
-    assert.ok((await page.textContent('#events')).includes(advice));
-    await page.waitForFunction(()=>!playing);
-    await page.evaluate(() => { $('limit').value = 60; });
-    await click('simulate');
-    assert.ok(await page.isVisible('footer.error'));
-    assert.ok(await page.isVisible('#warning'));
-    assert.ok((await page.textContent('#warning')).includes(advice));
-    await click('python');
-    await require('./type-python.cjs')(page,'n = 0\nwhile not robot.pressed(1):\n    n += 1\n    robot.led("red")\n    robot.beep(440,.05)\n    robot.wait(.1)');
-    await click('compile');
-    assert.match(await page.textContent('footer'),/500/);
-    assert.equal(await page.isVisible('#warning'),false);
-  }
+  // A loop has no limit of its own, so a preview that ends first is not an error.
+  await click('compile');
+  assert.equal(await page.isVisible('footer.error'),false);
+  await page.evaluate(() => { $('limit').value = 1; });
+  await click('simulate');
+  assert.equal(await page.isVisible('footer.error'),false);
+  await page.waitForFunction(()=>!playing);
   await click('blocks');
   // Let Blockly lay out the workspace, then change only the banner height.
   const checkFit = async name => {
@@ -119,32 +77,26 @@ module.exports = async function review({page, click, methods}) {
   };
   for (const [width,height] of [[1250,800],[800,1100],[390,780]]) {
     await page.setViewportSize({width,height});
+    // Building stays quiet. Only an explicit check may speak, and the next edit clears it.
     await page.evaluate(async () => {
-      const source = 'while not robot.pressed(1):\n    level = robot.reflection(3)';
-      editor.load((await send('convert',{source})).program);
+      editor.load((await send('convert',{source:'robot.led("red")\nwhile True:\n    robot.wait(4000)'})).program);
     });
+    await page.waitForTimeout(1000);
+    if (await page.isVisible('#warning')) failures.push(width+' spoke while building');
+    await page.evaluate(() => $('compile').onclick());
     await page.waitForSelector('#warning:visible');
-    await checkFit(width+' with advice');
-    const jumped = await page.evaluate(async () => {
-      const banner = $('warning');
-      let hidden = false;
-      const observer = new MutationObserver(() => { hidden ||= banner.hidden; });
-      observer.observe(banner,{attributes:true,attributeFilter:['hidden']});
-      editor.workspace.getTopBlocks()[0].moveBy(5,0);
-      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
-      observer.disconnect();
-      return hidden;
-    });
-    if (jumped) failures.push(width+' lost advice while moving a block');
+    assert.match(await page.textContent('#warning'),/0 to 3600/);
+    assert.equal(await page.locator('#canvas .problem').count(),1);
+    await checkFit(width+' with a message');
     await page.evaluate(async () => editor.load((await send('init')).program));
     await page.waitForSelector('#warning',{state:'hidden'});
-    await checkFit(width+' after clearing advice');
+    await checkFit(width+' after clearing the message');
   }
   await page.setViewportSize({width:1250,height:800});
   await page.evaluate(data => {
     localStorage.setItem('lesson-v1',JSON.stringify({blocks:data,python:false,code:''}));
   },original);
   await page.reload();
-  await page.waitForSelector('#simulate:enabled');
+  await page.waitForSelector('#play:enabled');
   assert.deepEqual(failures,[]);
 };

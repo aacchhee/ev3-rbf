@@ -1,0 +1,36 @@
+# The way into the catalogue: one kind for each robot. The cover is the picture on its button.
+drive:
+  name: [Driving robots, Kjøreroboter, Роботы на колёсах, Fahrroboter]
+  cover: upright-rover
+  robots: [driving-base, droidbot-2, cor3, droidbot-jr, homi3, enterprise, endeavour, discovery, compact-bot, cyberbot, nxt-rov3r, nxtbot,
+    nxt-driving-base, nxt-camp-bot, domabot, ev3meg, explor3r, balanc3r, ball-caster-rover, compact-maze-rover, geared-rim-rover,
+    open-frame-drive, paddle-skiff, perimeter-chassis, raised-load-cart, relay-rover, snow-scout, twin-roller-rover, upright-rover,
+    fll-3, fll-263, fll-265, fll-282, fll-337, fll-338, fll-360, fll-370, fll-377, fll-394, fll-412, fll-741, fll-1044, fll-414, fll-626,
+    fll-747, fll-393, fll-788]
+cars:
+  name: [Cars and tracks, Biler og belter, Машины и гусеницы, Autos und Ketten]
+  cover: rac3r
+  robots: [track3r, rac3r, robodoz3r, formula-ev3, long-frame, open-axle, open-bed, open-differential, three-arm, through-shaft, twin-deck,
+    twin-track-sled, twin-trail, fll-406, fll-433, fll-403, fll-625, fll-404, fll-430, fll-642, fll-405, fll-383]
+sumo:
+  name: [Sumo, Sumo, Сумо, Sumo]
+  cover: simple-sugo-standard
+  robots: [four-wheel-sumo, triple-torque, simple-sugo, sambot, flipper-sumo]
+grab:
+  name: [Grab and carry, Gripe og bære, Захват и перевозка, Greifen und Tragen]
+  cover: three-axis-grabber
+  robots: [robot-arm, gripp3r, driving-bas3, porter, bobb3e, snatch3r, ball-ramp-carrier, locking-frame-carrier, passive-scoop,
+    three-axis-grabber, three-finger-collector, twin-ball-collector, twin-belt-collector, fll-363, fll-429, fll-975, fll-17, fll-159,
+    fll-185, fll-418]
+animals:
+  name: [Animals and characters, Dyr og figurer, Животные и персонажи, Tiere und Figuren]
+  cover: tidepool-crab
+  robots: [gyro-boy, puppy, ev3rstorm, r3ptar, spik3r, wytch3, im-possible-too, roost3r, east3r-bunny, dinor3x, ev3d4, kraz3, lava-r3x,
+    bevel-wing-bird, desert-walker, geared-mantis, rocking-gorilla, rocking-ice-bird, six-foot-crawler, tidepool-crab, trunk-lifter,
+    fll-372, fll-373, fll-416, fll-431, fll-646, fll-647, fll-674, fll-746, fll-715, fll-680]
+machines:
+  name: [Machines, Maskiner, Механизмы, Maschinen]
+  cover: low-tower-crane
+  robots: [color-sorter, quadcopter, seesaw, mr-b3am, plott3r, wack3m, sh3ll-game, el3ctric-guitar, sk3tchbot, mindcub3r, telegraph, luuma,
+    egg-decorator, curve-gauge, frame-clock, low-tower-crane, open-rocker, sample-lab, short-reach, three-light-door, volume-meter,
+    fll-576, fll-976, fll-641, fll-662, fll-590, fll-649, fll-737, fll-783, fll-978, fll-748, fll-757, fll-761]

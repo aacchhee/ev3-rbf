@@ -44,7 +44,8 @@ function chunk(name,bytes=Buffer.alloc(0)){
  const buf=Buffer.concat([Buffer.from(name),bytes]);
  return Buffer.concat([int(bytes.length),buf,int(z.crc32(buf))]);
 }
-function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
+// With an outline width, new pieces get a violet contour and earlier ones turn paler.
+function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0,outline=0){
   const f=unit(eye),r=unit(cross(up,f)),d=cross(r,f);
   // LDraw has positive Y down. Right-handed view.
   const camera=[...r,...d,...f];
@@ -67,7 +68,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
   const lamp=unit([-.45,-.82,.65]);
   // Assembly sequences keep new pieces at full contrast. Track which ones
   // survive the depth test so a hidden addition can get a different camera.
-  const owners=previous>0?new Uint16Array(W*H):null;
+  const owners=new Uint16Array(W*H);
   let partIndex=0;
   for(const {faces,m,t} of instances){
     partIndex++;
@@ -93,13 +94,33 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
         const off=y*W+x,z=a[2]+s*u[2]+l*v[2];
         if(z<=depth[off])continue;
         depth[off]=z;paint[off]=shade;
-        if(owners)owners[off]=partIndex;
+        owners[off]=partIndex;
         for(let i=0;i<3;i++)normals[off*3+i]=normal[i]*125;
       }
     }
   }
-  const rows=Buffer.alloc(h*(1+w*3));
   const edges=[1,-1,W,-W];
+  // Two parts of the same colour in one plane would look like a single part.
+  const level=125*125*.97;
+  function seam(p,q,cosine){
+    if(cosine<level || owners[p]===owners[q] || !owners[p] || !owners[q])return false;
+    return [16,8,0].every(shift=>Math.abs((paint[p]>>shift&255)-(paint[q]>>shift&255))<4);
+  }
+  const contour=outline?border():null;
+  function border(){
+    const reach=outline*ss,mask=new Uint8Array(W*H),around=[];
+    for(let y=-reach;y<=reach;y++)for(let x=-reach;x<=reach;x++)if(x*x+y*y<=reach*reach)around.push([x,y]);
+    for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){
+      const at=y*W+x;
+      if(owners[at]<=previous || edges.every(e=>owners[at+e]>previous))continue;
+      for(const [i,j] of around){
+        const X=x+i,Y=y+j;
+        if(X>=0&&Y>=0&&X<W&&Y<H&&owners[Y*W+X]<=previous)mask[Y*W+X]=1;
+      }
+    }
+    return mask;
+  }
+  const rows=Buffer.alloc(h*(1+w*3));
   const visible=Array(instances.length).fill(0);
   let k=0;
   for(let y=0;y<h;y++){
@@ -108,6 +129,7 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
       let R=0,G=0,B=0;
       for(let i=0;i<ss;i++)for(let j=0;j<ss;j++){
         const at=(y*ss+j)*W+x*ss+i;
+        if(contour?.[at]){R+=82;G+=64;B+=190;if(owners[at])visible[owners[at]-1]++;continue;}
         const ink=paint[at];
         let edge=0;
         if(ink!==0xffffff) for(const e of edges) {
@@ -116,13 +138,13 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
           else if (Math.abs(depth[at]-depth[v])<4 && !edge) {
             let cosine=0;
             for(let axis=0;axis<3;axis++)cosine+=normals[3*at+axis]*normals[3*v+axis];
-            if(cosine<9900)edge=.44;
+            if(cosine<9900 || seam(at,v,cosine))edge=.44;
           }
         }
-        if(owners && owners[at]){
+        if(owners[at]){
           visible[owners[at]-1]++;
           if(owners[at]<=previous){
-            const grey=Math.round(148+.3*(ink&255)-65*edge);
+            const grey=Math.round(outline ? 190+.16*(ink&255)-55*edge : 148+.3*(ink&255)-65*edge);
             R+=grey;G+=grey+7;B+=grey+14;
             continue;
           }
@@ -140,6 +162,6 @@ function render(parts,eye,size,file,ss=2,up=[0,-1,0],previous=0){
     chunk('IDAT',z.deflateSync(rows,{level:7})),chunk('IEND')
   ]);
   fs.writeFileSync(file,png);
-  return owners ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
+  return previous>0||outline ? visible.slice(previous).map(n=>Math.round(n/ss/ss)) : [];
 }
 module.exports={render,shape,rot,mul,add,diff,identity};

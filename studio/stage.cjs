@@ -24,6 +24,7 @@ fs.writeFileSync(dist+'/Blockly-LICENSE.txt',
   'Blockly 12.3.1, https://github.com/google/blockly\n\n'+apache);
 require('./localize.cjs')(dist);
 require('./guides/stage.cjs')(dist);
+require('node:child_process').execFileSync(require('./localize.cjs').python,['-I','ctm.py',dist],{stdio:'inherit'});
 for (const file of ['blockly_compressed.js']) {
   fs.copyFileSync(base + file, path.join(dist, path.basename(file)));
 }

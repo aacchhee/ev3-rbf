@@ -150,6 +150,17 @@ If it shows only the original two-note chime and wait, run
 Stop if the preview includes movement or the transfer is uncertain.
 Leave loaded tools, gyro steering and multi-step controllers for separate review.
 
+## 4. Lessons from Brick Studio
+
+These lessons use the larger compiler and have never run on an EV3. Paste each one in the Python
+view, check the simulation, then use **Run on robot** with the wheels raised.
+
+| Lesson | Action and expected result | Stop if |
+| --- | --- | --- |
+| **A loop that never ends.** `robot.start_drive(0, 15)`, then `while not robot.pressed(1):` with `robot.wait(0.01)` inside, and `robot.beep(523, 0.1)` after it. | Do not press the touch sensor. After about 10 s press **Back**. Both wheels stop at once, the menu returns and no tone plays. Run it again and press the sensor instead: one tone, then the wheels stop. | A wheel still turns after **Back** |
+| **Back in a busy loop.** `robot.start_drive(0, 15)`, then `n = 0` and `while True:` with `n += 1` inside. | Press **Back** after 5 s. The loop has no pause, so this shows whether the menu still gets its turn. Same result. | **Back** needs more than about a second |
+| **Print and functions.** `def double(n):` with `return 2 * n`, then `for i in range(15):` with `print("Line", double(i))`. | The screen scrolls and ends with `Line 28`. | Text is cut or the screen stays empty |
+
 ## Record on GitHub
 
 Post one row per run on the follow-up PR. Attach the gyro and sensor CSVs

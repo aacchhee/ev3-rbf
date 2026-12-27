@@ -49,18 +49,18 @@ class Bridge:
                 text = file.read(MAX_SOURCE_CHARS + 1)
             if len(text) > MAX_SOURCE_CHARS:
                 raise ValueError("tooLarge")
-            return {"source": text}
+            return {"source": text, "name": Path(paths[0]).name}
         if method == "export":
             import webview
             path = self._window.create_file_dialog(
-                webview.FileDialog.SAVE, save_filename="my_lesson.py", file_types=("Python (*.py)",))
+                webview.FileDialog.SAVE, save_filename=Path(req.get("name") or "my_lesson.py").name, file_types=("Python (*.py)",))
             if not path:
                 raise ValueError("cancelled")
             path = Path(path if isinstance(path, str) else path[0])
             if path.suffix.lower() != ".py":
                 raise ValueError("file")
             path.write_text(req["source"], encoding="utf-8", newline="\n")
-            return {}
+            return {"name": path.name}
         if method not in ("connect", "play", "upload", "direct"):
             return respond(req)
         import ev3_dc as ev
