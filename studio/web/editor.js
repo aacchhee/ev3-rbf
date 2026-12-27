@@ -342,9 +342,13 @@ async function start() {
   }});
   create();
   // The banner and footer can both wrap without a window resize.
-  new ResizeObserver(() => {
+  let unseen = false;
+  new ResizeObserver(([{contentRect}]) => {
+    if (!contentRect.width) { unseen = true; return; }
     if (!python) editor.resize();
+    if (unseen) { unseen = false; editor.redraw(); }
   }).observe($('canvas'));
+  document.fonts?.ready.then(() => editor.redraw());
   const changeLanguage=action(async () => {
     const id = $('language').value;
     const snapshot = editor.snapshot(), zoom = editor.workspace.scale;

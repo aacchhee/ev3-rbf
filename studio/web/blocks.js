@@ -61,6 +61,10 @@ function createEditor(blocks, groups) {
     zoom:{controls:false, wheel:false, pinch:true, startScale:innerWidth < 710 ? .72 : .95, minScale:.35, maxScale:5},
     move:{scrollbars:true,drag:true,wheel:true}
   });
+  // A hidden page has no size, and some browsers measure its texts in the wrong font.
+  let away = false;
+  const seen = () => document.getElementById('canvas').getClientRects().length>0;
+  const home = () => { away = !seen(); workspace.scroll(0,0); };
   let inputsOf = {};
   const own = installOwnBlocks(workspace,blocks);
   function stack(body) {
@@ -134,7 +138,7 @@ function createEditor(blocks, groups) {
   const restore = data => {
     B.serialization.workspaces.load(upgradeOwnBlocks(data),workspace);
     workspace.clearUndo();
-    workspace.scroll(0,0);
+    home();
   };
   // Stacks and values that hang under no event have no Python equivalent.
   const attached = b => blocks[b.type.slice(3)]?.kind === 'hat';
@@ -192,6 +196,12 @@ function createEditor(blocks, groups) {
       if (first) workspace.centerOnBlock(first.id);
     },
     resize() { B.svgResize(workspace); workspace.resize(); },
+    // Measure and draw every block again once the page can be seen.
+    redraw() {
+      workspace.refreshTheme();
+      for (const block of workspace.getAllBlocks(false)) for (const field of block.getFields()) field.forceRerender();
+      if (away) home();
+    },
     snapshot:() => B.serialization.workspaces.save(workspace),
     load(program, keep=[]) {
       inputsOf = Object.fromEntries(program.filter(b => b.op === 'define').map(b => [b.args[0],names(b.args[1])]));
@@ -208,7 +218,7 @@ function createEditor(blocks, groups) {
         b.moveBy((innerWidth < 710 ? 15 : 55)-at.x, y-at.y);
         y += b.getHeightWidth().height+40;
       }
-      workspace.scroll(0,0);
+      home();
       workspace.clearUndo();
     },
     read(skipLoose=false) {

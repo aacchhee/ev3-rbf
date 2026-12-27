@@ -52,10 +52,10 @@
    "Mit einem zweiten Farbsensor aus einem anderen Set kannst du beide Ränder überwachen, wie der Roboter des Autors. Das ist ein Zusatz, Schritte 31 bis 33."
   ],
   [
-   "The flag motor is on port D. Start with the flag lowered behind the robot. Before the first test, lift it halfway up by hand, then try a slow 20° turn to see which direction lifts it. Do not swing it more than 30° forwards past upright.",
-   "Flaggmotoren står på port D. Start med flagget senket bak roboten. Før den første testen løfter du det halvveis opp for hånd og prøver en langsom dreining på 20° for å se hvilken retning som løfter det. Ikke sving det mer enn 30° fremover forbi loddrett.",
-   "Мотор флага подключён к порту D. Начинайте с опущенного за робота флага. Перед первой пробой поднимите его рукой наполовину и медленно поверните мотор на 20°, чтобы узнать, какое направление поднимает флаг. Не наклоняйте флаг вперёд больше чем на 30° от вертикали.",
-   "Der Flaggenmotor ist an Anschluss D. Beginne mit gesenkter Flagge hinter dem Roboter. Hebe sie vor dem ersten Test von Hand halb an und drehe den Motor langsam um 20°, um die Richtung zum Heben zu finden. Schwenke sie höchstens 30° über die Senkrechte nach vorn."
+   "The flag motor is on port D. Start with the flag straight up. Positive degrees move it towards the front, negative degrees lower it behind the robot. Stay between 30° forwards and 80° backwards.",
+   "Flaggmotoren står på port D. Start med flagget rett opp. Positive grader flytter det fremover, negative grader senker det bak roboten. Hold deg mellom 30° fremover og 80° bakover.",
+   "Мотор флага подключён к порту D. Начинайте с флагом, стоящим прямо вверх. Положительные градусы двигают его вперёд, отрицательные опускают за робота. Оставайтесь между 30° вперёд и 80° назад.",
+   "Der Flaggenmotor ist an Anschluss D. Beginne mit senkrechter Flagge. Positive Gradzahlen bewegen sie nach vorn, negative senken sie hinter dem Roboter ab. Bleib zwischen 30° nach vorn und 80° nach hinten."
   ]
  ],
  "credit": [
@@ -78,12 +78,6 @@
    "Ekstra: et seiersflagg",
    "Дополнительно: победный флаг",
    "Extra: eine Siegesflagge"
-  ],
-  [
-   "Extra: second support for the motor",
-   "Ekstra: en støtte til for motoren",
-   "Дополнительно: вторая опора мотора",
-   "Extra: zweite Stütze für den Motor"
   ]
  ],
  "steps": [
@@ -332,10 +326,10 @@
   },
   {
    "text": [
-    "The EV3 is left out of this drawing. Push a black pin into the medium motor, in the round hole under it that is furthest from the long beam.\nPress the round hole of a grey cross block onto the pin. Its cross-shaped hole sits right above the one in the black beam.",
-    "EV3-en er utelatt på denne tegningen. Skyv en svart pinne inn i den mellomstore motoren, i det runde hullet på undersiden som er lengst fra den lange bjelken.\nTrykk det runde hullet på en grå kryssblokk på pinnen. Det kryssformede hullet sitter rett over det i den svarte bjelken.",
-    "EV3 на этом рисунке не показан. Вставьте чёрный штифт в средний мотор, в нижнее круглое отверстие, самое дальнее от длинной балки.\nНаденьте на штифт серый крестовой блок круглым отверстием. Его крестовое отверстие окажется прямо над отверстием чёрной балки.",
-    "Der EV3 ist in dieser Zeichnung weggelassen. Stecke einen schwarzen Stift in den mittleren Motor, in das runde Loch an der Unterseite, das am weitesten vom langen Balken entfernt ist.\nDrücke einen grauen Kreuzblock mit dem runden Loch auf den Stift. Sein Kreuzloch sitzt genau über dem des schwarzen Balkens."
+    "The EV3 and the cables are left out of this drawing. Push a black pin into the medium motor, in the round hole under it that is furthest from the long beam.\nPress the round hole of a grey cross block onto the pin. Its cross-shaped hole sits right above the one in the black beam.",
+    "EV3-en og kablene er utelatt på denne tegningen. Skyv en svart pinne inn i den mellomstore motoren, i det runde hullet på undersiden som er lengst fra den lange bjelken.\nTrykk det runde hullet på en grå kryssblokk på pinnen. Det kryssformede hullet sitter rett over det i den svarte bjelken.",
+    "EV3 и кабели на этом рисунке не показаны. Вставьте чёрный штифт в средний мотор, в нижнее круглое отверстие, самое дальнее от длинной балки.\nНаденьте на штифт серый крестовой блок круглым отверстием. Его крестовое отверстие окажется прямо над отверстием чёрной балки.",
+    "Der EV3 und die Kabel sind in dieser Zeichnung weggelassen. Stecke einen schwarzen Stift in den mittleren Motor, in das runde Loch an der Unterseite, das am weitesten vom langen Balken entfernt ist.\nDrücke einen grauen Kreuzblock mit dem runden Loch auf den Stift. Sein Kreuzloch sitzt genau über dem des schwarzen Balkens."
    ],
    "parts": "2780-0:1 6536-71:1"
   },
@@ -365,7 +359,7 @@
     "Optional, nur wenn du einen zweiten Farbsensor aus einem anderen Set hast.\nBefestige auf der Seite von Anschluss 1 einen roten L-Balken am weißen Balken, wie in Schritt 17."
    ],
    "parts": "6558-1:1 2780-0:1 32140-4:1",
-   "optional": 2
+   "optional": 1
   },
   {
    "text": [
@@ -375,7 +369,7 @@
     "Stecke den schwarzen Stift und die kurze rote Achse hinein und drücke dann den Sensor an, wie in Schritt 18."
    ],
    "parts": "2780-0:1 32062-4:1 95650-15:1",
-   "optional": 2
+   "optional": 1
   },
   {
    "text": [
@@ -385,7 +379,7 @@
     "Schließe den zweiten Sensor mit einem 25-cm-Kabel an Anschluss 1 an.\nPrüfe, ob die Stahlkugel noch auf dem Tisch steht."
    ],
    "parts": "",
-   "optional": 2
+   "optional": 1
   },
   {
    "text": [
@@ -415,7 +409,7 @@
     "Schiebe die Achse der Länge 5 durch das freie Loch des langen Balkens bis zum Anschlag in die rote Nabe des mittleren Motors.\nSchiebe den schwarzen 2-Loch-Balken mit dem Kreuzloch auf die Achse.\nStecke einen schwarzen Stift in sein rundes Loch. Zeigt dieses Loch nicht nach oben, drehe die Achse von Hand."
    ],
    "parts": "32073-71:1 60483-0:1 2780-0:1",
-   "optional": 3
+   "optional": 2
   },
   {
    "text": [
@@ -425,7 +419,7 @@
     "Schiebe die Flagge mit den beiden untersten Löchern des weißen Balkens auf die Achse und den schwarzen Stift. Die farbigen Balken zeigen nach außen und nach hinten.\nSchiebe eine graue Buchse auf das Achsende."
    ],
    "parts": "3713-71:1",
-   "optional": 3
+   "optional": 2
   },
   {
    "text": [
@@ -435,7 +429,7 @@
     "Schließe den mittleren Motor mit einem 25-cm-Kabel an Anschluss D an.\nDrehe die Flagge langsam von Hand hinter dem Roboter nach unten und wieder nach oben. Sie darf nichts berühren."
    ],
    "parts": "",
-   "optional": 3
+   "optional": 2
   }
  ]
 }

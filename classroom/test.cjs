@@ -77,6 +77,46 @@ const server=http.createServer((req,res)=>{
   fs.createReadStream(file).pipe(res);
 });
 
+// A page opened on Build guides loads the editor unseen. Firefox then measures texts in 10px sans-serif.
+async function checkBlockWidths(browser,root) {
+  const page = await browser.newPage({viewport:{width:1280,height:800}});
+  page.setDefaultTimeout(30000);
+  try {
+    await page.addInitScript(()=>{
+      const {set,get} = Object.getOwnPropertyDescriptor(CanvasRenderingContext2D.prototype,'font');
+      Object.defineProperty(CanvasRenderingContext2D.prototype,'font',{get,set(value) {
+        set.call(this,document.documentElement.getClientRects().length ? value : '10px sans-serif');
+      }});
+    });
+    await page.goto(root+'?view=guides');
+    // The first visit loads the page a second time.
+    await page.waitForFunction(()=>navigator.serviceWorker.controller && crossOriginIsolated,null,{timeout:60000});
+    await page.frameLocator('#studioFrame').locator('#play:enabled').waitFor({state:'attached'});
+    const app = await (await page.locator('#studioFrame').elementHandle()).contentFrame();
+    // Each text ends inside its block and before a value that stands in the same row.
+    const tight = () => app.evaluate(()=>{
+      const box = node => node.getBoundingClientRect(), of = node => node.closest('.blocklyBlock');
+      const paths = [...document.querySelectorAll('.blocklyBlockCanvas .blocklyBlock>.blocklyPath')];
+      return [...document.querySelectorAll('.blocklyBlockCanvas .blocklyText')].filter(text=>{
+        const {left,right,top,bottom,width} = box(text), block = of(text);
+        return width<2 || right>box(block.querySelector(':scope>.blocklyPath')).right || paths.some(path=>{
+          const other = box(path);
+          return of(path)!==block && block.contains(path) && other.left>left && other.top<bottom && other.bottom>top && right>other.left;
+        });
+      }).map(text=>text.textContent);
+    });
+    const settled = async () => { await page.waitForTimeout(700); return tight(); };
+    await page.click('#tabset-1-1-tab');
+    assert.deepEqual(await settled(),[]);
+    // The program stands a little away from the palette, as when the editor opens in view.
+    assert.ok(await app.evaluate(()=>document.querySelector('.blocklyBlockCanvas .blocklyPath').getBoundingClientRect().left-
+      document.querySelector('.blocklyToolbox').getBoundingClientRect().right)>20);
+    for (const [width,height] of [[1920,1080],[820,1180],[390,844]]) {
+      await page.setViewportSize({width,height});
+      assert.deepEqual(await settled(),[],String(width));
+    }
+  } finally { await page.close(); }
+}
 async function checkFirstMobileConnection(browser,root) {
   const page = await browser.newPage({viewport:{width:780,height:335},isMobile:true,hasTouch:true});
   page.setDefaultTimeout(18000);
@@ -446,6 +486,7 @@ async function checkFirstMobileConnection(browser,root) {
     await book.locator('#savePictures').click();
     await book.locator('#savePictures').filter({hasText:'✓'}).waitFor();
     await book.locator('#list').click();
+    await checkBlockWidths(browser,root);
     await checkFirstMobileConnection(browser,root);
     await new Promise(resolve=>{
       server.close(resolve);
