@@ -86,7 +86,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-01
           page: 4
           tray: 95658-15:1 64179-71:1
-          hint: fromFront upsideDown added
+          hint: fromFront upsideDown added rings
           text: ["Build the robot upside down for now.\nLower one short side of the grey frame from above into the slot of the motor.\nThe inner mount of the motor then stands inside the frame.", "Bygg roboten opp ned foreløpig.\nSenk den ene kortsiden av den grå rammen ovenfra ned i sporet på motoren.\nDet indre festet på motoren står da inne i rammen.", "Пока собирайте робота вверх дном.\nОпустите одну короткую сторону серой рамы сверху в паз мотора.\nВнутреннее крепление мотора окажется внутри рамы.", "Baue den Roboter vorerst kopfüber.\nSetze eine kurze Seite des grauen Rahmens von oben in den Schlitz des Motors.\nDie innere Halterung des Motors steht dann im Rahmen."]
         - plate: droidbot-jr-step-02
           page: 5
@@ -97,12 +97,12 @@ droidbot-jr:
           page: 6
           tray: 95658-15:1
           hint: fromFront upsideDown
-          text: ["Lower the other short side of the frame from above into the slot of the second large motor.", "Senk den andre kortsiden av rammen ovenfra ned i sporet på den andre store motoren.", "Опустите другую короткую сторону рамы сверху в паз второго большого мотора.", "Setze die andere kurze Seite des Rahmens von oben in den Schlitz des zweiten großen Motors."]
+          text: ["This is the other side of the robot.\nLower the other short side of the frame from above into the slot of the second large motor.", "Dette er den andre siden av roboten.\nSenk den andre kortsiden av rammen ovenfra ned i sporet på den andre store motoren.", "Это другая сторона робота.\nОпустите другую короткую сторону рамы сверху в паз второго большого мотора.", "Das ist die andere Seite des Roboters.\nSetze die andere kurze Seite des Rahmens von oben in den Schlitz des zweiten großen Motors."]
         - plate: droidbot-jr-step-04
           page: 7
           tray: 6558-1:2
           hint: fromFront upsideDown
-          text: ["This is the other side of the robot.\nLock the second motor with two long blue pins in the same way, long end first.", "Dette er den andre siden av roboten.\nLås den andre motoren på samme måte med to lange blå pinner, med den lange enden først.", "Это другая сторона робота.\nЗакрепите второй мотор так же: двумя длинными синими штифтами, длинным концом вперёд.", "Das ist die andere Seite des Roboters.\nSichere den zweiten Motor genauso mit zwei langen blauen Stiften, das lange Ende voran."]
+          text: ["Lock the second motor with two long blue pins in the same way, long end first.", "Lås den andre motoren på samme måte med to lange blå pinner, med den lange enden først.", "Закрепите второй мотор так же: двумя длинными синими штифтами, длинным концом вперёд.", "Sichere den zweiten Motor genauso mit zwei langen blauen Stiften, das lange Ende voran."]
         - plate: droidbot-jr-step-05
           page: 8
           tray: 41239-71:2
@@ -111,7 +111,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-06
           page: 9
           tray: 6558-1:4
-          hint: fromFront upsideDown
+          hint: fromFront upsideDown secondFront
           text: ["Push two long blue pins into each beam from outside, short end first: first and fifth hole, counted from the drive hubs.\nThe long ends stick out.", "Trykk to lange blå pinner inn i hver bjelke utenfra, med den korte enden først: første og femte hull, regnet fra drivnavene.\nDe lange endene stikker ut.", "Вставьте в каждую балку снаружи два длинных синих штифта коротким концом вперёд: в первое и пятое отверстия, считая от ступиц моторов.\nДлинные концы остаются снаружи.", "Drücke von außen zwei lange blaue Stifte in jeden Balken, das kurze Ende voran: erstes und fünftes Loch, von den Antriebsnaben gezählt.\nDie langen Enden schauen heraus."]
         - plate: droidbot-jr-step-07
           page: 10
@@ -140,7 +140,7 @@ droidbot-jr:
           text: ["Push two blue axle pins into a black connector, cross ends first.\nMake four of these.", "Skyv to blå akselpinner inn i en svart kobling, med kryssendene først.\nLag fire slike.", "В чёрный соединитель вставьте два синих штифта с осью, крестовыми концами внутрь.\nСоберите четыре такие детали.", "Stecke zwei blaue Achsstifte in einen schwarzen Verbinder, mit den Kreuzenden voran.\nBaue das viermal."]
         - plate: droidbot-jr-step-12
           page: 14
-          hint: fromFront upsideDown
+          hint: fromFront upsideDown secondFront
           text: ["Press two connectors onto each outer beam. The round pin ends go in.\nUse the third and fifth hole from the rear, and the second and fourth hole from the front.", "Trykk to koblinger på hver ytre bjelke. De runde pinneendene skal inn.\nBruk hull 3 og 5 bakfra, og hull 2 og 4 forfra.", "На каждую внешнюю балку наденьте по два соединителя: круглые концы штифтов входят в балку.\nИспользуйте отверстия 3 и 5 сзади и отверстия 2 и 4 спереди.", "Drücke zwei Verbinder an jeden äußeren Balken. Die runden Stiftenden kommen hinein.\nNimm die Löcher 3 und 5 von hinten und die Löcher 2 und 4 von vorn."]
         - plate: droidbot-jr-step-13
           page: 15
@@ -162,7 +162,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-16
           page: 18
           tray: 6558-1:2
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["Push a long blue pin into the frame from each side, long end first.\nIt goes through the front hole of the three-hole mount on the motor.", "Trykk en lang blå pinne inn i rammen fra hver side, med den lange enden først.\nDen går gjennom det fremste hullet i trehullsfestet på motoren.", "С каждой стороны вставьте в раму длинный синий штифт длинным концом вперёд.\nОн проходит через переднее отверстие крепления с тремя отверстиями на моторе.", "Schiebe von jeder Seite einen langen blauen Stift in den Rahmen, das lange Ende voran.\nEr geht durch das vordere Loch der Dreiloch-Halterung am Motor."]
         - plate: droidbot-jr-step-17
           page: 20
@@ -177,7 +177,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-19
           page: 22
           tray: 32054-4:2 6558-1:2
-          hint: fromFront mirrored
+          hint: fromFront mirrored secondFront
           text: ["Lock the medium motor with four pins through the frame.\nFrom the right: two long blue pins, long ends first.\nFrom the left: two red pins with a stop.", "Lås den mellomstore motoren med fire pinner gjennom rammen.\nFra høyre: to lange blå pinner, med de lange endene først.\nFra venstre: to røde pinner med stopper.", "Закрепите средний мотор четырьмя штифтами через раму.\nСправа: два длинных синих штифта, длинными концами вперёд.\nСлева: два красных штифта с упором.", "Sichere den mittleren Motor mit vier Stiften durch den Rahmen.\nVon rechts: zwei lange blaue Stifte, die langen Enden voran.\nVon links: zwei rote Stifte mit Anschlag."]
         - plate: droidbot-jr-step-20
           page: 24
@@ -241,7 +241,7 @@ droidbot-jr:
           page: 40
           tray: 59443-4:3 32062-4:2 56145-71:2
           hint: moduleView
-          text: ["Join three red axle joiners with two red 2L axles. This is the red tube.\nPut a grey rim on each end of the tube, open side inwards.\nThe two small pictures show a rim seen from the tube.", "Sett sammen tre røde mellomstykker med to røde 2L-akslinger. Dette er det røde røret.\nSett en grå felg på hver ende av røret, med den åpne siden innover.\nDe to små bildene viser en felg sett fra røret.", "Соедините три красные осевые муфты двумя красными осями 2L. Это красная трубка.\nК каждому концу трубки приставьте серый обод открытой стороной внутрь.\nНа двух маленьких рисунках обод показан со стороны трубы.", "Verbinde drei rote Achsverbinder mit zwei roten 2L-Achsen. Das ist das rote Rohr.\nSetze an jedes Ende des Rohrs eine graue Felge, die offene Seite nach innen.\nDie zwei kleinen Bilder zeigen eine Felge, vom Rohr aus gesehen."]
+          text: ["Join three red axle joiners with two red 2L axles. This is the red tube.\nPut a grey rim on each end of the tube, open side inwards.\nThe two small pictures show a rim seen from the tube.", "Sett sammen tre røde mellomstykker med to røde 2L-akslinger. Dette er det røde røret.\nSett en grå felg på hver ende av røret, med den åpne siden innover.\nDe to små bildene viser en felg sett fra røret.", "Соедините три красные осевые муфты двумя красными осями 2L. Это красная трубка.\nК каждому концу трубки приставьте серый обод открытой стороной внутрь.\nНа двух маленьких рисунках обод показан со стороны трубки.", "Verbinde drei rote Achsverbinder mit zwei roten 2L-Achsen. Das ist das rote Rohr.\nSetze an jedes Ende des Rohrs eine graue Felge, die offene Seite nach innen.\nDie zwei kleinen Bilder zeigen eine Felge, vom Rohr aus gesehen."]
         - plate: droidbot-jr-step-32
           page: 41
           hint: fromBehind upsideDown
@@ -261,7 +261,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-35
           page: 43
           tray: 2780-0:2
-          hint: fromBehind
+          hint: fromBehind secondBehind
           text: ["Turn the robot the right way up.\nPut a black pin into the second hole from the rear of each 9-hole side beam.", "Snu roboten riktig vei.\nSett en svart pinne i det andre hullet bakfra på hver sidebjelke med 9 hull.", "Переверните робота в нормальное положение.\nВставьте чёрный штифт во второе отверстие сзади в каждой боковой балке с 9 отверстиями.", "Drehe den Roboter wieder richtig herum.\nStecke einen schwarzen Stift in das zweite Loch von hinten in jedem seitlichen Balken mit 9 Löchern."]
         - plate: droidbot-jr-step-36
           page: 44
@@ -279,7 +279,7 @@ droidbot-jr:
           page: 46
           tray: 32140-4:2
           hint: moduleView
-          text: ["Press a red L-beam onto each pair of pins, with its short arm.\nThe long arms stick out below ports 1 to 4.", "Trykk en rød L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut under port 1 til 4.", "На каждую пару штифтов наденьте красную Г-образную балку коротким плечом.\nДлинные плечи выступают под портами 1–4.", "Drücke auf jedes Stiftpaar einen roten L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen unter den Anschlüssen 1 bis 4 heraus."]
+          text: ["Press a red L-beam onto each pair of pins, with its short arm.\nThe long arms stick out below ports 1 to 4.\nThe two small pictures on the authors' page are swapped. Follow our drawing.", "Trykk en rød L-bjelke på hvert par pinner, med den korte armen.\nDe lange armene stikker ut under port 1 til 4.\nDe to små bildene på siden til forfatterne er byttet om. Følg tegningen vår.", "На каждую пару штифтов наденьте красную Г-образную балку коротким плечом.\nДлинные плечи выступают под портами 1–4.\nДве маленькие картинки на странице авторов перепутаны местами. Следуйте нашему рисунку.", "Drücke auf jedes Stiftpaar einen roten L-Balken, mit dem kurzen Arm.\nDie langen Arme ragen unter den Anschlüssen 1 bis 4 heraus.\nDie zwei kleinen Bilder auf der Seite der Autoren sind vertauscht. Halte dich an unsere Zeichnung."]
         - plate: droidbot-jr-step-39
           page: 46
           tray: 4519-71:2
@@ -288,7 +288,7 @@ droidbot-jr:
         - plate: droidbot-jr-step-40
           page: 47
           tray: 6558-1:4
-          hint: moduleView
+          hint: moduleView secondBehind
           text: ["Push the short ends of four long blue pins into the side holes near the screen: top and bottom hole on each side.", "Skyv de korte endene av fire lange blå pinner inn i sidehullene ved skjermen: øverste og nederste hull på hver side.", "Вставьте четыре длинных синих штифта короткими концами в боковые отверстия у экрана: в верхнее и нижнее с каждой стороны.", "Stecke die kurzen Enden von vier langen blauen Stiften in die Seitenlöcher am Bildschirm: oberstes und unterstes Loch auf jeder Seite."]
         - plate: droidbot-jr-step-41
           page: 48
@@ -328,7 +328,7 @@ droidbot-jr:
           text: ["Only the authors' digital file has the infrared sensor, the printed guide does not.\nPush the grey 5L axle through the cross hole of the sensor.", "Bare den digitale filen til forfatterne har den infrarøde sensoren, ikke den trykte veiledningen.\nSkyv den grå 5L-akslingen gjennom krysshullet i sensoren.", "Инфракрасный датчик есть только в цифровом файле авторов, в печатной инструкции его нет.\nПроденьте серую ось 5L через крестообразное отверстие датчика.", "Den Infrarotsensor gibt es nur in der digitalen Datei der Autoren, nicht in der gedruckten Anleitung.\nSchiebe die graue 5L-Achse durch das Kreuzloch des Sensors."]
         - plate: droidbot-jr-step-48
           tray: 6590-4:2 63869-71:2
-          hint: moduleView
+          hint: moduleView secondBehind
           text: ["Push a red bush onto each end of the axle, then a grey cross block.\nThe three holes of the blocks are on the side of the cable socket.", "Skyv en rød bøssing på hver ende av akslingen, og så en grå kryssblokk.\nDe tre hullene på blokkene er på samme side som kabelkontakten.", "На каждый конец оси наденьте красную втулку, затем серый крестовый блок.\nТри отверстия блоков находятся со стороны разъёма для кабеля.", "Stecke auf jedes Ende der Achse eine rote Buchse, dann einen grauen Kreuzblock.\nDie drei Löcher der Blöcke sind auf der Seite der Kabelbuchse."]
         - plate: droidbot-jr-step-49
           tray: 2780-0:2
@@ -353,19 +353,19 @@ droidbot-jr:
         - plate: droidbot-jr-step-54
           tray: 11145-0:4 11146-0:1
           hint: fromBehind
-          text: ["Plug a 25 cm cable into each of the three motors and into the touch sensor.\nPlug a 35 cm cable into the colour sensor.\nMark every cable with a sticker. Later most of the sockets are hidden.", "Sett en kabel på 25 cm i hver av de tre motorene og i trykksensoren.\nSett en kabel på 35 cm i fargesensoren.\nMerk hver kabel med en lapp. Senere er de fleste kontaktene skjult.", "Подключите по кабелю 25 см к каждому из трёх моторов и к датчику касания.\nК датчику цвета подключите кабель 35 см.\nПометьте каждый кабель наклейкой. Потом большинства разъёмов не будет видно.", "Stecke in jeden der drei Motoren und in den Berührungssensor ein 25-cm-Kabel.\nStecke in den Farbsensor ein 35-cm-Kabel.\nMarkiere jedes Kabel mit einem Aufkleber. Später sind die meisten Buchsen verdeckt."]
+          text: ["Plug a 25 cm cable into each of the three motors and into the touch sensor.\nPlug a 35 cm cable into the colour sensor. Bend it flat to the front.\nMark every cable with a sticker. Later most of the sockets are hidden.", "Sett en kabel på 25 cm i hver av de tre motorene og i trykksensoren.\nSett en kabel på 35 cm i fargesensoren. Bøy den flatt forover.\nMerk hver kabel med en lapp. Senere er de fleste kontaktene skjult.", "Подключите по кабелю 25 см к каждому из трёх моторов и к датчику касания.\nК датчику цвета подключите кабель 35 см. Согните его вперёд, чтобы он лежал плоско.\nПометьте каждый кабель наклейкой. Потом большинства разъёмов не будет видно.", "Stecke in jeden der drei Motoren und in den Berührungssensor ein 25-cm-Kabel.\nStecke in den Farbsensor ein 35-cm-Kabel. Biege es flach nach vorn.\nMarkiere jedes Kabel mit einem Aufkleber. Später sind die meisten Buchsen verdeckt."]
         - plate: droidbot-jr-step-55
           hint: fromFront
-          text: ["Lay the cable of the infrared sensor forwards between the two large motors.\nPush the red connectors onto the two black pins from behind.", "Legg kabelen fra den infrarøde sensoren fremover mellom de to store motorene.\nSkyv de røde koblingene inn på de to svarte pinnene bakfra.", "Проложите кабель инфракрасного датчика вперёд между двумя большими моторами.\nНаденьте красные соединители сзади на два чёрных штифта.", "Lege das Kabel des Infrarotsensors nach vorn zwischen die beiden großen Motoren.\nSchiebe die roten Verbinder von hinten auf die zwei schwarzen Stifte."]
+          text: ["Lay the cables of the colour sensor and the infrared sensor forwards between the two large motors.\nPush the red connectors onto the two black pins from behind.", "Legg kablene fra fargesensoren og den infrarøde sensoren fremover mellom de to store motorene.\nSkyv de røde koblingene inn på de to svarte pinnene bakfra.", "Проложите кабели датчика цвета и инфракрасного датчика вперёд между двумя большими моторами.\nНаденьте красные соединители сзади на два чёрных штифта.", "Lege die Kabel des Farbsensors und des Infrarotsensors nach vorn zwischen die beiden großen Motoren.\nSchiebe die roten Verbinder von hinten auf die zwei schwarzen Stifte."]
     - title: ["Brace the brick and add wheels", "Avstiv EV3 og sett på hjulene", "Укрепите блок и поставьте колёса", "EV3 abstützen und Räder montieren"]
       steps:
         - plate: droidbot-jr-step-56
           page: 54
-          hint: fromBehind
+          hint: fromBehind secondBelow
           text: ["Lead the cables out at the sides.\nLower the brick so that the uprights slide down between the two bottom beams on each side.\nThe four pins of the infrared part go into the holes under the brick.", "Legg kablene ut til sidene.\nSenk klossen så stolpene glir ned mellom de to bunnbjelkene på hver side.\nDe fire pinnene på den infrarøde delen går inn i hullene under klossen.", "Выведите кабели в стороны.\nОпустите блок так, чтобы стойки вошли между двумя нижними балками с каждой стороны.\nЧетыре штифта узла с инфракрасным датчиком войдут в отверстия снизу блока.", "Führe die Kabel seitlich heraus.\nSenke den Stein ab, sodass die senkrechten Balken auf jeder Seite zwischen die zwei unteren Balken gleiten.\nDie vier Stifte am Infrarotteil gehen in die Löcher unter dem Stein."]
         - plate: droidbot-jr-step-57
           page: 55
-          hint: fromBehind
+          hint: fromBehind secondBehind
           text: ["Now push the red pin on each side fully in.\nIt goes through the lowest hole of the upright.", "Trykk nå den røde pinnen helt inn på hver side.\nDen går gjennom det nederste hullet i stolpen.", "Теперь с каждой стороны вдавите красный штифт до конца.\nОн проходит через нижнее отверстие стойки.", "Drücke nun auf jeder Seite den roten Stift ganz hinein.\nEr geht durch das unterste Loch des senkrechten Balkens."]
         - plate: droidbot-jr-step-58
           page: 57
@@ -393,7 +393,7 @@ droidbot-jr:
           text: ["Push a dark grey 4L axle with a stop through each rim from the open side.\nPush a yellow half bush onto the axle on the other side.\nDo this with both wheels.", "Skyv en mørkegrå 4L-aksling med stopper gjennom hver felg fra den åpne siden.\nSkyv en gul halvbøssing inn på akslingen på den andre siden.\nGjør dette med begge hjulene.", "Проденьте через каждый обод с открытой стороны тёмно-серую ось 4L с упором.\nС другой стороны наденьте на ось жёлтую полувтулку.\nСделайте так с обоими колёсами.", "Schiebe eine dunkelgraue 4L-Achse mit Anschlag von der offenen Seite durch jede Felge.\nStecke auf der anderen Seite eine gelbe Halbbuchse auf die Achse.\nMache das mit beiden Rädern."]
         - plate: droidbot-jr-step-63
           page: 62
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["Push each axle into a red drive hub.\nThe open side of the rim faces outwards.", "Skyv hver aksling inn i et rødt drivnav.\nDen åpne siden av felgen vender utover.", "Вставьте каждую ось в красную ступицу мотора.\nОткрытая сторона обода смотрит наружу.", "Schiebe jede Achse in eine rote Antriebsnabe.\nDie offene Seite der Felge zeigt nach außen."]
     - title: ["Cables", "Kabler", "Кабели", "Kabel"]
       steps:
@@ -1574,8 +1574,8 @@ nxt-driving-base:
         - plate: nxt-driving-base-step-01
           page: 1
           tray: 53787-151:1 6558-1:1 2780-0:1
-          hint: fromFront mirrored added
-          text: ["Hold an NXT motor so that the orange hub points forwards and the three holes in a row are above it. This is the right motor.\nFrom the right, push a black pin into the front hole and a long blue pin into the rear one.", "Hold en NXT-motor slik at det oransje navet peker framover og de tre hullene på rad er over det. Dette er høyre motor.\nSkyv fra høyre en svart pinne inn i det fremste hullet og en lang blå pinne inn i det bakerste.", "Держите мотор NXT оранжевой ступицей вперёд так, чтобы три отверстия в ряд были над ней. Это правый мотор.\nСправа вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт.", "Halte einen NXT-Motor so, dass die orange Nabe nach vorn zeigt und die drei Löcher in einer Reihe darüber sind. Das ist der rechte Motor.\nStecke von rechts einen schwarzen Stift in das vordere Loch und einen langen blauen Stift in das hintere."]
+          hint: fromFront mirrored added rings
+          text: ["Hold an NXT motor so that the orange hub points forwards and the three holes in a row are above it. This is the right motor.\nFrom the right, push a black pin into the front hole and a long blue pin, short end first, into the rear one.", "Hold en NXT-motor slik at det oransje navet peker framover og de tre hullene på rad er over det. Dette er høyre motor.\nSkyv fra høyre en svart pinne inn i det fremste hullet og en lang blå pinne, med den korte enden først, inn i det bakerste.", "Держите мотор NXT оранжевой ступицей вперёд так, чтобы три отверстия в ряд были над ней. Это правый мотор.\nСправа вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт, коротким концом внутрь.", "Halte einen NXT-Motor so, dass die orange Nabe nach vorn zeigt und die drei Löcher in einer Reihe darüber sind. Das ist der rechte Motor.\nStecke von rechts einen schwarzen Stift in das vordere Loch und einen langen blauen Stift, das kurze Ende voran, in das hintere."]
         - plate: nxt-driving-base-step-02
           page: 1
           tray: 3707-0:1 3705-0:1 32123a-14:1
@@ -1630,7 +1630,7 @@ nxt-driving-base:
           page: 10
           tray: 53787-151:1 6558-1:1 2780-0:1
           hint: moduleView fromFront mirrored
-          text: ["The left side is a mirror image of the right side. Hold the second motor in the same way.\nFrom the left, push a black pin into the front hole and a long blue pin into the rear one.", "Venstre side er speilbildet av høyre side. Hold den andre motoren på samme måte.\nSkyv fra venstre en svart pinne inn i det fremste hullet og en lang blå pinne inn i det bakerste.", "Левая сторона зеркальна правой. Держите второй мотор так же.\nСлева вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт.", "Die linke Seite ist das Spiegelbild der rechten. Halte den zweiten Motor genauso.\nStecke von links einen schwarzen Stift in das vordere Loch und einen langen blauen Stift in das hintere."]
+          text: ["The left side is a mirror image of the right side. Hold the second motor in the same way.\nFrom the left, push a black pin into the front hole and a long blue pin, short end first, into the rear one.", "Venstre side er speilbildet av høyre side. Hold den andre motoren på samme måte.\nSkyv fra venstre en svart pinne inn i det fremste hullet og en lang blå pinne, med den korte enden først, inn i det bakerste.", "Левая сторона зеркальна правой. Держите второй мотор так же.\nСлева вставьте в переднее отверстие чёрный штифт, а в заднее длинный синий штифт, коротким концом внутрь.", "Die linke Seite ist das Spiegelbild der rechten. Halte den zweiten Motor genauso.\nStecke von links einen schwarzen Stift in das vordere Loch und einen langen blauen Stift, das kurze Ende voran, in das hintere."]
         - plate: nxt-driving-base-step-13
           page: 10
           tray: 3707-0:1 3705-0:1 32123a-14:1
@@ -1662,7 +1662,7 @@ nxt-driving-base:
           text: ["Push three black pins into the short arm of the second dark grey L-beam.\nFrom the other side, push two black pins into the second and fourth holes of the long arm. Mind the mirror image.\nPress a 3-hole beam onto these two pins.", "Skyv tre svarte pinner inn i den korte armen på den andre mørkegrå L-bjelken.\nSkyv to svarte pinner inn i hull 2 og hull 4 på den lange armen, fra den andre siden. Husk speilbildet.\nTrykk en bjelke med 3 hull på disse to pinnene.", "В короткое плечо второй тёмно-серой Г-образной балки вставьте три чёрных штифта.\nС обратной стороны вставьте два чёрных штифта в отверстия 2 и 4 длинного плеча. Не забудьте: деталь зеркальная.\nНаденьте на эти два штифта балку на 3 отверстия.", "Stecke drei schwarze Stifte in den kurzen Arm des zweiten dunkelgrauen L-Balkens.\nStecke von der anderen Seite zwei schwarze Stifte in die Löcher 2 und 4 des langen Arms. Achte auf das Spiegelbild.\nDrücke einen 3-Loch-Balken auf diese zwei Stifte."]
         - plate: nxt-driving-base-step-19
           page: 15
-          hint: moduleView
+          hint: moduleView fromFront
           text: ["Slide the middle hole of the long arm over the 8L axle.\nPress the three pins into the bent beam. The 3-hole beam is on the outside.", "Skyv det midterste hullet i den lange armen inn på 8L-akslingen.\nTrykk de tre pinnene inn i den bøyde bjelken. Bjelken med 3 hull er ytterst.", "Наденьте длинное плечо средним отверстием на ось 8L.\nВставьте три штифта в изогнутую балку. Балка на 3 отверстия находится снаружи.", "Schiebe das mittlere Loch des langen Arms auf die 8L-Achse.\nDrücke die drei Stifte in den geknickten Balken. Der 3-Loch-Balken ist außen."]
         - plate: nxt-driving-base-step-20
           page: 16
@@ -1677,7 +1677,7 @@ nxt-driving-base:
           text: ["Push four black pins into holes 2, 3, 7 and 8 of a dark grey 9-hole beam, all from the same side.", "Skyv fire svarte pinner inn i hull 2, 3, 7 og 8 på en mørkegrå bjelke med 9 hull, alle fra samme side.", "В отверстия 2, 3, 7 и 8 тёмно-серой балки на 9 отверстий вставьте четыре чёрных штифта, все с одной стороны.", "Stecke vier schwarze Stifte in die Löcher 2, 3, 7 und 8 eines dunkelgrauen 9-Loch-Balkens, alle von derselben Seite."]
         - plate: nxt-driving-base-step-22
           page: 18
-          hint: fromBehind
+          hint: fromBehind secondBelow
           text: ["Press the beam onto the backs of both motors, below the cable sockets.", "Trykk bjelken bak på begge motorene, under kabelkontaktene.", "Прикрепите балку сзади к обоим моторам, под разъёмами для кабеля.", "Drücke den Balken hinten an beide Motoren, unter den Kabelbuchsen."]
         - plate: nxt-driving-base-step-23
           page: 18
@@ -1691,58 +1691,63 @@ nxt-driving-base:
           text: ["Pull a large block tyre, about 56 mm across, onto a grey rim.\nMake two wheels. With smaller tyres the robot would lean forwards.", "Sett et stort knastdekk, omtrent 56 mm i diameter, på en grå felg.\nLag to hjul. Med mindre dekk ville roboten helle framover.", "Наденьте на серый обод большую шину с крупным протектором, диаметром около 56 мм.\nСоберите два колеса. С шинами поменьше робот наклонился бы вперёд.", "Ziehe einen großen Stollenreifen mit etwa 56 mm Durchmesser auf eine graue Felge.\nBaue zwei Räder. Mit kleineren Reifen würde sich der Roboter nach vorn neigen."]
         - plate: nxt-driving-base-step-25
           page: 19
+          hint: fromBehind
+          text: ["Slide each wheel all the way onto its 8L axle, deep side of the rim outwards.\nThen pull it 1 to 2 mm outwards again.", "Skyv hvert hjul helt inn på 8L-akslingen, med den dype siden av felgen ut.\nTrekk det så 1 til 2 mm utover igjen.", "Наденьте каждое колесо на ось 8L до упора, глубокой стороной обода наружу.\nЗатем сдвиньте его на 1–2 мм обратно наружу.", "Schiebe jedes Rad bis zum Anschlag auf seine 8L-Achse, die tiefe Seite der Felge nach außen.\nZiehe es dann wieder 1 bis 2 mm nach außen."]
+        - plate: nxt-driving-base-step-26
+          page: 19
           tray: 33299b-71:2
           hint: fromBehind
-          text: ["Slide each wheel all the way onto its 8L axle, deep side of the rim outwards. Then pull it 1 to 2 mm back.\nPush the end hole of a grey lever onto each axle, peg outwards.\nTurn both wheels. The tyres must not rub on the yellow half bushes.", "Skyv hvert hjul helt inn på 8L-akslingen, med den dype siden av felgen ut. Trekk det så 1 til 2 mm tilbake.\nSkyv endehullet på en grå spak inn på hver aksling, med tappen utover.\nDrei på begge hjulene. Dekkene må ikke gnisse mot de gule halvbøssingene.", "Наденьте каждое колесо на ось 8L до упора, глубокой стороной обода наружу. Затем сдвиньте его на 1–2 мм назад.\nНа каждую ось наденьте крайним отверстием серый рычаг, штырём наружу.\nПоверните оба колеса. Шины не должны тереться о жёлтые полувтулки.", "Schiebe jedes Rad bis zum Anschlag auf seine 8L-Achse, die tiefe Seite der Felge nach außen. Ziehe es dann 1 bis 2 mm zurück.\nStecke einen grauen Hebel mit dem Endloch auf jede Achse, den Zapfen nach außen.\nDrehe beide Räder. Die Reifen dürfen nicht an den gelben Halbbuchsen schleifen."]
+          text: ["Push the end hole of a grey lever onto each axle, peg outwards.\nTurn both wheels. The tyres must not rub on the yellow half bushes.", "Skyv endehullet på en grå spak inn på hver aksling, med tappen utover.\nDrei på begge hjulene. Dekkene må ikke gnisse mot de gule halvbøssingene.", "На каждую ось наденьте крайним отверстием серый рычаг, штырём наружу.\nПоверните оба колеса. Шины не должны тереться о жёлтые полувтулки.", "Stecke einen grauen Hebel mit dem Endloch auf jede Achse, den Zapfen nach außen.\nDrehe beide Räder. Die Reifen dürfen nicht an den gelben Halbbuchsen schleifen."]
     - title: ["Brick and cables", "Kloss og kabler", "Блок и кабели", "Stein und Kabel"]
       steps:
-        - plate: nxt-driving-base-step-26
+        - plate: nxt-driving-base-step-27
           page: 20
           tray: 53788-151:1
           hint: fromBehind
-          text: ["Using an EV3 brick? Look at steps 34 and 35 first.\nPut batteries in the NXT brick first. Later the lid sits just above the motors.\nTurn ports A, B and C to the front.", "Bruker du en EV3-kloss? Se på trinn 34 og 35 først.\nSett batterier i NXT-klossen først. Lokket blir sittende rett over motorene.\nVend port A, B og C framover.", "У вас блок EV3? Сначала посмотрите шаги 34 и 35.\nСначала вставьте в блок NXT батареи. Потом его крышка окажется прямо над моторами.\nПоверните порты A, B и C вперёд.", "Nimmst du einen EV3-Stein? Sieh dir zuerst die Schritte 34 und 35 an.\nSetze zuerst Batterien in den NXT-Stein ein. Der Deckel liegt später dicht über den Motoren.\nDrehe die Anschlüsse A, B und C nach vorn."]
-        - plate: nxt-driving-base-step-27
-          page: 20
-          hint: fromRight
-          text: ["On each side, use the upright row of three holes nearest ports A, B and C. The pins go in the top and the bottom hole.\nPull each post about 1 cm outwards at the top, until the brick clicks onto the four pins.", "Bruk den loddrette raden med tre hull nærmest port A, B og C på hver side. Pinnene skal i det øverste og det nederste hullet.\nBøy hver stolpe omtrent 1 cm utover øverst, til klossen klikker på de fire pinnene.", "С каждой стороны возьмите вертикальный ряд из трёх отверстий у портов A, B и C. Штифты входят в верхнее и нижнее отверстия.\nОтведите верх каждой стойки примерно на 1 см наружу, чтобы блок защёлкнулся на четырёх штифтах.", "Nimm auf jeder Seite die senkrechte Reihe aus drei Löchern bei den Anschlüssen A, B und C. Die Stifte kommen in das oberste und das unterste Loch.\nBiege jede Stütze oben etwa 1 cm nach außen, bis der Stein auf den vier Stiften einrastet."]
+          text: ["Using an EV3 brick? Look at steps 35 and 36 first.\nPut batteries in the NXT brick first. Later the lid sits just above the motors.\nTurn ports A, B and C to the front.", "Bruker du en EV3-kloss? Se på trinn 35 og 36 først.\nSett batterier i NXT-klossen først. Lokket blir sittende rett over motorene.\nVend port A, B og C framover.", "У вас блок EV3? Сначала посмотрите шаги 35 и 36.\nСначала вставьте в блок NXT батареи. Потом его крышка окажется прямо над моторами.\nПоверните порты A, B и C вперёд.", "Nimmst du einen EV3-Stein? Sieh dir zuerst die Schritte 35 und 36 an.\nSetze zuerst Batterien in den NXT-Stein ein. Der Deckel liegt später dicht über den Motoren.\nDrehe die Anschlüsse A, B und C nach vorn."]
         - plate: nxt-driving-base-step-28
           page: 20
-          hint: fromBehind
-          text: ["Only if the posts are too stiff: take off the rear beam and pull the left side off the cross axle.\nPush the brick onto the pins of the right post.\nThen push the left side and the rear beam back on.", "Bare hvis stolpene er for stive: Ta av den bakre bjelken og trekk venstre side av tverrakslingen.\nSkyv klossen inn på pinnene i den høyre stolpen.\nSkyv så venstre side og den bakre bjelken på igjen.", "Только если стойки слишком жёсткие: снимите заднюю балку и стяните левую сторону с поперечной оси.\nНаденьте блок на штифты правой стойки.\nЗатем верните на место левую сторону и заднюю балку.", "Nur wenn die Stützen zu steif sind: Nimm den hinteren Balken ab und ziehe die linke Seite von der Querachse.\nSchiebe den Stein auf die Stifte der rechten Stütze.\nSchiebe dann die linke Seite und den hinteren Balken wieder an."]
+          hint: fromRight
+          text: ["On each side, use the upright row of three holes nearest ports A, B and C. The pins go in the top and the bottom hole.\nPull each post about 1 cm outwards at the top, until the brick clicks onto the four pins.", "Bruk den loddrette raden med tre hull nærmest port A, B og C på hver side. Pinnene skal i det øverste og det nederste hullet.\nBøy hver stolpe omtrent 1 cm utover øverst, til klossen klikker på de fire pinnene.", "С каждой стороны возьмите вертикальный ряд из трёх отверстий, ближайший к портам A, B и C. Штифты входят в верхнее и нижнее отверстия.\nОтведите верх каждой стойки примерно на 1 см наружу, чтобы блок защёлкнулся на четырёх штифтах.", "Nimm auf jeder Seite die senkrechte Reihe aus drei Löchern, die den Anschlüssen A, B und C am nächsten ist. Die Stifte kommen in das oberste und das unterste Loch.\nBiege jede Stütze oben etwa 1 cm nach außen, bis der Stein auf den vier Stiften einrastet."]
         - plate: nxt-driving-base-step-29
           page: 20
+          hint: fromBehind secondBelow
+          text: ["Only if the posts are too stiff: take off the rear beam and pull the left side off the cross axle.\nPush the brick onto the pins of the right post.\nThen push the left side and the rear beam back on.", "Bare hvis stolpene er for stive: Ta av den bakre bjelken og trekk venstre side av tverrakslingen.\nSkyv klossen inn på pinnene i den høyre stolpen.\nSkyv så venstre side og den bakre bjelken på igjen.", "Только если стойки слишком жёсткие: снимите заднюю балку и стяните левую сторону с поперечной оси.\nНаденьте блок на штифты правой стойки.\nЗатем верните на место левую сторону и заднюю балку.", "Nur wenn die Stützen zu steif sind: Nimm den hinteren Balken ab und ziehe die linke Seite von der Querachse.\nSchiebe den Stein auf die Stifte der rechten Stütze.\nSchiebe dann die linke Seite und den hinteren Balken wieder an."]
+        - plate: nxt-driving-base-step-30
+          page: 20
           tray: 11146-0:2
-          hint: fromFront mirrored
+          hint: fromFront mirrored secondRight
           text: ["Connect the left motor to port B and the right motor to port C, each with a 35 cm cable.\nKeep the cables clear of the wheels.", "Koble venstre motor til port B og høyre motor til port C, hver med en kabel på 35 cm.\nHold kablene unna hjulene.", "Подключите левый мотор к порту B, а правый к порту C, каждый кабелем 35 см.\nКабели не должны задевать колёса.", "Verbinde den linken Motor mit Anschluss B und den rechten mit Anschluss C, jeweils mit einem 35-cm-Kabel.\nHalte die Kabel von den Rädern fern."]
     - title: ["Rollers", "Trinser", "Ролики", "Rollen"]
       steps:
-        - plate: nxt-driving-base-step-30
+        - plate: nxt-driving-base-step-31
           page: 21
           tray: 32140-72:1 2780-0:2 3749-19:1 4185a-71:1
           hint: moduleView
           text: ["Push two black pins into the two middle holes of the long arm of a small L-beam.\nFrom the other side, push the round end of a tan axle pin into the end hole of the short arm.\nPush a grey roller onto its cross end.", "Skyv to svarte pinner inn i de to midterste hullene på den lange armen på en liten L-bjelke.\nSkyv fra den andre siden den runde enden av en beige akselpinne inn i endehullet på den korte armen.\nSkyv en grå trinse inn på kryssenden.", "В два средних отверстия длинного плеча маленькой Г-образной балки вставьте два чёрных штифта.\nС обратной стороны вставьте в крайнее отверстие короткого плеча бежевый штифт с осью, круглым концом.\nНаденьте на его крестовый конец серый ролик.", "Stecke zwei schwarze Stifte in die zwei mittleren Löcher am langen Arm eines kleinen L-Balkens.\nStecke von der anderen Seite das runde Ende eines beigen Achsstifts in das Endloch des kurzen Arms.\nStecke eine graue Rolle auf sein Kreuzende."]
-        - plate: nxt-driving-base-step-31
+        - plate: nxt-driving-base-step-32
           page: 22
           hint: fromBehind
           text: ["Press this roller holder onto the left motor: its pins go in the second and third low side holes, counted from the front.\nThe roller is on the outside, at the back.", "Trykk dette trinsefestet på venstre motor: Pinnene skal i det andre og tredje nedre sidehullet, talt forfra.\nTrinsen er på utsiden, bak.", "Закрепите этот держатель ролика на левом моторе: штифты входят во второе и третье нижние боковые отверстия, считая спереди.\nРолик находится снаружи, сзади.", "Drücke diesen Rollenhalter an den linken Motor: Die Stifte kommen in das zweite und dritte untere Seitenloch, von vorn gezählt.\nDie Rolle ist außen, hinten."]
-        - plate: nxt-driving-base-step-32
+        - plate: nxt-driving-base-step-33
           page: 23
           tray: 32140-72:1 2780-0:2 3749-19:1 4185a-71:1
           hint: moduleView fromBehind
           text: ["Build the right roller holder as a mirror image of the left one.", "Bygg det høyre trinsefestet som speilbildet av det venstre.", "Соберите правый держатель ролика зеркально левому.", "Baue den rechten Rollenhalter als Spiegelbild des linken."]
-        - plate: nxt-driving-base-step-33
+        - plate: nxt-driving-base-step-34
           page: 24
           hint: fromBehind
           text: ["Press it onto the right motor, in the same two holes.\nCheck that both rollers turn freely.", "Trykk det på høyre motor, i de samme to hullene.\nSjekk at begge trinsene roterer fritt.", "Закрепите его на правом моторе, в тех же двух отверстиях.\nПроверьте, что оба ролика свободно вращаются.", "Drücke ihn an den rechten Motor, in dieselben zwei Löcher.\nPrüfe, ob sich beide Rollen frei drehen."]
     - title: ["EV3 brick instead", "EV3-kloss i stedet", "Блок EV3 вместо NXT", "EV3-Stein stattdessen"]
       steps:
-        - plate: nxt-driving-base-step-34
+        - plate: nxt-driving-base-step-35
           tray: 95646-15:1
           hint: fromRight
-          text: ["Our programs need an EV3 brick. Use it instead of the NXT brick, with ports A to D at the front.\nOn each side, use the upright row of three holes nearest ports A to D. The pins go in the top and the bottom hole.\nBy our calculation it fits and sits 16 mm further back. Nobody has tried it yet.", "Programmene våre trenger en EV3-kloss. Bruk den i stedet for NXT-klossen, med port A til D foran.\nBruk den loddrette raden med tre hull nærmest port A til D på hver side. Pinnene skal i det øverste og det nederste hullet.\nEtter våre beregninger passer den og sitter 16 mm lenger bak. Ingen har prøvd det ennå.", "Нашим программам нужен блок EV3. Поставьте его вместо блока NXT, портами A–D вперёд.\nС каждой стороны возьмите вертикальный ряд из трёх отверстий у портов A–D. Штифты входят в верхнее и нижнее отверстия.\nПо нашим расчётам, он подходит и стоит на 16 мм дальше назад. Этого ещё никто не пробовал.", "Unsere Programme brauchen einen EV3-Stein. Nimm ihn statt des NXT-Steins, mit den Anschlüssen A bis D vorn.\nNimm auf jeder Seite die senkrechte Reihe aus drei Löchern bei den Anschlüssen A bis D. Die Stifte kommen in das oberste und das unterste Loch.\nNach unserer Berechnung passt er und sitzt 16 mm weiter hinten. Noch hat das niemand ausprobiert."]
-        - plate: nxt-driving-base-step-35
-          hint: fromFront mirrored
-          text: ["Connect the cables: left motor to port B, right motor to port C.", "Koble til kablene: venstre motor til port B, høyre motor til port C.", "Подключите кабели: левый мотор к порту B, правый к порту C.", "Schließe die Kabel an: linker Motor an Anschluss B, rechter Motor an Anschluss C."]
+          text: ["Our programs need an EV3 brick. Put batteries in it first, then use it instead of the NXT brick, with ports A to D at the front.\nOn each side, use the upright row of three holes nearest ports A to D. The pins go in the top and the bottom hole.\nPut it on as in steps 28 and 29. By our calculation it fits. Nobody has tried it yet.", "Programmene våre trenger en EV3-kloss. Sett batterier i den først, og bruk den i stedet for NXT-klossen, med port A til D foran.\nBruk den loddrette raden med tre hull nærmest port A til D på hver side. Pinnene skal i det øverste og det nederste hullet.\nSett den på som i trinn 28 og 29. Etter våre beregninger passer den. Ingen har prøvd det ennå.", "Нашим программам нужен блок EV3. Сначала вставьте в него батареи, затем поставьте его вместо блока NXT, портами A–D вперёд.\nС каждой стороны возьмите вертикальный ряд из трёх отверстий, ближайший к портам A–D. Штифты входят в верхнее и нижнее отверстия.\nНаденьте его так же, как в шагах 28 и 29. По нашим расчётам, он подходит. Этого ещё никто не пробовал.", "Unsere Programme brauchen einen EV3-Stein. Setze zuerst Batterien ein und nimm ihn dann statt des NXT-Steins, mit den Anschlüssen A bis D vorn.\nNimm auf jeder Seite die senkrechte Reihe aus drei Löchern, die den Anschlüssen A bis D am nächsten ist. Die Stifte kommen in das oberste und das unterste Loch.\nSetze ihn auf wie in den Schritten 28 und 29. Nach unserer Berechnung passt er. Noch hat das niemand ausprobiert."]
+        - plate: nxt-driving-base-step-36
+          tray: 11146-0:2
+          hint: fromFront mirrored secondRight
+          text: ["Connect the cables: left motor to port B, right motor to port C, each with a 35 cm cable.\nKeep the cables clear of the wheels.", "Koble til kablene: venstre motor til port B, høyre motor til port C, hver med en kabel på 35 cm.\nHold kablene unna hjulene.", "Подключите кабели: левый мотор к порту B, правый к порту C, каждый кабелем 35 см.\nКабели не должны задевать колёса.", "Schließe die Kabel an: linker Motor an Anschluss B, rechter Motor an Anschluss C, jeweils mit einem 35-cm-Kabel.\nHalte die Kabel von den Rädern fern."]
 
 nxt-camp-bot:
   credit: ["Design by Sam Last · © 2020 EV3Lessons.com · LXF model, one foot raised and building steps added by Brick Studio · CC BY-NC-SA 4.0", "Design av Sam Last · © 2020 EV3Lessons.com · LXF-modell, én fot hevet og byggetrinn lagt til av Brick Studio · CC BY-NC-SA 4.0", "Модель — Sam Last · © 2020 EV3Lessons.com · Модель LXF, Brick Studio выровняла одну опору и добавила порядок сборки · CC BY-NC-SA 4.0", "Entwurf von Sam Last · © 2020 EV3Lessons.com · LXF-Modell, ein Fuß angeglichen und Bauschritte ergänzt von Brick Studio · CC BY-NC-SA 4.0"]
@@ -2212,7 +2217,7 @@ sambot:
         - plate: sambot-step-01
           page: 2
           tray: 95658-15:1
-          hint: fromBehind added
+          hint: fromBehind added rings
           text: ["Stand one large motor with its cable socket up.\nThis is the motor in the middle.", "Hold en stor motor med kabelkontakten opp.\nDette er motoren i midten.", "Поставьте один большой мотор разъёмом вверх.\nЭто мотор посередине.", "Stelle einen großen Motor mit der Kabelbuchse nach oben hin.\nDas ist der Motor in der Mitte."]
         - plate: sambot-step-02
           page: 3
@@ -2232,7 +2237,7 @@ sambot:
         - plate: sambot-step-05
           page: 4
           hint: fromBehind
-          text: ["Press the outer motor onto the two black pins on the right of the motor in the middle.\nThe red hubs must line up.", "Trykk den ytre motoren på de to svarte pinnene til høyre på motoren i midten.\nDe røde navene må stå på linje.", "Наденьте крайний мотор на два чёрных штифта справа на среднем моторе.\nКрасные ступицы должны стоять в одну линию.", "Drücke den äußeren Motor auf die zwei schwarzen Stifte rechts am mittleren Motor.\nDie roten Naben müssen in einer Linie stehen."]
+          text: ["Press the outer motor onto the two black pins on the right of the motor in the middle.\nThe red hubs must line up.", "Trykk den ytre motoren på de to svarte pinnene til høyre på motoren i midten.\nDe røde navene må stå på linje.", "Наденьте крайний мотор на два чёрных штифта справа на моторе посередине.\nКрасные ступицы должны стоять в одну линию.", "Drücke den äußeren Motor auf die zwei schwarzen Stifte rechts am Motor in der Mitte.\nDie roten Naben müssen in einer Linie stehen."]
         - plate: sambot-step-06
           page: 5
           tray: 95658-15:1 6558-1:2 32523-1:1
@@ -2266,7 +2271,7 @@ sambot:
           page: 8
           tray: 6558-1:2
           hint: fromFront
-          text: ["Push two long blue pins through the motor in the middle, long end first.\nThey stick out one hole on each side.", "Skyv to lange blå pinner gjennom motoren i midten, med den lange enden først.\nDe stikker ut ett hull på hver side.", "Через средний мотор проденьте два длинных синих штифта длинным концом вперёд.\nС каждой стороны они должны выступать на одно отверстие.", "Schiebe zwei lange blaue Stifte durch den mittleren Motor, das lange Ende voran.\nSie stehen auf jeder Seite ein Loch weit heraus."]
+          text: ["Push two long blue pins through the motor in the middle, long end first.\nThey stick out one hole on each side.", "Skyv to lange blå pinner gjennom motoren i midten, med den lange enden først.\nDe stikker ut ett hull på hver side.", "Через мотор посередине проденьте два длинных синих штифта длинным концом вперёд.\nС каждой стороны они должны выступать на одно отверстие.", "Schiebe zwei lange blaue Stifte durch den Motor in der Mitte, das lange Ende voran.\nSie stehen auf jeder Seite ein Loch weit heraus."]
         - plate: sambot-step-13
           page: 9
           tray: 32526-71:2
@@ -2275,7 +2280,7 @@ sambot:
         - plate: sambot-step-14
           page: 10
           tray: 64179-71:2
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["Hold each frame in front of the motors, one hole too far out.\nMove it back. Then slide it inwards onto the blue pins.", "Hold hver ramme foran motorene, ett hull for langt ut.\nFlytt den bakover. Skyv den så innover på de blå pinnene.", "Поднесите каждую раму к моторам спереди, на одно отверстие дальше наружу, чем нужно.\nПодвиньте её назад, а затем внутрь, на синие штифты.", "Halte jeden Rahmen vor die Motoren, ein Loch zu weit außen.\nSchiebe ihn nach hinten und dann nach innen auf die blauen Stifte."]
         - plate: sambot-step-15
           page: 11
@@ -2380,7 +2385,7 @@ sambot:
         - plate: sambot-step-35
           page: 28
           tray: 2780-0:4
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["At the front, each side has two short arms: one points up and one points down.\nPush a black pin from outside into the middle hole of each short arm.", "Foran har hver side to korte armer: En peker opp og en peker ned.\nSkyv en svart pinne utenfra inn i det midterste hullet på hver korte arm.", "Спереди с каждой стороны есть два коротких плеча: одно смотрит вверх, другое вниз.\nВ среднее отверстие каждого короткого плеча вставьте снаружи чёрный штифт.", "Vorn hat jede Seite zwei kurze Arme: Einer zeigt nach oben und einer nach unten.\nStecke von außen einen schwarzen Stift in das mittlere Loch jedes kurzen Arms."]
         - plate: sambot-step-36
           page: 29
@@ -2395,12 +2400,12 @@ sambot:
         - plate: sambot-step-38
           page: 30
           hint: fromFront mirrored
-          text: ["Press the arm onto the right T-beam.\nDo you want to use the motor in the middle in a program of your own? Plug a 25 cm cable into it now.", "Trykk armen på den høyre T-bjelken.\nVil du bruke motoren i midten i et eget program? Sett en kabel på 25 cm i den nå.", "Наденьте деталь на правую Т-образную балку.\nХотите использовать средний мотор в своей программе? Подключите к нему кабель 25 см сейчас.", "Drücke den Arm an den rechten T-Balken.\nWillst du den mittleren Motor in einem eigenen Programm nutzen? Stecke jetzt ein 25-cm-Kabel hinein."]
+          text: ["Press the arm onto the right T-beam.\nDo you want to use the motor in the middle in a program of your own? Plug a 25 cm cable into it now. Later the EV3 covers the socket.", "Trykk armen på den høyre T-bjelken.\nVil du bruke motoren i midten i et eget program? Sett en kabel på 25 cm i den nå. Senere dekker EV3 kontakten.", "Наденьте деталь на правую Т-образную балку.\nХотите использовать мотор посередине в своей программе? Подключите к нему кабель 25 см сейчас. Потом разъём закроет EV3.", "Drücke den Arm an den rechten T-Balken.\nWillst du den Motor in der Mitte in einem eigenen Programm nutzen? Stecke jetzt ein 25-cm-Kabel hinein. Später verdeckt der EV3 die Buchse."]
         - plate: sambot-step-39
           page: 31
           tray: 95646c01-15:1
           hint: fromFront
-          text: ["Put the batteries into the EV3 first.\nPress it onto the two upper pins of the arm, with the USB side against the arm.\nUse the first and the third hole of the short row next to ports 1 to 4, counted from the screen side.", "Sett først batteriene i EV3.\nTrykk den på de to øverste pinnene på armen, med USB-siden mot armen.\nBruk det første og det tredje hullet i den korte raden ved port 1 til 4, regnet fra skjermsiden.", "Сначала вставьте батарейки в EV3.\nНаденьте его на два верхних штифта детали стороной с USB к ней.\nНужны первое и третье отверстия короткого ряда возле портов 1–4, считая со стороны экрана.", "Lege zuerst die Batterien in den EV3 ein.\nDrücke ihn auf die zwei oberen Stifte des Arms, die USB-Seite am Arm.\nNimm das erste und das dritte Loch der kurzen Reihe neben den Anschlüssen 1 bis 4, gezählt von der Bildschirmseite."]
+          text: ["Put the batteries into the EV3 first. Later the lid is covered.\nPress it onto the two upper pins of the arm, with the USB side against the arm.\nUse the first and the third hole of the short row next to ports 1 to 4, counted from the screen side.", "Sett først batteriene i EV3. Senere er lokket dekket.\nTrykk den på de to øverste pinnene på armen, med USB-siden mot armen.\nBruk det første og det tredje hullet i den korte raden ved port 1 til 4, regnet fra skjermsiden.", "Сначала вставьте батарейки в EV3. Потом крышка будет закрыта.\nНаденьте его на два верхних штифта детали стороной с USB к ней.\nНужны первое и третье отверстия короткого ряда возле портов 1–4, считая со стороны экрана.", "Lege zuerst die Batterien in den EV3 ein. Später ist der Deckel verdeckt.\nDrücke ihn auf die zwei oberen Stifte des Arms, die USB-Seite am Arm.\nNimm das erste und das dritte Loch der kurzen Reihe neben den Anschlüssen 1 bis 4, gezählt von der Bildschirmseite."]
         - plate: sambot-step-40
           page: 32
           tray: 6629-0:1 43093-1:2 2780-0:2
@@ -2429,13 +2434,13 @@ sambot:
           text: ["Press a second 16-stud brick on top, also with the studs down.", "Trykk en ny kloss med 16 knopper oppå, også med knoppene ned.", "Сверху прижмите второй кирпичик на 16 шипов, тоже шипами вниз.", "Drücke einen zweiten Stein mit 16 Noppen darauf, auch mit den Noppen nach unten."]
         - plate: sambot-step-45
           page: 36
-          hint: fromFront
+          hint: fromFront secondBelow
           text: ["Push the scoop onto the two black and two blue pins at the front.\nThe pins go into the second hole from each end of both grey bricks.", "Skyv skuffen inn på de to svarte og de to blå pinnene foran.\nPinnene går inn i det andre hullet fra hver ende av begge de grå klossene.", "Наденьте ковш на два чёрных и два синих штифта спереди.\nШтифты входят во второе отверстие с каждого конца обоих серых кирпичиков.", "Schiebe die Schaufel vorn auf die zwei schwarzen und zwei blauen Stifte.\nDie Stifte kommen bei beiden grauen Steinen in das zweite Loch von jedem Ende."]
         - plate: sambot-step-46
           page: 37
           tray: 3703-71:1
           hint: fromBehind upsideDown
-          text: ["Turn the model upside down.\nFrom behind, push a 16-stud brick onto the rear ends of the two blue pins that hold the scoop: second hole from each end.\nIts studs point the same way as the studs of the scoop.", "Snu modellen opp ned.\nSkyv en kloss med 16 knopper bakfra inn på de bakre endene av de to blå pinnene som holder skuffen: det andre hullet fra hver ende.\nKnoppene peker samme vei som knoppene på skuffen.", "Переверните модель вверх дном.\nСзади наденьте кирпичик на 16 шипов на задние концы двух синих штифтов, которые держат ковш: второе отверстие с каждого конца.\nЕго шипы направлены туда же, куда и шипы ковша.", "Stelle das Modell auf den Kopf.\nSchiebe einen Stein mit 16 Noppen von hinten auf die hinteren Enden der zwei blauen Stifte, die die Schaufel halten: das zweite Loch von jedem Ende.\nSeine Noppen zeigen in dieselbe Richtung wie die Noppen der Schaufel."]
+          text: ["Turn the model upside down and hold it. It does not stand on its own.\nFrom behind, push a 16-stud brick onto the rear ends of the two blue pins that hold the scoop: second hole from each end.\nIts studs point the same way as the studs of the scoop.", "Snu modellen opp ned og hold den. Den står ikke av seg selv.\nSkyv en kloss med 16 knopper bakfra inn på de bakre endene av de to blå pinnene som holder skuffen: det andre hullet fra hver ende.\nKnoppene peker samme vei som knoppene på skuffen.", "Переверните модель вверх дном и придерживайте её. Сама она не стоит.\nСзади наденьте кирпичик на 16 шипов на задние концы двух синих штифтов, которые держат ковш: второе отверстие с каждого конца.\nЕго шипы направлены туда же, куда и шипы ковша.", "Stelle das Modell auf den Kopf und halte es fest. Es steht nicht von allein.\nSchiebe einen Stein mit 16 Noppen von hinten auf die hinteren Enden der zwei blauen Stifte, die die Schaufel halten: das zweite Loch von jedem Ende.\nSeine Noppen zeigen in dieselbe Richtung wie die Noppen der Schaufel."]
         - plate: sambot-step-47
           page: 38
           tray: 2780-0:2
@@ -2469,7 +2474,7 @@ sambot:
           page: 44
           tray: 3737-0:1
           hint: fromBehind mirrored upsideDown
-          text: ["Push the long black 10L axle into the red hub of the left motor.\nPush on until it is through the hub of the motor in the middle too.\nDoes it stop? Turn a red hub a little.", "Skyv den lange svarte 10L-akslingen inn i det røde navet på venstre motor.\nSkyv til den også er gjennom navet på motoren i midten.\nStopper den? Drei et rødt nav litt.", "Вставьте длинную чёрную ось 10L в красную ступицу левого мотора.\nПродвиньте её и через ступицу среднего мотора.\nОсь не идёт дальше? Чуть поверните красную ступицу.", "Stecke die lange schwarze 10L-Achse in die rote Nabe des linken Motors.\nSchiebe weiter, bis sie auch durch die Nabe des mittleren Motors geht.\nGeht es nicht weiter? Drehe eine rote Nabe ein wenig."]
+          text: ["Push the long black 10L axle into the red hub of the left motor.\nPush on until it is through the hub of the motor in the middle too.\nDoes it stop? Turn a red hub a little.", "Skyv den lange svarte 10L-akslingen inn i det røde navet på venstre motor.\nSkyv til den også er gjennom navet på motoren i midten.\nStopper den? Drei et rødt nav litt.", "Вставьте длинную чёрную ось 10L в красную ступицу левого мотора.\nПродвиньте её и через ступицу мотора посередине.\nОсь не идёт дальше? Чуть поверните красную ступицу.", "Stecke die lange schwarze 10L-Achse in die rote Nabe des linken Motors.\nSchiebe weiter, bis sie auch durch die Nabe des Motors in der Mitte geht.\nGeht es nicht weiter? Drehe eine rote Nabe ein wenig."]
         - plate: sambot-step-54
           page: 44
           tray: 32073-71:1
@@ -2483,7 +2488,7 @@ sambot:
         - plate: sambot-step-56
           page: 45
           hint: fromBehind mirrored upsideDown
-          text: ["Push a wheel onto the end of each axle, with the deep hollow side facing out.\nThe motor in the middle turns together with the left wheel.", "Skyv et hjul inn på enden av hver aksling, med den dype, hule siden ut.\nMotoren i midten går rundt sammen med venstre hjul.", "На конец каждой оси наденьте колесо глубокой полой стороной наружу.\nСредний мотор вращается вместе с левым колесом.", "Stecke ein Rad auf das Ende jeder Achse, die tiefe hohle Seite zeigt nach außen.\nDer mittlere Motor dreht sich mit dem linken Rad."]
+          text: ["Push a wheel onto the end of each axle, with the deep hollow side facing out.\nThe motor in the middle turns together with the left wheel.", "Skyv et hjul inn på enden av hver aksling, med den dype, hule siden ut.\nMotoren i midten går rundt sammen med venstre hjul.", "На конец каждой оси наденьте колесо глубокой полой стороной наружу.\nМотор посередине вращается вместе с левым колесом.", "Stecke ein Rad auf das Ende jeder Achse, die tiefe hohle Seite zeigt nach außen.\nDer Motor in der Mitte dreht sich mit dem linken Rad."]
         - plate: sambot-step-57
           page: 46
           tray: 2780-0:2
@@ -2493,7 +2498,7 @@ sambot:
           page: 47
           tray: 32140-71:1 43093-1:1 2780-0:1
           hint: moduleView
-          text: ["Push a blue axle pin into the cross hole of a small L-beam, cross end first.\nPush a black pin in two holes further along.", "Skyv en blå akselpinne inn i krysshullet på en liten L-bjelke, med kryssenden først.\nSkyv en svart pinne inn to hull lenger bort.", "В крестовое отверстие маленькой Г-образной балки вставьте синий штифт с осью, крестовым концом вперёд.\nПропустите одно отверстие и вставьте чёрный штифт в следующее.", "Stecke in das Kreuzloch eines kleinen L-Balkens einen blauen Achsstift, das Kreuzende voran.\nStecke zwei Löcher weiter einen schwarzen Stift hinein."]
+          text: ["Push a blue axle pin into the cross hole of a small L-beam, cross end first.\nLeave one hole empty. Push a black pin into the next one, from the same side.", "Skyv en blå akselpinne inn i krysshullet på en liten L-bjelke, med kryssenden først.\nLa ett hull stå tomt. Skyv en svart pinne inn i det neste, fra samme side.", "В крестовое отверстие маленькой Г-образной балки вставьте синий штифт с осью, крестовым концом вперёд.\nПропустите одно отверстие и вставьте чёрный штифт в следующее, с той же стороны.", "Stecke in das Kreuzloch eines kleinen L-Balkens einen blauen Achsstift, das Kreuzende voran.\nLass ein Loch frei. Stecke in das nächste von derselben Seite einen schwarzen Stift."]
         - plate: sambot-step-59
           page: 47
           tray: 95652-15:1
@@ -2531,11 +2536,11 @@ sambot:
         - plate: sambot-step-66
           tray: 11145-0:2
           hint: fromBehind
-          text: ["Connect the left motor to port B and the right motor to port C, each with a 25 cm cable.\nLeft and right are the robot's own, seen from behind.", "Koble venstre motor til port B og høyre motor til port C, hver med en kabel på 25 cm.\nHøyre og venstre er robotens egne, sett bakfra.", "Подключите левый мотор к порту B, а правый к порту C, каждый кабелем 25 см.\nЛево и право указаны для самого робота, если смотреть сзади.", "Verbinde den linken Motor mit Anschluss B und den rechten mit Anschluss C, jeweils mit einem 25-cm-Kabel.\nLinks und rechts gelten vom Roboter aus, von hinten gesehen."]
+          text: ["Connect the left motor to port B and the right motor to port C, each with a 25 cm cable.\nLeft and right are the robot's own, seen from behind.\nThe two cables cross.", "Koble venstre motor til port B og høyre motor til port C, hver med en kabel på 25 cm.\nHøyre og venstre er robotens egne, sett bakfra.\nDe to kablene krysser hverandre.", "Подключите левый мотор к порту B, а правый к порту C, каждый кабелем 25 см.\nЛево и право указаны для самого робота, если смотреть сзади.\nДва кабеля перекрещиваются.", "Verbinde den linken Motor mit Anschluss B und den rechten mit Anschluss C, jeweils mit einem 25-cm-Kabel.\nLinks und rechts gelten vom Roboter aus, von hinten gesehen.\nDie zwei Kabel kreuzen sich."]
         - plate: sambot-step-67
           tray: 11145-0:2
-          hint: fromFront mirrored
-          text: ["Connect the left ultrasonic sensor to port 2 and the right one to port 4, each with a 25 cm cable.", "Koble venstre ultralydsensor til port 2 og høyre til port 4, hver med en kabel på 25 cm.", "Подключите левый ультразвуковой датчик к порту 2, а правый к порту 4, каждый кабелем 25 см.", "Verbinde den linken Ultraschallsensor mit Anschluss 2 und den rechten mit Anschluss 4, jeweils mit einem 25-cm-Kabel."]
+          hint: fromFront mirrored secondBehind
+          text: ["Connect the left ultrasonic sensor to port 2 and the right one to port 4, each with a 25 cm cable.\nThe two cables cross.", "Koble venstre ultralydsensor til port 2 og høyre til port 4, hver med en kabel på 25 cm.\nDe to kablene krysser hverandre.", "Подключите левый ультразвуковой датчик к порту 2, а правый к порту 4, каждый кабелем 25 см.\nДва кабеля перекрещиваются.", "Verbinde den linken Ultraschallsensor mit Anschluss 2 und den rechten mit Anschluss 4, jeweils mit einem 25-cm-Kabel.\nDie zwei Kabel kreuzen sich."]
 
 flipper-sumo:
   credit: ["Design by David Luders · © 2020 EV3Lessons.com · LXF model with new captions · CC BY-NC-SA 4.0", "Design av David Luders · © 2020 EV3Lessons.com · LXF-modell med nye bildetekster · CC BY-NC-SA 4.0", "Модель — David Luders · © 2020 EV3Lessons.com · Модель LXF с новыми подписями · CC BY-NC-SA 4.0", "Entwurf von David Luders · © 2020 EV3Lessons.com · LXF-Modell mit neuen Bildtexten · CC BY-NC-SA 4.0"]
@@ -2668,8 +2673,8 @@ seesaw:
         - plate: seesaw-step-01
           page: 2
           tray: 32009-71:1 6558-1:6
-          hint: moduleView added
-          text: ["Push four long blue pins into the long arm of a grey bent beam: holes 2, 4, 6 and 7 from the end.\nPush two more into the short arm, in the two holes nearest the bend.", "Skyv fire lange blå pinner inn i den lange armen på en grå, bøyd bjelke: hull 2, 4, 6 og 7 fra enden.\nSkyv to til inn i den korte armen, i de to hullene nærmest bøyen.", "В длинное плечо серой изогнутой балки вставьте четыре длинных синих штифта: в отверстия 2, 4, 6 и 7 от конца.\nЕщё два вставьте в короткое плечо, в два отверстия у изгиба.", "Stecke vier lange blaue Stifte in den langen Arm eines grauen geknickten Balkens: Löcher 2, 4, 6 und 7 vom Ende.\nStecke zwei weitere in den kurzen Arm, in die zwei Löcher an der Biegung."]
+          hint: moduleView added rings
+          text: ["Push four long blue pins, short end first, into the long arm of a grey bent beam: holes 2, 4, 6 and 7 from the end.\nPush two more into the short arm, in the two holes nearest the bend.", "Skyv fire lange blå pinner, med den korte enden først, inn i den lange armen på en grå, bøyd bjelke: hull 2, 4, 6 og 7 fra enden.\nSkyv to til inn i den korte armen, i de to hullene nærmest bøyen.", "В длинное плечо серой изогнутой балки вставьте коротким концом четыре длинных синих штифта: в отверстия 2, 4, 6 и 7 от конца.\nЕщё два вставьте в короткое плечо, в два отверстия у изгиба.", "Stecke vier lange blaue Stifte, das kurze Ende voran, in den langen Arm eines grauen geknickten Balkens: Löcher 2, 4, 6 und 7 vom Ende.\nStecke zwei weitere in den kurzen Arm, in die zwei Löcher an der Biegung."]
         - plate: seesaw-step-02
           page: 2
           tray: 95658-15:1
@@ -2700,8 +2705,8 @@ seesaw:
         - plate: seesaw-step-07
           page: 3
           tray: 43093-1:2 6558-1:2
-          hint: fromBehind
-          text: ["Push a blue axle pin into the centre of the red hub on each side, cross end first.\nTurn the hubs until one round hole points forwards.\nPush a long blue pin into that hole, on both sides.", "Skyv en blå akselpinne inn i midten av det røde navet på hver side, med kryssenden først.\nVri navet til ett rundt hull peker framover.\nSkyv en lang blå pinne inn i det hullet, på begge sider.", "С каждой стороны вставьте в центр красной ступицы синий штифт с осью, крестовым концом внутрь.\nПоверните ступицы так, чтобы одно круглое отверстие смотрело вперёд.\nВставьте в это отверстие длинный синий штифт, с обеих сторон.", "Stecke auf jeder Seite einen blauen Achsstift in die Mitte der roten Nabe, mit dem Kreuzende voran.\nDrehe die Naben, bis ein rundes Loch nach vorn zeigt.\nStecke in dieses Loch einen langen blauen Stift, auf beiden Seiten."]
+          hint: fromBehind secondBehind
+          text: ["Push a blue axle pin into the centre of the red hub on each side, cross end first.\nTurn the hubs until one round hole points forwards.\nPush a long blue pin into that hole, short end first, on both sides.", "Skyv en blå akselpinne inn i midten av det røde navet på hver side, med kryssenden først.\nVri navet til ett rundt hull peker framover.\nSkyv en lang blå pinne inn i det hullet, med den korte enden først, på begge sider.", "С каждой стороны вставьте в центр красной ступицы синий штифт с осью, крестовым концом внутрь.\nПоверните ступицы так, чтобы одно круглое отверстие смотрело вперёд.\nВставьте в это отверстие коротким концом длинный синий штифт, с обеих сторон.", "Stecke auf jeder Seite einen blauen Achsstift in die Mitte der roten Nabe, mit dem Kreuzende voran.\nDrehe die Naben, bis ein rundes Loch nach vorn zeigt.\nStecke in dieses Loch einen langen blauen Stift, das kurze Ende voran, auf beiden Seiten."]
         - plate: seesaw-step-08
           page: 4
           tray: 32524-71:2 3673-71:2 2780-0:2
@@ -2714,7 +2719,7 @@ seesaw:
         - plate: seesaw-step-10
           page: 4
           tray: 32524-71:2 3673-71:2
-          hint: fromBehind
+          hint: fromBehind secondRight
           text: ["Put the first hole of a 7-hole beam on the lower grey pin of the back beam.\nPush a grey pin into its last hole, from the outside.\nDo the same on the other side.", "Sett det første hullet på en bjelke med 7 hull på den nederste grå pinnen på ryggbjelken.\nSkyv en grå pinne inn i det siste hullet, utenfra.\nGjør det samme på den andre siden.", "Наденьте балку на 7 отверстий первым отверстием на нижний серый штифт задней балки.\nВ последнее отверстие вставьте снаружи серый штифт.\nС другой стороны сделайте так же.", "Stecke einen 7-Loch-Balken mit dem ersten Loch auf den unteren grauen Stift des hinteren Balkens.\nStecke von außen einen grauen Stift in das letzte Loch.\nMache es auf der anderen Seite genauso."]
         - plate: seesaw-step-11
           page: 4
@@ -2788,7 +2793,7 @@ seesaw:
           page: 9
           tray: 32316-71:2 6558-1:8
           hint: moduleView
-          text: ["Push four long blue pins into a grey 5-hole beam: into holes 1, 2, 3 and 5.\nMake two of these.", "Skyv fire lange blå pinner inn i en grå bjelke med 5 hull: i hull 1, 2, 3 og 5.\nLag to slike.", "В серую балку на 5 отверстий вставьте четыре длинных синих штифта: в отверстия 1, 2, 3 и 5.\nСоберите две такие детали.", "Stecke vier lange blaue Stifte in einen grauen 5-Loch-Balken: in die Löcher 1, 2, 3 und 5.\nBaue das zweimal."]
+          text: ["Push four long blue pins, short end first, into a grey 5-hole beam: into holes 1, 2, 3 and 5.\nMake two of these.", "Skyv fire lange blå pinner, med den korte enden først, inn i en grå bjelke med 5 hull: i hull 1, 2, 3 og 5.\nLag to slike.", "В серую балку на 5 отверстий вставьте коротким концом четыре длинных синих штифта: в отверстия 1, 2, 3 и 5.\nСоберите две такие детали.", "Stecke vier lange blaue Stifte, das kurze Ende voran, in einen grauen 5-Loch-Balken: in die Löcher 1, 2, 3 und 5.\nBaue das zweimal."]
         - plate: seesaw-step-25
           page: 9
           tray: 32278-15:1
@@ -2817,7 +2822,7 @@ seesaw:
           text: ["Push a long blue pin into the round hole of a black corner connector. Two thirds of it stick out.\nMake four of these.", "Skyv en lang blå pinne inn i det runde hullet på en svart hjørnekobling. To tredeler av den stikker ut.\nLag fire slike.", "В круглое отверстие чёрного углового соединителя вставьте длинный синий штифт. Две трети штифта выступают.\nСоберите четыре такие детали.", "Stecke einen langen blauen Stift in das runde Loch eines schwarzen Eckverbinders. Zwei Drittel stehen heraus.\nBaue das viermal."]
         - plate: seesaw-step-30
           page: 10
-          hint: ''
+          hint: secondView
           text: ["Push a connector onto each axle end.\nAll four pins point straight up.", "Skyv en kobling på hver akselende.\nAlle fire pinnene peker rett opp.", "На каждый конец осей наденьте по соединителю.\nВсе четыре штифта смотрят прямо вверх.", "Stecke auf jedes Achsende einen Verbinder.\nAlle vier Stifte zeigen gerade nach oben."]
         - plate: seesaw-step-31
           page: 10
@@ -2827,7 +2832,7 @@ seesaw:
         - plate: seesaw-step-32
           page: 11
           tray: 95646-15:1
-          hint: ''
+          hint: secondBelow
           text: ["Put charged batteries in the EV3 first. The lid is out of reach later.\nPress the EV3 down onto the four blue pins, screen up.", "Sett ladede batterier i EV3 først. Du kommer ikke til lokket senere.\nTrykk EV3 ned på de fire blå pinnene, med skjermen opp.", "Сначала вставьте в EV3 заряженные батареи. Потом до крышки не добраться.\nНаденьте EV3 сверху на четыре синих штифта, экраном вверх.", "Setze zuerst geladene Akkus in den EV3 ein. An den Deckel kommst du später nicht mehr.\nDrücke den EV3 von oben auf die vier blauen Stifte, Bildschirm nach oben."]
     - title: ["Stand and pivot", "Stativ og dreiepunkt", "Подставка и ось", "Ständer und Drehpunkt"]
       steps:
@@ -2864,7 +2869,7 @@ seesaw:
         - plate: seesaw-step-39
           page: 14
           hint: ''
-          text: ["Lower the seesaw between the two posts of the stand.\nThe middle hole of the long beam is level with the top holes of the posts.", "Senk vippen ned mellom de to stolpene på stativet.\nMidthullet i den lange bjelken er på høyde med de øverste hullene i stolpene.", "Опустите качели между двумя стойками подставки.\nСреднее отверстие длинной балки находится напротив верхних отверстий стоек.", "Senke die Wippe zwischen die zwei Pfosten des Ständers.\nDas mittlere Loch des langen Balkens liegt auf Höhe der obersten Löcher der Pfosten."]
+          text: ["Push the stand up under the seesaw, until the long beam is between its two posts.\nThe middle hole of the long beam is level with the top holes of the posts.", "Skyv stativet opp under vippen, til den lange bjelken står mellom de to stolpene.\nMidthullet i den lange bjelken er på høyde med de øverste hullene i stolpene.", "Подведите подставку снизу под качели, чтобы длинная балка оказалась между двумя стойками.\nСреднее отверстие длинной балки находится напротив верхних отверстий стоек.", "Schiebe den Ständer von unten unter die Wippe, bis der lange Balken zwischen den zwei Pfosten ist.\nDas mittlere Loch des langen Balkens liegt auf Höhe der obersten Löcher der Pfosten."]
         - plate: seesaw-step-40
           page: 14
           tray: 32073-71:1 3713-71:2
@@ -2925,7 +2930,7 @@ im-possible-too:
         - plate: im-possible-too-step-01
           page: 2
           tray: 99455-15:1 2780-0:2
-          hint: fromFront mirrored added
+          hint: fromFront mirrored added rings
           text: ["Hold the medium motor with its two lugs up.\nThe red drive points to the front of the robot.\nPush a black pin into the hole on the left and on the right of the red drive.", "Hold den mellomstore motoren med de to festeørene opp.\nDen røde akselutgangen peker mot fronten av roboten.\nSkyv en svart pinne inn i hullet til venstre og til høyre for den røde akselutgangen.", "Держите средний мотор двумя проушинами вверх.\nКрасный выход мотора смотрит туда, где у робота перед.\nВставьте по чёрному штифту в отверстие слева и справа от красного выхода.", "Halte den mittleren Motor mit den beiden Laschen nach oben.\nDer rote Antrieb zeigt zur Vorderseite des Roboters.\nStecke in das Loch links und in das Loch rechts neben dem roten Antrieb je einen schwarzen Stift."]
         - plate: im-possible-too-step-02
           page: 2
@@ -2976,7 +2981,7 @@ im-possible-too:
           page: 9
           tray: 10928-72:3 3648b-72:2
           hint: fromFront
-          text: ["Put an 8-tooth gear on each of the three middle axles and a 24-tooth gear on each outer axle.\nTurn the small gears a little until all the teeth mesh.\nHold the outer axles from behind while you push. They can slide back.", "Sett et tannhjul med 8 tenner på hver av de tre akslingene i midten og et med 24 tenner på hver av de ytterste.\nDrei litt på de små tannhjulene til alle tennene griper i hverandre.\nHold igjen de ytterste akslingene bakfra mens du skyver. De kan gli bakover.", "На три средние оси наденьте шестерни на 8 зубьев, на крайние оси шестерни на 24 зуба.\nНемного поверните малые шестерни, чтобы все зубья вошли в зацепление.\nНадевая шестерни, придерживайте крайние оси сзади: они могут сдвинуться назад.", "Setze auf die drei mittleren Achsen je ein Zahnrad mit 8 Zähnen und auf die äußeren je eines mit 24 Zähnen.\nDrehe die kleinen Zahnräder ein wenig, bis alle Zähne ineinandergreifen.\nHalte die äußeren Achsen beim Aufstecken von hinten fest. Sie können zurückrutschen."]
+          text: ["Put an 8-tooth gear on each of the three middle axles and a 24-tooth gear on each outer axle.\nTurn the small gears a little until all the teeth mesh.\nThe outer axles can slide back while you push. Push them forward again until the four long axles are level in front.", "Sett et tannhjul med 8 tenner på hver av de tre akslingene i midten og et med 24 tenner på hver av de ytterste.\nDrei litt på de små tannhjulene til alle tennene griper i hverandre.\nDe ytterste akslingene kan gli bakover mens du skyver. Skyv dem frem igjen til de fire lange akslingene er like langt ute foran.", "На три средние оси наденьте шестерни на 8 зубьев, на крайние оси шестерни на 24 зуба.\nНемного поверните малые шестерни, чтобы все зубья вошли в зацепление.\nКрайние оси могут сдвинуться назад. Верните их вперёд, чтобы передние концы четырёх длинных осей были на одном уровне.", "Setze auf die drei mittleren Achsen je ein Zahnrad mit 8 Zähnen und auf die äußeren je eines mit 24 Zähnen.\nDrehe die kleinen Zahnräder ein wenig, bis alle Zähne ineinandergreifen.\nDie äußeren Achsen können dabei zurückrutschen. Schiebe sie wieder vor, bis die vier langen Achsen vorn gleich weit herausstehen."]
         - plate: im-possible-too-step-12
           page: 10
           tray: 32523-71:3
@@ -3099,7 +3104,7 @@ im-possible-too:
           page: 29
           tray: 3708-0:1 6589-19:1
           hint: fromFront mirrored
-          text: ["Do the same on the right side with the second drive unit and a beige gear.\nThe teeth of the beige gear point back here too.", "Gjør det samme på høyre side med den andre drivenheten og et beige tannhjul.\nOgså her peker tennene på det beige tannhjulet bakover.", "Сделайте то же справа со вторым узлом привода и бежевой шестернёй.\nЗдесь зубья бежевой шестерни тоже смотрят назад.", "Mache rechts dasselbe mit der zweiten Antriebseinheit und einem beigen Zahnrad.\nAuch hier zeigen die Zähne des beigen Zahnrads nach hinten."]
+          text: ["Do the same on the right side with the second drive unit and a beige gear.\nThe teeth of the beige gear point back here too.\nIn the author's picture the legs and the sensor are already on the robot. We fit them in steps 54–58 and 77–82.", "Gjør det samme på høyre side med den andre drivenheten og et beige tannhjul.\nOgså her peker tennene på det beige tannhjulet bakover.\nPå bildet fra forfatteren sitter beina og sensoren allerede på roboten. Vi monterer dem i trinn 54–58 og 77–82.", "Сделайте то же справа со вторым узлом привода и бежевой шестернёй.\nЗдесь зубья бежевой шестерни тоже смотрят назад.\nНа рисунке автора ноги и датчик уже стоят на роботе. Мы поставим их в шагах 54–58 и 77–82.", "Mache rechts dasselbe mit der zweiten Antriebseinheit und einem beigen Zahnrad.\nAuch hier zeigen die Zähne des beigen Zahnrads nach hinten.\nAuf dem Bild des Autors sind Beine und Sensor schon am Roboter. Wir bauen sie in den Schritten 54–58 und 77–82 an."]
         - plate: im-possible-too-step-36
           page: 29
           tray: 10928-72:1
@@ -3120,7 +3125,7 @@ im-possible-too:
         - plate: im-possible-too-step-39
           page: 33
           tray: 2780-0:8
-          hint: moduleView
+          hint: moduleView secondFront
           text: ["Push black pins into holes 3 and 5 of both beams.\nDo this on both feet.", "Skyv svarte pinner inn i hull 3 og 5 på begge bjelkene.\nGjør dette på begge føttene.", "В отверстия 3 и 5 обеих балок вставьте чёрные штифты.\nСделайте так на обеих стопах.", "Stecke schwarze Stifte in die Löcher 3 und 5 beider Balken.\nMache das an beiden Füßen."]
         - plate: im-possible-too-step-40
           page: 34
@@ -3130,12 +3135,12 @@ im-possible-too:
         - plate: im-possible-too-step-41
           page: 35
           tray: 48452-72:2 48168-0:2
-          hint: moduleView
+          hint: moduleView secondBelow
           text: ["Lay a turntable in the frame with the dark grey half down.\nDo this on both feet.", "Legg en dreieskive i rammen med den mørkegrå halvdelen ned.\nGjør dette på begge føttene.", "Положите в раму поворотный круг тёмно-серой половиной вниз.\nСделайте так на обеих стопах.", "Lege einen Drehteller in den Rahmen, die dunkelgraue Hälfte nach unten.\nMache das an beiden Füßen."]
         - plate: im-possible-too-step-42
           page: 36
           tray: 6558-1:8
-          hint: moduleView
+          hint: moduleView secondBehind
           text: ["On each short side, push two long blue pins, long end first, through the two outer holes of the frame into the turntable.\nTheir short ends stick out.\nDo this on both feet.", "På hver kortside skyver du to lange blå pinner, med den lange enden først, gjennom de to ytterste hullene i rammen og inn i dreieskiven.\nDe korte endene stikker ut.\nGjør dette på begge føttene.", "С каждой короткой стороны вставьте два длинных синих штифта длинным концом вперёд через два крайних отверстия рамы в поворотный круг.\nКороткие концы выступают наружу.\nСделайте так на обеих стопах.", "Stecke an jeder kurzen Seite zwei lange blaue Stifte, das lange Ende voran, durch die zwei äußeren Löcher des Rahmens in den Drehteller.\nIhre kurzen Enden schauen heraus.\nMache das an beiden Füßen."]
         - plate: im-possible-too-step-43
           page: 37
@@ -3150,7 +3155,7 @@ im-possible-too:
         - plate: im-possible-too-step-45
           page: 38
           tray: 32556a-19:4
-          hint: moduleView
+          hint: moduleView secondBehind
           text: ["On both short sides, push a smooth beige pin through the middle hole of the frame, long end first.\nIt goes into the black half of the turntable. One hole length sticks out.\nDo this on both feet.", "På begge kortsidene skyver du en glatt beige pinne gjennom det midterste hullet på rammen, med den lange enden først.\nDen går inn i den svarte halvdelen av dreieskiven. En hullengde stikker ut.\nGjør dette på begge føttene.", "С обеих коротких сторон проденьте через среднее отверстие рамы гладкий бежевый штифт длинным концом вперёд.\nОн входит в чёрную половину поворотного круга. Снаружи остаётся длина одного отверстия.\nСделайте так на обеих стопах.", "Stecke an beiden kurzen Seiten einen glatten beigen Stift durch das mittlere Loch des Rahmens, das lange Ende voran.\nEr geht in die schwarze Hälfte des Drehtellers. Eine Lochlänge steht heraus.\nMache das an beiden Füßen."]
         - plate: im-possible-too-step-46
           page: 39
@@ -3171,7 +3176,7 @@ im-possible-too:
           page: 41
           tray: 10928-72:2
           hint: moduleView
-          text: ["Turn the foot over. Push an 8-tooth gear onto the axle that sticks out.\nIt is not in the centre. Its teeth mesh with the teeth inside the ring.\nDo this on both feet.", "Snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut.\nDet sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.\nGjør dette på begge føttene.", "Переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев.\nОна стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.\nСделайте так на обеих стопах.", "Drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht.\nEs sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.\nMache das an beiden Füßen."]
+          text: ["Hold the joint half in place and turn the foot over. Push an 8-tooth gear onto the axle that sticks out.\nIt is not in the centre. Its teeth mesh with the teeth inside the ring.\nDo this on both feet.", "Hold leddhalvdelen på plass og snu foten. Skyv et tannhjul med 8 tenner inn på akslingen som stikker ut.\nDet sitter ikke i midten. Tennene griper inn i tennene på innsiden av ringen.\nGjør dette på begge føttene.", "Придерживая половину шарнира, переверните стопу. Наденьте на выступающую ось шестерню на 8 зубьев.\nОна стоит не по центру. Её зубья входят в зацепление с зубьями внутри кольца.\nСделайте так на обеих стопах.", "Halte die Gelenkhälfte fest und drehe den Fuß um. Stecke ein Zahnrad mit 8 Zähnen auf die Achse, die heraussteht.\nEs sitzt nicht in der Mitte. Seine Zähne greifen in die Zähne im Ring.\nMache das an beiden Füßen."]
     - title: ["Outer legs", "Ytre bein", "Наружные ноги", "Äußere Beine"]
       steps:
         - plate: im-possible-too-step-50
@@ -3242,11 +3247,11 @@ im-possible-too:
         - plate: im-possible-too-step-63
           page: 48
           tray: 3749-71:4
-          hint: moduleView
+          hint: moduleView secondBehind
           text: ["Push a grey pin into each end of the bar, cross end first.\nDo this on both bars.", "Skyv en grå pinne inn i hver ende av stangen, med kryssenden først.\nGjør dette på begge stengene.", "В каждый конец планки вставьте серый штифт крестовым концом.\nСделайте так на обеих планках.", "Stecke in jedes Ende der Stange einen grauen Stift, das Kreuzende zuerst.\nMache das an beiden Stangen."]
         - plate: im-possible-too-step-64
           page: 49
-          hint: fromFront
+          hint: fromFront secondFront
           text: ["Press one bar onto the inner side of each foot's upper frame with its three black pins.\nThe grey pins point forward and back.", "Trykk en stang på innsiden av den øvre rammen på hver fot med de tre svarte pinnene.\nDe grå pinnene peker fremover og bakover.", "Прижмите по одной планке тремя чёрными штифтами к внутренней стороне верхней рамы каждой стопы.\nСерые штифты направлены вперёд и назад.", "Drücke je eine Stange mit ihren drei schwarzen Stiften innen an den oberen Rahmen jedes Fußes.\nDie grauen Stifte zeigen nach vorn und hinten."]
         - plate: im-possible-too-step-65
           page: 50
@@ -3289,7 +3294,7 @@ im-possible-too:
         - plate: im-possible-too-step-73
           page: 54
           tray: 2780-0:4 32140-71:2
-          hint: fromFront
+          hint: fromFront secondBelow
           text: ["Push two black pins into the last two holes at each end of the front black 9-hole beam.\nPress a grey L-beam onto the pins on each side in the same way.", "Skyv to svarte pinner inn i de to siste hullene i hver ende av den fremre svarte bjelken med 9 hull.\nTrykk en grå L-bjelke på pinnene på hver side på samme måte.", "В два последних отверстия с каждого конца передней чёрной балки на 9 отверстий вставьте по чёрному штифту.\nТак же наденьте на штифты с каждой стороны серую Г-образную балку.", "Stecke in die letzten zwei Löcher an jedem Ende des vorderen schwarzen 9-Loch-Balkens je einen schwarzen Stift.\nDrücke auf jeder Seite genauso einen grauen L-Balken auf die Stifte."]
         - plate: im-possible-too-step-74
           page: 56
@@ -3299,12 +3304,12 @@ im-possible-too:
         - plate: im-possible-too-step-75
           page: 57
           tray: 32524-0:1
-          hint: fromBehind
+          hint: fromBehind secondBehind
           text: ["Slide a black 7-hole beam onto the two long blue pins of the rear legs with its end holes.\nBring it in from the side between the front and rear legs.", "Skyv en svart bjelke med 7 hull inn på de to lange blå pinnene på bakbeina med endehullene.\nFør den inn fra siden mellom de fremre og bakre beina.", "Наденьте чёрную балку на 7 отверстий крайними отверстиями на два длинных синих штифта задних ног.\nЗаведите её сбоку между передними и задними ногами.", "Schiebe einen schwarzen 7-Loch-Balken mit den Endlöchern auf die zwei langen blauen Stifte der hinteren Beine.\nFühre ihn von der Seite zwischen den vorderen und hinteren Beinen ein."]
         - plate: im-possible-too-step-76
           page: 58
           tray: 32525-0:1
-          hint: fromBehind
+          hint: fromBehind secondBehind
           text: ["Slide the black 11-hole beam onto the blue pins with holes 3 and 9, also from the side.\nIts ends lie between the ball and the small wheel of each outer rear leg.\nThey stop the leg when the robot leans.", "Skyv den svarte bjelken med 11 hull på de blå pinnene med hull 3 og 9, også fra siden.\nEndene ligger mellom kulen og det lille hjulet på hvert ytre bakbein.\nDe stopper beinet når roboten lener seg.", "Наденьте на синие штифты чёрную балку на 11 отверстий отверстиями 3 и 9, тоже сбоку.\nЕё концы находятся между шариком и маленьким колесом каждой наружной задней ноги.\nОни останавливают ногу, когда робот наклоняется.", "Schiebe den schwarzen 11-Loch-Balken mit den Löchern 3 und 9 auf die blauen Stifte, auch von der Seite.\nSeine Enden liegen zwischen der Kugel und dem kleinen Rad jedes äußeren hinteren Beins.\nSie stoppen das Bein, wenn sich der Roboter neigt."]
     - title: ["Sensor", "Sensor", "Датчик", "Sensor"]
       steps:
@@ -3326,7 +3331,7 @@ im-possible-too:
         - plate: im-possible-too-step-80
           page: 26
           tray: 32192-4:2
-          hint: fromFront
+          hint: fromFront secondBehind
           text: ["Push a red angle connector onto each red axle.\nThe free ends point forward and down.", "Skyv en rød vinkelkobling inn på hver av de røde akslingene.\nDe frie endene peker fremover og ned.", "На каждую красную ось наденьте красный угловой соединитель.\nСвободные концы направлены вперёд и вниз.", "Schiebe auf jede rote Achse einen roten Winkelverbinder.\nDie freien Enden zeigen nach vorn und unten."]
         - plate: im-possible-too-step-81
           page: 28
@@ -3343,16 +3348,16 @@ im-possible-too:
         - plate: im-possible-too-step-83
           page: 58
           tray: 11146-0:1 11145-0:1
-          hint: fromFront
+          hint: fromLeft
           text: ["Plug a 35 cm cable into the motor.\nLay it forwards between the white beams.\nOur program does not need the sensor. For a program of your own, plug a 25 cm cable into it and lay it backwards between the beams.", "Sett en kabel på 35 cm i motoren.\nLegg den fremover mellom de hvite bjelkene.\nProgrammet vårt trenger ikke sensoren. Vil du bruke den i et eget program, setter du en kabel på 25 cm i den og legger den bakover mellom bjelkene.", "Подключите к мотору кабель 35 см.\nПроложите его вперёд между белыми балками.\nНашей программе датчик не нужен. Для своей программы подключите к нему кабель 25 см и проложите его назад между балками.", "Stecke ein 35-cm-Kabel in den Motor.\nLege es zwischen den weißen Balken nach vorn.\nUnser Programm braucht den Sensor nicht. Für ein eigenes Programm stecke ein 25-cm-Kabel hinein und lege es zwischen den Balken nach hinten."]
         - plate: im-possible-too-step-84
           page: 59
           tray: 95646-15:1
-          hint: fromFront
+          hint: fromFront secondBelow
           text: ["Put six AA batteries into the EV3 first. The rechargeable battery is too thick here.\nPress it onto the four black pins on the white beams, with the display at the sensor end.\nTo change the batteries later, lift the EV3 off again.", "Sett først seks AA-batterier i EV3. Det oppladbare batteriet er for tykt her.\nTrykk den på de fire svarte pinnene på de hvite bjelkene, med skjermen i enden med sensoren.\nNår batteriene skal byttes, løfter du EV3 av igjen.", "Сначала вставьте в блок EV3 шесть батареек AA. Аккумулятор здесь не подойдёт: он слишком толстый.\nНаденьте его на четыре чёрных штифта на белых балках так, чтобы экран был со стороны датчика.\nЧтобы заменить батарейки, снова снимите блок EV3.", "Lege zuerst sechs AA-Batterien in den EV3-Stein. Der Akku ist hier zu dick.\nDrücke ihn auf die vier schwarzen Stifte auf den weißen Balken, das Display auf der Seite mit dem Sensor.\nZum Batteriewechsel nimmst du den EV3-Stein wieder ab."]
         - plate: im-possible-too-step-85
           page: 59
-          hint: fromFront
+          hint: fromFront secondLeft
           text: ["Plug the motor cable into port A. The author's picture shows port C, but our program uses A.\nIf you use the sensor, its cable goes into port 4 at the back.\nIf the walker heads off to one side, nothing is wrong: the first step turns further than the next ones.", "Sett motorkabelen i port A. Bildet fra forfatteren viser port C, men programmet vårt bruker A.\nBruker du sensoren, skal kabelen i port 4 bak.\nGår roboten litt på skrå, er det ingen feil: Det første skrittet svinger mer enn de neste.", "Подключите кабель мотора к порту A. На рисунке автора показан порт C, но наша программа использует A.\nЕсли вы используете датчик, подключите его кабель к порту 4 сзади.\nЕсли робот идёт немного наискосок, это не ошибка: при первом шаге он поворачивается сильнее, чем потом.", "Stecke das Motorkabel in Anschluss A. Das Bild des Autors zeigt Anschluss C, aber unser Programm nutzt A.\nNutzt du den Sensor, kommt sein Kabel hinten in Anschluss 4.\nLäuft der Roboter etwas schräg, ist das kein Fehler: Beim ersten Schritt dreht er sich weiter als danach."]
 
 roost3r:

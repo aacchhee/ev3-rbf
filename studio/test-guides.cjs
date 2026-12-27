@@ -263,7 +263,7 @@ module.exports=async book=>{
   // Guides drawn again in small steps: every step has our own drawing, and every building page of the author stands beside at least one of them.
   // The skipped DroidBot Jr pages show one loose part, or a turn that the step before already shows.
   for (const [id,count,pages,from,skipped,plain=0] of [['droidbot-jr',66,62,3,[3,19,23,29,36,37,39,42,45,56,60]],['sambot',67,50,2,[]],
-    ['im-possible-too',85,59,2,[]],['seesaw',43,16,2,[],1],['nxt-driving-base',35,24,1,[]]]) {
+    ['im-possible-too',85,59,2,[]],['seesaw',43,16,2,[],1],['nxt-driving-base',36,24,1,[]]]) {
     const rows=await book.locator('#guide-'+id+' .step').evaluateAll(rows=>rows.map(row=>[row.dataset.step,row.dataset.plate||'',Number(row.dataset.page)]));
     assert.equal(rows.length,count,id);
     const drawn=rows.filter(([n,plate])=>new RegExp(id+'-step-0*'+n+'\\b').test(plate)).length;

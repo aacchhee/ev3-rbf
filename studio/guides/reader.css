@@ -323,7 +323,7 @@ main:has(>#detail:not([hidden])){max-width:120rem}
 html:not(.side) #workshop{display:flex;flex-direction:column}
 html:not(.side) #workshop>*{flex:none;width:100%}
 /* First the build, then the words, the parts and last the author's page. */
-html:not(.side) #drawings{display:contents}
+html:not(.side) #drawings,html:not(.side) #drawings:has(>:nth-child(3)),html:not(.side) #drawings:has(.sheetPreview.drawing){display:contents}
 html:not(.side) #drawings>*{order:4;margin-top:.6rem;flex:none;width:100%}
 html:not(.side) #drawings>.lead{order:1}
 html:not(.side) #workshop>:is(#guideContent,#frameHint){order:2;margin-top:.6rem}
